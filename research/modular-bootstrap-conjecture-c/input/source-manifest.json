@@ -1,0 +1,115 @@
+{
+  "recorded_on": "2026-09-11",
+  "files": [
+    {
+      "file": "source/README.md",
+      "source_repository": "https://github.com/chimingchang/modular-bootstrap",
+      "source_commit": "5233bff2f195b29ef8c155b07a9c4f7a866cc143",
+      "source_path": "README.md",
+      "source_url": "https://github.com/chimingchang/modular-bootstrap/blob/5233bff2f195b29ef8c155b07a9c4f7a866cc143/README.md",
+      "source_sha256": "ea32d7839615b5317170dbc81676e1971fe8f4c1f1cb3b4daf4de3341d5b57ab",
+      "sha256": "ea32d7839615b5317170dbc81676e1971fe8f4c1f1cb3b4daf4de3341d5b57ab",
+      "transformation": "none"
+    },
+    {
+      "file": "source/notes/conjectures/conjectures.tex",
+      "source_repository": "https://github.com/chimingchang/modular-bootstrap",
+      "source_commit": "5233bff2f195b29ef8c155b07a9c4f7a866cc143",
+      "source_path": "notes/conjectures/conjectures.tex",
+      "source_url": "https://github.com/chimingchang/modular-bootstrap/blob/5233bff2f195b29ef8c155b07a9c4f7a866cc143/notes/conjectures/conjectures.tex",
+      "source_sha256": "e28aa09387b7b81058d29b53812a77de1a4c5ed2579df09b9c35736b308e7412",
+      "sha256": "e28aa09387b7b81058d29b53812a77de1a4c5ed2579df09b9c35736b308e7412",
+      "transformation": "none"
+    },
+    {
+      "file": "source/notes/conjectures/conjectures.pdf",
+      "source_repository": "https://github.com/chimingchang/modular-bootstrap",
+      "source_commit": "5233bff2f195b29ef8c155b07a9c4f7a866cc143",
+      "source_path": "notes/conjectures/conjectures.pdf",
+      "source_url": "https://github.com/chimingchang/modular-bootstrap/blob/5233bff2f195b29ef8c155b07a9c4f7a866cc143/notes/conjectures/conjectures.pdf",
+      "source_sha256": "54b7773eab66941542a9b4c11d81e43428b44a65afd205d35104d9ebb726e749",
+      "sha256": "54b7773eab66941542a9b4c11d81e43428b44a65afd205d35104d9ebb726e749",
+      "transformation": "none"
+    },
+    {
+      "file": "source/notes/large-c-modular-bootstrap.md",
+      "source_repository": "https://github.com/chimingchang/modular-bootstrap",
+      "source_commit": "5233bff2f195b29ef8c155b07a9c4f7a866cc143",
+      "source_path": "notes/large-c-modular-bootstrap.md",
+      "source_url": "https://github.com/chimingchang/modular-bootstrap/blob/5233bff2f195b29ef8c155b07a9c4f7a866cc143/notes/large-c-modular-bootstrap.md",
+      "source_sha256": "a84a61bdcf41ca47a8b64147732b51f1d5646fc8b3fc6b8712a6952345a61870",
+      "sha256": "a84a61bdcf41ca47a8b64147732b51f1d5646fc8b3fc6b8712a6952345a61870",
+      "transformation": "none"
+    },
+    {
+      "file": "source/notes/optimal-bound-conjecture.md",
+      "source_repository": "https://github.com/chimingchang/modular-bootstrap",
+      "source_commit": "5233bff2f195b29ef8c155b07a9c4f7a866cc143",
+      "source_path": "notes/optimal-bound-conjecture.md",
+      "source_url": "https://github.com/chimingchang/modular-bootstrap/blob/5233bff2f195b29ef8c155b07a9c4f7a866cc143/notes/optimal-bound-conjecture.md",
+      "source_sha256": "16ff3cbb3efbefafaa65457d5c7a49c4c92b3a1b2be056ee0beabd398890e371",
+      "sha256": "16ff3cbb3efbefafaa65457d5c7a49c4c92b3a1b2be056ee0beabd398890e371",
+      "transformation": "none"
+    },
+    {
+      "file": "source/notes/conjecture-rigor-audit.md",
+      "source_repository": "https://github.com/chimingchang/modular-bootstrap",
+      "source_commit": "5233bff2f195b29ef8c155b07a9c4f7a866cc143",
+      "source_path": "notes/conjecture-rigor-audit.md",
+      "source_url": "https://github.com/chimingchang/modular-bootstrap/blob/5233bff2f195b29ef8c155b07a9c4f7a866cc143/notes/conjecture-rigor-audit.md",
+      "source_sha256": "7e011380fec7d5b6f7deb01cee77c250c90b8f4caf3369628ab709f75cfe06b7",
+      "sha256": "7e011380fec7d5b6f7deb01cee77c250c90b8f4caf3369628ab709f75cfe06b7",
+      "transformation": "none"
+    },
+    {
+      "file": "source/notes/source-audit.md",
+      "source_repository": "https://github.com/chimingchang/modular-bootstrap",
+      "source_commit": "5233bff2f195b29ef8c155b07a9c4f7a866cc143",
+      "source_path": "notes/source-audit.md",
+      "source_url": "https://github.com/chimingchang/modular-bootstrap/blob/5233bff2f195b29ef8c155b07a9c4f7a866cc143/notes/source-audit.md",
+      "source_sha256": "ab66cfdd58b2ec2a6c108bca38cce74bb2f7a58737dea780d8f7852c88bcb674",
+      "sha256": "ab66cfdd58b2ec2a6c108bca38cce74bb2f7a58737dea780d8f7852c88bcb674",
+      "transformation": "none"
+    },
+    {
+      "file": "source/references.bib",
+      "source_repository": "https://github.com/chimingchang/modular-bootstrap",
+      "source_commit": "5233bff2f195b29ef8c155b07a9c4f7a866cc143",
+      "source_path": "references.bib",
+      "source_url": "https://github.com/chimingchang/modular-bootstrap/blob/5233bff2f195b29ef8c155b07a9c4f7a866cc143/references.bib",
+      "source_sha256": "abf5698e0f7655762d56e225c66efd6c3c2824e136b61247275e9e4edfcb453e",
+      "sha256": "abf5698e0f7655762d56e225c66efd6c3c2824e136b61247275e9e4edfcb453e",
+      "transformation": "none"
+    },
+    {
+      "file": "atlas/catalog.md",
+      "source_repository": "https://github.com/chimingchang/selective-open-problems-atlas",
+      "source_commit": "ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9",
+      "source_path": "research/external-target-evaluation/modular-bootstrap/README.md",
+      "source_url": "https://github.com/chimingchang/selective-open-problems-atlas/blob/ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9/research/external-target-evaluation/modular-bootstrap/README.md",
+      "source_sha256": "3f6899ff74baae5ad05d8a73ba832b5eb2fdd27812978a823648123cd2577d8b",
+      "sha256": "8b5c534bfa04055ad0726eeb7a6d64b48e5fd602d1184dca931c9c6c50f1507c",
+      "transformation": "relative Markdown links resolved to pinned source URLs"
+    },
+    {
+      "file": "atlas/card.md",
+      "source_repository": "https://github.com/chimingchang/selective-open-problems-atlas",
+      "source_commit": "ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9",
+      "source_path": "research/criteria-handoff-review/2026-09-09/mb001-intake/complete-v2/payload/cards/MB001-C/card.md",
+      "source_url": "https://github.com/chimingchang/selective-open-problems-atlas/blob/ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9/research/criteria-handoff-review/2026-09-09/mb001-intake/complete-v2/payload/cards/MB001-C/card.md",
+      "source_sha256": "601ee003dbdcabfff95f9bcfaa4945bcd7c06b615eb343172fec1262b79b3947",
+      "sha256": "d5e75668494af31f8c6272ad2d2f5f09e821a84a937d32102b34db7437820122",
+      "transformation": "relative Markdown links resolved to pinned source URLs"
+    },
+    {
+      "file": "atlas/comparison.md",
+      "source_repository": "https://github.com/chimingchang/selective-open-problems-atlas",
+      "source_commit": "ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9",
+      "source_path": "research/criteria-handoff-review/2026-09-09/mb001-intake/complete-v2/payload/cards/MB001-C/comparison.md",
+      "source_url": "https://github.com/chimingchang/selective-open-problems-atlas/blob/ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9/research/criteria-handoff-review/2026-09-09/mb001-intake/complete-v2/payload/cards/MB001-C/comparison.md",
+      "source_sha256": "248b29e4d2a55dda42b246237902844f2ce9827520b6847cb67b6bfd8ebe9ea1",
+      "sha256": "248b29e4d2a55dda42b246237902844f2ce9827520b6847cb67b6bfd8ebe9ea1",
+      "transformation": "relative Markdown links resolved to pinned source URLs"
+    }
+  ]
+}
