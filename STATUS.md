@@ -12,3 +12,8 @@
 * `Human alignment`: 人类审核或对齐状态。
 
 ## Research Unit
+
+### modular-bootstrap-conjecture-c
+
+* `Program`: Modular Bootstrap 当前研究单元，仅研究 conjecture C。
+* `Status`: 已初始化，尚未启动。见[研究入口](research/modular-bootstrap-conjecture-c/ENTRY.md)。
