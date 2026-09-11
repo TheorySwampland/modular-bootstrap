@@ -1,0 +1,678 @@
+{
+  "status": "Exploratory floating-point LP; not an exclusion certificate.",
+  "environment": {
+    "python": "3.14.6",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "parameter": {
+    "central_charge_each": 26.0,
+    "gap": 3.2,
+    "gap_over_c": 0.12307692307692308,
+    "degree": 24,
+    "degree_over_c": 0.9230769230769231,
+    "thermal_height": 0.5773502691896258,
+    "sample_cutoff": 41.779013803702384,
+    "estimated_matrix_working_set_bytes": 19502208
+  },
+  "basis": {
+    "alpha": -0.5,
+    "pair": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        14,
+        0
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        17,
+        0
+      ],
+      [
+        15,
+        2
+      ],
+      [
+        14,
+        3
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        17,
+        1
+      ],
+      [
+        16,
+        2
+      ],
+      [
+        14,
+        4
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        19,
+        0
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        16,
+        3
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        13,
+        6
+      ],
+      [
+        12,
+        7
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        20,
+        0
+      ],
+      [
+        18,
+        2
+      ],
+      [
+        17,
+        3
+      ],
+      [
+        15,
+        5
+      ],
+      [
+        14,
+        6
+      ],
+      [
+        12,
+        8
+      ],
+      [
+        11,
+        9
+      ],
+      [
+        20,
+        1
+      ],
+      [
+        19,
+        2
+      ],
+      [
+        17,
+        4
+      ],
+      [
+        16,
+        5
+      ],
+      [
+        14,
+        7
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        22,
+        0
+      ],
+      [
+        21,
+        1
+      ],
+      [
+        19,
+        3
+      ],
+      [
+        18,
+        4
+      ],
+      [
+        16,
+        6
+      ],
+      [
+        15,
+        7
+      ],
+      [
+        13,
+        9
+      ],
+      [
+        12,
+        10
+      ],
+      [
+        23,
+        0
+      ],
+      [
+        21,
+        2
+      ],
+      [
+        20,
+        3
+      ],
+      [
+        18,
+        5
+      ],
+      [
+        17,
+        6
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        23,
+        1
+      ],
+      [
+        22,
+        2
+      ],
+      [
+        20,
+        4
+      ],
+      [
+        19,
+        5
+      ],
+      [
+        17,
+        7
+      ],
+      [
+        16,
+        8
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        13,
+        11
+      ]
+    ],
+    "count": 108,
+    "definition": "(L_p(beta*(E+J))*L_q(beta*(E-J)) + exchanged)/2",
+    "coefficient": [
+      5.1962661344249454,
+      -7.452784570549259,
+      -2.3477062542251086,
+      4.088869271518688,
+      -2.003845314072573,
+      1.7907055409093426,
+      -0.3543839234219702,
+      0.458202397532786,
+      -0.22657612420594997,
+      -0.22351462221039403,
+      0.16965910698807843,
+      -0.03243773997507441,
+      -0.0672640743222546,
+      0.037587005421026186,
+      -0.017627301992154492,
+      -0.01738695178644284,
+      0.012589368676268451,
+      -0.0020699613042983716,
+      0.004598923574161082,
+      -0.004947216205276244,
+      0.002318691640566067,
+      -0.0009534160922771513,
+      0.001039859615426587,
+      -0.0011062598834525865,
+      0.0007166119740495813,
+      -7.13936881117139e-05,
+      0.00031794021785529273,
+      -0.0002911715274460008,
+      9.598196240106947e-05,
+      -1.6223403930995027e-05,
+      -3.672280212187109e-05,
+      7.111976102067863e-05,
+      -5.807841566154344e-05,
+      2.9490643539092225e-05,
+      4.568329278988563e-06,
+      -5.1591002376279735e-06,
+      1.5542800658739058e-05,
+      -1.5146633333274256e-05,
+      2.1875927459088655e-08,
+      3.935210735591783e-06,
+      -2.750141084812983e-06,
+      3.1647534396790574e-06,
+      -2.6387844186174075e-06,
+      2.543727005520435e-07,
+      1.0809477084393356e-06,
+      -4.125677133105692e-08,
+      -4.7531858905919814e-07,
+      7.401974493279917e-07,
+      -6.312058253016571e-07,
+      -4.4287093858901105e-07,
+      6.35603573261875e-07,
+      -2.9356629305079003e-08,
+      -1.1046844095946572e-07,
+      1.346710958197201e-07,
+      -9.15706022999981e-08,
+      -4.7084342137043025e-08,
+      1.3272436780851283e-07,
+      1.0577191484527647e-08,
+      -1.959027211474289e-08,
+      1.814871221578063e-08,
+      -2.5842799476155916e-08,
+      -4.4280801053630577e-08,
+      6.46590127899739e-08,
+      1.6419244669245703e-09,
+      1.300794180499838e-09,
+      -2.9576147117560442e-09,
+      1.9475187057680077e-09,
+      -4.729174066843951e-09,
+      -6.3406616404716e-09,
+      1.0202067949853776e-08,
+      2.587447298257136e-10,
+      5.193635845155585e-10,
+      -3.4246965334560385e-10,
+      9.225539979545575e-10,
+      -1.1846601037707567e-09,
+      -3.14650772216833e-09,
+      3.297314271074485e-09,
+      -9.588941493368925e-12,
+      7.195345112306929e-11,
+      -4.252377306732515e-13,
+      1.3169930710795626e-10,
+      -3.161387338476809e-11,
+      -4.0957902080891334e-10,
+      2.961437660944109e-10,
+      -3.0883467979437752e-12,
+      -2.6836014982373103e-13,
+      1.7750994193712288e-12,
+      3.920544947298248e-13,
+      2.228682612759048e-11,
+      -1.2610830486303595e-11,
+      -9.628121831745992e-11,
+      8.078519688124704e-11,
+      -2.079513105277078e-13,
+      -8.29658294925819e-13,
+      2.5034494016648465e-14,
+      -1.7897932943720336e-12,
+      1.5754805753062828e-12,
+      2.3347421320216618e-12,
+      -9.68409520578471e-12,
+      5.787940683976595e-12,
+      -5.270071238220875e-15,
+      -5.985182313672384e-14,
+      4.674474807070932e-15,
+      -1.4035517688971492e-13,
+      3.690915137988425e-14,
+      6.875869940080737e-14,
+      -7.879288338507911e-13,
+      6.623298669272847e-13
+    ],
+    "coefficient_from_iteration": 4
+  },
+  "normalized_vacuum_threshold": 118513.47073071892,
+  "history": [
+    {
+      "iteration": 0,
+      "training_point_count": 1553,
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective_nonzero_absolute_min": 8.977191607580629e-11,
+      "objective_absolute_max": 0.00011952733890291205,
+      "objective_factor": 8366.286819221046,
+      "small_matrix_value": 1e-12,
+      "vacuum_lift_ratio": 0.7216196078228697,
+      "minimum_training_residual": -4.605855389305802e-07,
+      "minimum_validation_residual": -17.926513691669633,
+      "worst_validation_point": [
+        4.511681405910119,
+        4.0
+      ],
+      "validation_point_count": 4493,
+      "maximum_scaled_coefficient": 210008.04320663944
+    },
+    {
+      "iteration": 1,
+      "training_point_count": 1711,
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective_nonzero_absolute_min": 8.977191607580629e-11,
+      "objective_absolute_max": 0.00011952733890291205,
+      "objective_factor": 8366.286819221046,
+      "small_matrix_value": 1e-12,
+      "vacuum_lift_ratio": 0.6818121498683632,
+      "minimum_training_residual": -1.799463968943371e-07,
+      "minimum_validation_residual": -3.538099999738722,
+      "worst_validation_point": [
+        7.170070942213684,
+        7.0
+      ],
+      "validation_point_count": 4493,
+      "maximum_scaled_coefficient": 308424.1321309778
+    },
+    {
+      "iteration": 2,
+      "training_point_count": 1785,
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective_nonzero_absolute_min": 8.977191607580629e-11,
+      "objective_absolute_max": 0.00011952733890291205,
+      "objective_factor": 8366.286819221046,
+      "small_matrix_value": 1e-12,
+      "vacuum_lift_ratio": 0.6780245057629769,
+      "minimum_training_residual": -8.458771638686358e-08,
+      "minimum_validation_residual": -2.7551154202278827,
+      "worst_validation_point": [
+        3.3886531131763116,
+        3.0
+      ],
+      "validation_point_count": 4493,
+      "maximum_scaled_coefficient": 173221.16842247854
+    },
+    {
+      "iteration": 3,
+      "training_point_count": 1796,
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective_nonzero_absolute_min": 8.977191607580629e-11,
+      "objective_absolute_max": 0.00011952733890291205,
+      "objective_factor": 8366.286819221046,
+      "small_matrix_value": 1e-12,
+      "vacuum_lift_ratio": 0.6779651457178493,
+      "minimum_training_residual": -1.1049692627551622e-07,
+      "minimum_validation_residual": -0.0024289039709910476,
+      "worst_validation_point": [
+        4.998532782273936,
+        4.0
+      ],
+      "validation_point_count": 4493,
+      "maximum_scaled_coefficient": 186430.77258723392
+    },
+    {
+      "iteration": 4,
+      "training_point_count": 1797,
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective_nonzero_absolute_min": 8.977191607580629e-11,
+      "objective_absolute_max": 0.00011952733890291205,
+      "objective_factor": 8366.286819221046,
+      "small_matrix_value": 1e-12,
+      "vacuum_lift_ratio": 0.6779651449436708,
+      "minimum_training_residual": -1.1048373083077934e-07,
+      "minimum_validation_residual": -1.1048373083077934e-07,
+      "worst_validation_point": [
+        5.128899533090905,
+        0.0
+      ],
+      "validation_point_count": 4493,
+      "maximum_scaled_coefficient": 186423.95875713366,
+      "stop_reason": "Validation failures already occur on the training grid; solver precision or matrix dropping must be resolved."
+    }
+  ],
+  "tail": {
+    "radius": 56.401668634998224,
+    "log_absolute_elliptic_bound": -10.566975260382563,
+    "thermal_lower_bound": 1.0,
+    "unvalidated_interval": [
+      41.779013803702384,
+      56.401668634998224
+    ],
+    "status": "Analytic envelope, numerically evaluated; not interval certified."
+  },
+  "limitation": "Finite grids and double-precision LP do not prove global positivity. Any unvalidated interval, coefficient conditioning, finite-grid dual bound, and transcendental rounding must be resolved before exclusion."
+}

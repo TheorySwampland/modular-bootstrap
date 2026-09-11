@@ -10,7 +10,7 @@ The target is
 
 ## Status
 
-The [reviewed result](output/result.md) records the first exploration, completed on 2026-09-11. Conjecture C remains unresolved. The work establishes quantitative thermal consequences of a hypothetical counterexample, precise limits of elliptic certificate families, and eligibility obstructions for several construction routes.
+The [reviewed result](output/result.md) records ongoing progress on 2026-09-11. Conjecture C remains unresolved. The work includes exact high-order modular constraints, reviewed obstructions to simple functional families, angular consequences of a hypothetical counterexample, and numerical candidate searches with explicit failed checks.
 
 ## Record
 
@@ -23,6 +23,9 @@ The [reviewed result](output/result.md) records the first exploration, completed
 * [Mixed evaluation route](work/mixed-evaluation-route.md) proves the \(1/3\) barrier for a fixed thermal evaluation pair plus elliptic derivatives of sublinear order.
 * [Exact elliptic basis](work/elliptic-basis.md) derives the allowed Laguerre product space and factorized vacuum row for high-order searches.
 * [Linear-order route](work/linear-order-route.md) excludes radial and separable shortcuts at arbitrary finite order and identifies genuinely mixed candidates.
+* [Linear-order experiment](work/linear-order-experiment.md) records the mixed-polynomial LP campaign and its numerical and continuum-positivity limitations.
+* [Conditioning experiment](work/elliptic-conditioning.md) improves the high-order numerical basis and independently rejects the resulting candidates at 80-digit precision.
+* [Angular integral route](work/angular-integral-route.md) proves a local spin law and a necessary exponential modular-remainder rate for a hypothetical counterexample.
 * [Numerical illustration](work/elliptic-witness.md) supplies a standard-library Python experiment, saved integer multiplicities, and explicit residuals for an elliptic truncation.
 * [Verification](work/verification.md) distinguishes independent proof review, numerical evidence, and source-integrity checks.
 * `work/` contains derivations, source checks, and rejected approaches.

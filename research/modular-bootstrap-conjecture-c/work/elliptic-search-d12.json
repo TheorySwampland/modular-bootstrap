@@ -1,0 +1,246 @@
+{
+  "status": "Exploratory floating-point LP; not an exclusion certificate.",
+  "environment": {
+    "python": "3.14.6",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "parameter": {
+    "central_charge_each": 13.0,
+    "gap": 3.0,
+    "gap_over_c": 0.23076923076923078,
+    "degree": 12,
+    "degree_over_c": 0.9230769230769231,
+    "thermal_height": 0.5773502691896258,
+    "sample_cutoff": 24.155813607715277
+  },
+  "basis": {
+    "alpha": -0.5,
+    "pair": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        7,
+        5
+      ]
+    ],
+    "count": 30,
+    "definition": "(L_p(beta*(E+J))*L_q(beta*(E-J)) + exchanged)/2",
+    "coefficient": [
+      714.2653113511255,
+      187.48913833438965,
+      -1.5991719004953477,
+      -9.449201010039115,
+      -0.8170995628485138,
+      -1.9593161241207053,
+      -0.029833232481515145,
+      0.10247277242707899,
+      -0.048846634334171,
+      0.07025441307556277,
+      0.023868965916413264,
+      -0.008118040882528174,
+      0.011563634093867261,
+      0.004233248053345824,
+      -0.0018368925986490604,
+      -0.0007036849437807714,
+      0.0008544693757648917,
+      -8.388435588532288e-05,
+      -0.00018735565666685278,
+      -8.527385482107963e-05,
+      3.4081374986549876e-05,
+      -4.2002752398162933e-05,
+      -1.5553988415796413e-05,
+      -1.980054475199987e-05,
+      1.9685704480566496e-06,
+      -4.396671412389051e-06,
+      3.259399055134571e-07,
+      -2.0202644978081743e-06,
+      6.524772593997632e-07,
+      -5.025077877059076e-07
+    ]
+  },
+  "normalized_vacuum_threshold": 326.2120199439171,
+  "history": [
+    {
+      "iteration": 0,
+      "training_point_count": 623,
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "vacuum_lift_ratio": 19.86040428432566,
+      "minimum_training_residual": -6.093903159865022e-12,
+      "minimum_validation_residual": -1.864208662791762,
+      "worst_validation_point": [
+        4.5644007656175205,
+        0.0
+      ],
+      "validation_point_count": 2073
+    },
+    {
+      "iteration": 1,
+      "training_point_count": 664,
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "vacuum_lift_ratio": 16.8406566018438,
+      "minimum_training_residual": -5.198319552590647e-11,
+      "minimum_validation_residual": -0.7170059111100505,
+      "worst_validation_point": [
+        5.872855870367481,
+        1.0
+      ],
+      "validation_point_count": 2073
+    },
+    {
+      "iteration": 2,
+      "training_point_count": 686,
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "vacuum_lift_ratio": 16.72816382269415,
+      "minimum_training_residual": -3.553157768010351e-12,
+      "minimum_validation_residual": -0.016482192395179673,
+      "worst_validation_point": [
+        8.760172689267247,
+        5.0
+      ],
+      "validation_point_count": 2073
+    },
+    {
+      "iteration": 3,
+      "training_point_count": 691,
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "vacuum_lift_ratio": 16.726554119531485,
+      "minimum_training_residual": -5.626610288800293e-13,
+      "minimum_validation_residual": -5.626610288800293e-13,
+      "worst_validation_point": [
+        7.087310722943008,
+        7.0
+      ],
+      "validation_point_count": 2073
+    }
+  ],
+  "tail": {
+    "radius": 32.61034837041563,
+    "log_absolute_elliptic_bound": -13.192764572049093,
+    "thermal_lower_bound": 1.0,
+    "unvalidated_interval": [
+      24.155813607715277,
+      32.61034837041563
+    ],
+    "status": "Analytic envelope, numerically evaluated; not interval certified."
+  },
+  "limitation": "Finite grids and double-precision LP do not prove global positivity. Any unvalidated interval, coefficient conditioning, finite-grid dual bound, and transcendental rounding must be resolved before exclusion."
+}

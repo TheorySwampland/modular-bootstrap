@@ -1,0 +1,59 @@
+{
+  "status": "Exploratory floating-point LP; not an exclusion certificate.",
+  "environment": {
+    "python": "3.14.6",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "parameter": {
+    "central_charge_each": 13.0,
+    "gap": 5.1,
+    "gap_over_c": 0.3923076923076923,
+    "degree": 1,
+    "degree_over_c": 0.07692307692307693,
+    "thermal_height": 0.5773502691896258,
+    "sample_cutoff": 13.1
+  },
+  "basis": {
+    "alpha": -0.5,
+    "pair": [
+      [
+        1,
+        0
+      ]
+    ],
+    "count": 1,
+    "definition": "(L_p(beta*(E+J))*L_q(beta*(E-J)) + exchanged)/2",
+    "coefficient": [
+      63.52849458388786
+    ]
+  },
+  "normalized_vacuum_threshold": 326.2120199439171,
+  "history": [
+    {
+      "iteration": 0,
+      "training_point_count": 347,
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "vacuum_lift_ratio": 1.157889514157049,
+      "minimum_training_residual": 1.1102230246251565e-16,
+      "minimum_validation_residual": 1.1102230246251565e-16,
+      "worst_validation_point": [
+        5.1,
+        0.0
+      ],
+      "validation_point_count": 852
+    }
+  ],
+  "tail": {
+    "radius": 13.1,
+    "log_absolute_elliptic_bound": -12.592125663497855,
+    "thermal_lower_bound": 1.0,
+    "unvalidated_interval": [
+      13.1,
+      13.1
+    ],
+    "status": "Analytic envelope, numerically evaluated; not interval certified."
+  },
+  "limitation": "Finite grids and double-precision LP do not prove global positivity. Any unvalidated interval, coefficient conditioning, finite-grid dual bound, and transcendental rounding must be resolved before exclusion."
+}
