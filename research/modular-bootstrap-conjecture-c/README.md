@@ -36,6 +36,7 @@ The [reviewed result](output/result.md) records ongoing progress on 2026-09-11. 
 * [Remainder rate](work/remainder-rate-route.md) localizes the full rate to a compact region and expresses a weaker sufficient criterion using an exact scalar norm identity.
 * [Scalar positivity](work/scalar-positivity-route.md) strengthens the necessary projected norm rate through a bounded functional with a sign fixed by the spectral gap.
 * [Growing scalar functional](work/growing-scalar-route.md) improves that rate with order proportional to \(c\), including the full coefficient cost and an exact transfer from the positive denominator-one orbit.
+* [Scalar variational ceiling](work/scalar-variational-route.md) bounds what that denominator-one mechanism can certify and proves equivalence with the exact operator norm on each fixed compact height interval.
 * [Scalar crossing route](work/scalar-crossing-route.md) quantifies the negative scalar-density correction required below a violating gap and audits the remaining source assumptions.
 * [Integral scalar functional](work/scalar-functional-route.md) proves decay and exact-cancellation obstructions for specified radius and height integral classes, and records a failed Gaussian smoothing attempt.
 * [Theta scalar functional](work/theta-functional-route.md) constructs an exact noncompact annihilator, computes its primary action, and proves the ordinary vacuum divergence at \(c\geq7\).
