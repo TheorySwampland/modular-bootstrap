@@ -97,6 +97,15 @@ The same continuation independently reviewed these functional results:
 | Exact Fourier vacuum integral and operator cone | Independent reconstruction of the full null subtraction, ordered adjoints, parity cancellation and Taylor-coefficient sign; complete-artifact review and lead read | The integral holds for every \(a>0\); nonnegative odd words in \(D,-T\) have nonpositive vacuum action for \(a\geq1\), at arbitrary finite degree. |
 | Signed cubic escape | Separate full vacuum ratio and polynomial tail review, including both real and mixed physical sectors | A valid finite-gap certificate for each fixed \(c\geq13\); no threshold at the near-C scale or improvement of the verified asymptotic bound is claimed. |
 
+The ninth continuation independently reviewed the following extensions:
+
+| Result | Review | Scope retained |
+| --- | --- | --- |
+| Optimized signed cubic | Independent full polynomial and vacuum ratio, positivity of the parameter floor, continuous boundary root, actual integer-spin threshold, strict-vacuum lattice limit and asymptotic expansion checks; lead complete-artifact read | Best coefficient \(2/3\) for constant-\(A\) cubics with strictly positive vacuum action. Zero-vacuum support arguments and higher-degree products are not optimized. |
+| Odd highest signed rapidity profile | Independent timelike measure localization, physical near-lightlike tail, squeezed one-variable recurrence and uniform compact-support checks | Every nonzero common real polynomial of odd highest iteration degree and nonzero even compact finite signed measure fails primary positivity. It does not classify independent overlapping profiles. |
+| All-squeeze iterated vacuum | Two independent imaginary-momentum operator calculations and complete-artifact review; lead read | Strictly negative vacuum for every finite iterate of the stated negative odd-Laguerre seeds at every real squeeze, at the sufficient threshold \(c\geq49\); no infinite operator series or sharp charge threshold is claimed. |
+| Distinct-rapidity signed packet | Independent isolated-exponent and outermost-tail checks | One monomial packet per distinct magnitude is excluded. Polynomial packets retain one fixed seed per magnitude; their necessary lower-coefficient conditions do not prove feasibility. |
+
 The source audit separately checked primary versions, formulas, and selected proof dependencies. It is not a full independent proof audit of the HMR theorem and does not certify absence of other literature.
 
 A final synthesis review made the \(c\ge13\) hypothesis of the exact integer truncation construction explicit in the summary, and replaced an ambiguous reference to polynomial moments with the specific normalized powers actually bounded. Both corrections are incorporated in the canonical result.
@@ -168,6 +177,8 @@ Before the eighth continuation's vacuum batch, all 11 fixed input hashes, six ba
 Before the eighth continuation's comparison batch, all 11 fixed input hashes, six batch Markdown files and 172 relative links passed, together with seven Python syntax checks and thirteen JSON parses. Independent synthesis review made the signed repair's negative-variation claim conditional on attaining absolute precision, clarified the additive-repair failure, and retained the iterated order of the entropy limit. The six-path batch excludes the two functional notes and changes no executable or numerical output.
 
 Before the eighth continuation's functional batch, all 11 fixed input hashes, 52 research Markdown files, 343 relative links, seven Python syntax checks and thirteen JSON parses passed. Independent synthesis review distinguished a necessary top-degree sign from feasibility of lower measures, specified the seed in the odd-iterate failure, and assigned nonnegative Taylor coefficients to the one-variable factors \(W_a\), not the rotated weight. The six-path batch changes no executable or saved numerical output. All three batches retain C's unresolved status.
+
+Before the ninth continuation's functional batch, all 11 fixed input hashes, six batch Markdown files and 178 relative links passed, with seven Python syntax checks and thirteen JSON parses. Synthesis review retained strict positive-vacuum optimization for the cubic, made the nonzero finite measure explicit for the odd-profile theorem, and specified the seed in the all-squeeze result. The six-path batch excludes the other ongoing notes and changes no executable or saved numerical output.
 
 All created or modified research material lies in this unit. The root AGENTS.md, ENTRY.md, and fixed input are unchanged. Commits use explicit path lists with git commit --only, so unrelated staged files are excluded. The initial checkpoint needed no dependency installation. The continuation's temporary dependency cache and bounded computations are recorded above. No recursive deletion, external message, or global Git configuration change was performed.
 

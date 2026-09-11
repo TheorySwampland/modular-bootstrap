@@ -1,6 +1,6 @@
 # Conjecture C: reviewed progress
 
-Date: 12 September 2026, including the eighth continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
+Date: 12 September 2026, including the ninth continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
 
 ## Target and applicable baseline
 
@@ -161,6 +161,18 @@ Let \(\mathscr L=\Pi_-\circ[(\Delta^2-J^2)\cdot]\) on the Fourier-odd space. Eve
 
 The latter theorem concerns the specified atomic zero-rapidity seeds, with arbitrary finite iteration order and nonnegative coefficients. It does not assert the same sign for general rapidity-dependent seeds or signed combinations. Iterating the atomic construction may require compact distributions rather than finite measures in rapidity; the note keeps that distinction separate from injectivity, and its smooth approximations depend on the chosen iteration and witness. These results exclude the tested positivity-preserving shortcuts without eliminating general independently weighted signed functionals.
 
+The [signed rapidity extension](../work/signed-rapidity-route.md) now treats the nonzero-rapidity iterate family. For \(F_{n,u}=-e^{-t_u}L_n(2t_u)\), \(n\) odd, every kernel
+
+\[
+\int P(\mathscr L)F_{n,u}\,d\mu(u)
+\]
+
+with a nonzero real polynomial \(P\) of odd highest iteration degree and a nonzero even compact finite signed measure \(\mu\) fails primary positivity above every finite gap, for all \(c>1\). A timelike integer-spin approximate identity first forces the leading coefficient of \(P\) times \(\mu\) to be nonnegative. On the actual physical tail \(E=J-a/2\), an imaginary-momentum recurrence then gives the opposite sign for every squeeze, uniformly over the compact support. This uses the original finite measure directly, without extending the earlier injectivity theorem to distributions.
+
+A separate theorem holds for \(c\geq49\): every finite iterate of every symmetrized squeezed negative odd-Laguerre seed has strictly negative full vacuum action. Shifting the imaginary squared momenta by \(a-2\) makes the conjugated operator preserve nonnegative polynomial coefficients over the entire vacuum null-subtraction rectangle. The sufficient charge threshold is independent of the rapidity and finite iteration order, including choices depending on \(c\).
+
+Consequently, a finite signed sum with one independently chosen monomial iterate and odd seed at each distinct rapidity magnitude cannot separate the vacuum. Integer-spin tests isolate each magnitude and force every coefficient to be nonnegative, after which the vacuum theorem applies. For polynomial packets at distinct magnitudes, with one fixed seed per magnitude, the necessary conditions are weaker: positive leading coefficients, even highest iteration at the outermost magnitude, and at least one negative lower coefficient if the vacuum is to be positive. Signed cancellation at a shared rapidity and overlapping continuous profiles remain open; no feasibility follows from these necessary conditions.
+
 ## Exact limitation of the elliptic derivative method
 
 Fix \(c\) and any finite derivative order. A primary's contribution to a real finite derivative functional at \(\rho=-1/2+i\sqrt3/2\), combined with one at \(i\), has the form
@@ -263,7 +275,27 @@ H(E,J)=128E^3-96EJ^2+O_M(E^2+J^2+E+1)
 \geq32E^3-O_{a,M}(E^2+E+1)
 \]
 
-throughout \(|J|<E+a\). Hence it is positive above some finite threshold, uniformly over all allowed spins, and gives a valid finite-gap certificate at each fixed \(c\geq13\). Neither the required \(M\) nor that threshold has a near-C asymptotic estimate here. The example proves that the cone obstruction cannot extend to every Fourier product merely by linear spanning. General signed quotients and sums still require exact vacuum separation together with full-domain positivity at the desired gap scale.
+throughout \(|J|<E+a\). Hence it is positive above some finite threshold, uniformly over all allowed spins, and gives a valid finite-gap certificate at each fixed \(c\geq13\). The example proves that the cone obstruction cannot extend to every Fourier product merely by linear spanning.
+
+The [signed cubic follow-up](../work/signed-cubic-route.md) determines the missing scale. For \(\tau_0=1/(2\pi)\), \(q=e^{-2\pi}\) and \(s=q/(1-q)\), its exact vacuum action factors as
+
+\[
+\Lambda_M^{\rm vac}
+=4e^{2\pi a}(1-q)^2(2a+\tau_0+4s)\,[M-M_0(a)],
+\qquad M_0(a)=16a^2+O(a),
+\]
+
+with the full rational expression for \(M_0\) retaining every null term. For \(a\geq1\) and \(M\geq M_0\), let \(\rho>7a\) be the unique root above \(6a\) of \(H_M(E,E+a)\), and put \(j_*=\lceil a+\rho\rceil-1\). The exact all-integer-spin positivity threshold is the unique zero \(\eta\) of \(H_M(E,j_*)\) in \((j_*-a,\rho)\). Thus \(\rho-1<\eta<\rho\): integer spin changes the boundary estimate by less than one.
+
+Increasing \(M\) worsens the primary sign in this region. Optimizing over the strictly positive-vacuum class \(M>M_0\) therefore gives
+
+\[
+g_{\rm cubic}(c)
+=a+\inf_{M>M_0(a)}\eta(a,M)
+=8a+O(1)=\frac23c+O(1).
+\]
+
+This exhausts the constant-\(A\), Fourier-odd cubic family up to positive normalization; it is much weaker than the verified published bounds. A scalar test sees the root \(E/a=1\), whereas actual allowed spins near \(J=E+a\) force \(E/a=7\). The note resolves the strict-vacuum lattice endpoint separately and does not optimize arguments with zero vacuum action that additionally use support or integrality. Higher degree, nonconstant nonnegative \(A\), and signed sums remain outside the cubic result.
 
 ## Angular coupling and exact functional norm
 
@@ -675,7 +707,7 @@ The exact torus problem permits infinite spectra, unbounded integer spin, and no
 
 The most concrete remaining analytic requirement is a constraint on signed angular sums with errors uniform in central charge, spin, and the derivative range actually used. The rotating wedge supplies a first-moment bound, restricted heavy spin-window entropy and exact odd derivative kernels over a nonzero rapidity interval. Common positive odd-Laguerre profiles and one geometric resummation fail the full integer-spin tail test. Independent finite rapidity measures have a necessary top-degree sign, and exact projected multiplication supplies a recurrence, but projection need not preserve primary positivity. Nonnegative combinations of the specified atomic iterates all fail the exact vacuum test. More general signed degree weights and interacting rapidity profiles remain possible. The entropy law begins at dimension ratio \(1/6\) and gives no individual-spin count; a positive integer comparison with gap slope \(1/6\) reproduces the full hot rotating asymptotic and corresponding iterated entropy limits while failing modularity. A direct rational vacuum saddle does not lower that boundary. A growing-order finite elimination argument also needs a bound connecting retained level count to that range; integrality currently gives only an exponential count bound.
 
-The Fourier formulation supplies another exact finite basis and a single-product sign restriction on actual integer spins. Its full vacuum is now an exact positive-weight quotient integral. Nonnegative odd-word combinations of the stated differential operators fail the vacuum sign at every finite degree. A signed cubic does give a globally valid finite-gap certificate at fixed charge, but has no established near-C scale. General signed quotients or sums with full-domain positivity remain concrete targets. The earlier bounded numerical candidates failed, and the missing singular directions have no certified sign analysis.
+The Fourier formulation supplies another exact finite basis and a single-product sign restriction on actual integer spins. Its full vacuum is now an exact positive-weight quotient integral. Nonnegative odd-word combinations of the stated differential operators fail the vacuum sign at every finite degree. The signed constant-\(A\) cubic has now been optimized on the actual integer-spin domain: its strictly positive-vacuum coefficient is \(2/3\), far above the desired scale. General signed higher-degree quotients or sums with full-domain positivity remain concrete targets. The earlier bounded numerical candidates failed, and the missing singular directions have no certified sign analysis.
 
 The high-order search has the exact mixed derivative subspace and working conditioned constraint generation. The tested candidates have been rejected. One resummed generator with a fixed lower thermal anchor retains a \(1/3\) barrier; multiple generators or a controlled moving limit remain open. The angular norm theorem also shows that growing bandwidth can change normalization at exponential order on a fixed height interval below one. Any seed-to-modular norm comparison used in a mixed certificate must account for this cancellation; continuous-dimension and full-tail positivity still require proof. The quantitative crossing theorem controls some errors at order proportional to \(c\), but supplies no strict separation from the feasible high-gap relaxation and no order bound for a certificate.
 

@@ -21,6 +21,7 @@ The [reviewed result](output/result.md) records ongoing progress on 2026-09-12. 
 * [Spin window](work/spin-window-route.md) constructs positive integer spectra with asymptotic gap slope \(1/6\) reproducing the full hot rotating vacuum asymptotic, and identifies the domain of direct vacuum saddles; the spectra fail full modularity.
 * [Rotating functional](work/rotating-functional-route.md) uses exact integer-spin localization to exclude common positive odd-Laguerre combinations and a single geometric resummation, including growing-order choices.
 * [Mixed rotating degree](work/mixed-rotating-route.md) derives independent rapidity-weight constraints and exact projected multiplication, exhibits its failure to preserve primary positivity, and excludes every finite nonnegative combination of the specified atomic iterates by the full vacuum sign.
+* [Signed rapidity](work/signed-rapidity-route.md) extends the iterated vacuum obstruction to every squeeze, rejects common signed profiles of odd highest iteration degree, and identifies necessary overlap in the remaining signed constructions.
 * [Source audit](work/source-audit.md) verifies the applicable published baseline and identifies the missing steps in stronger claims.
 * [Angular route](work/analytic-route.md) proves the finite elliptic derivative obstruction and an exact integer witness for the second-order truncation.
 * [Construction route](work/construction-route.md) proves eligibility obstructions for products, standard orbifolds, finite character spans, and fixed-normalization continuum limits.
@@ -36,6 +37,7 @@ The [reviewed result](output/result.md) records ongoing progress on 2026-09-12. 
 * [Exact elliptic basis](work/elliptic-basis.md) derives the allowed Laguerre product space and factorized vacuum row for high-order searches.
 * [Fourier product route](work/fourier-product-route.md) expresses the full finite parity-averaged \(S\)-derivative space through rotated Fourier partners, retains the mixed chiral sector, and proves single-product tail restrictions.
 * [Fourier quotient](work/fourier-quotient-route.md) expresses the exact null-subtracted vacuum as a positive-weight quotient integral, excludes a positive cone of odd differential words at arbitrary finite degree, and gives a signed cubic finite-gap certificate without a near-C asymptotic estimate.
+* [Signed cubic](work/signed-cubic-route.md) determines that family's exact integer-spin threshold and optimized strictly positive-vacuum asymptotic gap coefficient \(2/3\), closing its previously unestimated scale.
 * [Fourier experiment](work/fourier-functional-experiment.md) records a bounded search in that space, rejected degree-25 candidates, and independent high-precision sign checks.
 * [Linear-order route](work/linear-order-route.md) excludes radial and separable shortcuts at arbitrary finite order and identifies genuinely mixed candidates.
 * [Spin coupling](work/spin-coupled-route.md) tests positive angular filters, proves an all-spin canonical energy inequality for one positive vacuum orbit, and identifies the limitation of one resummed orbit generator with a thermal anchor.
