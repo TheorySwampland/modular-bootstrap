@@ -1,6 +1,6 @@
 # Conjecture C: reviewed progress
 
-Date: 11 September 2026, including the first continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
+Date: 11 September 2026, including the second continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
 
 ## Target and applicable baseline
 
@@ -169,8 +169,21 @@ The [construction audit](../work/construction-route.md) gives independently revi
 | Conventional free-boson lattice rotation/shift orbifold | An \(O(n)\)-invariant weight-four chiral primary survives. Enhanced automorphisms and deformations are outside the proof. |
 | Finite \(S\)-closed holomorphic character span with bounded-below, locally finite real exponents and absolute convergence at every temperature | The \(S\)-transform of the exact Virasoro vacuum has a \(y^{-3/2}e^{\pi y/12}\) asymptotic, incompatible with the nonzero leading coefficient of a discrete character series. |
 | Rounding a continuous modular density at fixed normalization | Positive integer measures are closed under locally finite vague limits and finite all-temperature Laplace limits. A diffuse limit requires changing these hypotheses. |
+| Meromorphic or algebraic functions of independent \(j\) variables, or ordinary smooth coarse-\(j\) descent near \(1728\) | Separate modular orbit or local separate \(S\) invariance contradicts the isolated Virasoro vacuum. |
+| Convergent vacuum-image sum with fixed nonnegative coset weights | Modular invariance forces equal weights; the unweighted positive orbit diverges, so the only convergent invariant sum is zero. |
 
 The explicit positive Poincaré construction checked in the literature retains a continuous component and has gap \((c-1)/12\). It supplies neither an eligible discrete spectrum nor a fixed excess over the target coefficient. Adding atomic states cannot remove its continuous component.
+
+The [infinite-completion analysis](../work/infinite-completion-route.md) strengthens the finite-block obstruction. Positivity gives holomorphy in two independent upper-half-plane variables, and dominated convergence projects onto the unique right vacuum without a positive twist-gap hypothesis. The separate left transforms
+
+\[
+\mathcal Z\!\left(-\frac1{\tau+n},\sigma\right),
+\qquad n\in\mathbb Z,
+\]
+
+are linearly independent: after the vacuum projection, each transformed vacuum has a distinct cusp at which its exponential rate exceeds those of the other terms in any finite relation. An algebraic function of the two \(j\)-invariants has only finitely many possible transformed roots and therefore cannot represent an eligible spectrum. Ordinary smoothness in the coarse \(j\) coordinate near \(1728\) would instead force local separate \(S\) invariance, which is also incompatible with the vacuum projection.
+
+These are restrictions on the stated completion families at every fixed \(c>1\), not a general no-go theorem for infinite spectra. The weighted vacuum-orbit obstruction likewise concerns nonnegative multiples of the vacuum images; it does not exclude a different seed or a regularized construction with independently verified spectral coefficients.
 
 ## Remaining gap and next direction
 
