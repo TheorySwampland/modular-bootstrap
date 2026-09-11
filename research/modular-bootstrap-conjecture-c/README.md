@@ -23,6 +23,7 @@ The [reviewed result](output/result.md) records ongoing progress on 2026-09-11. 
 * [Infinite completion obstruction](work/infinite-completion-route.md) proves that a candidate needs an infinite separate modular orbit and excludes algebraic, ordinary smooth coarse-coordinate, and nonnegative weighted vacuum-image completions.
 * [Spinning seed route](work/spinning-seed-route.md) excludes opening a scalar gap above \((c-1)/12\) with any finite signed set of above-threshold seeds in the standard Keller–Maloney completion.
 * [Infinite seed route](work/infinite-seed-route.md) constructs an integer atomic theta completion without the required vacuum, proves an obstruction to its finite vacuum repair, and quantifies cancellation required in a specified infinite-seed regularization.
+* [Infinite theta route](work/infinite-theta-route.md) gives an exact delayed integer expansion of the vacuum row and bounds increasing-index integral Weil pairings, with a counterexample to overextending the pairing hypothesis.
 * [Mixed evaluation route](work/mixed-evaluation-route.md) proves the \(1/3\) barrier for a fixed thermal evaluation pair plus elliptic derivatives of sublinear order.
 * [Exact elliptic basis](work/elliptic-basis.md) derives the allowed Laguerre product space and factorized vacuum row for high-order searches.
 * [Linear-order route](work/linear-order-route.md) excludes radial and separable shortcuts at arbitrary finite order and identifies genuinely mixed candidates.

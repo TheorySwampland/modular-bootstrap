@@ -294,6 +294,27 @@ An exact two-component theta construction nevertheless supplies a globally modul
 
 Removing finitely many low lattice seeds through the prescribed KM subtraction and inserting the completed Virasoro vacuum defines another exact modular function. For \(c>25\), its scalar continuum is nonzero on every open interval: the vacuum moment pole at \(z=1/(2a)\) survives these subtractions and every further finite signed \(E\geq0\) correction. If the resulting full nonvacuum measure is positive, its gap is at most \(a\), and it is not purely atomic. This excludes the specified finite repair; a different infinite modular correction remains open. No infinite completion satisfying all torus conditions has been obtained.
 
+The [increasing-index theta investigation](../work/infinite-theta-route.md) supplies a concrete row-level mechanism for such an infinite correction. For every integer \(N\geq3\), it expresses \(1-q\) as an absolutely normally convergent sum of unary theta components with integer coefficients \(\pm1\), with every term of its infinite correction starting at exponent at least \((N-1)^2\). Multiplying by \(q^{-\xi}\), where \(\xi=(c-1)/24\), gives the exact vacuum numerator. This preserves local finiteness of the original exponents but changes the individual modular transformation laws; it does not supply a full modular pairing. For the unshifted identity, applying \(S\) gives paired correction rows with nonsummable total variation on every positive energy interval, while their holomorphic function series still converges normally.
+
+A different estimate obstructs a specified positive pairing construction. Let \(f_{M,r}\) be weight-\(1/2\) forms in the standard \(2M\)-component unary Weil representation, with integer Fourier coefficients, every exponent at least \(-\xi\), and a coefficient of modulus one at \(-\xi\). For the diagonal modular pairing
+
+\[
+F_M(\tau)=\sqrt y\sum_{r\bmod 2M}|f_{M,r}(\tau)|^2,
+\qquad
+\mathcal A_M(Y)=\int_0^1F_M(x+iY)\,dx,
+\]
+
+flatness of the \(S\) matrix, coefficient extraction and \(|n|\leq n^2\) for integers give
+
+\[
+\mathcal A_M(2/5)\geq
+2\sqrt{M/5}\,e^{8\pi\xi/5}.
+\]
+
+At fixed \(c\), these blocks cannot have bounded scalar averages as \(M\to\infty\). If their complete state spectra are nonnegative, bounded thermal traces would also bound those averages and are therefore impossible. A specified integral positive semidefinite metric on copies of the same Weil representation obeys the same estimate under the same exponent floor for nonnull coefficients and with squared seminorm one for its polar coefficient. The estimate needs no convergence of a selected component or interchange with vacuum projection.
+
+The metric restriction is essential. An explicit embedding into higher written index gives integral positive semidefinite metrics on the residue space while leaving the entire modular function unchanged. This counterexample prevents extending the trace bound to arbitrary residue metrics; it does not isolate the vacuum. General signed pairings and increasing rational normalization denominators are also outside the integral bound, and final-spectrum integrality does not imply an integral vector-valued factorization. The infinite theta row has therefore advanced to an explicit convergent identity, with its full positive modular completion still unconstructed.
+
 ## Integer constraint and its scale
 
 The [integer-transform investigation](../work/integer-transform-route.md) groups identical primary pairs and introduces
@@ -331,7 +352,7 @@ The high-order search now has the exact mixed derivative subspace and working co
 
 The scalar route has a stronger lower norm bound and now proves that every measurable exact packet annihilator with ordinary absolute full-scalar action vanishes almost everywhere at \(c\geq7\). Its denominator-one certification ceiling also shows that further coefficient optimization on fixed compact height intervals cannot exclude arbitrarily small margins with the available norm upper bound. It still requires an upper estimate using physical spectral information, or a different bounded functional using information beyond that mechanism. The explicit theta annihilator confirms cancellation but its ordinary action fails at the sharp transition. For the tested integer averaging approach at fixed \(0<y<1/2\), the window floor adds no leading exponential restriction at subexponential times; exponentially long averaging or globally precise interval counts remain possible directions. Functionals coupling several modular images or nonzero-spin information remain possible.
 
-The construction route now realizes integer atomic support in a global theta completion, but has not combined it with the isolated vacuum and the required gap. The specified finite KM vacuum repair is excluded. A useful next construction would need a different infinite modular correction that cancels the vacuum continuum and low atoms together, with convergence, positivity, integrality and strict chiral exclusion all proved for the final spectrum. Divergent signed cancellation cannot be rejected solely from positive thermal convergence of that limit. These remain research directions, not validated routes to a complete answer.
+The construction route realizes integer atomic support in a global theta completion and an exact convergent integer correction of the vacuum row, but has not combined them with the isolated vacuum and the required gap. The specified finite KM repair is excluded. At fixed \(c\), integral diagonal Weil approximations retaining a unit vacuum coefficient and physical scalar support cannot keep their scalar averages bounded while the index grows. A useful next construction would need a different full modular pairing or correction, with convergence, positivity, integrality and strict chiral exclusion all proved for the final spectrum. Divergent signed cancellation cannot be rejected solely from positive thermal convergence of that limit, and the residue-metric example prevents an unrestricted extrapolation of the new trace bound. These remain research directions, not validated routes to a complete answer.
 
 ## Verification and handoff
 

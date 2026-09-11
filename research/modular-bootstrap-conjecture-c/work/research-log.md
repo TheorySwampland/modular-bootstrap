@@ -219,3 +219,27 @@ Together with the preceding construction, the exact certification-rate optimum l
 The lead read the final proof and checked the transfer, normalization and scope. All independent final artifact reviews passed. Further progress toward C requires additional physical norm information, essential use of other modular images, or a different endpoint or spin mechanism; optimizing the same denominator-one polynomial on fixed compact height intervals cannot supply the missing small-margin contradiction.
 
 Final synthesis review made that fixed-interval qualification explicit beside the remaining-direction summary and expanded the primary-kernel sign condition in the definition of the optimum. The 11 fixed-source hashes, five batch Markdown files and 113 relative links passed. This five-path batch excludes the separate infinite-theta construction.
+
+## Fifth continuation: infinite theta row
+
+The scalar variational batch was committed as 6a28f87 with five explicit paths. The [infinite-theta investigation](infinite-theta-route.md) independently pursued a convergent correction of the isolated vacuum row beyond finite KM repair.
+
+A dyadic residue decomposition expresses \(1-q\) exactly as an integer signed theta series. For every chosen \(N\geq3\), all infinite correction rows start at exponent at least \((N-1)^2\). The original exponents remain locally finite, and the sums converge absolutely on every compact subset of the upper half plane. Multiplication by \(q^{-\xi}\) recovers the vacuum numerator, but it changes each component's modular law and does not complete the other rows of a partition function.
+
+The Poisson transform of the unshifted identity exposes a specific cancellation cost. After pairing the two sibling correction rows, their transformed atomic measures have a strictly positive limiting total variation on every positive energy interval. Summing those variations diverges, even though the transformed holomorphic series converges normally. Independent review checked the momentum normalization, energy folding and weak measure limit. This prevents treating normal function convergence as absolute convergence of the decomposed transformed spectra.
+
+For increasing-index integral diagonal Weil pairings, flatness of \(S\) and integer coefficient squares give a scalar average bound growing as \(\sqrt M\) whenever a component has a nonzero limit. A stronger fixed-height theorem replaces that convergence assumption with a unit polar coefficient and exponent floor \(-\xi\):
+
+\[
+\mathcal A_M(2/5)\geq2\sqrt{M/5}\,e^{8\pi\xi/5}.
+\]
+
+The lead independently reproduced the coefficient-extraction proof and constants, and a separate reviewer checked them. Thus this specified class cannot approach a finite modular function at fixed \(c\) as its index grows. For nonnegative complete state spectra, bounded thermal traces also bound the scalar average. The same argument extends to an integral positive semidefinite metric on multiplicity copies, with an explicit normalization condition on the polar coefficient.
+
+The metric distinction is necessary. An explicit old-level embedding gives integral positive semidefinite metrics on the larger residue space and keeps the entire modular function fixed. It disproves the unrestricted residue-metric version of the trace bound while leaving the original vacuum-row problem unsolved. Increasing rational denominators weaken the estimate, and general signed modular pairings remain outside it. Independent complete-artifact review accepted these limits and the distinction between weak and total-variation convergence.
+
+The new row identity demonstrates that elementary integrality and local finiteness do not themselves obstruct a delayed infinite correction. Its positive global modular completion remains missing. The lead read the full frozen note, including the stronger vacuum coefficient theorem; no eligible spectrum or Conjecture C proof is claimed.
+
+Final synthesis review accepted the unshifted variation statement, unit coefficient and exponent floor, the specified multiplicity metric, and the distinction between a scalar average and a thermal value. The canonical remaining-direction paragraph now explicitly refers to bounded scalar averages at fixed \(c\). All 11 fixed-source hashes, 35 research Markdown files, 238 relative links, six Python syntax checks and twelve JSON parses passed. The five-path construction batch completes this continuation's reviewed work without changing fixed inputs or repository instructions.
+
+The continuation made progress through an ordinary-integrability theorem at the sharp \(c=7\) transition, an exact-norm ceiling for a broad denominator-one functional class, and a convergent integer theta row with quantitative restrictions on specified modular pairings. C remains unresolved. The next work must address physical overlap information or an essentially different modular/spin mechanism, or construct a full admissible pairing beyond the classes excluded here. None of the new method obstructions is being treated as a proof of spectral nonexistence.
