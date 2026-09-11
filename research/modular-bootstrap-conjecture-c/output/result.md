@@ -496,6 +496,38 @@ A proposed gap \(g\) makes \(W_g=\operatorname{span}\{c_e:0<e+\xi<g/2\}\) totall
 
 This is a quantitative necessary condition within the stated factorization, exponent-floor and exact vacuum-window assumptions. No such factorization is inferred for the full torus class, and no global coefficient cone completing the required vacuum has been constructed.
 
+The [oscillator-correction investigation](../work/oscillator-correction-route.md) tests the remaining chiral row directly. At fixed common oscillator rank \(K>1\), the required charge numerator is
+
+\[
+B_K(q)=(1-q)\prod_{n\geq1}(1-q^n)^{K-1}.
+\]
+
+It has coefficient \(-K\) at \(q\) and is not a polynomial. Negative numerator weights alone are not an obstruction to positive final multiplicities: the exact reflection identity \(Z_{\mathrm{orb}}(R)=\tfrac12 Z_R+Z_2-\tfrac12 Z_1\), in the self-dual-radius-one convention, removes the circle current while preserving positive integer states. Its generic right-vacuum numerator is \(1-q+q^4-q^9+\cdots\), so an extra chiral primary remains at weight four. Products at \(c=K\) retain relative-stress primaries and twisted states of dimension \(1/8\), and fail the target.
+
+For an irreducible simply-laced root lattice \(Q\) of rank \(r\), connected horizontal-group projection, including transformations mixing Cartan and charged currents, has the exact vacuum-module character
+
+\[
+\eta^{-r}P_Q(q),\qquad
+P_Q(q)=\prod_{\alpha>0}(1-q^{\operatorname{ht}\alpha})
+=\prod_{i=1}^r\prod_{j=1}^{m_i}(1-q^j),
+\]
+
+where \(m_i\) are the exponents. Weyl constant-term extraction proves this identity. For \(r>1\), unitarity turns the first extra character coefficient into a chiral primary at weight \(m_2+1\): weights \(3,4,5,6,8\) for the \(A,D,E_6,E_7,E_8\) families respectively. Reducible systems retain relative stress tensors; neutral oscillator directions retain currents. Subgroups of the specified connected group cannot remove these invariants. This character alone is not asserted to be a modular partition function.
+
+Disconnected enhanced symmetry is addressed separately for \(V_{A_{N-1}}=L_1(\mathfrak{sl}_N)\), \(N\geq4\). An explicit oscillator vector \(W_4\) is annihilated by positive Virasoro modes and every root-current zero mode. It is even under the outer automorphism and hence fixed by the full automorphism group. Its exact norm is
+
+\[
+\|W_4\|^2=
+\frac{144(N-1)(N-2)(N-3)(N+1)}
+{N^2(5N+17)}>0.
+\]
+
+Every consistent unitary orbifold whose left action is through that group retains \(W_4\) tensored with the right vacuum. This excludes chiral isolation in this unbounded \(c=N-1\) family even when the projection mixes charged and oscillator currents. It is not a restriction on arbitrary deformations or signed differences of orbifold partition functions.
+
+Finally, at fixed \(K\), the connected-singlet polynomials \(P_Q\) for ADE root systems of rank at most \(K\) span a finite-dimensional polynomial space. Signed combinations of functions with exact vacuum rows \(\eta^{-K}P_Q\) cannot converge to the required row if their two-variable functions converge locally normally and their right-vacuum projections converge uniformly over the regulators. The row limit then remains in that closed polynomial space, whereas \(B_K\) is not a polynomial. A coefficientwise sum has the same obstruction when projection commutes with the sum. Infinitely many distinct full modular spectra and signed coefficients are allowed; no finite-dimensional modular orbit is inferred.
+
+Uniform vacuum projection is an additional hypothesis. A sufficient condition is uniformly bounded weighted signed variation and uniformly vanishing variation in \(0<\bar h<\delta\) as \(\delta\downarrow0\), for every fixed positive left temperature. Positive integer atoms at \((h,\bar h)=(j+1/N,1/N)\), with fixed integer \(j>0\), show why local normal convergence and bounded thermal moments alone do not suffice: every approximant has zero right-vacuum row, while its limit has one. This example is nonmodular. A successful correction within the stated row class would need such nonuniform projection or different ingredients; no admissible correction has been constructed.
+
 ## Integer constraint and its scale
 
 The [integer-transform investigation](../work/integer-transform-route.md) groups identical primary pairs and introduces
@@ -535,7 +567,7 @@ The high-order search has the exact mixed derivative subspace and working condit
 
 The scalar route has a stronger lower norm bound and proves that every measurable exact packet annihilator with ordinary absolute full-scalar action vanishes almost everywhere at \(c\geq7\). Its certification ceiling now covers all scalar vacuum denominators on fixed compact height intervals; coefficient optimization there cannot exclude arbitrarily small margins with the available norm upper bound. It still requires an upper estimate using physical spectral information, or a different functional using information beyond that mechanism. Exact angular matrix inequalities and rational-cusp error bounds are available. Fixed finite hot crossing evaluations admit exact integer witnesses, and finitely many leading rational-arc profiles admit separate positive integer models; both constructions are explicitly nonmodular. Coupling arcs at the much smaller absolute transformed-heavy error, or controlling a growing collection together with further crossing constraints, remains open. The explicit theta annihilator's ordinary action fails at the sharp transition. For the tested integer averaging approach at fixed \(0<y<1/2\), the window floor adds no leading exponential restriction at subexponential times; exponentially long averaging or globally precise interval counts remain possible directions.
 
-The construction route realizes integer atomic support in a global theta completion and an exact convergent integer correction of the vacuum row, but has not combined them with the isolated vacuum and the required gap. The specified finite KM repair is excluded. At fixed \(c\), integral diagonal Weil approximations retaining a unit vacuum coefficient and physical scalar support cannot keep their scalar averages bounded while the index grows. Indefinite pairings do admit a bounded positive integer modular limit with an improving charge row; the explicit family still retains oscillator chiral primaries. A useful next construction must isolate the exact Virasoro vacuum and prove all final coefficient and convergence conditions. The coefficient-cone and inertia tests supply necessary checks for specified finite factorizations, without ruling out an infinite correction. Divergent signed cancellation and indefinite metrics cannot be rejected solely from positivity of the final spectrum. These remain research directions, not validated routes to a complete answer.
+The construction route realizes integer atomic support in a global theta completion and an exact convergent integer correction of the vacuum row, but has not combined them with the isolated vacuum and the required gap. The specified finite KM repair is excluded. At fixed \(c\), integral diagonal Weil approximations retaining a unit vacuum coefficient and physical scalar support cannot keep their scalar averages bounded while the index grows. Indefinite pairings do admit a bounded positive integer modular limit with an improving charge row; the explicit family still retains oscillator chiral primaries. Full enhanced automorphism projection in the tested A-series retains a weight-four primary. Signed connected-singlet row mixing at fixed rank cannot isolate the vacuum under uniform vacuum projection; a singular limit violating that condition remains open. A useful next construction must isolate the exact Virasoro vacuum and prove all final coefficient and convergence conditions; the nonpolynomial numerator requirement above applies specifically to the common oscillator presentation. The coefficient-cone and inertia tests supply necessary checks for specified finite factorizations, without ruling out an infinite correction. Divergent signed cancellation and indefinite metrics cannot be rejected solely from positivity of the final spectrum. These remain research directions, not validated routes to a complete answer.
 
 ## Verification and handoff
 
