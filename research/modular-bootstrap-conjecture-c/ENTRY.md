@@ -6,13 +6,15 @@
 
 ### 研究问题
 
+题面、定义、量词与约定以 reference 仓库 `modular-bootstrap` 的[原始 LaTeX](input/source/notes/conjectures/conjectures.tex)为准，具体为第 1、3 节的约定与定义及第 4 节的 conjecture C。本入口的概述和中文整理从属于原文；如有不一致，按原文纠正。
+
 研究 Modular Bootstrap 的 conjecture C：在 \(c_L=c_R=c>1\)、唯一真空且无非平凡 chiral primary 的约定下，对完整离散、正整数重数、全模不变的 torus 谱类 \(\mathcal T_c\)，判断
 
 \[
 \limsup_{c\to\infty}\frac{G_{\mathrm{torus}}(c)}{c}\leq\frac1{12}.
 \]
 
-这里 \(G_{\mathrm{torus}}(c)=\sup(\{0\}\cup\{\Delta_1(Z):Z\in\mathcal T_c\})\)，\(\Delta_1\) 是所有自旋的非真空 Virasoro primary gap。完整定义与量词见 [input/statement.md](input/statement.md)；来源与评估见 [input/README.md](input/README.md)。
+这里 \(G_{\mathrm{torus}}(c)=\sup(\{0\}\cup\{\Delta_1(Z):Z\in\mathcal T_c\})\)，\(\Delta_1\) 是所有自旋的非真空 Virasoro primary gap。中文整理见 [input/statement.md](input/statement.md)；输入的来源与职责见 [input/README.md](input/README.md)。
 
 ### 研究目标
 
@@ -22,7 +24,7 @@
 
 ### 补充背景
 
-Atlas 保存了 C 的双评及若干直接声称已解决问题的来源，但其假设和一致渐近控制是否覆盖本题尚待核清。研究中先核对这些来源的承重论证与本题范围；已有完整适用结论时如实归纳，不预设问题一定未解，也不把评估中的疑问视为已证明的错误。
+研究背景以原始笔记中的[文献综述](input/source/notes/large-c-modular-bootstrap.md)和[来源审查](input/source/notes/source-audit.md)为主要起点；Atlas 题卡与评估提供补充线索。文献结论、证明声称及审查意见的可信度与适用范围仍须核验，包括是否具有覆盖本题的一致渐近控制。已有完整适用结论时如实归纳，不预设问题一定未解，也不把审查或评估中的疑问视为已证明的错误。
 
 ### 资源和权限
 
