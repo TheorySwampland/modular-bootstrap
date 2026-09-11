@@ -182,3 +182,26 @@ The prescribed finite subtraction of low seeds followed by insertion of the comp
 This continuation established a stronger necessary scalar norm rate, two endpoint converse theorems, and an explicit atomic modular construction with a proved obstruction to its finite vacuum repair. None supplies the universal gap bound or an admissible counterexample. The next useful tests are physical overlap bounds beyond universal packet cancellation, other bounded growing-order functionals, and a genuinely infinite vacuum correction whose final spectrum meets all stated conditions. Existing numerical candidates remain rejected; no numerical LP campaign was repeated.
 
 Final synthesis review accepted the regulator, atomic-completion and finite-repair summaries. It clarified that the smooth subtraction is proved divergent at denominator one, not necessarily at every fixed denominator. The correction is incorporated. The complete artifact check covered 31 Markdown files, 211 relative links, six Python syntax checks, twelve JSON parses and all 11 fixed-input hashes. The final five-path construction batch preserves the other completed batches and any unrelated staged work.
+
+## Fifth continuation: ordinary scalar integrability
+
+The previous turn is classified as progress: three reviewed commits changed authoritative state, ending at 141f0e6. This continuation read the complete entry and current canonical result and verified a clean worktree. Independent tasks examine the variational limit of the denominator-one functional mechanism, infinite theta corrections to the vacuum, and the remaining integrability assumption in exact scalar elimination.
+
+The lead proposed a fixed-\(c\) scalar cusp estimate to convert actual full-scalar action into endpoint control. The analytic route derived and independently checked
+
+\[
+F_0(y)\sim \frac{y}{\sqrt{2a}}e^{2\pi a/y}
+\quad(y\downarrow0).
+\]
+
+The central modular \(S\) arc has width of order \(y^{3/2}\); every image outside the chosen wider arc has height at most \(1/(4y)\). Uniform angular vacuum dominance and a direct saddle estimate give the displayed coefficient and a relative \(O(y)\) error without parity or a uniform twist gap. Combined with the large-height vacuum asymptotic and positivity on compact intervals, it makes finite absolute full-scalar action equivalent to weighted \(L^1\) integrals with the exact rates \(2\pi a\) and the exact endpoint powers.
+
+The [scalar cusp note](scalar-cusp-route.md) also extends the Jensen obstruction to these weighted integrals directly: a supremum estimate replaces the pointwise envelope, preserving the entire-function growth and the zeta-zero comparison. It yields a reviewed intermediate exclusion for \(c>13\), strictly. Vacuum-only integrability does not give the small-height exponential weight, so it cannot justify this inference.
+
+The lead then extended the [Fourier converse](integrable-scalar-route.md) without any pointwise or derivative hypotheses. Absolute Möbius summation defines a radial \(L^1(\mathbb R^4)\) function almost everywhere. Exact scattering cancels the Mellin poles. The right Mellin line is merely bounded, but reflection makes the left line integrable through a gamma ratio of order \(|t|^{-3/2}\). Multiplication by \(e^{\delta u^2}\) permits the contour shift; a logarithmic Gaussian approximate identity removes the damping in \(L^1\). Independent review accepted the measurable representative, quotient growth, inversion domains and resulting Fourier self-duality.
+
+At \(c\geq7\), the integral hypothesis implies a critical Gaussian weighted \(L^1\) bound for this function, with denominator \(1+|x|^2\). The source investigator located the direct Beurling–Hörmander theorem in Bonami–Demange–Jaming, arXiv:math/0102111v1, Theorem 1.1. The lead inspected the primary PDF, and two independent reviewers checked the transfer to its \(N=d=4\) case. The theorem forces zero, including at \(c=7\), and hence the original weight vanishes almost everywhere.
+
+The resulting obstruction covers every measurable weight with finite absolute full-scalar action that annihilates every Eisenstein packet. It closes the regularity qualification in the previous endpoint results for that ordinary action class. The explicit theta example gives nonzero weights below \(c=7\), so the transition is sharp. It leaves physical-overlap inequalities, nonordinary actions and other routes open; it does not prove C. Both complete new artifacts passed independent review, with the opening statement clarified to disregard changes on null sets.
+
+Independent synthesis review accepted the integrated theorem and restored the almost-everywhere qualification in the remaining-direction paragraph. All 11 input hashes, six batch Markdown files and 118 relative links passed. This batch uses only its six explicit paths, leaving the variational and theta construction drafts for separate review and commits.

@@ -40,6 +40,8 @@ The [reviewed result](output/result.md) records ongoing progress on 2026-09-11. 
 * [Integral scalar functional](work/scalar-functional-route.md) proves decay and exact-cancellation obstructions for specified radius and height integral classes, and records a failed Gaussian smoothing attempt.
 * [Theta scalar functional](work/theta-functional-route.md) constructs an exact noncompact annihilator, computes its primary action, and proves the ordinary vacuum divergence at \(c\geq7\).
 * [Smooth scalar converse](work/hardy-scalar-route.md) identifies a radial Fourier self-dual function and bounds the large-height exponential rate of smooth exact annihilators.
+* [Scalar cusp control](work/scalar-cusp-route.md) proves a fixed-central-charge scalar asymptotic and the exact weighted-integrability conditions for ordinary full-scalar action.
+* [Integrable scalar converse](work/integrable-scalar-route.md) excludes every nonzero measurable exact scalar annihilator with finite absolute full-scalar action at \(c\geq7\), without pointwise or derivative bounds.
 * [Theta source audit](work/theta-source-audit.md) gives a weaker-regularity endpoint product bound and distinguishes ordinary scalar identities from subtracted or continued source formulas.
 * [Integer transform route](work/integer-transform-route.md) proves a quadratic integer bound, its limitation at subexponential averaging times, and the failure of tempered Fourier classification for the primary counting measure.
 * [Numerical illustration](work/elliptic-witness.md) supplies a standard-library Python experiment, saved integer multiplicities, and explicit residuals for an elliptic truncation.

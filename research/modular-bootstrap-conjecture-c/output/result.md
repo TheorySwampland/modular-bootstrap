@@ -1,6 +1,6 @@
 # Conjecture C: reviewed progress
 
-Date: 11 September 2026, including the fourth continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
+Date: 11 September 2026, including the fifth continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
 
 ## Target and applicable baseline
 
@@ -218,7 +218,30 @@ Two converse results cover larger specified classes. Let \(W(s)=\int_0^\infty\ps
 
 For the second result, absolute Möbius summation produces a radial \(L^1(\mathbb R^4)\) function. Mellin continuation, cancellation of all relevant zeta zeros, and a justified contour shift identify it with its own Fourier transform. Hardy uncertainty then excludes \(A>\pi\), for every \(B>0\). The explicit theta example attains \(A=B=\pi\).
 
-Strict margins \(A,B>2\pi a\) suffice for absolute pairing with the full physical scalar partition function. The first converse excludes nonzero weights with these margins for \(c\geq13\), and the smooth converse excludes them for \(c\geq7\). Finite absolute action alone implies neither a pointwise envelope nor derivative bounds. These are therefore obstructions to the stated classes, not a proof that every ordinarily integrable exact annihilator vanishes. Inequalities using physical overlap information and weights outside these endpoint classes remain open. The [versioned source comparison](../work/theta-source-audit.md#source-comparison) also retains the convergence hypotheses of the inspected subtracted scalar and Lorentzian modular formulas; it supplies no missing large-\(c\) positive sum rule.
+Strict margins \(A,B>2\pi a\) suffice for absolute pairing with the full physical scalar partition function. The first converse excludes nonzero weights with these margins for \(c\geq13\), and the smooth converse excludes them for \(c\geq7\). Finite absolute action alone implies neither a pointwise envelope nor derivative bounds, so these two arguments by themselves cover only their stated classes.
+
+The [ordinary-integral converse](../work/integrable-scalar-route.md) now removes that regularity restriction. For any admissible spectrum at fixed \(c\geq7\), every measurable weight satisfying
+
+\[
+\int_0^\infty|\psi(y)|F_0(y)\frac{dy}{y^2}<\infty,
+\qquad
+W(s)+\varphi(s)W(1-s)=0
+\quad(\Re s=\tfrac12)
+\]
+
+vanishes almost everywhere. Thus no nonzero such weight can have absolute action on the full physical scalar function and annihilate every Eisenstein packet. The [fixed-\(c\) cusp proof](../work/scalar-cusp-route.md) supplies the necessary endpoint lower bound:
+
+\[
+F_0(y)\sim\frac{y}{\sqrt{2a}}e^{2\pi a/y}
+\quad(y\downarrow0),
+\qquad
+F_0(y)\sim\sqrt y\,e^{2\pi ay}
+\quad(y\to\infty).
+\]
+
+Absolute action is therefore equivalent to two exponential weighted \(L^1\) conditions, including their exact polynomial factors. The measurable Möbius transform lies in radial \(L^1(\mathbb R^4)\); a Gaussian-damped Mellin inversion proves Fourier self-duality without derivative bounds. A critical weighted uncertainty theorem then forces zero even at \(c=7\). For \(1<c<7\), the explicit theta weight has finite absolute full-scalar action, so this transition is sharp for the stated class.
+
+This result concerns absolute action on the full scalar function. Vacuum-only integrability does not supply the small-height exponential weight. It also concerns universal packet cancellation, and does not exclude inequalities that use physical overlaps, conditional or continued actions, or distributions not represented by measurable height weights. It is not an emptiness theorem for the torus spectrum class. The [versioned source comparison](../work/theta-source-audit.md#source-comparison) retains the separate convergence hypotheses of the inspected subtracted scalar and Lorentzian modular formulas; those formulas supply no missing large-\(c\) positive sum rule here.
 
 ## Construction obstruction
 
@@ -295,7 +318,7 @@ The most concrete remaining analytic requirement is a constraint on signed angul
 
 The high-order search now has the exact mixed derivative subspace and working conditioned constraint generation. The tested candidates have been rejected. A useful next search would expose additional directions or a different functional architecture; any surviving candidate needs continuous-dimension and full-tail verification. The quantitative theorem controls some crossing errors at order proportional to \(c\), but supplies no strict separation from the feasible high-gap relaxation and no order bound for a certificate.
 
-The scalar route has a stronger lower norm bound and endpoint obstructions to several exact annihilators, including smooth noncompact weights. It still requires an upper estimate using physical spectral information, or a different bounded functional with a direct contradiction. The explicit theta annihilator confirms exact cancellation but does not supply an ordinary large-\(c\) vacuum action. For the tested integer averaging approach at fixed \(0<y<1/2\), the window floor adds no leading exponential restriction at subexponential times; exponentially long averaging or globally precise interval counts remain possible directions. Multiple evaluation pairs and growing-order mixed scalar functionals also remain possible.
+The scalar route has a stronger lower norm bound and now proves that every measurable exact packet annihilator with ordinary absolute full-scalar action vanishes almost everywhere at \(c\geq7\). It still requires an upper estimate using physical spectral information, or a different bounded functional with a direct contradiction. The explicit theta annihilator confirms cancellation but its ordinary action fails at the sharp transition. For the tested integer averaging approach at fixed \(0<y<1/2\), the window floor adds no leading exponential restriction at subexponential times; exponentially long averaging or globally precise interval counts remain possible directions. Multiple evaluation pairs and growing-order mixed scalar functionals also remain possible.
 
 The construction route now realizes integer atomic support in a global theta completion, but has not combined it with the isolated vacuum and the required gap. The specified finite KM vacuum repair is excluded. A useful next construction would need a different infinite modular correction that cancels the vacuum continuum and low atoms together, with convergence, positivity, integrality and strict chiral exclusion all proved for the final spectrum. Divergent signed cancellation cannot be rejected solely from positive thermal convergence of that limit. These remain research directions, not validated routes to a complete answer.
 
