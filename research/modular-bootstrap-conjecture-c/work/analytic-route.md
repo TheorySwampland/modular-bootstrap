@@ -5,7 +5,7 @@ Date: 11 September 2026. Scope: Conjecture C with the exact admissible class in 
 ## Result
 
 * A finite derivative functional evaluated only at the order-three elliptic point that is nonnegative on every allowed high-dimension primary must also vanish on the vacuum when integer spin is unrestricted. Adding finitely many derivatives at the usual point \(i\) does not change this: the elliptic contribution must vanish identically. This is a restriction on that certificate class, not a redundancy theorem for the full modular constraint.
-* Every exact elliptic constraint through derivative order two admits a finite spectrum with integer multiplicities, integer spins, no nonvacuum chiral primary, and arbitrarily large dimension gap. Such a finite spectrum fails full modular invariance and is not a counterexample to C.
+* For every fixed \(c\ge13\), all exact elliptic constraints through derivative order two admit a finite spectrum with integer multiplicities, integer spins, no nonvacuum chiral primary, and arbitrarily large dimension gap. Such a finite spectrum fails full modular invariance and is not a counterexample to C.
 * Thermal vacuum control above height one cannot be moved to the elliptic point by a modular transformation. The latter's entire modular orbit has height at most \(\sqrt3/2\).
 * A twist accumulation theorem at unbounded spin does not locate a primary at dimension \(c/12+o(c)\). The missing estimate concerns the spin at which the accumulation starts, as well as uniformity in \(c\).
 

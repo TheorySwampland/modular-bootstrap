@@ -10,7 +10,7 @@ The target is
 
 ## Status
 
-Research started on 2026-09-11. No complete proof or admissible counterexample has been established by this exploration. An independently reviewed thermal argument derives vacuum dominance from a hypothetical counterexample and controls sublinear-order tails above a padded \(c/3\) cutoff. Consequential new deductions receive an independent review before promotion to the result record.
+The [reviewed result](output/result.md) records the first exploration, completed on 2026-09-11. Conjecture C remains unresolved. The work establishes quantitative thermal consequences of a hypothetical counterexample, precise limits of elliptic certificate families, and eligibility obstructions for several construction routes.
 
 ## Record
 
@@ -20,8 +20,11 @@ Research started on 2026-09-11. No complete proof or admissible counterexample h
 * [Source audit](work/source-audit.md) verifies the applicable published baseline and identifies the missing steps in stronger claims.
 * [Angular route](work/analytic-route.md) proves the finite elliptic derivative obstruction and an exact integer witness for the second-order truncation.
 * [Construction route](work/construction-route.md) proves eligibility obstructions for products, standard orbifolds, finite character spans, and fixed-normalization continuum limits.
+* [Mixed evaluation route](work/mixed-evaluation-route.md) proves the \(1/3\) barrier for a fixed thermal evaluation pair plus elliptic derivatives of sublinear order.
+* [Numerical illustration](work/elliptic-witness.md) supplies a standard-library Python experiment, saved integer multiplicities, and explicit residuals for an elliptic truncation.
+* [Verification](work/verification.md) distinguishes independent proof review, numerical evidence, and source-integrity checks.
 * `work/` contains derivations, source checks, and rejected approaches.
-* `output/` will contain the reviewed result and its precise limitations.
+* [Result](output/result.md) is the canonical statement of established progress, limitation, and continuation.
 
 ## Scope
 

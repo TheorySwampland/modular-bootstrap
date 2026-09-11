@@ -38,3 +38,19 @@ Each route received its own independent algebraic review, followed by a separate
 Integration preserves three distinctions: the elliptic integer witness does not obey the thermal-control hypothesis; the finite derivative obstruction does not imply redundancy of full elliptic crossing; and fixed-normalization integer closure cannot be applied after rescaling degeneracies in a large-\(c\) limit.
 
 The elliptic obstruction prompted a new test using an imaginary-temperature evaluation below the elliptic height to control its spin tail. That route is being examined separately, so its conclusions are not included in this batch.
+
+## Mixed evaluation and numerical batch
+
+The [mixed evaluation route](mixed-evaluation-route.md) proves an exact all-energy, all-spin criterion for one thermal evaluation pair plus the first elliptic vertical derivative. The optimal fixed-height coefficient is \(1/3\), attained at \(y=1/\sqrt3\). Independent review confirmed both necessity and constructive sufficiency.
+
+The initial fixed-degree obstruction was strengthened after integration: explicit finite-difference and Lagrange interpolation bounds cost only \(\exp(O(D))\), so the same coefficient barrier holds for every prescribed \(D(c)=o(c)\). A second check confirmed the factorial cancellation, physical spin samples, arbitrary coefficient dependence, and subsequence quantifiers. The height is fixed; multiple temperature pairs, moving heights, and a separate derivative component at \(i\) are outside the theorem.
+
+The [numerical illustration](elliptic-witness.md) uses only Python's standard library, 90-digit decimal arithmetic, one initialization, and two Newton updates. Integer multiplicities are fixed before the dimensions are adjusted. Every residual is recomputed from those integers. Elliptic residuals fall below \(1.2\times10^{-86}\), while thermal crossing has a relative defect near \(-1\). The computation supports the diagnostic and is explicitly not an interval certificate or modular spectrum.
+
+## Checkpoint and continuation
+
+The [canonical result](../output/result.md) assembles the independently reviewed deductions and their domains. The exploration has reached a mathematical limitation in each tested route, rather than a proof or counterexample for the unrestricted class. No numerical extrapolation is promoted to an asymptotic theorem.
+
+The next analytic test with a concrete scale is \(D\) comparable to \(c\) for the mixed evaluation route: the interpolation exponent can then compete with the vacuum exponent. Such a test must use the actual modular derivative subspace and certify every integer spin and the entire dimension tail. Alternative information could come from angular integration or nonlinear integrality. The construction route still needs an infinite exact modular completion with no chiral primary and positive integer atoms.
+
+The first checkpoint is committed in four natural batches: initialization (a83e99c), thermal control and source audit (9aec47b), angular and construction obstruction (a479f60), and the mixed-evaluation result, numerical illustration, and reviewed handoff (the commit containing this paragraph). Each commit names only this unit's intended files and leaves unrelated staged or working changes outside its scope.
