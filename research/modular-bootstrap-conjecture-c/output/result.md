@@ -200,6 +200,7 @@ The [construction audit](../work/construction-route.md) gives independently revi
 | Rounding a continuous modular density at fixed normalization | Positive integer measures are closed under locally finite vague limits and finite all-temperature Laplace limits. A diffuse limit requires changing these hypotheses. |
 | Globally single-valued meromorphic functions of independent \(j\) variables, algebraic functions of those variables, or ordinary smooth coarse-\(j\) descent near \(1728\) | Separate modular orbit or local separate \(S\) invariance contradicts the isolated Virasoro vacuum. |
 | Convergent vacuum-image sum with fixed nonnegative coset weights | Modular invariance forces equal weights; the unweighted positive orbit diverges, so the only convergent invariant sum is zero. |
+| Standard Keller–Maloney vacuum completion plus finitely many signed seeds with shifted total energy \(E\geq0\) | An uncancelled scalar moment pole prevents the induced continuum from vanishing on any open interval. If the full measure is positive, its gap is at most \((c-1)/12\), and it retains a continuous scalar component. |
 
 The explicit positive Poincaré construction checked in the literature retains a continuous component and has gap \((c-1)/12\). It supplies neither an eligible discrete spectrum nor a fixed excess over the target coefficient. Adding atomic states cannot remove its continuous component.
 
@@ -213,6 +214,10 @@ The [infinite-completion analysis](../work/infinite-completion-route.md) strengt
 are linearly independent: after the vacuum projection, each transformed vacuum has a distinct cusp at which its exponential rate exceeds those of the other terms in any finite relation. An algebraic function of the two \(j\)-invariants has only finitely many possible transformed roots and therefore cannot represent an eligible spectrum. Ordinary smoothness in the coarse \(j\) coordinate near \(1728\) would instead force local separate \(S\) invariance, which is also incompatible with the vacuum projection.
 
 These are restrictions on the stated completion families at every fixed \(c>1\), not a general no-go theorem for infinite spectra. The weighted vacuum-orbit obstruction likewise concerns nonnegative multiples of the vacuum images; it does not exclude a different seed or a regularized construction with independently verified spectral coefficients.
+
+The [spinning-seed investigation](../work/spinning-seed-route.md) directly tests one regularized alternative. A seed can have total dimension above \(a+\varepsilon c\) while one chiral weight is below \(a/2\); its induced scalar continuum can be negative near threshold, so positivity of seed weights is insufficient for a termwise obstruction. Nevertheless, each fixed seed induces an entire scalar density. After a common normalization of its Taylor coefficients, every seed with \(E\geq0\) has a generating function holomorphic near the positive axis, whereas the vacuum contribution has a nonzero simple pole at \(z=1/(2a)\). This proves the finite-correction statement in the table, for every \(a>0\), even with signed weights and a number of seeds depending on \(c\).
+
+The theorem uses the specified Keller–Maloney regularization. A singular infinite resummation can change an analytic continuum into a distribution and is outside the proof. Termwise convergence of the induced densities at threshold is an additional assumption, stronger than convergence of the original thermal trace; it would rule out infinitely many positive integer seeds with a fixed positive shifted-energy margin. No infinite completion satisfying all torus conditions has been obtained.
 
 ## Remaining gap and next direction
 
