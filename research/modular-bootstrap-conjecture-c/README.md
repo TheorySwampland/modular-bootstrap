@@ -50,6 +50,8 @@ The [reviewed result](output/result.md) records ongoing progress on 2026-09-12. 
 * [Fixed-subspace cut experiment](work/elliptic-cut.md) adds the negative points without changing coefficient coordinates and removes the degree-48 trial's apparent positive vacuum action.
 * [Crossing completeness](work/crossing-completeness.md) reconstructs global modularity from local crossing and one thermal moment, and proves completeness of the hierarchy for a closed positive-measure relaxation.
 * [Fixed finite jet](work/finite-jet-route.md) constructs exact positive integer witnesses for every fixed order of the full mixed \(S\)-jet and proves sharp supremal gap slope \(1/6\) at every fixed order at least three.
+* [Growing modular jet](work/growing-jet-route.md) gives a uniform explicit gap-loss bound in a small linear order range and proves sharp integer-relaxation slope \(1/6\) for every sublinear derivative schedule eventually at least three.
+* [Signed quadratic packet](work/even-packet-route.md) excludes arbitrary real quadratic tuning of one squeezed odd-Laguerre seed below slope \(1/6\), for bounded rapidity and sublinear seed degree, including a sufficiently small linear degree range.
 * [Quantitative crossing](work/quantitative-crossing.md) bounds finite-order crossing errors on an explicit complex domain, with a rationally verified example at derivative order \(\lceil4c\rceil\).
 * [Chiral boundary limit](work/chiral-boundary-limit.md) constructs strict integer finite truncations converging to a modular chiral limit, demonstrating the remaining nonclosure at fixed central charge.
 * [Angular integral route](work/angular-integral-route.md) proves a local spin law and a necessary exponential modular-remainder rate for a hypothetical counterexample.
