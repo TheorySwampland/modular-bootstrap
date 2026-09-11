@@ -6,7 +6,7 @@
 
 ### 研究问题
 
-题面、定义、量词与约定以 reference 仓库 `modular-bootstrap` 的[原始 LaTeX](input/source/notes/conjectures/conjectures.tex)为准，具体为第 1、3 节的约定与定义及第 4 节的 conjecture C。本入口的概述和中文整理从属于原文；如有不一致，按原文纠正。
+题面以 reference 仓库 `modular-bootstrap` 的[原始 LaTeX](input/source/notes/conjectures/conjectures.tex)为准。
 
 研究 Modular Bootstrap 的 conjecture C：在 \(c_L=c_R=c>1\)、唯一真空且无非平凡 chiral primary 的约定下，对完整离散、正整数重数、全模不变的 torus 谱类 \(\mathcal T_c\)，判断
 
@@ -14,7 +14,7 @@
 \limsup_{c\to\infty}\frac{G_{\mathrm{torus}}(c)}{c}\leq\frac1{12}.
 \]
 
-这里 \(G_{\mathrm{torus}}(c)=\sup(\{0\}\cup\{\Delta_1(Z):Z\in\mathcal T_c\})\)，\(\Delta_1\) 是所有自旋的非真空 Virasoro primary gap。中文整理见 [input/statement.md](input/statement.md)；输入的来源与职责见 [input/README.md](input/README.md)。
+这里 \(G_{\mathrm{torus}}(c)=\sup(\{0\}\cup\{\Delta_1(Z):Z\in\mathcal T_c\})\)，\(\Delta_1\) 是所有自旋的非真空 Virasoro primary gap。完整定义与量词见[题面中文整理](input/statement.md)。
 
 ### 研究目标
 
@@ -24,11 +24,12 @@
 
 ### 补充背景
 
-研究背景以原始笔记中的[文献综述](input/source/notes/large-c-modular-bootstrap.md)和[来源审查](input/source/notes/source-audit.md)为主要起点。文献结论、证明声称及审查意见的可信度与适用范围仍须核验，包括是否具有覆盖本题的一致渐近控制。已有完整适用结论时如实归纳，不预设问题一定未解，也不把审查或评估中的疑问视为已证明的错误。
+原始笔记中的[文献综述](input/source/notes/large-c-modular-bootstrap.md)和[来源审查](input/source/notes/source-audit.md)整理了大中心荷谱隙界、相关方法与既有证明声称，可作为研究起点。
 
 ### 资源和权限
 
 * 资源：工作目录为 `research/modular-bootstrap-conjecture-c/`；本地输入及固定来源见 [input/README.md](input/README.md)。运行环境的临时目录可用于临时文件。
+* 计算资源：CPU 和内存与同机任务共享，按实际可用资源安排计算规模和并发。
 * 工具：[本机数学工具](MATH-TOOL.md)列出可用工具的本机入口与使用方式，按研究需要选择并核对当前运行环境。
 * 权限：允许 Web Search 搜索相关研究文献、获取来源、查找工具文档及下载工具和依赖；记录来源版本。研究材料的写入与提交限于本单元目录，兼顾并发任务。
 

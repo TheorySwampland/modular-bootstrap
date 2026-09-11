@@ -1,6 +1,6 @@
 # Conjecture C
 
-本文件是 reference 仓库 `modular-bootstrap` 原始题面的中文整理。[原始 LaTeX](source/notes/conjectures/conjectures.tex)第 1、3 节的约定与定义及第 4 节的 conjecture C 是权威题面；本文件若与原文不一致，以原文为准并纠正本文件。题面权威性不预设猜想为真。
+本文件整理[原始 LaTeX](source/notes/conjectures/conjectures.tex)第 1、3 节的约定与定义及第 4 节的 conjecture C。
 
 ## 谱类
 
