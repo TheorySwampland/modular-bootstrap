@@ -130,6 +130,14 @@ This is completeness for a positive-measure relaxation at fixed \(c\), with no b
 
 The [boundary construction](../work/chiral-boundary-limit.md) makes the nonclosure explicit. At \(c=2\), for every finite derivative order there is a finite spectrum with positive integer multiplicities, strictly positive nonvacuum chiral weights, gap exactly \(1/2\), all elliptic constraints through that order, and the same thermal evaluation equality. Such spectra can converge in every positive-temperature Laplace transform to a fully modular discrete integer measure with chiral boundary atoms. The construction uses a positive nondegenerate-kernel decomposition of two self-dual bosons, finite truncation, boundary displacement, and an invertible dimension-adjustment map. Each finite spectrum fails full modular invariance; its modular limit violates strict chiral exclusion. This is neither an asymptotic counterexample nor a proof that another admissible spectrum with that fixed gap cannot exist.
 
+There is now a [quantitative finite-order estimate](../work/quantitative-crossing.md). Positivity bounds the complexified crossing defect on a lens-shaped overlap domain; a conformal map and the Schwarz estimate turn vanishing elliptic coefficients through order \(D\) into a bound \(C e^{\Lambda c}q^{D+1}\), with explicit \(q<1\) at each fixed interior point. For a positive relaxation with gap at least \((1/12+\varepsilon)c\), exact thermal crossing at \(y=1/2\), and sufficiently large \(c\), the conservative choice \(D\geq\lceil4c\rceil\) gives
+
+\[
+|F(6i/5)-F(5i/6)|\leq C_*e^{-0.13c}.
+\]
+
+The constant \(C_*\) and the onset in \(c\) are explicit in the proof. A standard-library rational interval calculation verifies the numerical constants. Symmetric elliptic constraints suffice for this thermal consequence without assuming parity of the spectrum. This supplies uniform control at linear derivative order, but no gap contradiction or upper bound on the order of an exclusion certificate. Its thermal anchor differs from the numerical searches at \(y=1/\sqrt3\).
+
 ## Angular consequence and a conditional norm criterion
 
 For a hypothetical sequence with gap at least \((1/12+\varepsilon)c\), define the fixed-spin canonical mass \(M_J(y)=\sum_{J_\alpha=J}d_\alpha e^{-2\pi y\Delta_\alpha}\), with \(M(y)\) the sum over spins. The [angular integral derivation](../work/angular-integral-route.md) proves, for fixed \(0<y<y_0\) and uniformly for \(|J|\le K\sqrt a\),
@@ -156,7 +164,28 @@ exists and is independent of the compatible cutoff shape. A gap margin \(0<\vare
 \Gamma[\{Z_n\}]\ge2\pi\varepsilon.
 \]
 
-Thus proving \(\Gamma=0\) uniformly for every hypothetical violating sequence in that margin range would prove C; larger margins are covered by choosing a smaller one. **This vanishing-rate estimate is unproved.** The result identifies a necessary exponential correction, rather than showing that such a correction is impossible. The complete cutoff construction, norm estimate, and order of limits are retained in the linked derivation.
+The [remainder analysis](../work/remainder-rate-route.md) now locates this growth more precisely. For every fixed \(Y>\max(1,(12\varepsilon)^{-1})\) and fixed cutoff \(0<\eta<1/Y\), the norm on the cusp above \(Y\) has exact exponential rate \(\pi/(6Y)\). Consequently, for \(0<\varepsilon<1/12\), the full rate \(\Gamma\) equals its rate on the fixed compact region below \(Y\).
+
+A weaker sufficient criterion only uses the orthogonal projection \(\Pi_{\mathrm{nc}}\) onto the constant and Eisenstein components. Define \(\Gamma_{\mathrm{nc}}\) by the same successive limits as \(\Gamma\), replacing \(R\) by \(\Pi_{\mathrm{nc}}R\). The reviewed result is
+
+\[
+2\pi\varepsilon\leq\Gamma_{\mathrm{nc}}\leq\Gamma,
+\qquad 0<\varepsilon<1/12.
+\]
+
+For each ordinary square-integrable cutoff remainder, write \(m=(3/\pi)\int_{\mathcal F}R\,d\mu_{\mathrm{hyp}}\) and \(R_0(y)=\int_{-1/2}^{1/2}R(x+iy)\,dx\). The exact scalar identity is
+
+\[
+\|\Pi_{\mathrm{nc}}R\|_2^2
+=\frac{\pi}{3}|m|^2
++\frac12\int_0^\infty|R_0(y)-m|^2\,\frac{dy}{y^2}.
+\]
+
+Thus proving \(\Gamma_{\mathrm{nc}}=0\) for every hypothetical violating sequence in that margin range would prove C; larger margins are covered by choosing a smaller one. **This vanishing-rate estimate is unproved.** Separate positivity bounds on the actual scalar mass and the completion do not control their mean-subtracted difference in this norm.
+
+The [full scalar-crossing audit](../work/scalar-crossing-route.md) makes the necessary cancellation explicit in a different, regularized completion. Put \(E=\Delta-a\). Its MWK vacuum scalar continuum is strictly positive for \(a>2,E>0\), while a violating gap makes the actual scalar measure vanish for \(0<E<\varepsilon c+1/12\). On that interval their signed difference is exactly the negative vacuum continuum. For any \(0<u_1<u_2<12\varepsilon\), the absolute correction mass on \([u_1a,u_2a]\) has exponential rate \((\pi/3)\sqrt{u_2}\) per central charge. This inverse-Laplace density rate is not an automorphic norm rate.
+
+The audit also bounds a transformed heavy contribution uniformly and identifies the unproved Mellin interchange and central-charge-dependent spectral amplitudes in the inspected scalar formulas. Neither the negative correction nor those amplitudes has been ruled out by the torus assumptions. The regularized MWK remainder is distinct from the ordinary cutoff remainder in the norm identity above.
 
 ## Construction obstruction
 
@@ -169,7 +198,7 @@ The [construction audit](../work/construction-route.md) gives independently revi
 | Conventional free-boson lattice rotation/shift orbifold | An \(O(n)\)-invariant weight-four chiral primary survives. Enhanced automorphisms and deformations are outside the proof. |
 | Finite \(S\)-closed holomorphic character span with bounded-below, locally finite real exponents and absolute convergence at every temperature | The \(S\)-transform of the exact Virasoro vacuum has a \(y^{-3/2}e^{\pi y/12}\) asymptotic, incompatible with the nonzero leading coefficient of a discrete character series. |
 | Rounding a continuous modular density at fixed normalization | Positive integer measures are closed under locally finite vague limits and finite all-temperature Laplace limits. A diffuse limit requires changing these hypotheses. |
-| Meromorphic or algebraic functions of independent \(j\) variables, or ordinary smooth coarse-\(j\) descent near \(1728\) | Separate modular orbit or local separate \(S\) invariance contradicts the isolated Virasoro vacuum. |
+| Globally single-valued meromorphic functions of independent \(j\) variables, algebraic functions of those variables, or ordinary smooth coarse-\(j\) descent near \(1728\) | Separate modular orbit or local separate \(S\) invariance contradicts the isolated Virasoro vacuum. |
 | Convergent vacuum-image sum with fixed nonnegative coset weights | Modular invariance forces equal weights; the unweighted positive orbit diverges, so the only convergent invariant sum is zero. |
 
 The explicit positive Poincaré construction checked in the literature retains a continuous component and has gap \((c-1)/12\). It supplies neither an eligible discrete spectrum nor a fixed excess over the target coefficient. Adding atomic states cannot remove its continuous component.
@@ -191,7 +220,7 @@ The exact torus problem permits infinite spectra, unbounded integer spin, and no
 
 The most concrete remaining analytic requirement is a constraint on signed angular sums with errors uniform in central charge, spin, and the derivative range actually used. A growing-order finite elimination argument also needs a bound connecting the retained level count to that range; integrality currently gives only an exponential count bound. Fixed-\(c\) twist accumulation does not locate the needed state at spin \(o(c)\).
 
-The high-order search now has the exact mixed derivative subspace and working conditioned constraint generation. The tested candidates have been rejected. A useful next search would expose additional directions or a different functional architecture; any surviving candidate needs continuous-dimension and full-tail verification. The completeness theorem clarifies the eventual target of the full hierarchy but gives no quantitative order bound and retains a larger measure class. The angular route instead requires a universal estimate on \(\Gamma\), where the role of exact integer multiplicities has not been established. Multiple evaluation pairs and nonlinear integrality remain other possibilities. A construction route would need an infinite modular completion whose integer atoms and absent chiral sector can be checked together. These remain research directions, not validated routes to a complete answer.
+The high-order search now has the exact mixed derivative subspace and working conditioned constraint generation. The tested candidates have been rejected. A useful next search would expose additional directions or a different functional architecture; any surviving candidate needs continuous-dimension and full-tail verification. The quantitative theorem controls some crossing errors at order proportional to \(c\), but supplies no strict separation from the feasible high-gap relaxation and no order bound for a certificate. The scalar route requires an upper estimate on the complete mean and scalar residual, or another constraint on its required negative density correction; integrality has not yet supplied one. Multiple evaluation pairs remain another possibility. A construction would need an infinite separate modular orbit beyond the excluded completion families, with integer atoms and absent chiral sector verified together. These remain research directions, not validated routes to a complete answer.
 
 ## Verification and handoff
 

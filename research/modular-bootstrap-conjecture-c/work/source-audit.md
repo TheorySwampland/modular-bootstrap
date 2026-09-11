@@ -81,6 +81,8 @@ These elementary checks concern the formulas as written and suffice to withhold 
 
 ## Search record and remaining check
 
+The second continuation completed a [full scalar-crossing audit](scalar-crossing-route.md) of 2505.18314v1 and selected 2026 follow-ups. It supersedes the abstract-only scope of that row above for this particular source. The new note records the Mellin-interchange assumption, a uniform transformed-heavy-term bound, and the explicit signed scalar correction required by a violating gap. It does not improve the applicable universal asymptotic coefficient.
+
 The search used combinations of “modular bootstrap”, “dimension gap”, “large c”, “analytic”, “2025”, and “2026”, and directly reopened the HMR and both Gliozzi arXiv records. Primary full text was preferred over search snippets. The 2026 numerical paper was checked at its latest listed revision; no stronger applicable analytic theorem was located. Search crawl dates were not used as publication dates.
 
 The supplied 2026 sphere-packing manuscript update was not independently reaudited here. Even granting its stated Fourier sign-uncertainty theorem, its \(U(1)^c\) character dictionary is not the unit's Virasoro dictionary; it therefore does not by itself improve the baseline above. The remaining source-level priority is a uniform, spin-sensitive replacement for the elliptic-point moment reduction and its growing-order truncation argument.

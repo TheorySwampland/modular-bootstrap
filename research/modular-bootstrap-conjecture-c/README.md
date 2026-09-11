@@ -28,8 +28,11 @@ The [reviewed result](output/result.md) records ongoing progress on 2026-09-11. 
 * [Conditioning experiment](work/elliptic-conditioning.md) improves the high-order numerical basis and independently rejects the resulting candidates at 80-digit precision.
 * [Fixed-subspace cut experiment](work/elliptic-cut.md) adds the negative points without changing coefficient coordinates and removes the degree-48 trial's apparent positive vacuum action.
 * [Crossing completeness](work/crossing-completeness.md) reconstructs global modularity from local crossing and one thermal moment, and proves completeness of the hierarchy for a closed positive-measure relaxation.
+* [Quantitative crossing](work/quantitative-crossing.md) bounds finite-order crossing errors on an explicit complex domain, with a rationally verified example at derivative order \(\lceil4c\rceil\).
 * [Chiral boundary limit](work/chiral-boundary-limit.md) constructs strict integer finite truncations converging to a modular chiral limit, demonstrating the remaining nonclosure at fixed central charge.
 * [Angular integral route](work/angular-integral-route.md) proves a local spin law and a necessary exponential modular-remainder rate for a hypothetical counterexample.
+* [Remainder rate](work/remainder-rate-route.md) localizes the full rate to a compact region and expresses a weaker sufficient criterion using an exact scalar norm identity.
+* [Scalar crossing route](work/scalar-crossing-route.md) quantifies the negative scalar-density correction required below a violating gap and audits the remaining source assumptions.
 * [Numerical illustration](work/elliptic-witness.md) supplies a standard-library Python experiment, saved integer multiplicities, and explicit residuals for an elliptic truncation.
 * [Verification](work/verification.md) distinguishes independent proof review, numerical evidence, and source-integrity checks.
 * `work/` contains derivations, source checks, and rejected approaches.
