@@ -62,6 +62,44 @@ There is nevertheless an exact tail estimate. For each prescribed \(N(c)=o(c)\) 
 
 At \(L=1/3\), this estimate supplies no strictly negative exponential rate. It also supplies no control through orders comparable to an unknown number of retained levels. The complete proof, quantifiers, and independent-review corrections are in [thermal-control.md](../work/thermal-control.md).
 
+## Rotating control under a violating gap
+
+The [rotating investigation](../work/rotating-route.md) extends vacuum control to independent positive left and right temperatures. For fixed \(\varepsilon>0\), choose
+
+\[
+0<U<\tfrac12\log(1+24\varepsilon),\qquad
+y_L=e^{s+u},\quad y_R=e^{s-u},\quad |u|\leq U.
+\]
+
+Let \(\mathcal Z(z,w)\) be the normally convergent holomorphic two-character extension of the original spectrum, and use \(F=(y_Ly_R)^{1/4}\eta(iy_L)\eta(iy_R)\mathcal Z(iy_L,iy_R)\). Under the hypothetical gap \(g\geq(1/12+\varepsilon)c\), this reduced partition function satisfies, uniformly for sufficiently large \(c\),
+
+\[
+F(s,u)=V(|s|,u)[1+r(s,u)],\qquad
+0\leq r(s,u)\leq C_{\varepsilon,U}
+e^{-2\pi g e^{-|u|}(e^{|s|}-1)},
+\]
+
+where
+
+\[
+V(s,u)=e^{s/2+2\pi a e^s\cosh u}
+\prod_{\sigma=\pm1}(1-e^{-2\pi e^{s+\sigma u}}).
+\]
+
+At \(s=0\) this gives a bounded ratio; on \(|s|\geq s_0>0\) it gives uniform exponential vacuum dominance. The region includes mixed temperatures, with one of \(y_L,y_R\) below one. At negative \(s\), the formula uses the vacuum at the \(S\)-transformed point. No parity or positive uniform twist gap is assumed.
+
+The proof extends physical \(S\) crossing to the convergent two-variable character series and uses an auxiliary parity average. The gap and \(|J|<\Delta\) give the effective-energy lower bound
+
+\[
+(\Delta-a)\cosh u\pm J\sinh u
+\geq g e^{-U}-a\cosh U
+\geq \frac{e^{-U}(1+24\varepsilon-e^{2U})}{24}\,c.
+\]
+
+The first normal derivative then bounds the mass ratio. Modular \(S\) at the locus equates the original and averaged masses, and termwise positivity propagates the estimate. The exact odd derivative actions are \(\tfrac12\sum_{\sigma=\pm1}e^{-t_\sigma}P_n(t_\sigma)\), with \(t_\sigma=2\pi[(\Delta-a)\cosh u+\sigma J\sinh u]\), \(P_0=1\), and \(P_{n+1}=(1/2-t)P_n+tP_n'\). Finite signed rapidity integrals of these actions obey exact crossing with no spin cutoff.
+
+This supplies a quantitatively controlled family to test at derivative order proportional to \(c\), not a separating functional. The note distinguishes this gap-dependent deduction from the published \(SP\) locus and audits the extra twist and limit assumptions in inspected lightcone results. In particular, fixed-theory large-spin estimates and a theorem requiring \(J\gg c^3\) do not locate the state needed at \(J=O(c)\).
+
 ## Exact limitation of the elliptic derivative method
 
 Fix \(c\) and any finite derivative order. A primary's contribution to a real finite derivative functional at \(\rho=-1/2+i\sqrt3/2\), combined with one at \(i\), has the form
@@ -113,6 +151,41 @@ The [linear-order analysis](../work/linear-order-route.md) proves two further re
 The [numerical campaign](../work/linear-order-experiment.md) tested that mixed space through degree 48. SVD conditioning improved training residuals to roughly \(10^{-10}\). However, independent dimension grids revealed substantial negative primary actions, confirmed at 80-digit precision. In particular, a rank-128 degree-48 trial had a sampled vacuum lift above one but failed positivity by about \(1992\) at an allowed spin-one point. No computed polynomial is a certificate, and a restricted numerical subspace cannot establish a bound on the full-space optimum.
 
 The [fixed-subspace continuation](../work/elliptic-cut.md) added those actual negative points while keeping the initial coordinate transform fixed. After the first 80 cuts, the degree-48 lift fell from \(3.86942\) to \(0.810820\), below the required value one. Five iterations ended at \(0.143850\); the full-rank degree-24 trial stayed below one throughout. Fresh grids and local minimization still rejected both final polynomials. The omitted degree-48 directions remain untested, and the floating-point optima do not establish exact infeasibility.
+
+## Angular coupling and exact functional norm
+
+The [spin-coupled analysis](../work/spin-coupled-route.md) tests several full-domain alternatives to the failed polynomial candidates. If an angular weight is nonnegative both as a function and in every Fourier coefficient, with its zeroth Fourier coefficient normalized to one, its filtered mass lies between \(M_0(y)\) and \(M(y)\). Under a violating sequence, at fixed \(0<y<\sqrt3/2\), the local spin law therefore forces the same leading exponential mass, even when the filter depends on \(c\). General positive angular matrix tests can remove \(J=0,\pm1\), so this restriction does not apply to every spectrally positive filter.
+
+For the ordinary positive \(S\)-vacuum orbit, a stronger first-order restriction holds separately in every real spin:
+
+\[
+\langle E\rangle_{J,y}\geq\frac{\nu_a}{y^2},
+\qquad
+\nu_a=\frac{(\sqrt a+\sqrt{a-2})^2}{4},\quad a>2.
+\]
+
+It follows from the exact product Laplace density, its logarithmic derivative, integration by parts and Jensen's inequality. Every nonnegative energy-independent spin filter with finite mass and first moment inherits the bound, including all finite angular matrix quadratic tests. Hence its \((E_0-E)\) action cannot give a positive vacuum-orbit signal when \(E_0\leq\nu_a/y^2\). For \(E_0=\varepsilon c+O(1)\), this covers fixed \(0<\varepsilon<1/12\) at all \(y\leq1\) for large \(c\). General energy-dependent filters and the complete modular remainder are outside the statement.
+
+The same note identifies the resummed mixed Laguerre generator exactly with a three-point \(ST\) orbit evaluation. One fixed nonzero generator parameter, combined with one fixed thermal anchor below both orbit heights, still has a certificate coefficient at least \(1/3\). An exact spin-zero positivity test and the vacuum rates suffice for this restriction. Multiple generators, moving parameters and degenerate limits remain open.
+
+The lead's [angular norm theorem](../work/angular-norm-route.md) addresses the normalization of more general weights. Fix \(I=[Y,U]\subset(0,\infty)\), and periodize an ordinary seed \(f(x,y)=\sum_{|m|\leq N}f_m(y)e^{2\pi imx}\), supported in \(I\), over \(\Gamma_\infty\backslash\operatorname{PSL}_2(\mathbb Z)\). The exact functional norm on the full modular \(L^2\) space is \(\|\mathcal Pf\|_2\). Unlike a scalar weight, nonzero angular modes also couple to cusp forms.
+
+Unfolding gives an identity-plus-compact matrix Gram operator, with an explicit Kloosterman cosine kernel. A geometric support argument proves injectivity for every finite \(N\), including rough \(L^2\) height coefficients. Thus the Rayleigh infimum
+
+\[
+\lambda_N(I)=\inf_{f\ne0}
+\frac{\|\mathcal Pf\|_2^2}
+{\int_I\int_0^1|f(x,y)|^2\,dx\,dy/y^2}
+\]
+
+is positive at every fixed bandwidth. If \(Y\geq1\), periodization is isometric. If \(Y<1\), however, constants depending on the fixed interval satisfy
+
+\[
+0<\lambda_N(I)\leq C_Ie^{-\kappa_I N}
+\qquad(N\ \text{sufficiently large}).
+\]
+
+The construction approximates an exact periodic coboundary by cutting off height and truncating its analytic angular Fourier series; both errors are exponentially small while its seed norm is at least a constant times \(N^{-1/2}\). This proves no matching decay rate. It rules out a bandwidth-independent extension of scalar coercivity: at \(N\) proportional to \(c\), replacing the exact modular norm by the seed norm can change an exponential rate. The constructed weights have no established favorable primary sign or vacuum action, so they are not gap certificates.
 
 ## Completeness of the local hierarchy
 
@@ -359,9 +432,9 @@ An interval-count certificate does transfer to the full class: globally certifie
 
 The exact torus problem permits infinite spectra, unbounded integer spin, and no assumed positive infimum twist gap. None of the established partial results contradicts a hypothetical spectrum in that full class.
 
-The most concrete remaining analytic requirement is a constraint on signed angular sums with errors uniform in central charge, spin, and the derivative range actually used. A growing-order finite elimination argument also needs a bound connecting the retained level count to that range; integrality currently gives only an exponential count bound. Fixed-\(c\) twist accumulation does not locate the needed state at spin \(o(c)\).
+The most concrete remaining analytic requirement is a constraint on signed angular sums with errors uniform in central charge, spin, and the derivative range actually used. The rotating wedge now supplies a full-class first-moment bound and exact odd derivative kernels over a nonzero rapidity interval. Combining those kernels at order proportional to \(c\) with a positive vacuum separation on the entire primary domain is an explicit unfulfilled target. A growing-order finite elimination argument also needs a bound connecting retained level count to that range; integrality currently gives only an exponential count bound. Fixed-\(c\) twist accumulation does not locate the needed state at spin \(o(c)\).
 
-The high-order search now has the exact mixed derivative subspace and working conditioned constraint generation. The tested candidates have been rejected. A useful next search would expose additional directions or a different functional architecture; any surviving candidate needs continuous-dimension and full-tail verification. The quantitative theorem controls some crossing errors at order proportional to \(c\), but supplies no strict separation from the feasible high-gap relaxation and no order bound for a certificate.
+The high-order search has the exact mixed derivative subspace and working conditioned constraint generation. The tested candidates have been rejected. One resummed generator with a fixed lower thermal anchor retains a \(1/3\) barrier; multiple generators or a controlled moving limit remain open. The angular norm theorem also shows that growing bandwidth can change normalization at exponential order on a fixed height interval below one. Any seed-to-modular norm comparison used in a mixed certificate must account for this cancellation; continuous-dimension and full-tail positivity still require proof. The quantitative crossing theorem controls some errors at order proportional to \(c\), but supplies no strict separation from the feasible high-gap relaxation and no order bound for a certificate.
 
 The scalar route has a stronger lower norm bound and proves that every measurable exact packet annihilator with ordinary absolute full-scalar action vanishes almost everywhere at \(c\geq7\). Its certification ceiling now covers all scalar vacuum denominators on fixed compact height intervals; coefficient optimization there cannot exclude arbitrarily small margins with the available norm upper bound. It still requires an upper estimate using physical spectral information, or a different functional using information beyond that mechanism. Exact angular matrix inequalities are available, but leading central-arc data and elementary integer positivity admit an explicitly nonmodular gapped comparator. More accurate coupling between rational cusp arcs remains untested. The explicit theta annihilator's ordinary action fails at the sharp transition. For the tested integer averaging approach at fixed \(0<y<1/2\), the window floor adds no leading exponential restriction at subexponential times; exponentially long averaging or globally precise interval counts remain possible directions.
 

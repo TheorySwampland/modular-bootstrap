@@ -17,6 +17,7 @@ The [reviewed result](output/result.md) records ongoing progress on 2026-09-11. 
 * [Input](input/README.md) contains the fixed statement and source snapshots. It is preserved unchanged.
 * [Research log](work/research-log.md) records decisions, progress, and the next unresolved question.
 * [Thermal control](work/thermal-control.md) gives the exact first-moment identity, uniform vacuum bound, elliptic absolute-mass asymptotic, and quantified tail estimate.
+* [Rotating control](work/rotating-route.md) derives uniform vacuum control in a gap-dependent range of unequal left and right temperatures and gives exact spin-dependent odd derivative constraints without parity or a twist gap.
 * [Source audit](work/source-audit.md) verifies the applicable published baseline and identifies the missing steps in stronger claims.
 * [Angular route](work/analytic-route.md) proves the finite elliptic derivative obstruction and an exact integer witness for the second-order truncation.
 * [Construction route](work/construction-route.md) proves eligibility obstructions for products, standard orbifolds, finite character spans, and fixed-normalization continuum limits.
@@ -27,6 +28,8 @@ The [reviewed result](output/result.md) records ongoing progress on 2026-09-11. 
 * [Mixed evaluation route](work/mixed-evaluation-route.md) proves the \(1/3\) barrier for a fixed thermal evaluation pair plus elliptic derivatives of sublinear order.
 * [Exact elliptic basis](work/elliptic-basis.md) derives the allowed Laguerre product space and factorized vacuum row for high-order searches.
 * [Linear-order route](work/linear-order-route.md) excludes radial and separable shortcuts at arbitrary finite order and identifies genuinely mixed candidates.
+* [Spin coupling](work/spin-coupled-route.md) tests positive angular filters, proves an all-spin canonical energy inequality for one positive vacuum orbit, and identifies the limitation of one resummed orbit generator with a thermal anchor.
+* [Angular functional norm](work/angular-norm-route.md) computes the full modular Gram operator for finite angular bandwidth and proves exponentially small Rayleigh quotients as that bandwidth grows on intervals reaching below height one.
 * [Linear-order experiment](work/linear-order-experiment.md) records the mixed-polynomial LP campaign and its numerical and continuum-positivity limitations.
 * [Conditioning experiment](work/elliptic-conditioning.md) improves the high-order numerical basis and independently rejects the resulting candidates at 80-digit precision.
 * [Fixed-subspace cut experiment](work/elliptic-cut.md) adds the negative points without changing coefficient coordinates and removes the degree-48 trial's apparent positive vacuum action.
