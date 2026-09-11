@@ -82,6 +82,8 @@ At \(D=48,c=26,g=2.9\), a declared 128-direction subspace of the 408-dimensional
 
 The improvement is a more reliable way to generate and reject high-order candidates. The next search should keep a fixed transformed subspace while adding the independently rejected points, then locate continuous dimension extrema for any candidate that retains positive vacuum action. Changing or truncating the numerical subspace must remain explicit; none of these finite searches supplies a theorem for all central charges.
 
+That [fixed-subspace search](elliptic-cut.md) has since been carried out. The degree-48 lift falls below one after its first cut batch, and the degree-24 lift remains below one throughout. These rejected candidates do not warrant expensive positivity certification; the additional coefficient directions and the full asymptotic problem remain open.
+
 ## Exact tail envelope
 
 The script also evaluates a sufficient analytic tail inequality. For \(\Delta\ge R\), \(|J|\le\Delta\), and \(p+q\le D\), positivity of the coefficients of \(L_n^{(-1/2)}(-u)\), \(u\ge0\), gives

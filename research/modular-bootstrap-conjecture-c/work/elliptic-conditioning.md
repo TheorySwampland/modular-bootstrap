@@ -107,6 +107,8 @@ Only one solve at each degree was performed. A later original-kernel audit added
 
 ## Next use
 
+The [fixed-subspace continuation](elliptic-cut.md) has now performed the proposed constraint-generation test. The degree-48 lift falls below one after the first added cuts, and both final candidates still fail fresh positivity checks. The paragraphs below describe the verification requirement that remains for any future candidate with positive vacuum action.
+
 The SVD coordinates can support a constraint-generation search: retain the coordinate transform, add actual negative extrema as primary constraints, and recompute the original-basis action after each solve. Repeatedly increasing one grid's density is insufficient evidence by itself. For each fixed integer spin, the normalized primary action is a polynomial times an exponential plus the thermal term; root isolation for its derivative can locate its extrema, followed by a separate proof for the full dimension and spin tail.
 
 The degree-24 candidate already has vacuum lift below one, so it warrants no expensive positivity certification. The degree-48 candidate has lift above one but explicit large negative values; those are concrete constraints for a subsequent search, not a near-certificate. The omitted singular directions and unsampled regions remain open. This experiment provides no impossibility result for order \(O(c)\), for the full mixed-evaluation family, or for Conjecture C.
