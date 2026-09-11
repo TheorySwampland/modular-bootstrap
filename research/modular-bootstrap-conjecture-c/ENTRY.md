@@ -24,7 +24,7 @@
 
 ### 补充背景
 
-研究背景以原始笔记中的[文献综述](input/source/notes/large-c-modular-bootstrap.md)和[来源审查](input/source/notes/source-audit.md)为主要起点；Atlas 题卡与评估提供补充线索。文献结论、证明声称及审查意见的可信度与适用范围仍须核验，包括是否具有覆盖本题的一致渐近控制。已有完整适用结论时如实归纳，不预设问题一定未解，也不把审查或评估中的疑问视为已证明的错误。
+研究背景以原始笔记中的[文献综述](input/source/notes/large-c-modular-bootstrap.md)和[来源审查](input/source/notes/source-audit.md)为主要起点。文献结论、证明声称及审查意见的可信度与适用范围仍须核验，包括是否具有覆盖本题的一致渐近控制。已有完整适用结论时如实归纳，不预设问题一定未解，也不把审查或评估中的疑问视为已证明的错误。
 
 ### 资源和权限
 
