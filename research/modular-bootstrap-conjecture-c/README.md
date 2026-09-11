@@ -18,6 +18,7 @@ The [reviewed result](output/result.md) records ongoing progress on 2026-09-12. 
 * [Research log](work/research-log.md) records decisions, progress, and the next unresolved question.
 * [Thermal control](work/thermal-control.md) gives the exact first-moment identity, uniform vacuum bound, elliptic absolute-mass asymptotic, and quantified tail estimate.
 * [Rotating control](work/rotating-route.md) derives vacuum control under a violating gap at unequal left and right temperatures, a restricted heavy spin-window entropy law, and exact odd derivative constraints without parity or a twist gap.
+* [Spin window](work/spin-window-route.md) constructs positive integer spectra with asymptotic gap slope \(1/6\) reproducing the full hot rotating vacuum asymptotic, and identifies the domain of direct vacuum saddles; the spectra fail full modularity.
 * [Rotating functional](work/rotating-functional-route.md) uses exact integer-spin localization to exclude common positive odd-Laguerre combinations and a single geometric resummation, including growing-order choices.
 * [Source audit](work/source-audit.md) verifies the applicable published baseline and identifies the missing steps in stronger claims.
 * [Angular route](work/analytic-route.md) proves the finite elliptic derivative obstruction and an exact integer witness for the second-order truncation.
@@ -51,6 +52,7 @@ The [reviewed result](output/result.md) records ongoing progress on 2026-09-12. 
 * [Physical overlap](work/physical-overlap-route.md) extends that ceiling to the full scalar vacuum completion and constructs a gapped integer comparison spectrum that passes angular positivity but explicitly fails another rational cusp.
 * [Rational cusp route](work/rational-cusp-route.md) gives uniform rational-grid and arc estimates, then constructs positive integer spectra satisfying any fixed finite collection of sufficiently hot cusp evaluations exactly.
 * [Rational arc model](work/rational-arc-model.md) repairs a finite-denominator density with positive spin packets and reproduces leading profiles on finitely many arcs with integer spectra; both comparison models are explicitly nonmodular.
+* [Cusp coupling](work/cusp-coupling-route.md) determines the sharp gap slope of the fixed finite cusp system with the exact thermal derivative and thermal anchors, and excludes every nonnegative additive repair of the specified finite-denominator continuum from attaining absolute thermal precision at sufficiently small fixed height.
 * [Scalar crossing route](work/scalar-crossing-route.md) quantifies the negative scalar-density correction required below a violating gap and audits the remaining source assumptions.
 * [Integral scalar functional](work/scalar-functional-route.md) proves decay and exact-cancellation obstructions for specified radius and height integral classes, and records a failed Gaussian smoothing attempt.
 * [Theta scalar functional](work/theta-functional-route.md) constructs an exact noncompact annihilator, computes its primary action, and proves the ordinary vacuum divergence at \(c\geq7\).
