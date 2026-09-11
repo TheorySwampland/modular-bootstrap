@@ -198,6 +198,33 @@ S_{\rm v}-S_{\rm p}
 
 The seed is positive at this scalar label and has negative full vacuum action. Exact equality of the first ratios cancels both free coefficients, making the two desired signs incompatible. The four vacuum rows have bounded signed weights and first-ratio spread only \(O(a)\); their subtraction preserves the displayed leading coefficient. A direct Jacobi-matrix root bound for \(L_n\) controls logarithmic amplitude derivatives and proves the growing-degree estimate without replacing the polynomial by its leading monomial. Larger linear seed degree, unbounded rapidity, several packets and higher iteration polynomials remain outside the theorem.
 
+The [coupled quadratic theorem](../work/overlapping-packet-route.md) extends this obstruction to every fixed finite set \(0\leq u_1<\cdots<u_r<\infty\). With one odd seed \(K_i=K_{n_i,u_i}\) at each magnitude, allow
+
+\[
+\mathcal K=\sum_{i=1}^r
+(\gamma_i\mathscr L^2+\alpha_i\mathscr L+\beta_i)K_i
+\]
+
+with arbitrary real coefficients depending on \(c\), without a bound on their sizes. For each fixed rapidity set and \(\delta>0\), some \(\eta>0,a_0\) exclude positive full vacuum action together with global physical primary positivity when \(a\geq a_0\), \(\max_i(n_i+1)\leq\eta a\), and \(g\leq(2-\delta)a\). Thus every sublinear seed schedule fails in this fixed finite family.
+
+The proof uses a common positive combination of integer-spin test labels near
+
+\[
+E_i=a\cosh(2u_i),\qquad
+J_i=\operatorname{round}(a\sinh(2u_i)).
+\]
+
+Normalized cross-packet weights have exponential rate
+
+\[
+I_{ki}=4\pi\cosh u_i\,[\cosh(u_k-u_i)-1]>0
+\qquad(k\ne i).
+\]
+
+An exact matrix inversion matches every packet's zeroth row, and a controlled adjustment of the energies matches every first-iterate row. These equalities cancel all \(\alpha_i,\beta_i\), regardless of their tuning. The common comparison's second-ratio variance is \(O(a^2N)+O(a^4e^{-\kappa_0 a})\), whereas each complete vacuum variance is \(4a^3\cosh^3u_i/\pi+O(a^2N)\), where \(N=\max_i(n_i+1)\) and \(\kappa_0>0\) is fixed. Integer-spin tail tests force each nonzero \(\gamma_i\) to be positive. The second-row deficit then contradicts the required vacuum sign; if all \(\gamma_i\) vanish, exact matching alone suffices.
+
+The comparison weights are positive real test weights, not integer multiplicities of a proposed spectrum. Rapidity separation is fixed: \(I_{ki}\) tends to zero quadratically as two magnitudes approach. Growing packet count, coalescing profiles, multiple independently signed seeds at the same magnitude, larger linear seed degree, and higher iteration polynomials remain outside this theorem.
+
 ## Exact limitation of the elliptic derivative method
 
 Fix \(c\) and any finite derivative order. A primary's contribution to a real finite derivative functional at \(\rho=-1/2+i\sqrt3/2\), combined with one at \(i\), has the form
@@ -287,6 +314,28 @@ also for the finite-support supremum. The explicit schedule \(D(a)=\lfloor a/\lo
 The polynomial coordinates are scaled by \(\sqrt{aD}\). An explicit positive density bound on a central square, sampled on actual integer-spin rows, gives a Gram inverse norm at most \(\sqrt a\,e^{64D}\). Tensor interpolation provides a rectangular energy frame with smallest singular value at least \(e^{-8D}\). Tail loss at width \(100\sqrt{a(D+\log a)}\) dominates both corrections needed to match all moments and reserve those interpolation atoms. Complex periodization controls the degree-dependent sampling error directly. After integer rounding, the rectangular energy Jacobian and a uniform Hessian bound give an exact correction of size at most \(e^{-10a}\), confined to the reserved core atoms.
 
 Thus integrality does not strengthen the complete mixed-jet relaxation at any sublinear order to a gap coefficient below \(1/6\). A proof using only such finite jets must enter a positive linear order scale to approach C. Every constructed witness still fails full modularity at fixed charge; no statement about admissible torus spectra is inferred from the relaxation.
+
+The [linear reference moment theorem](../work/linear-jet-moment-route.md) examines the stronger moment problem used in that construction. Let \(\rho_a\) be the canonically normalized positive continuous \(S\)-vacuum measure. Define \(F_D^A(a)\), for \(A=\mathbb R\) or \(\mathbb Z\), as the supremum of zero and the support floors \(E\geq G\geq0\) among positive finite-total-mass measures on \(J\in A,\ |J|<E+a\) that match every polynomial moment of \(\rho_a\) through degree \(D\), including the constant moment. Their weights are real. If \(D/a\to\kappa>0\), then
+
+\[
+\limsup_{a\to\infty}\frac{F_D^{\mathbb Z}(a)}a
+\leq
+\limsup_{a\to\infty}\frac{F_D^{\mathbb R}(a)}a
+\leq \left(1-e^{-4\pi/\kappa}\right)^2<1.
+\]
+
+For \(0<\kappa<\pi/2\), let \(r_\kappa\in(1/2,1)\) solve \(\kappa=4\pi r_\kappa(1-r_\kappa)^2\). A tensor quadrature gives the complementary real-spin bound
+
+\[
+\liminf_{a\to\infty}\frac{F_D^{\mathbb R}(a)}a
+\geq r_\kappa^2(2r_\kappa-1)>0.
+\]
+
+It uses at most \((\lfloor D/2\rfloor+1)^2\) nodes, all with \(E>|J|\), and matches the complete mixed moment vector. No integer-spin or integer-multiplicity lower bound follows. The two estimates do not coincide and do not determine the optimal reference floor.
+
+For the upper bound, any nonzero polynomial \(P\) of degree at most \(n\), with \(2n+1\leq D\), gives the localizer \(G\leq\int EP^2\,d\rho_a/\int P^2\,d\rho_a\). A finite Laguerre approximation to an exponential tilt controls this quotient at linear \(n/a\). The full tensor version is a compression of the sum of the two chiral Jacobi matrices. For the lower bound, monotone logarithmic-derivative comparison moves the chiral quadrature zeros to the right of explicit Gaussian zeros, giving a positive floor without an order-dependent asymptotic theorem.
+
+Fixing the entire reference vector therefore cannot retain \(E/a\to1\) at any positive linear order ratio. This is a limitation of that reference construction, not an upper bound on \(G_D(c)\): actual modular crossing fixes only the odd Laguerre tensor rows, while the even moments and constant mass remain free. The note also tests direct scalar modular-odd projection of the displayed localizers. For those explicit fixed-tilt Laguerre truncations in the proved linear-order regime and \(0\leq G=O(a)\), the projected polynomial has negative full vacuum action; reversing its sign makes its large-energy tail negative. That simple projection does not produce a physical separator, and no claim is made about all possible odd completions.
 
 ## Fourier product formulation and bounded test
 
@@ -899,11 +948,11 @@ An interval-count certificate does transfer to the full class: globally certifie
 
 The exact torus problem permits infinite spectra, unbounded integer spin, and no assumed positive infimum twist gap. None of the established partial results contradicts a hypothetical spectrum in that full class.
 
-The most concrete remaining analytic requirement is a constraint on signed angular sums with errors uniform in central charge, spin, and the derivative range actually used. The rotating wedge supplies a first-moment bound, restricted heavy spin-window entropy and exact odd derivative kernels over a nonzero rapidity interval. Common positive odd-Laguerre profiles and one geometric resummation fail the full integer-spin tail test. Independent finite rapidity measures have a necessary top-degree sign, and projected multiplication supplies a recurrence but need not preserve primary positivity. Its specified negative odd-Laguerre seeds and nonnegative iterates fail the vacuum test at every squeeze. Common signed profiles of odd highest iteration degree and separated monomial packets are also excluded. The single signed quadratic packet is now excluded below slope 1/6 for bounded rapidity and every sublinear seed degree, including a sufficiently small linear range, by exact scalar-to-vacuum ratio matching. Larger seed degrees, several signed packets and overlapping continuous profiles remain possible, subject to the earlier necessary even outermost iteration condition for the stated finite polynomial-packet family. The entropy law begins at dimension ratio \(1/6\) and gives no individual-spin count; a positive integer comparison with that gap slope reproduces the full hot rotating asymptotic and corresponding iterated entropy limits while failing modularity. A direct rational vacuum saddle does not lower that boundary.
+The most concrete remaining analytic requirement is a constraint on signed angular sums with errors uniform in central charge, spin, and the derivative range actually used. The rotating wedge supplies a first-moment bound, restricted heavy spin-window entropy and exact odd derivative kernels over a nonzero rapidity interval. Common positive odd-Laguerre profiles and one geometric resummation fail the full integer-spin tail test. Independent finite rapidity measures have a necessary top-degree sign, and projected multiplication supplies a recurrence but need not preserve primary positivity. Its specified negative odd-Laguerre seeds and nonnegative iterates fail the vacuum test at every squeeze. Common signed profiles of odd highest iteration degree and separated monomial packets are also excluded. The single signed quadratic obstruction now extends to every fixed finite set of distinct rapidities, for all sublinear seed degrees and a sufficiently small linear range. A common positive comparison matches every constant and first-iterate row exactly, leaving a second-row deficit. Larger seed degrees, growing packet count, coalescing profiles, multiple independently signed seeds at one magnitude and higher iteration polynomials remain possible, subject to the earlier necessary even outermost iteration condition for the stated finite polynomial-packet family. The entropy law begins at dimension ratio \(1/6\) and gives no individual-spin count; a positive integer comparison with that gap slope reproduces the full hot rotating asymptotic and corresponding iterated entropy limits while failing modularity. A direct rational vacuum saddle does not lower that boundary.
 
 The Fourier formulation supplies another exact finite basis and a single-product sign restriction on actual integer spins. Its full vacuum is now an exact positive-weight quotient integral. Nonnegative odd-word combinations of the stated differential operators fail the vacuum sign at every finite degree. The signed constant-\(A\) cubic has now been optimized on the actual integer-spin domain: its strictly positive-vacuum coefficient is \(2/3\), far above the desired scale. General signed higher-degree quotients or sums with full-domain positivity remain concrete targets. The earlier bounded numerical candidates failed, and the missing singular directions have no certified sign analysis.
 
-Every sublinear order schedule \(D(c)=o(c)\), eventually at least three, now has sharp positive integer mixed-jet relaxation gap slope \(1/6\). A uniform lower bound in a small linear order band quantifies the gap loss by \(100\sqrt{a(D+\log a)}\). A proof using only the finite mixed jet must therefore reach a positive linear order scale, or use additional information outside those constraints. The quantitative crossing theorem controls some errors at order proportional to \(c\), but supplies neither strict separation from the high-gap relaxation nor a sufficient order bound. The conditioned numerical candidates remain rejected. One resummed generator with a fixed lower thermal anchor retains a \(1/3\) barrier; multiple generators or their controlled moving limits remain open. Growing angular bandwidth can also change normalization at exponential order on a fixed height interval below one. Any seed-to-modular norm comparison used in a mixed certificate must account for that cancellation, and full-domain positivity still requires proof.
+Every sublinear order schedule \(D(c)=o(c)\), eventually at least three, now has sharp positive integer mixed-jet relaxation gap slope \(1/6\). A uniform lower bound in a small linear order band quantifies the gap loss by \(100\sqrt{a(D+\log a)}\). A proof using only the finite mixed jet must therefore reach a positive linear order scale, or use additional information outside those constraints. Fixing every moment of the continuous vacuum reference has a strict fractional support loss at each positive linear ratio, with a separate positive real-spin quadrature lower bound in an explicit range. That result fixes even moments which actual crossing leaves free; neither its localizers nor their tested direct odd projections supply an actual jet upper certificate. The quantitative crossing theorem controls some errors at order proportional to \(c\), but supplies neither strict separation from the high-gap relaxation nor a sufficient order bound. The conditioned numerical candidates remain rejected. One resummed generator with a fixed lower thermal anchor retains a \(1/3\) barrier; multiple generators or their controlled moving limits remain open. Growing angular bandwidth can also change normalization at exponential order on a fixed height interval below one. Any seed-to-modular norm comparison used in a mixed certificate must account for that cancellation, and full-domain positivity still requires proof.
 
 The scalar route has a stronger lower norm bound and proves that every measurable exact packet annihilator with ordinary absolute full-scalar action vanishes almost everywhere at \(c\geq7\). Its certification ceiling covers all scalar vacuum denominators on fixed compact height intervals; coefficient optimization there cannot exclude arbitrarily small margins with the available norm upper bound. It still needs an upper estimate using physical spectral information or a different functional. Fixed finite cusp evaluations with the thermal derivative and fixed anchors admit exact integer witnesses at physical sampled precision. One anchor approaching one at any positive rate still has sharp slope \(1/6\); some growing coalescing collections retain it too. These results leave controlled growing collections at prescribed scales and coupling entire arcs to signed spectral redistribution open. Separate positive models match leading rational-arc profiles, while every nonnegative additive repair of their specified finite-denominator baseline fails the absolute thermal allowance at sufficiently small fixed height. All the comparison models are nonmodular. For integer averaging at fixed \(0<y<1/2\), the window floor adds no leading exponential restriction at subexponential times; exponentially long averaging or globally precise interval counts remain possible directions.
 
