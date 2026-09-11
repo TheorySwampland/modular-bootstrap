@@ -1,6 +1,6 @@
 # Conjecture C: reviewed progress
 
-Date: 12 September 2026, including the tenth continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
+Date: 12 September 2026, including the eleventh continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
 
 ## Target and applicable baseline
 
@@ -831,6 +831,43 @@ Pairwise disjoint nonzero-charge endpoint spectra do not prove an analogous obst
 
 for every smooth compact metric path, with summable displacement and normal convergence. A scalar metric path with algebraically independent slope and intercept makes the nonzero-charge spectra, including oscillator shifts, disjoint at all sampled rational endpoints. The identity still telescopes to an actual positive integer Narain spectrum through accumulation. Its chiral states survive. The previously constructed exact-row sequence has no proved identifying band and is not excluded by the curve theorem.
 
+The [compact-sequence positivity analysis](../work/compact-row-positivity-route.md) removes the earlier deliberately anisotropic first metric. Use the same compact rank-two formula at every index, or its specified compact diagonal first-metric alternative. For every positive scalar perturbation \(0<\delta_M<1/200\), the complete primary distribution on \(0<\Delta<1/4\) contains exactly the two \(M=3\) winding atoms:
+
+\[
+b_3\left[
+\delta_{(1/12,1/12)}
+-\delta_{(1/12+\delta_3/4,\,1/12+\delta_3/4)}
+\right],
+\qquad
+b_3=\frac{(K-1)[10-(K-4)^2]}6\ne0.
+\]
+
+Uniform integer-vector estimates exclude every other momentum, winding, spectator, oscillator and base state from that band. One coefficient is therefore negative for every integer \(K\geq2\), independently of all further perturbation choices used for convergence and projection. For arbitrary symmetric perturbations of norm below \(1/200\), the same isolated-band argument requires the \(11\) entry of the \(M=3\) perturbation to vanish if positivity is to hold.
+
+A determinant-preserving shear provides an actual improvement. For each first block \(G=\begin{pmatrix}A&B\\B&C\end{pmatrix}\), replace it by
+
+\[
+G(s)=\begin{pmatrix}
+A&B+s\\
+B+s&C+(2Bs+s^2)/A
+\end{pmatrix}.
+\]
+
+It preserves \(G_{11}\) and \((G^{-1})_{22}\), hence both weights of every charge with \(p_1=0,n_2=0\), including its full spectator and oscillator tower. Those sectors cancel exactly within each difference. Transcendental \(s\) removes all nonzero chiral charges. Every residual original charge at each fixed index lies strictly above \(g_*=1/(2\sqrt2)\); sufficiently small shears retain that inequality. Choices compatible with summability and both uniform vacuum projections therefore give a fully modular signed function with the same exact isolated rows and no primary support on \(0<\Delta<g_*\). This is an empty band of a distribution at a fixed energy scale, not an admissible spectrum or an asymptotic gap.
+
+The [algebraic isolation theorem](../work/algebraic-collision-route.md) proves a further failure when these shears are chosen as \(s_M=\pi2^{-L_M}\), with \(s_M\leq2^{-M}/(1+|w_M|)\). A nonpreserved perturbed charge has a nonconstant quadratic polynomial in \(s_M\) as its energy, with positive quadratic coefficient, so cannot have dimension in \(\mathbb Q(\sqrt2)\). The original charges at dimension \(1/2\) are classified exactly: square-index winding pairs are shear-preserved and cancel; one first-metric momentum pair leaves coefficient \(2w_1=-K\).
+
+The infinite tail requires an additional argument. Bounded original charge energies have a common rational denominator \(O(M^3)\) in \(\mathbb Q(\sqrt2)\). The field norm therefore bounds every nonzero distance to \(1/2\) below by a constant times \(M^{-6}\). For a fixed nonnegative smooth bump rescaled to \(\phi_r\), with \(0\leq\phi_r\leq1\), value one at \(1/2\), support in its radius-\(r\) neighborhood and \(\|\partial_E\phi_r\|_\infty\leq C/r\), exponential weighted transport then gives
+
+\[
+\lim_{r\downarrow0}
+\langle\nu_K^{\rm sh},\phi_r\rangle=-K,
+\qquad
+\text{tail}=O\!\left(r^{-1}2^{-c_0r^{-1/6}}\right).
+\]
+
+Here \(\nu_K^{\rm sh}\) is the full primary distribution and \(c_0>0\) is fixed. Below dimension one it agrees with the state distribution, so the negative test excludes a positive primary decomposition without presupposing global atomicity. Mere summability of arbitrary shear sizes does not supply this rate. Different metrics, a compensating base or additional modular corrections, and other perturbation or convergence classes remain outside this obstruction.
+
 ## Integer constraint and its scale
 
 The [integer-transform investigation](../work/integer-transform-route.md) groups identical primary pairs and introduces
@@ -870,7 +907,7 @@ Every sublinear order schedule \(D(c)=o(c)\), eventually at least three, now has
 
 The scalar route has a stronger lower norm bound and proves that every measurable exact packet annihilator with ordinary absolute full-scalar action vanishes almost everywhere at \(c\geq7\). Its certification ceiling covers all scalar vacuum denominators on fixed compact height intervals; coefficient optimization there cannot exclude arbitrarily small margins with the available norm upper bound. It still needs an upper estimate using physical spectral information or a different functional. Fixed finite cusp evaluations with the thermal derivative and fixed anchors admit exact integer witnesses at physical sampled precision. One anchor approaching one at any positive rate still has sharp slope \(1/6\); some growing coalescing collections retain it too. These results leave controlled growing collections at prescribed scales and coupling entire arcs to signed spectral redistribution open. Separate positive models match leading rational-arc profiles, while every nonnegative additive repair of their specified finite-denominator baseline fails the absolute thermal allowance at sufficiently small fixed height. All the comparison models are nonmodular. For integer averaging at fixed \(0<y<1/2\), the window floor adds no leading exponential restriction at subexponential times; exponentially long averaging or globally precise interval counts remain possible directions.
 
-The construction route has an actual normally convergent signed modular completion with both exact Virasoro vacuum rows for every integer \(K\geq2\). Its chosen function has a certified negative first thermal coefficient. For this summable metric-displacement class, the integer-flux theorem now shows that primary positivity would automatically provide a locally finite integer all-temperature spectrum; the exact rows would then establish admissibility. Proving that positivity and a fixed-margin asymptotic gap remains unresolved. Compact metric curves with an identifying spectral band are excluded by a new positivity theorem, but the existing exact-row sequence has no such proved band. Accumulating disjoint nonzero-charge endpoint spectra can telescope to a positive Narain model, so endpoint support comparison alone cannot exclude a signed repair. Finite KM repairs, the tested integral diagonal Weil limits, enhanced A-series automorphism projections, positive fixed-dimensional row limits and the specified finite signed Hecke constructions retain their proved obstructions. At fixed output charge, absolute variation excludes the isolated row from ordinary infinite Hecke sums of strict torus seeds when the untouched degree-one \(D\) ingredient is absent; if included, its aggregate coefficient must be one. Cancellation within grouped differences lies outside that variation hypothesis. No successful positive high-gap repair or full-class counterexample has been obtained.
+The construction route has an actual normally convergent signed modular completion with both exact Virasoro vacuum rows for every integer \(K\geq2\). Its chosen function has a certified negative first thermal coefficient. For this summable metric-displacement class, the integer-flux theorem now shows that primary positivity would automatically provide a locally finite integer all-temperature spectrum; the exact rows would then establish admissibility. Proving that positivity and a fixed-margin asymptotic gap remains unresolved. The compact scalar-perturbation sequence now has a complete isolated negative dipole for every integer charge. Shears preserve a larger scalar sublattice and give an improved empty band, but the dyadic version with exponential transport has a proved negative shrinking-test limit at dimension one half. Merely summable shear classes, different metrics and compensating modular corrections remain unexcluded. The separate identifying-band theorem excludes its specified compact curves; it is not promoted to identification of the entire parameter distribution of the exact-row sequence. Accumulating disjoint nonzero-charge endpoint spectra can telescope to a positive Narain model, so endpoint support comparison alone cannot exclude a signed repair. Finite KM repairs, the tested integral diagonal Weil limits, enhanced A-series automorphism projections, positive fixed-dimensional row limits and the specified finite signed Hecke constructions retain their proved obstructions. At fixed output charge, absolute variation excludes the isolated row from ordinary infinite Hecke sums of strict torus seeds when the untouched degree-one \(D\) ingredient is absent; if included, its aggregate coefficient must be one. Cancellation within grouped differences lies outside that variation hypothesis. No successful positive high-gap repair or full-class counterexample has been obtained.
 
 ## Verification and handoff
 
