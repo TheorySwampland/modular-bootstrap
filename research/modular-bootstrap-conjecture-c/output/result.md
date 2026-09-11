@@ -1,6 +1,6 @@
 # Conjecture C: reviewed progress
 
-Date: 11 September 2026, including the second continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
+Date: 11 September 2026, including the fourth continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
 
 ## Target and applicable baseline
 
@@ -196,7 +196,29 @@ The audit also bounds a transformed heavy contribution uniformly and identifies 
 
 The [integral-functional investigation](../work/scalar-functional-route.md) rules out two specified repairs of the logarithmic scalar kernel. With \(t=2\pi\sqrt{2E}\), a compactly supported real-radius distribution cannot produce a nonzero kernel admitting a pointwise exponential majorant with decay rate strictly greater than one. Noncompact signed radius measures with the stated finite logarithmic-square moment cannot even satisfy \(\int_1^\infty e^{Bt}|K(t)|\,dt<\infty\) for \(B>1\). The noncompact theorem obstructs absolute pairing with the continuous Cardy tail for \(c>7\); it does not prove divergence for every individual discrete scalar spectrum. An explicit Gaussian weight cancels the unknown constant and yields an eventually positive kernel, but its tail fails that absolute-convergence test.
 
-Compactly supported height functionals instead give exponential decay in \(E\) and a finite exact vacuum action. However, exact annihilation of every smooth Eisenstein packet forces such a functional to vanish: its entire Mellin transform has finite exponential type, while the scattering poles would impose zeros of order \(R\log R\) inside radius \(R\). The theorem concerns cancellation over the full packet space, which has not been identified with the space of physical remainders. It leaves inequalities using physical overlap information, noncompact height weights, and other operator classes open.
+Compactly supported height functionals instead give exponential decay in \(E\) and a finite exact vacuum action. However, exact annihilation of every smooth Eisenstein packet forces such a functional to vanish: its entire Mellin transform has finite exponential type, while the scattering poles would impose zeros of order \(R\log R\) inside radius \(R\). The theorem concerns cancellation over the full packet space, which has not been identified with the space of physical remainders.
+
+The [noncompact theta construction](../work/theta-functional-route.md) gives a nonzero exact annihilator. Its height weight has polynomial factors multiplying \(e^{-\pi y}\) at infinity and \(e^{-\pi/y}\) at zero. It kills the constant and every Eisenstein packet and consequently acts as zero on every ordinary modular \(L^2\) remainder. For \(E>0\), its scalar primary action is
+
+\[
+k(E)=\frac{t^2}{32\sinh^2(t/2)}
+\left(3-t\coth(t/2)\right),
+\qquad t=2\pi\sqrt{2E},
+\qquad k(0)=\frac18.
+\]
+
+The kernel is eventually negative, but its ordinary vacuum integral diverges for \(c\geq7\); for \(1<c<7\), the vacuum action has the sign compatible with cancellation by sufficiently heavy primaries. Every finite polynomial extension of this completed-zeta ansatz retains the same divergence boundary. The exact remainder identity cannot be split into separately divergent physical and completion integrals. The construction is a radius derivative of an existing theta identity, with its normalization and sign derived in the work note.
+
+Two converse results cover larger specified classes. Let \(W(s)=\int_0^\infty\psi(y)y^{s-2}\,dy\), suppose \(W(s)+\varphi(s)W(1-s)=0\) for the modular Eisenstein scattering coefficient \(\varphi\), and assume absolute endpoint envelopes \(\operatorname{poly}(y)e^{-Ay}\) at infinity and \(\operatorname{poly}(y^{-1})e^{-B/y}\) at zero, with \(A,B>0\). Constant annihilation then follows automatically. The conclusions for a nonzero weight are:
+
+| Endpoint hypothesis | Necessary condition |
+| --- | --- |
+| Locally integrable weight with the stated zeroth-order envelopes | \(AB\leq4\pi^2\), by forced zeta zeros and Jensen's formula in the [endpoint audit](../work/theta-source-audit.md). |
+| Smooth weight with the same \(A,B\) bounding every Euler derivative, with derivative-dependent polynomial powers | \(A\leq\pi\), by the [smooth converse](../work/hardy-scalar-route.md). |
+
+For the second result, absolute Möbius summation produces a radial \(L^1(\mathbb R^4)\) function. Mellin continuation, cancellation of all relevant zeta zeros, and a justified contour shift identify it with its own Fourier transform. Hardy uncertainty then excludes \(A>\pi\), for every \(B>0\). The explicit theta example attains \(A=B=\pi\).
+
+Strict margins \(A,B>2\pi a\) suffice for absolute pairing with the full physical scalar partition function. The first converse excludes nonzero weights with these margins for \(c\geq13\), and the smooth converse excludes them for \(c\geq7\). Finite absolute action alone implies neither a pointwise envelope nor derivative bounds. These are therefore obstructions to the stated classes, not a proof that every ordinarily integrable exact annihilator vanishes. Inequalities using physical overlap information and weights outside these endpoint classes remain open. The [versioned source comparison](../work/theta-source-audit.md#source-comparison) also retains the convergence hypotheses of the inspected subtracted scalar and Lorentzian modular formulas; it supplies no missing large-\(c\) positive sum rule.
 
 ## Construction obstruction
 
@@ -265,7 +287,7 @@ The most concrete remaining analytic requirement is a constraint on signed angul
 
 The high-order search now has the exact mixed derivative subspace and working conditioned constraint generation. The tested candidates have been rejected. A useful next search would expose additional directions or a different functional architecture; any surviving candidate needs continuous-dimension and full-tail verification. The quantitative theorem controls some crossing errors at order proportional to \(c\), but supplies no strict separation from the feasible high-gap relaxation and no order bound for a certificate.
 
-The scalar route has a stronger lower norm bound and explicit obstructions to several exact annihilators. It still requires an upper estimate using physical spectral information, or a different bounded functional with a direct contradiction. For the tested integer averaging approach at fixed \(0<y<1/2\), the window floor adds no leading exponential restriction at subexponential times; exponentially long averaging or globally precise interval counts remain possible directions. Multiple evaluation pairs and growing-order mixed scalar functionals also remain possible. A construction would need an infinite separate modular orbit and a mechanism beyond finite above-threshold Poincaré corrections, with integer atoms and absent chiral sector verified together. These remain research directions, not validated routes to a complete answer.
+The scalar route has a stronger lower norm bound and endpoint obstructions to several exact annihilators, including smooth noncompact weights. It still requires an upper estimate using physical spectral information, or a different bounded functional with a direct contradiction. The explicit theta annihilator confirms exact cancellation but does not supply an ordinary large-\(c\) vacuum action. For the tested integer averaging approach at fixed \(0<y<1/2\), the window floor adds no leading exponential restriction at subexponential times; exponentially long averaging or globally precise interval counts remain possible directions. Multiple evaluation pairs and growing-order mixed scalar functionals also remain possible. A construction would need an infinite separate modular orbit and a mechanism beyond finite above-threshold Poincaré corrections, with integer atoms and absent chiral sector verified together. These remain research directions, not validated routes to a complete answer.
 
 ## Verification and handoff
 

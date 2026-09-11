@@ -37,6 +37,9 @@ The [reviewed result](output/result.md) records ongoing progress on 2026-09-11. 
 * [Growing scalar functional](work/growing-scalar-route.md) improves that rate with order proportional to \(c\), including the full coefficient cost and an exact transfer from the positive denominator-one orbit.
 * [Scalar crossing route](work/scalar-crossing-route.md) quantifies the negative scalar-density correction required below a violating gap and audits the remaining source assumptions.
 * [Integral scalar functional](work/scalar-functional-route.md) proves decay and exact-cancellation obstructions for specified radius and height integral classes, and records a failed Gaussian smoothing attempt.
+* [Theta scalar functional](work/theta-functional-route.md) constructs an exact noncompact annihilator, computes its primary action, and proves the ordinary vacuum divergence at \(c\geq7\).
+* [Smooth scalar converse](work/hardy-scalar-route.md) identifies a radial Fourier self-dual function and bounds the large-height exponential rate of smooth exact annihilators.
+* [Theta source audit](work/theta-source-audit.md) gives a weaker-regularity endpoint product bound and distinguishes ordinary scalar identities from subtracted or continued source formulas.
 * [Integer transform route](work/integer-transform-route.md) proves a quadratic integer bound, its limitation at subexponential averaging times, and the failure of tempered Fourier classification for the primary counting measure.
 * [Numerical illustration](work/elliptic-witness.md) supplies a standard-library Python experiment, saved integer multiplicities, and explicit residuals for an elliptic truncation.
 * [Verification](work/verification.md) distinguishes independent proof review, numerical evidence, and source-integrity checks.
