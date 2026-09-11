@@ -29,6 +29,8 @@ The [reviewed result](output/result.md) records ongoing progress on 2026-09-11. 
 * [Indefinite theta route](work/indefinite-theta-route.md) constructs a positive integer modular limit beyond those pairing bounds, identifies its surviving oscillator chiral primaries, and derives coefficient-cone and inertia conditions for a different vacuum completion.
 * [Mixed evaluation route](work/mixed-evaluation-route.md) proves the \(1/3\) barrier for a fixed thermal evaluation pair plus elliptic derivatives of sublinear order.
 * [Exact elliptic basis](work/elliptic-basis.md) derives the allowed Laguerre product space and factorized vacuum row for high-order searches.
+* [Fourier product route](work/fourier-product-route.md) expresses the full finite parity-averaged \(S\)-derivative space through rotated Fourier partners, retains the mixed chiral sector, and proves single-product tail restrictions.
+* [Fourier experiment](work/fourier-functional-experiment.md) records a bounded search in that space, rejected degree-25 candidates, and independent high-precision sign checks.
 * [Linear-order route](work/linear-order-route.md) excludes radial and separable shortcuts at arbitrary finite order and identifies genuinely mixed candidates.
 * [Spin coupling](work/spin-coupled-route.md) tests positive angular filters, proves an all-spin canonical energy inequality for one positive vacuum orbit, and identifies the limitation of one resummed orbit generator with a thermal anchor.
 * [Angular functional norm](work/angular-norm-route.md) computes the full modular Gram operator for finite angular bandwidth and proves exponentially small Rayleigh quotients as that bandwidth grows on intervals reaching below height one.

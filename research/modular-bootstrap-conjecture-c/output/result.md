@@ -174,6 +174,30 @@ The [numerical campaign](../work/linear-order-experiment.md) tested that mixed s
 
 The [fixed-subspace continuation](../work/elliptic-cut.md) added those actual negative points while keeping the initial coordinate transform fixed. After the first 80 cuts, the degree-48 lift fell from \(3.86942\) to \(0.810820\), below the required value one. Five iterations ended at \(0.143850\); the full-rank degree-24 trial stayed below one throughout. Fresh grids and local minimization still rejected both final polynomials. The omitted degree-48 directions remain untested, and the floating-point optima do not establish exact infeasibility.
 
+## Fourier product formulation and bounded test
+
+The [Fourier product note](../work/fourier-product-route.md) adapts a spinning sphere-packing construction to the Virasoro vacuum using entire Gaussian polynomials. For a real polynomial \(P\), define \(Q=\mathscr FP\) by
+
+\[
+\widehat{e^{-\pi v^2}P(v^2)}(w)=e^{-\pi w^2}Q(w^2),
+\]
+
+Rotating \(r=(x+y)/\sqrt2,t=(x-y)/\sqrt2\), with \(x^2=E+J,y^2=E-J\), gives the exact primary action
+
+\[
+e^{-2\pi E}H_P(E,J),\qquad
+H_P=Q(z_+)Q(z_-)-P(z_+)P(z_-),\qquad
+z_\pm=E\pm\sqrt{E^2-J^2}.
+\]
+
+The kernel is a finite \(S\)-odd derivative, justified directly by all-temperature convergence, without a tempered primary counting measure. Its exact vacuum action is \(e^{2\pi a}[H_P(-a,0)-2e^{-2\pi}H_P(1-a,1)+e^{-4\pi}H_P(2-a,0)]\). Finite real sums of these products span the whole finite \(S\)-derivative space after parity averaging. This does not assume parity of the spectrum.
+
+The mixed chiral region \(0<E<|J|<E+a\) is essential: there \(z_-= \overline{z_+}\) and primary positivity becomes \(|Q(z)|^2-|P(z)|^2\geq0\) on portions of circles with integer radius \(|z|=|J|\), rather than only on real arguments. The single-product ansatz has an arbitrary-degree restriction. Writing \(A=(P+Q)/2\), \(B=(P-Q)/2\), a nonzero globally nonnegative primary action forces \(\deg B>\deg A\), and, after a common sign choice, \(A\geq0\) on \([0,\infty)\) with negative leading coefficient for \(B\). Actual integer-spin tails with \(z_-=r,z_+=N^2/r\) prove this restriction. A nonconstant affine \(A/B\) violates the degree condition; an affine \(B/A\) reduces to constant \(A\) and linear \(B\), whose positive primary sign is incompatible with positive vacuum action. Even-degree \(P\) is excluded for a single nonzero product; general odd degrees, rational quotients and signed sums remain open.
+
+The [bounded numerical test](../work/fourier-functional-experiment.md) searches the symmetric odd-total-degree Laguerre product basis at \(c=48,96\), with proposed gap \(c/12+0.01c\). Degree 15 returns zero optimizers in its full 36-dimensional numerical basis. Degree 25 retains only 89 and 88 of 91 singular directions, respectively, and produces positive sampled vacuum objectives; both reconstructed polynomials fail fresh primary checks. Independent 100-digit real-polynomial evaluation and a separate 125-digit direct Laguerre calculation confirm scalar cancellation ratios \(-0.5547411\) and \(-0.3216433\). Reconstructed training residuals also reveal numerical loss. A degree-three larger-gap control passes its sampled checks.
+
+These five one-thread cases took about 1.02 seconds of recorded case time, with cumulative peak RSS about 232 MB. No tested target candidate is a certificate. A zero optimizer, discarded singular directions, or a sampled control gives neither exact infeasibility nor global positivity. The retained script, raw coefficients and independent sign checks make the failures reproducible without extending the earlier elliptic search.
+
 ## Angular coupling and exact functional norm
 
 The [spin-coupled analysis](../work/spin-coupled-route.md) tests several full-domain alternatives to the failed polynomial candidates. If an angular weight is nonnegative both as a function and in every Fourier coefficient, with its zeroth Fourier coefficient normalized to one, its filtered mass lies between \(M_0(y)\) and \(M(y)\). Under a violating sequence, at fixed \(0<y<\sqrt3/2\), the local spin law therefore forces the same leading exponential mass, even when the filter depends on \(c\). General positive angular matrix tests can remove \(J=0,\pm1\), so this restriction does not apply to every spectrally positive filter.
@@ -478,6 +502,8 @@ An interval-count certificate does transfer to the full class: globally certifie
 The exact torus problem permits infinite spectra, unbounded integer spin, and no assumed positive infimum twist gap. None of the established partial results contradicts a hypothetical spectrum in that full class.
 
 The most concrete remaining analytic requirement is a constraint on signed angular sums with errors uniform in central charge, spin, and the derivative range actually used. The rotating wedge supplies a first-moment bound, restricted heavy spin-window entropy and exact odd derivative kernels over a nonzero rapidity interval. Common positive odd-Laguerre profiles and one geometric resummation fail the full integer-spin tail test. Independently weighted degrees, mixed Laguerre signs or interacting displacements remain possible, with positive vacuum separation still unproved. The entropy law begins at dimension ratio \(1/6\) and gives no individual-spin count. A growing-order finite elimination argument also needs a bound connecting retained level count to that range; integrality currently gives only an exponential count bound.
+
+The Fourier formulation supplies another exact finite basis and a single-product sign restriction on actual integer spins. Odd-degree products with a nonnegative Fourier-even factor, or signed sums with full-domain positivity, remain concrete targets. Its bounded numerical candidates failed, and the missing singular directions have no certified sign analysis.
 
 The high-order search has the exact mixed derivative subspace and working conditioned constraint generation. The tested candidates have been rejected. One resummed generator with a fixed lower thermal anchor retains a \(1/3\) barrier; multiple generators or a controlled moving limit remain open. The angular norm theorem also shows that growing bandwidth can change normalization at exponential order on a fixed height interval below one. Any seed-to-modular norm comparison used in a mixed certificate must account for this cancellation; continuous-dimension and full-tail positivity still require proof. The quantitative crossing theorem controls some errors at order proportional to \(c\), but supplies no strict separation from the feasible high-gap relaxation and no order bound for a certificate.
 
