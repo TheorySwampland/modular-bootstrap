@@ -18,6 +18,8 @@ Research started on 2026-09-11. No complete proof or admissible counterexample h
 * [Research log](work/research-log.md) records decisions, progress, and the next unresolved question.
 * [Thermal control](work/thermal-control.md) gives the exact first-moment identity, uniform vacuum bound, elliptic absolute-mass asymptotic, and quantified tail estimate.
 * [Source audit](work/source-audit.md) verifies the applicable published baseline and identifies the missing steps in stronger claims.
+* [Angular route](work/analytic-route.md) proves the finite elliptic derivative obstruction and an exact integer witness for the second-order truncation.
+* [Construction route](work/construction-route.md) proves eligibility obstructions for products, standard orbifolds, finite character spans, and fixed-normalization continuum limits.
 * `work/` contains derivations, source checks, and rejected approaches.
 * `output/` will contain the reviewed result and its precise limitations.
 
