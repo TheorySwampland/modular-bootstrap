@@ -944,6 +944,51 @@ At every fixed \(c>1\), exact thermal crossing instead gives \(M(y)\sim y^{-1}e^
 
 An interval-count certificate does transfer to the full class: globally certified upper and lower functionals can bound a finite spin-resolved count between two numbers containing no nonnegative integer. Constructing such certificates uniformly at large \(c\), with justified tails and sufficient absolute precision, remains unresolved. The reviewed low-central-charge numerical literature supplies no such asymptotic certificate.
 
+The [nonlinear integer theorem](../work/nonlinear-source-route.md) supplies exact improvements to positive real-weight bounds. Define
+
+\[
+\mathcal M(\beta)=\sum_\alpha d_\alpha e^{-\beta\Delta_\alpha},
+\qquad
+\mathcal E(\beta)=\sum_\alpha d_\alpha\Delta_\alpha e^{-\beta\Delta_\alpha}.
+\]
+
+For a lower gap \(g>0\), put \(L=e^{-\beta g}\), \(k=\lfloor\mathcal M(\beta)/L\rfloor\), and \(\theta=\mathcal M(\beta)/L-k\in[0,1)\). Expanding each integer multiplicity into unit entries and applying convex concentration gives, for every \(\beta>0\) and real \(p>1\),
+
+\[
+\begin{aligned}
+\mathcal E(\beta)&\geq
+g\mathcal M(\beta)+\frac L\beta\,\theta\log(1/\theta),\\
+\mathcal M(p\beta)&\leq
+L^{p-1}\mathcal M(\beta)-L^p(\theta-\theta^p).
+\end{aligned}
+\]
+
+The logarithmic correction is zero at \(\theta=0\). All-temperature convergence justifies the infinite-list limit. These bounds are sharp among integer spectra with only the prescribed thermal mass and lower gap: \(k\) unit entries at \(g\) and at most one remaining entry suffice, with spin zero if desired. This is kinematic sharpness, not modular feasibility. A real multiplicity \(3/2\) at \(g\) violates both improvements, so a real lower bound \(d_\alpha\geq1\) is insufficient.
+
+The exact self-dual identity is \(\mathcal E(2\pi)=(a+b)\mathcal M(2\pi)+A_c\), with the complete null-subtracted \(A_c\) defined above. It yields the nonlinear necessary condition
+
+\[
+(g-a-b)\mathcal M(2\pi)
++\frac{e^{-2\pi g}}{2\pi}\,
+\theta_0\log(1/\theta_0)\leq A_c,
+\qquad
+\theta_0=\{e^{2\pi g}\mathcal M(2\pi)\},
+\]
+
+for every admissible spectrum with gap at least \(g>a+b\). Braces denote fractional part. The positive real-measure inequality is recovered by dropping the second term.
+
+Under a fixed violating gap \(g\geq(1/12+\varepsilon)c\), at fixed \(\beta=2\pi y\), \(0<y<1\), let \(D_\beta=L\theta\log(1/\theta)/\beta\). The thermal law gives the upper envelope
+
+\[
+0\leq\frac{D_\beta}{\mathcal M(\beta)}
+\leq\frac1{e\beta}
+\exp\!\left\{-c\left(\frac{\pi}{6y}+2\pi\varepsilon y\right)+o(c)\right\}.
+\]
+
+The two-temperature improvement is at most \((p-1)p^{-p/(p-1)}L^p\). Either correction can vanish, and leading exponential thermal data do not locate the fractional-part bands: resolving them needs absolute mass precision on the scale \(L\). These estimates delimit the two displayed cuts, not every nonlinear use of integrality.
+
+The source mechanism agrees with the two-coordinate integer geometry in [Chiang–Huang–Huang–Li–Rodina–Weng, arXiv:2308.11692v3, §5](https://arxiv.org/html/2308.11692v3); its higher-dimensional boundary pattern is conjectural. The note's bounded primary-source update, checked on 12 September 2026, distinguishes finite extremal flows, diagonal neural reconstruction and continuous higher-genus densities from a full-class large-\(c\) gap result. None of the inspected updates supplies the missing proof or counterexample. This is a conclusion about those checked sources, and the applicable verified published baseline above is unchanged.
+
 ## Remaining gap and next direction
 
 The exact torus problem permits infinite spectra, unbounded integer spin, and no assumed positive infimum twist gap. None of the established partial results contradicts a hypothetical spectrum in that full class.
@@ -954,7 +999,7 @@ The Fourier formulation supplies another exact finite basis and a single-product
 
 Every sublinear order schedule \(D(c)=o(c)\), eventually at least three, now has sharp positive integer mixed-jet relaxation gap slope \(1/6\). A uniform lower bound in a small linear order band quantifies the gap loss by \(100\sqrt{a(D+\log a)}\). A proof using only the finite mixed jet must therefore reach a positive linear order scale, or use additional information outside those constraints. Fixing every moment of the continuous vacuum reference has a strict fractional support loss at each positive linear ratio, with a separate positive real-spin quadrature lower bound in an explicit range. That result fixes even moments which actual crossing leaves free; neither its localizers nor their tested direct odd projections supply an actual jet upper certificate. The quantitative crossing theorem controls some errors at order proportional to \(c\), but supplies neither strict separation from the high-gap relaxation nor a sufficient order bound. The conditioned numerical candidates remain rejected. One resummed generator with a fixed lower thermal anchor retains a \(1/3\) barrier; multiple generators or their controlled moving limits remain open. Growing angular bandwidth can also change normalization at exponential order on a fixed height interval below one. Any seed-to-modular norm comparison used in a mixed certificate must account for that cancellation, and full-domain positivity still requires proof.
 
-The scalar route has a stronger lower norm bound and proves that every measurable exact packet annihilator with ordinary absolute full-scalar action vanishes almost everywhere at \(c\geq7\). Its certification ceiling covers all scalar vacuum denominators on fixed compact height intervals; coefficient optimization there cannot exclude arbitrarily small margins with the available norm upper bound. It still needs an upper estimate using physical spectral information or a different functional. Fixed finite cusp evaluations with the thermal derivative and fixed anchors admit exact integer witnesses at physical sampled precision. One anchor approaching one at any positive rate still has sharp slope \(1/6\); some growing coalescing collections retain it too. These results leave controlled growing collections at prescribed scales and coupling entire arcs to signed spectral redistribution open. Separate positive models match leading rational-arc profiles, while every nonnegative additive repair of their specified finite-denominator baseline fails the absolute thermal allowance at sufficiently small fixed height. All the comparison models are nonmodular. For integer averaging at fixed \(0<y<1/2\), the window floor adds no leading exponential restriction at subexponential times; exponentially long averaging or globally precise interval counts remain possible directions.
+The scalar route has a stronger lower norm bound and proves that every measurable exact packet annihilator with ordinary absolute full-scalar action vanishes almost everywhere at \(c\geq7\). Its certification ceiling covers all scalar vacuum denominators on fixed compact height intervals; coefficient optimization there cannot exclude arbitrarily small margins with the available norm upper bound. It still needs an upper estimate using physical spectral information or a different functional. Fixed finite cusp evaluations with the thermal derivative and fixed anchors admit exact integer witnesses at physical sampled precision. One anchor approaching one at any positive rate still has sharp slope \(1/6\); some growing coalescing collections retain it too. These results leave controlled growing collections at prescribed scales and coupling entire arcs to signed spectral redistribution open. Separate positive models match leading rational-arc profiles, while every nonnegative additive repair of their specified finite-denominator baseline fails the absolute thermal allowance at sufficiently small fixed height. All the comparison models are nonmodular. The exact nonlinear integer mass-and-energy and two-temperature cuts also require information beyond the leading thermal law: their fractional-part corrections have exponentially small upper envelopes and may vanish. Joint modular constraints that exclude the allowed fractional-part bands, or higher-coordinate integer inequalities with a controlled larger effect, remain concrete targets. For integer averaging at fixed \(0<y<1/2\), the window floor adds no leading exponential restriction at subexponential times; exponentially long averaging or globally precise interval counts remain possible directions.
 
 The construction route has an actual normally convergent signed modular completion with both exact Virasoro vacuum rows for every integer \(K\geq2\). Its chosen function has a certified negative first thermal coefficient. For this summable metric-displacement class, the integer-flux theorem now shows that primary positivity would automatically provide a locally finite integer all-temperature spectrum; the exact rows would then establish admissibility. Proving that positivity and a fixed-margin asymptotic gap remains unresolved. The compact scalar-perturbation sequence now has a complete isolated negative dipole for every integer charge. Shears preserve a larger scalar sublattice and give an improved empty band, but the dyadic version with exponential transport has a proved negative shrinking-test limit at dimension one half. Merely summable shear classes, different metrics and compensating modular corrections remain unexcluded. The separate identifying-band theorem excludes its specified compact curves; it is not promoted to identification of the entire parameter distribution of the exact-row sequence. Accumulating disjoint nonzero-charge endpoint spectra can telescope to a positive Narain model, so endpoint support comparison alone cannot exclude a signed repair. Finite KM repairs, the tested integral diagonal Weil limits, enhanced A-series automorphism projections, positive fixed-dimensional row limits and the specified finite signed Hecke constructions retain their proved obstructions. At fixed output charge, absolute variation excludes the isolated row from ordinary infinite Hecke sums of strict torus seeds when the untouched degree-one \(D\) ingredient is absent; if included, its aggregate coefficient must be one. Cancellation within grouped differences lies outside that variation hypothesis. No successful positive high-gap repair or full-class counterexample has been obtained.
 
