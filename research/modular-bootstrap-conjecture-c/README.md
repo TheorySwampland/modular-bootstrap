@@ -10,7 +10,7 @@ The target is
 
 ## Status
 
-The [reviewed result](output/result.md) records ongoing progress on 2026-09-11. Conjecture C remains unresolved. The work includes exact high-order modular constraints, reviewed obstructions to simple functional families, angular consequences of a hypothetical counterexample, and numerical candidate searches with explicit failed checks.
+The [reviewed result](output/result.md) records ongoing progress on 2026-09-12. Conjecture C remains unresolved. The work includes exact high-order modular constraints, reviewed obstructions to simple functional families, angular consequences of a hypothetical counterexample, and numerical candidate searches with explicit failed checks.
 
 ## Record
 
@@ -28,6 +28,8 @@ The [reviewed result](output/result.md) records ongoing progress on 2026-09-11. 
 * [Infinite theta route](work/infinite-theta-route.md) gives an exact delayed integer expansion of the vacuum row and bounds increasing-index integral Weil pairings, with a counterexample to overextending the pairing hypothesis.
 * [Indefinite theta route](work/indefinite-theta-route.md) constructs a positive integer modular limit beyond those pairing bounds, identifies its surviving oscillator chiral primaries, and derives coefficient-cone and inertia conditions for a different vacuum completion.
 * [Oscillator correction](work/oscillator-correction-route.md) tests signed removal of chiral states, proves an invariant weight-four primary for all enhanced \(A_{N-1}\) automorphisms with \(N\geq4\), and constrains connected-singlet row mixing under uniform vacuum projection.
+* [Modular vacuum limit](work/modular-vacuum-limit-route.md) exhibits a modular failure of projection continuity, proves persistence of positive chiral mass in fixed finite-dimensional row spaces that omit the isolated vacuum and characterizes chiral collisions in strict gap families.
+* [Signed Hecke route](work/hecke-vacuum-route.md) excludes the exact isolated vacuum from every finite homogeneous signed Hecke construction at covering degree at least two, through a general cycle-product row theorem.
 * [Mixed evaluation route](work/mixed-evaluation-route.md) proves the \(1/3\) barrier for a fixed thermal evaluation pair plus elliptic derivatives of sublinear order.
 * [Exact elliptic basis](work/elliptic-basis.md) derives the allowed Laguerre product space and factorized vacuum row for high-order searches.
 * [Fourier product route](work/fourier-product-route.md) expresses the full finite parity-averaged \(S\)-derivative space through rotated Fourier partners, retains the mixed chiral sector, and proves single-product tail restrictions.
