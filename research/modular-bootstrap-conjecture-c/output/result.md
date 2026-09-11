@@ -135,6 +135,32 @@ with \(\kappa>0\) depending on the compact set. Its primary mass is bounded on e
 
 The comparison explicitly fails the cusp at \(1/2\), so it is not modular and no exact thermal derivative identity is asserted for it. It shows the limit of the asymptotic data actually matched, not of every rotating crossing constraint. For the direct positive-temperature vacuum saddle, \(z_L^*z_R^*=a/\sqrt{E^2-J^2}\); access to the hot domain requires \(\sqrt{E^2-J^2}>a\). A denominator-\(q\) saddle has a cold modular image only if \(\sqrt{E^2-J^2}>q^2a\), giving limiting dimension ratio at least \((1+q^2)/12\), with further rapidity restrictions where applicable. This calculation does not justify a contour deformation or exclude a differently controlled oscillatory argument. The note separately audits the large-\(c\) scope and additional low-twist hypotheses of the inspected primary literature.
 
+## Independent rotating degree and projected multiplication
+
+The [mixed rotating investigation](../work/mixed-rotating-route.md) allows a different real even compactly supported finite signed rapidity measure \(\mu_n\) at each Laguerre degree. With \(E=\Delta-a\), define
+
+\[
+f_n(t)=e^{-t}L_n^{(0)}(2t),\qquad
+t_u=2\pi(E\cosh u-J\sinh u),\qquad
+K(E,J)=\sum_n\int f_n(t_u)\,d\mu_n(u).
+\]
+
+These finite-measure representations are injective on every allowed integer-spin primary tail. If \(K\) is nonnegative there and \(N\) is its highest nonzero degree, integer-spin localization forces \((-2)^N\mu_N/N!\) to be a nonnegative measure. In particular, an odd top degree has \(\mu_N\leq0\), while this argument does not fix the signs of lower measures. This is a necessary condition, not a classification of all positive functionals. Compact distributions involving derivatives are outside this injectivity theorem. Even rapidity measures make the Fourier-odd projection \(\Pi_-=(1-\mathcal F)/2\) retain precisely the odd degrees, so those degrees give exact modular derivative functionals.
+
+For smooth compact rapidity densities, the note derives an exact recurrence for multiplication by \((2\pi)^2(E^2-J^2)\) followed by \(\Pi_-\). For example,
+
+\[
+\Pi_-\!\left[(2\pi)^2(E^2-J^2)
+\int b(u)f_1(t_u)\,du\right]
+=\int\left[\frac32b(u)f_3(t_u)+(b(u)-b''(u))f_1(t_u)\right]du.
+\]
+
+The positive physical multiplier \(\Delta^2-J^2=4h\bar h\) does not itself preserve the Fourier-odd space for any nonzero finite odd-degree family of compact \(C^2\) densities: its highest forbidden even-degree coefficient cannot cancel. Projection restores modular parity but can destroy primary positivity. Starting from the positive tail kernel \(-f_1(2\pi E)\), one projected multiplication is negative at actual integer spins \(J\to\infty\), \(E=J-a/2\), where \(\bar h=a/4>0\). Smooth compact approximations give the same failure at a fixed such witness, even for a proposed gap \((1/12+\varepsilon)c\). Thus a scalar or real-momentum test does not cover the physical tail with \(E<|J|\).
+
+Let \(\mathscr L=\Pi_-\circ[(\Delta^2-J^2)\cdot]\) on the Fourier-odd space. Every odd iterate \(\mathscr L^m[-f_1(2\pi E)]\) has an eventual negative integer-spin tail, for arbitrary finite odd \(m\), including \(m\) depending on \(c\). A separate exact vacuum theorem covers all iterates, including even \(m\): for \(c\geq25\), every nonzero finite nonnegative combination of \(\mathscr L^m[-\sum_{n\ {\rm odd}}\alpha_n f_n(2\pi E)]\), with \(\alpha_n\geq0\) and a nonzero seed, has strictly negative full vacuum action. At imaginary momenta, the conjugated operator preserves nonnegative polynomial coefficients; the four null-subtracted vacuum rows form a strictly negative mixed-difference integral.
+
+The latter theorem concerns the specified atomic zero-rapidity seeds, with arbitrary finite iteration order and nonnegative coefficients. It does not assert the same sign for general rapidity-dependent seeds or signed combinations. Iterating the atomic construction may require compact distributions rather than finite measures in rapidity; the note keeps that distinction separate from injectivity, and its smooth approximations depend on the chosen iteration and witness. These results exclude the tested positivity-preserving shortcuts without eliminating general independently weighted signed functionals.
+
 ## Exact limitation of the elliptic derivative method
 
 Fix \(c\) and any finite derivative order. A primary's contribution to a real finite derivative functional at \(\rho=-1/2+i\sqrt3/2\), combined with one at \(i\), has the form
@@ -210,6 +236,34 @@ The mixed chiral region \(0<E<|J|<E+a\) is essential: there \(z_-= \overline{z_+
 The [bounded numerical test](../work/fourier-functional-experiment.md) searches the symmetric odd-total-degree Laguerre product basis at \(c=48,96\), with proposed gap \(c/12+0.01c\). Degree 15 returns zero optimizers in its full 36-dimensional numerical basis. Degree 25 retains only 89 and 88 of 91 singular directions, respectively, and produces positive sampled vacuum objectives; both reconstructed polynomials fail fresh primary checks. Independent 100-digit real-polynomial evaluation and a separate 125-digit direct Laguerre calculation confirm scalar cancellation ratios \(-0.5547411\) and \(-0.3216433\). Reconstructed training residuals also reveal numerical loss. A degree-three larger-gap control passes its sampled checks.
 
 These five one-thread cases took about 1.02 seconds of recorded case time, with cumulative peak RSS about 232 MB. No tested target candidate is a certificate. A zero optimizer, discarded singular directions, or a sampled control gives neither exact infeasibility nor global positivity. The retained script, raw coefficients and independent sign checks make the failures reproducible without extending the earlier elliptic search.
+
+The [Fourier quotient analysis](../work/fourier-quotient-route.md) gives an exact integral for the full null-subtracted vacuum. Write \(u(r)=e^{-\pi r^2}A(r^2)\), \(v(r)=e^{-\pi r^2}B(r^2)\), with Fourier parities \(+1,-1\), real polynomials and nonzero \(A\geq0\) on \([0,\infty)\). For \(R=B/A\), set
+
+\[
+W_a(x)=\cosh(2\pi\sqrt a\,x)-\cosh(2\pi\sqrt{a-2}\,x),\qquad
+\Gamma_a(r,t)=W_a((r+t)/\sqrt2)W_a((r-t)/\sqrt2).
+\]
+
+The second hyperbolic cosine is understood by its entire continuation when \(a<2\). Then \(\Gamma_a\geq0\) on real coordinates for every \(a>0\), and the exact product vacuum action is
+
+\[
+\Lambda^{\rm vac}
+=4\iint_{\mathbb R^2}u(r)v(t)\Gamma_a(r,t)\,dr\,dt
+=4\iint_{\mathbb R^2}R(t^2)u(r)u(t)\Gamma_a(r,t)\,dr\,dt.
+\]
+
+The polynomial expression interprets the quotient at zeros of \(A\). These absolutely convergent integrals already contain every vacuum null term; no additional null multipliers are inserted. The weight is positive, but it includes continuous spins and energies below the proposed gap, so integrating the primary sign against it would extend that sign beyond its proved domain.
+
+For \(a\geq1\), equivalently \(c\geq13\), the Taylor coefficients of \(W_a\) are nonnegative. Define \(D=r\partial_r+1/2\) and \(T=r^2+(4\pi^2)^{-1}\partial_r^2\). If \(v\) is a finite nonnegative combination of odd-length ordered words in \(D,-T\) applied to \(u\), then \(\Lambda^{\rm vac}\leq0\). Integration by parts reverses each word, and rotation cancels terms of odd coordinate parity; the retained operators preserve nonnegative Taylor coefficients. This excludes the whole stated cone at arbitrary finite degree, even growing with \(c\), without assuming primary positivity.
+
+Signed coefficients change the result. For \(u=e^{-\pi r^2}\), the choice \(v=-T^3u+M Tu\) has positive exact vacuum action when \(M\) exceeds an explicit positive vacuum ratio. Its primary polynomial satisfies
+
+\[
+H(E,J)=128E^3-96EJ^2+O_M(E^2+J^2+E+1)
+\geq32E^3-O_{a,M}(E^2+E+1)
+\]
+
+throughout \(|J|<E+a\). Hence it is positive above some finite threshold, uniformly over all allowed spins, and gives a valid finite-gap certificate at each fixed \(c\geq13\). Neither the required \(M\) nor that threshold has a near-C asymptotic estimate here. The example proves that the cone obstruction cannot extend to every Fourier product merely by linear spanning. General signed quotients and sums still require exact vacuum separation together with full-domain positivity at the desired gap scale.
 
 ## Angular coupling and exact functional norm
 
@@ -619,9 +673,9 @@ An interval-count certificate does transfer to the full class: globally certifie
 
 The exact torus problem permits infinite spectra, unbounded integer spin, and no assumed positive infimum twist gap. None of the established partial results contradicts a hypothetical spectrum in that full class.
 
-The most concrete remaining analytic requirement is a constraint on signed angular sums with errors uniform in central charge, spin, and the derivative range actually used. The rotating wedge supplies a first-moment bound, restricted heavy spin-window entropy and exact odd derivative kernels over a nonzero rapidity interval. Common positive odd-Laguerre profiles and one geometric resummation fail the full integer-spin tail test. Independently weighted degrees, mixed Laguerre signs or interacting displacements remain possible, with positive vacuum separation still unproved. The entropy law begins at dimension ratio \(1/6\) and gives no individual-spin count. A growing-order finite elimination argument also needs a bound connecting retained level count to that range; integrality currently gives only an exponential count bound.
+The most concrete remaining analytic requirement is a constraint on signed angular sums with errors uniform in central charge, spin, and the derivative range actually used. The rotating wedge supplies a first-moment bound, restricted heavy spin-window entropy and exact odd derivative kernels over a nonzero rapidity interval. Common positive odd-Laguerre profiles and one geometric resummation fail the full integer-spin tail test. Independent finite rapidity measures have a necessary top-degree sign, and exact projected multiplication supplies a recurrence, but projection need not preserve primary positivity. Nonnegative combinations of the specified atomic iterates all fail the exact vacuum test. More general signed degree weights and interacting rapidity profiles remain possible. The entropy law begins at dimension ratio \(1/6\) and gives no individual-spin count; a positive integer comparison with gap slope \(1/6\) reproduces the full hot rotating asymptotic and corresponding iterated entropy limits while failing modularity. A direct rational vacuum saddle does not lower that boundary. A growing-order finite elimination argument also needs a bound connecting retained level count to that range; integrality currently gives only an exponential count bound.
 
-The Fourier formulation supplies another exact finite basis and a single-product sign restriction on actual integer spins. Odd-degree products with a nonnegative Fourier-even factor, or signed sums with full-domain positivity, remain concrete targets. Its bounded numerical candidates failed, and the missing singular directions have no certified sign analysis.
+The Fourier formulation supplies another exact finite basis and a single-product sign restriction on actual integer spins. Its full vacuum is now an exact positive-weight quotient integral. Nonnegative odd-word combinations of the stated differential operators fail the vacuum sign at every finite degree. A signed cubic does give a globally valid finite-gap certificate at fixed charge, but has no established near-C scale. General signed quotients or sums with full-domain positivity remain concrete targets. The earlier bounded numerical candidates failed, and the missing singular directions have no certified sign analysis.
 
 The high-order search has the exact mixed derivative subspace and working conditioned constraint generation. The tested candidates have been rejected. One resummed generator with a fixed lower thermal anchor retains a \(1/3\) barrier; multiple generators or a controlled moving limit remain open. The angular norm theorem also shows that growing bandwidth can change normalization at exponential order on a fixed height interval below one. Any seed-to-modular norm comparison used in a mixed certificate must account for this cancellation; continuous-dimension and full-tail positivity still require proof. The quantitative crossing theorem controls some errors at order proportional to \(c\), but supplies no strict separation from the feasible high-gap relaxation and no order bound for a certificate.
 
