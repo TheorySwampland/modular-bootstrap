@@ -225,6 +225,26 @@ The [numerical campaign](../work/linear-order-experiment.md) tested that mixed s
 
 The [fixed-subspace continuation](../work/elliptic-cut.md) added those actual negative points while keeping the initial coordinate transform fixed. After the first 80 cuts, the degree-48 lift fell from \(3.86942\) to \(0.810820\), below the required value one. Five iterations ended at \(0.143850\); the full-rank degree-24 trial stayed below one throughout. Fresh grids and local minimization still rejected both final polynomials. The omitted degree-48 directions remain untested, and the floating-point optima do not establish exact infeasibility.
 
+## Sharp fixed-order relaxation
+
+The [finite-jet theorem](../work/finite-jet-route.md) treats the entire mixed angular and thermal derivative space at \(i\), rather than a chosen functional family. Fix the total derivative order \(D\). Retain every spectral axiom of the torus class, including integer spin, positive integer multiplicity, strict positive chiral weights, local finiteness and all-temperature convergence, but replace full \(S\) crossing by its Taylor coefficients through order \(D\). Exact \(T\) invariance is retained. Let \(G_D(c)\) be the gap supremum in this relaxation, allowing finite or infinite primary lists and including zero.
+
+For every fixed \(D\) and every sufficiently large real \(c\), finite witnesses with at most \(2\binom{D+2}{2}\) labeled primary terms have gap at least \(2a-a^{2/3}\). For every fixed \(D\geq3\), a matching scalar cubic gives
+
+\[
+2a-a^{2/3}\leq G_D(c)\leq2a+O(1),
+\qquad
+\lim_{c\to\infty}\frac{G_D(c)}c=\frac16.
+\]
+
+The same limit holds if the supremum is restricted to finite primary support. No symmetry of the physical class is assumed: with \(\ell_n(z)=L_n^{(-1/2)}(2\pi z)\), the proof matches every unsymmetrized Laguerre product \(\ell_p(E+J)\ell_q(E-J)\) with odd \(p+q\leq D\).
+
+The continuous starting point is the positive \(S\)-image of the exact vacuum. Its canonically weighted joint density, centered at \(E=a,J=0\) and scaled by \(\sqrt a\), converges with every fixed moment to a nonsingular two-dimensional Gaussian. Integer-spin periodization changes those moments exponentially little. Truncating to \(|E-a|,|J|\leq a^{2/3}\) loses only a moderate-deviation tail. A uniformly invertible Gram matrix then corrects every polynomial moment through degree \(D\) while preserving positivity.
+
+A second positive moment correction reserves explicit interpolation nodes before finite cubature. Their normalized thermal weights are bounded below by an inverse power of \(a\). After rounding physical multiplicities to positive integers, the reserved energies correct the exponentially small error exactly: the polynomial operator \(a^{-1/2}\partial_X-2\pi\) is invertible, so the energy Jacobian has a controlled inverse. The gap survives these shifts. The first and third scalar derivative rows supply the upper bound, also for infinite support by absolute convergence.
+
+The finite witnesses fail full thermal modularity: at fixed constructed \(c\), their reduced sum is \(O(\sqrt y)\) as \(y\downarrow0\), while the modular vacuum image grows as \(y^{-1/2}e^{2\pi a/y}\). The theorem therefore identifies a sharp limitation of every fixed finite mixed jet, including integer multiplicity constraints, without proving C or excluding derivative orders growing with \(c\). Its versioned source discussion distinguishes the known scalar fixed-order asymptotic from the full mixed integer construction proved here.
+
 ## Fourier product formulation and bounded test
 
 The [Fourier product note](../work/fourier-product-route.md) adapts a spinning sphere-packing construction to the Virasoro vacuum using entire Gaussian polynomials. For a real polynomial \(P\), define \(Q=\mathscr FP\) by
@@ -469,7 +489,21 @@ The upper bound holds even for positive measures: the ratio of the thermal cross
 
 Unlike the earlier finite witness, these spectra obey the exact derivative mass bound. They therefore attain the physical absolute transformed-heavy error estimate at every sampled cusp point, as well as exact crossing there. They match no open arc and fail full modularity. Each fixed system has optimal slope greater than \(1/6\); the infimum over fixed anchors approaching one is \(1/6\). No uniform theorem is claimed for anchors moving with \(c\), and endpoint attainment at finite \(c\) is not needed.
 
-The same note proves a separate obstruction to every nonnegative additive repair of the specified gap-truncated finite-denominator signed continuum, with fixed \(Q\geq2\) and \(E_0=\varepsilon c+1/12\). At odd integer spins with \(J/c\to j>\varepsilon\), its negative edge has integrated mass of exponential rate \(\pi\sqrt{j/24}\) per \(c\). Any nonnegative addition making the measure positive must cover this edge. Its reduced thermal mass \(\mathcal H_c(y)\) consequently satisfies
+The [moving-anchor theorem](../work/moving-anchor-route.md) closes the single-anchor limit left outside that fixed-height argument. Let \(0<U(c)<1\), \(U(c)\to1\), and \(s_c=-\log U(c)>0\). With the exact first derivative and the crossing pair at \(U(c)\), even while retaining any fixed finite hot cusp system of the preceding type, the gap supremum satisfies
+
+\[
+a+R_c-O(a^{-1})\leq G_{\rm mov}(c)\leq a+R_c,
+\qquad R_c=a+O(1+a s_c),
+\qquad \frac{G_{\rm mov}(c)}c\longrightarrow\frac16.
+\]
+
+Here \(R_c\) is the unique large root of the exact derivative-normalized anchor equation specified in the note. This holds for every positive approach rate, including rates faster than any exponential. Subtracting the redundant derivative and dividing by the kernel derivative at \(R_c\) gives a uniformly almost affine second equation. Two scalar energies at \(R_c\pm a^{-1}\) admit positive weights, and their energy Jacobian costs only \(O(a)\); integer rounding is then corrected exactly. The apparent \(c^{-1/2}\) obstruction of the earlier separated-tier construction is therefore a conditioning artifact.
+
+The root offset changes on the scale \(a s_c\). Writing \(d_{\rm vac}=2e^{-2\pi}/(1-e^{-2\pi})\), one has \(R_c-a\to d_{\rm vac}+2/\pi\) when \(a s_c\to0\), whereas \(R_c-a/U(c)\to d_{\rm vac}+1/\pi\) when \(a s_c\to\infty\). The note gives the uniform finite crossover formula and keeps cancellation between opposite exponential branches, essential for arbitrary approach rates. Strict \(U(c)<1\) matters: at exactly one the crossing pair is an identity.
+
+For each fixed number of coalescing anchors, Newton divided differences turn the exact crossing evaluations into an analytic deformation of odd derivative rows. The reserved energy Jacobian in the finite-jet theorem then gives exact integer witnesses within a charge- and order-dependent radius. Diagonalization supplies some increasing anchor count and uniformly coalescing heights with gap slope \(1/6\). It does not prescribe either growth rate, and the higher derivative identities at the undeformed point need not remain exact. All these witnesses are finite and explicitly nonmodular.
+
+The cusp-coupling note also proves a separate obstruction to every nonnegative additive repair of the specified gap-truncated finite-denominator signed continuum, with fixed \(Q\geq2\) and \(E_0=\varepsilon c+1/12\). At odd integer spins with \(J/c\to j>\varepsilon\), its negative edge has integrated mass of exponential rate \(\pi\sqrt{j/24}\) per \(c\). Any nonnegative addition making the measure positive must cover this edge. Its reduced thermal mass \(\mathcal H_c(y)\) consequently satisfies
 
 \[
 \liminf_{c\to\infty}\frac1c\log\mathcal H_c(y)
