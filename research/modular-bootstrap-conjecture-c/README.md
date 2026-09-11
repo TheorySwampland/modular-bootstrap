@@ -21,6 +21,8 @@ The [reviewed result](output/result.md) records the first exploration, completed
 * [Angular route](work/analytic-route.md) proves the finite elliptic derivative obstruction and an exact integer witness for the second-order truncation.
 * [Construction route](work/construction-route.md) proves eligibility obstructions for products, standard orbifolds, finite character spans, and fixed-normalization continuum limits.
 * [Mixed evaluation route](work/mixed-evaluation-route.md) proves the \(1/3\) barrier for a fixed thermal evaluation pair plus elliptic derivatives of sublinear order.
+* [Exact elliptic basis](work/elliptic-basis.md) derives the allowed Laguerre product space and factorized vacuum row for high-order searches.
+* [Linear-order route](work/linear-order-route.md) excludes radial and separable shortcuts at arbitrary finite order and identifies genuinely mixed candidates.
 * [Numerical illustration](work/elliptic-witness.md) supplies a standard-library Python experiment, saved integer multiplicities, and explicit residuals for an elliptic truncation.
 * [Verification](work/verification.md) distinguishes independent proof review, numerical evidence, and source-integrity checks.
 * `work/` contains derivations, source checks, and rejected approaches.
