@@ -33,7 +33,10 @@ The [reviewed result](output/result.md) records ongoing progress on 2026-09-11. 
 * [Chiral boundary limit](work/chiral-boundary-limit.md) constructs strict integer finite truncations converging to a modular chiral limit, demonstrating the remaining nonclosure at fixed central charge.
 * [Angular integral route](work/angular-integral-route.md) proves a local spin law and a necessary exponential modular-remainder rate for a hypothetical counterexample.
 * [Remainder rate](work/remainder-rate-route.md) localizes the full rate to a compact region and expresses a weaker sufficient criterion using an exact scalar norm identity.
+* [Scalar positivity](work/scalar-positivity-route.md) strengthens the necessary projected norm rate through a bounded functional with a sign fixed by the spectral gap.
 * [Scalar crossing route](work/scalar-crossing-route.md) quantifies the negative scalar-density correction required below a violating gap and audits the remaining source assumptions.
+* [Integral scalar functional](work/scalar-functional-route.md) proves decay and exact-cancellation obstructions for specified radius and height integral classes, and records a failed Gaussian smoothing attempt.
+* [Integer transform route](work/integer-transform-route.md) proves a quadratic integer bound, its limitation at subexponential averaging times, and the failure of tempered Fourier classification for the primary counting measure.
 * [Numerical illustration](work/elliptic-witness.md) supplies a standard-library Python experiment, saved integer multiplicities, and explicit residuals for an elliptic truncation.
 * [Verification](work/verification.md) distinguishes independent proof review, numerical evidence, and source-integrity checks.
 * `work/` contains derivations, source checks, and rejected approaches.

@@ -166,12 +166,14 @@ exists and is independent of the compatible cutoff shape. A gap margin \(0<\vare
 
 The [remainder analysis](../work/remainder-rate-route.md) now locates this growth more precisely. For every fixed \(Y>\max(1,(12\varepsilon)^{-1})\) and fixed cutoff \(0<\eta<1/Y\), the norm on the cusp above \(Y\) has exact exponential rate \(\pi/(6Y)\). Consequently, for \(0<\varepsilon<1/12\), the full rate \(\Gamma\) equals its rate on the fixed compact region below \(Y\).
 
-A weaker sufficient criterion only uses the orthogonal projection \(\Pi_{\mathrm{nc}}\) onto the constant and Eisenstein components. Define \(\Gamma_{\mathrm{nc}}\) by the same successive limits as \(\Gamma\), replacing \(R\) by \(\Pi_{\mathrm{nc}}R\). The reviewed result is
+A weaker sufficient criterion only uses the orthogonal projection \(\Pi_{\mathrm{nc}}\) onto the constant and Eisenstein components. Define \(\Gamma_{\mathrm{nc}}\) by the same successive limits as \(\Gamma\), replacing \(R\) by \(\Pi_{\mathrm{nc}}R\). The [bounded scalar positivity functional](../work/scalar-positivity-route.md) strengthens the necessary rate to
 
 \[
-2\pi\varepsilon\leq\Gamma_{\mathrm{nc}}\leq\Gamma,
-\qquad 0<\varepsilon<1/12.
+\pi\sqrt{\varepsilon/3}\leq\Gamma_{\mathrm{nc}}\leq\Gamma,
+\qquad \varepsilon>0.
 \]
+
+This exceeds the previous lower bound \(2\pi\varepsilon\) for \(0<\varepsilon<1/12\). Put \(E_0=\varepsilon c+1/12\). For scalar mass \(B(t)=\sqrt t\int_{E\geq E_0}e^{-2\pi Et}\,d\mu_0(E)\), a positive shift obeys \(B(t+s)\leq\sqrt{(t+s)/t}\,e^{-2\pi E_0s}B(t)\). Integrating this inequality on a fixed height interval gives a functional bounded in the projected norm. The vacuum completion violates its sign when \(t>(12\varepsilon)^{-1/2}\), yielding the displayed rate. A fixed odd-order product of the same shifts cannot improve that exponent; arbitrary combinations and growing order are not covered by this limitation.
 
 For each ordinary square-integrable cutoff remainder, write \(m=(3/\pi)\int_{\mathcal F}R\,d\mu_{\mathrm{hyp}}\) and \(R_0(y)=\int_{-1/2}^{1/2}R(x+iy)\,dx\). The exact scalar identity is
 
@@ -181,11 +183,17 @@ For each ordinary square-integrable cutoff remainder, write \(m=(3/\pi)\int_{\ma
 +\frac12\int_0^\infty|R_0(y)-m|^2\,\frac{dy}{y^2}.
 \]
 
-Thus proving \(\Gamma_{\mathrm{nc}}=0\) for every hypothetical violating sequence in that margin range would prove C; larger margins are covered by choosing a smaller one. **This vanishing-rate estimate is unproved.** Separate positivity bounds on the actual scalar mass and the completion do not control their mean-subtracted difference in this norm.
+Thus proving \(\Gamma_{\mathrm{nc}}=0\) for every hypothetical violating sequence at each fixed \(0<\varepsilon<1/12\) would prove C; larger margins are covered by choosing a smaller one. **This vanishing-rate estimate is unproved.** Separate positivity bounds on the actual scalar mass and the completion do not control their mean-subtracted difference in this norm.
+
+The available upper estimate remains \(\Gamma_{\mathrm{nc}}\leq\pi/(6y_0)\). Combined with the stronger lower bound, it only yields the weaker gap coefficient \(7/36\), and gives no improvement on the published universal all-spin bound.
 
 The [full scalar-crossing audit](../work/scalar-crossing-route.md) makes the necessary cancellation explicit in a different, regularized completion. Put \(E=\Delta-a\). Its MWK vacuum scalar continuum is strictly positive for \(a>2,E>0\), while a violating gap makes the actual scalar measure vanish for \(0<E<\varepsilon c+1/12\). On that interval their signed difference is exactly the negative vacuum continuum. For any \(0<u_1<u_2<12\varepsilon\), the absolute correction mass on \([u_1a,u_2a]\) has exponential rate \((\pi/3)\sqrt{u_2}\) per central charge. This inverse-Laplace density rate is not an automorphic norm rate.
 
 The audit also bounds a transformed heavy contribution uniformly and identifies the unproved Mellin interchange and central-charge-dependent spectral amplitudes in the inspected scalar formulas. Neither the negative correction nor those amplitudes has been ruled out by the torus assumptions. The regularized MWK remainder is distinct from the ordinary cutoff remainder in the norm identity above.
+
+The [integral-functional investigation](../work/scalar-functional-route.md) rules out two specified repairs of the logarithmic scalar kernel. With \(t=2\pi\sqrt{2E}\), a compactly supported real-radius distribution cannot produce a nonzero kernel admitting a pointwise exponential majorant with decay rate strictly greater than one. Noncompact signed radius measures with the stated finite logarithmic-square moment cannot even satisfy \(\int_1^\infty e^{Bt}|K(t)|\,dt<\infty\) for \(B>1\). The noncompact theorem obstructs absolute pairing with the continuous Cardy tail for \(c>7\); it does not prove divergence for every individual discrete scalar spectrum. An explicit Gaussian weight cancels the unknown constant and yields an eventually positive kernel, but its tail fails that absolute-convergence test.
+
+Compactly supported height functionals instead give exponential decay in \(E\) and a finite exact vacuum action. However, exact annihilation of every smooth Eisenstein packet forces such a functional to vanish: its entire Mellin transform has finite exponential type, while the scattering poles would impose zeros of order \(R\log R\) inside radius \(R\). The theorem concerns cancellation over the full packet space, which has not been identified with the space of physical remainders. It leaves inequalities using physical overlap information, noncompact height weights, and other operator classes open.
 
 ## Construction obstruction
 
@@ -215,9 +223,36 @@ are linearly independent: after the vacuum projection, each transformed vacuum h
 
 These are restrictions on the stated completion families at every fixed \(c>1\), not a general no-go theorem for infinite spectra. The weighted vacuum-orbit obstruction likewise concerns nonnegative multiples of the vacuum images; it does not exclude a different seed or a regularized construction with independently verified spectral coefficients.
 
-The [spinning-seed investigation](../work/spinning-seed-route.md) directly tests one regularized alternative. A seed can have total dimension above \(a+\varepsilon c\) while one chiral weight is below \(a/2\); its induced scalar continuum can be negative near threshold, so positivity of seed weights is insufficient for a termwise obstruction. Nevertheless, each fixed seed induces an entire scalar density. After a common normalization of its Taylor coefficients, every seed with \(E\geq0\) has a generating function holomorphic near the positive axis, whereas the vacuum contribution has a nonzero simple pole at \(z=1/(2a)\). This proves the finite-correction statement in the table, for every \(a>0\), even with signed weights and a number of seeds depending on \(c\).
+The [spinning-seed investigation](../work/spinning-seed-route.md) directly tests one regularized alternative. A seed can have total dimension above \(a+\varepsilon c\) while one chiral weight is below \(a/2\); its induced scalar continuum can be negative near threshold, so positivity of seed weights is insufficient for a termwise obstruction. Nevertheless, each fixed seed induces an entire continuous scalar density, separately from its threshold atom. After a common normalization of its Taylor coefficients, every seed with \(E\geq0\) has a generating function holomorphic near the positive axis, whereas the vacuum contribution has a nonzero simple pole at \(z=1/(2a)\). This proves the finite-correction statement in the table, for every \(a>0\), even with signed weights and a number of seeds depending on \(c\).
 
 The theorem uses the specified Keller–Maloney regularization. A singular infinite resummation can change an analytic continuum into a distribution and is outside the proof. Termwise convergence of the induced densities at threshold is an additional assumption, stronger than convergence of the original thermal trace; it would rule out infinitely many positive integer seeds with a fixed positive shifted-energy margin. No infinite completion satisfying all torus conditions has been obtained.
+
+## Integer constraint and its scale
+
+The [integer-transform investigation](../work/integer-transform-route.md) groups identical primary pairs and introduces
+
+\[
+A_y(t,x)=\sum_\alpha d_\alpha e^{-2\pi y\Delta_\alpha}
+e^{2\pi i(t\Delta_\alpha+xJ_\alpha)}.
+\]
+
+The angular integral and a normalized triangular time window give the exact complete-spectrum inequality
+
+\[
+\mathcal I_T(y)
+=\frac1T\int_{-T}^T\left(1-\frac{|t|}{T}\right)
+\int_{-1/2}^{1/2}|A_y(t,x)|^2\,dx\,dt
+\geq\sum_\alpha d_\alpha^2e^{-4\pi y\Delta_\alpha}
+\geq M(2y).
+\]
+
+It holds for every \(T,y>0\); a Gaussian window obeys the same bound. The first inequality follows from nonnegative squared-sinc cross terms at equal spin, and the second uses the unit lower bound on integer multiplicities. No spacing estimate is assumed.
+
+Under a fixed violating gap and fixed \(0<y<1/2\), the normalized integer floor \(M(2y)/M(y)^2\) has exponential rate \(-\pi/(4y)\). A coherent peak around \(t=x=0\), present for arbitrary positive weights, already gives \(\mathcal I_T/M(y)^2\geq C\min(c^{-1},c^{-2}T^{-1})\). Therefore the integer floor adds no leading exponential restriction when \(\log T=o(c)\), and is still dominated by this peak whenever \(\limsup c^{-1}\log T<\pi/(4y)\). No sufficiently strong upper bound at exponentially long times is known here.
+
+At every fixed \(c>1\), exact thermal crossing instead gives \(M(y)\sim y^{-1}e^{2\pi a/y}\) as \(y\downarrow0\). It proves that the positive primary counting measure and its pushforward to \((\sqrt h,\sqrt{\bar h})\) are not tempered; when \(\Delta>a\), the real radial pushforward is also not tempered. Thus the inspected Fourier-quasicrystal classifications cannot be applied to these measures. Thermal weighting produces a finite measure with a continuous Fourier transform and does not restore the required discrete Fourier support.
+
+An interval-count certificate does transfer to the full class: globally certified upper and lower functionals can bound a finite spin-resolved count between two numbers containing no nonnegative integer. Constructing such certificates uniformly at large \(c\), with justified tails and sufficient absolute precision, remains unresolved. The reviewed low-central-charge numerical literature supplies no such asymptotic certificate.
 
 ## Remaining gap and next direction
 
@@ -225,7 +260,9 @@ The exact torus problem permits infinite spectra, unbounded integer spin, and no
 
 The most concrete remaining analytic requirement is a constraint on signed angular sums with errors uniform in central charge, spin, and the derivative range actually used. A growing-order finite elimination argument also needs a bound connecting the retained level count to that range; integrality currently gives only an exponential count bound. Fixed-\(c\) twist accumulation does not locate the needed state at spin \(o(c)\).
 
-The high-order search now has the exact mixed derivative subspace and working conditioned constraint generation. The tested candidates have been rejected. A useful next search would expose additional directions or a different functional architecture; any surviving candidate needs continuous-dimension and full-tail verification. The quantitative theorem controls some crossing errors at order proportional to \(c\), but supplies no strict separation from the feasible high-gap relaxation and no order bound for a certificate. The scalar route requires an upper estimate on the complete mean and scalar residual, or another constraint on its required negative density correction; integrality has not yet supplied one. Multiple evaluation pairs remain another possibility. A construction would need an infinite separate modular orbit beyond the excluded completion families, with integer atoms and absent chiral sector verified together. These remain research directions, not validated routes to a complete answer.
+The high-order search now has the exact mixed derivative subspace and working conditioned constraint generation. The tested candidates have been rejected. A useful next search would expose additional directions or a different functional architecture; any surviving candidate needs continuous-dimension and full-tail verification. The quantitative theorem controls some crossing errors at order proportional to \(c\), but supplies no strict separation from the feasible high-gap relaxation and no order bound for a certificate.
+
+The scalar route has a stronger lower norm bound and explicit obstructions to several exact annihilators. It still requires an upper estimate using physical spectral information, or a different bounded functional with a direct contradiction. For the tested integer averaging approach at fixed \(0<y<1/2\), the window floor adds no leading exponential restriction at subexponential times; exponentially long averaging or globally precise interval counts remain possible directions. Multiple evaluation pairs and growing-order mixed scalar functionals also remain possible. A construction would need an infinite separate modular orbit and a mechanism beyond finite above-threshold Poincaré corrections, with integer atoms and absent chiral sector verified together. These remain research directions, not validated routes to a complete answer.
 
 ## Verification and handoff
 
