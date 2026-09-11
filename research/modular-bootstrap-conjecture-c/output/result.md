@@ -166,14 +166,17 @@ exists and is independent of the compatible cutoff shape. A gap margin \(0<\vare
 
 The [remainder analysis](../work/remainder-rate-route.md) now locates this growth more precisely. For every fixed \(Y>\max(1,(12\varepsilon)^{-1})\) and fixed cutoff \(0<\eta<1/Y\), the norm on the cusp above \(Y\) has exact exponential rate \(\pi/(6Y)\). Consequently, for \(0<\varepsilon<1/12\), the full rate \(\Gamma\) equals its rate on the fixed compact region below \(Y\).
 
-A weaker sufficient criterion only uses the orthogonal projection \(\Pi_{\mathrm{nc}}\) onto the constant and Eisenstein components. Define \(\Gamma_{\mathrm{nc}}\) by the same successive limits as \(\Gamma\), replacing \(R\) by \(\Pi_{\mathrm{nc}}R\). The [bounded scalar positivity functional](../work/scalar-positivity-route.md) strengthens the necessary rate to
+A weaker sufficient criterion only uses the orthogonal projection \(\Pi_{\mathrm{nc}}\) onto the constant and Eisenstein components. Define \(\Gamma_{\mathrm{nc}}\) by the same successive limits as \(\Gamma\), replacing \(R\) by \(\Pi_{\mathrm{nc}}R\). The [growing scalar functional](../work/growing-scalar-route.md) gives the strongest reviewed necessary rate:
 
 \[
-\pi\sqrt{\varepsilon/3}\leq\Gamma_{\mathrm{nc}}\leq\Gamma,
+\frac{10397}{10000}\pi\sqrt{\varepsilon/3}
+\leq\Gamma_{\mathrm{nc}}\leq\Gamma,
 \qquad \varepsilon>0.
 \]
 
-This exceeds the previous lower bound \(2\pi\varepsilon\) for \(0<\varepsilon<1/12\). Put \(E_0=\varepsilon c+1/12\). For scalar mass \(B(t)=\sqrt t\int_{E\geq E_0}e^{-2\pi Et}\,d\mu_0(E)\), a positive shift obeys \(B(t+s)\leq\sqrt{(t+s)/t}\,e^{-2\pi E_0s}B(t)\). Integrating this inequality on a fixed height interval gives a functional bounded in the projected norm. The vacuum completion violates its sign when \(t>(12\varepsilon)^{-1/2}\), yielding the displayed rate. A fixed odd-order product of the same shifts cannot improve that exponent; arbitrary combinations and growing order are not covered by this limitation.
+The [first bounded scalar functional](../work/scalar-positivity-route.md) gave the coefficient one in front of \(\pi\sqrt{\varepsilon/3}\), already exceeding \(2\pi\varepsilon\) for \(0<\varepsilon<1/12\). Put \(E_0=\varepsilon c+1/12\). For scalar mass \(B(t)=\sqrt t\int_{E\geq E_0}e^{-2\pi Et}\,d\mu_0(E)\), a positive shift obeys \(B(t+s)\leq\sqrt{(t+s)/t}\,e^{-2\pi E_0s}B(t)\). Integrating on a fixed height interval gives a functional bounded in the projected norm. The completion violates its sign when \(t>(12\varepsilon)^{-1/2}\). A fixed odd-order product of the same shifts cannot improve that exponent.
+
+The growing construction uses \((z-q)(z-q/2)^{2n}\), with \(q=e^{-2}\), \(z=e^{-2E/(\varepsilon c)}\), and degree asymptotic to \(\pi\sqrt{\varepsilon/3}\,c/25\). Its coefficient absolute sum is normalized to one, paying the full exponential cost. The denominator-one vacuum orbit has an exact positive scalar density; all other images and cutoff omissions have uniformly smaller exponential rates. A rational certificate separates a positive interval below the gap from the entire allowed tail. This proves the factor \(1.0397\) above; it is not a sampled optimum or a claim of optimality.
 
 For each ordinary square-integrable cutoff remainder, write \(m=(3/\pi)\int_{\mathcal F}R\,d\mu_{\mathrm{hyp}}\) and \(R_0(y)=\int_{-1/2}^{1/2}R(x+iy)\,dx\). The exact scalar identity is
 
@@ -185,7 +188,7 @@ For each ordinary square-integrable cutoff remainder, write \(m=(3/\pi)\int_{\ma
 
 Thus proving \(\Gamma_{\mathrm{nc}}=0\) for every hypothetical violating sequence at each fixed \(0<\varepsilon<1/12\) would prove C; larger margins are covered by choosing a smaller one. **This vanishing-rate estimate is unproved.** Separate positivity bounds on the actual scalar mass and the completion do not control their mean-subtracted difference in this norm.
 
-The available upper estimate remains \(\Gamma_{\mathrm{nc}}\leq\pi/(6y_0)\). Combined with the stronger lower bound, it only yields the weaker gap coefficient \(7/36\), and gives no improvement on the published universal all-spin bound.
+The available upper estimate remains \(\Gamma_{\mathrm{nc}}\leq\pi/(6y_0)\). With \(\kappa=10397/10000\), it only yields the gap coefficient \(1/12+1/(9\kappa^2)\approx0.186122\), giving no improvement on the published universal all-spin bound. It still permits arbitrarily small fixed positive margins.
 
 The [full scalar-crossing audit](../work/scalar-crossing-route.md) makes the necessary cancellation explicit in a different, regularized completion. Put \(E=\Delta-a\). Its MWK vacuum scalar continuum is strictly positive for \(a>2,E>0\), while a violating gap makes the actual scalar measure vanish for \(0<E<\varepsilon c+1/12\). On that interval their signed difference is exactly the negative vacuum continuum. For any \(0<u_1<u_2<12\varepsilon\), the absolute correction mass on \([u_1a,u_2a]\) has exponential rate \((\pi/3)\sqrt{u_2}\) per central charge. This inverse-Laplace density rate is not an automorphic norm rate.
 
