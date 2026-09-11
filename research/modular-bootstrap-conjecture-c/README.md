@@ -25,6 +25,9 @@ The [reviewed result](output/result.md) records ongoing progress on 2026-09-11. 
 * [Linear-order route](work/linear-order-route.md) excludes radial and separable shortcuts at arbitrary finite order and identifies genuinely mixed candidates.
 * [Linear-order experiment](work/linear-order-experiment.md) records the mixed-polynomial LP campaign and its numerical and continuum-positivity limitations.
 * [Conditioning experiment](work/elliptic-conditioning.md) improves the high-order numerical basis and independently rejects the resulting candidates at 80-digit precision.
+* [Fixed-subspace cut experiment](work/elliptic-cut.md) adds the negative points without changing coefficient coordinates and removes the degree-48 trial's apparent positive vacuum action.
+* [Crossing completeness](work/crossing-completeness.md) reconstructs global modularity from local crossing and one thermal moment, and proves completeness of the hierarchy for a closed positive-measure relaxation.
+* [Chiral boundary limit](work/chiral-boundary-limit.md) constructs strict integer finite truncations converging to a modular chiral limit, demonstrating the remaining nonclosure at fixed central charge.
 * [Angular integral route](work/angular-integral-route.md) proves a local spin law and a necessary exponential modular-remainder rate for a hypothetical counterexample.
 * [Numerical illustration](work/elliptic-witness.md) supplies a standard-library Python experiment, saved integer multiplicities, and explicit residuals for an elliptic truncation.
 * [Verification](work/verification.md) distinguishes independent proof review, numerical evidence, and source-integrity checks.
