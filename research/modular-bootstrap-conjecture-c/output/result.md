@@ -1,6 +1,6 @@
 # Conjecture C: reviewed progress
 
-Date: 12 September 2026, including the ninth continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
+Date: 12 September 2026, including the tenth continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
 
 ## Target and applicable baseline
 
@@ -753,6 +753,41 @@ It is therefore less than one for sufficiently large \(y\), excluding every posi
 
 The note also clarifies the restriction on ordinary infinite Hecke sums. At fixed output charge \(c\), products from seeds in \(\mathcal T_{c_i}\), \(c_i>1\), satisfy \(\sum k_i<c\), so only finitely many cycle patterns occur. Absolute signed variation of their positive state measures at one thermal pair permits termwise vacuum projection and reduces the problem to the earlier finite-row theorem. If the untouched degree-one \(D\)-row ingredient is absent, the required row is excluded; if it is allowed, its aggregate coefficient must equal one. The new Narain construction uses grouped differences with cancellation before this variation is taken, and ingredients with oscillator chiral states, outside that restricted Hecke class.
 
+The [integer-flux theorem](../work/integer-flux-route.md) narrows the remaining spectral requirement for this construction class. At each fixed integer spin, pair opposite nonzero charges before multiplying by the half-integer coefficients. Every nearby metric difference then becomes an integer-weight energy dipole. Summable metric displacement gives a strongly \(L^1_{\rm loc}\)-convergent sum of integer-valued interval indicators for its cumulative function. If the final spectral distribution is positive, that cumulative function is nondecreasing and integer-valued almost everywhere. It can therefore change only by positive integer jumps, finitely many in each bounded window. Positivity automatically implies local finiteness and positive integer atomic multiplicity in this stated class.
+
+Gaussian weighted transport bounds identify the resulting measure's all-temperature transform with the grouped modular function. The locally finite signed integer convolution by \(\prod_{n\geq1}(1-q^n)\) in both variables preserves the transport representation. After subtracting the exact vacuum polynomial, it defines the candidate primary distribution
+
+\[
+\nu=(\mathcal C\otimes\mathcal C)*\sigma
+-(\delta_{(0,0)}-\delta_{(1,0)}-\delta_{(0,1)}+\delta_{(1,1)}),
+\qquad
+\mathcal C(q)=\prod_{n\geq1}(1-q^n).
+\]
+
+Here \(\sigma\) is the normalized state distribution and the product coefficients denote integer translation measures. If \(\nu\geq0\), the theorem applies directly to the primaries, not merely to the states. Both isolated vacuum projections remove its two boundary axes by positive dominated convergence. Thus, for compact-metric summable-displacement series with the exact rows, primary positivity is equivalent to membership in \(\mathcal T_K\). This supplies no positive example or gap estimate. Mere normal convergence, or a uniform bound on regulator transport cost, is insufficient: an explicit sequence of signed integer dipoles with bounded cost converges to two positive fractional atoms because its cumulatives converge only weakly.
+
+The [metric-collision positivity theorem](../work/metric-collision-positivity-route.md) separately excludes a class of possible repairs. Suppose a compact metric curve has an energy band containing exactly one fixed-multiplicity state orbit, whose dimension is a diffeomorphism of the curve parameter. That band identifies the entire parameter distribution of any summable-displacement collision series based on the curve. A positive final thermal measure forces the parameter distribution to be a positive probability measure. The function is consequently a positive mixture of Narain theories and retains their common oscillator chiral states.
+
+For the explicit family
+
+\[
+G(t)=t\,\operatorname{diag}(1,\alpha_2,\ldots,\alpha_K),
+\qquad 3\leq t\leq4,\quad
+\tfrac14\leq\alpha_i\leq\tfrac13,
+\]
+
+all radii vary, and the band \(0.12<\Delta<0.18\) contains only the two charges \(p=\pm e_1,n=0\), at \(\Delta=1/(2t)\). A positive final thermal measure already excludes the isolated Virasoro row, without assuming discreteness. A locally finite integer final measure forces the function to be one Narain theory or an equal mixture of two, possibly at limiting curve parameters. If all collision weights are half-integers, the integer-flux theorem supplies that integrality and local finiteness from positivity itself.
+
+Pairwise disjoint nonzero-charge endpoint spectra do not prove an analogous obstruction. The complementary intervals \((a_e,b_e)\) of the measure-zero ternary Cantor set obey
+
+\[
+\mathcal Z_{G(0)}
++\sum_e\bigl(\mathcal Z_{G(b_e)}-\mathcal Z_{G(a_e)}\bigr)
+=\mathcal Z_{G(1)}
+\]
+
+for every smooth compact metric path, with summable displacement and normal convergence. A scalar metric path with algebraically independent slope and intercept makes the nonzero-charge spectra, including oscillator shifts, disjoint at all sampled rational endpoints. The identity still telescopes to an actual positive integer Narain spectrum through accumulation. Its chiral states survive. The previously constructed exact-row sequence has no proved identifying band and is not excluded by the curve theorem.
+
 ## Integer constraint and its scale
 
 The [integer-transform investigation](../work/integer-transform-route.md) groups identical primary pairs and introduces
@@ -792,7 +827,7 @@ Every fixed finite order of the full mixed \(S\)-jet now has positive integer wi
 
 The scalar route has a stronger lower norm bound and proves that every measurable exact packet annihilator with ordinary absolute full-scalar action vanishes almost everywhere at \(c\geq7\). Its certification ceiling covers all scalar vacuum denominators on fixed compact height intervals; coefficient optimization there cannot exclude arbitrarily small margins with the available norm upper bound. It still needs an upper estimate using physical spectral information or a different functional. Fixed finite cusp evaluations with the thermal derivative and fixed anchors admit exact integer witnesses at physical sampled precision. One anchor approaching one at any positive rate still has sharp slope \(1/6\); some growing coalescing collections retain it too. These results leave controlled growing collections at prescribed scales and coupling entire arcs to signed spectral redistribution open. Separate positive models match leading rational-arc profiles, while every nonnegative additive repair of their specified finite-denominator baseline fails the absolute thermal allowance at sufficiently small fixed height. All the comparison models are nonmodular. For integer averaging at fixed \(0<y<1/2\), the window floor adds no leading exponential restriction at subexponential times; exponentially long averaging or globally precise interval counts remain possible directions.
 
-The construction route now has an actual normally convergent signed modular completion with both exact Virasoro vacuum rows for every integer \(K\geq2\). Its finite grouped sums have signed integer coefficients, but the chosen infinite function has a certified negative first thermal coefficient and only a distributional spectral description. The unresolved task is to combine the isolated row with a positive locally finite integer final spectrum and the required asymptotic gap. Finite KM repairs, the tested integral diagonal Weil limits, enhanced A-series automorphism projections, positive fixed-dimensional row limits and the specified finite signed Hecke constructions retain their proved obstructions. At fixed output charge, absolute variation of positive ingredients also excludes the isolated row from ordinary infinite Hecke sums built from strict torus seeds when the untouched degree-one \(D\) ingredient is absent. If that ingredient is included, its aggregate coefficient must be one. Cancellation within grouped differences lies outside the absolute-variation hypothesis. Neither divergent signed cancellation nor indefinite metrics can be rejected solely from positivity of a hypothetical final spectrum. The new analytic row construction makes final spectral positivity and local finiteness concrete requirements; it supplies no successful repair or full-class counterexample.
+The construction route has an actual normally convergent signed modular completion with both exact Virasoro vacuum rows for every integer \(K\geq2\). Its chosen function has a certified negative first thermal coefficient. For this summable metric-displacement class, the integer-flux theorem now shows that primary positivity would automatically provide a locally finite integer all-temperature spectrum; the exact rows would then establish admissibility. Proving that positivity and a fixed-margin asymptotic gap remains unresolved. Compact metric curves with an identifying spectral band are excluded by a new positivity theorem, but the existing exact-row sequence has no such proved band. Accumulating disjoint nonzero-charge endpoint spectra can telescope to a positive Narain model, so endpoint support comparison alone cannot exclude a signed repair. Finite KM repairs, the tested integral diagonal Weil limits, enhanced A-series automorphism projections, positive fixed-dimensional row limits and the specified finite signed Hecke constructions retain their proved obstructions. At fixed output charge, absolute variation excludes the isolated row from ordinary infinite Hecke sums of strict torus seeds when the untouched degree-one \(D\) ingredient is absent; if included, its aggregate coefficient must be one. Cancellation within grouped differences lies outside that variation hypothesis. No successful positive high-gap repair or full-class counterexample has been obtained.
 
 ## Verification and handoff
 

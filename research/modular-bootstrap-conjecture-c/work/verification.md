@@ -127,6 +127,10 @@ The source audit separately checked primary versions, formulas, and selected pro
 
 A final synthesis review made the \(c\ge13\) hypothesis of the exact integer truncation construction explicit in the summary, and replaced an ambiguous reference to polynomial moments with the specific normalized powers actually bounded. Both corrections are incorporated in the canonical result.
 
+The [integer-flux theorem](integer-flux-route.md) was independently checked at both the lemma and complete-artifact levels by two reviewers. They accepted strong local \(L^1\) convergence of the integer cumulative functions, ambient boundary handling, weighted thermal-transform identification, preservation under inverse-oscillator convolution, and the exact admissibility equivalence with both vacuum rows. Review supplied a bounded-transport fractional-limit counterexample and clarified physical Fourier–Laplace uniqueness in the reverse implication. Positivity is an unproved condition on the proposed modular repair, not an established feature of the earlier function.
+
+The [metric-curve positivity note](metric-collision-positivity-route.md) received three complete artifact reviews, and the lead read its full argument and added corollary. Review accepted the full-state isolated band, extraction of a positive probability parameter measure from a positive all-temperature thermal spectral measure, the one-or-two metric classification, and application of integer flux for half-integer collision coefficients. The Cantor telescoping identity was checked both as a normal modular function sum and as a spectral distribution identity. The algebraic-independence argument includes all oscillator shifts while retaining the shared zero-charge oscillator sector. No identifying band is asserted for the existing exact-row completion.
+
 ## Numerical experiment
 
 The reproducible [script](elliptic-witness.py) and [saved JSON](elliptic-witness.json) use the Python standard-library decimal module at 90-digit precision. The [experiment note](elliptic-witness.md) gives the invocation, derivative normalization, and scope.
@@ -202,6 +206,8 @@ Before the ninth continuation's finite-constraint batch, all 11 fixed input hash
 Before the ninth continuation's construction batch, all 11 fixed input hashes, 57 research Markdown files, 373 relative links, seven Python syntax checks and thirteen JSON parses passed. New internal anchors were checked against their headings. Final synthesis review restored the untouched degree-one \(D\)-row exception and strict seed hypothesis in the infinite Hecke summary. The five-path batch changes no executable or saved numerical output. All three batches retain C's unresolved status.
 
 All created or modified research material lies in this unit. The root AGENTS.md, ENTRY.md, and fixed input are unchanged. Commits use explicit path lists with git commit --only, so unrelated staged files are excluded. The initial checkpoint needed no dependency installation. The continuation's temporary dependency cache and bounded computations are recorded above. No recursive deletion, external message, or global Git configuration change was performed.
+
+Before the tenth continuation's construction batch, all 11 fixed input hashes, six batch Markdown files and 195 relative links passed, with seven Python syntax checks and thirteen JSON parses. Final synthesis review retained the shared oscillator sector in the disjointness example and corrected the identifying-band limitation to an unproved condition rather than a proved exclusion from that subclass. The six-path batch excludes the growing-jet and even-packet drafts and changes no executable or saved numerical output.
 
 ## Limit
 
