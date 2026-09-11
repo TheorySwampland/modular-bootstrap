@@ -10,12 +10,14 @@ The target is
 
 ## Status
 
-Research started on 2026-09-11. No complete proof or admissible counterexample has been established by this exploration. The initial investigation separates analytic exclusion, exact candidate construction, and verification of stronger published claims. Consequential new deductions receive an independent review before promotion to the result record.
+Research started on 2026-09-11. No complete proof or admissible counterexample has been established by this exploration. An independently reviewed thermal argument derives vacuum dominance from a hypothetical counterexample and controls sublinear-order tails above a padded \(c/3\) cutoff. Consequential new deductions receive an independent review before promotion to the result record.
 
 ## Record
 
 * [Input](input/README.md) contains the fixed statement and source snapshots. It is preserved unchanged.
 * [Research log](work/research-log.md) records decisions, progress, and the next unresolved question.
+* [Thermal control](work/thermal-control.md) gives the exact first-moment identity, uniform vacuum bound, elliptic absolute-mass asymptotic, and quantified tail estimate.
+* [Source audit](work/source-audit.md) verifies the applicable published baseline and identifies the missing steps in stronger claims.
 * `work/` contains derivations, source checks, and rejected approaches.
 * `output/` will contain the reviewed result and its precise limitations.
 
