@@ -1,6 +1,6 @@
 # Conjecture C: reviewed progress
 
-Date: 11 September 2026, including the sixth continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
+Date: 11 September 2026, including the seventh continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
 
 ## Target and applicable baseline
 
@@ -99,6 +99,28 @@ The proof extends physical \(S\) crossing to the convergent two-variable charact
 The first normal derivative then bounds the mass ratio. Modular \(S\) at the locus equates the original and averaged masses, and termwise positivity propagates the estimate. The exact odd derivative actions are \(\tfrac12\sum_{\sigma=\pm1}e^{-t_\sigma}P_n(t_\sigma)\), with \(t_\sigma=2\pi[(\Delta-a)\cosh u+\sigma J\sinh u]\), \(P_0=1\), and \(P_{n+1}=(1/2-t)P_n+tP_n'\). Finite signed rapidity integrals of these actions obey exact crossing with no spin cutoff.
 
 This supplies a quantitatively controlled family to test at derivative order proportional to \(c\), not a separating functional. The note distinguishes this gap-dependent deduction from the published \(SP\) locus and audits the extra twist and limit assumptions in inspected lightcone results. In particular, fixed-theory large-spin estimates and a theorem requiring \(J\gg c^3\) do not locate the state needed at \(J=O(c)\).
+
+The lead's [entropy extension](../work/rotating-route.md#spin-dependent-count-from-the-rotating-bound) obtains a uniform window count at spin proportional to \(c\) in a restricted heavy region. If \(x=h/c,\bar x=\bar h/c\), set \(e=x+\bar x-1/12\), \(j=x-\bar x\). For
+
+\[
+e>|j|,\qquad \sqrt{e^2-j^2}\geq\frac1{12},
+\qquad \left|\operatorname{arctanh}\frac je\right|<2U,
+\]
+
+the multiplicity-weighted count in a chiral window of width \(\delta c\) about \((cx,c\bar x)\) has entropy per \(c\)
+
+\[
+\mathcal S(e,j)=\frac{\pi}{\sqrt3}
+\left(\sqrt{e+j}+\sqrt{e-j}\right),
+\]
+
+when \(c\) tends to infinity first and then \(\delta\downarrow0\). Both iterated upper and lower limits agree. In the interior, the primary canonical measure concentrates exponentially at \(x=(1+y_L^{-2})/24,\bar x=(1+y_R^{-2})/24\). The proof uses neighboring real-temperature values and Chernoff bounds, without differentiating an asymptotic error. The boundary count follows separately from the fixed-locus upper bound and nearby interior windows; no boundary canonical concentration is claimed.
+
+The same locus bound gives \(d_\alpha\leq C_{\varepsilon,U}\exp[2\pi\min_{|v|\leq U}(\Delta_\alpha\cosh v+J_\alpha\sinh v)]\). Its exponent is \(4\pi\sqrt{h_\alpha\bar h_\alpha}\) when \(|J_\alpha|/\Delta_\alpha\leq\tanh U\), with a different endpoint value outside that cone. It does not give the low-twist sparsity condition everywhere. The forced window centers all have \(\Delta/c\geq1/6\), so the shrinking-window limit does not reach the region required for C or give a count at each individual integer spin.
+
+The [rotating functional investigation](../work/rotating-functional-route.md) then tests explicit analytic families. The change \(w=\tanh(s/2)\) and an even multiplier turn the odd derivative span into kernels \(\tfrac12\sum_\sigma e^{-t_\sigma}L_n^{(0)}(2t_\sigma)\), \(n\) odd. For any common polynomial \(P\) integrated against a compact signed rapidity measure \(\mu\), global primary positivity forces its leading coefficient times the even part of \(\mu\) to be a nonnegative measure. The proof uses exact integer spins \(J=k\) and shifted energies \(E=k\coth v\), which form Gaussian approximate identities in rapidity as \(k\to\infty\); a scalar test treats an atom at zero.
+
+Consequently, for \(c\geq25\), a common nonnegative combination of odd Laguerre degrees cannot have both globally nonnegative primary action and positive vacuum action. This includes a single degree and arbitrary finite degree depending on \(c\), even proportional to \(c\). The exact four-term vacuum row has a positive mixed-difference integral, while primary positivity forces the rapidity measure to be nonpositive. One exact geometric resummation likewise fails for every \(c>1\), including any displacement and compact measure finite at each \(c\). Opposite Laguerre signs, independently weighted degrees, and mixtures of displacements remain outside these restrictions.
 
 ## Exact limitation of the elliptic derivative method
 
@@ -455,7 +477,7 @@ An interval-count certificate does transfer to the full class: globally certifie
 
 The exact torus problem permits infinite spectra, unbounded integer spin, and no assumed positive infimum twist gap. None of the established partial results contradicts a hypothetical spectrum in that full class.
 
-The most concrete remaining analytic requirement is a constraint on signed angular sums with errors uniform in central charge, spin, and the derivative range actually used. The rotating wedge now supplies a full-class first-moment bound and exact odd derivative kernels over a nonzero rapidity interval. Combining those kernels at order proportional to \(c\) with a positive vacuum separation on the entire primary domain is an explicit unfulfilled target. A growing-order finite elimination argument also needs a bound connecting retained level count to that range; integrality currently gives only an exponential count bound. Fixed-\(c\) twist accumulation does not locate the needed state at spin \(o(c)\).
+The most concrete remaining analytic requirement is a constraint on signed angular sums with errors uniform in central charge, spin, and the derivative range actually used. The rotating wedge supplies a first-moment bound, restricted heavy spin-window entropy and exact odd derivative kernels over a nonzero rapidity interval. Common positive odd-Laguerre profiles and one geometric resummation fail the full integer-spin tail test. Independently weighted degrees, mixed Laguerre signs or interacting displacements remain possible, with positive vacuum separation still unproved. The entropy law begins at dimension ratio \(1/6\) and gives no individual-spin count. A growing-order finite elimination argument also needs a bound connecting retained level count to that range; integrality currently gives only an exponential count bound.
 
 The high-order search has the exact mixed derivative subspace and working conditioned constraint generation. The tested candidates have been rejected. One resummed generator with a fixed lower thermal anchor retains a \(1/3\) barrier; multiple generators or a controlled moving limit remain open. The angular norm theorem also shows that growing bandwidth can change normalization at exponential order on a fixed height interval below one. Any seed-to-modular norm comparison used in a mixed certificate must account for this cancellation; continuous-dimension and full-tail positivity still require proof. The quantitative crossing theorem controls some errors at order proportional to \(c\), but supplies no strict separation from the feasible high-gap relaxation and no order bound for a certificate.
 

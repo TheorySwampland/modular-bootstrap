@@ -17,7 +17,8 @@ The [reviewed result](output/result.md) records ongoing progress on 2026-09-11. 
 * [Input](input/README.md) contains the fixed statement and source snapshots. It is preserved unchanged.
 * [Research log](work/research-log.md) records decisions, progress, and the next unresolved question.
 * [Thermal control](work/thermal-control.md) gives the exact first-moment identity, uniform vacuum bound, elliptic absolute-mass asymptotic, and quantified tail estimate.
-* [Rotating control](work/rotating-route.md) derives uniform vacuum control in a gap-dependent range of unequal left and right temperatures and gives exact spin-dependent odd derivative constraints without parity or a twist gap.
+* [Rotating control](work/rotating-route.md) derives vacuum control under a violating gap at unequal left and right temperatures, a restricted heavy spin-window entropy law, and exact odd derivative constraints without parity or a twist gap.
+* [Rotating functional](work/rotating-functional-route.md) uses exact integer-spin localization to exclude common positive odd-Laguerre combinations and a single geometric resummation, including growing-order choices.
 * [Source audit](work/source-audit.md) verifies the applicable published baseline and identifies the missing steps in stronger claims.
 * [Angular route](work/analytic-route.md) proves the finite elliptic derivative obstruction and an exact integer witness for the second-order truncation.
 * [Construction route](work/construction-route.md) proves eligibility obstructions for products, standard orbifolds, finite character spans, and fixed-normalization continuum limits.

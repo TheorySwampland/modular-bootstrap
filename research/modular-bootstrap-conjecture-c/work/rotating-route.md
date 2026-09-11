@@ -2,7 +2,7 @@
 
 Date: 11 September 2026. This note derives a consequence of a hypothetical counterexample to Conjecture C: its dimension gap forces uniform vacuum control in a nonzero range of independent left and right temperatures, including a region in which one temperature is above the self-dual value and the other is below it. The proof uses exact modular \(S\), positivity, and the physical spin inequality. It assumes neither parity symmetry nor a positive uniform twist gap.
 
-The exact \(SP\) fixed-locus mechanism is published. The quantitative gap-dependent wedge and ratio estimate below are derived here; they are not attributed to the source. They do not prove Conjecture C. The remaining problem is an explicit functional that separates the vacuum from every allowed spinning primary.
+The exact \(SP\) fixed-locus mechanism is published. The quantitative gap-dependent wedge and ratio estimate below are derived here; they are not attributed to the source. A further consequence is a uniform primary entropy law in windows with spin proportional to \(c\), in a restricted heavy region and on its boundary. Neither result proves Conjecture C. The remaining problem is an explicit functional that separates the vacuum from every allowed spinning primary.
 
 ## Independent temperature
 
@@ -364,6 +364,214 @@ Finding such a family with \(N(c)\) proportional to \(c\), for every sufficientl
 
 The first derivative by itself is a mass estimate: its vacuum action is positive while its primary action above the effective gap is negative. Proposition 1 does not turn it into (35). Nor does the compact rapidity interval guarantee that increasing derivative order will succeed. Coefficient growth, the full unbounded primary domain, and the vacuum separation all remain to be controlled.
 
+## Spin-dependent count from the rotating bound
+
+Suppose a hypothetical violating family exists along an unbounded sequence of central charges. Keep \(\epsilon,U\) fixed as in Proposition 1. All limits in this section run along that family. Define the nonvacuum primary Laplace sum
+
+\[
+M_c(y_L,y_R)=\sum_\alpha d_\alpha
+e^{-2\pi(y_Lh_\alpha+y_R\bar h_\alpha)}.
+\tag{36}
+\]
+
+The conclusions use positivity of the multiplicities; integrality is not needed for their proof.
+
+### The primary partition function in the hot region
+
+Fix \(s<0\), \(|u|<U\), and let \(y_L=e^{s+u}\), \(y_R=e^{s-u}\). Removing the direct vacuum from (24) gives
+
+\[
+\begin{aligned}
+M_c(y_L,y_R)
+={}&\frac{(1-e^{-2\pi/y_L})(1-e^{-2\pi/y_R})}{\sqrt{y_Ly_R}}\\
+&{}\times
+\exp\left[\pi a
+\left(\frac1{y_L}+\frac1{y_R}-y_L-y_R\right)\right]
+\left[1+O(e^{-\kappa_Kc})\right].
+\end{aligned}
+\tag{37}
+\]
+
+Here the error is uniform when \((s,u)\) lies in any one compact subset \(K\) of \(s<0,|u|<U\), with a positive constant \(\kappa_K\).
+
+Indeed, the error in (24) is exponentially small on such a set. The direct vacuum is also exponentially smaller than the transformed one, since
+
+\[
+\frac1{y_L}+\frac1{y_R}-y_L-y_R
+=2\cosh u\,(e^{-s}-e^s)>0.
+\]
+
+The exact reduction (6) then yields (37), including the factor \((y_Ly_R)^{-1/2}\). In particular,
+
+\[
+\frac1c\log M_c(y_L,y_R)
+=\Lambda(y_L,y_R)+O_K(c^{-1}),
+\quad
+\Lambda=\frac\pi{12}
+\left(\frac1{y_L}+\frac1{y_R}-y_L-y_R\right).
+\tag{38}
+\]
+
+No derivative estimate is obtained by formally differentiating this asymptotic error.
+
+### Concentration and the count in a chiral window
+
+Use (36) to normalize a probability distribution on primaries. Its two rescaled weights concentrate at
+
+\[
+x_*=\frac{1+y_L^{-2}}{24},
+\qquad
+\bar x_*=\frac{1+y_R^{-2}}{24}.
+\tag{39}
+\]
+
+For a direct proof, let \(t>0\) be small enough that the neighboring temperatures stay in the hot region. Markov's inequality gives
+
+\[
+\Pr\!\left(\frac h c\geq x_*+\delta\right)
+\leq
+e^{-2\pi ct(x_*+\delta)}
+\frac{M_c(y_L-t,y_R)}{M_c(y_L,y_R)}.
+\tag{40}
+\]
+
+Using (38), its logarithmic rate is at most
+
+\[
+\Lambda(y_L-t,y_R)-\Lambda(y_L,y_R)
+-2\pi t(x_*+\delta).
+\]
+
+Because \(\partial_{y_L}\Lambda=-2\pi x_*\), this is strictly negative for a sufficiently small fixed \(t\). The three other tails follow by the corresponding positive or negative change of one temperature. Thus, for every fixed \(\delta>0\),
+
+\[
+\Pr\!\left(
+\left|\frac h c-x_*\right|<\delta,\
+\left|\frac{\bar h}c-\bar x_*\right|<\delta
+\right)\geq1-C_{K,\delta}e^{-\kappa_{K,\delta}c}.
+\tag{41}
+\]
+
+The constants can be uniform on compact subsets of the hot region. This argument uses values at neighboring real temperatures, not differentiation of an uncontrolled remainder.
+
+Let \(N_c(x,\bar x;\delta)\) be the sum of multiplicities in the open chiral window in (41), centered at \((x,\bar x)\). Local finiteness of the primary pairs makes this count finite. Bounding the Boltzmann factor above and below on the window gives, at the center (39),
+
+\[
+\left|
+\frac1c\log N_c(x_*,\bar x_*;\delta)
+-\mathcal S(x_*,\bar x_*)
+\right|
+\leq2\pi(y_L+y_R)\delta+O_{K,\delta}(c^{-1}),
+\tag{42}
+\]
+
+for all sufficiently large \(c\), where
+
+\[
+\mathcal S
+=\Lambda+2\pi(y_Lx_*+y_R\bar x_*)
+=\frac\pi6\left(\frac1{y_L}+\frac1{y_R}\right).
+\tag{43}
+\]
+
+In particular, the window is nonempty. The double limit in which \(c\) tends to infinity first and then \(\delta\downarrow0\) has entropy \(\mathcal S\); more precisely, both iterated lower and upper limits agree with that value.
+
+To express the region in spectral coordinates, write
+
+\[
+e=x+\bar x-\frac1{12},\qquad j=x-\bar x.
+\]
+
+These are the limiting shifted energy \(E/c\) and spin \(J/c\); the finite-\(c\) shift differs by \(1/(12c)\). The hot-region condition and entropy become
+
+\[
+\boxed{
+\sqrt{e^2-j^2}>\frac1{12},\qquad
+\left|\operatorname{arctanh}\frac je\right|<2U,\qquad
+\mathcal S(e,j)=\frac{\pi}{\sqrt3}
+\left(\sqrt{e+j}+\sqrt{e-j}\right).
+}
+\tag{44}
+\]
+
+Here \(e>|j|\). The relation to the temperatures is
+\(y_L=[12(e+j)]^{-1/2}\),
+\(y_R=[12(e-j)]^{-1/2}\).
+This is a statement about windows whose width is proportional to \(c\), followed by the stated shrinking-window limit. It is not a lower bound at each individual integer spin, and it does not justify taking \(\delta=\delta(c)\) without an additional estimate.
+
+### Entropy upper bound from the fixed locus
+
+There is also a useful upper bound at the locus \(s=0\). Equations (22)–(24) and the exact vacuum reduction imply
+
+\[
+M_c(e^v,e^{-v})\leq C_{\epsilon,U},
+\qquad |v|\leq U,\quad c\geq c_0(\epsilon,U),
+\tag{45}
+\]
+
+because both vacuum null factors are at most one. Therefore every individual primary multiplicity satisfies
+
+\[
+d_\alpha\leq C_{\epsilon,U}
+\exp\left[
+2\pi\min_{|v|\leq U}
+\left(\Delta_\alpha\cosh v+J_\alpha\sinh v\right)
+\right].
+\tag{46}
+\]
+
+The minimum in the exponent is
+
+\[
+\begin{cases}
+\sqrt{\Delta^2-J^2},& |J|/\Delta\leq\tanh U,\\
+\Delta\cosh U-|J|\sinh U,& |J|/\Delta>\tanh U.
+\end{cases}
+\tag{47}
+\]
+
+This recovers the \(4\pi\sqrt{h\bar h}\) exponent in a central spin cone. It does not supply that exponent throughout the near-chiral region. More generally, the count with \(h/c\leq x+\delta\), \(\bar h/c\leq\bar x+\delta\) is at most
+
+\[
+C_{\epsilon,U}
+\exp\left[
+2\pi c\inf_{|v|\leq U}
+\bigl(e^v(x+\delta)+e^{-v}(\bar x+\delta)\bigr)
+\right].
+\tag{48}
+\]
+
+Thus (46) is not an assertion that one individual coefficient controls the total number of nearby states; (48) proves the separate count bound directly.
+
+### The boundary and the remaining low-energy region
+
+The window entropy law extends to the boundary
+
+\[
+\sqrt{e^2-j^2}=\frac1{12},\qquad
+\left|\operatorname{arctanh}\frac je\right|<2U.
+\tag{49}
+\]
+
+Choose its corresponding \(s=0,u\). The upper bound (48), evaluated at \(v=u\), has limiting exponent
+
+\[
+2\pi(e^u x+e^{-u}\bar x)
+=\frac{\pi}{3}\cosh u
+=\mathcal S(e,j).
+\]
+
+For a lower bound in any fixed open window about this boundary point, choose a nearby temperature point with \(s<0\). Its center (39), and then a sufficiently small window about that center, lie in the original window. Equation (42) applies. Let the nearby point approach the boundary after taking the central-charge limit. Continuity of (43) proves that the iterated lower limit is at least the same entropy. This matches the upper bound.
+
+Every center in (44) or (49) has total dimension ratio
+
+\[
+x+\bar x=\frac1{12}+e\geq\frac16.
+\tag{50}
+\]
+
+Consequently these forced states do not reach the gap region needed for C. They give explicit uniform information at spin proportional to \(c\) in a restricted cone, without importing a fixed-theory lightcone limit. They leave the region \(\sqrt{e^2-j^2}<1/12\) uncontrolled by this argument. At zero spin the boundary is the usual dimension ratio \(1/6\), which is weaker than the verified published universal bound.
+
 ## Primary source scope
 
 The source records below were checked on 11 September 2026. The displayed versions were the current arXiv versions at that check.
@@ -384,4 +592,5 @@ The source audit therefore supplies an applicable exact identity family, but no 
 * The same checker independently verified Proposition 1, the explicit positive constant \(\kappa\), the uniform denominator threshold, both propagation inequalities, and the transfer to the original spectrum without a factor of two.
 * The exact locus bound is distinguished from exponential dominance away from the locus; no derivative estimate is inferred by differentiating (32).
 * Whole-file mathematical review passed. Separate bounded source checks requested precision about the full state density in Anous–Mahajan–Shaghoulian and the squared-coefficient measure in Favorov–Değer; both refinements are incorporated.
+* The seventh-continuation entropy extension was derived by the lead and independently checked in full. A separate reviewer checked the boundary lower limit. The exact primary prefactor, Chernoff signs, finite multiplicity-weighted count, coordinate map, boost bound and iterated limits were accepted. Its scope distinguishes a window at spin proportional to \(c\) from an individual integer spin; no boundary concentration or shrinking width depending on \(c\) is asserted.
 * Status: the note is accepted within its stated hypotheses and frozen after review. No Conjecture C certificate or counterexample is claimed.
