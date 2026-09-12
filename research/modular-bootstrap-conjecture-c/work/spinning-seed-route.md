@@ -498,6 +498,8 @@ The direct seed coefficient is at most \(n^{-1/2}\). Comparing (26) with (28) th
 
 The distinction from a joint arithmetic bound matters. [BOSW, §6.1 after (6.7)](https://arxiv.org/html/1906.04184v2#S6.SS1) uses a polynomial Kloosterman estimate attributed to MWK. [Keller–Maloney, Appendix B, final paragraph and (B14)](https://arxiv.org/pdf/1407.6008v1) calls its full extension conjectural. Lemma 3 supplies only the fixed-input estimate needed here, using smooth modular continuation and explicit ordinary inverse densities. It does not import that conjecture or an \(L^2\) resolvent estimate for \(A_J\).
 
+The subsequent [continuous reference construction](gapped-continuous-reference.md) combines the case \(J=1\) of Lemma 3 with Selberg's finite divisor identity. It obtains the uniform bound \(|Z_{m,n}(1/2)|\leq C|mn|\) for all nonzero integer indices, of either sign. This is an additional deduction from the fixed-input result and the exact arithmetic identity; the proof above does not assume it. The new bound permits input spin proportional to central charge in an explicit positive censored-pair reference.
+
 ### Odd spin edge
 
 The negative MWK edge was identified in [BOSW, §6.2](https://arxiv.org/html/1906.04184v2#S6.SS2). Here the full denominator remainder and the continued constant can both be bounded for the compact-repair application. For positive output spin \(j\), put

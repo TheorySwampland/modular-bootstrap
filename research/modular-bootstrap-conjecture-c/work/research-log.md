@@ -1483,3 +1483,194 @@ The proof fixes the chosen repair before the spin limit. Arbitrarily large finit
 A separately checked corollary permits compact censored seeds of nonnegative total shifted energy. To have any chance of positivity, their total-variation support needs \(\sup[-E-J]_+\geq a/4\) and \(\sup[-E+J]_+\geq a/4\). Physical seed support therefore reaches twist at most \((c-1)/16\) in both orientations. This is necessary, not sufficient, and equality is unresolved. It is a restriction on the compact representation and supplies no universal twist theorem, complete-class gap bound or admissible counterexample. The full Conjecture C objective remains active.
 
 Independent complete review accepted the six-file batch after clarifying induced versus direct threshold atoms, attributing the cosine kernel to resummation of KM's exact inverse coefficients, and retaining the nonnegative seed-energy hypothesis in the README. The lead also restricted the censored edge estimate to output spins beyond the direct seed support. The full artifact check passed all 11 fixed input hashes, 94 Markdown files, 718 relative links, seven Python syntax checks and thirteen JSON parses; all ten newly added local heading links resolve. The batch updates two existing proof notes and four shared record files. Explicit commit paths preserve concurrent work; no new standalone route note, executable, numerical output, fixed input or instruction is changed.
+
+## Twenty-eighth continuation: exact threshold-removal residual
+
+The preceding turn made progress through its reviewed proof and explicit commit. The complete entry and statement were reread, and the clean worktree at `db86653` was checked before this continuation. The new tests seek an actual positive reference with a fixed gap margin, and a reconstruction that would transfer seed information to the complete target class. A separate iterative-correction test examined the particular residual from deleting the threshold, rather than another generic inverse theorem.
+
+Let a positive fully modular reference have the exact unit vacuum, nonvacuum shifted energies \(E\geq0\), and all-temperature convergence. Remove its complete measure \(\ell\) on \(0\leq E<b\), summed over all spins, and suppose a signed heavy correction \(\nu\), supported on \(E\geq L>0\), restores exact modularity with the same vacuum. Assume all-temperature variation for \(\nu\), and put \(D_0=\ell(\{0\})>0\), \(M=\ell([0,b))\). Thermal crossing of the difference is exactly
+
+\[
+D(y)=\widehat\nu(y)-\widehat\ell(y),\qquad
+D(y)=y^{-1}D(1/y).
+\]
+
+Since \(D(Y)\to-D_0\) as \(Y\to\infty\), it forces
+
+\[
+\widehat\nu(y)=-D_0/y+o(y^{-1}),\qquad
+\int_L^\infty E^{-1}\,d\nu^-(E)=\infty.
+\]
+
+The second assertion follows from \(\widehat{\nu^-}(y)\geq-\widehat\nu(y)\) and Tonelli. No regularity of the removed continuum near zero or positivity of the repaired target is needed. This is the full thermal trace; a scalar Fourier average cannot replace it.
+
+A quantitative form uses \(C_1=\int e^{-2\pi E}d|\nu|(E)\) and \(J_R(\sigma)=\int E^{-1}e^{-2\pi E/R}d\sigma(E)\):
+
+\[
+J_R(\nu^-)\geq2\pi D_0\log R-2\pi M-2C_1/L,
+\qquad R\geq1.
+\]
+
+Indeed, decompose \(\ell=D_0\delta_0+\ell_c\). Crossing gives
+
+\[
+\widehat\nu(y)=\widehat\ell(y)-D_0/y
+-y^{-1}\widehat\ell_c(1/y)+y^{-1}\widehat\nu(1/y).
+\]
+
+On \(0<y\leq1\), the third term is nonpositive and the last has absolute value at most \(C_1y^{-1}e^{-2\pi L(1/y-1)}\), whose integral is at most \(C_1/(2\pi L)\). Integrate from \(1/R\) to one using \(J_R(\nu)-J_1(\nu)=2\pi\int_{1/R}^1\widehat\nu(y)dy\), \(|J_1(\nu)|\leq C_1/L\), and \(\widehat\ell(y)\leq M\). This proves the bound by \(J_R(\nu^-)\geq-J_R(\nu)\).
+
+Thus the actual threshold-deletion residual lies outside the range of \(\nu\mapsto(I-S)[\sqrt y\widehat\nu(y)]\) on heavy measures with finite inverse-energy variation. A recurrence summable in that variation cannot close the equation. The same obstruction applies to finite reciprocal-energy transport cost: for a positive heavy measure \(\sigma\) moved by \(E\mapsto P(E)>0\),
+
+\[
+\int_0^\infty\left|\widehat{P_\#\sigma-\sigma}(y)\right|dy
+\leq\frac1{2\pi}\int\left|P(E)^{-1}-E^{-1}\right|d\sigma(E)
+\leq\frac1{2\pi q}\int |P(E)-E|E^{-2}d\sigma(E),
+\]
+
+where the last inequality assumes \(P(E)\geq qE>0\). Pair each moved and original exponential, integrate its absolute difference, and use Tonelli. Summable costs along successive transports also give a finite bound in the limit by Fatou, contradicting the required hot asymptotic. A finite inverse-energy-variation initial correction does not change that conclusion.
+
+This does not exclude a correction small relative to a Cardy-growing reference. The asymptotic model \(-2\pi D_0\,dE\) has the required leading hot transform and infinite inverse-energy cost, while being tiny relative to such a density. It is not itself a modular construction. Compact Poincaré inputs likewise induce noncompact output corrections, so this theorem does not exclude that method. It instead rules out concentrating the whole correction in a bounded heavy band, or imposing exponentially decaying relative density or displacement with a summable critical cost. An initial nonlocal tail or nonsummable correction costs require their own positivity and convergence estimates.
+
+The argument is conditional on a positive modular reference with \(D_0>0\). For the sufficiently-large-charge [DPU family](https://arxiv.org/html/2308.01787v1), its all-spin removed threshold mass is \(8d(k)-2\) at \(c=48k+1\), where \(d(k)\) counts positive divisors: the scalar mass \(8d(k)-6\) and four spinning seed copies all contribute. Atom-free references are outside this particular argument. Independent review accepted the exact residual, logarithmic negative-tail bound and nonlinear transport endpoint; no finite-jet refinement is used to infer an infinite construction.
+
+## Twenty-eighth continuation: normalized seed reconstruction
+
+A second investigation tested a representation of every actual hypothetical target, rather than assuming that it belongs to a compact seed family. Fix \(a>2\), an actual target \(F=\sqrt y(V_0+P)\) with positive shifted gap \(b\), and \(V_0=e^{2\pi ay}(1-q)(1-\bar q)\). For any positive periodic function \(v\) with convergent positive Poincaré sum \(W\), the identity
+
+\[
+\sigma=vF/W,\qquad \sum_\gamma\sigma(\gamma\tau)=F(\tau),
+\qquad \sum_\gamma|\sigma(\gamma\tau)|=|F(\tau)|
+\]
+
+is exact, since \(F/W\) is modular. It does not itself give a primary-measure representation that can be integrated through individually continued Poincaré series. A smooth height cutoff has no global ordinary Laplace inverse: its normalized seed equals \(F\) high in the cusp and vanishes at low height, contradicting uniqueness and analytic continuation of an all-temperature inverse. Eisenstein weights instead change the seed arbitrarily near the vacuum. These tests motivated the analytic weight
+
+\[
+v_B=e^{-2\pi B/y}\sqrt yV_0,\qquad
+W_B=\sum_\gamma v_B(\gamma\tau),\qquad
+T_B=(W_B-v_B)/\sqrt y,\qquad H_B=e^{2\pi B/y}T_B,
+\quad B>0.
+\]
+
+Its superexponential decay at small height gives an absolutely convergent Poincaré sum. The parameter \(B\) here is a damping energy, distinct from the baseline \(B_a\).
+
+The nonidentity tail has an exact ordinary inverse. For one vacuum row \((E_0,J_0)\), one denominator \(c\geq1\), and output spin \(j\), set \(D=Bc^2\). Unfolding the translates with \(x+d/c=yt\) gives the spin coefficient of \(T_B\) as
+
+\[
+\frac{S(j,J_0;c)}c\int_{\mathbb R}\frac{dt}{\sqrt{1+t^2}}
+e^{-2\pi y[D(1+t^2)+ijt]}
+e^{-2\pi(E_0+iJ_0t)/(c^2y(1+t^2))}.
+\]
+
+Define \(w=z+D\), \(f_j(z)=w+j^2/(4w)\), and
+
+\[
+A_{m,c,j}(y)=y^{-m}\int_{\mathbb R}
+\frac{e^{-2\pi y[D(1+t^2)+ijt]}}{(1+t^2)^{m+1/2}}dt
+=\frac{\sqrt\pi(2\pi)^m}{\Gamma(m+1/2)}
+\int_0^\infty\frac{z^{m-1/2}}{\sqrt{z+D}}e^{-2\pi y f_j(z)}dz.
+\]
+
+The second equality is the Gamma integral followed by the Gaussian Fourier transform. The full Taylor expansion of the preceding coefficient is
+
+\[
+\frac{S(j,J_0;c)}c\sum_{m\geq0}\frac{(-2\pi/c^2)^m}{m!}
+\sum_{r=0}^m\binom mr E_0^{m-r}
+\left(-\frac{J_0}{2\pi}\right)^r y^{-r}\partial_j^r A_{m,c,j}(y).
+\]
+
+Here derivatives treat \(j\) temporarily as a real variable. They do not differentiate a support boundary: directly,
+
+\[
+\left(-\frac{J_0}{2\pi}\right)^r y^{-r}\partial_j^r e^{-2\pi y f_j(z)}
+=J_0^r e^{-2\pi y f_j(z)}
+\sum_{\ell=0}^{\lfloor r/2\rfloor}
+\frac{(-1)^\ell r!j^{r-2\ell}y^{-\ell}}
+{\ell!(r-2\ell)!2^{r+\ell}\pi^\ell w^{r-\ell}}.
+\]
+
+For \(\ell\geq1\), the inverse of \(y^{-\ell}\) is \((2\pi)^\ell t^{\ell-1}dt/\Gamma(\ell)\) on \(t>0\); for \(\ell=0\) it is \(\delta_0\). Thus each term is an ordinary signed measure whose support is bounded below by
+
+\[
+L_D(j)=\min_{z\geq0}f_j(z)=
+\begin{cases}
+D+j^2/(4D),&|j|\leq2D,\\
+|j|,&|j|\geq2D.
+\end{cases}
+\]
+
+In particular, the full tail is supported on \(E\geq\max(B,|j|)\). The inverse series has genuine local and thermal convergence. At an energy cap \(R\), after taking absolute values and integrating the convolution factors, the derivative terms without \(|J_0|^r\) are bounded by
+
+\[
+\sum_{\ell=0}^{\lfloor r/2\rfloor}
+\frac{r!|j|^{r-2\ell}(R-f_j(z))^\ell}
+{(\ell!)^2(r-2\ell)!2^r w^{r-\ell}}
+\leq\left[\frac{|j|}{2w}+\sqrt{\frac{R-f_j(z)}w}\right]^r
+\leq[2\sqrt{R/w}]^r.
+\]
+
+Use \(z\leq w\leq R\) to bound \(z^m\) times the subsequent binomial sum by \((\mathcal H R)^m\), where \(\mathcal H=|E_0|+2|J_0|\). The remaining base integral is at most \(2\sqrt{R/D}\), and
+
+\[
+\sqrt\pi\sum_{m\geq0}\frac{(4\pi^2\mathcal H R/c^2)^m}{m!\Gamma(m+1/2)}
+=\cosh(4\pi\sqrt{\mathcal H R}/c).
+\]
+
+Only \(c\leq\sqrt{R/B}\) and \(|j|\leq R\) contribute. For the four vacuum rows \(\mathcal H\leq a+1\). Summing their absolute contributions with \(|S|/c\leq1\) gives, for \(R\geq\max(1,B)\), total variation at most
+
+\[
+\frac{24}{B}R^2\cosh(4\pi\sqrt{(a+1)R}).
+\]
+
+This subexponential bound proves convergence under every positive thermal weight. The Taylor expansion of the original integral is also dominated at each fixed height, so the inverse transforms to \(T_B\) itself. Multiplication by \(e^{2\pi B/y}\) convolves it with the positive inverse \(\delta_0+2\pi\sqrt{B/E}\,I_1(4\pi\sqrt{BE})dE\), whose cumulative mass is \(I_0(4\pi\sqrt{BR})\leq e^{4\pi\sqrt{BR}}\). Hence \(H_B\) retains the same support bound and all-temperature variation.
+
+The positive discrete inverse of \(V_0^{-1}\) is \(D_a=\sum_{m,n\geq0}\delta_{(a+m+n,m-n)}\). The measure inverse of \(r_B=(W_B-v_B)/v_B=H_B/V_0\) therefore has
+
+\[
+E\geq a+B,\qquad E-|J|\geq a.
+\]
+
+Its convolution inverse \(\lambda_B=\delta-r_B+r_B^{*2}-\cdots\) exists locally, since only finitely many powers contribute below any energy cap. At sufficiently cold heights its thermal norm also converges. The normalized seed then has inverse \(\mu_{\sigma_B}=\mu_F*\lambda_B\), where \(\mu_F\) includes the complete four-term vacuum. Since the full target satisfies \(E\geq-a\), \(E-|J|\geq-a\), every change is supported on \(E\geq B\), \(E\geq|J|\). Thus \(B\geq b\) preserves the vacuum and shifted gap locally without assuming uncensored target support.
+
+Positivity is not inherited. Directly in the exact scalar inverse, denominator one has zero vacuum sum at Taylor orders zero and one. At order two, its \(r=0\) term uses \(\sum wE_0^2=2\), giving
+
+\[
+h_{B,0}(B+t)=\frac{64\pi^4}{3\sqrt B}t^{3/2}
++O_{a,B}(t^{5/2}),\qquad t\downarrow0.
+\]
+
+The \(r=2\) term and higher orders start at higher powers, and denominators \(c\geq2\) start at \(E\geq4B\). Higher normalization powers start at \(a+2B\), and nonvacuum cross-terms at \(a+B+b\). For an actual atomic target, the normalized seed therefore has a negative absolutely continuous part \(-h_{B,0}\) just above \(B\), regardless of its atomic mass there. This conclusion comes from the convergent inverse coefficients, not a converse inference from a cusp asymptotic.
+
+There is also a global inversion failure at sufficiently large damping. Fix \(F,a\), complexify the thermal height to \(z\) with \(\operatorname{Re}z>0\), and take \(x=0\). For a primitive bottom row \((c,d)\),
+
+\[
+y_\gamma=\frac{z}{c^2z^2+d^2},\qquad y_\gamma^{-1}=c^2z+d^2/z.
+\]
+
+The Poincaré sum is normally holomorphic in that half-plane: on each compact set \(K\), \(\operatorname{Re}(c^2z+d^2/z)\geq\kappa_K(c^2+d^2)\) for some \(\kappa_K>0\), giving Gaussian decay in the bottom-row norm. On \(z=e^{it}\), it is real by thermal \(S\)-invariance and Schwarz reflection. The rows with \(m=c^2+d^2=1\) are the identity and \(S\), giving \(2\operatorname{Re}v_B(z)\). Every other row satisfies
+
+\[
+|v_B(\gamma\tau)|\leq4(m\cos t)^{-1/2}
+\exp\!\left[\frac{2\pi a}{m\cos t}-2\pi Bm\cos t\right].
+\]
+
+Indeed, \(\operatorname{Re}(1/y_\gamma)=m\cos t\), \(\operatorname{Re}y_\gamma\leq1/(m\cos t)\), and both transformed null factors have modulus at most two. The total \(m\geq2\) contribution is \(O_a(e^{-4\pi B\cos t})\) uniformly for \(\cos t\geq0.9\). Meanwhile
+
+\[
+\arg v_B(e^{it})=t/2+2\pi(a+B)\sin t
++2\arg(1-e^{-2\pi e^{it}}).
+\]
+
+At \(t_B=1/[2(a+B)]\), this phase tends to \(\pi\) as \(B\to\infty\). Its negative real part dominates the other rows, whereas \(W_B(1)>0\). Thus \(W_B\) has a zero \(z_B=e^{i\theta_B}\), \(0<\theta_B<t_B\), tending to one. The actual target is holomorphic and nonzero near one because \(F(1)>0\); \(v_B\) is also nonzero. Therefore the full seed \(v_BF/W_B\) has a genuine right-half-plane pole for every sufficiently large \(B\), at fixed target. Its cold inverse cannot have all-temperature variation, which would imply a holomorphic transform throughout that half-plane.
+
+The support, variation, exact scalar sign and pole arguments received independent review; the lead independently reconstructed the adaptive weight, threshold coefficient and large-damping zero. This does not exclude a useful finite \(B\geq b\) or another normalization. It shows precisely why exact pointwise reconstruction and locally preserved gap do not justify a globally convergent primary-seed integration or transfer the compact obstruction to the complete torus class.
+
+## Twenty-eighth continuation: positive reference and signed gap opening
+
+The constructive branch has made progress beyond the preceding low-band equation. The complete proof is retained in the [continuous reference construction](gapped-continuous-reference.md). Selberg's finite divisor identity and the established input-spin-one bound give joint control \(|Z_{m,n}(1/2)|\leq C|mn|\). This permits the explicit censored pair with \(a=100K/31\), shifted seed energy \(a/100\) and spins \(\pm K\). Exact scalar coefficient comparisons and uniform estimates near and away from the nonzero-spin edge prove positivity of its complete ordinary primary measure for all sufficiently large allowed \(a\). Its scalar threshold atom is \(4d(K)>0\), and its continuous numerator has a common lower tail \(c_*a^{-3/2}\exp(2\pi\sqrt{59ae/100})\). This establishes a positive threshold reference, with gap \(a\).
+
+For a cutoff \(b\) outside a locally finite exceptional set, the full low-band kernel admits an inverse in finite variation. Strict monotonicity of its negative eigenvalues follows from kernel analyticity and the min–max principle. After preprocessing the finitely many low atoms, one scalar seed above the band solves the remaining threshold compatibility equation. The result removes every primary contribution in \(0\leq e<b\) exactly, preserving modularity and the complete vacuum. Choosing a generic rational \(b\in[a/400,a/200]\) gives an unbounded sequence with signed support gap at least \((1+1/400)a\), hence a fixed margin over \(c/12\) for sufficiently large \(c\). The repair is compact in its seed variables and has numerator \(O_\nu(e)\), so the positive baseline dominates it eventually at every output spin.
+
+The next unresolved step is concrete: control the scalar anchor's sign and the repaired continuum on the remaining finite energy region when \(b\) is proportional to \(a\). The argument supplies neither a uniform inverse bound nor positivity immediately above the new gap. Starting instead from \(B_a\) alone remains excluded by the compact uncensored theorem. The new family therefore gives exact signed gap opening and eventual positivity, while a globally positive gapped continuum and any admissible discrete integer correction are still unconstructed. The residual and normalization tests above narrow convergence requirements without excluding this finite-region positivity problem. Conjecture C remains unresolved.
+
+Complete independent review accepted the new constructive note and the seven-path shared synthesis. Separate checks reconstructed the exact residual bound, nonlinear transport estimate, ordinary adaptive inverse, scalar onset and large-damping pole. Final corrections restored a missing addition sign in the compact-repair estimate, specified the numerator's continuous edge extension, and distinguished unproved positivity from a negative conclusion in the README. The complete artifact check passed all 11 fixed input hashes, 95 Markdown files, 732 relative links, seven Python syntax checks and thirteen JSON parses; all nine newly added heading links resolve. This batch names only the new proof note, two existing proof cross-references and four shared record files. Fixed input, instruction, retained executable and saved numerical output remain unchanged, and concurrent work is preserved by the explicit commit path list.
