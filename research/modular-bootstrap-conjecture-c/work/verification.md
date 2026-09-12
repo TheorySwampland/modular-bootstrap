@@ -492,6 +492,12 @@ The lead and independent reviewers checked the complete scalar-subtraction theor
 
 Complete durable and independent five-path synthesis reviews accepted R68–R87 and all summaries. Final wording identifies the unshifted boundary defect and the direct inverse-source scope. The scoped check passed 11 fixed input hashes, five Markdown files, 480 relative links, eight Python syntax checks and fourteen JSON parses; all nine added heading links and whitespace passed. The explicit batch follows release of kernel ownership and preserves concurrent temporary investigations, fixed input, instructions, code and data.
 
+## Thirty-fourth continuation: exponential conditioning
+
+The lead and an independent reviewer checked the complete fixed-angular-window proof: exact thermal null and scalar-atom cancellation, Schwartz spin tails, uniform integrable endpoint estimates through every real cutoff, positive complementary-tail energy, independence of two null vectors and the second min–max value of the rank-one-subtracted operator. The fixed-height limit is taken before the supremum over heights approaching one. Both full-inverse logarithmic lower rates are at least \(4\pi\); no fixed endpoint prefactor, source-specific response estimate or continuum sign follows. The scalar Laguerre restriction remains explicitly limited to its original input family.
+
+Complete durable and independent six-path synthesis reviews accepted N24–N35 and the shared record without correction. The scoped check passed 11 fixed input hashes, six Markdown files, 491 relative links, eight Python syntax checks and fourteen JSON parses; all ten added heading links and whitespace passed. The explicit batch follows release of kernel ownership and excludes the concurrent temporary quantitative-source proof. Fixed input, instructions, code and data remain unchanged.
+
 ## Limit
 
 Independent agent review and high-precision residuals can detect mistakes but do not replace a complete proof for the full class. The canonical result therefore retains the unresolved status of Conjecture C and does not treat any truncated example as a torus spectrum.

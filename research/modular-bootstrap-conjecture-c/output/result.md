@@ -1206,7 +1206,7 @@ An [explicit null seed](../work/low-band-kernel.md#exact-null-seed-and-condition
 \ge c_0 b^{-7/2}e^{2\pi\sqrt{2b}}
 \]
 
-for all sufficiently large \(b\). This is a lower bound on the operator norm, not an estimate of the response to the actual vacuum and spinning-pair source. It remains compatible with subexponential upper control and supplies no sign conclusion.
+for all sufficiently large \(b\). This is a lower bound on the operator norm, not an estimate of the response to the actual vacuum and spinning-pair source. This scalar estimate alone remains compatible with subexponential upper control and supplies no sign conclusion; the full-spin thermal theorem below excludes that upper control.
 
 The [complementary-tail Gram identity](../work/low-band-kernel.md#complementary-tail-gram-bound) strengthens the conditioning test for the positive compression itself. The full null seed has zero scalar moment, so the Gram energy of its low restriction equals that of its omitted tail. The complete scalar rank-one cancellation then gives
 
@@ -1216,7 +1216,23 @@ The [complementary-tail Gram identity](../work/low-band-kernel.md#complementary-
 
 This remains a subexponential lower bound in \(b\). The [actual-source overlap](../work/low-band-kernel.md#null-direction-source-overlap) with this fixed null direction is also explicit: at \(b=\kappa a\), with fixed \(\kappa\in[1/400,1/200]\) and \(S_a=4\pi a\sqrt\kappa\), its normalized magnitude is of order \(a^{7/4}e^{-2\pi\sqrt{2\kappa a}}\). The resulting certified dual-energy lower bound is \(J_b(\rho_L)\ge c_\kappa e^{2S_a}/(a^{3/2}\log(2+a))\). This is below the ordinary source-norm scale \(e^{2S_a}/\sqrt a\) and therefore does not itself force amplification. It is not an upper bound on the null-direction variational quotient or the source response; the amplification rate and continuum sign remain open.
 
-The [cutoff-dependent null-family test](../work/null-seed-concentration.md) determines a limitation of strengthening the earlier residual estimate (N15) through its absolute-tail bound. Arithmetic dilation of even Laguerre eigenfunctions, with two explicit endpoint conditions, gives exact full-spin null seeds. For Laguerre degree at most \(2N\), their omitted moment satisfies
+The [fixed angular thermal theorem](../work/low-band-kernel.md#fixed-angular-window-and-exponential-conditioning) gives the stronger generic conditioning conclusion
+
+\[
+\liminf_{b\to\infty}\frac{\log\|P_b^{-1}\|}{b}\ge4\pi,
+\qquad
+\liminf_{b\to\infty}\frac{\log\|(I+K_b)^{-1}\|}{b}\ge4\pi.
+\]
+
+Choose fixed heights \(0<y_0<y_2<y_*<1\) and a nonnegative smooth even angular weight supported sufficiently close to zero that every S-image height exceeds \(y_*\). Balance each of the two lower-height thermal crossings against the highest height to cancel its scalar value at zero. The resulting exact full-spin null vectors have zero scalar half-moment, finite ordinary norm and all polynomial absolute moments. Their leading energy tails decay as \(e^{-2\pi y_k E}\) with Schwartz Fourier coefficients in spin; the other terms have a strictly faster exponential envelope.
+
+For either vector with slow rate \(\alpha=2\pi y_k\), the full tail squared norm is \(O(b^{-1}e^{-2\alpha b})\), its first spin moment is \(O(b^{-1}e^{-\alpha b})\), and its half-energy moment is \(O(b^{-1/2}e^{-\alpha b})\). The proof splits spins at \(b/2\) and treats the integrable square-root edge explicitly, uniformly even when \(b\) is an integer. The joint kernel bound and exact complementary-tail identity therefore make the positive low Gram energy \(O(b^{-1}e^{-2\alpha b})\), while the ordinary low norm tends to a positive constant. This gives \(\|P_b^{-1}\|\ge c_{y_0}b e^{4\pi y_0b}\).
+
+For \(I+K_b\), use both independent null vectors. Their low restrictions span a two-dimensional space with uniformly positive ordinary Gram matrix and positive-operator Rayleigh quotients at most \(Cb^{-1}e^{-4\pi y_0b}\). The rank-one subtraction has at most one nonpositive direction and is invertible for \(b\ge1/4\). The second min–max value is consequently positive and at most this bound, giving the same inverse lower estimate. A single small indefinite Rayleigh quotient would not justify this inference. Both operators are compact perturbations of the identity, so these subunit min–max values correspond to discrete eigenvalues.
+
+Hold every test fixed while \(b\to\infty\), then take the supremum over fixed \(y_0<1\). This proves the displayed logarithmic lower rates, without asserting a fixed prefactor at \(y_0=1\). It excludes every \(e^{o(b)}\) full-inverse upper bound. It supplies no source-specific upper estimate, scalar threshold quotient or continuum sign.
+
+The [cutoff-dependent null-family test](../work/null-seed-concentration.md) determines a limitation of strengthening the earlier residual estimate (N15) through its scalar absolute-tail bound. Arithmetic dilation of even Laguerre eigenfunctions, with two explicit endpoint conditions, gives exact scalar seeds annihilated by the full-spin completion. For Laguerre degree at most \(2N\), their omitted moment satisfies
 
 \[
 T_b(f):=\int_b^\infty E^{-1/2}|f(E)|dE
@@ -1224,7 +1240,7 @@ T_b(f):=\int_b^\infty E^{-1/2}|f(E)|dE
 \|f\|_{L^2(de/e)}.
 \]
 
-The proof transfers a four-dimensional Fourier concentration bound through arithmetic dilation in weighted spaces, then uses finite-degree Laguerre and Sobolev estimates. It includes even differential modifications of the original Bose seed. At \(b=a/400\) and \(\log(N_a+1)=o(a)\), this absolute-tail budget cannot certify residuals of size \(e^{-\gamma a}\) by the existing estimate, for fixed \(\gamma>0\). No lower bound on the actual oscillatory residual, inverse upper bound or exterior density sign follows.
+The proof transfers a four-dimensional Fourier concentration bound through arithmetic dilation in weighted spaces, then uses finite-degree Laguerre and Sobolev estimates. It includes even differential modifications of the original Bose seed. At \(b=a/400\) and \(\log(N_a+1)=o(a)\), this scalar absolute-tail budget cannot certify residuals of size \(e^{-\gamma a}\) by the existing estimate, for fixed \(\gamma>0\). The full-spin thermal family is outside that restricted class and establishes the exponential inverse bound above. No lower bound on the scalar family's actual oscillatory residual, inverse upper bound or exterior density sign follows.
 
 The anchor proof uses an ordinary large-input limit \(k_M/\sqrt M\to-12g_b\) in finite variation, where \(g_b=e^{-1/2}de\) in the low scalar sector. If \(L_b=-\mathfrak a_bA_b^{-1}g_b\ne0\), a positive constant modular addition makes its compatibility sign opposite to that of a sufficiently high scalar anchor. If \(L_b=0\), positive circle theta functions supply compatibility of both signs: Euler–Maclaurin summation at a nonintegral cutoff leaves a first nonzero endpoint derivative multiplied by a Bernoulli polynomial, which has both signs. This covers every generic cutoff without assuming nonvanishing of \(L_b\). The added function has a nonnegative primary measure and changes no vacuum term. Its coefficient and the positive anchor coefficient need not be integers.
 
@@ -2185,7 +2201,7 @@ The [full scalar estimate](../work/cutoff-response.md#actual-first-action) estab
 
 The [full-source Gram estimate](../work/low-band-kernel.md#actual-source-gram-rayleigh-estimate) controls the mixed term in the exact inverse identity. The subsequent [thermal null theorem](../work/low-band-kernel.md#thermal-null-test-and-actual-source-amplification) proves that both \(J_b(\rho_L)/\|\rho_L\|^2\) and \(J_b((P_b-I)\rho_L)/\|\rho_L\|^2\) diverge uniformly in the cutoff-ratio interval. The [scalar-subtraction theorem](../work/low-band-kernel.md#amplification-after-scalar-subtraction) further proves \(\inf_\eta J_b(\rho_L-\eta g_b)/\|\rho_L\|^2\to\infty\), so every threshold-compatible coefficient retains the amplification. A bounded-amplification upper estimate and the proposed asymptotically identity inverse are excluded for this actual source. Each proof fixes a finite thermal family before the charge limit and supplies no growth rate. A useful continuation must quantify that amplification and its exterior response, or estimate the pointwise cancellation directly. The scalar defect's small ordinary norm cannot replace its dual energy. A fixed global Riesz representative is unavailable; finite-cutoff lifts still exist. No continuum sign or complete-class conclusion has been established.
 
-The [null-seed concentration bound](../work/null-seed-concentration.md#the-absolute-tail-budget-for-finite-laguerre-degree) also limits one conditioning test: subexponential-degree differential null seeds cannot improve it to an exponential-in-charge certificate through the absolute omitted-tail estimate alone. A proof using the actual residual's cancellations remains outside that bound.
+The [fixed angular thermal theorem](../work/low-band-kernel.md#fixed-angular-window-and-exponential-conditioning) excludes even a subexponential full-inverse bound: both inverse norms have lower logarithmic rate at least \(4\pi\) in \(b\). Thus a useful inverse upper estimate must exploit the prescribed source or exterior column. The [null-seed concentration bound](../work/null-seed-concentration.md#the-absolute-tail-budget-for-finite-laguerre-degree) still limits its distinct scalar Laguerre family: subexponential-degree differential null seeds cannot give an exponential-in-charge certificate through their absolute omitted-tail estimate alone. It does not restrict the full-spin thermal construction.
 
 The [threshold-removal residual](../work/research-log.md#twenty-eighth-continuation-exact-threshold-removal-residual) further rules out corrections summable in inverse-energy variation or reciprocal-energy transport cost when the removed threshold mass is positive. Exact thermal crossing forces a negative tail with divergent critical cost. This does not preclude a tail small relative to Cardy growth, and it does not exclude compact Poincaré inputs, whose induced output is noncompact. It identifies a tail that an actual iterative construction must accommodate.
 

@@ -8,7 +8,7 @@ This note proves that the low-band equation is a rank-one subtraction from a str
 \sqrt{\frac{\zeta(3)}{4\pi^2\zeta(2)}}<b_*<\frac14.
 \]
 
-Every cutoff \(b\ge1/4\) is consequently invertible. The constant-response denominator \(\mathfrak a_b(P_b^{-1}g_b)\) has only locally finitely many zeros, so a proportional cutoff can also avoid those zeros. An explicit full-spin null seed also shows that the Hilbert-space inverse cannot have a polynomial bound as \(b\to\infty\), even after choosing cutoffs. The actual preprocessed continuum also has no bounded global Gram representative, although every finite-band Riesz representative exists. For the actual source, its full Gram Rayleigh quotient tends to one, but exact thermal crossing null tests show that both its inverse energy and its dual defect energy grow beyond every fixed multiple of its ordinary squared norm. This amplification is uniform over the prescribed proportional-cutoff interval. It also survives [arbitrary scalar subtraction](#amplification-after-scalar-subtraction), including the exact threshold-compatible inverse source, with the original source squared norm retained as the comparison scale. Quantitative growth and exterior sign estimates remain unresolved. These results do not determine the sign of the repair continuum or prove Conjecture C.
+Every cutoff \(b\ge1/4\) is consequently invertible. The constant-response denominator \(\mathfrak a_b(P_b^{-1}g_b)\) has only locally finitely many zeros, so a proportional cutoff can also avoid those zeros. Fixed angular-window thermal nulls prove that both full Hilbert-space inverse norms have lower logarithmic growth rate at least \(4\pi\): \(\liminf_{b\to\infty}b^{-1}\log\|P_b^{-1}\|\ge4\pi\) and the same for \(A_b^{-1}\). Thus even a subexponential full-inverse bound is impossible. The actual preprocessed continuum also has no bounded global Gram representative, although every finite-band Riesz representative exists. For the actual source, its full Gram Rayleigh quotient tends to one, but exact thermal crossing null tests show that both its inverse energy and its dual defect energy grow beyond every fixed multiple of its ordinary squared norm. This amplification is uniform over the prescribed proportional-cutoff interval. It also survives [arbitrary scalar subtraction](#amplification-after-scalar-subtraction), including the exact threshold-compatible inverse source, with the original source squared norm retained as the comparison scale. Quantitative actual-source growth and exterior sign estimates remain unresolved. These results do not determine the sign of the repair continuum or prove Conjecture C.
 
 ## Convention
 
@@ -26,7 +26,7 @@ A continuous primary density \(\rho_j\) is represented by \(f_j=w_j\rho_j\). Let
 \tag{1}
 \]
 
-The [compact-operator argument](gapped-continuous-reference.md#compact-low-band-operator) proves that \(K_b\) is self-adjoint and Hilbert–Schmidt. Its output is entire in energy; its scalar component is \(O(e)\) at zero. It also identifies the \(-1\) eigenspace with that on the finite signed-measure space \(X_b\). Thus a conclusion about invertibility of \(A_b\) below applies to the total-variation formulation used for exact gap cancellation. The quantitative norm bound at the end is specifically a Hilbert-space bound.
+The [compact-operator argument](gapped-continuous-reference.md#compact-low-band-operator) proves that \(K_b\) is self-adjoint and Hilbert–Schmidt. Its output is entire in energy; its scalar component is \(O(e)\) at zero. It also identifies the \(-1\) eigenspace with that on the finite signed-measure space \(X_b\). Thus a conclusion about invertibility of \(A_b\) below applies to the total-variation formulation used for exact gap cancellation. The quantitative conditioning bounds below are specifically Hilbert-space bounds.
 
 Write
 
@@ -457,7 +457,7 @@ The theorem gives no sign of \(d_b\) at large cutoff and no lower bound on its m
 
 ## Exact null seed and conditioning
 
-The next construction explains why invertibility at every large cutoff does not imply a polynomial inverse estimate. It is a full-spin statement, although the input seed has spin zero.
+The scalar-seed construction first excludes polynomial control of the full inverse. The fixed angular-window family below strengthens this to an exponential lower bound for both inverses. The scalar input restriction in the first construction does not restrict the output spins.
 
 ### Mellin identity
 
@@ -665,7 +665,7 @@ At every such nonexceptional cutoff,
 \tag{N17}
 \]
 
-Thus a polynomial Hilbert-space inverse bound is impossible even after selecting generic large cutoffs. The lower bound remains subexponential in \(b\); it supplies no contradiction to a desired upper bound \(e^{o(b)}\), no quantitative total-variation inverse estimate, and no conclusion about the inverse applied to the particular low-band source. This conditioning estimate alone gives no sign information for a direct anchor or for the finite energy continuum. The [reference construction](gapped-continuous-reference.md#positive-scalar-anchor) separately obtains a positive anchor by adding a positive modular reserve. Its proportional-cutoff continuum signs remain unresolved.
+Thus a polynomial Hilbert-space inverse bound is impossible even after selecting generic large cutoffs. This earlier scalar-null lower bound alone remains subexponential in \(b\) and does not exclude an upper bound \(e^{o(b)}\). The [fixed angular-window family](#fixed-angular-window-and-exponential-conditioning) below does exclude such an upper bound for both full inverses. Neither conditioning argument supplies a quantitative total-variation inverse estimate or a conclusion about the inverse applied to the particular low-band source. This conditioning estimate alone gives no sign information for a direct anchor or for the finite energy continuum. The [reference construction](gapped-continuous-reference.md#positive-scalar-anchor) separately obtains a positive anchor by adding a positive modular reserve. Its proportional-cutoff continuum signs remain unresolved.
 
 The [cutoff-dependent null-family analysis](null-seed-concentration.md) tests a stronger estimate using the same absolute moment \(T_b\). For exact Laguerre null seeds of degree at most \(2N\), it proves \(T_b(f)\ge c b^{1/4}(N+1)^{-1/2}e^{-C\sqrt b}\|f\|\). Thus subexponential degree growth cannot produce an \(e^{-\gamma b}\) residual certificate by making the right side of the absolute-tail estimate (N15) that small. This is a lower bound on the omitted absolute moment, not on the actual residual after oscillatory cancellations. The finite-band compressions are not conjugated by the arithmetic dilation used in that proof.
 
@@ -724,7 +724,7 @@ As \(\|v_b\|\to\|f\|>0\), the Rayleigh variational principle yields the stronger
 \tag{N21}
 \]
 
-This is a lower bound, not an upper estimate, and it concerns \(P_b^{-1}\). The previously retained (N17) concerns \((I+K_b)^{-1}\). No bound for the latter is inferred just by comparing rank-one quadratic forms. The exponent in (N21) remains sublinear in \(b\).
+This is a lower bound, not an upper estimate, and it concerns \(P_b^{-1}\). The previously retained (N17) concerns \((I+K_b)^{-1}\). No bound for the latter is inferred just by comparing rank-one quadratic forms. The exponent in this scalar-null estimate remains sublinear in \(b\); the distinct thermal family below gives (N24) for both inverses.
 
 ### Null-direction source overlap
 
@@ -765,6 +765,217 @@ c_\kappa\frac{e^{2S_a}}{a^{3/2}\log(2+a)}.}
 \]
 
 The exponentials \(e^{-2A\sqrt b}\) from the squared overlap and tail energy cancel in this certified lower estimate. Relative to \(\|\rho_L\|^2\asymp e^{2S_a}a^{-1/2}\), the displayed lower bound is only of order \(1/(a\log a)\). Thus it does not force source amplification. Because (N20) is an upper estimate for the denominator, this observation is not an upper bound on the actual Rayleigh quotient and does not exclude much larger \(J_b(\rho_L)\). It also estimates neither \(J_b((P_b-I)\rho_L)\) nor the threshold quotient or exterior continuum sign. Its role is to quantify exactly what the already exhibited fixed null direction presently certifies for the particular source, while improving the positive operator's conditioning lower bound.
+
+### Fixed angular window and exponential conditioning
+
+For the accepted full-spin operators \(P_b=I+K_b+12g_bg_b^*>0\) and \(A_b=I+K_b\), both inverses obey
+
+\[
+\boxed{
+\liminf_{b\to\infty}\frac{\log\|P_b^{-1}\|}{b}\ge4\pi,
+\qquad
+\liminf_{b\to\infty}\frac{\log\|A_b^{-1}\|}{b}\ge4\pi.}
+\tag{N24}
+\]
+
+These are full Hilbert-operator norm bounds. The second uses two independent thermal null vectors and the fact that \(A_b\) is a rank-one subtraction from the positive \(P_b\). The unique exceptional-cutoff theorem ensures that \(A_b\) is invertible for every \(b\ge1/4\). Both bounds exclude subexponential full-inverse estimates; they give no source-specific or exterior-continuum sign conclusion.
+
+#### Two fixed thermal crossing nulls
+
+Choose fixed heights
+
+\[
+0<y_0<y_2<y_*<1.
+\]
+
+Choose \(0<\epsilon<1/2\) sufficiently small that, for each \(y\in\{y_0,y_2,y_*\}\),
+
+\[
+\frac{y}{\epsilon^2+y^2}>y_*.
+\tag{N25}
+\]
+
+This is possible because \(1/y>1>y_*\). Fix a nonnegative real even \(p\in C_c^\infty((-\epsilon,\epsilon))\) with integral one. There is no cutoff dependence in \(p\) or the heights. Its Fourier coefficients
+
+\[
+\widehat p(j)=\int p(x)e^{2\pi ijx}dx
+\]
+
+are real, even, and Schwartz: \(|\widehat p(j)|\le C_N(1+|j|)^{-N}\) for every \(N\), by repeated integration by parts. Also \(\widehat p(0)=1\).
+
+Write \(S(x+iy)=x_y'(x)+iY_y(x)\), where \(x_y'=-x/(x^2+y^2)\) and \(Y_y=y/(x^2+y^2)\). For each physical \(E\ge|j|\), define
+
+\[
+U_{y,j}(E)=\int_{-\epsilon}^{\epsilon}p(x)
+\left[
+\sqrt y\,e^{-2\pi yE+2\pi ijx}
+-\sqrt{Y_y(x)}e^{-2\pi Y_y(x)E+2\pi ijx_y'(x)}
+\right]dx.
+\]
+
+This is real and even in \(j\) by reflection in \(x\). Set
+
+\[
+\tau(y)=U_{y,0}(0),
+\qquad
+f^{(k)}=U_{y_k}-\frac{\tau(y_k)}{\tau(y_*)}U_{y_*},
+\qquad k=0,2.
+\tag{N26}
+\]
+
+Condition (N25) and nonnegativity of \(p\) imply \(\tau(y_*)<0\), so this is well defined. Both scalar components vanish at zero and are \(O(E)\). Each individual crossing difference has zero \(g\)-moment, because
+
+\[
+\sqrt y\int_0^\infty E^{-1/2}e^{-2\pi yE}dE=1/\sqrt2
+\]
+
+for both the original thermal point and its \(S\)-image.
+
+To prove the null identity with its exact threshold term, fix an uncensored input \((e,j)\), \(e>|j|\). The canonical completion has the ordinary thermal expansion
+
+\[
+\mathcal P_{e,j}(z)
+=\sqrt y e^{-2\pi ey+2\pi ijx}+c_j\sqrt y
++\sqrt y\sum_J e^{2\pi iJx}
+\int_{|J|}^\infty Q_{Jj}(E,e)e^{-2\pi yE}\frac{dE}{w_J(E)},
+\]
+
+where \(c_0=-1\) and \(c_j=2d(|j|)\) for \(j\ne0\). Apply the signed spatial crossing functional defining \(f^{(k)}\) to this equality. Its value on the modular left side is zero. On the right, the direct term gives \(f_j^{(k)}(e)\), and the scalar threshold atom gives exactly \(c_j f_0^{(k)}(0)=0\). Reciprocity of \(Q\) gives
+
+\[
+0=f_j^{(k)}(e)+c_j f_0^{(k)}(0)
++\sum_J\int_{|J|}^\infty Q_{jJ}(e,E)f_J^{(k)}(E)\frac{dE}{w_J(E)}.
+\]
+
+All thermal sums and integrals converge absolutely and uniformly over the fixed compact set of spatial points. The full joint bound \(|Q_{jJ}(e,E)|\le C(|jJ|+\sqrt{eE})\) controls the exponential tails; scalar input has \(Q_{j0}(e,E)=O(E)\) at zero. Thus no scalar-axis distribution or unproved spectral interchange is left in the identity. Including the zero \(g\)-moment proves, on every open physical output sector,
+
+\[
+A f^{(k)}=0,
+\qquad \langle g,f^{(k)}\rangle=0,
+\qquad P f^{(k)}=0.
+\tag{N27}
+\]
+
+These are absolutely convergent integral identities, not a claim that the full untruncated operator is bounded. The ordinary Hilbert norms and all polynomially weighted primary moments are finite. Compact approximation at energy infinity, the scalar origin and nonzero-spin edges justifies all quadratic-form identities below.
+
+Put \(\alpha_k=2\pi y_k\), \(\beta=2\pi y_*\). By (N25), all transformed terms have height greater than \(y_*\); the direct balancing term has height exactly \(y_*\). Thus, uniformly for every physical \(E\ge|j|\),
+
+\[
+f_j^{(k)}(E)=\sqrt{y_k}e^{-\alpha_k E}\widehat p(j)
++O(e^{-\beta E}),\qquad \beta>\alpha_2>\alpha_0.
+\tag{N28}
+\]
+
+The implicit constant is independent of \(j,E,b\). The two vectors are linearly independent: their scalar components have nonzero leading coefficients and distinct slow exponential rates \(\alpha_0,\alpha_2\).
+
+#### Tail estimate with every physical endpoint
+
+Let \(f_H=\mathbf1_{E>b}f\) and \(f_L=\mathbf1_{E<b}f\), retaining the physical condition \(E\ge|j|\) in every spin. For one vector with slow rate \(\alpha\), define
+
+\[
+M_1(f_H)=\sum_j|j|\int_{\max(b,|j|)}^\infty |f_j(E)|\frac{dE}{w_j(E)},
+\qquad
+M_{1/2}(f_H)=\sum_j\int_{\max(b,|j|)}^\infty
+\sqrt E|f_j(E)|\frac{dE}{w_j(E)}.
+\]
+
+We prove uniformly for real \(b\ge2\), including all integer openings,
+
+\[
+\boxed{
+\|f_H\|^2\le Cb^{-1}e^{-2\alpha b},
+\qquad M_1(f_H)\le Cb^{-1}e^{-\alpha b},
+\qquad M_{1/2}(f_H)\le Cb^{-1/2}e^{-\alpha b}.}
+\tag{N29}
+\]
+
+For the leading term in (N28), split the spins at \(|j|=b/2\). In the first part, \(w_j(E)\ge(\sqrt3/2)E\) for all \(E\ge b\), with the scalar convention \(w_0(E)=E\). Therefore the norm contribution is bounded by \(Cb^{-1}e^{-2\alpha b}\sum_j|\widehat p(j)|^2\); the first-spin moment by \(Cb^{-1}e^{-\alpha b}\sum_j|j\widehat p(j)|\); and the half-energy moment by \(Cb^{-1/2}e^{-\alpha b}\sum_j|\widehat p(j)|\). All three sums converge.
+
+For \(b/2<|j|\le b\), write \(E=b+t\). Since \(E^2-j^2\ge bt\), for each fixed \(c>0\) and nonnegative fixed \(m\),
+
+\[
+\int_b^\infty\frac{E^m e^{-cE}}{\sqrt{E^2-j^2}}dE
+\le C_{c,m}b^{m-1/2}e^{-cb}.
+\tag{N30}
+\]
+
+This includes \(j=b\) exactly; its square-root singularity is integrable. The sum of \(|j|^n|\widehat p(j)|\), or \(|j|^n|\widehat p(j)|^2\), over this spin range is smaller than every inverse power of \(b\). Thus these terms obey (N29). For \(|j|>b\), put \(E=|j|+t\) and use \(E^2-j^2\ge|j|t\). The analogous estimate is \(C|j|^{m-1/2}e^{-c|j|}\); the Schwartz coefficients and exponential summation again imply (N29).
+
+The remainder in (N28) need not be Schwartz in \(j\). Its uniform energy envelope suffices. The same two endpoint estimates, now summing all \(1\le|j|\le b\) without a Fourier weight and then \(|j|>b\), give
+
+\[
+\sum_{j\ne0}|j|^n\int_{\max(b,|j|)}^\infty
+\frac{E^m e^{-cE}}{\sqrt{E^2-j^2}}dE
+\le C_{c,m,n}b^{m+n+1/2}e^{-cb}.
+\tag{N31}
+\]
+
+The scalar integral contributes at most \(Cb^{m-1}e^{-cb}\). Use (N31) with \(c=\beta\) for the moments and \(c=2\beta\) for the squared norm. Every resulting polynomial is absorbed by the fixed gap \(\beta-\alpha>0\). The norm cross term is controlled by Cauchy–Schwarz. This completes the proof of (N29) uniformly across spin births, with no bound depending on the distance from \(b\) to an integer.
+
+#### Positive inverse lower bound
+
+Write \(\mathcal B_Q\) for the double integral against the full reciprocal kernel \(Q\), and \(\mathcal B_P(v,v)=\|v\|^2+\mathcal B_Q(v,v)+12|\langle g,v\rangle|^2\). The full joint kernel estimate implies for any such tail
+
+\[
+|\mathcal B_Q(f_H,f_H)|
+\le C[M_1(f_H)^2+M_{1/2}(f_H)^2],
+\qquad
+|\langle g,f_H\rangle|\le M_{1/2}(f_H).
+\]
+
+Hence (N29) gives
+
+\[
+0\le\mathcal B_P(f_H,f_H)
+\le Cb^{-1}e^{-2\alpha b}.
+\tag{N32}
+\]
+
+Pairing \(Pf=0\) with \(f_L\) and with \(f_H\), and using symmetry of the absolutely convergent mixed form, gives \(\langle f_L,P_bf_L\rangle=\mathcal B_P(f_H,f_H)\). The disjoint restrictions share no identity delta. Taking \(f=f^{(0)}\), one has \(\|f_L\|\to\|f\|>0\), so the Rayleigh variational principle yields
+
+\[
+\boxed{\|P_b^{-1}\|\ge c b e^{2\alpha b}
+=c b e^{4\pi y_0b}.}
+\tag{N33}
+\]
+
+The constants depend on the one fixed test, not on \(b\).
+
+#### Two-dimensional test for the indefinite inverse
+
+Use both fixed independent vectors from (N26), with \(\alpha_0<\alpha_2\). Their low restrictions remain linearly independent for all sufficiently large \(b\): their ordinary two-by-two Gram matrix converges to the positive definite Gram matrix of the full vectors. Thus for every real or complex coefficient pair \(c=(c_0,c_2)\),
+
+\[
+\left\|c_0f_L^{(0)}+c_2f_L^{(2)}\right\|^2\ge c_*|c|^2.
+\]
+
+The same combination is a full null vector before restriction. Applying the tail estimates and (N32), or their polarized Cauchy bounds, gives
+
+\[
+\left\langle c_0f_L^{(0)}+c_2f_L^{(2)},
+P_b(c_0f_L^{(0)}+c_2f_L^{(2)})\right\rangle
+\le C|c|^2b^{-1}e^{-2\alpha_0b}.
+\tag{N34}
+\]
+
+Let \(V_b\) be this two-dimensional subspace. Since \(A_b=P_b-12g_bg_b^*\le P_b\), its Rayleigh quotient on \(V_b\) is at most \(Cb^{-1}e^{-2\alpha_0b}\). The operators are self-adjoint compact perturbations of the identity. The second min–max value of \(A_b\), in increasing order below its essential spectral point one, consequently satisfies
+
+\[
+\lambda_2(A_b)\le Cb^{-1}e^{-2\alpha_0b}<1
+\]
+
+for large \(b\), so the relevant two discrete eigenvalues exist. A rank-one subtraction from a strictly positive operator has at most one nonpositive direction: on \(g_b^\perp\), the quadratic form of \(A_b\) equals that of \(P_b\). Thus \(\lambda_2(A_b)>0\), using the known invertibility for \(b\ge1/4\). It follows that
+
+\[
+\boxed{
+\|A_b^{-1}\|\ge\frac1{\lambda_2(A_b)}
+\ge cb e^{2\alpha_0b}=cb e^{4\pi y_0b}.}
+\tag{N35}
+\]
+
+This argument does not infer an eigenvalue from a small indefinite quadratic form of a single vector; the two-dimensional test and the rank-one bound on the nonpositive index are essential.
+
+Finally \(y_0\) can be any fixed number below one, with \(y_2,y_*\) and \(p\) chosen afterward and then held fixed while \(b\to\infty\). Equations (N33) and (N35) give lower logarithmic rates \(4\pi y_0\) for every such choice. Taking the supremum over fixed \(y_0<1\) proves (N24). No cutoff-dependent angular width or source packet enters this conditioning argument. It supplies no estimate for a chosen source or threshold quotient and no continuum sign.
 
 ## Actual-source Gram representation
 
@@ -2478,13 +2689,13 @@ To obtain exact threshold orthogonality, apply (R76) to \(F_N\) and the fixed au
 
 The subsequent [cutoff-response note](cutoff-response.md) derives exact finite transfer and boundary evolution for the actual threshold-compatible source, including integer-spin openings and low-atom jumps. Its generally nonsymmetric kernel has mixed signs. Fixed-source Gram energy controls a sum of squared responses and does not supply a positive continuum flow.
 
-The operator results isolate the remaining issue for a proportional positive gap. The rank-one formula (3) isolates the indefinite part of \(A_b\), and no large cutoff is exceptional. Theorem 3 also permits choosing a proportional cutoff with nonzero constant-response denominator; it supplies neither its sign nor a quantitative lower bound. However, the positive operator \(P_b\) can become poorly conditioned, and the estimate (N17) shows that polynomial control of the full Hilbert inverse is impossible. For the actual vacuum and spinning-pair source, (R48) now proves \(J_b(\rho_L)=\|\rho_L\|^2+J_b((P_b-I)\rho_L)+o(\|\rho_L\|^2)\). The thermal null tests now show that both inverse energies divided by \(\|\rho_L\|^2\) diverge, excluding an approximation of the inverse by the identity at this scale. Equation (R68) further shows that subtraction of any scalar multiple of \(g_b\) from the actual inverse source preserves divergence relative to the original \(\|\rho_L\|^2\). This includes the exact threshold-compatible coefficient wherever its denominator is nonzero. Quantitative growth, constant-response size and exterior-column sign estimates remain necessary for the repair analysis. Quadratic positivity supplies no pointwise sign for that solution or for the exterior continuum. The full torus-class discreteness and integrality requirements remain separate as well.
+The operator results isolate the remaining issue for a proportional positive gap. The rank-one formula (3) isolates the indefinite part of \(A_b\), and no large cutoff is exceptional. Theorem 3 also permits choosing a proportional cutoff with nonzero constant-response denominator; it supplies neither its sign nor a quantitative lower bound. The fixed-window estimate (N24) gives lower logarithmic growth rate at least \(4\pi\) for both \(\|P_b^{-1}\|\) and \(\|A_b^{-1}\|\), excluding every subexponential upper bound for either full Hilbert inverse. For the actual vacuum and spinning-pair source, (R48) now proves \(J_b(\rho_L)=\|\rho_L\|^2+J_b((P_b-I)\rho_L)+o(\|\rho_L\|^2)\). The thermal null tests now show that both inverse energies divided by \(\|\rho_L\|^2\) diverge, excluding an approximation of the inverse by the identity at this scale. Equation (R68) further shows that subtraction of any scalar multiple of \(g_b\) from the actual inverse source preserves divergence relative to the original \(\|\rho_L\|^2\). This includes the exact threshold-compatible coefficient wherever its denominator is nonzero. Quantitative actual-source growth, constant-response size and exterior-column sign estimates remain necessary for the repair analysis. Quadratic positivity supplies no pointwise sign for that solution or for the exterior continuum. The full torus-class discreteness and integrality requirements remain separate as well.
 
 The full-spin constant-response proof was independently reconstructed and reviewed, including its regular Banach domain, real reciprocal kernel on reversed energy intervals, common imaginary integration weight, nonzero continued germ and triangular operator at each integer opening. The lead independently accepted the complete derivation, and a separate review accepted its full integration into this note. The exact parameterized point-pair identity, scalar endpoint continuation, spectral test domain, constant residue and strict-compression argument were independently reconstructed and accepted. The scalar cutoff bracket was independently checked from its cosine inequalities. The explicit Mellin null seed and its lift by ordinary incomplete Eisenstein summation were separately derived and reviewed in full, including the all-spin residual bound. The author read and checked both complete derivations before combining them. A final independent review accepted the complete combined file, including every-spin conditioning and all domain qualifications; it corrected the large-order Bessel estimate to state an additive error relative to its amplitude, without asserting relative control at cosine zeros. The lead independently read and accepted the complete note. After the constant-response addition, the scoped artifact check verified 11 input hashes, one Markdown file, eight relative links, seven Python syntax parses and 13 JSON parses. A separate check verified all seven heading anchors and found no trailing whitespace. No numerical spectral or positivity truncation is used.
 
 The actual-source Riesz argument and full formal feature calculation were independently reconstructed and accepted before integration. The lead and a separate reviewer accepted the complete retained (R1)–(R22), including the self-contained Hecke proof, branch choice, frozen-preprocessing limit, entire input continuation, separate scalar threshold and defect-energy identity. The reviewer also checked the scalar first-action proof supplying (R22). A final scope correction confines the global obstruction to the actual-source factor; the exterior-column factor requires its own estimate. The scoped check passed 11 input hashes, one Markdown file, 15 relative links, eight Python syntax parses and fourteen JSON parses. Both added heading links, all 67 unique equation tags, display spacing and whitespace passed. No new numerical experiment or operator-norm estimate is used.
 
-The complementary-tail Gram identity and actual-source overlap (N18)–(N23) were independently rederived in full. Review corrected the tail-vector domain and the asymptotic equality symbol in the source coefficient. The stronger conditioning result applies to the positive compression; the source test provides only a lower bound below the ordinary source-norm scale, with no upper bound on amplification or the dual defect.
+The complementary-tail Gram identity and actual-source overlap (N18)–(N23) were independently rederived in full. Review corrected the tail-vector domain and the asymptotic equality symbol in the source coefficient. Within (N18)–(N23), the improved scalar-null conditioning result applies to the positive compression; that one source test provides only a lower bound below the ordinary squared source-norm scale, with no upper bound on amplification or the dual defect.
 
 The microscopic actual-source proof and scalar norm corollary were independently reconstructed and accepted before integration. The lead accepted the complete temporary argument, and a separate reviewer accepted the retained (R23)–(R35), including residue-class normalization, the full denominator tail, the actual-source replacement, both scalar endpoint bounds, fixed-window limit order and the distinction between scalar and full-source norms. The scoped check passed 11 input hashes, one Markdown file, 18 relative links, eight Python syntax parses and fourteen JSON parses. All 86 equation tags are unique; display spacing and whitespace passed. No new numerical experiment or inverse-energy upper bound is claimed.
 
@@ -2493,3 +2704,5 @@ The full-source Gram Rayleigh proof was independently reconstructed before integ
 The thermal null proof received independent reconstructions of its scalar-axis cancellation, full-spin modular identity and complementary-tail Gram equality. The lead and separate reviewers checked the actual overlap using the exponentially accurate packet replacement and the pointwise Gaussian error with its thermal weight. The tail and mixed estimates were independently derived with the stricter spin cutoff before energy collapse and the complete logarithm-cubed higher sum. Full integration review by the lead and two reviewers accepted (R50)–(R67), including the fixed finite-span quantifier, uniform cutoff-ratio limit, Cauchy determinant certificate and updated scope handoffs. Final wording consistently compares inverse energies with the source's squared norm. The scoped check passed 11 input hashes, one Markdown file, 22 relative links, eight Python syntax parses and fourteen JSON parses. All 118 equation tags are unique; equation references, display spacing, heading nesting and whitespace passed. Equations (R50)–(R67) establish divergent actual-source amplification without a rate or exterior-continuum sign; the scalar-subtraction extension uses additional exact orthogonality.
 
 The scalar-subtraction proof and its constrained Cauchy certificate were independently reconstructed and accepted in full before integration. Review checked the exact scalar tail moment, finite-cutoff annihilation, bounded perturbation within a fixed thermal basis, the algebraic mass constraint, both real and complex subtraction coefficients and uniformity over the cutoff-ratio interval. The retained (R68)–(R87) explicitly distinguish subtraction from the defect itself from the defect of a shifted source. A separate reviewer accepted the complete retained proof, its opening and scope handoffs, and the uniform fixed-basis argument. Review corrected the dependency range in (R73) to include the mixed estimate (R57). The scoped check passed 11 input hashes, one Markdown file, 23 relative links, eight Python syntax parses and fourteen JSON parses. Both added heading links, all 138 unique equation tags, equation references, display spacing, heading nesting and whitespace passed. The result preserves divergence after arbitrary scalar subtraction, relative to the original actual source squared norm, without a charge-dependent rate or exterior-continuum sign.
+
+The fixed angular-window proof was independently reconstructed and accepted before integration. The lead and a separate reviewer accepted the complete retained (N24)–(N35) and all changed scope statements, including the full thermal crossing formula, exact scalar threshold cancellation, ordinary moment domain, uniform integer-opening estimates, complementary-tail identity and two-dimensional min–max argument for the indefinite inverse. The fixed-height limit is taken before the supremum over heights; no uniform endpoint prefactor is claimed. The scoped check passed 11 input hashes, one Markdown file, 23 relative links, eight Python syntax parses and fourteen JSON parses. All 150 equation tags are unique; equation references, the new heading anchor, display spacing, heading nesting and whitespace passed. Both full Hilbert inverse norms have lower logarithmic growth rate at least \(4\pi\), without a source-specific growth rate, total-variation norm bound or exterior-continuum sign conclusion.

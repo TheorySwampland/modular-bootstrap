@@ -6,6 +6,8 @@ The fixed null seed in that note proves a Hilbert-space inverse lower bound of o
 
 This is a restriction on the absolute-tail estimate. It does not lower-bound the actual residual after cancellations in the oscillatory output kernel, supply an inverse upper bound, or determine the inverse applied to the vacuum source in the [continuous reference construction](gapped-continuous-reference.md). It neither proves nor disproves Conjecture C.
 
+The subsequent [fixed angular thermal theorem](low-band-kernel.md#fixed-angular-window-and-exponential-conditioning) proves exponential conditioning of both full Hilbert inverses, with lower logarithmic rate at least \(4\pi\) in the cutoff. Its null vectors have nonzero input spin components and lie outside the scalar Laguerre family treated here. Thus this note's restricted absolute-tail obstruction remains valid alongside that stronger full-spin construction.
+
 ## Arithmetic Hankel factorization
 
 Set \(A=2\pi\sqrt2\), \(H_0=L^2((0,\infty),de/e)\), and \(\mathcal M f(s)=\int_0^\infty f(e)e^sde/e\). The scalar multiplier from the [Mellin identity](low-band-kernel.md#mellin-identity) factors exactly as
