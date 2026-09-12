@@ -1991,3 +1991,37 @@ Combining the estimates gives \(|q_{R\nu_a,j}(e)|\le C_Le^{S_a}a^{-1/4}\log(2+a)
 The lead read every line of the retained proof and independently rederived the source reduction and higher-sum estimates. Separate complete mathematical reviews accepted the central progression and Weil proofs; two reviewers accepted the full durable D1–D37, including convergence, the one-log optimization and boundary ratio. Final wording distinguishes the rank-one-corrected scalar action from \(K\). The batch updates the existing response proof and four shared records, excluding the concurrent actual-source Rayleigh integration in the kernel note. It adds no route note, executable or numerical output and preserves fixed input and instructions.
 
 Independent five-path synthesis review accepted the final summaries after making the macroscopic energy range explicit in the README and naming \(P_b\rho_L\) in the boundary-strip positivity statement. The scoped check passed all 11 fixed input hashes, five Markdown files, 458 relative links, eight Python syntax checks and fourteen JSON parses; all six added heading links and whitespace passed. The explicit five-path batch preserves the concurrent kernel integration. C remains unresolved.
+
+## Thirty-third continuation: actual-source Gram Rayleigh estimate
+
+Commit `acde4ff` records the uniform Gaussian-spin first action and the global central arithmetic bound. The lead used the latter to control the quadratic first action of the actual source, including all of its spin components. The [complete proof](low-band-kernel.md#actual-source-gram-rayleigh-estimate) is retained in the existing kernel note as (R36)–(R49), after full independent reconstruction and a separate global higher-sum audit. The source remains the prescribed preprocessed censored-pair reference, without an independently growing reserve.
+
+Writing \(X=\sqrt a\), the weighted Gaussian variation estimate gives source mass \(O(e^{S_a}/X)\), first spin moment \(O(e^{S_a})\), and corresponding error moments \(O(e^{S_a}/X^3)\), \(O(e^{S_a}/X^2)\). The complete kernel bound \(C(|jJ|+X^2)\) then permits replacement in both variables with error \(O(e^{2S_a}/X^2)\). Using the worst pointwise kernel bound would lose this conclusion. Both energy derivatives cost only \(O(\log(2X))\) on the central input region, and both Gaussian deficit moments are \(O(e^{S_a}/X)\), so collapse to \(e=E=b\) costs \(O(e^{2S_a}\log(2X)/X^2)\).
+
+At the collapsed energies, the two real phases are \(4\pi b\) and \(2\pi(j+J)\), up to \(O((j^2+J^2)/a)\). The double Gaussian average controls this error. Only after passing to that real model are the Gaussian sums extended to every integer pair; no nonphysical square root of the original kernel is introduced. The central coefficient remains unchanged. The global arithmetic theorem makes the double central sum \(O(X^{5/2}\log(2X))\).
+
+The proof also extends the full higher-sum estimate to every nonzero output spin, with explicit bound
+
+\[
+|H_j(X,4\pi b,1)|
+\le CX\left[d(|j|)\log^2(2X)
++(1+j^2/X^2)\log(2X)\right].
+\]
+
+The reciprocal phase adds at most \(C|j|/X^2\) before the outer Poisson factor. The shifted Gaussian second difference has the controlled factor \(1+j^2/X^2\), including arbitrarily large \(j\). Grouped absolute convergence, both reciprocal signs and the exact integer resonance are retained. The Gaussian divisor mean makes the nonzero-output double sum \(O(X^2\log^3(2X))\). The scalar row must be handled separately: the exact Ramanujan representation gives \(H_0=O(X^2)\). Applying a divisor formula with \(d(0)\), or using a crude \(O(X^3)\) scalar estimate, would invalidate the claimed saving.
+
+After restoring both packet masses and the exact scalar rank-one moment, the result is
+
+\[
+|\langle r,(P_b-I)r\rangle|
+\le C e^{2S_a}a^{-3/4}\log(2+a),
+\qquad r=\rho_L.
+\]
+
+Thus the full-source Gram Rayleigh quotient is \(1+O(a^{-1/4}\log(2+a))\). With \(\delta=(P_b-I)r\), the exact inverse identity becomes \(J_b(r)=\|r\|^2+J_b(\delta)+o(\|r\|^2)\). The mixed term is now estimated at a smaller scale than the source's squared norm. Consequently the inverse-energy ratio tends to one exactly when the dual defect energy divided by the source's squared norm tends to zero. Positive-operator Cauchy–Schwarz supplies the additional lower bound \(J_b(r)\ge\|r\|^2/[1+Ca^{-1/4}\log(2+a)]\), with no upper bound on the inverse.
+
+The microscopic lower bound \(a e^{-2S_a}J_b(\delta)\to\infty\) does not decide that ratio, since the full source's squared norm is of order \(e^{2S_a}/\sqrt a\). The concrete next target is an upper estimate for the actual finite-band dual defect energy, followed by the threshold quotient and exterior response columns. The physical edge and solved continuum remain unresolved. No statement here implies a positive proportional-gap spectrum or a discrete integer completion.
+
+The lead wrote the complete temporary proof and read the full retained R36–R49. An independent investigator reconstructed the entire argument, and a separate reviewer checked the all-spin higher bound, scalar isolation and convergence. Integration expands those estimates into a complete Poisson and reciprocity proof. The low-band qualification is explicit when identifying the first action with the Hilbert-space defect. The restricted scalar-only exterior lift obstruction investigated in parallel remains temporary because it supplies no upper bound for the full-source dual energy. This batch updates the existing kernel proof and four shared records, with no new route note, executable or numerical output.
+
+Complete durable and independent five-path synthesis reviews accepted R36–R49 and the shared record. Final log wording states the deficit moments explicitly and consistently distinguishes squared source norm from norm and dual defect energy from the defect itself. The full unit check passed all 11 fixed input hashes, 99 Markdown files, 848 relative links, eight Python syntax checks and fourteen JSON parses; all nine added heading links and whitespace passed. The explicit five-path batch follows release of concurrent file ownership and preserves all fixed input, instructions, code and data. C remains unresolved; the next inverse estimate is the full-source dual defect upper bound.

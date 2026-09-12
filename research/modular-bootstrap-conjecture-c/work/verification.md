@@ -474,6 +474,12 @@ The full Gaussian-spin theorem received independent checks of weighted source va
 
 Independent five-path synthesis review accepted the corrected macroscopic range and explicit Gram boundary positivity. The scoped check passed 11 fixed input hashes, five Markdown files, 458 relative links, eight Python syntax checks and fourteen JSON parses; all six added heading links and whitespace passed. The explicit batch excludes the concurrent Rayleigh proof in the kernel note and changes no fixed input, instruction, code or data.
 
+## Thirty-third continuation: actual-source Gram Rayleigh estimate
+
+The lead developed and independently checked the complete bilinear source reduction, both energy collapses, the real phase approximation, the double central sum and the exact inverse consequence. A separate investigator accepted the complete temporary proof. A bounded independent reviewer accepted the all-spin higher-sum estimate, both signs, exact resonance, grouped convergence and the essential separate scalar-row bound. The lead read the full retained R36–R49, including its expanded higher-sum derivation. The result controls the actual mixed term and reduces the inverse-energy asymptotic to the dual defect; it does not supply a dual-energy upper bound or repaired-continuum positivity.
+
+Complete durable and independent five-path synthesis reviews accepted the final proof and summaries. The full unit check passed 11 fixed input hashes, 99 Markdown files, 848 relative links, eight Python syntax checks and fourteen JSON parses; all nine added heading links and whitespace passed. Final prose specifies deficit moments, squared source norm and dual defect energy. The explicit batch follows release of concurrent ownership and changes no fixed input, instruction, executable or numerical data.
+
 ## Limit
 
 Independent agent review and high-precision residuals can detect mistakes but do not replace a complete proof for the full class. The canonical result therefore retains the unresolved status of Conjecture C and does not treat any truncated example as a torus spectrum.

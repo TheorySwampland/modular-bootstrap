@@ -8,7 +8,7 @@ This note proves that the low-band equation is a rank-one subtraction from a str
 \sqrt{\frac{\zeta(3)}{4\pi^2\zeta(2)}}<b_*<\frac14.
 \]
 
-Every cutoff \(b\ge1/4\) is consequently invertible. The constant-response denominator \(\mathfrak a_b(P_b^{-1}g_b)\) has only locally finitely many zeros, so a proportional cutoff can also avoid those zeros. An explicit full-spin null seed also shows that the Hilbert-space inverse cannot have a polynomial bound as \(b\to\infty\), even after choosing cutoffs. The actual preprocessed continuum also has no bounded global Gram representative, although every finite-band Riesz representative exists. The exact source and threshold identity below leaves a local source-specific estimate to be obtained. These results do not determine the sign of the repair continuum or prove Conjecture C.
+Every cutoff \(b\ge1/4\) is consequently invertible. The constant-response denominator \(\mathfrak a_b(P_b^{-1}g_b)\) has only locally finitely many zeros, so a proportional cutoff can also avoid those zeros. An explicit full-spin null seed also shows that the Hilbert-space inverse cannot have a polynomial bound as \(b\to\infty\), even after choosing cutoffs. The actual preprocessed continuum also has no bounded global Gram representative, although every finite-band Riesz representative exists. For the actual source, its full Gram Rayleigh quotient tends to one. The exact inverse identity then isolates the remaining source-scale question as the dual Gram energy of its first-action defect. The exact source and threshold identity still requires a local source-specific estimate. These results do not determine the sign of the repair continuum or prove Conjecture C.
 
 ## Convention
 
@@ -1392,13 +1392,409 @@ Combining this scalar normalization, the full norm in (P2), (R33), and (R34) giv
 
 Thus the scalar first-action defect is larger than the entire scalar input in its ordinary norm, despite vanishing relative error in the fixed upper boundary strip. It remains small compared with the many-spin source in the full ordinary norm. Neither statement estimates the nonzero-spin components of the defect or gives an upper bound for its full dual energy \(J_b(\delta_a)\). In particular, the latter ordinary-norm comparison is not an inverse estimate.
 
-The separate [fixed nonzero-output calculation](cutoff-response.md#full-first-action-at-fixed-nonzero-output-spin) now gives \(\delta_{a,j}(e)=O_j(e^{S_a}a^{-1/4})\) for each fixed \(j\ne0\) on compact positive ranges of \(e/a\) inside the low band. Its upper boundary-strip relative error also tends to zero. Constants may depend on the fixed spin; this does not yet estimate the full defect norm, whose source occupies a growing spin range, or its dual Gram energy.
+The separate [calculation through the Gaussian spin range](cutoff-response.md#full-first-action-through-the-gaussian-spin-range) gives \(\delta_{a,j}(e)=O_L(e^{S_a}a^{-1/4}\log(2+a))\) uniformly for \(|j|\le L\sqrt a\), for every fixed \(L\), on compact positive ranges of \(e/a\) inside the low band. Its upper boundary-strip relative error tends to zero uniformly in that range. The scalar bound (B17) is stronger. These are first-action estimates and do not control the full defect norm or its dual Gram energy. The following argument instead pairs the full action with the actual source and sums all output spins.
+
+### Actual-source Gram Rayleigh estimate
+
+The source is the exact preprocessed censored-pair reference along \(a=100K/31\to\infty\), without an independently growing constant or theta reserve. Put \(X=\sqrt a\), \(b=\kappa a\), with \(\kappa\in[1/400,1/200]\), and retain the packet constants \(S_a,A_\kappa,\lambda_\kappa,\gamma_\kappa\) introduced above. All constants below are uniform in this compact cutoff-ratio interval. Scalar threshold atoms remain separate. The proof uses the [uniform actual-source reduction and central arithmetic estimate](cutoff-response.md#full-first-action-through-the-gaussian-spin-range), then sums both source variables over their full physical bands.
+
+Let \(r=\rho_L\) be the weighted source vector, \(\nu=\nu_a\) its ordinary signed primary measure, and \(\delta=(P_b-I)r\). We prove
+
+\[
+\boxed{
+|\langle r,(P_b-I)r\rangle|
+\le C e^{2S_a}X^{-3/2}\log(2X).}
+\tag{R36}
+\]
+
+Since \(\|r\|^2\sim A_\kappa^2\kappa^{1/4}e^{2S_a}/(4\pi X)\), this gives
+
+\[
+\frac{\langle r,P_br\rangle}{\|r\|^2}
+=1+O(X^{-1/2}\log(2X)).
+\tag{R37}
+\]
+
+This is a quadratic first-action estimate on the actual full-spin source. It is not an inverse upper bound.
+
+#### Bilinear source replacement
+
+Use the Gaussian measure \(\nu^G\) on \(\Omega_a=\{b/2\le E\le b,\ |J|\le E/2\}\) from the uniform source reduction:
+
+\[
+d\nu^G_J(E)=\frac{A_\kappa e^{S_a}}b
+e^{-\lambda_\kappa(b-E)-\gamma_\kappa J^2/X^2}\,dE.
+\]
+
+Its proved weighted variation error is
+
+\[
+\sum_J(1+|J|/X)\|\nu_J-\nu^G_J\|_{\rm TV}
+\le C e^{S_a}X^{-3}.
+\tag{R38}
+\]
+
+For completeness, the pointwise density error on \(\Omega_a\), with \(t=b-E\) and \(z=J/X\), is at most
+
+\[
+\frac{C e^{S_a}}{bX^2}
+e^{-\lambda_\kappa t-\gamma_\kappa z^2}(1+t^2+z^4).
+\]
+
+This is the bound proving (C3) and (D4) in the cutoff-response note. The odd terms from the two vacuum-null factors cancel before taking their product error. Multiplication by \(1+|z|\) still leaves an integrable Gaussian polynomial; its energy integral is bounded and its spin sum is \(O(X)\). Thus its weighted variation is \(O(e^{S_a}X^{-3})\). The complementary physical region has a fixed exponential loss, and the exact packet-to-source error is polynomial times \(e^{S_a/2}\). Both remain exponentially smaller after multiplication by \(1+|J|/X\le1+\kappa X\). This proves (R38) for the signed actual source, including its prescribed preprocessing and all scalar and spin endpoints.
+
+Write \(m_k(\mu)=\sum_J\int|J|^k d|\mu_J|\) for \(k=0,1\). The Gaussian integrals and (R38) give
+
+\[
+\begin{aligned}
+m_0(\nu)+m_0(\nu^G)&\le C e^{S_a}/X,\\
+m_1(\nu)+m_1(\nu^G)&\le C e^{S_a},\\
+m_0(\nu-\nu^G)&\le C e^{S_a}/X^3,\\
+m_1(\nu-\nu^G)&\le C e^{S_a}/X^2.
+\end{aligned}
+\tag{R39}
+\]
+
+For two measures on this physical band, define the real symmetric bilinear form
+
+\[
+\mathcal B_Q(\mu,\eta)
+=\sum_{j,J}\iint Q_{jJ}(e,E)\,d\mu_j(e)\,d\eta_J(E).
+\]
+
+All these integrals are absolutely convergent: on the band the accepted joint and higher-kernel estimates give \(|Q_{jJ}(e,E)|\le C(|jJ|+X^2)\), with the scalar corners included. Thus
+
+\[
+|\mathcal B_Q(\mu,\eta)|
+\le C[m_1(\mu)m_1(\eta)+X^2m_0(\mu)m_0(\eta)].
+\]
+
+Apply this to \(\mathcal B_Q(\nu,\nu)-\mathcal B_Q(\nu^G,\nu^G)
+=\mathcal B_Q(\nu-\nu^G,\nu)+\mathcal B_Q(\nu^G,\nu-\nu^G)\). Equations (R39) prove
+
+\[
+\mathcal B_Q(\nu,\nu)
+=\mathcal B_Q(\nu^G,\nu^G)+O(e^{2S_a}/X^2).
+\tag{R40}
+\]
+
+The use of both spin moments is essential; a worst-case pointwise bound \(O(X^4)\) would be insufficient.
+
+#### Collapse and phase reduction in both variables
+
+On \(\Omega_a\times\Omega_a\), \(e,E\ge b/2\), \(|j|\le e/2\), and \(|J|\le E/2\). The two energy derivatives of the normally convergent higher kernel are bounded by \(C\log(2X)\), uniformly in all spins there: each cosine derivative is \(O(1/c)\), with sine bounded by \(\min(1,CX^2/c)\), and \(|S|/c\le1\). The central coefficients do not depend on either energy. The same derivative bound holds while increasing either energy to \(b\), with its spin held fixed.
+
+The Gaussian energy-deficit moment \(\sum_J\int(b-E)d\nu^G_J(E)\) is \(O(e^{S_a}/X)\), as is its mass. Consequently collapsing both energies to \(b\) costs \(O(e^{2S_a}\log(2X)/X^2)\).
+
+Put \(W(J/X)=e^{-\gamma_\kappa J^2/X^2}\) and \(M=A_\kappa e^{S_a}/(b\lambda_\kappa)\). The collapsed masses equal \(M W(J/X)\) for \(|J|\le b/2\), up to exponentially small total mass and spin moments. Indeed, when \(|J|\le b/4\), the omitted energy tail begins at \(b-E=b/2\); when \(|J|>b/4\), the Gaussian already has a fixed exponential loss in \(a\). Polynomial kernel factors leave these errors negligible.
+
+At the collapsed energies the two phases are
+
+\[
+p_\pm(j,J)=2\pi[\sqrt{(b+J)(b+j)}\pm\sqrt{(b-J)(b-j)}].
+\]
+
+For \(|j|,|J|\le b/2\), the same uniform square-root Taylor bound as in the growing-spin reduction gives
+
+\[
+|p_+(j,J)-4\pi b|+|p_-(j,J)-2\pi(j+J)|
+\le C(j^2+J^2)/a.
+\tag{R41}
+\]
+
+To verify (R41), put \(u=j/b\), \(v=J/b\). Both square-root products have bounded Hessians on \(|u|,|v|\le1/2\); their sum has constant term \(2\) and vanishing linear term, and their difference has linear term \(u+v\). The denominator sum for real phases satisfies
+
+\[
+\sum_{c\ge1}\frac{|S(j,J;c)|}{c}
+|\cos(P/c)-\cos(Q/c)|
+\le C|P-Q|[1+\log(2+|P|+|Q|)].
+\]
+
+Split at \(c=\max(1,|P|+|Q|)\); on the tail the sine in the mean-value theorem supplies the additional factor \((|P|+|Q|)/c\). All physical phases in (R41) are \(O(X^2)\), so the cost is at most its error times \(C\log(2X)\). The double Gaussian sum of \((j^2+J^2)/a\) is \(O(X^2)\), since \(\sum_jW(j/X)=O(X)\), \(\sum_jj^2W(j/X)=O(X^3)\), and \(a=X^2\). Multiplication by \(M^2=O(e^{2S_a}/X^4)\) therefore incurs another \(O(e^{2S_a}\log(2X)/X^2)\) error.
+
+The resulting model has real phases \(T=4\pi b\) and \(2\pi(j+J)\) for every integer pair. Its kernel is bounded by \(C(|jJ|+T+|j+J|)\). Thus both Gaussian sums can now be extended over all integers with exponentially small error; no nonphysical square roots of the original kernel are used in this extension. The canonical zeroth term is unchanged.
+
+Set \(\mathcal Z_j(X)=\sum_{J\ne0}Z_{j,J}(1/2)W(J/X)\), with \(\mathcal Z_0=0\), and define the complete linearized higher sum by
+
+\[
+H_j(X,T,1)=\sum_{J\in\mathbb Z}W(J/X)
+\sum_{c\ge1}\frac{S(j,J;c)}c
+\left[\cos(T/c)+\cos\!\left(\frac{2\pi(j+J)}c\right)-2\right].
+\]
+
+The cosine-product identity leaves exactly this bracket and the separate coefficient \(2Z_{j,J}(1/2)\). Hence we have proved
+
+\[
+\mathcal B_Q(\nu,\nu)
+=M^2\left[2\sum_{j\ne0}W(j/X)\mathcal Z_j(X)
++\sum_{j\in\mathbb Z}W(j/X)H_j(X,T,1)\right]
++O(e^{2S_a}\log(2X)/X^2).
+\tag{R42}
+\]
+
+#### Central double sum
+
+The [complete arithmetic-progression estimate](cutoff-response.md#central-sum-on-arithmetic-progressions), equation (D34), includes the quantified approach to the positive Eisenstein pole and is valid for every nonzero integer \(j\):
+
+\[
+|\mathcal Z_j(X)|\le C\left[X\sqrt{|j|}+X^{5/4}|j|^{1/4}\right]
+\log(2+|j|X).
+\tag{R43}
+\]
+
+For every fixed \(r\ge0\), Gaussian integral comparison gives
+
+\[
+\sum_{j\ne0}|j|^rW(j/X)\log(2+|j|X)
+\le C_r X^{r+1}\log(2X).
+\]
+
+For example use \(\log(2+|j|X)\le C\log(2X)+\log(1+|j|/X)\), and the last factor is integrable against the Gaussian after scaling. Applying this for \(r=1/2,1/4\) proves
+
+\[
+\sum_{j\ne0}W(j/X)|\mathcal Z_j(X)|
+\le C X^{5/2}\log(2X).
+\tag{R44}
+\]
+
+#### Higher double sum
+
+For nonzero \(j\), the full reciprocal proof can retain its spin dependence instead of fixing a bound on \(|j|/X\). It gives
+
+\[
+|H_j(X,T,1)|
+\le CX\left[d(|j|)\log^2(2X)
++(1+j^2/X^2)\log(2X)\right]
+\quad(j\ne0).
+\tag{R45}
+\]
+
+Here is a full proof retaining that dependence. Take \(X\ge2\) and fix \(C_T\) such that \(|T|=4\pi\kappa X^2\le C_TX^2\) throughout the cutoff-ratio interval. Write \(\operatorname e(x)=e^{2\pi i x}\), \(\beta=\pi^2/\gamma_\kappa\), and \(C_\gamma=\sqrt{\pi/\gamma_\kappa}\). The Kloosterman convention is
+
+\[
+S(j,J;c)=\sum_{r\bmod c}^{*}
+\operatorname e\!\left(\frac{j\bar r+Jr}{c}\right),
+\qquad S(j,J;1)=1.
+\]
+
+The original sum defining \(H_j\) is absolutely convergent. At fixed \(j,J\), the sum over denominators of the absolute higher bracket, using \(|S|/c\le1\), is at most \(C(1+|T|+|j|+|J|)\). This remains true after expanding the finite Kloosterman sum before taking absolute values. Both Gaussian spin sums of that polynomial are finite. The central double sum is separately absolutely convergent by \(|Z_{j,J}(1/2)|\le C|jJ|\).
+
+Gaussian Poisson summation at each fixed denominator gives
+
+\[
+\sum_JW(J/X)\operatorname e(\xi J)
+=C_\gamma X\sum_k e^{-\beta X^2(k+\xi)^2}.
+\]
+
+Apply this to the three frequencies and put \(n=ck+r\). With a finite denominator cutoff one obtains \(H_j=C_\gamma X(A+B)\), where
+
+\[
+\begin{aligned}
+A&=\sum_{c\ge1}\frac1c
+\sum_{\substack{n\in\mathbb Z\\(n,c)=1}}
+\operatorname e(j\bar n/c)e^{-\beta X^2n^2/c^2}
+[\cos(T/c)-1],\\
+B&=\sum_{c\ge1}\frac1c
+\sum_{\substack{n\in\mathbb Z\\(n,c)=1}}
+\operatorname e(j\bar n/c)h_{n,c},\\
+h_{n,c}&=\tfrac12e^{2\pi i j/c}e^{-\beta X^2(n+1)^2/c^2}
++\tfrac12e^{-2\pi i j/c}e^{-\beta X^2(n-1)^2/c^2}
+-e^{-\beta X^2n^2/c^2}.
+\end{aligned}
+\]
+
+The nonzero \(n\) terms of \(A\) are absolutely summable, since \(\sum_{n\ne0}e^{-\beta X^2n^2/c^2}\le Cc/X\) and \(\sum_c|\cos(T/c)-1|<\infty\). We prove absolute summability of \(B\) with the three terms grouped as \(h_{n,c}\) below; this justifies the denominator cutoff limit and all subsequent regrouping. The index \(n=0\) occurs only at \(c=1\) and contributes \(O(1)\) to both expressions, uniformly in \(j\).
+
+For \(n\ne0\), put \(q=|n|\), \(L_n=Xq\), and \(\kappa_n=2\pi j/n\). Modular-inverse reciprocity gives
+
+\[
+\operatorname e(j\bar n/c)
+=\operatorname e(-j\bar c/n)\operatorname e(j/(nc)).
+\]
+
+The sequence \(w_n(c)=\mathbf1_{(c,q)=1}\operatorname e(-j\bar c/n)\) has period \(q\), mean \(\mu_n=c_q(j)/q\), and discrepancy at most \(2q\) on every interval \(1\le c\le y\). The Ramanujan sum is real, so the same mean applies to both signs of \(n\). At \(q=1\), the modular phase is one. Define
+
+\[
+f_n(c)=c^{-1}e^{i\kappa_n/c}e^{-\beta L_n^2/c^2}
+[\cos(T/c)-1].
+\]
+
+This function vanishes at both endpoints of \((0,\infty)\), and its derivative is integrable. Partial summation therefore gives
+
+\[
+\sum_{c\ge1}w_n(c)f_n(c)
+=\mu_n I_n+O\!\left(q\int_0^\infty|f_n'(c)|dc\right).
+\]
+
+With \(u=L_n/c\), \(r=|T|/L_n\), and \(\omega=\kappa_n/L_n\), one has
+
+\[
+I_n=\int_0^\infty e^{-\beta u^2}e^{i\omega u}
+[\cos(ru)-1]\frac{du}{u},
+\qquad |I_n|\le C\Phi(r),
+\quad
+\Phi(r)=\begin{cases}r^2,&0\le r\le1,\\1+\log r,&r\ge1.\end{cases}
+\]
+
+For \(r\le1\), use the quadratic cosine bound; for \(r>1\), split at \(u=1/r\) and \(u=1\). The Ramanujan divisor identity and \(r\le C_TX/q\) now yield
+
+\[
+\begin{aligned}
+\sum_{n\ne0}|\mu_n I_n|
+&\le C\sum_{q\ge1}\frac1q
+\sum_{d\mid(q,|j|)}d\,\Phi(C_TX/q)\\
+&=C\sum_{d\mid|j|}\sum_{k\ge1}\frac1k
+\Phi(C_TX/(dk))
+\le Cd(|j|)\log^2(2X).
+\end{aligned}
+\]
+
+Indeed \(\sum_k k^{-1}\Phi(Y/k)=Y^2\zeta(3)\) for \(Y\le1\). For \(Y>1\), its part \(k\le Y\) is \(O(\log^2(2+Y))\), and its tail is \(Y^2\sum_{k>Y}k^{-3}=O(1)\). This bound applies to every divisor of every nonzero \(j\), with no condition on its size.
+
+For the discrepancy term, the exact derivative substitution is
+
+\[
+\int_0^\infty|f_n'(c)|dc
+=\frac1{Xq}\int_0^\infty
+\left|\frac d{du}
+\left[u e^{-\beta u^2}e^{i\omega u}(\cos(ru)-1)\right]\right|du.
+\]
+
+Differentiating the three factors bounds the last integral by
+
+\[
+C\left[\min(r^2,1)+\min(r^2,r)
++|\omega|\min(r^2,1)\right],
+\qquad |\omega|=\frac{2\pi|j|}{Xq^2}.
+\]
+
+After multiplication by the discrepancy \(2q\) and summation over both signs, the first two terms cost
+
+\[
+\frac C X\sum_{q\ge1}
+\min((C_TX/q)^2,C_TX/q)=O(\log(2X)).
+\]
+
+The additional phase term costs at most
+
+\[
+\frac{C|j|}{X^2}\sum_{q\ge1}q^{-2}
+\min((C_TX/q)^2,1)
+\le\frac{C|j|}{X^2}.
+\]
+
+Thus \(A=O(d(|j|)\log^2(2X)+\log(2X)+|j|/X^2)\), with constants independent of \(j\).
+
+For \(B\), first consider the finitely many indices \(0<|n|\le3\). Write \(\vartheta=2\pi j/c\), \(G_\pm=e^{-\beta X^2(n\pm1)^2/c^2}\), and \(G_0=e^{-\beta X^2n^2/c^2}\). The exact grouping is
+
+\[
+h_{n,c}=\tfrac12[e^{i\vartheta}(G_+-1)
++e^{-i\vartheta}(G_--1)]-(G_0-1)+(\cos\vartheta-1).
+\]
+
+Using \(1-e^{-u}\le u\) and the quadratic cosine bound gives
+
+\[
+|h_{n,c}|\le C\min(1,(X^2+j^2)/c^2),
+\qquad
+\sum_{c\ge1}|h_{n,c}|/c
+\le C\log(2+X+|j|).
+\]
+
+This includes the exact resonances \(n+1=0\) and \(n-1=0\); the sum retains the discrete lower endpoint \(c=1\).
+
+For \(q=|n|>3\), set \(u=Xq/c\), \(\varepsilon_n=1/n\), and \(\theta=2\pi j/(Xq)\). Define
+
+\[
+F(\tau,u)=\exp[-\beta u^2(1+\tau\varepsilon_n)^2+i\tau\theta u].
+\]
+
+Then \(h_{n,c}=[F(1,u)+F(-1,u)]/2-F(0,u)\), and the exact second-difference identity gives
+
+\[
+\begin{aligned}
+h_{n,c}&=\tfrac12\int_{-1}^1(1-|\tau|)F_{\tau\tau}(\tau,u)d\tau,\\
+F_{\tau\tau}&=
+\left\{[-2\beta\varepsilon_n u^2(1+\tau\varepsilon_n)+i\theta u]^2
+-2\beta\varepsilon_n^2u^2\right\}F.
+\end{aligned}
+\]
+
+Here \(|\varepsilon_n|<1/2\) and the imaginary phase has modulus one for every real \(\theta\); no smallness of \(j/(Xq)\) is required. Consequently, for a positive constant \(\beta_0\) uniform over the Gaussian family,
+
+\[
+|h_{n,c}|\le\frac{C(1+j^2/X^2)}{q^2}\Psi(Xq/c),
+\qquad
+\Psi(u)=(u^2+u^4)e^{-\beta_0u^2/4}.
+\]
+
+The bound \(\sum_{c\ge1}c^{-1}\Psi(L/c)\le C\) is uniform for \(L\ge1\). For \(c>L\), sum \(CL^2c^{-3}\); for \(c\le L\), split into dyadic blocks of \(L/c\), each with bounded harmonic mass, and use the Gaussian decay of \(\Psi\). Therefore the entire large-index shifted branch is absolutely bounded by \(C(1+j^2/X^2)\sum_{q>3}q^{-2}\). This proves the promised grouped absolute convergence and
+
+\[
+B=O(\log(2+X+|j|)+1+j^2/X^2).
+\]
+
+Finally \(\log(2+X+|j|)\le C(1+j^2/X^2)\log(2X)\) and \(|j|/X^2\le C(1+j^2/X^2)\). Restoring \(C_\gamma X\) proves (R45), uniformly for every nonzero integer \(j\), all denominators and the exact integer resonance.
+
+The elementary Gaussian divisor mean \(\sum_{j\ge1}d(j)W(j/X)\le CX\log(2X)\), and the Gaussian second moment, therefore give
+
+\[
+\sum_{j\ne0}W(j/X)|H_j(X,T,1)|
+\le C X^2\log^3(2X).
+\tag{R46}
+\]
+
+The scalar row is treated separately. With the [Ramanujan function](cutoff-response.md#scalar-kernel) \(\mathcal R_J\) of (B1), its exact model value is
+
+\[
+H_0(X,T,1)=\sum_J W(J/X)[\mathcal R_J(T)+\mathcal R_J(2\pi J)].
+\]
+
+The \(J=0\) term is \(\mathcal R_0(T)=O(T)=O(X^2)\), using the proved scalar kernel bound. For \(J\ne0\), (B4) bounds the two terms by \(C d(|J|)\log(2+T+|J|)\). The Gaussian divisor mean gives an \(O(X\log^2(2X))\) contribution. Thus
+
+\[
+|H_0(X,T,1)|\le C X^2.
+\tag{R47}
+\]
+
+This step is necessary because the divisor bound for nonzero \(j\) cannot be used with \(j=0\).
+
+#### Actual Gram energy and inverse criterion
+
+Equations (R42), (R44), (R46), and (R47) give
+
+\[
+|\mathcal B_Q(\nu,\nu)|
+\le C e^{2S_a}\left[X^{-3/2}\log(2X)+X^{-2}\log^3(2X)\right]
+\le C'e^{2S_a}X^{-3/2}\log(2X).
+\]
+
+The exact scalar moment \(m_a=\langle g_b,r\rangle=O(e^{S_a}/X)\) contributes \(12m_a^2=O(e^{2S_a}/X^2)\) to \(\langle r,(P_b-I)r\rangle\). Adding it proves (R36) and (R37).
+
+The exact defect identity (R21) now becomes
+
+\[
+\boxed{
+J_b(r)=\|r\|^2+J_b(\delta)
++O(e^{2S_a}X^{-3/2}\log(2X)).}
+\tag{R48}
+\]
+
+Consequently \(J_b(r)/\|r\|^2\to1\) if and only if \(J_b(\delta)/\|r\|^2\to0\). Independently, the positive-operator Cauchy–Schwarz inequality gives
+
+\[
+J_b(r)\ge\frac{\|r\|^4}{\langle r,P_br\rangle}
+\ge\frac{\|r\|^2}{1+C X^{-1/2}\log(2X)}.
+\tag{R49}
+\]
+
+These statements control the previously unestimated mixed term in the inverse identity. They do not upper-bound \(J_b(\delta)\), whose microscopic lower bound remains compatible with either outcome at the full source scale. Neither a Gram Rayleigh quotient close to one nor the local first-action bound supplies an upper estimate for the inverse, threshold quotient or exterior continuum.
 
 ## Scope and verification
 
 The subsequent [cutoff-response note](cutoff-response.md) derives exact finite transfer and boundary evolution for the actual threshold-compatible source, including integer-spin openings and low-atom jumps. Its generally nonsymmetric kernel has mixed signs. Fixed-source Gram energy controls a sum of squared responses and does not supply a positive continuum flow.
 
-The operator results isolate the remaining issue for a proportional positive gap. The rank-one formula (3) isolates the indefinite part of \(A_b\), and no large cutoff is exceptional. Theorem 3 also permits choosing a proportional cutoff with nonzero constant-response denominator; it supplies neither its sign nor a quantitative lower bound. However, the positive operator \(P_b\) can become poorly conditioned, and the estimate (N17) shows that polynomial control of the full Hilbert inverse is impossible. An upper estimate compatible with the growing positive baseline, or an estimate of the inverse applied to the particular vacuum and spinning-pair source, remains necessary. Quadratic positivity supplies no pointwise sign for that solution or for the exterior continuum. The full torus-class discreteness and integrality requirements remain separate as well.
+The operator results isolate the remaining issue for a proportional positive gap. The rank-one formula (3) isolates the indefinite part of \(A_b\), and no large cutoff is exceptional. Theorem 3 also permits choosing a proportional cutoff with nonzero constant-response denominator; it supplies neither its sign nor a quantitative lower bound. However, the positive operator \(P_b\) can become poorly conditioned, and the estimate (N17) shows that polynomial control of the full Hilbert inverse is impossible. For the actual vacuum and spinning-pair source, (R48) now proves \(J_b(\rho_L)=\|\rho_L\|^2+J_b((P_b-I)\rho_L)+o(\|\rho_L\|^2)\). An upper estimate for that remaining dual defect energy, together with the threshold and exterior-column estimates, remains necessary. Quadratic positivity supplies no pointwise sign for that solution or for the exterior continuum. The full torus-class discreteness and integrality requirements remain separate as well.
 
 The full-spin constant-response proof was independently reconstructed and reviewed, including its regular Banach domain, real reciprocal kernel on reversed energy intervals, common imaginary integration weight, nonzero continued germ and triangular operator at each integer opening. The lead independently accepted the complete derivation, and a separate review accepted its full integration into this note. The exact parameterized point-pair identity, scalar endpoint continuation, spectral test domain, constant residue and strict-compression argument were independently reconstructed and accepted. The scalar cutoff bracket was independently checked from its cosine inequalities. The explicit Mellin null seed and its lift by ordinary incomplete Eisenstein summation were separately derived and reviewed in full, including the all-spin residual bound. The author read and checked both complete derivations before combining them. A final independent review accepted the complete combined file, including every-spin conditioning and all domain qualifications; it corrected the large-order Bessel estimate to state an additive error relative to its amplitude, without asserting relative control at cosine zeros. The lead independently read and accepted the complete note. After the constant-response addition, the scoped artifact check verified 11 input hashes, one Markdown file, eight relative links, seven Python syntax parses and 13 JSON parses. A separate check verified all seven heading anchors and found no trailing whitespace. No numerical spectral or positivity truncation is used.
 
@@ -1407,3 +1803,5 @@ The actual-source Riesz argument and full formal feature calculation were indepe
 The complementary-tail Gram identity and actual-source overlap (N18)–(N23) were independently rederived in full. Review corrected the tail-vector domain and the asymptotic equality symbol in the source coefficient. The stronger conditioning result applies to the positive compression; the source test provides only a lower bound below the ordinary source-norm scale, with no upper bound on amplification or the dual defect.
 
 The microscopic actual-source proof and scalar norm corollary were independently reconstructed and accepted before integration. The lead accepted the complete temporary argument, and a separate reviewer accepted the retained (R23)–(R35), including residue-class normalization, the full denominator tail, the actual-source replacement, both scalar endpoint bounds, fixed-window limit order and the distinction between scalar and full-source norms. The scoped check passed 11 input hashes, one Markdown file, 18 relative links, eight Python syntax parses and fourteen JSON parses. All 86 equation tags are unique; display spacing and whitespace passed. No new numerical experiment or inverse-energy upper bound is claimed.
+
+The full-source Gram Rayleigh proof was independently reconstructed before integration. The lead and a separate reviewer accepted the complete retained (R36)–(R49), including the two-measure weighted variation error, both energy collapses, full-spin phase reduction, global reciprocal-sum dependence, original and grouped absolute convergence, exact integer resonance and separate scalar row. The review also checked the retained central arithmetic estimate and corrected the defect handoff to stay inside the low band. The scoped check passed 11 input hashes, one Markdown file, 22 relative links, eight Python syntax parses and fourteen JSON parses. All four added heading links and all 100 unique equation tags passed, as did display spacing, heading nesting and whitespace. The inverse conclusion is the actual-source criterion (R48) and lower bound (R49); no upper bound for its dual defect energy or continuum sign is claimed.
