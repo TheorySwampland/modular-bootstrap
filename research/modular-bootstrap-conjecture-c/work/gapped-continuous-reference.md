@@ -624,6 +624,39 @@ Choose any \(M>b\) with \(h_b(M)\ne0\), and a radius whose compatibility has the
 
 Both reserves have positive primary measures and no censored atom. Their finitely many low atoms are removed exactly, their high atoms remain positive, and the compact correction introduces only the positive anchor above the band. Their positive continuum, when present, does not weaken the established eventual tail margin. The coefficients \(t\) and \(\alpha\) need only be positive real numbers. No bound uniform in \(a\), \(b\), the inverse norm or the reserve scale has been established.
 
+The [constant-response theorem](low-band-kernel.md#constant-response-zero) now proves that the zeros of \(\mathfrak a_b(P_b^{-1}g_b)\), and hence of \(L_b\) away from the exceptional cutoff, are locally finite. Thus a cutoff in any proportional interval can be chosen to use the constant branch and the threshold-compatible limiting formula. This does not prove nonvanishing at the preassigned cutoff (34), or a quantitative lower bound on the response. The theta branch remains available at its zeros.
+
+### Finite constant-reserve direction
+
+There is a useful limitation on the constant addition at finite anchor energy. Fix \(b>1/(4\pi)\) outside the exceptional set and a finite \(M>b\) with \(h_b(M)\ne0\). Apply the exact linear cancellation map (33) to the constant modular function \(F=1\) alone. Write its repaired function as
+
+\[
+H_{b,M}=1+\mathcal P_u+\alpha\mathcal P_{M,0},
+\]
+
+with ordinary signed primary measure \(\nu\). It is vacuumless and supported on \(e\ge b\). The low source is absolutely continuous, and the kernel maps measures to densities, so the solved low seed \(u\) is absolutely continuous. Its only surviving atom is \(\alpha\delta_{(M,0)}\); the scalar threshold atom has been canceled.
+
+This repaired constant direction is nonzero at every finite \(M\). Its exterior scalar continuum numerator is \(\sqrt2\sqrt e+A(e)\), where the compact repair makes \(A\) entire and \(A(e)=O(e)\) at zero. If it vanished identically for \(e>b\), real analytic continuation would imply \(A(e)=-\sqrt2\sqrt e\) for every \(e>0\), contradicting that endpoint behavior.
+
+The [thermal derivative identity](thermal-control.md) applies equally to an ordinary signed vacuumless measure. Absolute thermal variation at height \(1/2\) justifies differentiation at height one, where modular invariance gives
+
+\[
+\sum_j\int W(e)\,d\nu_j(e)=0,
+\qquad W(e)=(2\pi e-1/2)e^{-2\pi e}.
+\]
+
+The weight is strictly positive on \(e\ge b\). Hence a nonzero vacuumless measure with this support must have both positive and negative parts. In particular, whenever \(\alpha\ge0\), the repaired constant direction has negative continuum somewhere, with
+
+\[
+\sum_j\int W(e)\,d\nu_{{\rm cont},j}(e)=-\alpha W(M)\le0.
+\]
+
+For \(\alpha>0\), its weighted negative continuum mass is at least \(\alpha W(M)\). For \(\alpha=0\), its nonzero continuum and the positive weight force both signs. Continuity of each interior numerator then gives an open finite energy interval in some spin sector on which its density is negative.
+
+For a fixed other repaired background \(\mu_0\), a constant reserve with coefficient \(t\) gives \(\mu_0+t\nu\) by linearity. On any finite interval \(I\) with \(\nu(I)<0\), positivity requires \(t\le\mu_0(I)/[-\nu(I)]\). Thus increasing a finite-anchor constant reserve without bound cannot be a monotone method for establishing continuum positivity at these cutoffs. A bounded useful choice of reserve, coupled to the original source, is not excluded.
+
+When \(L_b\ne0\), the constant direction has compatibility \(\sqrt2L_b\), and (36) gives \(\alpha\sim\sqrt2/(12\sqrt M)>0\). Its finite-anchor negative continuum is consistent with the [zero thermal-variation limit](research-log.md#threshold-compatible-limiting-source) as \(M\to\infty\). When \(L_b=0\), its anchor coefficient is zero for every permitted \(M\), and the same nonzero-continuum argument forces both signs. This limitation concerns the exact constant-reserve direction; it excludes neither another source or anchor choice nor positive gapped spectra in general.
+
 ## Positive fixed-cutoff construction
 
 **Proposition 4.** For every sufficiently large \(K\), fix

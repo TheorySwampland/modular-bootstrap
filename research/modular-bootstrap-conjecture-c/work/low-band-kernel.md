@@ -8,7 +8,7 @@ This note proves that the low-band equation is a rank-one subtraction from a str
 \sqrt{\frac{\zeta(3)}{4\pi^2\zeta(2)}}<b_*<\frac14.
 \]
 
-Every cutoff \(b\ge1/4\) is consequently invertible. An explicit full-spin null seed also shows that the Hilbert-space inverse cannot have a polynomial bound as \(b\to\infty\), even after choosing cutoffs. Neither result determines the sign of the repair continuum or proves Conjecture C.
+Every cutoff \(b\ge1/4\) is consequently invertible. The constant-response denominator \(\mathfrak a_b(P_b^{-1}g_b)\) has only locally finitely many zeros, so a proportional cutoff can also avoid those zeros. An explicit full-spin null seed also shows that the Hilbert-space inverse cannot have a polynomial bound as \(b\to\infty\), even after choosing cutoffs. These results do not determine the sign of the repair continuum or prove Conjecture C.
 
 ## Convention
 
@@ -243,6 +243,216 @@ Thus the lowest eigenvalue crosses \(-1\) between the stated endpoints. The rank
 
 In particular, a proportional cutoff such as \(b=a/400\) is automatically invertible for all sufficiently large \(a\). The formerly generic-cutoff step in the signed construction requires no avoidance of further exceptional energies. This removes an existence restriction but does not estimate the solved seed or its exterior continuum.
 
+## Constant-response zero
+
+Let \(P_b\) and \(g_b\) be as in (2), and let \(\mathfrak a_b\) be the scalar-threshold functional in equation (30) of the [continuous reference construction](gapped-continuous-reference.md#exact-signed-cancellation). In weighted density coordinates,
+
+\[
+(g_b)_0(e)=\sqrt e,
+\qquad
+(g_b)_j=0\quad(j\ne0),
+\]
+
+and
+
+\[
+\mathfrak a_b(f)
+=-\int_0^b f_0(e)\frac{de}{e}
++2\sum_{0<|j|<b}d(|j|)
+\int_{|j|}^b f_j(e)\frac{de}{\sqrt{e^2-j^2}}.
+\]
+
+Define the real response
+
+\[
+d_b=\mathfrak a_b(P_b^{-1}g_b).
+\tag{D1}
+\]
+
+Its mass integrals converge: the equation for \(P_b^{-1}g_b\) gives scalar coordinate \(O(\sqrt e)\), while every nonzero coordinate is bounded at its lower endpoint. The following result concerns the actual full set of spins \(|j|<b\).
+
+**Theorem 3.** The zero set of \(d_b\) in \((0,\infty)\) is locally finite. The response is real analytic between integer spin openings and is real analytic in \(\sqrt{b-N}\) on the upper side of each integer \(N\ge1\), including its endpoint value. No global sign or effective separation from zero is asserted.
+
+In particular, for every interval \([\kappa_1a,\kappa_2a]\) with fixed \(\kappa_2>\kappa_1>0\), there are cutoffs outside this zero set. For sufficiently large \(a\), these also lie above the unique exceptional cutoff of \(A_b\), so the [threshold-compatible Schur formula](research-log.md#threshold-compatible-limiting-source) can be used there without an additional nonvanishing assumption. This does not justify a preassigned cutoff such as \(b=a/400\).
+
+### Fixed finite spin system
+
+Fix an integer \(N\ge0\), keep the spin set \(|j|\le N\), and initially take real \(b>N\). For \(n=|j|\ge1\), use rapidity coordinates
+
+\[
+L_n(b)=\operatorname{arcosh}(b/n),
+\qquad
+e_j(t;b)=n\cosh(tL_n(b)),
+\qquad 0\le t\le1.
+\tag{D2}
+\]
+
+Then \(de/w_j(e)=L_n(b)dt\). In the scalar sector use \(e=bt\) and \(de/e=dt/t\).
+
+Work on the fixed complex Banach space
+
+\[
+\mathcal Y_N=C([0,1])\oplus\bigoplus_{0<|j|\le N}C([0,1]),
+\]
+
+where the first coordinate \(F_0(t)\) represents the weighted scalar density \(f_0(bt)=\sqrt t\,F_0(t)\), and each other coordinate is simply \(f_j(e_j(t;b))\). This scalar normalization supplies ordinary finite mass and does not claim that scalar mass is bounded on the full Hilbert space.
+
+Use the exact numerator kernel \(Q_{jJ}\), including its continued zeroth terms, to define an operator \(\mathcal P_N(b)\) on this fixed space. Its kernel part is the identity plus the continued version of \(K\), and in the scalar block it also includes
+
+\[
+12b\int_0^1F_0(s)\,ds.
+\tag{D3}
+\]
+
+Equation (D3) is the scalar coordinate of the kernel \(12\sqrt{eE}\) after dividing the output by \(\sqrt t\). Outside the real axis this is a holomorphic kernel continuation; it is not formed by conjugating the complex parameter inside a Hilbert-space bra.
+
+The scalar kernel zeros
+
+\[
+Q_{00}(e,E)=O(eE),\qquad
+Q_{0J}(e,E)=O(e),\qquad
+Q_{j0}(e,E)=O(E)
+\tag{D4}
+\]
+
+make all scalar integrals norm-convergent on \(\mathcal Y_N\). For example the scalar-input integrand is \(Q_{j0}(e,bs)F_0(s)/\sqrt s\), and division of a scalar output kernel by \(\sqrt t\) leaves a continuous function at \(t=0\). Every kernel is continuous on its fixed compact parameter square after these factors are extracted. Thus \(\mathcal P_N(b)\) is identity plus compact.
+
+### Continuation to a reversed censored interval
+
+Continue \(b\) from the real region \(b>N\) through the upper half-plane, taking the branch of \(L_n\) that is positive on \((n,\infty)\). On the open first quadrant these functions and the operator \(\mathcal P_N\) are holomorphic. They also continue to a neighborhood of \(b=0\) on this branch, where
+
+\[
+L_n(0)=\frac{i\pi}{2},
+\qquad
+e_j(t;0)=n\cos(\pi t/2).
+\tag{D5}
+\]
+
+The nonzero-spin energy interval has become the real censored interval from \(n\) down to zero, while its continued integration weight is imaginary:
+
+\[
+L_n(0)dt=\frac{i\pi}{2}dt
+=i\frac{|de|}{\sqrt{n^2-e^2}}.
+\]
+
+There is no singularity in the energy kernel on this interval. Each cosine in its defining formula is an entire even power series, so \(Q_{jJ}(e,E)\) is real for real energies even when they are censored. Reciprocity remains
+
+\[
+Q_{jJ}(e,E)=Q_{Jj}(E,e).
+\]
+
+The continued Kloosterman constants are real as well: they are real in their original real domain of absolute convergence and retain Schwarz reflection under continuation.
+
+At \(b=0\), (D4) kills both mixed scalar blocks and the scalar kernel block; (D3) also vanishes. The remaining nonzero-spin block is
+
+\[
+I+iT_N,
+\]
+
+where \(T_N\) has kernel
+
+\[
+\frac\pi2 Q_{jJ}\!\left(n\cos(\pi t/2),\,|J|\cos(\pi s/2)\right)
+\tag{D6}
+\]
+
+on the finite direct sum of ordinary \(L^2([0,1],dt)\) spaces. It is a real symmetric bounded kernel, hence compact self-adjoint. Therefore \(I+iT_N\) is invertible on that Hilbert space: its quadratic pairing has real part \(\|f\|^2\).
+
+It is also invertible on the corresponding finite sum of continuous-function spaces. The operator is identity plus compact there. A continuous null vector is an \(L^2\) null vector and is zero, so the Fredholm alternative gives surjectivity and a bounded inverse. Consequently
+
+\[
+\mathcal P_N(0)=I\oplus(I+iT_N)
+\tag{D7}
+\]
+
+is invertible on \(\mathcal Y_N\). When \(N=0\), the second summand is absent and the same conclusion is immediate.
+
+All complex continuations in this argument concern an auxiliary finite-spin operator. They make no positivity assertion about censored seed measures or about a physical spectrum.
+
+### A nonzero germ
+
+Let \(G\in\mathcal Y_N\) have scalar coordinate one and all other coordinates zero. It represents \(g_b/\sqrt b\). Near \(b=0\), the scalar block of \(\mathcal P_N(b)\) is \(I+O(b)\), both mixed blocks are \(O(b)\), and its nonzero-spin block is \(I+iT_N+O(b)\). These estimates follow directly from (D3), (D4), and the analyticity of (D2). Hence
+
+\[
+V_N(b):=\mathcal P_N(b)^{-1}G
+\]
+
+is holomorphic near zero and satisfies, in the fixed Banach norm,
+
+\[
+(V_N(b))_0=1+O(b),
+\qquad
+(V_N(b))_j=O(b)\quad(j\ne0).
+\tag{D8}
+\]
+
+The mass functional in these coordinates is holomorphic and bounded:
+
+\[
+\mathcal A_N(b)F
+=-\int_0^1F_0(t)\frac{dt}{\sqrt t}
++2\sum_{0<|j|\le N}d(|j|)L_{|j|}(b)\int_0^1F_j(t)dt.
+\tag{D9}
+\]
+
+Thus the normalized response
+
+\[
+D_N(b)=\mathcal A_N(b)\mathcal P_N(b)^{-1}G
+\]
+
+has the exact nonzero germ
+
+\[
+D_N(b)=-2+O(b),\qquad b\to0
+\tag{D10}
+\]
+
+on the continued branch. For real \(b>N\), it equals \(d_b^{(N)}/\sqrt b\), where the superscript denotes the fixed spin set.
+
+The analytic Fredholm theorem applies on the connected first quadrant, with the above neighborhood of zero and real intervals adjoined. The compact family is invertible near zero, so its inverse is meromorphic, with isolated poles. Equation (D10) proves that its response cannot vanish identically on any real interval \(b>N\).
+
+For these real cutoffs, the compact Banach inverse agrees with the inverse of the corresponding Hilbert principal compression. This principal compression is strictly positive by the full \(P_b\) theorem, even if \(b>N+1\) and additional physical spins have deliberately been omitted in the auxiliary system. Every vector in \(\mathcal Y_N\) defines a Hilbert vector; any Banach null vector is therefore zero by positivity, and Fredholm index zero gives the inverse. The solution to input \(g_b\) lies in this Banach class by its equation and (D4). In particular, when \(N<b<N+1\), it is precisely the physical full-spin response (D1).
+
+It follows that \(d_b\) is real analytic and has isolated zeros on each open interval \((N,N+1)\).
+
+### Integer opening
+
+It remains to exclude accumulation at an integer \(N\ge1\). On the upper side put \(s=\sqrt{b-N}\). The new-channel length has expansion
+
+\[
+L_N(N+s^2)=\sqrt{2/N}\,s+O(s^3).
+\]
+
+Its energy coordinate in (D2) is analytic in \(s^2\), and every old channel is analytic in \(b=N+s^2\). Therefore the full fixed-space operator and the mass functional are holomorphic in \(s\) near zero.
+
+At \(s=0\), the new input-channel integration weights vanish. The operator has block form
+
+\[
+\begin{pmatrix}
+P_{\rm old}&0\\
+B&I
+\end{pmatrix}.
+\tag{D11}
+\]
+
+The lower-left block records the evaluation of old inputs at the new energy endpoint; it need not vanish. The old block is invertible because it is the positive compression at cutoff \(N\), with spins \(|j|<N\). Hence (D11) is invertible, and the response is holomorphic in \(s\) through zero. It cannot be identically zero in that neighborhood, since that would contradict the fixed-spin nonzero germ just proved for \(N\).
+
+On the lower side the old spin system is analytic in \(b\) through \(N\), and its response likewise cannot vanish identically. Thus zeros cannot accumulate at an integer from either side. Combining this with the open-interval result proves the theorem.
+
+### Consequence for the Schur limit
+
+The relation between the two constant responses is exact wherever \(A_b\) is invertible:
+
+\[
+\mathfrak a_b(A_b^{-1}g_b)
+=\frac{d_b}{1-12\langle g_b,P_b^{-1}g_b\rangle}.
+\]
+
+Therefore the only zeros of the earlier \(L_b=-\mathfrak a_b(A_b^{-1}g_b)\) are the locally finite zeros of \(d_b\), away from the unique exceptional cutoff of \(A_b\). The theta-reserve argument remains a valid way of handling those zeros, but the constant-compatible exterior formula is available at every other cutoff, including generic cutoffs proportional to \(a\).
+
+The theorem gives no sign of \(d_b\) at large cutoff and no lower bound on its magnitude. It also gives no pointwise positivity of the exterior Schur response. Those estimates remain separate from the established zero control.
+
 ## Exact null seed and conditioning
 
 The next construction explains why invertibility at every large cutoff does not imply a polynomial inverse estimate. It is a full-spin statement, although the input seed has spin zero.
@@ -457,6 +667,6 @@ Thus a polynomial Hilbert-space inverse bound is impossible even after selecting
 
 ## Scope and verification
 
-The operator results isolate the remaining issue for a proportional positive gap. The rank-one formula (3) isolates the indefinite part of \(A_b\), and no large cutoff is exceptional. However, the positive operator \(P_b\) can become poorly conditioned, and the estimate (N17) shows that polynomial control of the full Hilbert inverse is impossible. An upper estimate compatible with the growing positive baseline, or an estimate of the inverse applied to the particular vacuum and spinning-pair source, remains necessary. Quadratic positivity supplies no pointwise sign for that solution or for the exterior continuum. The full torus-class discreteness and integrality requirements remain separate as well.
+The operator results isolate the remaining issue for a proportional positive gap. The rank-one formula (3) isolates the indefinite part of \(A_b\), and no large cutoff is exceptional. Theorem 3 also permits choosing a proportional cutoff with nonzero constant-response denominator; it supplies neither its sign nor a quantitative lower bound. However, the positive operator \(P_b\) can become poorly conditioned, and the estimate (N17) shows that polynomial control of the full Hilbert inverse is impossible. An upper estimate compatible with the growing positive baseline, or an estimate of the inverse applied to the particular vacuum and spinning-pair source, remains necessary. Quadratic positivity supplies no pointwise sign for that solution or for the exterior continuum. The full torus-class discreteness and integrality requirements remain separate as well.
 
-The exact parameterized point-pair identity, scalar endpoint continuation, spectral test domain, constant residue and strict-compression argument were independently reconstructed and accepted. The scalar cutoff bracket was independently checked from its cosine inequalities. The explicit Mellin null seed and its lift by ordinary incomplete Eisenstein summation were separately derived and reviewed in full, including the all-spin residual bound. The author read and checked both complete derivations before combining them. A final independent review accepted the complete combined file, including every-spin conditioning and all domain qualifications; it corrected the large-order Bessel estimate to state an additive error relative to its amplitude, without asserting relative control at cosine zeros. The lead independently read and accepted the complete note. The scoped artifact check verified 11 input hashes, one Markdown file, six relative links, seven Python syntax parses and 13 JSON parses. A separate check verified all five heading anchors and found no trailing whitespace. No numerical spectral or positivity truncation is used.
+The full-spin constant-response proof was independently reconstructed and reviewed, including its regular Banach domain, real reciprocal kernel on reversed energy intervals, common imaginary integration weight, nonzero continued germ and triangular operator at each integer opening. The lead independently accepted the complete derivation, and a separate review accepted its full integration into this note. The exact parameterized point-pair identity, scalar endpoint continuation, spectral test domain, constant residue and strict-compression argument were independently reconstructed and accepted. The scalar cutoff bracket was independently checked from its cosine inequalities. The explicit Mellin null seed and its lift by ordinary incomplete Eisenstein summation were separately derived and reviewed in full, including the all-spin residual bound. The author read and checked both complete derivations before combining them. A final independent review accepted the complete combined file, including every-spin conditioning and all domain qualifications; it corrected the large-order Bessel estimate to state an additive error relative to its amplitude, without asserting relative control at cosine zeros. The lead independently read and accepted the complete note. After the constant-response addition, the scoped artifact check verified 11 input hashes, one Markdown file, eight relative links, seven Python syntax parses and 13 JSON parses. A separate check verified all seven heading anchors and found no trailing whitespace. No numerical spectral or positivity truncation is used.
