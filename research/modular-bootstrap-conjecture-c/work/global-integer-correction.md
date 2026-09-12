@@ -6,7 +6,7 @@ The main result is an order restriction on any two exact spectra above the thres
 
 The first two statements use exact thermal modularity and positivity. They do not require parity, OPE, a uniform twist gap, or finite character blocks. Integrality is not assumed for a reference; this makes the restrictions applicable before a proposed integer conversion. Full modularity is retained wherever an exact reference or target is assumed.
 
-The [moment-matched construction](#moment-matched-integer-construction) gives a separate conditional positive result. Quantitative local quadrature capacity, uniform doubling and a positive tail envelope permit an exact shell construction with unit-weight atoms. Every finite correction is fully modular; its completed outputs converge in absolute thermal variation. The initial capacity and reference positivity have not been verified for the proportional-gap family, so this does not construct an admissible counterexample.
+The [moment-matched construction](#moment-matched-integer-construction) gives a separate conditional positive result. Quantitative local quadrature capacity, uniform doubling and a positive tail envelope permit an exact shell construction with unit-weight atoms. Every finite correction is fully modular; its completed outputs converge in absolute thermal variation. The initial capacity and reference positivity have not been verified for the proportional-gap family, so this does not construct an admissible counterexample. The [absolutely continuous anchor](#continuous-anchor-and-linear-moment-degree) improves its sufficient moment degree to a linear function of the calibration height, without requiring a nonzero scalar denominator at the correction cutoff. For the actual family at an admitted initial cutoff and under its finite-window positivity premise, this gives degree \(O(a)\) and resolution length of order \(a^{-2}\); the initial absolute-mass requirement remains unproved.
 
 ## Exact vacuum cancellation
 
@@ -971,7 +971,7 @@ $$
 
 for all subintervals \(I'\) of all eligible unit cells, with fixed \(A,d,p>0\) and uniform doubling. The smallest interval in (Q17) has length at least \(1/(4k^2)\). Thus (Q29) implies (Q22) once \(Ae^{d\sqrt L}k(L)^{-2p}\) is sufficiently large. In fact (Q20) already gives a tail version with \(p=1\): since \(w_J(E)\le E\), its ordinary density is at least \(mE^{-1/2}e^{C_0\sqrt E}\), which is at least \(Ae^{d\sqrt L}\) on a unit cell for sufficiently large \(L\) and any fixed \(0<d<C_0\). Thus, assuming uniform doubling, the local-mass budget is affordable eventually at fixed \(c\). This argument does not verify the first finite interval of cells or itself establish doubling. For the actual limiting family, the separate [uniform-doubling theorem](cutoff-response.md#uniform-doubling-of-the-actual-continuum) supplies a finite common doubling constant under its finite-window positivity premise.
 
-The [actual positive-tail theorem](cutoff-response.md#quantitative-positive-tail) supplies a strong numerator lower bound only beyond its proved onset. It does not yet prove the initial proportional reference is positive. Under the [finite-window positivity premise](cutoff-response.md#a-linear-window-for-actual-positivity), the [actual calibration below](#actual-reference-calibration) permits \(m=1\), \(E_*=C_*a\), and one charge-independent degree constant \(K\). No strict pointwise minimum is needed below \(E_*\), since all exterior corrections begin above it. The same premise supplies a finite common doubling constant \(D_{a,b}\), but neither an effective bound on its compact-region contribution nor the absolute local masses (Q22). For initial \(L=O(a)\), the required degree is therefore \(O(a^5\log a)\) with a charge-independent constant, and the smallest resolution length is of order \(a^{-10}(\log a)^{-2}\). The masses at these resolutions and the threshold \(2C(2D_{a,b})\) still require quantitative control. For a nonatomic positive cell measure of total integer mass \(M\), no \(M\)-node quadrature can match every polynomial through degree \(2M\): the square of the polynomial vanishing at its nodes is a direct contradiction. Thus a fixed finite first-cell mass cannot give arbitrarily high exact moment order. The initial half-cell mass and (Q22), or a sharper finite initial construction, remain substantive requirements.
+The [actual positive-tail theorem](cutoff-response.md#quantitative-positive-tail) supplies a strong numerator lower bound only beyond its proved onset. It does not yet prove the initial proportional reference is positive. Under the [finite-window positivity premise](cutoff-response.md#a-linear-window-for-actual-positivity), the [actual calibration below](#actual-reference-calibration) permits \(m=1\), \(E_*=C_*a\), and one charge-independent degree constant \(K\). No strict pointwise minimum is needed below \(E_*\), since all exterior corrections begin above it. The same premise supplies a finite common doubling constant \(D_{a,b}\), but neither an effective bound on its compact-region contribution nor the absolute local masses (Q22). For initial \(L=O(a)\), the earlier completion (Q10)–(Q16) gives degree \(O(a^5\log a)\) with a charge-independent constant and resolution length of order \(a^{-10}(\log a)^{-2}\). The [continuous-anchor completion](#continuous-anchor-and-linear-moment-degree) below improves these sufficient scales to \(O(a)\) and \(a^{-2}\). The masses at the improved resolutions and the threshold \(2C(2D_{a,b})\) still require quantitative control. For a nonatomic positive cell measure of total integer mass \(M\), no \(M\)-node quadrature can match every polynomial through degree \(2M\): the square of the polynomial vanishing at its nodes is a direct contradiction. Thus a fixed finite first-cell mass cannot give arbitrarily high exact moment order. The initial half-cell mass and (Q22), or a sharper finite initial construction, remain substantive requirements.
 
 The theorem assumes all retained atoms already have integer weights. The actual [selected limiting constant-anchor family](cutoff-response.md#selected-cutoff-positive-tail) satisfies this atomic requirement: its surviving high atoms are the multiplicity-one censored pair and the integer theta atoms, its scalar threshold is cancelled, and its limiting constant direction is continuous. A finite remote-anchor variant is a different family and may retain a noninteger scalar atom. To apply the theorem to such a variant, a separate finite preprocessing or a quadrature theorem for mixed atomic and continuous input would be needed; the doubling-weight theorem above does not directly cover arbitrary mixed measures.
 
@@ -1046,7 +1046,207 @@ $$
 
 The first term includes the inverse-denominator cost. The remaining terms include the cell mass, the square-root cutoff prefactor, and the logarithm of the budget \(\delta_*(2+L)^{-4}\). There is no loss from \(m^{-1}\), since \(m=1\). As \(T\ge E_*=C_*a\ge a\) and \(T\ge L\), one absolute \(K_{\rm quad}\), fixed independently of the charge, makes \(k(L)\log(9/8)\) dominate (Q35). This proves both required smallness inequalities with the degree in (Q21).
 
-For initial \(L=O(a)\), the resulting degree is \(O(a^5\log a)\) with a charge-independent constant, and the smallest resolution length in (Q17) is of order \(a^{-10}(\log a)^{-2}\). Thus the actual reference constants do not introduce an additional asymptotic loss in this degree scale. The separate mass threshold \(2C(2D_{a,b})\), every initial half-cell mass, and the initial resolution-interval masses remain unverified. This calibration exhibits neither enough initial quadrature mass nor a subunit-mass interval of the actual reference.
+For initial \(L=O(a)\), the resulting degree is \(O(a^5\log a)\) with a charge-independent constant, and the smallest resolution length in (Q17) is of order \(a^{-10}(\log a)^{-2}\). Thus the actual reference constants do not introduce an additional asymptotic loss in this degree scale. The separate mass threshold \(2C(2D_{a,b})\), every initial half-cell mass, and the initial resolution-interval masses remain unverified. This calibration exhibits neither enough initial quadrature mass nor a subunit-mass interval of the actual reference. The same thermal and reserve calibration also applies to the [linear-degree construction below](#linear-degree-integer-construction), which avoids the first term of (Q35). Its improved scales are \(O(a)\) degree and resolution length of order \(a^{-2}\), with the initial mass question still open.
+
+## Continuous anchor and linear moment degree
+
+An absolutely continuous scalar anchor removes the inverse-denominator cost in (Q15)–(Q16). It gives a controlled completion at every sufficiently large real cutoff, including zeros of \(H_B\). This reduces the sufficient polynomial degree for unit cells to a linear function of their calibration height. The earlier theorem remains valid; the following construction weakens its quantitative local-mass premise without establishing that premise for the actual reference.
+
+### Extended threshold row
+
+Fix any real \(B\ge2\). Use the full physical low band \(\mathcal L_B\), the ordinary divisor-weighted finite-measure norm, \(P_B=I+R_{\mathcal L_B\mathcal L_B}\), and the threshold row of (Q1)–(Q3). No nonzero condition on \(H_B\) and no selected cutoff is imposed. The [finite-measure inverse theorem](low-band-kernel.md#finite-measure-inverse) gives \(\|P_{B,\mathcal M}^{-1}\|_c\le e^{CB}\) at every such cutoff, including integer spin openings.
+
+For an ordinary uncensored column \((E,J)\), with \(E\ge|J|\) and no scalar zero atom, define
+
+$$
+\zeta_B(E,J)=c_J-\mathfrak a_B\!\left(
+P_{B,\mathcal M}^{-1}[R_{\mathcal L_B,(E,J)}\,d\mu]\right),
+\qquad c_0=-1,\quad c_J=2d(|J|)\quad(J\ne0).
+\tag{A1}
+$$
+
+This extends the [threshold dual row](cutoff-response.md#threshold-compatible-flow) to inputs outside the low band. For every compact finite seed measure \(\psi\) in the physical cone, ordinary Fubini and the bounded measure inverse give
+
+$$
+\mathfrak a(\psi)-
+\mathfrak a_B\!\left(
+P_{B,\mathcal M}^{-1}[(R\psi)|_{\mathcal L_B}\,d\mu]\right)
+=\int\zeta_B(E,J)\,d\psi(E,J).
+\tag{A2}
+$$
+
+Here \(\mathfrak a(\psi)\) uses the same spin coefficients over the seed's complete compact support; the second row is restricted to \(\mathcal L_B\). Scalar zero atoms remain excluded. The kernel columns, rather than point masses in total variation, are integrated before applying the bounded inverse.
+
+The scalar coordinate
+
+$$
+F_B(z)=\zeta_B(Bz^2,0)\qquad(z\ge0)
+\tag{A3}
+$$
+
+has an entire continuation in \(z\), with \(\sqrt{Bz^2}=\sqrt B\,z\) in the scalar rank term. It is real on the real axis and has \(F_B(0)=-1\). To establish its norm and domain directly, fix a complex disk \(|z|\le R\). The scalar-input central coefficient is zero. The intact subtracted cosine product gives, at every physical low output \((e,j)\),
+
+$$
+|Q_{j0}(e,Bz^2)|\le C_RBe\,e^{C_RB}.
+\tag{A4}
+$$
+
+Indeed its squared arguments sum to \(O_R(Be/s^2)\), and its imaginary arguments sum to \(O_R(\sqrt{Be}/s)\). Sum the product-minus-one bound using \(|S(j,0;s)|/s\le1\) and the resulting \(s^{-2}\) decay. This also gives the continuous scalar limit at \(e=0\) and every nonzero-spin edge. The scalar rank term is \(12\sqrt e\sqrt B\,z\). The ordinary integral of \(e/w_j(e)\) over each low spin interval is at most \(B\), while \(\sum_{1\le j<B}d(j)\le CB\log(2+B)\); the scalar rank has finite ordinary mass as well. The column's divisor-weighted variation is therefore at most \(e^{C_RB}\). Composition with the bounded finite-measure inverse proves
+
+$$
+\sup_{|z|\le R}|F_B(z)|\le e^{C_RB}.
+\tag{A5}
+$$
+
+The local uniform bounds also prove entire dependence as a finite-measure-valued column. Applying the fixed bounded inverse and threshold row preserves holomorphy. At \(z=0\), the full scalar column vanishes, so \(F_B(0)=-1\) exactly. For negative real \(z\), the rank branch is this entire continuation; only positive \(z\) will define a physical seed. No threshold mass functional on arbitrary Hilbert input is used.
+
+### A controlled absolutely continuous anchor
+
+Apply the [fixed-disk propagation estimate](low-band-kernel.md#a-fixed-disk-propagation-estimate), (R161), with radius \(1000\) and observation interval \([\sqrt2,\sqrt3]\). Since \(\sup_{[0,1]}|F_B|\ge1\) and its disk bound is \(M\le e^{CB}\), it gives
+
+$$
+\|F_B\|_{L^2([\sqrt2,\sqrt3])}\ge14^{-3}M^{-2}.
+$$
+
+In particular,
+
+$$
+I_B:=\int_{2B}^{3B}\zeta_B(E,0)^2\,\frac{dE}{E}
+=2\int_{\sqrt2}^{\sqrt3}|F_B(t)|^2\,\frac{dt}{t}
+\ge e^{-CB}>0.
+\tag{A6}
+$$
+
+Define the real, absolutely continuous scalar seed
+
+$$
+d\psi_B(E,J)=
+\mathbf1_{J=0}\mathbf1_{[2B,3B]}(E)
+\frac{\zeta_B(E,0)}{I_B}\,\frac{dE}{E}.
+\tag{A7}
+$$
+
+It has no atoms and may have either sign. Its density need not be continuous at the two cutoff endpoints. Cauchy–Schwarz gives \(\|\psi_B\|_{\rm TV}\le[\log(3/2)/I_B]^{1/2}\), and its numerator is bounded by \(\sup_{[2B,3B]}|\zeta_B|/I_B\). Thus its numerator, ordinary variation and divisor-weighted variation are all at most \(e^{CB}\), as is its half-energy variation after changing \(C\). Its extended threshold row is exactly
+
+$$
+\int\zeta_B\,d\psi_B=1.
+\tag{A8}
+$$
+
+Write the regular inverse measure as
+
+$$
+v_B\,d\mu=
+P_{B,\mathcal M}^{-1}[(R\psi_B)|_{\mathcal L_B}\,d\mu],
+\qquad \theta_B=\psi_B-v_B\,d\mu.
+\tag{A9}
+$$
+
+The full compact-input bound and finite-measure inverse give \(\|v_B\,d\mu\|_c\le e^{CB}\). Equation (A2) yields \(\mathfrak a(\theta_B)=1\). The ordinary Poincaré completion of \(\theta_B\), after adding the reduced modular constant \(12m_g(\theta_B)/\sqrt2\), has positive-energy low output exactly zero. Its scalar threshold atom has coefficient one. This intermediate measure is only an auxiliary signed anchor; the final combination below cancels that threshold row. Its exterior has no atoms and includes the direct seed (A7) together with \(R\theta_B\). Its complete exterior numerator is bounded by \(e^{CB}\sqrt e\) for \(e>B\), after enlarging \(C\). All direct and threshold contributions remain separate.
+
+### Exact cell completion without the scalar denominator
+
+Let \(\nu\) be a real signed cell measure as in (Q4): one integer spin \(J\), an interval \(I=[L,U]\) with \(L\ge\max(2,|J|)\), width \(0<\ell\le1\), and energy moments zero through integer degree \(k\ge0\). Take any \(B>U\) with \(B\ge2\). The full moment-cancelled estimate (Q9) gives
+
+$$
+|(R\nu)_j(e)|\le C\varepsilon\sqrt e\,e^{C\sqrt e},
+\qquad
+\varepsilon=\|\nu\|_{\rm TV}(1+\ell)\varrho^{-k}\sqrt B,
+\qquad
+\varrho=1+\frac1{4(1+\ell)}.
+\tag{A10}
+$$
+
+This estimate does not require denominator selection. Set
+
+$$
+u\,d\mu=
+P_{B,\mathcal M}^{-1}[(R\nu)|_{\mathcal L_B}\,d\mu],
+\qquad
+t=\mathfrak a_B(u\,d\mu),
+\qquad
+\sigma=\nu-u\,d\mu+t\theta_B.
+\tag{A11}
+$$
+
+The smoothing proof of (Q14) uses only the full inverse upper bound and gives \(\|u\,d\mu\|_c+|t|\le\varepsilon e^{CB}\). Zero mass of \(\nu\) in its one spin implies \(\mathfrak a(\nu)=0\). Consequently
+
+$$
+\mathfrak a(\sigma)=0,
+\qquad
+\sigma|_{\mathcal L_B}
++(R\sigma)|_{\mathcal L_B}\,d\mu=\nu.
+\tag{A12}
+$$
+
+The second identity includes the high seed \(\psi_B\) and its canceled low response: \(\theta_B\) has zero positive-energy low output for \(I+R\). Complete \(\sigma\) by the ordinary [compact-seed Poincaré prescription](spinning-seed-route.md), and add the reduced modular constant \(12m_g(\sigma)/\sqrt2\). Its scalar threshold is zero by (A12), and its complete restriction below \(B\) is exactly \(\nu\). Denote this completed correction by \(\mathcal D_B(\nu)\). It changes no vacuum and has no exterior atoms. Its complete exterior numerator is
+
+$$
+q_{\mathcal D_B(\nu),j}(e)
+=t\mathbf1_{j=0}\mathbf1_{[2B,3B]}(e)
+\frac{\zeta_B(e,0)}{I_B}
++(R\sigma)_j(e),
+\qquad e>B.
+\tag{A13}
+$$
+
+The direct remote continuum in this formula is essential. It is not separately positive in general.
+
+The measure \(\sigma-\nu\) is supported in the physical cone up to energy \(3B\). Its weighted variation and half-energy variation are at most \(\varepsilon e^{CB}\). The original \(\nu\)'s scalar half moment is small by the polynomial approximation of \(\sqrt E\) already used in (Q15). Hence
+
+$$
+\|\sigma-\nu\|_c+
+\left|\frac{12m_g(\sigma)}{\sqrt2}\right|
+\le\varepsilon e^{CB}.
+\tag{A14}
+$$
+
+Use (A10) on \(R\nu\) and the full physical compact-input bound on \(R(\sigma-\nu)\). The latter is at most \(C\sqrt e\log(2+3B)\) times the half-energy variation of \(\sigma-\nu\). The direct numerator in (A13) is at most \(\varepsilon e^{CB}\) and is supported at \(e\ge2B\). Absorbing polynomial factors proves
+
+$$
+|q_{\mathcal D_B(\nu),j}(e)|
+\le\varepsilon e^{CB}\sqrt e\,e^{C\sqrt e},
+\qquad e>B,\quad |j|\le e.
+\tag{A15}
+$$
+
+The constants are universal, and the coefficient of \(\sqrt e\) in the exponential can be the same as in (A10), hence is covered by the retained tail envelope (Q20). These estimates hold at every real \(B\ge2\) with \(B>U\), even if \(H_B=0\). The anchor uses the ordinary finite-measure inverse of \(P_B\) and a proved nonzero remote observation of its threshold row. It requires neither the indefinite rank-one inverse nor division by \(H_B\). This freedom at the correction cutoff does not remove the admitted-cutoff condition on the initial actual reference.
+
+### Linear-degree integer construction
+
+**Theorem.** Impose the same reference, integer atomic part, support, doubling, tail envelope and half-cell hypotheses as in the [conditional theorem](#conditional-theorem). Replace its degree function by
+
+$$
+T(L)=3+\max(E_*,L),
+\qquad k(L)=\lceil K T(L)\rceil.
+\tag{A16}
+$$
+
+Require (Q22) at this new degree, with \(K\) fixed first from \(m\), the reference thermal mass at \(t=1\), and universal constants. Then an exactly modular, discrete locally finite positive integer spectrum exists at the same charge, with the same vacuum, no nonvacuum chiral primary and no decrease in gap.
+
+**Proof.** Keep the minimal spin front, adaptive integer-mass cells, prescribed-count Gilboa–Peled quadrature and budgets \(\delta(L)=\delta_*(2+L)^{-4}\). For the current cell choose
+
+$$
+B=2+\max(E_*,L).
+\tag{A17}
+$$
+
+It is strictly above \(E_*\) and every old or current cell endpoint. Complete the moment-matched difference by \(\mathcal D_B\). Every backward seed contribution cancels in the complete output below \(B\). The new direct remote seed lies in \([2B,3B]\), where the reference tail reserve applies and which has not yet been processed. It is absolutely continuous, so it adds no fractional atom.
+
+The current integer cell mass obeys \(M\le C_{\rm ref}e^{L+1}\), and \(\varrho\ge9/8\). The logarithm of the prefactor that must be absorbed for (A14) and the relative bound \(|q_{\mathcal D_B}|\le\delta(L)q^{\rm ref}\) outside \(B\) is at most
+
+$$
+C_1B+\log(2+C_{\rm ref})+L
++C_2\log(2+B)+4\log(2+L)
++\log(1+m^{-1})+C_3.
+\tag{A18}
+$$
+
+One fixed \(K\) in (A16) makes \(k(L)\log(9/8)\) dominate this expression. This gives both the summable seed and rank-constant bound and the relative exterior density bound, including the direct remote continuum. The invariant comparison with the original reference, its doubling control and the quadrature mass margin persist exactly as in (Q23)–(Q26).
+
+The convergence argument of (Q27)–(Q28) applies to the complete modular corrections \(\mathcal D_B(\nu)\). The direct cell variations sum under every thermal weight because cell interiors are disjoint. Every exterior variation, including the remote scalar seed, is bounded by its summable relative budget times the reference thermal mass. Their partition functions therefore converge normally on compact torus domains. Minimal fronts tend to infinity; once all relevant fronts lie strictly beyond a compact threshold, every future complete output vanishes there. The limit is locally finite and integer atomic, including possible integer additions at shared endpoints or fixed original atom locations. The vacuum, strict nonchiral support, full modularity and original gap are preserved. The signed remote density is part of the temporary unprocessed continuum and is removed when its region is later processed. No ungrouped infinite seed transform is used.
+
+For the actual limiting family under (W1), equations (Q30)–(Q35) supply \(m=1\), \(E_*=C_*a\) and \(\log(2+C_{\rm ref})\le Ca\). Thus \(K\) in (A16) can be one absolute constant. On initial cells with \(L=O(a)\), the sufficient moment degree is \(O(a)\), and the smallest resolution length in (Q17) is of order \(a^{-2}\). The actual doubling theorem supplies a finite common \(D_{a,b}\), but its effective compact contribution and the initial absolute masses relative to \(C(2D_{a,b})\) remain unverified. The theorem weakens the quantitative start condition; it does not construct an admissible counterexample.
 
 ## Relation to the existing route
 
@@ -1070,6 +1270,10 @@ The moment-matched kernel estimate and ordinary completion were independently ch
 
 A fresh independent reviewer then read the complete durable construction and its opening, relation and handoff changes, accepting the proof and actual-family qualification. Scoped checks confirmed that every earlier proof was unchanged, all 29 new equation tags were unique and their references resolved, all local file targets existed, and display and inline delimiters were balanced. No numerical computation was needed.
 
-The conditional theorem leaves concrete starting data to establish: positivity of the actual finite window, the initial half-cell masses, and sufficiently large absolute masses at the required quadrature resolutions relative to the actual doubling threshold. Under that positivity premise, the separate actual-continuum theorem proves existence of a finite common doubling constant, and (Q30)–(Q35) fix the reserve and degree calibration uniformly in charge. Effective compact-region control of the doubling constant and the initial absolute masses remain open. The limiting reference already has the required integer atomic part; a finite remote-anchor variant need not. No claim that a merely nonnegative continuous reference automatically yields an integer spectrum is made.
+The conditional theorem leaves concrete starting data to establish: positivity of the actual finite window, the initial half-cell masses, and sufficiently large absolute masses at the required quadrature resolutions relative to the actual doubling threshold. Under that positivity premise, the separate actual-continuum theorem proves existence of a finite common doubling constant, and (Q30)–(Q35) fix the reserve and thermal calibration uniformly in charge. The continuous-anchor theorem (A1)–(A18) then gives the stronger sufficient degree \(O(a)\), with absolute-mass tests at resolution of order \(a^{-2}\). Effective compact-region control of the doubling constant and the initial absolute masses remain open. The limiting reference already has the required integer atomic part; a finite remote-anchor variant need not. No claim that a merely nonnegative continuous reference automatically yields an integer spectrum is made.
 
 The actual-reference calibration was independently derived and reviewed before integration. The lead and a separate reviewer accepted the complete durable (Q30)–(Q35) and all changed application-limit paragraphs, including the exact reduced vacuum factor, both thermal transformations, surviving atom support, half-baseline reserve, charge-independent degree constant and distinction between finite doubling and effective compact-region control. Scoped checks passed eleven fixed input hashes, one Markdown file, sixteen relative links, eight Python syntax checks and fourteen JSON parses. All seven added heading links, 78 unique equation tags, 45 local Q references, 101 display pairs, inline delimiters, heading nesting and whitespace passed. Every equation (Q1)–(Q29) and every proof preceding the application-limit discussion was preserved exactly. No new external source, numerical artifact or initial-mass conclusion is used in this calibration.
+
+The continuous-anchor completion was independently reconstructed before integration. The lead and separate reviewers checked the entire scalar input continuation, the ordinary finite-measure mass domain, fixed-disk propagation, remote normalization, threshold-one auxiliary anchor, threshold-zero final combination, modular constant factor and direct remote density in the all-output bound. The resulting conditional construction retains local spectral stabilization and absolute thermal convergence, with no scalar-denominator assumption at the correction cutoff. The initial actual reference still requires its admitted cutoff, and its positivity and initial mass hypotheses remain unproved; no numerical artifact or new external source is used.
+
+A fresh reviewer accepted the complete durable (A1)–(A18) and all changed scope paragraphs after comparison with the independently checked proof. Scoped checks passed 96 unique equation tags, all 18 new A tags and their references, 19 new display pairs and 120 display pairs overall, all five new-section links, 106 balanced inline pairs in the new section and 593 pairs in the full file, heading nesting and whitespace. Every equation (Q1)–(Q35), every earlier proof preceding the application-limit discussion, and the relation section were preserved exactly.

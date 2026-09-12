@@ -18,6 +18,8 @@ The fortieth continuation proves a [finite linear-window reduction](work/cutoff-
 
 The forty-first continuation proves [uniform doubling of the actual continuum](work/cutoff-response.md#uniform-doubling-of-the-actual-continuum), conditional on that finite-window nonnegativity. At each fixed admitted charge and cutoff, one finite doubling constant controls every spin and every cell of width between one half and one. The proof retains the full actual correction and handles analytic zeros in the finite region. The [actual reference calibration](work/global-integer-correction.md#actual-reference-calibration) also gives a unit tail reserve above \(E_*=O(a)\) and a charge-independent constant in the initial moment degree \(O(a^5\log a)\). The required absolute masses at the corresponding quadrature resolutions remain unproved.
 
+The forty-second continuation introduces an [absolutely continuous threshold anchor](work/global-integer-correction.md#continuous-anchor-and-linear-moment-degree). Its controlled response removes the scalar denominator from exact cell completion and reduces the sufficient initial moment degree to \(O(a)\), with resolution of order \(a^{-2}\). The construction retains the gap and introduces no fractional atoms. Actual finite-window positivity and the initial absolute quadrature masses remain open.
+
 ## Record
 
 * [Input](input/README.md) contains the fixed statement and source snapshots. It is preserved unchanged.

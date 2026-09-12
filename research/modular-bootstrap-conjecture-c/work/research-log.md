@@ -2602,3 +2602,69 @@ The same conclusion holds for the relaxed fourth-root majorant in (F18). Constan
 The lead read the complete durable G1–G16 and Q30–Q35. Independent proof reviewers and a final complete six-path synthesis review accepted both integrations, the actual edge diagnostic and every shared scope statement. Both proof-note authors released their files before the exact-path batch. The full unit check passed 11 fixed input hashes, 99 Markdown files, 962 relative links, eight Python syntax checks and fourteen JSON parses; all twenty-six added heading links and whitespace passed. The cutoff note also passed 213 unique equation tags, its new references, 312 display pairs and heading nesting; the integer note passed 78 unique tags, its local Q references, 101 display pairs and heading nesting. The six-path batch preserves fixed input, instructions, code, numerical data and concurrent temporary work.
 
 This continuation is progress: actual finite-window nonnegativity would now provide positive support, uniform doubling, a unit tail reserve above a linear calibration height, and a charge-independent constant in the required moment degree. The initial absolute quadrature masses remain unproved, including their comparison with the effective compact doubling threshold. The next substantive input must settle the actual finite-window sign on an unbounded charge sequence, control those actual local masses, or give a sharper finite initial construction. For the edge sign route, the full inverse response must be treated with its higher arithmetic terms; the present absolute majorant cannot isolate the central term near the cutoff. No generic analytic-weight example substitutes for a claim about this source. Conjecture C remains unresolved.
+
+## Forty-second continuation: continuous threshold anchor
+
+The lead reread ENTRY.md in full and inspected the clean committed state `54e7659`. The preceding continuation was substantive progress on actual regularity and parameter calibration. The next investigation tested whether the initial integer construction needs the selected scalar denominator at all. An absolutely continuous remote seed now removes that cost from exact cell completion.
+
+### Exact completion with a linear moment degree
+
+The [continuous-anchor theorem](global-integer-correction.md#continuous-anchor-and-linear-moment-degree) works at every real correction cutoff \(B\ge2\), including zeros of \(H_B\). It uses the extended threshold row
+
+\[
+\zeta_B(E,J)=c_J-\mathfrak a_B\!\left(P_B^{-1}[R_{L,(E,J)}d\mu]\right),
+\qquad c_0=-1,\quad c_J=2d(|J|)\ (J\ne0).
+\]
+
+The entire coordinate \(F_B(z)=\zeta_B(Bz^2,0)\) has \(F_B(0)=-1\), including the scalar rank term, which is linear in \(z\). On each fixed complex disk the full scalar-input column has numerator bounded by \(C_RBe\,e^{C_RB}\), plus that rank term. Its divisor-weighted ordinary variation is finite and at most \(e^{C_RB}\). The bounded finite-measure inverse therefore gives \(\sup|F_B|\le e^{C_RB}\). This applies the threshold row only in its proved ordinary measure domain.
+
+The retained fixed-disk propagation lemma gives an exponentially controlled nonzero observation:
+
+\[
+I_B=\int_{2B}^{3B}\zeta_B(E,0)^2\,\frac{dE}{E}\ge e^{-CB}.
+\]
+
+Thus the scalar seed \(d\psi_B=\zeta_B(E,0)\mathbf1_{[2B,3B]}dE/(EI_B)\) has variation and numerator at most \(e^{CB}\), and extended threshold response exactly one. It is absolutely continuous and may have either sign. Cancel its low response by setting \(\theta_B=\psi_B-P_B^{-1}(R\psi_B)_L\,d\mu\). After the scalar rank constant is restored, this auxiliary object's complete positive-energy low output is zero and its threshold row is one. That intermediate threshold is canceled in the final combination.
+
+For a same-spin moment-matched cell difference \(\nu\), put \(u=P_B^{-1}(R\nu)_L\), \(t=\mathfrak a_B(u\,d\mu)\), and
+
+\[
+\sigma=\nu-u\,d\mu+t\theta_B.
+\]
+
+Its threshold row is zero. Its ordinary Poincaré completion plus reduced modular constant \(12m_g(\sigma)/\sqrt2\) has complete output exactly \(\nu\) below \(B\). Its exterior has no atoms and has numerator
+
+\[
+t\mathbf1_{j=0}\mathbf1_{[2B,3B]}(e)\frac{\zeta_B(e,0)}{I_B}
++(R\sigma)_j(e).
+\]
+
+The direct signed remote density is part of the error estimate. The moment-cancelled residual bound and full measure inverse give both seed/rank-constant cost and exterior error of size \(\varepsilon e^{CB}\), with the same \(\sqrt e,e^{C\sqrt e}\) output envelope as before. No division by \(H_B\) remains. The initial actual reference still requires its admitted cutoff; independence of the denominator concerns the later correction cutoffs.
+
+In the integer construction choose \(B=2+\max(E_*,L)\). This lies above every already processed endpoint and the current cell; the direct anchor lies in the unprocessed reserve. The logarithmic budget consists of \(CB+\log(2+C_{\rm ref})+L+O(\log(2+B)+\log(2+L))+\log(1+m^{-1})\). Hence \(k(L)=\lceil K[3+\max(E_*,L)]\rceil\) suffices. The same adaptive integer masses, relative comparison, prescribed quadrature, summable budgets and complete-output convergence now produce the conditional full-class spectrum. The remote signed density remains a small part of the continuous reserve until its own region is processed. All new atoms have integer weights, and the vacuum and gap are unchanged.
+
+For the actual family under finite-window nonnegativity, the preceding calibration gives \(m=1\), \(E_*=C_*a\) and \(\log(2+C_{\rm ref})=O(a)\). One absolute degree constant therefore suffices: initial cells at \(L=O(a)\) need only \(O(a)\) moments, at resolution of order \(a^{-2}\). This materially weakens the former fifth-power logarithmic degree condition. It does not yet verify the initial absolute quadrature masses or the actual sign premise.
+
+The lead derived and read the complete temporary and durable A1–A18. A separate investigator independently reconstructed the anchor and completion; a fresh full reviewer and an independent anchor-domain reviewer accepted every step. Final durable review checked the signed direct remote density, the unchanged output growth coefficient, every threshold and rank normalization, all-temperature summability and the distinction between the initial and correction cutoffs. No new external theorem is needed beyond the already retained quadrature and propagation inputs.
+
+### A fixed-reference long-cell limitation
+
+A bounded alternative tested indefinite enlargement of one initial cell at fixed charge. Let \(\mu\) be a fixed positive locally finite measure on \([L,\infty)\), \(L\ge0\), with every positive thermal moment finite, and suppose it is not a positive integer counting measure. If unit-weight quadratures of \(\mu|_{[L,B_n]}\), \(B_n\to\infty\), match energy polynomials through degree \(k_n\), then necessarily \(k_n/B_n\to0\).
+
+Indeed, a subsequence with \(k_n\ge\kappa B_n\) would have integer node count \(M_n=\mu([L,B_n])\) and \(\log M_n=o(B_n)\). Taylor approximation of \(e^{-tE}\) gives
+
+\[
+\left|\mathcal L_{Q_n}(t)-\mathcal L_{\mu|_{[L,B_n]}}(t)\right|
+\le2M_n\left(\frac{etB_n}{k_n+1}\right)^{k_n+1}\longrightarrow0
+\qquad\left(0<t<\frac\kappa{4e}\right).
+\]
+
+A thermal bound at a smaller temperature in this interval bounds the number of unit nodes in each compact set. A vaguely convergent subsequence has a locally finite positive integer counting limit. The same thermal bound controls its omitted tails at every strictly larger temperature in the interval, so its Laplace transform equals that of \(\mu\) there. Holomorphy and uniqueness of the exponentially weighted finite measures imply equality of the measures, a contradiction. The lead and independent reviewers accepted the complete proof, including endpoint cutoffs and the strict temperature inequality.
+
+This excludes indefinite long-cell enlargement with linear or higher exact energy-moment order for a fixed nonatomic reference. It does not exclude a single suitable finite cell, a reference changing with charge, or a different moment coordinate. The latter finite initial possibilities remain under investigation. The test is not an obstruction to the new unit-cell construction or to general integerization.
+
+### Verification and handoff
+
+The lead read the complete durable A1–A18 and every shared change. A final five-path synthesis review accepted the proof, the fixed-reference diagnostic and all summaries after clarifying the bounded inverse of a positive operator and three measure multiplications. The proof-note author released the file before this exact-path batch. The full unit check passed 11 fixed input hashes, 99 Markdown files, 969 relative links, eight Python syntax checks and fourteen JSON parses; all sixteen added heading links and whitespace passed. The integer note also passed 96 unique equation tags, its new references, 120 display pairs and heading nesting. The five-path batch preserves fixed input, instructions, code, numerical data and concurrent temporary work.
+
+This first batch is progress toward an exact integer construction: it removes the correction denominator and its fifth-power degree cost. Actual finite-window positivity and the weakened initial local-mass condition remain open. The parallel finite initial investigation now tests square-root energy moments and uniform estimates at smaller fixed cutoff ratios. Those provisional calculations are outside this batch until their complete source, approximation, quadrature and convergence arguments have been reviewed. Conjecture C remains unresolved.
