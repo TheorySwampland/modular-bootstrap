@@ -58,6 +58,7 @@ A global reassessment identified excessive investment in restricted functional a
 * [Linear-order route](work/linear-order-route.md) excludes radial and separable shortcuts at arbitrary finite order and identifies genuinely mixed candidates.
 * [Spin coupling](work/spin-coupled-route.md) tests positive angular filters, proves an all-spin canonical energy inequality for one positive vacuum orbit, and identifies the limitation of one resummed orbit generator with a thermal anchor.
 * [Angular functional norm](work/angular-norm-route.md) computes the full modular Gram operator for finite angular bandwidth and proves exponentially small Rayleigh quotients as that bandwidth grows on intervals reaching below height one.
+* [Fundamental-domain primary positivity](work/cap-positive-functional.md) proves that an ordinary weight positive on the entire physical primary tail must vanish below height one, even with signed height cancellation and an added cold component.
 * [Linear-order experiment](work/linear-order-experiment.md) records the mixed-polynomial LP campaign and its numerical and continuum-positivity limitations.
 * [Conditioning experiment](work/elliptic-conditioning.md) improves the high-order numerical basis and independently rejects the resulting candidates at 80-digit precision.
 * [Fixed-subspace cut experiment](work/elliptic-cut.md) adds the negative points without changing coefficient coordinates and removes the degree-48 trial's apparent positive vacuum action.

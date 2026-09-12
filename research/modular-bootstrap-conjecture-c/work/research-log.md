@@ -786,3 +786,40 @@ The investigator also inserted an arbitrarily near-chiral unit primary into a po
 The allocation has changed. The completed restricted-family results are retained, but further radial tuning, exterior positivity extensions and compensation-tower variants are paused. The canonical handoff was rewritten around the two missing global steps, reducing an accumulated family-by-family list from 1777 to 500 words. Neither reassessment is represented as a breakthrough: the next branch must test a concrete mechanism that constrains the required near-\(c/12\) region under the exact axioms. This continuation adds reviewed partial results and corrects the research allocation; C remains unresolved and the full goal remains active.
 
 Independent synthesis review accepted the final batch after two scope clarifications: the inserted family does not impose the thermal anchor, rather than being proved to fail it in every case; its boundary test fixes an integer cutoff \(L>m\) and finite \(Y>y\). Review also checked the proposed remainder estimate's sufficient range and the narrow cap/Laplacian failures. The complete artifact check passed all 11 fixed input hashes, 90 Markdown files, 623 relative links, seven Python syntax checks and thirteen JSON parses. The first four commits are a9df9b5, d819498, 5577019 and 5278b0a; the final global-reassessment batch names five unit paths. No retained executable, numerical output, fixed input or instruction changed.
+
+## Seventeenth continuation: ordinary positive weights on the fundamental domain
+
+The previous goal turn is classified as progress: five reviewed batches changed authoritative state, ending at 6555027. The lead read ENTRY.md and the fixed statement in full and verified a clean worktree. The objective remains the complete-class proof or an admissible fixed-margin counterexample. The paused radial, compensation and exterior families were not restarted.
+
+Two independent bounded investigations tested global mechanisms. One sought a modular covariant repair of the energy cone. The other examined whether the asymmetric-temperature boundary row can exclude high-gap closed-cone limits. The latter found no passage from a lower bound on total dimension to the needed lower bound on the finite chiral weight: the opposite weight tends to infinity in that limit. It produced no first-dimension inequality and stopped without another heavy-spin artifact. A bounded literature search supplied no new theorem used in this batch; the fixed source record is unchanged.
+
+The covariant calculation gives an exact identity, but no norm upper estimate. Let \(u=\log(\sqrt y|\eta|^2)\), \(B=e^{(c-1)u}\), and \(\mathcal D=-y^2(\partial_x^2+\partial_y^2)\). Since \(\mathcal Du=1/2\),
+
+\[
+L_c=B^{-1}(\mathcal D-c/2)B
+=\mathcal D-2(c-1)y^2\nabla u\cdot\nabla
+-\frac12-(c-1)^2y^2|\nabla u|^2.
+\]
+
+For the actual cutoff remainder \(R=F-P\), define \(Q_c=-L_cF\). The exact integrated identity is
+
+\[
+\|\nabla_{\mathrm{hyp}}(BR)\|_2^2-\frac c2\|BR\|_2^2
+=-\operatorname{Re}\int_{\mathcal F}B^2\overline R
+(Q_c+L_cP)\,d\mu_{\mathrm{hyp}}.
+\]
+
+The transformed remainder decays sufficiently at the cusp for the boundary term to vanish. The source does not acquire a sign after summing complete positive descendant blocks. At \(\tau=i\), one nonvacuum Virasoro block contributes to \(Q_c\) its positive value times
+
+\[
+16\pi^2\left(h-\frac{c-1}{24}-\frac1{8\pi}\right)
+\left(\bar h-\frac{c-1}{24}-\frac1{8\pi}\right).
+\]
+
+Allowed weights \((h,\bar h)=(J+t,t)\), with sufficiently large integer \(J\) and small positive \(t\), make this negative at arbitrarily large total dimension. This tests the physical cone, not a fully modular spectrum. Moreover, \(\mathcal D-c/2\) is not coercive on the noncuspidal continuous spectrum: high-cusp packets with frequency \(r^2=c/2-1/4\) supply the usual long-cutoff approximate eigenfunctions. Multiplication by \(B\) does not preserve the noncuspidal decomposition. The investigator and an independent audit checked the operator, complete-block source, integration by parts and missing coercivity; the lead verified the source at \(i\). The actual overlap with \(\overline R\) remains uncontrolled, so the proposed upper estimate on \(\Gamma_{\mathrm{nc}}\) has not been obtained. No separate route note was added for this failed repair.
+
+The lead then derived the [fundamental-domain support theorem](cap-positive-functional.md). Unlike the previous cap test, it permits signed cancellation between heights and weights at all higher heights. For every large integer energy, the physical spin cone contains a growing band with the positive binomial coefficients of \(\cos^{2n}(\pi x)\). Geometry bounds this probe by \(e^{-2\pi n}\) on the whole fundamental domain. Positivity of all band actions isolates each fixed Fourier mode with only a square-root loss. The resulting moment bound forces its finite complex height measure to be supported at \(y\geq1\), by analytic continuation of its Cauchy transform and the Poisson approximate identity. Countable Fourier uniqueness gives vanishing of the weight throughout the lower cap.
+
+The theorem applies to ordinary measurable weights with one absolute damped moment, unbounded height support, arbitrary finite gap threshold and central-charge dependence. A Hermitian projection handles real functionals without imposing parity on the spectrum. Smooth weights supported just above one show the height is sharp. Real analytic weights vanish on the whole connected interior by the identity theorem. Complete independent review accepted the derivation, including the complex-measure support step, finite initial moments and unbounded-height reduction; the sharpness example was made explicitly smooth and compactly supported. This eliminates a proposed ordinary linear use of physical positivity on the cap, not transformed or distributional crossing functionals or quadratic overlaps. It supplies no proof of C or physical remainder upper estimate.
+
+Final independent synthesis review accepted the five-path batch without correction, including the real analytic corollary, both heading anchors and the distinction between ordinary primary positivity and general crossing. The covariant investigator separately confirmed the exact formulas retained in this log. All 11 fixed input hashes, 91 Markdown files, 629 relative links, seven Python syntax checks and thirteen JSON parses passed the complete artifact check. The commit names only the shared record and the new support theorem. No retained executable, numerical output, fixed input or instruction changed; the complete Conjecture C goal remains active.
