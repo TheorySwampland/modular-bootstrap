@@ -181,6 +181,8 @@ The [linear root-floor note](root-floor-transform-route.md) received complete in
 
 The [dense exterior note](dense-exterior-route.md) received independent complete-artifact and algebra reviews. They accepted fractional-multiplicity analyticity, the integer count-angle shear, exact Hessian, global localization, both saddle normalizations and uniform relative error. Saddle existence retains the cap bound on a compact neighborhood; the folded theorem retains its coupled modulus and degree range. The lead read the full proof and checked these conditions and the doubled exponential rate. The fugacity radius is a proof limitation, not a claimed positivity transition.
 
+The [compensation-tower note](compensation-tower-route.md) received two complete independent reviews and additional checks of the vacuum-strip bound and primitive lemma. They accepted rational-boost chiral classification, normal and spectral convergence, exact zero rows, low-band isolation, signed kernel injectivity, the telescoping delta derivative, targetwise background extraction and the combined obstruction. The lead read the full artifact and requested an explicit actual-energy exclusion of multiple irrational-direction charges in the low band; it is included. Review also distinguished the unrenormalized parameter series from a possible finite-part extension across zero, which is not used.
+
 ## Numerical experiment
 
 The reproducible [script](elliptic-witness.py) and [saved JSON](elliptic-witness.json) use the Python standard-library decimal module at 90-digit precision. The [experiment note](elliptic-witness.md) gives the invocation, derivative normalization, and scope.
@@ -298,6 +300,8 @@ Before the fourteenth continuation's final signed-radial batch, the complete art
 Before the fifteenth continuation's root-floor batch, all 11 fixed input hashes, six batch Markdown files, 286 relative links, seven Python syntax checks and thirteen JSON parses passed. Synthesis review clarified the source of the older restrictions and the root floor proportional to A required for linear degree. The six-path batch includes the earlier resummation cross-reference, excludes the three concurrent route notes, and changes no retained executable, numerical output, fixed input or instruction.
 
 Before the fifteenth continuation's dense exterior batch, all 11 fixed input hashes, five batch Markdown files, 291 relative links, seven Python syntax checks and thirteen JSON parses passed. Synthesis review restored the count-saddle condition \(k\delta_b<1\) and restricted the uncovered-low-degree warning to moduli growing faster than \(\sqrt a\). The five-path batch excludes concurrent analytic and construction notes and changes no retained executable, numerical output, fixed input or instruction.
+
+Before the fifteenth continuation's compensation-tower batch, all 11 fixed input hashes, six batch Markdown files, 297 relative links, seven Python syntax checks and thirteen JSON parses passed. Synthesis review retained the unproved scope of varying-radius constructions, defined nontriviality after aggregation, and specified the spin-zero primitive. The six-path batch includes the finite correction cross-reference, excludes the growing radial note, and changes no retained executable, numerical output, fixed input or instruction.
 
 ## Limit
 

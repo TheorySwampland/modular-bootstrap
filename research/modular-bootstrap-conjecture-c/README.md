@@ -43,6 +43,7 @@ The [reviewed result](output/result.md) records ongoing progress on 2026-09-12. 
 * [Background positivity obstruction](work/background-positivity-route.md) proves a negative primary shrinking-test limit \(-4K\) for the optional improved first metric in the exponentially bounded dyadic completion.
 * [Mixed row overlap](work/row-overlap-route.md) derives the primary coefficient \(H-K^2\) after level-one row cancellation, quantifies the bilateral seed deficit, and states the local hypotheses needed for infinite sums.
 * [Explicit row compensation](work/row-compensation-route.md) constructs four Narain seeds with zero combined chiral rows and positive mixed compensation, then proves that adding this correction to the unreplaced uniform completion still gives a negative primary test.
+* [Compensation tower](work/compensation-tower-route.md) proves convergence and zero chiral rows for weighted small-boost towers, but excludes every nontrivial signed tower in that class from being positive or repairing the unreplaced uniform completion.
 * [Uniform background obstruction](work/uniform-background-route.md) excludes the unreplaced first metric through an elementary all-index charge classification and another negative primary limit \(-4K\).
 * [Mixed evaluation route](work/mixed-evaluation-route.md) proves the \(1/3\) barrier for a fixed thermal evaluation pair plus elliptic derivatives of sublinear order.
 * [Exact elliptic basis](work/elliptic-basis.md) derives the allowed Laguerre product space and factorized vacuum row for high-order searches.

@@ -696,3 +696,14 @@ Complete independent and algebra reviews accepted the written proof. The lead re
 
 
 Synthesis review restored the count-saddle existence hypothesis \(k\delta_b<1\), and made the uncovered low-degree warning apply to moduli growing faster than \(\sqrt a\). All 11 fixed input hashes, five batch Markdown files, 291 relative links, seven Python syntax checks and thirteen JSON parses passed. This batch changes no retained executable, numerical output, fixed input or instruction.
+
+
+## Fifteenth continuation: signed compensation tower
+
+Commit aec1e06 records the dense exterior batch. The [compensation-tower investigation](compensation-tower-route.md) constructs the full modular sum of the four-seed correction at varying rational small boosts. Separate evenness in the two boosts gives fourth-order cancellation in boost angle, hence a bound by \(u^2\) for \(u=\sinh^2\alpha\). Absolute weighted second-moment summability proves normal and distributional convergence. A separate charge-orbit estimate controls the vacuum strips and justifies both exact zero chiral rows.
+
+A compact scalar band isolates a second-difference kernel with zero mass and first moment. Its injectivity excludes every nontrivial separately positive signed tower. More strongly, targetwise arithmetic separation for the unreplaced background forces any proposed positive repair to have nonnegative kernel away from the accumulation point. Presumed combined positivity and the background transport supply a locally integrable primitive across that point; its monotonicity and zero integral force the whole kernel to vanish. This excludes the stated tower as a repair even with arbitrary signed weights and dense or colliding endpoints.
+
+The dyadic example explicitly leaves a delta derivative after all intermediate endpoint cancellations. Moving radius is outside the theorem; abstract positive telescoping there is accompanied by circle winding energies approaching zero, so this does not establish an admissible construction. Two complete independent reviewers and separate strip and primitive checks accepted the final note. The lead read the full derivation and made the actual low-energy exclusion of multiple irrational-direction charges explicit. The six-path batch includes the finite correction's cross-reference and excludes the concurrent growing radial certificate.
+
+Synthesis review retained the unproved status of varying-radius sums, explicitly defined nontrivial parameter aggregation, and specified the spin-zero primitive. All 11 fixed input hashes, six batch Markdown files, 297 relative links, seven Python syntax checks and thirteen JSON parses passed. No retained executable, numerical output, fixed input or instruction changed.
