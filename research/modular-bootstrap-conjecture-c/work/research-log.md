@@ -973,3 +973,77 @@ A finite order-preserving extension of finite summation cannot assign that tail 
 Independent proof review accepted the full measurable derivation, including exceptional sets, both zero modes, Abel constants and the critical bound. Independent application review accepted the scalar subtraction, general fixed-sign tail divergence and explicit theta example, with the convergence and domain qualifications above. Synthesis review corrected a historical sentence: the older theorem's direct physical application used cold vacuum integrability, but its abstract \(A\geq\pi\) condition was already weaker than that requirement at \(c>7\). This closes the tested vacuum-only repair, not Conjecture C. The endpoint test is now frozen; further work must obtain an actual physical overlap estimate or an independently justified functional outside these hypotheses.
 
 Final synthesis review accepted the complete five-file batch after the summaries explicitly retained the nonzero-weight qualification and \(c\geq7\) in the oscillation requirement. The complete artifact check passed all 11 fixed input hashes, 92 Markdown files, 654 relative links, seven Python syntax checks and thirteen JSON parses. New heading anchors were checked, including the absence of stale references to the renamed large-height section. The explicit five-path commit updates the existing scalar note and four shared record files, preserving concurrent work. No retained executable, numerical output, fixed input or instruction changed; the full Conjecture C goal remains active.
+
+## Twentieth continuation: global integer correction
+
+The previous goal turn is progress: commit 9d41d17 extended the scalar endpoint theorem and excluded the tested vacuum-only repair. The lead reread ENTRY.md in full and the complete statement, and verified a clean authoritative worktree. The completed endpoint, radial, compensation and automatic-positivity investigations stayed paused. Two bounded independent tasks tested a global chiral transform and a direct integer-correction mechanism; the lead developed a cumulative-order consequence of exact modularity alongside them. The Markdown style skill continued to apply to the retained research record.
+
+The [global correction note](global-integer-correction.md) first compares two exact positive spectra at the same central charge, with the same full unit vacuum and gaps at least \(g>0\). For raw primary masses \(P_i(y)\), put \(v(y)=(1-e^{-2\pi y})^2\) and \(L(y)=y^{-1}e^{2\pi a(1/y-y)}\). Exact subtraction gives
+
+\[
+\frac{P_2(y)}{P_1(y)}-1
+=\frac{P_2(1/y)-P_1(1/y)}
+{v(1/y)+P_1(1/y)-L(y)^{-1}v(y)}
+=O(e^{-2\pi g/y}).
+\]
+
+The denominator tends to one. If rounding produces \(P_m\) and fixed multiplicities are retained while every energy moves by at most \(B\), then \(e^{-2\pi By}P_m\leq P_2\leq e^{2\pi By}P_m\). Thus the rounded reference error must obey \(|\log(P_m/P_1)|\leq2\pi By+O(e^{-2\pi g/y})\). The corresponding normalized linearized crossing range is at most \(O(y)\), with an exponentially small cold correction. These tests concern the actual residual; they do not assert failure of every possible rounding rule or supply an eligible high-gap reference.
+
+The lead then used the strict gap \(g>a\) to obtain a stronger restriction without a bounded-shift assumption. Let \(H(D)=N_1(D)-N_2(D)\) be the difference of total primary counting functions. Integrating each positive measure before subtraction gives
+
+\[
+F(t)=\int_0^\infty H(D)e^{-tD}\,dD
+=O(t^{-2}e^{-\kappa/t}),
+\qquad \kappa=4\pi^2(g-a)>0.
+\]
+
+If \(H\) has one sign beyond a finite cutoff \(L\), one Jordan part of \(H(D)dD\) is supported in \([0,L]\). The limit \(F(t)\to0\) first gives finite equal masses by monotone convergence. Only then define \(F(0)=0\). For each fixed integer \(m\), the finite difference
+
+\[
+t^{-m}\sum_{j=0}^m(-1)^j\binom mjF(jt)
+=\int\left(\frac{1-e^{-tD}}t\right)^m H(D)\,dD
+\longrightarrow0
+\]
+
+gives finite equal moments of order \(m\). The compact part's moment bound \(ML^m\) confines the other part to the same interval; compact moment uniqueness and right continuity force \(H\equiv0\). Consequently any two distinct total-dimension distributions in this high-gap class cross in both directions arbitrarily far out. A fixed-multiplicity matching that moves all energies in one direction must have every energy shift zero, although equal total distributions do not identify spin assignments. Both the correction investigator and an independent synthesis reviewer checked the full proof.
+
+At the boundary, the positive integer block
+
+\[
+B_c(\tau)=\frac1{|\eta(\tau)|^2}
+\sum_{m,n\in\mathbb Z}
+q^{(m+n)^2/4}\bar q^{(m-n)^2/4}
+\]
+
+has strict target chiral weights \((c-1)/24+(m\pm n)^2/4\), gap exactly \(a\), integer spin \(mn\), and no target vacuum. Two-dimensional Poisson summation proves full modularity. Its raw trace obeys \(yP_B(y)\to1\); the flatness mechanism therefore fails at the threshold. Adding it to an eligible unit-vacuum reference of gap at least \(a\), if one exists, gives a dominant pair. The independent reviewer verified every eligibility condition of the block and the conditional nature of this pair; no such reference is constructed here.
+
+The investigator separately audited a direct Banach Newton step. Positive bounded scales \(b_n\) preserve the gap floor and strict chiral support under \(\Delta_n\mapsto\Delta_n+b_nu_n\), \(\|u\|_\infty\leq1\). All-temperature convergence makes the full crossing derivative compact on each fixed compact modular region, with an explicit exponentially decaying finite-column approximation error. Compactness also holds in the bounded holomorphic norm on the explicit complex polydisc \(U=\{|x|<1/20,|y-1|<1/20\}\); the transformed coordinates retain a uniform positive damping rate. Infinitely many distinct energies above \(a\) give infinite rank: a finite linear relation, restricted to \(x=0\), would make a finite positive-exponent exponential sum satisfy \(P(1/t)=t^3P(t)\), forcing all its Taylor coefficients at zero to vanish. Thus the derivative is not onto its closed infinite-dimensional column span and has no bounded right inverse there. A special residual can still lie in its range; a stronger norm or an argument with loss is not excluded.
+
+The note also checks two prerequisites. Upward coefficient rounding requires convergence of the unweighted counting series at every positive temperature; weighted convergence alone does not imply it. The explicit failure example is nonmodular and is used only to audit that inference. A small smooth invertible energy transport of an absolutely continuous reference remains absolutely continuous and cannot produce integer atoms. The lead and investigator inspected [Keller–Maloney, arXiv:1407.6008v1, 22 July 2014, section 5 near equation (104)](https://arxiv.org/html/1407.6008v1), which asserts a discrete modular correction by order-one shifts but does not display the inverse estimate or the rounding accuracy needed by the tested argument. The audit does not refute every claimed completion and does not change the verified gap baseline.
+
+## Twentieth continuation: exact chiral Gaussian test
+
+The second investigator completed the transform test that did not run in the preceding continuation. Include all positive primary rows and the four signed vacuum rows \((0,0),(1,0),(0,1),(1,1)\). Set \(x_\rho^2=2h_\rho-a\), \(y_\rho^2=2\bar h_\rho-a\), with coefficient \(b_\rho\), and define
+
+\[
+\Theta(z,w)=\sum_\rho b_\rho e^{-\pi(x_\rho^2+y_\rho^2)}
+\cosh(2\pi x_\rho z)\cosh(2\pi y_\rho w).
+\]
+
+Full physical crossing extends to independent complex temperatures. For the raw Gaussian sum \(F(\beta,\gamma)\), it gives \(F(\beta,\gamma)=(\beta\gamma)^{-1/2}F(1/\beta,1/\gamma)\). The substitutions \(\beta=(1+t)/(1-t)\), \(\gamma=(1+u)/(1-u)\) make \(F/\sqrt{(1-t)(1-u)}\) invariant under \((t,u)\mapsto(-t,-u)\). The even Hermite generating function then kills moments \(H_{2m}(\sqrt{2\pi}x)H_{2n}(\sqrt{2\pi}y)\) with \(m+n\) odd. Applying the ordinary Hermite generating function to \(e^{-\pi(z^2+w^2)/2}\Theta(z,w)\) proves the entire identity
+
+\[
+\Theta(z,w)=e^{\pi(z^2+w^2)}\Theta(iz,iw).
+\]
+
+On each compact parameter set, primary summands are bounded by \(C d_\rho e^{-2\pi\Delta_\rho+C_R\sqrt{\Delta_\rho+1}}\), so all-temperature convergence justifies the entire series and coefficient extraction, including imaginary chiral momenta. No Fourier transform of the unweighted counting measure or temperedness assumption is used. The lead checked both Hermite normalizations and the factor \(e^{\pi(z^2+w^2)}\) after the investigator's independent review.
+
+For real parameters define \(A_+(t)=e^{\pi a}\cosh(2\pi\sqrt a\,t)-e^{\pi(a-2)}\cosh(2\pi\sqrt{a-2}\,t)\), and define \(A_-\) by replacing cosh with cos. At \(a>2\), every Taylor coefficient of \(A_+\) is positive and \(|A_-|\leq A_+\). The vacuum action of the kernel from the left side minus the right side of the identity is
+
+\[
+A_-(z)A_-(w)-e^{\pi(z^2+w^2)}A_+(z)A_+(w)<0
+\]
+
+for every nonzero real \((z,w)\). Positive mixtures retain this wrong sign. Reversing a single kernel's orientation fails primary positivity on allowed scalar labels \(x=y\to\infty\). These labels are tests of a proposed dual kernel, not a constructed spectrum. Signed combinations remain an unresolved positivity problem; this calculation gives no near-C certificate. The finite test is retained here without a new route artifact or further parameter tuning.
+
+A fresh complete-note review and independent synthesis review accepted the global correction proof and shared record. Review aligned the summaries with the actual \(H^\infty(U)\) codomain and distinguished bounded chart coordinates from arbitrary bounded physical shifts in the linearized tail test; rescaling each nonzero column establishes the latter statement. The source attribution and chiral transform were independently checked as well. The complete artifact check passed all 11 fixed input hashes, 93 Markdown files, 664 relative links, seven Python syntax checks and thirteen JSON parses. New log anchors were checked against their headings. The five-path batch contains the new correction note and the four shared record files; explicit paths preserve concurrent work. No retained executable, numerical output, fixed input or instruction changed. C remains unresolved and the full goal stays active. Further work must establish a physical remainder estimate or solve an actual exact integer correction problem, rather than infer either from the necessary conditions proved here.

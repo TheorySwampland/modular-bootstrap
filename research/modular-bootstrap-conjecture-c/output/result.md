@@ -734,6 +734,40 @@ There is now a [quantitative finite-order estimate](../work/quantitative-crossin
 
 The constant \(C_*\) and the onset in \(c\) are explicit in the proof. A standard-library rational interval calculation verifies the numerical constants. Symmetric elliptic constraints suffice for this thermal consequence without assuming parity of the spectrum. This supplies uniform control at linear derivative order, but no gap contradiction or upper bound on the order of an exclusion certificate. Its thermal anchor differs from the numerical searches at \(y=1/\sqrt3\).
 
+## Global integer correction
+
+The [global correction audit](../work/global-integer-correction.md) tests the passage from approximate real-positive or rounded data to an exact integer modular spectrum. Its strongest conclusion uses only positive primary mass and exact thermal crossing. Let two spectra have the same central charge and exact unit vacuum, all-temperature convergence, and nonvacuum gaps at least \(g>a=(c-1)/12\). Write \(P_i(y)=\int e^{-2\pi y\Delta}\,d\mu_i\), \(N_i(D)=\mu_i([0,D])\), and \(H=N_1-N_2\), with spin summed out. Then
+
+\[
+\int_0^\infty H(D)e^{-tD}\,dD
+=O\!\left(t^{-2}e^{-4\pi^2(g-a)/t}\right)
+\qquad(t\downarrow0).
+\]
+
+If \(H\) is eventually nonnegative or eventually nonpositive, then \(H\equiv0\). Otherwise its positive and negative values both occur arbitrarily far out. Eventual sign makes one Jordan part of \(H(D)dD\) compactly supported. Exponential flatness first gives equal finite masses, then finite differences give equal moments of every order. The compact part's moment bound forces the other part into the same compact interval, where moment uniqueness proves equality. No integrality or parity is needed. Equality concerns total-dimension distributions only; it does not identify spin assignments.
+
+Consequently, a bijective matching with fixed positive multiplicities between two such exact spectra cannot move every energy in one direction unless every energy shift vanishes. This does not require bounded shifts. The strict inequality \(g>a\) is essential to the flatness argument. A positive integer vacuum-free theta block exists at gap exactly \(a\); adding it to an eligible reference with gap at least \(a\), if one is available, gives a cumulatively dominant pair at the threshold. This conditional example supplies no unit-vacuum reference above the threshold.
+
+For bounded shifts of rounded data, exact crossing gives a separate residual test. If \(P_{\rm ref}\) and \(P_{\rm tar}\) are exact positive spectra with the same unit vacuum and gaps at least \(g>0\), then at fixed \(c\)
+
+\[
+\frac{P_{\rm tar}(y)}{P_{\rm ref}(y)}-1
+=O(e^{-2\pi g/y}).
+\]
+
+If the target keeps the rounded multiplicities and moves every energy by at most \(B<\infty\), its rounded mass \(P_m\) must therefore satisfy
+
+\[
+\left|\log\frac{P_m(y)}{P_{\rm ref}(y)}\right|
+\leq2\pi By+O(e^{-2\pi g/y}).
+\]
+
+A nonunit limiting thermal amplitude or a relative error of order \(\sqrt y\) cannot be repaired in this way. No rounding of an eligible high-gap reference is shown to violate this necessary condition.
+
+There is also a precise limitation of a direct infinite-dimensional Newton argument. Parameterize energy changes by \(\Delta_n\mapsto\Delta_n+b_nu_n\), \(u\in\ell^\infty\), with positive \(b_n\leq1\) chosen to preserve the strict chiral domain and a lower gap floor. The full crossing derivative is compact into \(C(K)\) on every fixed compact \(K\subset\mathbb H\), and also in the bounded holomorphic supremum norm on a specified complex neighborhood of \((x,y)=(0,1)\). It has infinite rank when infinitely many distinct energies exceed \(a\). It cannot map onto the closed span of its analytic columns, so no bounded right inverse exists there. The proof also supplies a quantitative finite-column approximation condition on any residual in the bounded-shift range. Stronger residual norms, loss of regularity and specially structured residuals remain outside this conclusion.
+
+Upward rounding of a discrete real-positive reference preserves all-temperature convergence only if its unweighted counting series already converges at every positive temperature. A small smooth invertible transport of an absolutely continuous reference remains absolutely continuous. These are prerequisites for the tested construction mechanisms, not obstructions to every modular completion. Neither this audit nor cumulative-order rigidity proves C or constructs a violating spectrum.
+
 ## Angular consequence and a conditional norm criterion
 
 For a hypothetical sequence with gap at least \((1/12+\varepsilon)c\), define the fixed-spin canonical mass \(M_J(y)=\sum_{J_\alpha=J}d_\alpha e^{-2\pi y\Delta_\alpha}\), with \(M(y)\) the sum over spins. The [angular integral derivation](../work/angular-integral-route.md) proves, for fixed \(0<y<y_0\) and uniformly for \(|J|\le K\sqrt a\),
@@ -1691,6 +1725,8 @@ The [signed integer cusp construction](../work/integer-cusp-rigidity-test.md) ru
 Vacuum-only renormalization does not repair the [tested scalar elimination](../work/integrable-scalar-route.md#vacuum-subtraction-and-positive-summation). Under one cold exponential moment, absolute nonvacuum height interchange already fails for a nonzero exact packet annihilator at \(c\geq7\). Within the theorem's two-moment class, a nonzero real weight of one sign near zero also has a divergent positive kernel tail after sign normalization. A proposed continued or contour action must establish its own convergence, crossing identity and primary positivity; finite-part notation alone supplies none of them. This test is complete, with no further endpoint refinement planned.
 
 For the primal direction, the new [shared-schedule criterion](../work/global-primal-reassessment.md) expresses every admissibility condition through finite integer constraints and one schedule chosen before their orders. It neither supplies the schedule nor proves the finite problems feasible. A counterexample requires solving those problems at every order at each member of an unbounded central-charge sequence, retaining one fixed positive gap margin. A proof through infeasibility requires excluding every schedule at sufficiently large central charge for every positive margin. The new high-gap boundary insertion shows that a fixed complete mixed jet cannot enforce the schedule; it does not settle the fully modular high-gap closure question. Further work must obtain boundary control from exact global crossing information, or establish its impossibility, before an approximating construction is promoted toward an admissible spectrum.
+
+The [global correction audit](../work/global-integer-correction.md) adds necessary conditions to that primal requirement: above \(a\), a distinct exact total-dimension distribution must cross the reference's cumulative count in both directions arbitrarily far out; bounded corrections must meet the thermal accuracy test and the quantitative finite-column range condition. Compactness prevents a general bounded Banach inverse in the tested analytic norm, but does not exclude a construction for special residuals. A viable correction proposal must supply an actual reference, a specified rounding or quantization rule and a justified correction estimate while retaining the shared boundary control. None has been obtained. The exact chiral Gaussian transform was also tested; at \(c>25\), its nonzero direct real-parameter kernels and their positive mixtures have the wrong vacuum sign, while signed mixtures still require a new primary-positivity argument.
 
 The reassessments and subsequent tests have not supplied a complete-class gap bound or construction. A new branch should begin with a concrete identity, estimate or construction whose success would constrain the near-\(c/12\) region under the exact torus axioms, and an explicit test of its key step. Another compatible asymptotic law or excluded member of a restricted family is insufficient reason by itself to reopen the paused investigations.
 
