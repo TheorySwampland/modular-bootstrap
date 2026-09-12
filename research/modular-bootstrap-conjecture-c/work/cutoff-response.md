@@ -1,10 +1,10 @@
 # The cutoff response
 
-Date: 12 September 2026. Scope: the [low-band kernel](low-band-kernel.md) and the [threshold-compatible limiting source](research-log.md#threshold-compatible-limiting-source) of the continuous reference construction. This note derives exact finite-cutoff and differential identities for the remaining exterior continuum, and uniform first-action estimates at proportional cutoff through the Gaussian output-spin range \(|j|\le L\sqrt a\). Scalar threshold atoms remain separate throughout.
+Date: 13 September 2026. Scope: the [low-band kernel](low-band-kernel.md) and the [threshold-compatible limiting source](research-log.md#threshold-compatible-limiting-source) of the continuous reference construction. This note derives exact finite-cutoff and differential identities for the remaining exterior continuum, and uniform first-action estimates at proportional cutoff through the Gaussian output-spin range \(|j|\le L\sqrt a\). Scalar threshold atoms remain separate throughout.
 
 The positive Gram energy has a boundary derivative equal to a sum of squares. The actual threshold-compatible response instead evolves through a generally nonsymmetric kernel. Its scalar and nonzero-spin couplings have opposite signs already near a zero cutoff. A separate fixed-source corollary proves negative scalar continuum when the anchor is taken sufficiently remote and the cutoff is then sufficiently small. At proportional cutoff, an exponentially accurate exact vacuum packet reduces the first kernel action to a continued denominator and spin sum. The full scalar-output action is strictly negative on fixed macroscopic positive scalar intervals, with an explicit leading term, which cancels in the rank-one-corrected Gram kernel. On fixed macroscopic energy intervals, the complete rank-one-corrected first action is smaller than the packet scale by \(O_L(a^{-1/4}\log a)\), uniformly for every integer output spin \(|j|\le L\sqrt a\). The ratio \(P_b\rho_L/\rho_L\) approaches one uniformly on each fixed boundary strip in that spin range. The physical edge with \(|j|\asymp a\) and the sign of the actual repaired continuum at proportional cutoff remain unresolved; no resolution of Conjecture C follows.
 
-The subsequent [full-spin thermal null test](low-band-kernel.md#thermal-null-test-and-actual-source-amplification) proves that the actual source's inverse energy and its dual defect energy both diverge relative to its ordinary squared norm at proportional cutoff. The [Laguerre thermal theorem](low-band-kernel.md#laguerre-thermal-amplification) strengthens this to a stretched exponential lower bound for the inverse-energy ratio even after arbitrary scalar threshold subtraction, excluding every polynomial upper bound on the original source scale. Thus the first-action estimates here do not extend to an asymptotically identity inverse. An actual-source upper estimate consistent with that growth and the repaired-continuum sign remain unresolved.
+The subsequent [full-spin thermal null test](low-band-kernel.md#thermal-null-test-and-actual-source-amplification) proves that the actual source's inverse energy and its dual defect energy both diverge relative to its ordinary squared norm at proportional cutoff. The [linear-degree thermal theorem](low-band-kernel.md#exponential-actual-source-amplification) proves positive exponential lower rates for the inverse-energy ratio and ordinary inverse-vector squared-norm ratio, even after arbitrary scalar threshold subtraction. It excludes every subexponential upper bound on these original-source scales. Thus the first-action estimates here do not extend to an asymptotically identity inverse. An actual-source upper estimate consistent with that growth and the repaired-continuum sign remain unresolved.
 
 ## Setting and exact finite increment
 
@@ -2173,6 +2173,142 @@ The weight is strictly positive on the entire exterior cone, and its actual cont
 
 The same conclusion holds for a fixed finite combination of distinct crossing heights in \((1/2,3/4)\), balanced at \(4/5\) with this angular kernel, whenever its slowest nonzero coefficient is positive. That smallest height controls the eventual scalar tail and has the largest transformed-vacuum rate. Choose \(h\) smaller than the gap between that direct rate and every other direct or balancing rate. Equations (E6)–(E7) then give a positive full-spin exterior tail, while (E8)–(E10) give a positive actual pairing. Charge-dependent coefficients or heights, or observables with cancellations on the Cardy energy scale, require another estimate. This fixed-test diagnostic neither settles those possibilities nor extracts a continuum sign from inverse-energy amplification.
 
+### Scalar sign change of growing Laguerre tests
+
+The individual adjacent Laguerre tests used for inverse-energy amplification fail the nonnegative-weight requirement for an exterior sign witness. This can be checked directly, even at degrees proportional to the charge, without estimating their actual seed pairing.
+
+Retain the [exact thermal jets](low-band-kernel.md#analytic-thermal-height-and-its-full-domain), equations (R110)–(R122), with \(\alpha=5\pi/4\), \(b=\kappa a\), \(\kappa\in[1/400,1/200]\), and
+
+\[
+F_n(t)=\sqrt{2\alpha}e^{-\alpha t}
+[L_n(2\alpha t)+L_{n+1}(2\alpha t)],\qquad N=n+1.
+\]
+
+Their scalar exterior coordinate obeys
+
+\[
+f_{n,0}(b+t)=F_n(t)+h_{n,0}(b+t),\qquad
+|h_{n,0}(b+t)|\le C151^N e^{-\delta_*b}e^{-q_*t},
+\quad \delta_*=2\pi/25,\quad q_*=8\pi/5.
+\tag{E11}
+\]
+
+This Cauchy estimate holds for every finite nonnegative integer degree before the degree range in the inverse-energy argument is chosen. The constant is uniform in the degree, cutoff and allowed ratio.
+
+#### Uniform scalar witnesses
+
+For every integer \(N\ge1\), one has \(L_N(4/N)+L_{N-1}(4/N)\le-2/3\). Here is an elementary bound with no degree limit. Put \(u=1/N\); the polynomial sum is \(\sum_{k=0}^N(-1)^ka_k\), where
+
+\[
+a_k=(2-ku)\prod_{r=0}^{k-1}(1-ru)\frac{4^k}{(k!)^2}\ge0.
+\]
+
+This follows from \(\binom{N-1}{k}=(1-k/N)\binom Nk\), including its final coefficient. For \(0\le k<N\),
+
+\[
+\frac{a_{k+1}}{a_k}
+=\frac{2-(k+1)u}{2-ku}(1-ku)\frac4{(k+1)^2}
+\le\frac4{(k+1)^2}.
+\]
+
+The alternating tail after degree four consequently has nonpositive sum; for \(N\le4\) it is absent. The fourth partial sum, with zero coefficients above the actual degree, is
+
+\[
+\sum_{k=0}^4(-1)^ka_k
+=-\frac23+\frac{4u}{9}(24u^3-32u^2+12u-7)
+\le-\frac23.
+\tag{E12}
+\]
+
+Indeed \(24u^3-32u^2+12u-7\le-8u^2+12u-7=-8(u-3/4)^2-5/2<0\) for \(0<u\le1\).
+
+Both signs can be tested strictly above the cutoff. Define
+
+\[
+t_n^-=\frac2{\alpha N},\qquad t_n^+=\frac1{8\alpha N},\qquad
+c_-:=\frac23\sqrt{2\alpha}e^{-2}>0.
+\]
+
+Equation (E12) gives the negative inequality below. For the positive one, replace \(4\) by \(1/4\) in the same alternating expansion. Its coefficients decrease from the first term, so its first two terms give \(L_N(1/(4N))+L_{N-1}(1/(4N))\ge2-(2-1/N)/4\ge3/2\). Thus
+
+\[
+F_n(t_n^-)\le-\frac23\sqrt{2\alpha}e^{-2/N}\le-c_-<0,
+\qquad
+F_n(t_n^+)\ge\frac32\sqrt{2\alpha}e^{-1/8}>0.
+\tag{E13}
+\]
+
+The two excess energies are positive and of order \(1/(n+1)\), and both amplitudes stay bounded away from zero independently of the degree.
+
+Choose a fixed
+
+\[
+0<\varepsilon<\frac{\pi}{5000\log151};
+\qquad\text{for example }\quad
+\varepsilon=\frac{\pi}{10000\log151}.
+\]
+
+For \(0\le n\le\varepsilon a\), (E11) gives, uniformly on all \(t\ge0\),
+
+\[
+|h_{n,0}(b+t)|
+\le C151\exp\!\left[-\left(\frac\pi{5000}
+-\varepsilon\log151\right)a\right].
+\tag{E14}
+\]
+
+There is therefore one sufficiently large charge threshold, independent of \(n\) and \(\kappa\), after which
+
+\[
+f_{n,0}(b+t_n^+)>0,\qquad
+f_{n,0}(b+t_n^-)<-c_-/2<0.
+\tag{E15}
+\]
+
+These are physical scalar energies strictly above \(b\). Continuity puts each negative value inside an open negative interval. Every nonzero real rescaling still has a negative scalar value at one of the two witnesses. Hence the tests cannot be nonnegative on the full exterior cone.
+
+#### Exact half-moment correction
+
+The \(g\)-orthogonal correction in the inverse-energy test also preserves these signs. Its signed high scalar moment has a sharper estimate than the absolute-moment bound needed earlier. The finite polynomial Laplace transform gives, for \(s\ge0\),
+
+\[
+\widehat F_n(s)=2\sqrt{2\alpha}\,
+\frac{s(s-\alpha)^n}{(s+\alpha)^{n+2}},\qquad
+|\widehat F_n(s)|\le\frac{2\sqrt{2\alpha}}{\alpha^2}s.
+\tag{E16}
+\]
+
+Here \(|s-\alpha|/(s+\alpha)\le1\), so the bound is independent of the degree. Use the Gamma integral \((b+t)^{-1/2}=\pi^{-1/2}\int_0^\infty s^{-1/2}e^{-(b+t)s}ds\). For each finite degree, its absolute double integral against \(F_n\) is finite because the profile is a polynomial times a decaying exponential. Fubini and (E16) imply
+
+\[
+\left|\int_0^\infty\frac{F_n(t)}{\sqrt{b+t}}dt\right|
+\le\frac{2\sqrt{2\alpha}}{\alpha^2\sqrt\pi}
+\int_0^\infty s^{1/2}e^{-bs}ds
+=\frac{\sqrt{2\alpha}}{\alpha^2}b^{-3/2}.
+\tag{E17}
+\]
+
+Only the scalar sector contributes to the full \(g\)-moment. Define the signed exact value \(d_n=\langle g,f_{n,H}\rangle\). Equation (E11) therefore gives \(|d_n|\le Cb^{-3/2}+Cb^{-1/2}151^Ne^{-\delta_*b}\). For the fixed-height exact null \(f(H)\), with principal profile \(H(t)=e^{-\alpha t}\), one has
+
+\[
+d_H:=\langle g,f_H(H)\rangle
+=\alpha^{-1}b^{-1/2}(1+O(b^{-1})),\qquad
+\sup_{t\ge0}|f_0(H)(b+t)|\le C.
+\]
+
+Its exact correction coefficient consequently satisfies
+
+\[
+\theta_n:=\frac{d_n}{d_H}
+=O(b^{-1})+O(151^Ne^{-\delta_*b})=O(b^{-1}),
+\qquad 0\le n\le\varepsilon a.
+\tag{E18}
+\]
+
+The final bound is uniform in the stated range. The full corrected null \(\widetilde f_n=f_n-\theta_nf(H)\) has zero high \(g\)-moment exactly, and the same two scalar signs as (E15), after increasing the single uniform charge threshold. No sign of \(\theta_n\) is assumed.
+
+This excludes the individual adjacent profiles, their exact thermal completions and their stated half-moment corrections as nonnegative exterior test weights throughout a fixed positive linear degree range. It does not exclude squared-polynomial profiles, combinations of degrees or larger degrees. No actual seed-pairing sign was used: a negative scalar exterior value already violates the required test condition. The same scalar argument applies to a normalized positive Poisson angular weight. Its scalar Fourier coefficient is one, and the fixed complex-height estimates use only the pointwise height bounds and unit angular mass. None of these negative test values is a claim that the repaired continuum is negative.
+
 ## Verification
 
 The exact Schur identity and interior derivative were independently reconstructed. A separate endpoint derivation established the integer-spin expansion through order \(\delta\), its differentiated form, the old- and new-sector solution changes, and the distinct scalar zero-endpoint behavior. The threshold mass-functional domain and its multiplier derivatives received independent checks. The lead independently checked the full temporary proof, including the explicit atom-preprocessing jump and the two small-band kernel signs, and separately reconstructed the bordered finite increment and its inverse criterion. Complete-file review accepted that transcription. The fixed-source, small-cutoff corollary and its passage to remote finite anchors were then independently checked by both the lead and the endpoint reviewer. A final prose correction distinguishes this negative small-cutoff conclusion from the unresolved proportional-cutoff regime.
@@ -2190,3 +2326,5 @@ The fixed-nonzero-spin theorem received independent checks of the global Gaussia
 The extension through the Gaussian spin range received independent checks of the weighted source variation, uniform phase reduction and every growing-spin occurrence in the reciprocal sum. The cited finite-modulus Weil bound was inspected directly, and its full auxiliary remainder was reconstructed with both index signs. Separate reviews accepted the positive Hecke average, exact arithmetic-progression selection, Selberg transfer and explicit approach to the Eisenstein pole. The lead read the complete durable (D1)–(D37), and two independent reviewers accepted the full integration, including the one-log bound and the all-spin boundary ratio. Final wording distinguishes scalar \(K\) from its rank-one-corrected action \(R\). Scoped artifact, relative-link, equation-reference, display-spacing, heading-nesting and whitespace checks passed; all 137 equation tags are unique. No inverse response or repaired-continuum sign follows from this first-action estimate.
 
 The actual-exterior observable was independently reconstructed and accepted before integration. The lead accepted the complete temporary proof, and a separate reviewer accepted the full durable (E1)–(E10), including the exact inverse cancellation, scalar threshold and theta-atom bookkeeping, censored thermal pairing, absolute domain, positive Poisson weight through every spin edge and transformed-vacuum coefficient. Review also checked uniformity over admitted cutoffs without a lower bound on the compatibility denominator and the fixed finite-family qualification. The scoped check passed 11 input hashes, one Markdown file, fourteen relative links, eight Python syntax parses and fourteen JSON parses. All 147 equation tags are unique; both new dependency heading links, equation references, display spacing, heading nesting and whitespace passed. The conclusion is a positive weighted observable of the actual exterior continuum, with no pointwise positivity or negative-continuum witness.
+
+The growing adjacent-profile diagnostic was independently reconstructed before integration. The lead and a separate reviewer accepted the complete retained (E11)–(E18), including the elementary alternating-series bound, two strictly exterior scalar witnesses, uniform linear degree range, signed Laplace/Gamma half-moment estimate and exact correction. Review also verified the Poisson-window extension and the distinction between a negative test weight and a negative repaired continuum. The scoped check passed 11 input hashes, one Markdown file, fifteen relative links, eight Python syntax parses and fourteen JSON parses. All 155 equation tags are unique; the new dependency heading, equation references, display spacing, heading nesting and whitespace passed. The result is a direct limitation of these individual amplification tests as nonnegative exterior witnesses, with no claim about more general growing profiles.

@@ -1,6 +1,6 @@
 # Conjecture C: reviewed progress
 
-Date: 12 September 2026, including the thirty-fifth continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
+Date: 13 September 2026, including the thirty-sixth continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
 
 ## Target and applicable baseline
 
@@ -1446,7 +1446,60 @@ and the mixed source–tail term is \(O(e^{S_a}(n+1)^{3/2}X^{-2}\log(2X))\). Pos
 
 The scalar half-moment is canceled exactly by an auxiliary fixed-height null, with coefficient \(O((n+1)^{3/2}/b)\). Crude moment bounds and positive Gram Cauchy–Schwarz control that correction. Choose \(n=\lfloor\Xi(a)\rfloor\) only after proving the uniform estimates. The corrected low Gram energy is then positive and at most \(CC_X\); no relative Gram asymptotic is required. Its source and defect pairings have opposite leading values of magnitude \(A_\kappa e^{S_a}C_X\mathcal L_n(\lambda)\). The variational inequality gives a constant times \(\rho_\lambda^{2n}\), proving the displayed lower bound.
 
-An actual-source upper estimate consistent with this growth, sharper growth order and exterior continuum signs remain unresolved. These results neither exclude every proportional-cutoff construction nor produce an admissible spectrum. The Laguerre profile here has nonzero input-spin components and is outside the distinct scalar Laguerre absolute-tail restriction discussed above.
+The [linear-degree theorem](../work/low-band-kernel.md#exponential-actual-source-amplification) strengthens this to a positive exponential rate. Set
+
+\[
+\varepsilon=10^{-6},\qquad n=\lfloor\varepsilon a\rfloor,\qquad
+\beta_*:=\log(33/31)-160\pi\varepsilon>\tfrac12\log(33/31)>0.
+\]
+
+For every sufficiently large allowed \(a\), uniformly in \(\kappa\in[1/400,1/200]\),
+
+\[
+\min\left\{
+\inf_{\eta\in\mathbb C}\frac{J_b(r-\eta g_b)}{\|r\|^2},
+\inf_{\eta\in\mathbb C}\frac{J_b(\delta-\eta g_b)}{\|r\|^2}
+\right\}
+\ge\frac{c_*a^{-3/2}}{n+1}e^{2\beta_*n}.
+\]
+
+Thus the lower logarithmic rate in \(a\), even after taking the cutoff-ratio infimum, is at least \(2\varepsilon\beta_*>0\). Every subexponential upper bound for the normalized actual inverse energy is excluded. The source, original squared-norm denominator, arbitrary complex subtraction and unshifted-defect scope are unchanged; the actual threshold-compatible coefficient is included wherever defined. No independently growing reserve is introduced.
+
+The proof allows a polynomial Gram denominator. The exact thermal jet and its ordinary domain hold at every finite degree. At the explicit linear degree, the factors \(151^{n+1}\) and \(e^{4(n+1)}\) still fit inside the fixed faster-height and outer-spin exponential losses. On \(|j|\le b/2\), retain all \(E\ge b\) and use the polynomial Laguerre moments directly. All remaining spin endpoints are controlled by \(w_j(|j|+t)^{-1}\le(|j|t)^{-1/2}\), uniformly at integer cutoffs. The full tail has squared norm \(O(a^{-1/2})\), and first-spin and half-energy moments \(O(\sqrt{n+1})\). The complete joint kernel bound gives Gram energy \(O(n+1)\), with no energy collapse or arithmetic cancellation required.
+
+For a lower source overlap, use only the scalar part of the exact positive vacuum packet. On \(0\le t\le b/2\), its ordinary density is at least
+
+\[
+\frac{c_*}{a}\exp\!\left(S_a-\lambda_\kappa t-16000\pi t^2/a\right).
+\]
+
+The positive probability density proportional to \(e^{-\lambda_\kappa t}F_n(-t)\) has exact mean
+
+\[
+\frac2{\lambda_\kappa-\alpha}-\frac1{\lambda_\kappa}
++\frac{2\alpha n}{\lambda_\kappa^2-\alpha^2}
+\le\frac{n+1}{40}.
+\]
+
+Markov's inequality therefore retains at least half its mass below \(t=(n+1)/20\). This lies inside the low band and costs at most \(160\pi\varepsilon n\) in the Cardy exponent. Its exact transform supplies \((33/31)^n\). Discard the other positive packet components before subtracting the signed thermal remainder and actual-source replacement error; both errors retain a fixed exponential loss below \(e^{S_a}\). The resulting actual overlap is at least \(c_*e^{S_a}a^{-1}e^{\beta_*n}\). This avoids extending the earlier relative Gaussian approximation to linear degree.
+
+Cancel the scalar half-moment exactly with the same fixed-height null. The coarse coefficient bound \(O(\sqrt{n+1})\) suffices: the corrected Gram energy is \(O(n+1)\), and its mixed pairing with the actual source is \(e^{S_a}O(\sqrt{n+1})\). The correction to the source overlap is also \(e^{S_a}\) times a polynomial. These terms are negligible against the positive exponential overlap, so both the source and defect variational inequalities give the displayed bound.
+
+There is also a direct ordinary inverse-vector conclusion. The full joint kernel is dominated by two Hilbert-space product kernels, with factors \(|j|\) and \(\sqrt E\). Their low-band squared norms are respectively \(O(b^3)\) and \(O(b^2)\), including the scalar origin and every integer-spin opening. Thus \(\|P_b\|\le1+C(b^3+b^2)\). For \(w=P_b^{-1}s\), the inequality \(J_b(s)=\langle w,P_bw\rangle\le\|P_b\|\|w\|^2\) proves
+
+\[
+\min\left\{
+\inf_{\eta\in\mathbb C}\frac{\|P_b^{-1}(r-\eta g_b)\|^2}{\|r\|^2},
+\inf_{\eta\in\mathbb C}\frac{\|P_b^{-1}(\delta-\eta g_b)\|^2}{\|r\|^2}
+\right\}
+\ge\frac{c_*a^{-9/2}}{n+1}e^{2\beta_*n}.
+\]
+
+Their lower logarithmic rates are therefore also at least \(2\varepsilon\beta_*\). This inference uses the polynomial upper bound for \(P_b\), with no upper bound on its inverse. The coefficient is not optimized.
+
+A separate [direct scalar check](../work/cutoff-response.md#scalar-sign-change-of-growing-laguerre-tests) shows why these amplification probes do not themselves furnish a positive exterior test. The elementary inequality \(L_N(4/N)+L_{N-1}(4/N)\le-2/3\), together with a positive value at argument \(1/(4N)\), gives opposite scalar signs at excess energies \(2/(\alpha N)\) and \(1/(8\alpha N)\), where \(N=n+1\). Both survive uniformly through the stated linear degree range. The exact transform of \(F_n\) and an ordinary Gamma integral improve its signed high half-moment to \(O(b^{-3/2})\), independently of degree, and the exact scalar correction to \(O(b^{-1})\). It preserves the two signs. These are signs of the test function, with no negative-continuum conclusion.
+
+An actual-source upper estimate consistent with exponential growth, sharper growth order and exterior continuum signs remain unresolved. These results neither exclude every proportional-cutoff construction nor produce an admissible spectrum. The Laguerre profile here has nonzero input-spin components and is outside the distinct scalar Laguerre absolute-tail restriction discussed above.
 
 The boundary-strip estimates control the spin components of the unshifted defect \(\delta=(P_b-I)r\) uniformly through \(|j|\le L\sqrt a\), for each fixed \(L\). A quantitative upper bound allowing the established amplification is still missing, as are the threshold mass and exterior-column estimates needed for positivity. One global shortcut is excluded: at fixed sufficiently large \(a\), with the reference preprocessing frozen, the actual continuum has no finite-norm Gram representative on all compact energy tests. Scalar translated bumps have uniformly bounded Gram norm but source pairings tending to infinity. This gives no obstruction to a finite representing vector at one chosen proportional cutoff. A separate continued cusp-feature calculation confirms divergence of the naive vacuum assignment, without identifying that divergent sum with the canonical entire kernel.
 
@@ -2290,7 +2343,7 @@ The [locally finite zero theorem](../work/low-band-kernel.md#constant-response-z
 
 The [exact cutoff transfer](../work/cutoff-response.md#exact-threshold-increment) supplies a source-preserving way to study that sign, with explicit spin openings and preprocessing jumps. Its nonsymmetric kernel does not support a general positivity-preserving flow argument. The fixed-source, small-cutoff negative regime also shows that taking the anchor to infinity can lose positivity; estimates for a useful finite anchor remain relevant.
 
-The [exact thermal observable](../work/cutoff-response.md#positive-thermal-observable-of-the-actual-exterior) tests the solved exterior directly and cancels the inverse and scalar threshold coefficient. The exhibited all-spin positive weight has a positive pairing with transformed-vacuum rate \(e^{2\pi a/y}\). Thus this fixed-height observable cannot witness a negative continuum sector or control the boundary response. A sign test using this identity needs a different weight with justified cancellations on that scale.
+The [exact thermal observable](../work/cutoff-response.md#positive-thermal-observable-of-the-actual-exterior) tests the solved exterior directly and cancels the inverse and scalar threshold coefficient. The exhibited all-spin positive weight has a positive pairing with transformed-vacuum rate \(e^{2\pi a/y}\). Thus this fixed-height observable cannot witness a negative continuum sector or control the boundary response. The growing adjacent Laguerre probes also fail the nonnegative-weight requirement: they retain two opposite scalar signs strictly above the cutoff, even after their exact half-moment correction. This is a direct test-function obstruction, not a sign of the repaired density. A sign test using the exact identity needs a different nonnegative weight with justified cancellations on the relevant scale.
 
 The [full-kernel spin-two certificate](../work/remote-anchor-edge.md#finite-positive-anchor) additionally excludes every sufficiently remote fixed anchor at \(b=1/2\) for large allowed charge, despite a positive anchor coefficient. This controls an actual failed branch, while leaving the proportional-cutoff inverse problem and other finite-anchor choices unresolved.
 
@@ -2298,7 +2351,7 @@ For the actual proportional-cutoff source, the [uniform Gaussian-spin estimate](
 
 The [full scalar estimate](../work/cutoff-response.md#actual-first-action) establishes the first such cancellation: its negative leading \(K\)-term is the rank-one piece, and its removal leaves \(O(e^{S_a}\log^2a/\sqrt a)\). This also rules out asking for a fixed exponential saving in the entire first \(K\)-action. The scalar boundary-strip identity estimate for \(P_b\rho_L\) must still be upgraded to control of the inverse on the actual source; it does not supply that upgrade by itself.
 
-The [full-source Gram estimate](../work/low-band-kernel.md#actual-source-gram-rayleigh-estimate) controls the mixed term in the exact inverse identity. The subsequent [Laguerre thermal theorem](../work/low-band-kernel.md#laguerre-thermal-amplification) proves \(\inf_\eta J_b(\rho_L-\eta g_b)/\|\rho_L\|^2\ge c_*\exp(2\log(33/31)\Xi(a))\), where \(\Xi(a)=\sqrt{\sqrt a/\log(2\sqrt a)}\), uniformly in the cutoff-ratio interval. Every threshold-compatible coefficient retains this growth, and every polynomial upper estimate on that scale is excluded. The growing-degree proof uses scaled Laguerre moments, an exact thermal-rate derivative realization and zero signed spin mass after energy collapse. A useful continuation must obtain an actual-source upper estimate allowing this growth and control the exterior response, or estimate the pointwise cancellation directly. The scalar defect's small ordinary norm cannot replace its dual energy. A fixed global Riesz representative is unavailable; finite-cutoff lifts still exist. No continuum sign or complete-class conclusion has been established.
+The [full-source Gram estimate](../work/low-band-kernel.md#actual-source-gram-rayleigh-estimate) controls the mixed term in the exact inverse identity. The subsequent [linear-degree theorem](../work/low-band-kernel.md#exponential-actual-source-amplification) proves a lower logarithmic rate at least \(2\cdot10^{-6}[\log(33/31)-160\pi\cdot10^{-6}]>0\) for the actual inverse energy relative to \(\|\rho_L\|^2\), uniformly in the cutoff-ratio interval and after arbitrary scalar subtraction. A polynomial upper bound for \(P_b\) transfers the same positive rate bound to the ordinary inverse-vector squared-norm ratio. Every threshold-compatible coefficient retains these bounds, and every subexponential upper estimate on either scale is excluded. The proof uses an exact linear-degree thermal jet, polynomial full-tail Gram control and a positive scalar packet lower bound before subtracting signed errors. A useful continuation must obtain an actual-source upper estimate allowing exponential growth and control the exterior response, or estimate the pointwise cancellation directly. The scalar defect's small ordinary norm cannot replace its dual energy. A fixed global Riesz representative is unavailable; finite-cutoff lifts still exist. No continuum sign or complete-class conclusion has been established.
 
 The [fixed angular thermal theorem](../work/low-band-kernel.md#fixed-angular-window-and-exponential-conditioning) excludes even a subexponential full-inverse bound: both inverse norms have lower logarithmic rate at least \(4\pi\) in \(b\). Thus a useful inverse upper estimate must exploit the prescribed source or exterior column. The [null-seed concentration bound](../work/null-seed-concentration.md#the-absolute-tail-budget-for-finite-laguerre-degree) still limits its distinct scalar Laguerre family: subexponential-degree differential null seeds cannot give an exponential-in-charge certificate through their absolute omitted-tail estimate alone. It does not restrict the full-spin thermal construction.
 

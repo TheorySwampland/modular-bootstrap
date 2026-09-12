@@ -1,6 +1,6 @@
 # Null-seed concentration
 
-Date: 12 September 2026. Scope: scalar input seeds that vanish under the full integer-spin canonical Poincaré completion of the [low-band kernel](low-band-kernel.md#exact-null-seed-and-conditioning).
+Date: 13 September 2026. Scope: scalar input seeds that vanish under the full integer-spin canonical Poincaré completion of the [low-band kernel](low-band-kernel.md#exact-null-seed-and-conditioning).
 
 The fixed null seed in that note proves a Hilbert-space inverse lower bound of order a polynomial times \(e^{2\pi\sqrt{2b}}\). This note investigates whether choosing the null seed as a function of the cutoff can strengthen that conditioning estimate to \(e^{cb}\), using the same absolute omitted-tail estimate. It constructs an exact Laguerre family and proves that this mechanism cannot give such a strengthening when the Laguerre degree grows subexponentially in \(b\). The conclusion includes cutoff-dependent even differential corrections to the original Bose seed.
 
@@ -8,7 +8,7 @@ This is a restriction on the absolute-tail estimate. It does not lower-bound the
 
 The subsequent [fixed angular thermal theorem](low-band-kernel.md#fixed-angular-window-and-exponential-conditioning) proves exponential conditioning of both full Hilbert inverses, with lower logarithmic rate at least \(4\pi\) in the cutoff. Its null vectors have nonzero input spin components and lie outside the scalar Laguerre family treated here. Thus this note's restricted absolute-tail obstruction remains valid alongside that stronger full-spin construction.
 
-The [Laguerre thermal source theorem](low-band-kernel.md#laguerre-thermal-amplification) likewise uses nonzero input-spin components: adjacent Laguerre functions form the shifted energy profile of a full-spin thermal null. Its stretched exponential actual-source lower bound does not alter the scalar-family estimate proved in this note.
+The [linear-degree thermal source theorem](low-band-kernel.md#exponential-actual-source-amplification) likewise uses nonzero input-spin components: adjacent Laguerre functions form the shifted energy profile of a full-spin thermal null. Its positive exponential lower rates for actual inverse energy and ordinary inverse-vector squared norm do not alter the scalar-family estimate proved in this note.
 
 ## Arithmetic Hankel factorization
 
