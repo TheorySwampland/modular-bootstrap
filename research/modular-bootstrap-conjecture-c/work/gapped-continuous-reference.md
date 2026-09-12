@@ -400,6 +400,8 @@ But \(f\) vanishes on the new interval \((b_1,b_2)\) in every old spin sector. E
 
 Each negative branch crosses \(-1\) at most once. Below a fixed upper cutoff \(B\), any crossing with index \(k\) forces \(\lambda_k(B)\le-1\), and compactness leaves only finitely many such indices. Norm continuity follows from Hilbert–Schmidt convergence of the compressed kernels \(P_bK_BP_b\). At an integer spin threshold, the new nonzero-spin reference mass is \(O(\sqrt{b-|j|})\), so this continuity includes the thresholds. This proves the proposition.
 
+The subsequent [kernel theorem](low-band-kernel.md#unique-exceptional-cutoff) strengthens this conclusion: \(\mathcal E=\{b_*\}\), where \(\sqrt{\zeta(3)/(4\pi^2\zeta(2))}<b_*<1/4\). It proves a full spectral Gram identity after adding the scalar rank-one term \(12|\sqrt e\rangle\langle\sqrt e|\), with support in spin zero. The resulting compressed operator is strictly positive. Thus every \(b\ge1/4\) is invertible, in both the Hilbert and total-variation formulations.
+
 Neither compactness nor strict eigenvalue monotonicity supplies a lower bound on
 
 \[
@@ -408,6 +410,8 @@ Neither compactness nor strict eigenvalue monotonicity supplies a lower bound on
 \]
 
 as \(b\) grows.
+
+The [conditioning bound](low-band-kernel.md#conditioning-bound) gives an upper bound on this spectral distance, \(C b^{7/2}e^{-2\pi\sqrt{2b}}\), using an exact null seed for the full Poincaré map. Consequently the Hilbert inverse has no polynomial bound at large cutoff. This does not estimate its action on the particular source or decide the exterior continuum sign.
 
 ## Exact signed cancellation
 
@@ -474,22 +478,22 @@ All completed signed primary measures have absolute thermal convergence, by comp
 
 ### Fixed asymptotic margin
 
-The exceptional set depends on the energy kernel, not on \(a\). For each \(a_K=100K/31\), choose
+The exceptional set depends on the energy kernel, not on \(a\). The unique-cutoff theorem now allows the explicit choice, for every sufficiently large \(a_K=100K/31\),
 
 \[
-\frac{a_K}{400}\le b_K\le\frac{a_K}{200},
+b_K=\frac{a_K}{400}\ge\frac14,
 \qquad b_K\notin\mathcal E.
 \tag{34}
 \]
 
-Local finiteness guarantees such a choice, even with rational \(b_K\). It obeys \(b_K<E_0\), so (33) constructs signed modular references whose nonvacuum support obeys
+This is a prescribed rational sequence of cutoffs, with no further exceptional energies to avoid. It obeys \(b_K<E_0\), so (33) constructs signed modular references whose nonvacuum support obeys
 
 \[
 \Delta\ge a_K+b_K\ge\left(1+\frac1{400}\right)a_K.
 \tag{35}
 \]
 
-For sufficiently large \(c_K=12a_K+1\), this is at least \((1/12+1/9600)c_K\). The positive-anchor construction below strengthens these signed references to have nonnegative remaining atoms. Their continuum can still be signed. No uniform bound on the inverse or seed variation is supplied, and a preassigned arithmetic sequence of cutoffs need not avoid \(\mathcal E\).
+For sufficiently large \(c_K=12a_K+1\), this is at least \((1/12+1/9600)c_K\). The positive-anchor construction below strengthens these signed references to have nonnegative remaining atoms. Their continuum can still be signed. No useful uniform upper bound on the inverse or seed variation is supplied.
 
 ## Positive scalar anchor
 

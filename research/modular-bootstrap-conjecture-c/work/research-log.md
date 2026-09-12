@@ -1686,3 +1686,43 @@ The [fixed-cutoff construction](gapped-continuous-reference.md#positive-fixed-cu
 The resulting measure is nonnegative everywhere, with exact modularity, unchanged unit vacuum, strict positive physical chiral weights, all-temperature convergence, and support gap \(a+1/100=c/12-11/150\). It is continuous and its gap remains below \(c/12\). This is an actual positive coupling of the low-band repair at an additive cutoff; it supplies neither a fixed positive asymptotic margin nor an admissible discrete integer counterexample. At cutoffs proportional to \(a\), positive additions settle the atoms but leave the finite-energy continuum sign unresolved. Further work should control the inverse acting on the actual vacuum-driven source at that scale; optimizing the additive constant would not address C.
 
 Complete independent proof and five-file synthesis reviews accepted both constructions. The large scalar-input coefficient, finite-variation source extension, exact theta compatibility and Bernoulli signs received separate checks; the fixed-cutoff proof was independently verified with its final constants and full denominator bounds. The scoped artifact check passed all 11 input hashes, five Markdown files, 398 relative links, seven Python syntax checks and thirteen JSON parses. All five added heading links resolve. The explicit five-path batch updates the existing constructive note and four shared record files, excluding the concurrent operator investigation. No fixed input, instruction, retained executable or saved numerical output changed. C remains unresolved.
+
+## Twenty-ninth continuation: full low-band kernel
+
+Commit `3c4051b` records the completed positive-construction batch. The concurrent operator investigation produced a structural result, retained with its full proof in the [low-band kernel note](low-band-kernel.md). The canonical continued kernel satisfies \(I+K_b=P_b-12|g_b\rangle\langle g_b|\), where \(P_b\) is strictly positive and boundedly invertible at each finite cutoff and \(g_b\) has scalar weighted coordinate \(\sqrt e\). An exact parameterized Fourier–Laplace factorization identifies the point-pair kernel with the same Poincaré regularization as the construction. Its scalar endpoint residue remains on the zero-energy axis. The spectral expansion supplies positive multipliers after removing the modular constant contribution \(-6\), which becomes \(-12\sqrt{eE}\) in primary coordinates. Positivity is first proved on smooth compact interior energy tests, using explicit inverse spectral vectors and ordinary convergent pairings. Boundedness then extends the quadratic form to the full Hilbert space.
+
+Kernel analyticity upgrades this nonnegative form to strict positive compression: a zero vector of the quadratic form extends to a larger band, where its exterior kernel components vanish; the scalar \(O(e)\) endpoint cannot cancel a nonzero multiple of \(\sqrt e\). The rank-one subtraction therefore permits at most one negative direction. The established strict eigenvalue monotonicity and elementary scalar cosine bounds prove exactly one exceptional cutoff, with \(\sqrt{\zeta(3)/(4\pi^2\zeta(2))}<b_*<1/4\). Every \(b\ge1/4\) is invertible, including in finite variation. The construction can now prescribe \(b=a/400\) for all sufficiently large allowed \(a\), instead of selecting a generic cutoff in an interval. This strengthens exact solvability without supplying a density-sign argument.
+
+The same note gives an explicit noncompact scalar seed whose ordinary full Poincaré sum is identically zero. A convergent Mellin calculation proves its scalar inverse identity and zero seed mass. Absolute incomplete-Eisenstein self-unfolding then kills every nonzero-spin output as well. Truncating this exact null seed gives \(\operatorname{dist}(-1,\operatorname{spec}K_b)\le Cb^{7/2}e^{-2\pi\sqrt{2b}}\), so the full Hilbert inverse cannot have a polynomial bound at large cutoff. This bound remains subexponential and says nothing by itself about the inverse acting on the actual vacuum-driven source. The next construction estimate must retain that source and the exterior kernel, rather than infer pointwise signs from the Gram form.
+
+The lead read both complete temporary derivations and the combined operator note. Independent reviews accepted the canonical endpoint continuation, spectral test domain, exact rank-one coefficient, strict compression and unique cutoff, and separately reconstructed the full-spin null seed and conditioning exponent. The cited Huang–Xu v2 spectral formula, Miller v1 counting theorem and DLMF functional equation were inspected directly. A final correction states the large-order Bessel expansion as an amplitude times a cosine with additive error, avoiding a relative-error assertion at cosine zeros. No scalar-unitary contour argument or conjectural arithmetic estimate is needed for the retained theorem.
+
+### Threshold-compatible limiting source
+
+The rank-one formula also gives a more specific target for the next sign estimate. Work in weighted density coordinates at a fixed nonexceptional cutoff, after preprocessing low atoms. Let \(\rho\) be the actual low continuum source and \(D\) its remaining scalar threshold mass. Write
+
+\[
+x=P_b^{-1}\rho,\qquad y=P_b^{-1}g_b,
+\qquad \mathfrak a_b(y)\ne0.
+\]
+
+The scalar mass functional is well-defined on these two vectors. Indeed their equations with \(P_b\) give scalar coordinates \(O(\sqrt e)\) at zero, because the actual source has coordinate \(O(e)\), or \(O(\sqrt e)\) after the constant addition, and \(K_b\) has scalar image \(O(e)\). Their scalar densities are integrable, and the other weighted coordinates are bounded at their square-root endpoints. This does not assert bounded scalar mass on all of \(\mathcal H_b\).
+
+In the large-anchor limit, write \(\alpha_M\sqrt M\to\beta\). The low equation and threshold equation become \(A_bu=-\rho+12\beta g_b\) and \(\mathfrak a_b(u)=-D\). Adding the rank-one term gives \(P_bu=-\rho+\lambda g_b\), with \(\lambda=12(\beta+\langle g_b,u\rangle)\). Consequently,
+
+\[
+u=-x+\lambda y,\qquad
+\lambda=\frac{\mathfrak a_b(x)-D}{\mathfrak a_b(y)}.
+\]
+
+Let \(\rho_H\) be the preprocessed background's exterior continuum numerator, let \(g_H\) have scalar coordinate \(\sqrt e\) on that exterior, and define the cross-band operator \(P_{HL}=Q_{HL}+12|g_H\rangle\langle g_b|\), with the same input weight as \(K_b\). There is no identity term between disjoint bands. The exact limiting exterior numerator is then
+
+\[
+q_H=\rho_H-P_{HL}x+\lambda(P_{HL}y-g_H).
+\]
+
+Thus the scalar threshold condition cancels the Sherman–Morrison denominator from this limiting response. The scalar large-input limit used here extends to every thermal variation norm: (8) bounds its scaled continuum numerator by \(C\sqrt e\), summable over all output spins after thermal weighting, and its direct and threshold atoms tend to zero. The low inverse is bounded at this fixed cutoff, so its solved seed converges in finite variation as well. These facts justify an ordinary limiting measure, not just a formal kernel expression.
+
+Adding a positive constant modular function with coefficient \(t\) shifts \(\rho\) by \(t\sqrt2g_b\), \(x\) by \(t\sqrt2y\), and \(\lambda\) by \(t\sqrt2\). Its contribution cancels from both \(u\) and \(q_H\). The addition can make the finite remote anchor positive, but does not tune this limiting exterior continuum. The displayed response is conditional on \(\mathfrak a_b(y)\ne0\); the theta construction still handles positive atoms when the constant response vanishes. No pointwise sign of this response, or upper estimate sufficient at \(b=a/400\), has been established.
+
+Complete independent review accepted the six-path synthesis and the subsequent threshold-compatible limit, including its nonzero-response hypothesis, finite-measure domain, thermal convergence and constant cancellation. The complete artifact check passed all 11 fixed input hashes, 96 Markdown files, 750 relative links, seven Python syntax checks and thirteen JSON parses; the six-file batch contains 412 relative links, and all 11 added heading links resolve. The explicit batch adds the operator proof note and updates the constructive cross-reference and four shared record files. Concurrent file ownership was released before staging. No fixed input, instruction, retained executable or saved numerical output changed. C remains unresolved.
