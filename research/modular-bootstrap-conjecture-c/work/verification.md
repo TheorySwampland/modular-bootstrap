@@ -153,6 +153,8 @@ The [coalescent comparison note](coalescent-comparison-route.md) received an ind
 
 The [third thermal moment note](third-thermal-moment-route.md) received independent global-minimization review and a separate completed-artifact review. A subreview checked countable equality and the sharp small-\(s\) correction. The lead read the full note. Review accepted all 33 equations, cap feasibility and endpoints, unit-entry normalization, the stipulated-cap comparison with Newton signs, the exact hot-regime rate of \(s\), and its distinction from the possibly vanishing improvement. The final statement makes no novelty or modular gap claim.
 
+The [background positivity note](background-positivity-route.md) received two complete independent artifact reviews after separate target-multiplicity derivations. The lead checked the entire proof. Reviews accepted the eight-charge classification, spectator exclusion, nonnegative quadratic-field coefficients, denominator and norm separation, transcendence of every nonzero-charge scaled endpoint, zero-weight handling, exponential transport and the distributional shrinking-test limit. On \(0<\Delta<1\), primary convolution and vacuum subtraction leave the state distribution unchanged. The theorem retains its optional-first-metric, fixed-base and specified-scaling hypotheses.
+
 ## Numerical experiment
 
 The reproducible [script](elliptic-witness.py) and [saved JSON](elliptic-witness.json) use the Python standard-library decimal module at 90-digit precision. The [experiment note](elliptic-witness.md) gives the invocation, derivative normalization, and scope.
@@ -246,6 +248,8 @@ Before the twelfth continuation's background batch, all 11 fixed input hashes, f
 Before the twelfth continuation's coalescent batch, all 11 fixed input hashes, five batch Markdown files and 231 relative links passed, with seven Python syntax checks and thirteen JSON parses. Independent synthesis review made the Gaussian centering, scaled coordinates and normalized vacuum variance explicit. The five-path batch excludes the concurrent third-moment and background-positivity work and changes no retained executable, saved numerical output, fixed input or instruction.
 
 Before the twelfth continuation's third-moment batch, all 11 fixed input hashes, five batch Markdown files and 237 relative links passed, with seven Python syntax checks and thirteen JSON parses. Independent synthesis review accepted the normalization, feasible-cap sharpness, Newton comparison, thermal upper envelope and unresolved scope without correction. The five-path batch excludes the concurrent background-positivity proof and changes no retained executable, saved numerical output, fixed input or instruction.
+
+Before the twelfth continuation's background-positivity batch, all 11 fixed input hashes, six batch Markdown files and 241 relative links passed, with seven Python syntax checks and thirteen JSON parses. Independent synthesis review restricted state-primary equality explicitly to the open band \(0<\Delta<1\), excluding the vacuum. The six-path batch updates the earlier construction note's interpretation and excludes the concurrent coalescent-degree extension. No retained executable, saved numerical output, fixed input or instruction changed.
 
 ## Limit
 
