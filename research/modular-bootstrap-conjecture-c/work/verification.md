@@ -167,6 +167,8 @@ The [actual odd radial note](linear-odd-crossing-route.md) received independent 
 
 The [mixed row note](row-overlap-route.md) received independent derivation and complete-artifact review, followed by a separate distribution-focused review. The lead read the full note. Reviews accepted the four finite charge corners, full primary subtraction, forced lattice sums, separate-axis deficit and signed compensation. For the infinite extension, they checked locally finite oscillator convolution and the shared shrinking-test sequence. The finite head may contain arbitrarily close perturbed endpoints, while the tail must obey the stated vanishing or test-limit condition. Analytic row projection alone is explicitly insufficient.
 
+The [growing-modulus note](growing-modulus-route.md) received an independent full-artifact review and a separate cycle-algebra review. They accepted the central-minorization proof of a Gaussian characteristic-function bound with unit prefactor, the finite residue normalization, the fixed-point convolution bound and \(\sqrt{k}T_k\leq C_0\delta\). The lead checked the full proof and included the explicit two-sided remainder for equipartition. The exponential modulus range is coupled to the degree; for large moduli the automatic-positive band need not start at degree one. No integer measure or modular spectrum is inferred from this finite information.
+
 ## Numerical experiment
 
 The reproducible [script](elliptic-witness.py) and [saved JSON](elliptic-witness.json) use the Python standard-library decimal module at 90-digit precision. The [experiment note](elliptic-witness.md) gives the invocation, derivative normalization, and scope.
@@ -272,6 +274,8 @@ Before the thirteenth continuation's spin-and-integer batch, all 11 fixed input 
 Before the thirteenth continuation's actual-odd batch, all 11 fixed input hashes, five batch Markdown files and 260 relative links passed, with seven Python syntax checks and thirteen JSON parses. Synthesis review added the gap and charge thresholds to the README's coefficient-family description. The five-path batch excludes the row-overlap note and changes no retained executable, saved numerical output, fixed input or instruction.
 
 Before the thirteenth continuation's final row-overlap batch, the complete artifact check passed all 11 fixed input hashes, 77 research Markdown files, 518 relative links, seven Python syntax checks and thirteen JSON parses. Synthesis review explicitly retained the sole unit-charge seed assumption and nonnegative smooth compactly supported corner tests along one sequence. The five-path batch closes the continuation's shared synthesis and handoff; every batch used explicit path lists. No retained executable, saved numerical output, fixed input or instruction changed.
+
+Before the fourteenth continuation's growing-modulus batch, all 11 fixed input hashes, five batch Markdown files and 267 relative links passed, with seven Python syntax checks and thirteen JSON parses. Synthesis review retained both limits in the equipartition statement. The five-path batch excludes the concurrent individual-spin, row-compensation and signed-radial artifacts, and changes no retained executable, numerical output, fixed input or instruction.
 
 ## Limit
 
