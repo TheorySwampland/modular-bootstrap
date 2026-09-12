@@ -1,6 +1,6 @@
-# Conjecture C: reviewed progress
+# Conjecture C: earlier reviewed progress
 
-Date: 13 September 2026, including the forty-second continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
+Historical record: 13 September 2026, through the conditional integer-construction batch of the forty-second continuation. The subsequent [counterexample result](counterexample.md) and [full discrete construction](../work/discrete-counterexample.md) close the task by disproving Conjecture C. The partial results and statements of unresolved status below retain their earlier scope; they are not the current status of the exploration. The statements distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
 
 ## Target and applicable baseline
 
@@ -2557,7 +2557,7 @@ The sufficient exponential degree rate is now \(\limsup a^{-1}\log K_a<\inf\rho_
 
 ## Remaining gap and next direction
 
-The goal remains a proof covering the complete discrete integer torus class, or an admissible unbounded-central-charge sequence with one fixed positive gap margin. None of the reviewed partial results contradicts a hypothetical spectrum in that class. No OPE, positive uniform twist gap, parity symmetry or finite spin cutoff may be added to close the gap.
+This section preserves the handoff before the final signed-reference construction. At that stage the goal remained a complete-class upper bound or an admissible fixed-margin sequence, and the partial results below did not settle it. The later [counterexample](counterexample.md) supplies the required sequence without adding OPE, parity symmetry or a finite spin cutoff to the class.
 
 The complete ENTRY.md reread and two fresh independent reassessments exposed a local optimum in the research allocation. Recent radial bounds remain weaker than the verified literature baseline; extreme-spin and exterior positivity estimates still describe heavy states compatible with a violating gap; the specified compensation families fail admissibility. These are useful reviewed results, but their successive refinements have not supplied the missing full-class mechanism. Further repeated-root tuning, automatic-positivity extensions and variants of the investigated compensation towers are paused. Their detailed proofs and scope remain in the preceding record.
 

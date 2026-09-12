@@ -2731,3 +2731,86 @@ The lead read the complete temporary and durable T1–T34 and B1–B23. Separate
 The full unit check passed 11 fixed input hashes, 99 Markdown files, 980 relative links, eight Python syntax checks and fourteen JSON parses; all thirty-five added heading links and whitespace passed. The cutoff note passed 247 unique equation tags and 362 display pairs, and the integer note passed 119 unique tags and 143 display pairs. Their scoped reviews also checked heading structure, local equation references, display spacing and preservation of prior proofs. Only the six stated unit documentation paths are included in this batch; fixed input, instructions, code, numerical data and concurrent temporary work are preserved.
 
 A final independent six-path synthesis review accepted every shared statement and its distinction between this conditional integer theorem and the separate signed-reference investigation. No correction was required.
+
+### Unconditional signed reference and a fixed-margin spectrum
+
+After committing the conditional theorem as cc7e955, the lead tested whether its actual positivity premise was necessary. The continuous threshold anchor permits a different signed reference with a controlled negative part. Positive finite moments then allow its entire initial signed interval to be replaced directly. This closes the construction without proving the sign of the earlier actual limiting family.
+
+Let \(\mu_{C,L}\) be the complete ordinary positive-energy low measure of the positive censored-pair baseline, including the low theta atoms and excluding its separate scalar threshold \(D_a=4d(K)\). At every \(2\le b<a/100\), define
+
+\[
+\nu=-\mu_{C,L},\qquad
+\sigma_0=P_{b,\mathcal M}^{-1}\nu,\qquad
+t=-D_a-\mathfrak a(\sigma_0),\qquad
+\sigma=\sigma_0+t\theta_b.
+\]
+
+The ordinary complete low output of \(\sigma\), after adding the reduced modular constant \(12m_g(\sigma)/\sqrt2\), is exactly \(\nu\). Its threshold row is \(-D_a\). Thus \(C_a+\mathcal P_\sigma+12m_g(\sigma)/\sqrt2\) has neither low spectrum nor scalar threshold. The finite-measure inverse preserves the singular input, so it cancels precisely the original low theta atoms. The anchor is absolutely continuous; every surviving atom retains its original positive integer multiplicity. The censored pair stays above \(b\), and the unit vacuum is unchanged.
+
+The full source upper bound and exponential inverse/anchor bounds give
+
+\[
+\|\sigma\|_c+|t|
+\le Ca b^{5/2}e^{4\pi\sqrt{ab}+Cb}.
+\]
+
+On the exterior the complete continuum is
+
+\[
+q^{\rm sgn}_{j}(e)=q_{C_a,j}(e)+(R\sigma)_j(e)
++t\mathbf1_{j=0}\mathbf1_{[2b,3b]}(e)\frac{\zeta_b(e,0)}{I_b}.
+\]
+
+The signed direct remote density is included in the full error bound \(|q^{\rm sgn}-q_{C_a}|\le\sqrt e\,V_{a,b}\), with \(V_{a,b}\le Cab^4e^{4\pi\sqrt{ab}+Cb}\). Hence one absolute \(R_0>3\) gives \(q^{\rm sgn}\ge q_{C_a}/2\) above \(R_0b\), uniformly for every \(2\le b<a/100\). No \(H_b\) or previous sign premise occurs. The negative part has ordinary total variation at most \(CR_0^2b^2V_{a,b}\), since the baseline is positive. Its support lies in \(b<e<R_0b\).
+
+The reference also has the strong finite-interval bound
+
+\[
+M_{\rm abs}(V)
+\le CV^2\left[a e^{4\pi\sqrt{aV}}+V_{a,b}\right],
+\qquad V\ge b.
+\]
+
+For fixed \(a,b\), this is subexponential in \(V\) and proves all-temperature convergence. Its weaker logarithmic form \(A\sqrt{aV}+BV+C\log a\) supplies the charge-uniform completion budget. These two roles are kept separate; the weaker form alone would not prove convergence at every positive temperature.
+
+The new signed-cell theorem takes \(U=R_{\rm init}b\), with \(R_{\rm init}\ge8R_0\) fixed before choosing \(\kappa=b/a\). For every \(|J|\le R_0b\), let \(\mathcal L(p)\) be the moment functional of the signed continuum on a cell ending in \([U,U+1]\), in \(x=\sqrt{E-|J|}\). If \(S\) is the supremum of a nonnegative degree-\(k\) polynomial on the upper half of that interval, the full positive and negative contributions give
+
+\[
+\mathcal L(p)\ge S\left[
+ca^{-3/2}k^{-3}e^{(D/2)\sqrt{aU}}
+-CN_-6^k\right],
+\qquad
+\operatorname{Var}(p)\le Ck6^kS.
+\]
+
+Choose \(k=\lfloor[D/(4\log6)]\sqrt{aU}\rfloor\). The bound \(\log(2+N_-)\le C_2\sqrt{ab}+O(\log a)\) permits \(R_{\rm init}\) so large that \(C_2/\sqrt{R_{\rm init}}\le D/8\). The positive term then dominates the entire negative contribution exponentially at each fixed \(\kappa>0\). Consequently \(\mathcal L(p)>0\) for every nonzero nonnegative polynomial, including constants, and \(\mathcal L(p)\ge\beta_a\operatorname{Var}(p)\), with \(\beta_a\to\infty\).
+
+The normalized finite moment vector lies in the compact convex hull of the interval's evaluation curve. Otherwise its nearest convex-hull point supplies a nonnegative polynomial whose functional value is strictly negative. A positive finite representing measure therefore exists. Applying Kane to that auxiliary probability measure gives exactly \(M=\mathcal L(1)\) unit nodes whenever \(M\) is an integer and \(\beta_a>1/2\). The positive terminal interval permits the necessary endpoint adjustment. The auxiliary representation's fractional weights never enter the spectrum.
+
+For signed input, the difference between this node rule and the cell measure has variation \(M+|\mu|(\text{cell})\le2|\mu|(\text{cell})\), not generally \(2M\). The absolute-mass estimate controls this corrected quantity. The square-root ellipse gain then dominates the full initial completion cost when \(\kappa\) is sufficiently small and fixed. All constants and \(R_{\rm init}\) are fixed first, and the charge threshold is chosen last.
+
+Use one common correction cutoff \(B=2U+4\). Each complete output replaces exactly its own initial signed cell below \(B\) and vanishes in all other initial rows there. After this finite phase every possible negative continuum point has been removed, and every remaining front lies in the positive tail. The already proved arbitrary-energy unit-cell completion, prescribed integer quadrature and summable budgets now apply with permanent calibration \(U+2\). They preserve all prior atoms and the initial long-cell interiors.
+
+The tail differences sum in every thermal variation norm because their direct cells have disjoint interiors and bounded width, and their full exterior errors have summable relative budgets. Compact stabilization gives a discrete, locally finite positive integer limit. Normal convergence preserves full modularity. Every new node is uncensored and has \(h,\bar h\ge a/2>0\). The retained censored pair is a separate finite positive integer summand with strictly positive chiral weights; it also ensures a nonempty nonvacuum spectrum, so the gap is attained.
+
+The [full discrete proof](discrete-counterexample.md) therefore constructs \(Z_K\in\mathcal T_{1200K/31+1}\) for all sufficiently large integers \(K\), with one fixed \(\kappa>0\) and
+
+\[
+\Delta_1(Z_K)\ge(1+\kappa)\frac{100K}{31}.
+\]
+
+Taking \(\varepsilon=\kappa/24\) gives the required strict fixed margin once \(a>(2+\kappa)/(12\kappa)\). The [canonical result](../output/counterexample.md) states the resulting disproof of Conjecture C. No numerical value for \(\kappa\), finite-charge spectral list or CFT realization is asserted.
+
+### Complete construction review
+
+The lead read the full signed-reference and signed-quadrature derivations, the authoritative torus definition and the complete positive-baseline proof. Separate source and foundation reviews accepted the exact low/threshold cancellation, all original atom bookkeeping, scalar accumulation at zero, canonical modular integration, fixed-disk propagation and exponential finite-measure inverse. A distinct signed-moment reviewer checked the full polynomial cone, including constants, the positive finite representation and prescribed count. An independent tail reviewer checked cutoff ordering, integer endpoint collisions, front exhaustion and all-temperature normal convergence.
+
+Two fresh reviewers then independently accepted the complete joined construction and its fixed-margin consequence. Both directly inspected Kane's definition, ambient space and variation criterion: the auxiliary positive measure need not have a density or full support, and the path covers the whole interval. Review explicitly corrected the signed residual variation, separated the strong thermal bound from its weaker logarithmic form, retained the remote direct density, and checked that the finite censored pair is outside the uncensored front schedule. No substantive gap or remaining actual-sign premise was found.
+
+A concurrent coalescing-packet derivation was also completed and independently reviewed. The lead's full read confirmed that it repeats the already retained [fixed-offset comparison](coalescent-comparison-route.md), with the stronger [degree extension](coalescent-degree-route.md) already available. Its released reconstruction was preserved in the temporary work area as independent confirmation, without adding a duplicate canonical note or mixing it into the exact-path commits.
+
+The lead read the full durable construction. Its author-side independent reviewer accepted the entire integrated proof, and a fresh final reviewer accepted the stable proof and all six shared paths. Presentation fixes made the equation numbering sequential, defined the interval endpoints and short numerator notation, preserved the kernel symbol, and explicitly justified the attained minimum. The only shared-summary correction changed the old result's final README pointer from canonical to historical. No substantive mathematical correction or remaining application premise was found.
+
+The full unit check passed 11 fixed input hashes, 101 Markdown files, 1,004 relative links, eight Python syntax checks and fourteen JSON parses; all fourteen added heading links and whitespace passed. The new proof passed 56 unique sequential equation tags, all local references, 61 display pairs, 359 inline pairs, display spacing and absence of temporary links. Its author released the sole owned proof path before the exact six-path batch. The batch preserves fixed input, instructions, code, numerical data and concurrent work.
+
+This third batch completes the original exploration goal with an admissible unbounded-charge fixed-margin counterexample. The earlier partial results and failed attempts remain available with their original scope, while the current canonical result is the discrete construction.

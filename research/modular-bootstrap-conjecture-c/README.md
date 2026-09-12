@@ -10,20 +10,21 @@ The target is
 
 ## Status
 
-The [reviewed result](output/result.md) records ongoing progress on 2026-09-13. Conjecture C remains unresolved: no complete-class proof or admissible fixed-margin counterexample has been established. The verified literature bound remains stronger than the new radial certificates.
+The [counterexample result](output/counterexample.md), dated 13 September 2026, disproves Conjecture C for the complete torus spectrum class in the question. There is a fixed \(\kappa>0\) such that, for all sufficiently large integers \(K\), the charge \(c_K=1200K/31+1\) admits an exact discrete positive-integer spectrum with primary gap at least \((1+\kappa)(c_K-1)/12\). In particular its asymptotic gap ratio is bounded below by \((1+\kappa)/12>1/12\).
 
-A global reassessment identified excessive investment in restricted functional and compensation families. Their completed results are retained, and repeated variants are paused. The actual finite-window sign is now the remaining premise of a complete integer construction at sufficiently small admitted proportional cutoffs. The alternative analytic route still lacks the physical upper estimate for the modular remainder; the [handoff](output/result.md#remaining-gap-and-next-direction) states the remaining requirements of both directions.
+The [full proof](work/discrete-counterexample.md) first constructs an exact signed gapped reference with a positive tail. Its finite initial moment functionals are positive even where the density itself has a negative part. Prescribed-count quadrature and exact modular correction replace those cells by unit nodes; a convergent tail iteration completes the spectrum. The proof retains the unit vacuum, strict nonchiral support, integer multiplicities, local finiteness, all-temperature convergence and full modularity. It has no remaining actual-sign or scalar-denominator premise.
 
-The fortieth continuation proves a [finite linear-window reduction](work/cutoff-response.md#a-linear-window-for-actual-positivity) for the actual continuous construction. At every admitted proportional cutoff, global continuum nonnegativity is equivalent to checking every physical spin on \(b<e\le C_0a\), where \(a=(c-1)/12\) and \(C_0\) is independent of the charge and cutoff. Oversized compensation already forces a negative value in that window. Positivity within the window and discrete integer completion remain open.
+The construction was reached in the forty-second continuation through the [continuous threshold anchor](work/global-integer-correction.md#continuous-anchor-and-linear-moment-degree), [small-cutoff calibration](work/cutoff-response.md#small-cutoff-calibration) and [conditional integer theorem](work/global-integer-correction.md#integer-completion-at-a-small-proportional-cutoff). The final proof uses a different signed reference and removes that theorem's actual positivity premise. Its fixed positive margin is established by an existence argument, with no numerical value assigned to \(\kappa\).
 
-The forty-first continuation proves [uniform doubling of the actual continuum](work/cutoff-response.md#uniform-doubling-of-the-actual-continuum), conditional on that finite-window nonnegativity. At each fixed admitted charge and cutoff, one finite doubling constant controls every spin and every cell of width between one half and one. The proof retains the full actual correction and handles analytic zeros in the finite region. The [actual reference calibration](work/global-integer-correction.md#actual-reference-calibration) also gives a unit tail reserve above \(E_*=O(a)\) and a charge-independent constant in the initial moment degree \(O(a^5\log a)\). The required absolute masses at the corresponding quadrature resolutions remain unproved.
-
-The forty-second continuation introduces an [absolutely continuous threshold anchor](work/global-integer-correction.md#continuous-anchor-and-linear-moment-degree). Its controlled response removes the scalar denominator from exact cell completion and reduces the general sufficient initial moment degree to \(O(a)\). A second [small-cutoff calibration](work/cutoff-response.md#small-cutoff-calibration) gives a positive reserve above \(R_*b\) and an absolute interval-mass bound uniform as \(b/a\) decreases, conditional on the actual finite sign window. The resulting [square-root-moment construction](work/global-integer-correction.md#integer-completion-at-a-small-proportional-cutoff) verifies both the finite initial quadratures and all later prescribed integer counts. For every sufficiently small fixed \(\kappa>0\), at all sufficiently large allowed charges with \(b=\kappa a\) and \(H_b\ne0\), nonnegativity on \(b<e\le R_*b\) now implies an admissible spectrum with gap at least \(a+b\). No additional initial-mass or doubling premise remains. Existence of such an admitted positive sequence remains unproved.
+The [historical result](output/result.md) preserves the preceding partial results and failed routes. Statements there and in older notes about unresolved signs or missing constructions refer to those earlier settings. The current conclusion and proof are the counterexample links above.
 
 ## Record
 
+The following notes retain their original mathematical scope. Their earlier open conditions are not additional hypotheses of the final construction.
+
 * [Input](input/README.md) contains the fixed statement and source snapshots. It is preserved unchanged.
-* [Research log](work/research-log.md) records decisions, progress, and the next unresolved question.
+* [Counterexample](output/counterexample.md) states the complete-class result and fixed-margin sequence; [discrete construction](work/discrete-counterexample.md) supplies its full proof.
+* [Research log](work/research-log.md) records decisions, independent review, and the natural commit batches.
 * [Thermal control](work/thermal-control.md) gives the exact first-moment identity, uniform vacuum bound, elliptic absolute-mass asymptotic, and quantified tail estimate. A bounded [complex zero test](work/research-log.md#thirty-first-continuation-self-dual-zero-test) identifies the missing zero-free requirement in a proposed vacuum-winding argument at the self-dual transition scale.
 * [Rotating control](work/rotating-route.md) derives vacuum control under a violating gap at unequal left and right temperatures, a restricted heavy spin-window entropy law, and exact odd derivative constraints without parity or a twist gap.
 * [Individual spin law](work/spin-sector-integer-route.md) proves a thermal asymptotic at each integer spin proportional to central charge in a restricted temperature and rapidity domain, and bounds the tested integer corrections there.
@@ -122,7 +123,7 @@ The forty-second continuation introduces an [absolutely continuous threshold anc
 * [Numerical illustration](work/elliptic-witness.md) supplies a standard-library Python experiment, saved integer multiplicities, and explicit residuals for an elliptic truncation.
 * [Verification](work/verification.md) distinguishes independent proof review, numerical evidence, and source-integrity checks.
 * `work/` contains derivations, source checks, and rejected approaches.
-* [Result](output/result.md) is the canonical statement of established progress, limitation, and continuation.
+* [Historical result](output/result.md) preserves the earlier established progress, limitation, and continuation.
 
 ## Scope
 
