@@ -684,3 +684,15 @@ A negative-parameter Laguerre generating function has a nonnegative formal expon
 Independent complete proof review and a separate algebra review accepted the derivation and its full-ray application without mathematical correction. The optional generalized-binomial convention is included. The previous resummation note now links to the sharper result. This natural batch names six unit paths and excludes concurrent route drafts; no retained executable, numerical output, fixed input or instruction is changed.
 
 Synthesis review clarified the source of the older family restrictions and the root floor proportional to A required for linear degree. All 11 fixed input hashes, six batch Markdown files, 286 relative links, seven Python syntax checks and thirteen JSON parses passed. The six-path batch preserves the concurrently written dense exterior, growing radial and compensation tower notes.
+
+
+## Fifteenth continuation: dense exterior coefficient
+
+Commit 8c7bda7 records the linear root-floor batch. The [dense exterior investigation](dense-exterior-route.md) replaces the earlier comparison with ordinary convolution by an exact count and spin fugacity saddle. Its positive asymptotic retains the actual logarithmic generating function, occupation mean and Hessian. The count circle remains inside the logarithmic singularity radius even for real noninteger multiplicities.
+
+An integer shear centers the angular variable without changing its torus. The reviewed canonical moments and exact angular suppression give a uniform saddle estimate for \(k\geq a\). The count saddle has \(rL_b\leq k\delta_b/(1-k\delta_b)\), so any fixed \(k\delta_b\leq\vartheta<1/2\) is sufficient. The individual-spin saddle is available under a cap bound throughout a compact neighborhood, not just at one tilt. Folded positivity retains the scale \(m\leq\zeta\sqrt{ak}\), with a new exact dense prefactor for equipartition.
+
+Complete independent and algebra reviews accepted the written proof. The lead read the entire artifact and checked analytic extraction for fractional weights, the shear, global angular localization, the two saddle normalizations and the degree ranges. The sufficient exponential degree rate doubles, narrowing the remaining usefulness of these integer signs. The cap restriction is a limitation of this proof; neither it nor the nonmodular one-atom example locates a transition for the torus class. The five-path batch excludes concurrent growing radial and compensation tower work.
+
+
+Synthesis review restored the count-saddle existence hypothesis \(k\delta_b<1\), and made the uncovered low-degree warning apply to moduli growing faster than \(\sqrt a\). All 11 fixed input hashes, five batch Markdown files, 291 relative links, seven Python syntax checks and thirteen JSON parses passed. This batch changes no retained executable, numerical output, fixed input or instruction.
