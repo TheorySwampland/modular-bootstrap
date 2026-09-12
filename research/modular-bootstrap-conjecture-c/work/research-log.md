@@ -823,3 +823,108 @@ The lead then derived the [fundamental-domain support theorem](cap-positive-func
 The theorem applies to ordinary measurable weights with one absolute damped moment, unbounded height support, arbitrary finite gap threshold and central-charge dependence. A Hermitian projection handles real functionals without imposing parity on the spectrum. Smooth weights supported just above one show the height is sharp. Real analytic weights vanish on the whole connected interior by the identity theorem. Complete independent review accepted the derivation, including the complex-measure support step, finite initial moments and unbounded-height reduction; the sharpness example was made explicitly smooth and compactly supported. This eliminates a proposed ordinary linear use of physical positivity on the cap, not transformed or distributional crossing functionals or quadratic overlaps. It supplies no proof of C or physical remainder upper estimate.
 
 Final independent synthesis review accepted the five-path batch without correction, including the real analytic corollary, both heading anchors and the distinction between ordinary primary positivity and general crossing. The covariant investigator separately confirmed the exact formulas retained in this log. All 11 fixed input hashes, 91 Markdown files, 629 relative links, seven Python syntax checks and thirteen JSON parses passed the complete artifact check. The commit names only the shared record and the new support theorem. No retained executable, numerical output, fixed input or instruction changed; the complete Conjecture C goal remains active.
+
+## Eighteenth continuation: actual quadratic overlap
+
+The previous goal turn is progress: commit fe66325 added a reviewed support theorem and preserved the failed covariant test with its exact limitation. The lead reread ENTRY.md in full and checked the clean authoritative worktree. Two fresh bounded investigators tested the actual quadratic remainder and the possible rigidity of signed integer cusp differences. Neither restarted the paused radial, compensation or exterior families.
+
+The quadratic investigation uses the existing cutoff completion without changing its source. Put \(a=(c-1)/12\), \(y_0=\sqrt3/2\), \(V=\sqrt y e^{2\pi ay}|1-q|^2\), \(F=\sqrt y|\eta|^2Z\), and \(P=P_{c,\eta}\). At fixed \(0<\eta<y_0\), the identity image on the standard fundamental domain \(\mathcal F\) is exactly \(V\). Hence
+
+\[
+N=F-V,\qquad W=P-V\geq0,\qquad R=N-W.
+\]
+
+Here \(N\) and \(W\) are restricted to \(\mathcal F\) and treated as measurable quotient functions; their unfurled formulas need not be modular. They belong to \(L^2\) when \(g>a\). In particular, \(W\) vanishes above \(2/\eta\). Every nonidentity image has height at most one on \(\mathcal F\), and the number of contributing images is uniformly finite on this fixed compact region. Thus \(\|W\|_2\leq C_\eta e^{2\pi a}\).
+
+For \(1<Y<1/\eta\), the previously proved [denominator-one saddle](angular-integral-route.md#a-quantitative-requirement-on-modular-completion) gives, uniformly on compact intervals,
+
+\[
+W_0(Y)\sim
+\frac{Y(1-e^{-2\pi/Y})^2}{\sqrt{2a}}e^{2\pi a/Y}.
+\]
+
+At \(Y>1\), horizontal averaging on the fundamental domain annihilates the Maass cusp subspace and is a contraction in the cusp \(L^2\) norm. On every interval \(1<Y_1<Y_2<1/\eta\), this bounds \(\|\Pi_{\mathrm{nc}}W\|_2\) below with rate at least \(\pi/(6Y_2)\). First let \(c\to\infty\), then take \(Y_2\downarrow1\). Together with projection contractivity this proves
+
+\[
+\lim_{c\to\infty}\frac1c\log\|W\|_2
+=\lim_{c\to\infty}\frac1c\log\|\Pi_{\mathrm{nc}}W\|_2
+=\frac\pi6.
+\]
+
+With \(n=\Pi_{\mathrm{nc}}N\), \(w=\Pi_{\mathrm{nc}}W\), the exact norm identity is
+
+\[
+\|\Pi_{\mathrm{nc}}R\|_2^2
+=\|n\|_2^2+\|w\|_2^2
+-2\operatorname{Re}\langle n,w\rangle.
+\]
+
+The lead quantified the matching that the proposed upper estimate would need. For a sequence with \(\delta=\lim(g-a)/c\in(0,1/12)\), suppose \(\Gamma_{\mathrm{nc}}\leq T:=2\pi\delta\). Fix \(\eta<\min(y_0,12\delta)\). The existing cutoff comparison gives \(r_\eta\leq\max(r_{\eta'},\pi\eta/6)\) for \(0<\eta'<\eta\), where \(r_\eta\) is the fixed-cutoff projected rate. Taking \(\eta'\downarrow0\) implies \(r_\eta\leq T\). Consequently, with \(k=\pi/6-T>0\),
+
+\[
+e_c:=\frac{\|n-w\|_2}{\|w\|_2}\leq e^{-kc+o(c)},
+\qquad
+\left|\frac{\|n\|_2}{\|w\|_2}-1\right|\leq e_c.
+\]
+
+Eventually \(n\ne0\). The exact identity
+
+\[
+2\|n\|_2\|w\|_2
+\left(1-\frac{\operatorname{Re}\langle n,w\rangle}
+{\|n\|_2\|w\|_2}\right)
+=\|n-w\|_2^2-(\|n\|_2-\|w\|_2)^2
+\]
+
+then gives a normalized real overlap deficit between zero and \(e_c^2/[2(1-e_c)]\), hence at most \(e^{-2kc+o(c)}\). The quadratic investigator independently checked both exponential powers and the order of the cutoff limit. These are necessary conditional consequences of the proposed bound, not evidence establishing it.
+
+Two direct positivity shortcuts fail to control the mixed term. For the full product, define the raw masses \(M_J(y)=\sum_{J_\alpha=J}d_\alpha e^{-2\pi y\Delta_\alpha}\) and \(r=e^{-2\pi y}\). Exact full-period averaging gives
+
+\[
+(|F|^2)_0
+=y e^{4\pi ay}\left[
+1+4r^2+r^4+2(1+r^2)M_0
+-2r(M_1+M_{-1})+\sum_J M_J^2
+\right].
+\]
+
+The vacuum-primary terms have shifted energies \(\Delta-2a\), \(\Delta+2-2a\), and \(\Delta+1-2a\). A gap above \(a\) does not make all of them decay when \(g<2a\), so a vacuum-only subtraction does not justify an ordinary Rankin–Selberg integral of this product. No parity is assumed; equal-spin cross terms, not only equal-state terms, remain in the square.
+
+For the actual remainder in the full-period cusp \(y>1\), write \(A_J=e^{2\pi ay}M_J\) and let \(W_J\) be the angular coefficients of the real even completion difference. Then
+
+\[
+(|R|^2)_0
+=y\sum_JA_J^2-2\sqrt y\sum_JA_JW_J+\sum_JW_J^2.
+\]
+
+The middle term has no established favorable bound. On the lower cap, with \(b(y)=\sqrt{1-y^2}\), the Gram entries of the allowed angular interval are
+
+\[
+K_0=1-2b,\qquad
+K_j=-\frac{\sin(2\pi jb)}{\pi j}\quad(j\ne0).
+\]
+
+The matrix is positive semidefinite but its entries have both signs. Finally, ordinary Cauchy–Schwarz gives \(\sum_JA_J(y)^2\leq T(s)T(2y-s)\), where \(T(t)=\sum_JA_J(t)\) and \(0<s<2y\). Taking \(s=1\) and using the uniform thermal mass bound controls a separate square but leaves the mixed overlap untouched. The complete product, cap Gram and norm-rate calculations received independent review; no new upper bound resulted. The investigator froze the test without a separate artifact.
+
+## Eighteenth continuation: signed integer cusp ambiguity
+
+The second investigator's [complete note](integer-cusp-rigidity-test.md) audits a proposed use of integer rigidity on the signed modular remainder. The lead inspected the relevant sections of [Kaidi–Perlmutter, arXiv:2008.02190v3, 23 October 2020](https://arxiv.org/html/2008.02190v3), particularly Theorem 5.1 and §5.3.2, and read the new note in full. The positive-coefficient nonexistence argument cannot be applied to signed differences. Separate finite-dimensional holomorphic theorems do not supply their hypotheses for the complete torus class.
+
+The published seed \(C=Z_D-Z_A\) from \(\widehat{su(2)}_4\) has no vacuum term and starts with \(-4(q\bar q)^{1/24}\), followed by \(9(q\bar q)^{1/4}\). Its powers remain exactly modular and have signed integer coefficients. Multiplication by \(|\eta|^2\) and reinterpretation at any target \(c>2n\) gives the exact primary bounds
+
+\[
+h,\bar h\geq\frac{c-2n}{24}>0,\qquad
+\Delta_{\min}(C^n;c)=\frac{c+n}{12}.
+\]
+
+Local finiteness, integer spin and absolute thermal convergence hold before and after the target-charge shift. The leading scalar coefficient is \((-4)^n\). For even \(n\), the next scalar coefficient \(9n(-4)^{n-1}\) is negative and cannot be canceled by descendants, eta factors or the off-diagonal terms, whose total exponent increments are larger. Thus even pointwise nonnegative powers still fail coefficient positivity.
+
+Taking \(c_n=2n+1\) makes the support ratio tend to \(1/8\), with every vacuum and chiral row unchanged. The note explicitly corrects the scope of polar cancellation: total-energy polar rows \(\Delta\leq a\) are unchanged, but the pair \(((c-2n)/24,(c+22n)/24)\) with coefficient \(5^n\) is separately polar in its left weight. Excluding it would impose a twist condition absent from the task.
+
+For \(H_n=\sqrt y|\eta|^2C^n\), a nonzero angular constant term proves \(\Pi_{\mathrm{nc}}H_n\ne0\). On even \(n\), pointwise positivity gives a positive mean. A fixed patch on which \(|C|\geq r>0\) bounds \(\|\Pi_{\mathrm{nc}}H_n\|_2\geq Kr^n\), with \(K>0\) independent of \(n\). Multiplication by the integer \(\lceil e^{c_n^2}\rceil\) makes the projected logarithmic rate per \(c_n\) diverge. This construction preserves all its signed support conditions, but says nothing about the permissible amplitude atop an actual positive spectrum. Each negative coefficient requires a sufficient positive coefficient at the exact same weight pair in that spectrum.
+
+Independent complete-note review checked the exact modular matrices, all exponent shifts, both negative coefficients, separately polar row, local finiteness, convergence, constant projection and amplification. A final review of the every-\(n\) noncuspidal test retained a nonzero nonnegative test function in the incomplete-Eisenstein pairing. The lead also checked the support shift, sign increments and fixed-patch bound. The note audits why a continuous or chiral reference does not silently supply a discrete high-gap difference with the exact vacuum removed.
+
+The result excludes a rate or vanishing theorem based only on signed modularity, integrality and high support. It provides no eligible vacuum reference, positive pair or counterexample. The two investigations isolate complementary missing estimates: coefficientwise positivity must constrain the exact signed overlap, while the proposed norm proof needs exponential matching of the actual projected spectrum and completion. The new power family is frozen after this test; no further amplitude or family tuning is planned. C remains unresolved.
+
+Final independent synthesis review accepted the full cusp note and shared record, including the source hypotheses, exact quadratic identities, projected completion rate, cutoff implication and two conditional matching exponents. Review clarified that support is preserved by nonzero integer multiples. The complete artifact check passed all 11 fixed input hashes, 92 Markdown files, 645 relative links, seven Python syntax checks and thirteen JSON parses; new internal anchors were checked against their headings. The five-path commit preserves concurrent work and changes no retained executable, numerical output, fixed input or instruction. The full Conjecture C goal remains active.

@@ -1,6 +1,6 @@
 # Conjecture C: reviewed progress
 
-Date: 12 September 2026, including the seventeenth continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
+Date: 12 September 2026, including the eighteenth continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
 
 ## Target and applicable baseline
 
@@ -786,6 +786,18 @@ Thus proving \(\Gamma_{\mathrm{nc}}=0\) for every hypothetical violating sequenc
 
 The available upper estimate remains \(\Gamma_{\mathrm{nc}}\leq\pi/(6y_0)\). With \(\kappa=10397/10000\), it only yields the gap coefficient \(1/12+1/(9\kappa^2)\approx0.186122\), giving no improvement on the published universal all-spin bound. It still permits arbitrarily small fixed positive margins.
 
+The [quadratic overlap audit](../work/research-log.md#eighteenth-continuation-actual-quadratic-overlap) quantifies what a stronger upper estimate would require. On the standard fundamental domain, fix \(0<\eta<y_0\), write \(N=F-V\), \(W=P_{c,\eta}-V\), and regard their restrictions as square-integrable quotient functions. Then \(R=N-W\), \(W\geq0\), and both \(\|W\|_2\) and \(\|\Pi_{\mathrm{nc}}W\|_2\) have exact exponential rate \(\pi/6\). Set \(n=\Pi_{\mathrm{nc}}N\), \(w=\Pi_{\mathrm{nc}}W\). For a sequence with \(\delta=\lim(g-a)/c\in(0,1/12)\), suppose the proposed bound \(\Gamma_{\mathrm{nc}}\leq2\pi\delta\) held. Choose \(\eta<\min(y_0,12\delta)\) and put \(k=\pi/6-2\pi\delta>0\). It would force
+
+\[
+\frac{\|n-w\|_2}{\|w\|_2}\leq e^{-kc+o(c)},
+\qquad
+0\leq1-\frac{\operatorname{Re}\langle n,w\rangle}
+{\|n\|_2\|w\|_2}
+\leq e^{-2kc+o(c)}.
+\]
+
+These are conditional requirements, not proved physical estimates. The exact quadratic identity retains the mixed overlap. Positive Gram matrices alone do not provide this exponential matching; the full product also has spectrum-dependent vacuum-primary terms that can grow at the cusp when the gap lies between \(a\) and \(2a\).
+
 The [variational analysis](../work/scalar-variational-route.md) now proves a limit on this denominator-one mechanism. Let \(\mathcal B(\varepsilon)\) optimize the exponential rate of positive action on the denominator-one orbit, divided by the exact operator norm on the full noncuspidal space, over functionals supported in any one fixed compact height interval whose primary kernel is nonpositive for \(E\geq E_0\). Then
 
 \[
@@ -1341,6 +1353,23 @@ The proof handles colliding harmonics and excludes residual delta derivatives at
 
 The actual arithmetic momentum telescoper makes the failure concrete. With \(d_0=\sqrt2/4\), integer \(N\geq32\), \(d_j=d_0(N+j)\), \(u_j=(N+j)^{-1}\) and \(w_j=j+1\), the entire momentum branch telescopes to \(2\sum_{m\geq1}\delta_{d_0Nm^2}\). Its dual light energies are \(\epsilon_j=\sqrt2/[2(N+j)]\), so the terms of \(S\) are asymptotic to a positive constant times \(j^{-1/2}\). Its winding contribution diverges even on a fixed compact low-energy test. This is not a convergent full modular correction. Further variants of this family are paused after the global reassessment.
 
+## Signed integer cusp ambiguity
+
+The [integer cusp test](../work/integer-cusp-rigidity-test.md) gives an exact modular test of proposed signed rigidity. Let \(C\) be the difference of the \(D\)- and \(A\)-type \(\widehat{su(2)}_4\) partition functions specified in that note. For every integer \(n\geq1\) and target charge \(c>2n\), the full function \(C^n\) has a discrete, absolutely convergent signed integer nonvacuum Virasoro expansion with integer spin and
+
+\[
+h,\bar h\geq\frac{c-2n}{24}>0,
+\qquad
+\Delta_{\min}=\frac{c+n}{12}
+=a+\frac{n+1}{12}.
+\]
+
+It changes no vacuum, chiral primary or coefficient below that support. It does change some separately polar nonchiral rows \(h<(c-1)/24\), which are permitted by the complete class. Taking \(c_n=2n+1\) gives \(\Delta_{\min}/c_n\to1/8\), so signed support exceeds \(a+\delta c\) for every fixed \(0<\delta<1/24\) eventually.
+
+Every power has a negative coefficient. For odd \(n\) the leading scalar coefficient is \((-4)^n\); for even \(n\) the scalar coefficient at \(\Delta=(c+n+5)/12\) is \(9n(-4)^{n-1}<0\). Even powers are nevertheless pointwise nonnegative. Thus pointwise positivity of a modular function cannot replace positivity of its primary coefficients.
+
+For \(H_n=\sqrt y|\eta|^2C^n\), the noncuspidal projection is nonzero. Along even \(n\), its positive mean gives \(\|\Pi_{\mathrm{nc}}H_n\|_2\geq K r^n\) for fixed \(K,r>0\). Integer multiplication by \(\lceil e^{c_n^2}\rceil\) therefore makes its logarithmic norm rate per \(c_n\) diverge, with the same support and row cancellation. This excludes a finite rate estimate based only on those signed conditions. An actual positive spectrum \(Z+mC^n\) would still require \(d_Z(h,\bar h)\geq m|b_{h,\bar h}|\) at every negative coefficient for \(m>0\). No eligible base satisfying that overlap, positive pair, or admissible counterexample is constructed. The source audit distinguishes positive-coefficient cusp nonexistence from signed existence and retains the finite-dimensional hypotheses of separate character theorems.
+
 ## Integer constraint and its scale
 
 The [integer-transform investigation](../work/integer-transform-route.md) groups identical primary pairs and introduces
@@ -1633,11 +1662,13 @@ The complete ENTRY.md reread and two fresh independent reassessments exposed a l
 
 For the analytic direction, the unresolved quantity is a physical upper bound on the noncuspidal remainder rate defined above. A concrete sufficient target is the following: for every admissible sequence with \(\delta=\lim(g_n-a_n)/c_n>0\), prove \(\Gamma_{\mathrm{nc}}\leq2\pi\delta\). The existing lower bound, taking its margin up to \(\delta\), would then imply \(1.0397\sqrt{\delta/3}\leq2\delta\), which is impossible for \(0<\delta<1.0397^2/12\). The verified published bound limits any violating subsequence to \(\delta\leq0.1176008\ldots-1/12\), strictly inside that interval. **This proposed upper estimate is unproved.** The independent Green/Laplacian attempt supplied no such estimate. Its exact covariant repair retains an indefinite source even for complete positive descendant blocks, an uncontrolled overlap with the actual remainder, and a noncoercive energy form.
 
-The new [fundamental-domain support theorem](../work/cap-positive-functional.md) also excludes an ordinary linear cap estimate whose kernel is nonnegative on the entire physical primary tail. This now includes signed cancellations between heights and an added cold component: the weight must vanish below height one. A real analytic weight in this class vanishes identically. The theorem does not allow arbitrary crossing functionals to be folded while retaining their primary sign, and does not control quadratic or spectrum-dependent overlaps. A continuation of the norm route must derive an inequality for such an actual overlap, with its exact transformation and sign justified; neither the tested covariant source nor further optimization of the established lower bound supplies that step.
+The [fundamental-domain support theorem](../work/cap-positive-functional.md) excludes an ordinary linear cap estimate whose kernel is nonnegative on the entire physical primary tail: even with signed height cancellations and a cold component, the weight vanishes below height one. This does not cover arbitrary transformed crossing functionals or quadratic overlaps. The [quadratic audit](../work/research-log.md#eighteenth-continuation-actual-quadratic-overlap) now quantifies the missing step. The completion difference has exact projected norm rate \(\pi/6\); the proposed bound requires its relative norm matching to the actual nonvacuum projection at rate \(k=\pi/6-2\pi\delta\), and normalized real overlap deficit at rate \(2k\). The exact product retains that uncontrolled mixed term. Neither Gram positivity, vacuum-only product subtraction nor the covariant source supplies the required estimate.
+
+The [signed integer cusp construction](../work/integer-cusp-rigidity-test.md) rules out replacing coefficientwise positivity with signed rigidity: fully modular signed integer perturbations can preserve the vacuum and chiral rows with a support-gap ratio approaching \(1/8\), while their noncuspidal norm rate is arbitrarily large. Every power has explicit negative primary coefficients, including pointwise nonnegative even powers. A physical argument must bound their exact overlap with positive coefficients of an eligible spectrum; no such base or bound has been obtained. This finite test is complete, and further variants are paused.
 
 For the primal direction, the new [shared-schedule criterion](../work/global-primal-reassessment.md) expresses every admissibility condition through finite integer constraints and one schedule chosen before their orders. It neither supplies the schedule nor proves the finite problems feasible. A counterexample requires solving those problems at every order at each member of an unbounded central-charge sequence, retaining one fixed positive gap margin. A proof through infeasibility requires excluding every schedule at sufficiently large central charge for every positive margin. The new high-gap boundary insertion shows that a fixed complete mixed jet cannot enforce the schedule; it does not settle the fully modular high-gap closure question. Further work must obtain boundary control from exact global crossing information, or establish its impossibility, before an approximating construction is promoted toward an admissible spectrum.
 
-The two reassessments did not produce a new complete-class constraint or construction. They sharpened the missing estimates and stopped proposed shortcuts that do not establish them. A new branch should begin with a concrete identity, estimate or construction whose success would constrain the near-\(c/12\) region under the exact torus axioms, and an explicit test of its key step. Another asymptotic law already compatible with a nonmodular comparison, or another excluded member of a restricted family, is insufficient reason by itself to reopen the paused investigations.
+The reassessments and subsequent tests have not supplied a complete-class gap bound or construction. A new branch should begin with a concrete identity, estimate or construction whose success would constrain the near-\(c/12\) region under the exact torus axioms, and an explicit test of its key step. Another compatible asymptotic law or excluded member of a restricted family is insufficient reason by itself to reopen the paused investigations.
 
 ## Verification and handoff
 
