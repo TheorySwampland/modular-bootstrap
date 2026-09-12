@@ -1,6 +1,6 @@
 # Spinning seed route
 
-Date: 11 September 2026. This note tests regularized Poincaré completion by seeds with a small chiral weight but a large total dimension. Such seeds can subtract scalar density near the black hole threshold. Nevertheless, in the standard Keller–Maloney regularization, **no finite signed collection of seeds above that total threshold can cancel the vacuum scalar continuum on any open interval**. The statement holds for every \(c>1\), at arbitrary integer seed spins.
+Date: 12 September 2026. This note tests regularized Poincaré completion by seeds with a small chiral weight but a large total dimension. Such seeds can subtract scalar density near the black hole threshold. Nevertheless, in the standard Keller–Maloney regularization, **no finite signed collection of seeds above that total threshold can cancel the vacuum scalar continuum on any open interval**. The statement holds for every \(c>1\), at arbitrary integer seed spins.
 
 Consequently, a positive partition function obtained by a finite correction of this kind has scalar support arbitrarily close to \((c-1)/12\), and retains a nonzero continuous component. No counterexample to Conjecture C, including a complete positive continuous family with a fixed positive gap margin, is constructed. An infinite resummation that changes the analytic character of the scalar density remains outside the obstruction.
 
@@ -379,6 +379,200 @@ This assumption is not a consequence of convergence of the original positive the
 
 No globally defined infinite completion with this singular behavior, positive full measure, and gap above \(a+\varepsilon c\) has been obtained here. The original discrete integer counterexample problem remains more restrictive.
 
+## Compact uncensored repair
+
+A compact seed measure can have a continuous direct identity contribution, so Proposition 2, which treats finite seed lists, does not address that proposed low-band cancellation. There is a separate global positivity obstruction. Fix \(a>2\), and take the baseline \(B_a=F_{\mathrm{vac}}+6\Theta\) defined in the [Hecke wave note](hecke-wave-route.md#baseline). Its scalar threshold atom is zero. Let \(\nu_J\) be real signed finite measures with
+
+\[
+\operatorname{supp}\nu_J\subset\{E:|J|\leq E\leq M\},
+\qquad
+\sum_J\|\nu_J\|_{\mathrm{TV}}<\infty,
+\qquad M<\infty.
+\tag{21}
+\]
+
+The input spins therefore form a finite set. Define the repair by linear integration of the specified continuation (1). This includes ordinary convergent Poincaré sums of compact seeds whose total mass vanishes separately at each input spin. The resulting claim is stronger than failure to open a scalar gap: **every such repair of \(B_a\) fails global primary positivity**. The support and coefficients can depend arbitrarily on \(a\); the proof first fixes them and then takes output spin to infinity.
+
+Write \(w_j(e)=\sqrt{e^2-j^2}\), with \(w_0(e)=e\), and write \(q_j=w_jr_j\) for a continuous density. Put
+
+\[
+f_{j,J;s}=\frac{S(j,J;s)}s,
+\qquad
+S(j,J;s)=\sum_{d\in(\mathbb Z/s\mathbb Z)^\times}
+e^{2\pi i(jd+Jd^{-1})/s}.
+\]
+
+For an uncensored input, the part of its induced density of order \(m\geq1\) is
+
+\[
+\begin{aligned}
+k_{jJ}(e,E)=\frac2{w_j(e)}\sum_{s\geq1}f_{j,J;s}
+\bigg[&\cos\!\left(\frac{2\pi}s\sqrt{(E+J)(e+j)}\right)\\
+&\times\cos\!\left(\frac{2\pi}s\sqrt{(E-J)(e-j)}\right)-1\bigg],
+\qquad e>|j|.
+\end{aligned}
+\tag{22}
+\]
+
+This kernel is obtained by resumming the exact inverse coefficients in [Keller–Maloney, equations (72) and (76)–(78)](https://arxiv.org/pdf/1407.6008v1), with the same normalization as [equation (17a) of the Hecke wave note](hecke-wave-route.md#nonzero-requirement-at-large-central-charge). The subtracted constant is essential: the omitted zeroth-order term is separately continued. For \(j\ne0\), that term is
+
+\[
+\frac{2Z_{j,J}(1/2)}{w_j(e)}\,de.
+\tag{23}
+\]
+
+Here \(Z_{j,J}(z)\) is the analytic continuation of \(\sum_{s\geq1}S(j,J;s)s^{-2z}\), initially convergent for \(\operatorname{Re}z>1\). The scalar zeroth-order term is \(-\delta_0\) for \(J=0\), and \(2d(|J|)\delta_0\) otherwise. Here \(d(n)=\sigma_0(n)\). For nonzero output spin, \(Z_{j,0}(1/2)=0\).
+
+Both cosine arguments in (22) are real. Using \(|f_{j,J;s}|\leq1\), the product minus one has absolute value at most
+
+\[
+\min\!\left(\frac{4\pi^2(Ee+Jj)}{s^2},2\right)
+\leq\min\!\left(\frac{8\pi^2Me}{s^2},2\right).
+\]
+
+Splitting the denominator sum at \(s\asymp\sqrt e\) therefore gives, for \(e\geq1\),
+
+\[
+\left|\sum_J\int w_j(e)k_{jJ}(e,E)\,d\nu_J(E)\right|
+\leq C_\nu\sqrt e.
+\tag{24}
+\]
+
+At scalar energy zero, the stronger local estimate is \(q_0^{(\geq1)}(e)=O_\nu(e)\), so the actual scalar density \(r_0^{(\geq1)}=q_0^{(\geq1)}/e\) is bounded. These estimates use the entire denominator sum and imply absolute thermal convergence of the higher-order measures at every temperature, including after any fixed Fourier–Laplace derivative.
+
+### Fixed input spin estimate
+
+**Lemma 3.** For each fixed nonzero integer \(J\),
+
+\[
+|Z_{j,J}(1/2)|\leq C_J|j|,
+\qquad j\ne0.
+\tag{25}
+\]
+
+No control of the constant as \(|J|\to\infty\) is asserted.
+
+**Proof.** Use the auxiliary modular function \(A_J=\mathcal P_{|J|,J}(\cdot;1/2)\). Its finite smooth continuation is the input from Keller–Maloney (38)–(39); no arithmetic growth bound is presumed. Equations (22) and (24) construct its smooth higher-order Fourier–Laplace part with \(|q_j^{(\geq1)}(e)|\leq C_J\sqrt e\). Its scalar density is bounded near zero.
+
+Subtract the direct seed, the scalar contribution and the higher-order contribution from \(A_J\). The smooth periodic residual has nonzero Fourier coefficients
+
+\[
+R_j(y)=2Z_{j,J}(1/2)\sqrt y\,K_0(2\pi|j|y).
+\tag{26}
+\]
+
+At any fixed height \(t>0\), boundedness of this residual and the positive large-argument asymptotic of \(K_0\) imply
+
+\[
+|Z_{j,J}(1/2)|\leq C_{J,t}\sqrt{|j|}e^{2\pi|j|t}.
+\]
+
+For each desired temperature \(y>0\), choose \(t=y/2\). This first establishes absolute thermal convergence of (23) at every temperature, and smooth convergence after derivatives by taking a smaller \(t\). This is the fixed-height argument already used in [equations (2b)–(2d)](hecke-wave-route.md#baseline); it precedes, and does not assume, a bound at a height depending on \(j\).
+
+The now justified full Fourier expansion gives, uniformly in \(x\),
+
+\[
+A_J(x+iy)=2d(|J|)\sqrt y+O_J(y^{-1/2}),
+\qquad y\longrightarrow\infty.
+\tag{27}
+\]
+
+Indeed, the scalar atom supplies the displayed term, the bounded scalar density supplies the error, and the seed and all nonzero-spin terms decay exponentially. The auxiliary function is not an ordinary \(L^2\) function. On the standard fundamental domain, smoothness and (27) give \(|A_J(x+iY)|\leq C_J\sqrt Y\). Reducing a point \(x+iy\), \(0<y\leq1\), to that domain produces height \(Y\leq1/y\): a nonidentity reduction has \(Y=y/|c\tau+d|^2\leq1/(c^2y)\), while an identity translation leaves \(Y=y\). Modularity yields
+
+\[
+\sup_x|A_J(x+iy)|\leq C_Jy^{-1/2}.
+\tag{28}
+\]
+
+Set \(n=|j|\) and \(y=1/n\). The higher-order spin-\(j\) Fourier coefficient has absolute value at most
+
+\[
+n^{-1/2}\int_n^\infty
+\frac{C_J\sqrt e\,e^{-2\pi e/n}}{\sqrt{e^2-n^2}}\,de
+=C_J\int_1^\infty\frac{\sqrt v\,e^{-2\pi v}}{\sqrt{v^2-1}}\,dv
+=O_J(1).
+\tag{29}
+\]
+
+The direct seed coefficient is at most \(n^{-1/2}\). Comparing (26) with (28) thus bounds \(2|Z_{j,J}(1/2)|n^{-1/2}K_0(2\pi)\) by \(C_J\sqrt n+O_J(1)\), proving (25). \(\square\)
+
+The distinction from a joint arithmetic bound matters. [BOSW, §6.1 after (6.7)](https://arxiv.org/html/1906.04184v2#S6.SS1) uses a polynomial Kloosterman estimate attributed to MWK. [Keller–Maloney, Appendix B, final paragraph and (B14)](https://arxiv.org/pdf/1407.6008v1) calls its full extension conjectural. Lemma 3 supplies only the fixed-input estimate needed here, using smooth modular continuation and explicit ordinary inverse densities. It does not import that conjecture or an \(L^2\) resolvent estimate for \(A_J\).
+
+### Odd spin edge
+
+The negative MWK edge was identified in [BOSW, §6.2](https://arxiv.org/html/1906.04184v2#S6.SS2). Here the full denominator remainder and the continued constant can both be bounded for the compact-repair application. For positive output spin \(j\), put
+
+\[
+A_j=2\pi\sqrt{2aj},\qquad D_j=2\pi\sqrt{2(a-2)j}.
+\]
+
+The exact four-term vacuum combination (10) gives
+
+\[
+\begin{aligned}
+Q_{B,j}:=\lim_{e\downarrow j}q_{B,j}(e)
+=q^{(0)}_{B,j}+2\sum_{s\geq1}\big[&
+(f_{j,0;s}-f_{j,-1;s})(\cosh(A_j/s)-1)\\
+&+(f_{j,0;s}-f_{j,1;s})(\cosh(D_j/s)-1)\big].
+\end{aligned}
+\tag{30}
+\]
+
+Theta atoms do not contribute to this continuous density. Lemma 3 gives \(q^{(0)}_{B,j}=-2[Z_{j,1}(1/2)+Z_{j,-1}(1/2)]=O(j)\). The \(s=1\) differences vanish exactly. For odd \(j\), \(f_{j,0;2}=-1/2\) and \(f_{j,\pm1;2}=1/2\), so the \(s=2\) term is
+
+\[
+-2\cosh(A_j/2)-2\cosh(D_j/2)+4.
+\]
+
+For all \(s\geq3\), use \(\cosh(x/s)-1\leq Cx^2s^{-2}e^{x/3}\) and \(|f|\leq1\). The entire remaining sum is \(O_a(j e^{A_j/3})\). Since \(a>2\) is fixed and \(D_j<A_j\), this proves
+
+\[
+\boxed{
+Q_{B,j}=-\exp\!\left(\pi\sqrt{2aj}\right)
+\,[1+o_a(1)],
+\qquad j\longrightarrow\infty\text{ through odd integers}.
+}
+\tag{31}
+\]
+
+**Proposition 4.** Under (21), \(B_a+\sum_J\int\mathcal P_{E,J}\,d\nu_J(E)\) does not have a nonnegative primary spectral measure.
+
+**Proof.** The finitely many input masses \(\nu_J(\mathbb R)\), together with Lemma 3, bound the repair's zeroth-order edge contribution by \(O_\nu(j)\). Equation (24) bounds its higher-order edge contribution by \(O_\nu(\sqrt j)\). For \(j>M\), there is no direct seed at that output spin. Equation (31) therefore remains the asymptotic edge value of the total continuous density after multiplication by \(w_j\). Locally uniform convergence of the subtracted denominator sum makes that product continuous at \(e=j\), for each fixed \(j\). For every sufficiently large odd \(j\), it is negative on some nonempty interval \((j,j+\delta_j)\). Division by \(w_j(e)>0\) gives a negative absolutely continuous measure there. Discrete theta atoms cannot change its sign as a measure. \(\square\)
+
+No uniform lower bound on \(\delta_j\) is required. Neither the size of the compact support nor its total variation is required to be uniform in central charge. The proposition excludes this entire compact uncensored repair family before any rounding to integer atoms is attempted. It does not exclude noncompact seed distributions, a singular resummation, or an additional independent modular function.
+
+### Necessary censored support
+
+**Corollary 4.1.** Allow instead a real finite-variation compact seed measure with \(E\geq0\) and arbitrary integer input spins, and define its directional deficits on its total-variation support by
+
+\[
+m_+=\sup[-E-J]_+,\qquad m_-=\sup[-E+J]_+.
+\tag{32}
+\]
+
+If its canonical repair of \(B_a\) has a nonnegative primary measure, then \(m_+\geq a/4\) and \(m_-\geq a/4\).
+
+**Proof.** At the positive-spin edge \(e=j\), the second factor in (22) is one. The first becomes a hyperbolic cosine when \(E+J<0\). For output spins beyond the input-spin support, compactness and the subtracted denominator bound now give
+
+\[
+|Q_{\mathrm{repair},j}|
+\leq C_\nu j\exp\!\left(2\pi\sqrt{2m_+j}\right),
+\qquad j\longrightarrow\infty,
+\tag{33}
+\]
+
+including the \(O_\nu(j)\) zeroth-order term. If \(m_+<a/4\), this is exponentially smaller than (31), so the same negative-interval argument applies. At the negative-spin edge, the roles of \(E+J\) and \(E-J\) exchange, giving the condition on \(m_-\). \(\square\)
+
+For physical input weights, \(|J|<E+a\). Compactness attains each positive supremum in (32); since \(E\geq0\), the respective support point has seed twist
+
+\[
+H+\bar H-|H-\bar H|=a+E-|J|
+\leq\frac{3a}{4}=\frac{c-1}{16}.
+\tag{34}
+\]
+
+Thus both input-spin orientations need such support. Equality is not excluded by this argument, and the necessary support condition is not sufficient for positivity. It concerns the signed seed representation, not the actual spectrum of an arbitrary torus partition function. In particular, [BOSW, §5, (5.5)–(5.7) and footnote 11](https://arxiv.org/html/1906.04184v2#S5) explicitly retains uncontrolled corrections and an order-of-limits problem in its proposed general twist bound. Corollary 4.1 does not remove those gaps or prove Conjecture C.
+
 ## Verification record
 
 * The primary formulas were checked against Keller–Maloney v1, especially (51), (72), and (76), and against Li v2 equation (6). The conversion \(e=2t\) includes the density Jacobian and preserves the threshold delta coefficient.
@@ -386,4 +580,5 @@ No globally defined infinite completion with this singular behavior, positive fu
 * The moment pole proof was rechecked here: all \(E\geq0\) seed poles avoid the positive axis, the vacuum residue is nonzero for every \(a>0\), and the scalar continuum is entire before applying the identity theorem.
 * The complete artifact was independently read and accepted. The lead's final review requested explicit inclusion of scalar seeds in the conditional infinite-list argument; their threshold coefficient from (4) is now displayed, completing that quantifier.
 * The distinction between scalar-sector control, fixed-spin semiclassical evidence, and full positivity is explicit. No finite cutoff or formal series is treated as an eligible spectrum.
-* Status: the finite-correction obstruction and the conditional infinite-list statement are accepted within the specified regularization and convergence hypotheses. No complete fixed-margin positive continuous or atomic family is established.
+* The compact-repair extension received independent checks of the full cosine kernel, the auxiliary fixed-input estimate, the odd-spin edge and both censored orientations. The auxiliary smooth continuation is used before the fixed-height argument; the later modular bound is not assumed in proving absolute thermal convergence. Its scalar \(\sqrt y\) term is retained, so no ordinary \(L^2\) assumption or conjectural joint Kloosterman estimate enters.
+* Status: the finite-correction obstruction, conditional infinite-list statement and compact-repair obstruction are accepted within their stated hypotheses. The last result excludes global positivity for compact uncensored seed measures at fixed \(c>25\); it does not exclude general positive references. No complete fixed-margin positive continuous or atomic family is established.

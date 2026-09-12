@@ -1429,3 +1429,57 @@ The recent magic functional bounds the total floor in a negative-effective-centr
 The new evidence closes the proposed absolute residue estimate and the attempted cold domination of a fixed even cusp kernel. It does not close the general cusp or noncuspidal growth problem. Further progress requires a cancellation estimate on the actual completed function that survives the positive-primary action, or an admissible construction with all signs and boundary conditions controlled. No repeated numerical truncation, scalar residue formalism, or changed reference by itself supplies that step. The full Conjecture C objective remains active.
 
 Independent complete review accepted the two mathematical tests and the five-file synthesis. A final source check corrected the description of Dymarsky's bulk/code sum: its general identification with the boundary ensemble remains unproved, and the Ising chiral-primary exclusion does not rely on that identification. The lead directly verified this limitation in the source. The full artifact check passed all 11 fixed input hashes, 94 Markdown files, 708 relative links, seven Python syntax checks and thirteen JSON parses; new internal anchors resolve. The five-path batch updates the source audit and four shared record files, with no new standalone route artifact, executable, numerical output, fixed input or instruction. Explicit paths preserve concurrent work.
+
+## Twenty-seventh continuation: low-band seed equation
+
+The complete entry and source statement were reread before this continuation. The concrete primal test was to construct a positive gapped reference by cancelling a low-energy band of \(B_a=F_{\mathrm{vac}}+6\Theta\) with an ordinary compact Poincaré seed. Independent investigators derived the exact cancellation equation and tested global positivity in parallel. The seed equation must include the theta atoms: a continuous-density correction alone cannot remove them.
+
+Fix a desired shifted gap \(b>0\). For \(|J|<b\), put \(L_J=[|J|,b)\), take a finite signed measure \(\nu_J\) there, and anchor its total mass at \(E=b\):
+
+\[
+f_J=\nu_J-\nu_J(L_J)\delta_b.
+\]
+
+Every input spin has zero total mass. Compactness makes the combined seed \(O(y^{3/2})\) as \(y\downarrow0\), uniformly in \(x\); its ordinary Poincaré sum is locally absolutely convergent. In particular, all induced zeroth-order coefficients, including the induced scalar threshold atoms, cancel before solving for the low band. A possible direct seed atom at zero is instead forced to vanish by the low-band equation. If \(k_{jJ}\) is the higher-order kernel in [equation (22)](spinning-seed-route.md#compact-uncensored-repair), exact cancellation on \(L_j\) is the measure equation
+
+\[
+d\nu_j(e)+
+\left[
+\sum_{|J|<b}\int_{L_J}
+\big(k_{jJ}(e,E)-k_{jJ}(e,b)\big)\,d\nu_J(E)
+\right]de
+=-d\mu_{B,j}(e)|_{L_j}.
+\]
+
+The endpoint compensation therefore belongs in the operator from the outset. Solving an unconstrained equation and then adding a moment correction would change the equation again. No inverse or solution is claimed here.
+
+The induced kernel has no positive-energy atoms. Its direct seed must consequently cancel exactly the baseline's low-band theta atoms:
+
+\[
+\nu_j^{\mathrm{atom}}
+=-6\sum_{\substack{m,n\in\mathbb Z:\ mn=j\\
+0<(m^2+n^2)/2<b}}
+\delta_{(m^2+n^2)/2}.
+\]
+
+For scalar spin this is \(-24\delta_{n^2/2}\) at each positive level below \(b\). Thus a purely continuous seed cannot perform the repair once \(b>1/2\). Positivity also requires the endpoint atom condition
+
+\[
+\mu_{B,j}(\{b\})-\nu_j(L_j)\geq0.
+\]
+
+These are exact necessary conditions, not a positive reference construction. A possible small-band inversion estimate would not address a fixed asymptotic margin, and the global sign obstruction below already decides this compact uncensored family. Further inversion work on that family was stopped.
+
+## Twenty-seventh continuation: global seed positivity test
+
+The [existing seed note](spinning-seed-route.md#compact-uncensored-repair) now contains the full higher-order cosine kernel, a fixed-input Kloosterman estimate and the compact-repair theorem. The scalar convention is \(q_0(e)=e r_0(e)\): the scalar rapidity factor vanishes linearly at zero, while its actual continuous density need not vanish.
+
+The new arithmetic estimate is derived from the smooth auxiliary completion of \((E,J)=(|J|,J)\), at fixed \(J\ne0\). Its explicit higher-order density is bounded by \(C_J\sqrt e/\sqrt{e^2-j^2}\), and the existing fixed-height residual argument first gives all-temperature convergence of the zeroth-order inverse. Only then does its cusp expansion \(2d(|J|)\sqrt y+O_J(y^{-1/2})\) imply a modular bound \(O_J(y^{-1/2})\) at small height. Evaluating the spin-\(j\) Fourier coefficient at \(y=1/|j|\) proves \(Z_{j,J}(1/2)=O_J(|j|)\). The lead independently reconstructed this noncircular bootstrap; both the auxiliary-function subreview and separate synthesis review accepted it. The constants are unrestricted in \(J\), and the auxiliary function is not an ordinary \(L^2\) remainder.
+
+This distinction avoids importing the joint polynomial Kloosterman estimate used after BOSW (6.7), whose full extension KM Appendix B calls conjectural. The lead directly inspected those source passages and BOSW's retained caveats about the proposed general twist bound. The negative vacuum edge itself is a known MWK phenomenon. Here the full denominator remainder and continued constant are bounded for a precise compact seed class: at fixed \(a>2\), its odd-spin rapidity edge is \(-e^{\pi\sqrt{2aj}}[1+o_a(1)]\), whereas every compact finite-variation uncensored repair contributes only \(O_\nu(j)\). Continuity forces an open interval of negative continuous density at every sufficiently large odd spin, unaffected by the theta atoms.
+
+The proof fixes the chosen repair before the spin limit. Arbitrarily large finite support and coefficients depending on central charge do not evade it; no uniform interval width or uniform central-charge estimate is needed. Thus even a solution of the preceding low-band equation would remain a signed reference and would not justify a rounding or integer correction scheme that presupposes positivity.
+
+A separately checked corollary permits compact censored seeds of nonnegative total shifted energy. To have any chance of positivity, their total-variation support needs \(\sup[-E-J]_+\geq a/4\) and \(\sup[-E+J]_+\geq a/4\). Physical seed support therefore reaches twist at most \((c-1)/16\) in both orientations. This is necessary, not sufficient, and equality is unresolved. It is a restriction on the compact representation and supplies no universal twist theorem, complete-class gap bound or admissible counterexample. The full Conjecture C objective remains active.
+
+Independent complete review accepted the six-file batch after clarifying induced versus direct threshold atoms, attributing the cosine kernel to resummation of KM's exact inverse coefficients, and retaining the nonnegative seed-energy hypothesis in the README. The lead also restricted the censored edge estimate to output spins beyond the direct seed support. The full artifact check passed all 11 fixed input hashes, 94 Markdown files, 718 relative links, seven Python syntax checks and thirteen JSON parses; all ten newly added local heading links resolve. The batch updates two existing proof notes and four shared record files. Explicit commit paths preserve concurrent work; no new standalone route note, executable, numerical output, fixed input or instruction is changed.

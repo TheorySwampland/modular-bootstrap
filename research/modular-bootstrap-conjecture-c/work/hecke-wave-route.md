@@ -1,6 +1,6 @@
 # Ordinary primary measure and the cuspidal Hecke wave
 
-Date: 12 September 2026. Scope: [Conjecture C and the full torus spectrum class](../input/statement.md). This note applies the known Lindenstrauss–Venkatesh Hecke–wave annihilator to actual primary spectral measures. It derives an ordinary-measure transport formula, a required low-spin cuspidal defect, and a bounded thermal test forcing an exponential cuspidal norm rate under a fixed violating gap. These necessary conditions apply to the complete torus class. No positive reference with a gap above the threshold is constructed, and no such reference is excluded.
+Date: 12 September 2026. Scope: [Conjecture C and the full torus spectrum class](../input/statement.md). This note applies the known Lindenstrauss–Venkatesh Hecke–wave annihilator to actual primary spectral measures. It derives an ordinary-measure transport formula, a required low-spin cuspidal defect, and a bounded thermal test forcing an exponential cuspidal norm rate under a fixed violating gap. These necessary conditions apply to the complete torus class. No positive reference with a gap above the threshold is constructed. A subsequent [compact seed test](spinning-seed-route.md#compact-uncensored-repair) excludes one proposed repair family; the general existence question remains open.
 
 ## Baseline
 
@@ -64,6 +64,8 @@ For the desired temperature \(y\), choose \(y_0=y/2\). Then
 \]
 
 This is exactly the total thermal variation of the zeroth-order inverse densities. It also gives their smooth convergence after any fixed derivative by choosing a smaller \(y_0\) if necessary. Together with (2a) and the explicit theta sum, it proves the required measure and cusp properties of \(B\). The target hypotheses supply the corresponding properties for its positive measures, hence also for their differences.
+
+The subsequent [fixed-input estimate](spinning-seed-route.md#fixed-input-spin-estimate) strengthens (2c) to \(Z_{j,J}(1/2)=O_J(|j|)\) for each fixed nonzero input spin \(J\), by applying this same convergence argument to the uncensored auxiliary seed \((E,J)=(|J|,J)\) and then using its modular cusp bound. In particular, the vacuum coefficient \(q_j^{(0)}\) is \(O(|j|)\). Constants remain uncontrolled in \(J\); no conjectural joint arithmetic estimate is used. The original argument above remains sufficient for the ordinary-measure construction.
 
 This subtraction is needed at the DPU threshold. On its allowed charges \(c=48k+1\), the Di Ubaldo–Perlmutter reference has scalar threshold multiplicity \(N_0=-6+8d(j_*)\) and multiplicity two at each of \(j=\pm j_*\), where \(j_*=a/4=k\). Therefore \(F_{\rm target}-F_{\rm DPU}\) has leading cusp term \(-\sqrt y[N_0+4\cos(2\pi j_*x)]\) and truncated squared norm \((N_0^2+8)\log Y+o(\log Y)\). It is not an ordinary \(L^2\) correction. Equation (1) removes this issue without using a nonanalytic cutoff. DPU's Appendix C explicitly uses a regulator for its spectral formula; its threshold formula should not be interpreted as an ordinary square-integrable expansion.
 
