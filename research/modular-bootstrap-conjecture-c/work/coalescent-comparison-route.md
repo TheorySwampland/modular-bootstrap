@@ -761,6 +761,8 @@ The proof covers:
 
 It does not establish uniformity when offsets themselves coalesce, packet count grows, seed degrees grow, the central rapidity varies with $a$, or several independently signed seeds occupy one magnitude. Higher iteration polynomials remain outside this theorem. Positive real comparison weights do not provide a modular spectrum or meet the integer-multiplicity and full modular-invariance requirements of a counterexample.
 
+A separately proved [degree extension](coalescent-degree-route.md) retains the same obstruction when \(\max_i(n_i(a)+1)=o(\sqrt a)\). It supplies new uniform amplitude, null-row and mixture estimates; the fixed-degree error rates in this note are not used unchanged in that extension.
+
 The local exponent, operator symbol, centered first row, intrinsic variance, four-null normalization, coefficient isolation, and exact cancellation were independently derived before writing this note. A subsidiary independent review proved the positive finite reserve lemma and finite-$a$ stability. The integer-rounding normalization issue is explicitly resolved in (63).
 
 An independent complete-artifact review accepted the proof on 12 September 2026, checking both rapidity limits, the full signed null row, the reserve construction, actual-label normalization, eventual admissibility, coefficient isolation, and exact lower-coefficient cancellation. Its separate algebra audit verified the conjugated operator and commutator expansion. The accepted scope is precisely the fixed data in the theorem. Display-block separation, consecutive equation tags, and the requested Markdown bullet style were also checked.
