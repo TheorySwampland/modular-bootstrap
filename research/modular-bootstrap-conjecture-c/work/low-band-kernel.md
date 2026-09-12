@@ -8,7 +8,7 @@ This note proves that the low-band equation is a rank-one subtraction from a str
 \sqrt{\frac{\zeta(3)}{4\pi^2\zeta(2)}}<b_*<\frac14.
 \]
 
-Every cutoff \(b\ge1/4\) is consequently invertible. The constant-response denominator \(\mathfrak a_b(P_b^{-1}g_b)\) has only locally finitely many zeros, so a proportional cutoff can also avoid those zeros. Fixed angular-window thermal nulls prove that both full Hilbert-space inverse norms have lower logarithmic growth rate at least \(4\pi\): \(\liminf_{b\to\infty}b^{-1}\log\|P_b^{-1}\|\ge4\pi\) and the same for \(A_b^{-1}\). Thus even a subexponential full-inverse bound is impossible. The actual preprocessed continuum also has no bounded global Gram representative, although every finite-band Riesz representative exists. For the actual source, its full Gram Rayleigh quotient tends to one, but exact thermal crossing null tests show that both its inverse energy and its dual defect energy grow beyond every fixed multiple of its ordinary squared norm. This amplification is uniform over the prescribed proportional-cutoff interval. It also survives [arbitrary scalar subtraction](#amplification-after-scalar-subtraction), including the exact threshold-compatible inverse source, with the original source squared norm retained as the comparison scale. The [linear-degree Laguerre family](#exponential-actual-source-amplification) strengthens this to a positive lower logarithmic rate in \(a\), uniformly in the prescribed cutoff ratio, for the source and defect themselves after arbitrary complex scalar subtraction and with the original source squared norm as denominator. A polynomial bound for \(P_b\) transfers this positive lower rate to the ordinary squared norms of the corresponding inverse vectors. Thus every subexponential upper bound for these normalized actual-source inverse energies or squared inverse-vector norms is excluded. Their growth beyond this lower bound and the exterior sign remain unresolved. These results do not determine the sign of the repair continuum or prove Conjecture C.
+Every cutoff \(b\ge1/4\) is consequently invertible. The constant-response denominator \(\mathfrak a_b(P_b^{-1}g_b)\) has only locally finitely many zeros, so a proportional cutoff can also avoid those zeros. Fixed angular-window thermal nulls prove that both full Hilbert-space inverse norms have lower logarithmic growth rate at least \(4\pi\): \(\liminf_{b\to\infty}b^{-1}\log\|P_b^{-1}\|\ge4\pi\) and the same for \(A_b^{-1}\). The [quantitative compression proof](#exponential-inverse-upper-bound) also gives \(\|P_b^{-1}\|,\|A_b^{-1}\|\le e^{Cb}\) for \(b\ge1\). Both full Hilbert inverses therefore have exponential growth order, with no sharp rate claimed. The actual preprocessed continuum also has no bounded global Gram representative, although every finite-band Riesz representative exists. For the actual source, its full Gram Rayleigh quotient tends to one, but exact thermal crossing null tests show that both its inverse energy and its dual defect energy grow beyond every fixed multiple of its ordinary squared norm. This amplification is uniform over the prescribed proportional-cutoff interval. It also survives [arbitrary scalar subtraction](#amplification-after-scalar-subtraction), including the exact threshold-compatible inverse source, with the original source squared norm retained as the comparison scale. The [linear-degree Laguerre family](#exponential-actual-source-amplification) strengthens this to a positive lower logarithmic rate in \(a\), uniformly in the prescribed cutoff ratio, for the source and defect themselves after arbitrary complex scalar subtraction and with the original source squared norm as denominator. A polynomial bound for \(P_b\) transfers this positive lower rate to the ordinary squared norms of the corresponding inverse vectors. The inverse upper bound proves exponential growth order for the unshifted source and defect on this original-source scale, and for the corresponding infima over scalar subtraction. For a specified shifted source, the upper bound instead uses its own norm; the actual threshold-compatible scalar coefficient remains uncontrolled near zeros of its denominator. The exterior sign remains unresolved. These results do not determine the sign of the repair continuum or prove Conjecture C.
 
 ## Convention
 
@@ -3746,13 +3746,256 @@ These rank-two comparison vectors are Hilbert vectors; no unbounded scalar mass 
 \tag{R157}
 \]
 
-Both ordinary squared-norm ratios therefore have lower logarithmic rate at least \(2\varepsilon\beta_*>0\), uniformly in the cutoff ratio. The inference explicitly uses the polynomial upper bound for \(P_b\); an inverse-energy lower bound alone would not justify it. It supplies no pointwise or exterior sign and no upper bound for either inverse norm.
+Both ordinary squared-norm ratios therefore have lower logarithmic rate at least \(2\varepsilon\beta_*>0\), uniformly in the cutoff ratio. The inference explicitly uses the polynomial upper bound for \(P_b\); an inverse-energy lower bound alone would not justify it. It supplies no pointwise or exterior sign. The following quantitative compression argument gives the complementary upper bound for both full inverse norms.
+
+### Exponential inverse upper bound
+
+#### Statement and norm domain
+
+There is an absolute finite constant \(C\) such that, for every real \(b\ge1\),
+
+\[
+\|P_b^{-1}\|_{\mathcal H_b\to\mathcal H_b}\le e^{Cb}.
+\tag{R158}
+\]
+
+The same upper bound, after enlarging \(C\), holds for \(A_b^{-1}= (I+K_b)^{-1}\). The constant is not optimized or numerically certified. This is a full Hilbert-space upper bound; it does not assert a total-variation inverse bound or control the scalar compatibility quotient near its zeros.
+
+Use
+
+\[
+\mathcal H_b=\bigoplus_{|j|<b}L^2((|j|,b),d\mu_j),
+\quad d\mu_0=de/e,\quad d\mu_j=de/\sqrt{e^2-j^2},
+\]
+
+\[
+P_b=I+R_b,\qquad R_b=K_b+12|g_b\rangle\langle g_b|,
+\quad(g_b)_0(e)=\sqrt e.
+\]
+
+The retained strict-compression theorem gives positivity and invertibility at every finite band. The present proof quantifies its coercivity. The retained joint bound is
+
+\[
+|Q_{jJ}(e,E)|\le C(|jJ|+\sqrt{eE})
+\tag{R159}
+\]
+
+for physical real energies, and also bounds the full rank-corrected kernel \(R\) after enlarging \(C\). Rank-two Hilbert comparison gives
+
+\[
+\|P_B\|\le1+C(B^3+B^2)\le C B^3,\qquad B\ge1.
+\tag{R160}
+\]
+
+Indeed the comparison vectors \(|j|\) and \(\sqrt e\) have squared norms \(2\sum_{1\le j<B}j^2\operatorname{arcosh}(B/j)=O(B^3)\) and \(B+2\sum_{1\le j<B}\sqrt{B^2-j^2}=O(B^2)\). Their scalar components are respectively zero and \(\sqrt e\), so no scalar mass functional is used. These are the estimates proved in (R155)–(R156).
+
+#### A fixed-disk propagation estimate
+
+We use the following elementary one-variable lemma. If \(F\) is holomorphic on \(|z|<1000\) and \(|F|\le M\) there, then
+
+\[
+\sup_{0\le x\le1}|F(x)|
+\le14 M^{2/3}
+\left(\int_{\sqrt2}^{\sqrt3}|F(x)|^2dx\right)^{1/6}.
+\tag{R161}
+\]
+
+The right side is \(14M^{2/3}\|F\|_{L^2(I)}^{1/3}\), where \(I=[\sqrt2,\sqrt3]\). Zero values of either norm are interpreted by continuity; \(M=0\) gives \(F=0\), and observation norm zero forces the same conclusion.
+
+A self-contained polynomial proof is as follows. Shift the standard Legendre basis from \([-1,1]\) to \(I\). The target \([0,1]\) maps into \([-10,10]\). Its normalized basis has exponential evaluation bounds, yielding for a polynomial \(p\) of degree at most \(N\)
+
+\[
+\sup_{[0,1]}|p|\le2\cdot42^N\|p\|_{L^2(I)}.
+\tag{R162}
+\]
+
+Here are the normalization and coefficient details. Put \(\ell=\sqrt3-\sqrt2>1/4\) and \(t(x)=(2x-\sqrt2-\sqrt3)/\ell\). On the target interval \(|t(x)|\le5+2\sqrt6<10\). Rodrigues' definition
+
+\[
+P_k(t)=\frac{1}{2^k k!}\frac{d^k}{dt^k}(t^2-1)^k
+\]
+
+and \(k\) integrations by parts give orthogonality against lower-degree polynomials and squared norm \(2/(2k+1)\). To check the norm, the leading coefficient is \((2k)!/[2^k(k!)^2]\), while \(\int_{-1}^1(1-t^2)^kdt=2^{2k+1}(k!)^2/(2k+1)!\), obtained from its elementary integration-by-parts recurrence. The polynomial recurrence
+
+\[
+(k+1)P_{k+1}=(2k+1)tP_k-kP_{k-1},\qquad P_0=1,\quad P_1=t,
+\]
+
+gives \(|P_k(t)|\le21^k\) on \(|t|\le10\): the induction step is bounded by \(20\cdot21^k+21^{k-1}\le21^{k+1}\). Thus the shifted orthonormal basis \(\phi_k(x)=\sqrt{(2k+1)/\ell}\,P_k(t(x))\) has
+
+\[
+\sup_{[0,1]}\left(\sum_{k=0}^N|\phi_k(x)|^2\right)^{1/2}
+\le \ell^{-1/2}(N+1)21^N\le2\cdot42^N.
+\]
+
+Expanding a complex polynomial in this basis and applying Cauchy–Schwarz proves (R162). The inequality \(N+1\le2^N\) also holds at \(N=0\).
+
+For the Taylor coefficients, Cauchy's inequality on circles of radius \(r<1000\), followed by \(r\uparrow1000\), gives \(|a_k|\le M1000^{-k}\), without any boundary regularity assumption. Taylor truncation at zero therefore has remainder at most \(2M500^{-(N+1)}\) on \(|z|\le2\). Its observation norm is at most that supremum because \(|I|<1\). Combining this with (R162) gives
+
+\[
+\sup_{[0,1]}|F|
+\le2\cdot42^N\delta+M(42/500)^N,
+\qquad \delta=\|F\|_{L^2(I)}.
+\tag{R163}
+\]
+
+Choose \(N=\lfloor\log(M/\delta)/\log500\rfloor\) when \(0<\delta<M\). Put \(\theta=\log(500/42)/\log500\). The first term in (R163) is at most \(2M(\delta/M)^\theta\), and the floor makes the second at most \((500/42)M(\delta/M)^\theta\). Thus the prefactor is at most \(2+500/42<14\). Since \(500^2>42^3\), one has \(\theta>1/3\); weakening to \(1/3\) gives (R161). If \(\delta\ge M\), the trivial target bound suffices. If \(\delta=0\), let \(N\to\infty\) in (R163). There is no unquantified analytic-continuation step.
+
+#### Full complex-energy bound in the correct input domain
+
+Fix \(b\ge1\), \(f\in\mathcal H_b\), \(\|f\|=1\), and let \(m=\langle g_b,f\rangle\), so \(|m|\le\sqrt b\). For each old spin \(|j|<b\), define
+
+\[
+F_j(z)=\sum_{|J|<b}\int_{|J|}^b
+ Q_{jJ}(b z^2,E)f_J(E)d\mu_J(E)
++12\mathbf1_{j=0}\sqrt b\,z\,m.
+\tag{R164}
+\]
+
+On positive real \(z\), this is the complete induced Gram output at energy \(e=bz^2\). Outside the physical spin cone only its entire kernel formula is used; no positivity is asserted there.
+
+For a fixed radius \(R\), the entire cosine factors in the exact kernel have squared arguments bounded by \(C_RbE/s^2\). Using \(|\cos u\cos v-1|\le C(|u|^2+|v|^2)e^{|u|+|v|}\), \(|S(j,J;s)|/s\le1\), \(|j|<b\), and \(E\le b\), the normally convergent higher-order sum is bounded by
+
+\[
+C_R bE\sum_{s\ge1}s^{-2}e^{C_Rb/s}
+\le C_RbE e^{C_Rb},\qquad |z|\le R.
+\tag{R165}
+\]
+
+The continued zeroth term is bounded by \(C|jJ|\le CbE\), including its exact zero when either spin is scalar. Hence (R165), with a changed constant, bounds the entire full \(Q\) kernel. Crucially it contains the factor \(E\), even in the scalar input.
+
+The Hilbert moment needed to integrate it is finite:
+
+\[
+\sum_{|J|<b}\int_{|J|}^b E|f_J(E)|d\mu_J(E)
+\le\left(\sum_{|J|<b}\int_{|J|}^bE^2d\mu_J(E)\right)^{1/2}
+\le Cb^{3/2}.
+\tag{R166}
+\]
+
+The scalar contribution inside the square root is \(b^2/2\); each nonzero-spin integral is at most \(b\int_{|J|}^b E\,dE/w_J(E)=b\sqrt{b^2-J^2}\le b^2\). The finite spin sum proves the bound, uniformly at integer cutoffs. Thus (R164) defines an entire function by local normal domination, and
+
+\[
+\sup_{|z|\le R}|F_j(z)|
+\le C_R b^{5/2}e^{C_Rb}+12bR.
+\tag{R167}
+\]
+
+This proves the complex bound directly on the full Hilbert input domain, without assuming finite unweighted scalar mass.
+
+For nonzero spins set \(H_j=F_j\). The scalar identity \(Q_{0J}(0,E)=0\) implies \(F_0(0)=0\); set \(H_0(z)=F_0(z)/z\), continued analytically at zero. On \(|z|\le1000\), the maximum principle applied to this quotient and (R167) on the boundary gives the same type of bound. Consequently one absolute finite constant \(C_1\) gives
+
+\[
+\sup_{|z|\le1000}|H_j(z)|\le M_b:=e^{C_1b},
+\qquad |j|<b,\quad b\ge1.
+\tag{R168}
+\]
+
+The scalar square-root term in the Gram kernel is exactly why one divides by \(z\). No separate recovery of the scalar moment through an unstable endpoint limit is necessary.
+
+#### Exterior observation from positivity
+
+Write \(q=\langle f,P_bf\rangle\), and extend \(f\) by zero to \(\mathcal H_{3b}\). Compression consistency preserves this quadratic form. Positivity and (R160) imply
+
+\[
+\|P_{3b}f\|^2
+\le\|P_{3b}\|\langle f,P_{3b}f\rangle
+\le Cb^3 q.
+\tag{R169}
+\]
+
+For every old spin on \(2b<e<3b\), the direct vector vanishes and this output is \(F_j(\sqrt{e/b})\). If \(e=bx^2\), \(x\in I\), its physical ordinary weight obeys
+
+\[
+\frac{de}{w_j(e)}
+=\frac{2bx\,dx}{\sqrt{b^2x^4-j^2}}
+\ge\frac{2\,dx}{x}\ge\frac{2\,dx}{\sqrt3}.
+\tag{R170}
+\]
+
+For \(j=0\), the first expression is exactly \(2dx/x\). On the same interval \(|H_0|=|F_0|/x\le|F_0|/\sqrt2\). Discarding the other nonnegative output norms in (R169) therefore gives
+
+\[
+\sum_{|j|<b}\|H_j\|_{L^2(I)}^2\le Cb^3 q.
+\tag{R171}
+\]
+
+The observed interval is common to every old spin and stays physically interior; no division by a small endpoint distance occurs.
+
+#### Return to the low band and coercivity
+
+Apply (R161), (R168), (R171) to each component. Their common bound is
+
+\[
+\sup_{x\in[0,1]}|H_j(x)|
+\le C e^{(2C_1/3)b} b^{1/2}q^{1/6}.
+\tag{R172}
+\]
+
+The nonzero-spin low interval corresponds to \(\sqrt{|j|/b}<x<1\), a subset of the target. Its total ordinary mass is \(\operatorname{arcosh}(b/|j|)\le\log(2b)\). For the scalar output,
+
+\[
+\int_0^b |F_0(\sqrt{e/b})|^2\frac{de}{e}
+=2\int_0^1 x|H_0(x)|^2dx
+\le\sup_{[0,1]}|H_0|^2.
+\tag{R173}
+\]
+
+Thus the scalar singular measure is fully controlled, and summing the at most \(2b+1\) components yields
+
+\[
+\|R_bf\|\le C b\sqrt{\log(2b)}\,e^{(2C_1/3)b}q^{1/6}
+\le e^{C_2b}q^{1/6}.
+\tag{R174}
+\]
+
+Meanwhile \(\|P_bf\|\le Cb^{3/2}\sqrt q\), by the same positive-operator inequality as in (R169). If \(q\le1\), the identity \(f=P_bf-R_bf\), (R174), and \(\sqrt q\le q^{1/6}\) give
+
+\[
+1\le\bigl(Cb^{3/2}+e^{C_2b}\bigr)q^{1/6}
+\le e^{C_3b}q^{1/6}.
+\tag{R175}
+\]
+
+Hence \(q\ge e^{-6C_3b}\). If \(q>1\), the same lower bound is immediate. Homogeneity proves
+
+\[
+\langle f,P_bf\rangle\ge e^{-Cb}\|f\|^2
+\tag{R176}
+\]
+
+for every Hilbert vector and every real \(b\ge1\). This proves (R158). All constants are uniform in the spin set and at integer openings. The proof is a quantitative form of compression plus analyticity, with its complex norm and propagation constants explicitly controlled.
+
+#### Indefinite inverse and actual-source consequence
+
+On \(g_b^\perp\), the operator \(A_b=P_b-12|g_b\rangle\langle g_b|\) has quadratic form at least \(e^{-Cb}\). The codimension-one min–max principle therefore allows at most one spectral value below this lower bound. The retained inertia theorem gives exactly one negative eigenvalue for every \(b\ge1/4\), so all positive spectral values are at least \(e^{-Cb}\).
+
+Its negative eigenvalue is bounded away from zero uniformly for \(b\ge1\). Extend the fixed scalar test from cutoff \(1/4\), whose \(A\) quadratic quotient is strictly negative, to every larger band. This yields an absolute \(\gamma_0>0\) with the lowest eigenvalue at most \(-\gamma_0\). Consequently
+
+\[
+\|A_b^{-1}\|\le\max\{\gamma_0^{-1},e^{Cb}\}\le e^{C'b},\qquad b\ge1.
+\tag{R177}
+\]
+
+No constant-response denominator enters this corollary.
+
+For arbitrary input \(s\in\mathcal H_b\), the upper bounds give
+
+\[
+J_b(s)\le e^{Cb}\|s\|^2,
+\qquad \|P_b^{-1}s\|^2\le e^{2Cb}\|s\|^2.
+\tag{R178}
+\]
+
+At \(b=\kappa a\) in the prescribed compact interval, these give exponential-in-\(a\) upper bounds for the actual unshifted source \(r\). They also bound the unshifted defect on the original source scale, because \(\|\delta\|\le(\|P_b\|+1)\|r\|\le Cb^3\|r\|\), and its polynomial factor is absorbed into the exponential. For infima over scalar subtraction, an upper bound follows by choosing \(\eta=0\). Together with the retained positive exponential lower rates, the corresponding original-source-normalized infima lie between exponentials with positive finite rates. This identifies exponential growth order, not a sharp rate.
+
+The upper bounds in (R178) normalize each arbitrary input by its own norm. They do not give an upper bound uniform over arbitrary \(\eta\) relative to the original \(\|r\|^2\), and they do not bound the actual threshold-compatible scalar coefficient near a zero of its denominator. No pointwise or exterior continuum sign follows.
 
 ## Scope and verification
 
 The subsequent [cutoff-response note](cutoff-response.md) derives exact finite transfer and boundary evolution for the actual threshold-compatible source, including integer-spin openings and low-atom jumps. Its generally nonsymmetric kernel has mixed signs. Fixed-source Gram energy controls a sum of squared responses and does not supply a positive continuum flow.
 
-The operator results isolate the remaining issue for a proportional positive gap. The rank-one formula (3) isolates the indefinite part of \(A_b\), and no large cutoff is exceptional. Theorem 3 also permits choosing a proportional cutoff with nonzero constant-response denominator; it supplies neither its sign nor a quantitative lower bound. The fixed-window estimate (N24) gives lower logarithmic growth rate at least \(4\pi\) for both \(\|P_b^{-1}\|\) and \(\|A_b^{-1}\|\), excluding every subexponential upper bound for either full Hilbert inverse. For the actual vacuum and spinning-pair source, (R48) now proves \(J_b(\rho_L)=\|\rho_L\|^2+J_b((P_b-I)\rho_L)+o(\|\rho_L\|^2)\). The thermal null tests now show that both inverse energies divided by \(\|\rho_L\|^2\) diverge, excluding an approximation of the inverse by the identity at this scale. Equation (R68) further shows that subtraction of any scalar multiple of \(g_b\) from the actual inverse source preserves divergence relative to the original \(\|\rho_L\|^2\). This includes the exact threshold-compatible coefficient wherever its denominator is nonzero. Equation (R134) strengthens the earlier Laguerre bound (R109) to a positive lower logarithmic rate at least \(2\varepsilon\beta_*\) in \(a\), including arbitrary complex scalar subtraction from either the inverse source or the defect itself, uniformly in the prescribed cutoff ratio. Equation (R157) gives the same lower rate for the ordinary squared norms of their positive-Gram inverse vectors, using the proved polynomial upper bound for \(P_b\). Every subexponential upper bound for these ratios to the original source squared norm is therefore excluded. Useful inverse-energy upper bounds must accommodate this exponential growth; constant-response size and exterior-column sign estimates also remain necessary for the repair analysis. Quadratic positivity supplies no pointwise sign for that solution or for the exterior continuum. The full torus-class discreteness and integrality requirements remain separate as well.
+The operator results isolate the remaining issue for a proportional positive gap. The rank-one formula (3) isolates the indefinite part of \(A_b\), and no large cutoff is exceptional. Theorem 3 also permits choosing a proportional cutoff with nonzero constant-response denominator; it supplies neither its sign nor a quantitative lower bound. The fixed-window estimate (N24) gives lower logarithmic growth rate at least \(4\pi\) for both \(\|P_b^{-1}\|\) and \(\|A_b^{-1}\|\), excluding every subexponential upper bound for either full Hilbert inverse. For the actual vacuum and spinning-pair source, (R48) now proves \(J_b(\rho_L)=\|\rho_L\|^2+J_b((P_b-I)\rho_L)+o(\|\rho_L\|^2)\). The thermal null tests now show that both inverse energies divided by \(\|\rho_L\|^2\) diverge, excluding an approximation of the inverse by the identity at this scale. Equation (R68) further shows that subtraction of any scalar multiple of \(g_b\) from the actual inverse source preserves divergence relative to the original \(\|\rho_L\|^2\). This includes the exact threshold-compatible coefficient wherever its denominator is nonzero. Equation (R134) strengthens the earlier Laguerre bound (R109) to a positive lower logarithmic rate at least \(2\varepsilon\beta_*\) in \(a\), including arbitrary complex scalar subtraction from either the inverse source or the defect itself, uniformly in the prescribed cutoff ratio. Equation (R157) gives the same lower rate for the ordinary squared norms of their positive-Gram inverse vectors, using the proved polynomial upper bound for \(P_b\). Every subexponential upper bound for these ratios to the original source squared norm is therefore excluded. Equations (R158) and (R177) now bound both full Hilbert inverses by \(e^{Cb}\). Equation (R178) gives exponential upper bounds for arbitrary inputs normalized by their own norms; combined with (R134) and (R157), it fixes exponential growth order for the unshifted actual source and defect on the original-source scale, and for the corresponding scalar-subtraction infima. It does not control the actual threshold-compatible coefficient near zeros of its denominator. Constant-response size and exterior-column sign estimates remain necessary for the repair analysis. Quadratic positivity supplies no pointwise sign for that solution or for the exterior continuum. The full torus-class discreteness and integrality requirements remain separate as well.
 
 The full-spin constant-response proof was independently reconstructed and reviewed, including its regular Banach domain, real reciprocal kernel on reversed energy intervals, common imaginary integration weight, nonzero continued germ and triangular operator at each integer opening. The lead independently accepted the complete derivation, and a separate review accepted its full integration into this note. The exact parameterized point-pair identity, scalar endpoint continuation, spectral test domain, constant residue and strict-compression argument were independently reconstructed and accepted. The scalar cutoff bracket was independently checked from its cosine inequalities. The explicit Mellin null seed and its lift by ordinary incomplete Eisenstein summation were separately derived and reviewed in full, including the all-spin residual bound. The author read and checked both complete derivations before combining them. A final independent review accepted the complete combined file, including every-spin conditioning and all domain qualifications; it corrected the large-order Bessel estimate to state an additive error relative to its amplitude, without asserting relative control at cosine zeros. The lead independently read and accepted the complete note. After the constant-response addition, the scoped artifact check verified 11 input hashes, one Markdown file, eight relative links, seven Python syntax parses and 13 JSON parses. A separate check verified all seven heading anchors and found no trailing whitespace. No numerical spectral or positivity truncation is used.
 
@@ -3775,3 +4018,5 @@ The quantitative source proof was independently reconstructed before integration
 The Laguerre thermal proof and its complex-height domain estimate were independently reconstructed and accepted before integration. The lead and two separate reviewers accepted the complete retained (R109)–(R132) and all changed opening, handoff and scope statements. The proof includes the scaled absolute moments, complex angular factor at every physical spin edge, ordinary scalar-origin domain, full differentiated balancing coefficient, complete collapsed-kernel mass cancellation and coarse fixed-height correction. Review clarified the ordinary squared norm and the signed scalar moment used for exact cancellation. The scoped check passed 11 input hashes, one Markdown file, 23 relative links, eight Python syntax parses and fourteen JSON parses. Both added heading links, all 195 unique equation tags and their internal references, all 342 display pairs, heading nesting and whitespace passed. No temporary dependency, code or numerical artifact was added. The degree is chosen only after the uniform estimates, and its final Gram denominator uses a positive upper bound. Equation (R109) excludes every polynomial upper bound for the normalized actual-source inverse energies after arbitrary complex scalar subtraction, without a sharp growth order, inverse-energy upper bound or exterior-continuum sign.
 
 The linear-degree Laguerre proof and its complete high-tail domain lemma were independently reconstructed and accepted before integration, including the ordinary inverse-vector corollary. The lead and a separate reviewer accepted the complete retained (R133)–(R157), its source dependencies, and all changed opening, handoff and scope statements. Review checked the fixed linear-degree margins, every physical spin edge, the positive exact scalar packet before signed replacement, its truncated tilted integral, the coarse signed scalar correction and the full mixed defect pairing. The ordinary inverse-vector conclusion separately uses Hilbert comparison vectors at the scalar origin and integer cutoffs to bound \(P_b\). The scoped check passed 11 input hashes, one Markdown file, 23 relative links, eight Python syntax parses and fourteen JSON parses. Both added heading links, all 220 unique equation tags and their internal references, all 381 display pairs, heading nesting and whitespace passed. No temporary dependency, code or numerical artifact was added. The result is a positive lower logarithmic rate for both actual-source inverse energies and ordinary squared inverse-vector norms, uniformly in the cutoff ratio and after arbitrary complex scalar subtraction, normalized by the original source squared norm. No upper growth rate, sharpness or exterior-continuum sign is claimed.
+
+The quantitative compression upper bound and its full polynomial propagation lemma were independently reconstructed and accepted by the lead before integration. A separate reviewer accepted the complete retained (R158)–(R178) and all changed opening, handoff and scope statements. The proof includes the Rodrigues normalization, fixed-disk Taylor propagation, scalar input energy factor, analytic square-root-energy quotient, larger-band positive observation and every low-band endpoint weight. Review separately checked the indefinite codimension-one argument and the distinction between upper bounds normalized by a shifted input's own norm and bounds on the original-source scale after taking an infimum. The scoped check passed 11 input hashes, one Markdown file, 23 relative links, eight Python syntax parses and fourteen JSON parses. All three added heading links, all 241 unique equation tags and their internal references, all 407 display pairs, heading nesting and whitespace passed. No temporary dependency, external observability theorem, code or numerical artifact was added. The full Hilbert inverse norms, the actual unshifted source and defect quantities, and their scalar-subtraction infima now have exponential growth order. The constants are not sharp; the actual scalar compatibility coefficient and exterior-continuum sign remain uncontrolled.
