@@ -1788,3 +1788,82 @@ One denominator-one, frequency-zero channel admits an exact disk Bessel expressi
 The lead independently read the complete temporary and integrated proofs and reconstructed the packet error, Poisson phase, Jacobian, disk coefficient, both null shifts and the Bessel prefactor. The cited DLMF 10.40.1 expansion and its sector condition were inspected directly. Complete independent integration review accepted (A1)–(A18), including the physical-spin qualification. A final prose clarification confines the denominator observation to the computed local mismatch. The result is retained in the existing response note, without a new route artifact or numerical experiment.
 
 Final independent five-path synthesis review accepted the batch after two scope refinements. The needed uniform estimate is sharper than the available absolute bound, and the packet replacement error is compared only with the evaluated channel's envelope, without asserting a relative error for the complete sum. The complete unit check passed all 11 input hashes, 99 Markdown files, 806 relative links, eight Python syntax checks and fourteen JSON parses; all five added heading links resolve. The retained certificate's source digest still matches its saved output. The explicit five-path batch follows release of concurrent ownership and records the first-action proof and four shared summaries. Fixed input, instructions, code and numerical data remain unchanged. The continuation point is a cancellation-controlling estimate for the full continued sum and an actual-source inverse estimate; proportional-cutoff continuum positivity and the complete discrete integer problem remain unresolved.
+
+## Thirty-first continuation: self-dual zero test
+
+The previous continuation made substantive progress in five reviewed commits, ending at `a3d44c9`: constant-response control, exact cutoff transfer, a certified remote-anchor failure, null-seed concentration and the complete first-action representation. The worktree was clean at this continuation's start. The lead reread ENTRY.md and the complete statement and retained the complete-class objective. While the actual-source kernel investigation continues, an independent bounded audit tested a different proposed mechanism: exclude a violating gap by proving that the thermal partition function is zero-free near the complex self-dual locus. The following exact consequence tests whether direct vacuum dominance supplies that premise.
+
+Suppose a hypothetical eligible sequence has \(a=(c-1)/12\to\infty\) and all nonvacuum shifted energies \(E=\Delta-a\ge\kappa a\), for fixed \(\kappa>0\). Put \(v_y=(1-e^{-2\pi y})^2\), \(v=v_1\), and
+
+\[
+F_a(y)=\sqrt y\,e^{2\pi ay}\left[v_y+M_a(y)\right],\qquad
+M_a(y)=\sum_\alpha d_\alpha e^{-2\pi y\Delta_\alpha}.
+\]
+
+Thermal convergence makes this holomorphic on \(\Re y>0\), using the principal square root. The exact thermal identity \(F_a(y)=F_a(1/y)\) extends from real positive \(y\) to that half-plane. Define the finite positive canonical measure
+
+\[
+\nu_a=\frac1v\sum_\alpha d_\alpha e^{-2\pi\Delta_\alpha}
+\delta_{E_\alpha/a}.
+\]
+
+The [exact first-moment identity](thermal-control.md) gives, with \(r=e^{-2\pi}\), \(b_0=1/(4\pi)\) and \(A_a=(a+b_0)v+2r(1-r)\),
+
+\[
+\int\left(x-\frac{b_0}{a}\right)d\nu_a(x)
+=\frac{A_a}{av}=1+O(a^{-1}).
+\]
+
+Since \(x\ge\kappa\), the masses of \(\nu_a\), and hence \(M_a(1)\), are uniformly bounded. Positivity gives \(M_a(u)\le M_a(1)\) for \(u\ge1\). For fixed \(R>0\), set \(y_-=1-R/(2\pi a)>0\) and \(u=1/y_-\). Crossing gives the exponential-moment bound
+
+\[
+\begin{aligned}
+\int e^{Rx}d\nu_a(x)
+&\le\frac{F_a(y_-)}{v e^{2\pi a}\sqrt{y_-}}\\
+&=\sqrt{\frac{u}{y_-}}e^{2\pi a(u-1)}
+\frac{v_u+M_a(u)}v=O_{R,\kappa}(1).
+\end{aligned}
+\]
+
+Here \(a(u-1)=R/(2\pi)+O_R(a^{-1})\). The same bound at a larger \(R\) gives uniform exponential integrability as well as tightness. Along any weakly convergent subsequence \(\nu_a\Rightarrow\nu\), it follows locally uniformly for complex \(z\) that
+
+\[
+f_a(z):=\frac{F_a(1+z/(2\pi a))}{v e^{2\pi a}}
+\longrightarrow e^z+\int e^{-zx}d\nu(x).
+\]
+
+The scaled crossing map is exactly \(z\mapsto-z/(1+z/(2\pi a))\), so the limit is even. Thus the finite measure \(\delta_{-1}+\nu\) has an even bilateral Laplace transform. Uniqueness of Fourier transforms at imaginary \(z\) makes that measure equal to its reflection. Its positive part is supported in \([\kappa,\infty)\); therefore \(\nu=\delta_1\). For \(\kappa>1\) this is already impossible. For the relevant \(0<\kappa\le1\), every subsequential limit is the same, proving
+
+\[
+\boxed{\nu_a\Rightarrow\delta_1,\qquad
+f_a(z)\longrightarrow2\cosh z\ \text{locally uniformly on }\mathbb C,
+\qquad M_a(1)\longrightarrow v.}
+\]
+
+The canonical primary mass concentrates at \(\Delta/a\to2\), which is compatible with a near-C violating gap. This limit does not locate a state at \(\Delta/a\approx1\).
+
+Each fixed simple zero \(z_k=i\pi(k+1/2)\) of \(2\cosh z\) attracts a unique zero \(z_{a,k}\) by Rouché's theorem on a small fixed disk; shrinking that disk gives \(z_{a,k}\to z_k\). Consequently
+
+\[
+y_{a,k}=1+\frac{i(k+1/2)}{2a}+o(a^{-1}),\qquad k\in\mathbb Z\text{ fixed}.
+\]
+
+For the exactly crossing-symmetric sequence, these zeros satisfy \(|y_{a,k}|=1\) for sufficiently large \(a\). Reality and crossing preserve zeros under \(y\mapsto1/\bar y\); in scaled coordinates this is \(z\mapsto-\bar z/(1+\bar z/(2\pi a))\). It takes \(z_{a,k}\) into the same small disk for large \(a\), so uniqueness forces the zero to be fixed by that involution. This statement neither controls \(k\) growing with \(a\) nor a fixed-size arc.
+
+On a fixed nonzero arc \(y=e^{i\theta}\), \(0<|\theta|<\pi/2\), the absolute primary sum samples the real temperature \(\cos\theta<1\). The proved hot thermal law gives an absolute primary-to-vacuum envelope with logarithm \(2\pi a(1/\cos\theta-\cos\theta)+o(a)>0\). Thus that direct absolute estimate does not furnish a small complex remainder; a cancellation-based estimate would be additional work.
+
+Multiplicity quantization alone does not exclude the local zero pattern. For integers \(N\to\infty\), take \(a_N=\log(N/v)/(4\pi)\), \(c_N=12a_N+1\), and one scalar primary \(h=\bar h=a_N\) with multiplicity \(N\), together with the stipulated vacuum. Its canonical measure equals \(\delta_1\) exactly and its scaled function is
+
+\[
+f_N(z)=\sqrt{1+\frac{z}{2\pi a_N}}
+\left[e^z\frac{(1-e^{-2\pi-z/a_N})^2}{v}+e^{-z}\right]
+\longrightarrow2\cosh z.
+\]
+
+This finite integer model satisfies the kinematic spectral conditions and reproduces the fixed-index zero asymptotics. It fails thermal S crossing: as \(y\downarrow0\), \(F_N(y)\sim N\sqrt y\), whereas \(F_N(1/y)\sim y^{-1/2}e^{2\pi a_N/y}\). It is not a modular spectrum, and no exact-circle property is asserted for its zeros.
+
+Complex \(y\) continues both thermal chiral variables together; away from the real axis they are not a conjugate physical torus pair. Integer spin does not make this function periodic in \(\Im y\), since dimensions need not be integers. The conditional zeros therefore give no contradiction to physical positivity. This closes the tested direct vacuum-domination argument. A different complete-class restriction forbidding these zeros would still provide a possible gap-exclusion mechanism; none is established here. General complex-analytic methods and the full-class target remain open.
+
+The investigator, lead and a separate mathematical reviewer checked the complete proof, including exponential uniform integrability, reflection uniqueness, the exact-circle argument and the integer comparison's nonmodularity. The fixed-arc envelope was checked against the retained thermal theorem. No numerical experiment is needed for these conclusions. The actual proportional-cutoff inverse and all-spin continuum sign remain the main construction questions.
+
+Final independent four-path integration review accepted the complete retained proof and summaries. The lead further clarified the logical scope: direct vacuum dominance does not establish the required zero-freeness, while an additional complete-class restriction on these conditional zeros remains possible. The scoped check passed all 11 input hashes, four Markdown files, 426 relative links, eight Python syntax checks and fourteen JSON parses; both added heading links resolve. This explicit four-path batch preserves the concurrent scalar-action and source-Riesz integrations. Fixed input, instructions, code and numerical output remain unchanged. C remains unresolved.

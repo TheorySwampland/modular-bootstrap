@@ -1,6 +1,6 @@
 # Conjecture C: reviewed progress
 
-Date: 12 September 2026, including the thirtieth continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
+Date: 12 September 2026, including the thirty-first continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
 
 ## Target and applicable baseline
 
@@ -61,6 +61,14 @@ There is nevertheless an exact tail estimate. For each prescribed \(N(c)=o(c)\) 
 \]
 
 At \(L=1/3\), this estimate supplies no strictly negative exponential rate. It also supplies no control through orders comparable to an unknown number of retained levels. The complete proof, quantifiers, and independent-review corrections are in [thermal-control.md](../work/thermal-control.md).
+
+A bounded [self-dual zero test](../work/research-log.md#thirty-first-continuation-self-dual-zero-test) gives a conditional transition law. If every shifted energy satisfies \(E\ge\kappa a\), \(\kappa>0\) fixed, then the canonical primary measure \(v_1^{-1}\sum d_\alpha e^{-2\pi\Delta_\alpha}\delta_{E_\alpha/a}\) converges to \(\delta_1\), and
+
+\[
+\frac{F_a(1+z/(2\pi a))}{v_1e^{2\pi a}}\longrightarrow2\cosh z
+\]
+
+locally uniformly in complex \(z\). Each fixed-index zero therefore has \(y_{a,k}=1+i(k+1/2)/(2a)+o(a^{-1})\), and exact thermal crossing places it on \(|y|=1\) for large \(a\). These are complex thermal continuations, not physical conjugate torus parameters. The forced primary mass is at \(\Delta\approx2a\), compatible with a near-C violation. A finite positive integer model reproduces the local pattern while failing S crossing. The direct vacuum-dominance argument does not supply zero-freeness; an additional complete-class restriction would be needed to turn the forced zeros into a contradiction. No admissible sequence or gap exclusion follows here.
 
 ## Rotating control under a violating gap
 

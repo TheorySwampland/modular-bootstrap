@@ -18,7 +18,7 @@ A global reassessment identified excessive investment in restricted functional a
 
 * [Input](input/README.md) contains the fixed statement and source snapshots. It is preserved unchanged.
 * [Research log](work/research-log.md) records decisions, progress, and the next unresolved question.
-* [Thermal control](work/thermal-control.md) gives the exact first-moment identity, uniform vacuum bound, elliptic absolute-mass asymptotic, and quantified tail estimate.
+* [Thermal control](work/thermal-control.md) gives the exact first-moment identity, uniform vacuum bound, elliptic absolute-mass asymptotic, and quantified tail estimate. A bounded [complex zero test](work/research-log.md#thirty-first-continuation-self-dual-zero-test) identifies the missing zero-free requirement in a proposed vacuum-winding argument at the self-dual transition scale.
 * [Rotating control](work/rotating-route.md) derives vacuum control under a violating gap at unequal left and right temperatures, a restricted heavy spin-window entropy law, and exact odd derivative constraints without parity or a twist gap.
 * [Individual spin law](work/spin-sector-integer-route.md) proves a thermal asymptotic at each integer spin proportional to central charge in a restricted temperature and rapidity domain, and bounds the tested integer corrections there.
 * [Extreme spin](work/exterior-transition-route.md) extends the individual-spin law to arbitrary \(|J|/c\to\infty\) at fixed \(0<y<1/2\), retaining the shrinking saddle width; its forced heavy states do not constrain the gap near \(c/12\).
