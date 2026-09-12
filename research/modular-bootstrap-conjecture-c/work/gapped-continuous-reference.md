@@ -1,8 +1,8 @@
-# A positive baseline and a signed gap construction
+# Continuous reference and gap repair
 
-Date: 12 September 2026. Scope: the [complete torus class and Conjecture C](../input/statement.md). This note constructs two ingredients of a proposed continuous reference: a positive modular baseline with a censored spinning pair above the total-energy threshold, and a compact signed seed correction that opens a prescribed low band at generic cutoffs. Their combination has an exactly empty low band and an eventually positive continuum. Positivity at its remaining direct anchor and in a finite intermediate energy region is not established.
+Date: 12 September 2026. Scope: the [complete torus class and Conjecture C](../input/statement.md). This note constructs a positive modular baseline with a censored spinning pair and an exact compact repair of a prescribed low band at generic cutoffs. A positive vacuumless modular reserve permits a strictly positive exterior anchor at every such cutoff. At the fixed cutoff \(b=1/100\), one finite positive anchor suffices to preserve the entire continuum: this gives an actual positive continuous reference with support gap \(a+1/100\), where \(a=(c-1)/12\).
 
-Thus no positive reference with a fixed positive gap margin above \(a=(c-1)/12\), discrete integer spectrum or counterexample to C is claimed. The construction does not impose OPE or higher-genus conditions. Its chosen baseline is parity invariant; that is a construction choice, not a restriction on the target class.
+For cutoffs proportional to \(a\), exact gap cancellation, nonnegative remaining atoms and eventual continuum positivity are established, but the continuum sign in a finite intermediate energy region remains unresolved. No positive reference with a fixed positive asymptotic ratio margin, discrete integer spectrum or counterexample to C is claimed. The construction does not impose OPE or higher-genus conditions. Its chosen baseline is parity invariant; that is a construction choice, not a restriction on the target class.
 
 ## Convention
 
@@ -236,7 +236,7 @@ The final term is the \(s=2\) summand of (12). In particular,
 \tag{17}
 \]
 
-This is a uniform scalar margin, including its limiting value at \(e=0\).
+This is a uniform scalar margin, including its limiting value at \(e=0\). The coefficientwise proof also shows that \(\rho_{C_a,0}(e)\) has nonnegative Taylor coefficients, so this scalar density is nondecreasing on \([0,\infty)\).
 
 ### Nonzero-spin margin
 
@@ -411,7 +411,7 @@ as \(b\) grows.
 
 ## Exact signed cancellation
 
-Consider a modular background whose nonvacuum measure below \(b\) consists of finitely many uncensored atoms, a scalar atom, and a continuum with analytic weighted density as above. It must have no censored direct atom below \(b\): an uncensored repair could not cancel one. The background (10) satisfies this condition whenever \(b<E_0\).
+Consider a modular background whose nonvacuum measure below \(b\) consists of finitely many uncensored atoms, a scalar atom, and a continuum of finite variation on the low band. It must have no censored direct atom below \(b\): an uncensored repair could not cancel one. The background (10) satisfies this condition whenever \(b<E_0\). Inversion on \(X_b\) also permits the integrable scalar density \(e^{-1/2}\) used below; analyticity of the source at zero is not required.
 
 First subtract the Poincaré completion of every known low atom other than the scalar point zero, using its exact coefficient. For (10), these are the finitely many theta atoms below \(b\). This removes their direct atoms, including any at \(e=|j|\ne0\). Their induced continuum and their scalar coefficients (4) must be added to the remaining source.
 
@@ -421,7 +421,7 @@ Write the resulting low source as
 D\delta_{(0,0)}+\rho_L.
 \]
 
-The signed continuum \(\rho_L\) belongs to \(X_b\), and its weighted density has the required scalar zero. Fix \(b\notin\mathcal E\). Define the bounded total-variation functional
+The signed continuum \(\rho_L\) belongs to \(X_b\). Fix \(b\notin\mathcal E\). Define the bounded total-variation functional
 
 \[
 \mathfrak a_b(u)=
@@ -430,7 +430,7 @@ The signed continuum \(\rho_L\) belongs to \(X_b\), and its weighted density has
 \tag{30}
 \]
 
-The same mass functional is not bounded on all of \(\mathcal H_b\). No such assertion is needed: inversion is available on \(X_b\). Equivalently, \(K_bf\) has scalar coordinate \(O(e)\|f\|_{\mathcal H_b}\), so \(\mathfrak a_bK_b\) is bounded on the Hilbert space, and the actual equation \(f=g-K_bf\), with \(g_0(e)=O(e)\), gives finite masses.
+The same mass functional is not bounded on all of \(\mathcal H_b\). No such assertion is needed: inversion is available on \(X_b\). For the analytic source in (10), one can also use the Hilbert formulation: \(K_bf\) has scalar coordinate \(O(e)\|f\|_{\mathcal H_b}\), so \(\mathfrak a_bK_b\) is bounded there, and the actual equation \(f=g-K_bf\), with \(g_0(e)=O(e)\), gives finite masses. The total-variation formulation covers the additional scalar source below directly.
 
 The seed \(\mathcal P_{0,0}\) is zero: its direct and induced scalar atoms cancel and its continuum vanishes. A direct seed at zero is therefore not an independent threshold adjustment. A repair supported only in the low band would have to satisfy
 
@@ -489,33 +489,299 @@ Local finiteness guarantees such a choice, even with rational \(b_K\). It obeys 
 \tag{35}
 \]
 
-For sufficiently large \(c_K=12a_K+1\), this is at least \((1/12+1/9600)c_K\). The assertion is about signed spectra. It supplies no uniform bound on the inverse or seed variation and does not claim that a preassigned arithmetic sequence of cutoffs avoids \(\mathcal E\).
+For sufficiently large \(c_K=12a_K+1\), this is at least \((1/12+1/9600)c_K\). The positive-anchor construction below strengthens these signed references to have nonnegative remaining atoms. Their continuum can still be signed. No uniform bound on the inverse or seed variation is supplied, and a preassigned arithmetic sequence of cutoffs need not avoid \(\mathcal E\).
+
+## Positive scalar anchor
+
+**Proposition 3.** Fix \(b\notin\mathcal E\). Every positive modular baseline satisfying the low-band hypothesis can be enlarged by a positive vacuumless modular reserve so that the exact repair (33) has \(\alpha>0\). All remaining atoms are then nonnegative. No assertion about the sign of the repaired continuum follows from this proposition alone.
+
+### Large scalar input
+
+Let \(g_b\in X_b\) have scalar density \(e^{-1/2}\) on \((0,b)\), with every nonzero-spin component zero. Define
+
+\[
+L_b=-\mathfrak a_b(A_b^{-1}g_b).
+\]
+
+For real \(M\to+\infty\),
+
+\[
+\frac{k_M}{\sqrt M}\longrightarrow-12g_b
+\quad\hbox{in }X_b,
+\qquad
+\frac{h_b(M)}{\sqrt M}\longrightarrow-12L_b.
+\tag{36}
+\]
+
+Here is a direct proof, including the normalization. The scalar kernel is
+
+\[
+Q_{00}(e,M)
+=-2\sum_{s\ge1}\frac{\phi(s)}s
+\sin^2\!\left(\frac{2\pi\sqrt{Me}}s\right).
+\tag{37}
+\]
+
+Möbius inversion gives
+
+\[
+\sum_{s\le x}\frac{\phi(s)}s
+=\frac{x}{\zeta(2)}+O(\log(2+x)).
+\]
+
+Put \(t=2\pi\sqrt{Me}\). On a fixed compact subinterval of \((0,\infty)\), the weighted Riemann sums in \(s/t\) therefore converge to the integral with constant weight \(1/\zeta(2)\). The omitted range \(s<\epsilon t\) contributes at most \(\epsilon t\), and the range \(s>Rt\) contributes at most \(Ct/R\), since \(\phi(s)/s\le1\) and \(\sin^2(t/s)\le t^2/s^2\). Letting \(\epsilon\downarrow0\) and \(R\to\infty\) proves
+
+\[
+\frac1t\sum_{s\ge1}\frac{\phi(s)}s\sin^2(t/s)
+\longrightarrow
+\frac1{\zeta(2)}\int_0^\infty\sin^2(1/u)\,du
+=\frac3\pi.
+\]
+
+The last integral is \(\int_0^\infty\sin^2 v\,dv/v^2=\pi/2\). Integration by parts and an exponential damping of \(\sin(2v)/v\) give this value. Equation (37) now yields \(Q_{00}(e,M)/\sqrt M\to-12\sqrt e\) at every fixed \(e>0\). Bound (3) dominates the corresponding scalar densities by \(Ce^{-1/2}\), which is integrable on \((0,b)\). Dominated convergence proves the scalar total-variation limit.
+
+For each fixed nonzero output spin, the continued constant is zero and
+
+\[
+|S(j,0;s)|=|c_s(j)|\le\sigma_1(|j|).
+\]
+
+The bracket in (2) is bounded by \(\min(2,C_bM/s^2)\) on \(|j|\le e\le b\). Summing with the remaining \(1/s\) gives \(Q_{j0}(e,M)=O_b(\log(2+M))\), uniformly there. Only finitely many such spins occur, and \(\int_{|j|}^b de/w_j(e)\) is finite. Their total-variation contribution divided by \(\sqrt M\) tends to zero. Applying the bounded inverse and scalar mass functional proves the second limit in (36). No estimate uniform in growing \(b\) is asserted.
+
+For \(0<E<b\), the point mass \(\delta_E\) is a scalar element of \(X_b\), and \(k_E=K_b\delta_E\). The identity \(A_b^{-1}K_b=I-A_b^{-1}\), together with \(\mathfrak a_b(\delta_E)=-1\), gives
+
+\[
+h_b(E)=\mathfrak a_b(A_b^{-1}\delta_E),
+\qquad
+L_b=-\int_0^b h_b(E)\frac{dE}{\sqrt E}.
+\tag{38}
+\]
+
+The second identity does not require a Bochner integral of \(E\mapsto\delta_E\) in total variation, which would be invalid. Use instead \(A_b^{-1}=I-A_b^{-1}K_b\): the map \(E\mapsto k_E\) is norm-continuous, its integral against \(E^{-1/2}dE\) equals \(K_bg_b\), and boundedness permits application of \(A_b^{-1}\) and \(\mathfrak a_b\). The identity term integrates by the definition of scalar mass. Although the weighted scalar density of \(g_b\) is \(\sqrt e\), it belongs to \(X_b\) and \(\mathcal H_b\); compactness only requires analyticity of the kernel image.
+
+### Constant reserve
+
+The constant reduced modular function \(F=1\) has the positive ordinary primary measure
+
+\[
+d\mu_{\rm const,0}(e)=\sqrt2\,e^{-1/2}de,
+\qquad e>0,
+\tag{39}
+\]
+
+because \(\sqrt y\int_0^\infty\sqrt2 e^{-1/2}e^{-2\pi ye}de=1\). It has no atom, vacuum or nonzero spin, and its physical weights are strictly positive. Its scalar compatibility is \(\sqrt2L_b\).
+
+If \(L_b\ne0\), choose sufficiently large \(M>b\) so that \(h_b(M)\) has sign \(-L_b\), by (36). If the original compatibility is \(\ell\), adding \(tF_{\rm const}\), \(t\ge0\), changes it to \(\ell+t\sqrt2L_b\). For sufficiently large \(t\) this has sign \(L_b\). Formula (33) then gives \(\alpha>0\).
+
+### Theta reserve
+
+Suppose \(L_b=0\). Use the positive circle theta reserve
+
+\[
+F_R(\tau)=\sqrt y\sum_{p,q\in\mathbb Z}
+\exp\!\left[-\pi y\left(\frac{p^2}{R^2}+q^2R^2\right)+2\pi i pqx\right],
+\qquad R>0.
+\tag{40}
+\]
+
+Its primary labels are \(E_{p,q}=(p^2/R^2+q^2R^2)/2\) and \(J_{p,q}=pq\), so \(E_{p,q}\ge|J_{p,q}|\). The Gaussian sum is locally normally convergent with a positive locally finite atomic primary measure and absolute thermal convergence. Poisson summation proves \(S\) invariance, and integer \(pq\) proves \(T\) invariance. Its atom at \(E=0\) is a nonvacuum primary at \(h=\bar h=a/2>0\); the exact vacuum is unchanged.
+
+Take \(R>\sqrt{2b}\) and avoid \(R\sqrt{2b}\in\mathbb Z\). Every term with \(q\ne0\) then lies above the low band. Apart from the scalar threshold atom, its entire low spectrum consists of scalar atoms at \(p^2/(2R^2)\), with multiplicity two for \(1\le p<R\sqrt{2b}\). Equation (38) gives its compatibility
+
+\[
+\ell_R=1-2\sum_{1\le p<R\sqrt{2b}}
+h_b\!\left(\frac{p^2}{2R^2}\right).
+\tag{41}
+\]
+
+This calculation can be done directly with the finite atomic source in \(X_b\), or after the prescribed low-atom preprocessing. In the latter form, each subtracted scalar atom raises the threshold source by its multiplicity and subtracts its induced continuum; (38) gives the same formula.
+
+Put \(B=\sqrt{2b}\), \(f(x)=h_b(x^2/2)\), and \(\vartheta=\{RB\}\in(0,1)\). Then \(f\) is even and entire, \(f(0)=-1\), and
+
+\[
+\int_0^B f(x)dx=-L_b/\sqrt2=0.
+\]
+
+Let \(r\ge0\) be the least integer with \(f^{(r)}(B)\ne0\). Such an integer exists by the identity theorem. Euler–Maclaurin summation at the noninteger endpoint gives
+
+\[
+\ell_R=
+\frac{2(-1)^{r+2}}{(r+1)!}
+B_{r+1}(\vartheta)f^{(r)}(B)R^{-r}
+O_b(R^{-r-1}),
+\tag{42}
+\]
+
+where \(B_k\) is the Bernoulli polynomial. To verify the endpoint formula, the upper contribution of derivative order \(k-1\) to \(\sum_{1\le p<RB}f(p/R)\) is \((-1)^kB_k(\vartheta)R^{1-k}f^{(k-1)}(B)/k!\). This follows by Taylor expanding the usual Euler–Maclaurin upper endpoint \(\lfloor RB\rfloor/R=B-\vartheta/R\). The lower endpoint contributes \(-f(0)/2\); all further lower odd derivatives vanish because \(f\) is even. The integral is zero, the constant cancels the one in (41), and the first nonzero upper term has \(k=r+1\). Using the formula two orders beyond that term bounds the remainder as displayed, uniformly for \(\vartheta\) in a fixed compact subset of \((0,1)\).
+
+Every nonconstant Bernoulli polynomial has zero integral on \([0,1]\), and hence takes both signs in \((0,1)\). Choose two phases \(\vartheta_+,\vartheta_-\) giving opposite signs, and radii \(R_n^\pm=(n+\vartheta_\pm)/B\). Equation (42) proves that \(\ell_{R_n^+}\) and \(\ell_{R_n^-}\) have opposite strict signs for all sufficiently large \(n\).
+
+Choose any \(M>b\) with \(h_b(M)\ne0\), and a radius whose compatibility has the opposite sign. Adding a sufficiently large positive multiple \(tF_R\) makes the total compatibility have that opposite sign as well. Formula (33) again gives \(\alpha>0\), proving Proposition 3.
+
+Both reserves have positive primary measures and no censored atom. Their finitely many low atoms are removed exactly, their high atoms remain positive, and the compact correction introduces only the positive anchor above the band. Their positive continuum, when present, does not weaken the established eventual tail margin. The coefficients \(t\) and \(\alpha\) need only be positive real numbers. No bound uniform in \(a\), \(b\), the inverse norm or the reserve scale has been established.
+
+## Positive fixed-cutoff construction
+
+**Proposition 4.** For every sufficiently large \(K\), fix
+
+\[
+b=\frac1{100},\qquad M=2b=\frac1{50},\qquad a=\frac{100K}{31}.
+\tag{43}
+\]
+
+There is a compact scalar seed correction and one strictly positive scalar anchor at \(M\) whose completion, added to \(C_a\), has a nonnegative full primary measure and exactly empty nonvacuum band \(e<b\). Its scalar continuum is strictly positive for every \(e>b\), and its nonzero-spin continuum is strictly positive for every \(e>|j|\). The infimum of the nonvacuum support is exactly \(a+1/100\). No reserve from Proposition 3 is needed here.
+
+### Scalar repair
+
+The scalar kernel in (37) can also be written
+
+\[
+k_{00}(e,E)=\frac1e\sum_{s\ge1}\frac{\phi(s)}s
+\left[\cos\!\left(\frac{4\pi\sqrt{Ee}}s\right)-1\right]\le0.
+\]
+
+For all real \(e,E\ge0\), with the continuous limit at \(e=0\), \(1-\cos x\le x^2/2\) gives
+
+\[
+|k_{00}(e,E)|\le C_0E,
+\qquad C_0=8\pi^2\frac{\zeta(2)}{\zeta(3)}<160=:C.
+\tag{44}
+\]
+
+For example, \(\pi^2<10\), \(\zeta(2)<5/3\) and \(\zeta(3)>1\) suffice for the final bound. Since \(b<1\), the low band contains only spin zero. The operator \(T=-K_b\) preserves positivity on finite scalar measures and satisfies \(\|T\|\le Cb^2=:\theta=0.016\). Therefore
+
+\[
+R=(I-T)^{-1}=\sum_{n\ge0}T^n\ge0,
+\qquad \|R\|\le\frac1{1-\theta}<\frac43.
+\tag{45}
+\]
+
+This explicitly proves invertibility at the chosen cutoff.
+
+Write \(r_a(e)=\rho_{C_a,0}(e)\) and \(r_b=r_a(b)\). The coefficientwise argument preceding (17) proves that \(r_a\) is nondecreasing. Thus
+
+\[
+\|\rho_L\|_{\rm TV}=\int_0^b r_a(e)de\le b r_b,
+\qquad r_a(e)\ge r_b\quad(e\ge b).
+\]
+
+The only low atom is the scalar threshold atom \(D_a=4d(K)\). The baseline theta spectrum has its first nonzero shifted energy at \(1/2>b\), and the censored pair has direct energy \(E_0=a/100>b\) for large \(a\). Since \(d(K)\le2\sqrt K\), (17) gives
+
+\[
+D_a\le8\sqrt{31a/100}
+\le b\frac25\pi^2(a-2)\le b r_b
+\tag{46}
+\]
+
+for all sufficiently large \(a\).
+
+Let \(m\) denote scalar total mass. Positivity of \(R\) and negativity of \(k_M\) give \(h_b(M)=-1+m(Rk_M)\le-1\). Set
+
+\[
+\alpha=\frac{D_a+m(R\rho_L)}{1-m(Rk_M)}>0,
+\qquad u=-R(\rho_L+\alpha k_M).
+\tag{47}
+\]
+
+Then \((I+K_b)u+\rho_L+\alpha k_M=0\) and \(D_a-\alpha-m(u)=0\), so \(C_a+\mathcal P_u+\alpha\mathcal P_{M,0}\) has neither low continuum nor scalar threshold atom. The low measure \(u\) is absolutely continuous: its source is, and \(K_b\) maps measures to continuous densities. It introduces no direct atom at \(b\).
+
+Equations (45) and (46) imply \(0<\alpha<3b r_b\). Since \(\|k_M\|\le CMb=2\theta\),
+
+\[
+0<\alpha<3b r_b,
+\qquad
+\|u\|\le\frac{b r_b+2\theta\alpha}{1-\theta}
+<\frac{1+6\theta}{1-\theta}b r_b<2b r_b.
+\tag{48}
+\]
+
+All uncancelled direct atoms are positive: those of the original baseline and the new anchor. The direct measure below \(b\) cancels exactly with the induced continuum.
+
+### Uniform exterior margin
+
+For every scalar energy \(e\ge b\), the global kernel bound (44) and (48) give
+
+\[
+\left|\int_0^b k_{00}(e,E)du(E)+\alpha k_{00}(e,M)\right|
+\le C\bigl(b\|u\|+M\alpha\bigr)
+<8Cb^2r_b=0.128r_b.
+\tag{49}
+\]
+
+Since \(r_a(e)\ge r_b\), the repaired scalar density is at least \(0.872r_a(e)>r_a(e)/2>0\), uniformly on the entire exterior scalar interval.
+
+For the nonzero-spin estimate, first establish the full-denominator upper bound
+
+\[
+r_b\le C_ba\exp(4\pi\sqrt{ab}).
+\tag{50}
+\]
+
+Put \(t=2\pi\sqrt{ab}\) and \(0<r=\sqrt{1-2/a}\le1\) in (11). The bounds \(\phi(s)/s\le1\), \(|\mu(s)|/s\le1\), \(\sinh^2x\le x^2e^{2x}\) and \(\cosh x\cosh(rx)-1\le Cx^2e^{2x}\) show that the absolute vacuum sum is at most \(Ct^2e^{2t}\sum s^{-2}\). For the pair, \(|c_s(K)|/s\le1\) and
+
+\[
+|\cosh(\sqrt\eta x)\cos(\sqrt{\eta+2\kappa_0}x)-1|
+\le Cx^2e^{\sqrt\eta x}.
+\]
+
+Indeed split the bracket into \((\cosh(\sqrt\eta x)-1)\cos(\sqrt{\eta+2\kappa_0}x)\) and \(\cos(\sqrt{\eta+2\kappa_0}x)-1\), and use their quadratic bounds. The full pair sum is at most \(Ct^2e^{\sqrt\eta t}\sum s^{-2}\). Multiplication by \(4/b\), using \(t^2=4\pi^2ab\), proves (50), with a constant independent of \(K\). The theta measure has no continuum.
+
+Both correction inputs have spin zero, so their continued zeroth numerator vanishes exactly. Equation (8) and (48) consequently give
+
+\[
+|q_{{\rm repair},j}(e)|
+\le C\sqrt e\bigl(\sqrt b\|u\|+\sqrt M\alpha\bigr)
+\le C_b r_b\sqrt e,
+\qquad e\ge|j|\ge1.
+\tag{51}
+\]
+
+By (24) and (50), its ratio to the positive baseline numerator is at most
+
+\[
+C_ba^{5/2}\sqrt e\,
+\exp\!\left[2\pi\sqrt a\left(2\sqrt b-\sqrt{0.59e}\right)\right].
+\tag{52}
+\]
+
+For large \(a\), the function \(x\exp(-2\pi\sqrt{0.59a}\,x)\) decreases on \(x\ge1\). Since \(2\sqrt b=0.2<\sqrt{0.59}\), the supremum of (52) over \(e\ge1\) tends to zero. It is below \(1/2\) for all sufficiently large \(a\), simultaneously for every integer spin and exterior energy, including the continuous numerator limit at each nonzero-spin edge. This proves Proposition 4 without a spin cutoff.
+
+The complete positive measure retains the exact unit vacuum, strictly positive nonvacuum chiral weights, integral spins, full \(S,T\) invariance and absolute thermal convergence at every positive height. Because its scalar continuum is positive immediately to the right of \(b\), its nonvacuum support has infimum exactly
+
+\[
+a+\frac1{100}=\frac c{12}-\frac{11}{150}.
+\]
+
+This infimum need not be attained as an eigenvalue. The continuum and possibly nonintegral anchor coefficient keep this reference outside \(\mathcal T_c\). Its gap lies below \(c/12\), and its additive improvement over the shifted threshold supplies no positive asymptotic ratio margin.
 
 ## Remaining positivity problem
 
-For each constructed signed reference, let \(\nu\) denote its complete uncensored repair, including the finite low-atom subtraction. Beyond the largest direct seed energy, (8) and (24) prove positive continuum whenever
+For each constructed signed reference, let \(\nu\) denote its complete compact uncensored repair, including the finite low-atom subtraction. Beyond the largest energy in this direct correction, (8) and (24) prove positive continuum whenever
 
 \[
 c_*\,a^{-3/2}
 \exp\!\left(2\pi\sqrt{\frac{59}{100}ae}\right)
 >C_\nu(e+\sqrt e).
-\tag{36}
+\tag{53}
 \]
 
 For each fixed \(a\) and its fixed repair this holds at every sufficiently large \(e\), uniformly over all output spins. Thus any remaining negative continuum is confined to a finite energy region. No uniform upper bound on the endpoint of that region divided by \(a\) follows.
 
-Three concrete sign issues remain.
+Proposition 3 removes the remaining direct-atom sign issue, and Proposition 4 supplies a fully positive coupling at the fixed cutoff \(b=1/100\). For the proportional cutoffs in (34), two continuum conditions remain.
 
-* The anchor coefficient \(\alpha\) in (33) has no established sign. If it is negative, its direct atom at \((M,0)\) must be absorbed by existing positive mass at exactly that weight; a positive continuum cannot do this.
 * For \(|j|<b\), low cancellation gives \(u_{L,j}(e)=-\rho_{{\rm induced},j}(e)\) below \(b\), after all background and repair terms are included. The induced weighted density is analytic through \(b\). Positivity immediately above \(b\) therefore requires \(u_{L,j}(b^-)\le0\). Fredholm inversion does not establish this inequality.
-* Between the gap and the eventual tail in (36), the continuum sign needs a further estimate. The inverse norm and the exterior action of the solved seed both enter; a large absolute upper bound on their size is not evidence of actual negative density.
+* Between the gap and the eventual tail in (53), the continuum sign needs a further estimate. The inverse norm and the exterior action of the solved seed both enter; a large absolute upper bound on their size is not evidence of actual negative density.
 
-Spinwise zero-moment endpoint compensation changes \(A_b\) by a finite-rank operator. It can remove some induced zeroth terms, but it neither inherits Proposition 2 without proof nor supplies the missing direct-anchor signs.
+Spinwise zero-moment endpoint compensation changes \(A_b\) by a finite-rank operator. It can remove some induced zeroth terms, but it neither inherits Proposition 2 without proof nor supplies these continuum inequalities.
 
-The positive baseline and exact signed cancellation are established ingredients. Their positive coupling at a fixed asymptotic margin remains unresolved, and even a positive continuous coupling would still require a separate discrete integer-spectrum construction for C.
+The scalar proof of Proposition 4 uses a small cutoff with only one spin sector, a positivity-preserving Neumann inverse and a global scalar kernel bound. These estimates do not extend to \(b\asymp a\) as stated. Positive coupling at a fixed asymptotic ratio margin remains unresolved; even such a continuous coupling would still require a separate discrete integer-spectrum construction for C.
 
 ## Verification
 
 The fixed-input arithmetic estimate is inherited from the independently reviewed seed note. The Selberg reduction, scalar coefficient comparison and nonzero-spin two-region argument were independently reconstructed during this investigation. The low-band kernel, Hilbert and total-variation correspondence, strict cutoff monotonicity and scalar compatibility also received independent subagent checks.
 
-A complete independent review accepted the combined written proof, including the joint arithmetic bound, both uniform spin regions, the scalar coefficient margin, the generic-cutoff and anchor construction, the fixed signed margin and the remaining positivity qualifications. A separate comparison with the detailed positive-baseline derivation caught a missing addition sign in the transcription of (8); it was corrected before complete review. The lead independently read and accepted the full note. Local paths, display delimiters and spacing, and whitespace were checked. No finite spin cutoff, numerical positivity scan or conjectural arithmetic estimate is used.
+A complete independent review accepted the original baseline and signed-gap proof. A comparison with the detailed baseline derivation caught a missing addition sign in the transcription of (8); it was corrected before that review.
+
+The positive-anchor limit, its scalar normalization, the constant and theta reserve argument, and the endpoint Bernoulli signs received independent derivations and complete proof reviews. Two independent branches checked the fixed-cutoff construction, including the exact \(b=0.01\), \(M=0.02\) constants, the global scalar loss below \(0.128r_b\), the full-denominator scalar upper bound and the uniform nonzero-spin comparison. The lead independently accepted these complete derivations.
+
+A final independent review accepted this integrated note and its shared summaries, including the finite-variation source formulation, all atom bookkeeping, exact support infimum and unresolved proportional-cutoff qualification. Sequential equation labels, local paths, display delimiters and spacing, and whitespace were checked. No finite spin cutoff, numerical positivity scan or conjectural arithmetic estimate is used.
