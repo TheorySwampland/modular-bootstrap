@@ -10,7 +10,9 @@ The target is
 
 ## Status
 
-The [reviewed result](output/result.md) records ongoing progress on 2026-09-12. Conjecture C remains unresolved. The work includes exact high-order modular constraints, reviewed obstructions to simple functional families, angular consequences of a hypothetical counterexample, and numerical candidate searches with explicit failed checks.
+The [reviewed result](output/result.md) records ongoing progress on 2026-09-12. Conjecture C remains unresolved: no complete-class proof or admissible fixed-margin counterexample has been established. The verified literature bound remains stronger than the new radial certificates.
+
+A global reassessment identified excessive investment in restricted functional and compensation families. Their completed results are retained, and further variants are paused. Current priorities are the missing physical upper estimate for the modular remainder and exact integer feasibility with a shared boundary-control schedule. Neither requirement has been proved; the [handoff](output/result.md#remaining-gap-and-next-direction) states the next evidentiary requirements.
 
 ## Record
 
@@ -60,6 +62,7 @@ The [reviewed result](output/result.md) records ongoing progress on 2026-09-12. 
 * [Conditioning experiment](work/elliptic-conditioning.md) improves the high-order numerical basis and independently rejects the resulting candidates at 80-digit precision.
 * [Fixed-subspace cut experiment](work/elliptic-cut.md) adds the negative points without changing coefficient coordinates and removes the degree-48 trial's apparent positive vacuum action.
 * [Crossing completeness](work/crossing-completeness.md) reconstructs global modularity from local crossing and one thermal moment, and proves completeness of the hierarchy for a closed positive-measure relaxation.
+* [Global primal reassessment](work/global-primal-reassessment.md) gives an exact shared-schedule criterion preserving strict chiral exclusion, and a high-gap finite-jet family that exposes the missing boundary uniformity; neither result supplies full-class feasibility.
 * [Fixed finite jet](work/finite-jet-route.md) constructs exact positive integer witnesses for every fixed order of the full mixed \(S\)-jet and proves sharp supremal gap slope \(1/6\) at every fixed order at least three.
 * [Growing modular jet](work/growing-jet-route.md) gives a uniform explicit gap-loss bound in a small linear order range and proves sharp integer-relaxation slope \(1/6\) for every sublinear derivative schedule eventually at least three.
 * [Linear reference moment](work/linear-jet-moment-route.md) bounds the support floor when every moment of the continuous vacuum reference is fixed at linear order, supplies a real-spin quadrature lower bound, and shows why these localizers do not bound the actual modular jet.
