@@ -669,6 +669,103 @@ Thus a polynomial Hilbert-space inverse bound is impossible even after selecting
 
 The [cutoff-dependent null-family analysis](null-seed-concentration.md) tests a stronger estimate using the same absolute moment \(T_b\). For exact Laguerre null seeds of degree at most \(2N\), it proves \(T_b(f)\ge c b^{1/4}(N+1)^{-1/2}e^{-C\sqrt b}\|f\|\). Thus subexponential degree growth cannot produce an \(e^{-\gamma b}\) residual certificate by making the right side of the absolute-tail estimate (N15) that small. This is a lower bound on the omitted absolute moment, not on the actual residual after oscillatory cancellations. The finite-band compressions are not conjugated by the arithmetic dilation used in that proof.
 
+### Complementary-tail Gram bound
+
+Put \(A=2\pi\sqrt2\), and retain the fixed real scalar seed \(f\) in (N4). Differentiating its leading Bose term gives the sharper asymptotic
+
+\[
+f(E)=-\frac{A^5}{32\pi}E^{5/2}e^{-A\sqrt E}(1+O(E^{-1/2})).
+\tag{N18}
+\]
+
+Indeed \(D=(x/2)\partial_x\), so the highest term of \(D^4(xe^{-x})\) is \(x^5e^{-x}/16\), and the \(-D^2/4\) term has lower degree. Terms of the Bose sum with index at least two are exponentially smaller with their first four derivatives.
+
+The [full scalar estimate](cutoff-response.md#scalar-kernel), equation (B7), now improves the quadratic test. Extend \(P=I+Q+12g\otimes g\) as a quadratic form to the exponentially decaying scalar functions used below. Every integral is absolutely convergent by (N2), (N5), and \(F(1/2)=0\). This notation does not assert a bounded operator on an unbounded energy band. Let \(v_b=\mathbf1_{(0,b)}f\), \(w_b=\mathbf1_{(b,\infty)}f\), with zero nonzero-spin components. The full null identity and the zero scalar moment give \(Pf=0\). Pairing first with \(v_b\) and then with \(w_b\) gives
+
+\[
+0<\langle v_b,P_bv_b\rangle
+=\mathcal P(w_b,w_b).
+\tag{N19}
+\]
+
+Here \(v_b\in\mathcal H_b\), while \(w_b\in L^2((b,\infty),dE/E)\) has unbounded support. The mixed scalar form is absolutely convergent, so its identities remain legitimate despite the jumps at the cutoff. Strict positivity is the existing finite-band theorem and \(v_b\ne0\).
+
+Writing \(R_{00}=Q_{00}+12\sqrt{eE}\), (B7) implies, for \(e,E\ge b\ge1\),
+
+\[
+|R_{00}(e,E)|\le C(eE)^{1/4}\log(2+eE).
+\]
+
+The exponential tail estimates are
+
+\[
+\begin{aligned}
+\|w_b\|^2&\le C b^{9/2}e^{-2A\sqrt b},\\
+I_0(b):=\int_b^\infty E^{-3/4}|f(E)|\,dE
+&\le C b^{9/4}e^{-A\sqrt b},\\
+I_1(b):=\int_b^\infty E^{-3/4}|f(E)|\log(2+E)\,dE
+&\le C b^{9/4}\log(2+b)e^{-A\sqrt b}.
+\end{aligned}
+\]
+
+They follow by \(x=\sqrt E\) and elementary exponential-tail integration. Since \(\log(2+eE)\le\log(2+e)+\log(2+E)\), (N19) therefore gives
+
+\[
+0<\langle v_b,P_bv_b\rangle
+\le \|w_b\|^2+2C I_0(b)I_1(b)
+\le C b^{9/2}\log(2+b)e^{-2A\sqrt b}.
+\tag{N20}
+\]
+
+As \(\|v_b\|\to\|f\|>0\), the Rayleigh variational principle yields the stronger conditioning lower bound for the positive operator
+
+\[
+\boxed{\|P_b^{-1}\|\ge c\,b^{-9/2}[\log(2+b)]^{-1}e^{4\pi\sqrt{2b}}.}
+\tag{N21}
+\]
+
+This is a lower bound, not an upper estimate, and it concerns \(P_b^{-1}\). The previously retained (N17) concerns \((I+K_b)^{-1}\). No bound for the latter is inferred just by comparing rank-one quadratic forms. The exponent in (N21) remains sublinear in \(b\).
+
+### Null-direction source overlap
+
+Now take the [actual proportional source](cutoff-response.md#actual-proportional-cutoff-source) \(\rho_L\), \(b=\kappa a\), and \(S_a,A_\kappa\) from (P1), with fixed \(\kappa\in[1/400,1/200]\). Because \(v_b\) is scalar,
+
+\[
+\langle\rho_L,v_b\rangle
+=\int_0^b f(E)\,d\nu_{a,0}(E).
+\]
+
+The total-variation error (B9) changes this pairing by at most \(C a^L e^{S_a/2}\), since \(f\) is bounded. On the scalar central region \(E\ge b/2\), (N18) gives, with \(t=b-E\),
+
+\[
+\left|\frac{f(b-t)}{f(b)}\right|
+\le C\exp\!\left(\frac{A\sqrt2}{\sqrt b}\,t\right).
+\]
+
+The fixed-strip ratio tends to one. Multiplication by the packet domination \(C e^{-\lambda_\kappa t}\) makes the scaled integrand uniformly integrable for large \(a\). The region \(E<b/2\) has at most a polynomial times \(e^{S_a/\sqrt2}\) total mass; after division by \(e^{S_a}|f(b)|/a\) it tends to zero. Dominated integration of (P1), including the scalar weight \(1/E\), consequently proves
+
+\[
+\boxed{
+\langle\rho_L,v_b\rangle
+\sim \frac{A_\kappa}{2\pi\sqrt\kappa\,a}\,e^{S_a}f(b)
+\sim-\frac{A_\kappa A^5\kappa^2}{64\pi^2}
+a^{3/2}e^{S_a-A\sqrt{\kappa a}}.
+}
+\tag{N22}
+\]
+
+In particular this actual source pairing is eventually strictly negative. It is exponentially small relative to the source norm: (P2) and \(\|v_b\|\to\|f\|>0\) imply normalized magnitude of order \(a^{7/4}e^{-A\sqrt{\kappa a}}\), with a positive fixed constant depending on \(\kappa\).
+
+Finally the dual variational formula (R4), tested on this one \(v_b\), and (N20) imply
+
+\[
+\boxed{J_b(\rho_L)\ge
+c_\kappa\frac{e^{2S_a}}{a^{3/2}\log(2+a)}.}
+\tag{N23}
+\]
+
+The exponentials \(e^{-2A\sqrt b}\) from the squared overlap and tail energy cancel in this certified lower estimate. Relative to \(\|\rho_L\|^2\asymp e^{2S_a}a^{-1/2}\), the displayed lower bound is only of order \(1/(a\log a)\). Thus it does not force source amplification. Because (N20) is an upper estimate for the denominator, this observation is not an upper bound on the actual Rayleigh quotient and does not exclude much larger \(J_b(\rho_L)\). It also estimates neither \(J_b((P_b-I)\rho_L)\) nor the threshold quotient or exterior continuum sign. Its role is to quantify exactly what the already exhibited fixed null direction presently certifies for the particular source, while improving the positive operator's conditioning lower bound.
+
 ## Actual-source Gram representation
 
 ### Local Riesz lift
@@ -1027,3 +1124,5 @@ The operator results isolate the remaining issue for a proportional positive gap
 The full-spin constant-response proof was independently reconstructed and reviewed, including its regular Banach domain, real reciprocal kernel on reversed energy intervals, common imaginary integration weight, nonzero continued germ and triangular operator at each integer opening. The lead independently accepted the complete derivation, and a separate review accepted its full integration into this note. The exact parameterized point-pair identity, scalar endpoint continuation, spectral test domain, constant residue and strict-compression argument were independently reconstructed and accepted. The scalar cutoff bracket was independently checked from its cosine inequalities. The explicit Mellin null seed and its lift by ordinary incomplete Eisenstein summation were separately derived and reviewed in full, including the all-spin residual bound. The author read and checked both complete derivations before combining them. A final independent review accepted the complete combined file, including every-spin conditioning and all domain qualifications; it corrected the large-order Bessel estimate to state an additive error relative to its amplitude, without asserting relative control at cosine zeros. The lead independently read and accepted the complete note. After the constant-response addition, the scoped artifact check verified 11 input hashes, one Markdown file, eight relative links, seven Python syntax parses and 13 JSON parses. A separate check verified all seven heading anchors and found no trailing whitespace. No numerical spectral or positivity truncation is used.
 
 The actual-source Riesz argument and full formal feature calculation were independently reconstructed and accepted before integration. The lead and a separate reviewer accepted the complete retained (R1)–(R22), including the self-contained Hecke proof, branch choice, frozen-preprocessing limit, entire input continuation, separate scalar threshold and defect-energy identity. The reviewer also checked the scalar first-action proof supplying (R22). A final scope correction confines the global obstruction to the actual-source factor; the exterior-column factor requires its own estimate. The scoped check passed 11 input hashes, one Markdown file, 15 relative links, eight Python syntax parses and fourteen JSON parses. Both added heading links, all 67 unique equation tags, display spacing and whitespace passed. No new numerical experiment or operator-norm estimate is used.
+
+The complementary-tail Gram identity and actual-source overlap (N18)–(N23) were independently rederived in full. Review corrected the tail-vector domain and the asymptotic equality symbol in the source coefficient. The stronger conditioning result applies to the positive compression; the source test provides only a lower bound below the ordinary source-norm scale, with no upper bound on amplification or the dual defect.

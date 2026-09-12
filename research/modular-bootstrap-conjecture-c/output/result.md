@@ -1208,7 +1208,15 @@ An [explicit null seed](../work/low-band-kernel.md#exact-null-seed-and-condition
 
 for all sufficiently large \(b\). This is a lower bound on the operator norm, not an estimate of the response to the actual vacuum and spinning-pair source. It remains compatible with subexponential upper control and supplies no sign conclusion.
 
-The [cutoff-dependent null-family test](../work/null-seed-concentration.md) determines a limitation of strengthening that bound through the same absolute-tail estimate. Arithmetic dilation of even Laguerre eigenfunctions, with two explicit endpoint conditions, gives exact full-spin null seeds. For Laguerre degree at most \(2N\), their omitted moment satisfies
+The [complementary-tail Gram identity](../work/low-band-kernel.md#complementary-tail-gram-bound) strengthens the conditioning test for the positive compression itself. The full null seed has zero scalar moment, so the Gram energy of its low restriction equals that of its omitted tail. The complete scalar rank-one cancellation then gives
+
+\[
+\|P_b^{-1}\|\ge c_1 b^{-9/2}[\log(2+b)]^{-1}e^{4\pi\sqrt{2b}}.
+\]
+
+This remains a subexponential lower bound in \(b\). The [actual-source overlap](../work/low-band-kernel.md#null-direction-source-overlap) with this fixed null direction is also explicit: at \(b=\kappa a\), with fixed \(\kappa\in[1/400,1/200]\) and \(S_a=4\pi a\sqrt\kappa\), its normalized magnitude is of order \(a^{7/4}e^{-2\pi\sqrt{2\kappa a}}\). The resulting certified dual-energy lower bound is \(J_b(\rho_L)\ge c_\kappa e^{2S_a}/(a^{3/2}\log(2+a))\). This is below the ordinary source-norm scale \(e^{2S_a}/\sqrt a\) and therefore does not itself force amplification. It is not an upper bound on the actual Rayleigh quotient or the source response; the defect energy and continuum sign remain open.
+
+The [cutoff-dependent null-family test](../work/null-seed-concentration.md) determines a limitation of strengthening the earlier residual estimate (N15) through its absolute-tail bound. Arithmetic dilation of even Laguerre eigenfunctions, with two explicit endpoint conditions, gives exact full-spin null seeds. For Laguerre degree at most \(2N\), their omitted moment satisfies
 
 \[
 T_b(f):=\int_b^\infty E^{-1/2}|f(E)|dE

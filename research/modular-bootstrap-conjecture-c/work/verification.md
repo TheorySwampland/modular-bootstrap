@@ -450,6 +450,12 @@ Before the thirty-first continuation's scalar first-action batch, all 11 input h
 
 Before the thirty-first continuation's final actual-source Gram batch, the complete unit check passed all 11 input hashes, 99 Markdown files, 822 relative links, eight Python syntax checks and fourteen JSON parses; all seven added heading links resolve. Independent complete mathematical and durable integration reviews accepted R1–R22 and its link to B1–B18. The five-path synthesis check retained fixed-source global quantifiers, local lift existence, the source-only obstruction, separate exterior-column control, coherent feature continuation and exact threshold bookkeeping. The explicit five-path commit follows release of concurrent ownership, modifies only the existing kernel proof and four shared records, and changes no fixed input, instruction, code or numerical data. C remains unresolved.
 
+## Thirty-second continuation: null-direction source test
+
+The lead derived and a separate reviewer reconstructed the complete complementary-tail identity and source overlap, now retained as (N18)–(N23) in the [kernel note](low-band-kernel.md#complementary-tail-gram-bound). The audit checked the differentiated Bose coefficient, absolute unbounded-tail pairings, scalar rank-one remainder, all tail powers, dominated packet integration and the two variational conclusions. It corrected an asymptotic equality symbol and made the tail-vector domain explicit. The stronger inverse lower bound applies to \(P_b\); the certified source lower bound supplies no upper bound on amplification or the actual dual defect. No numerical test is used.
+
+Complete five-path integration review accepted the proof and synthesis, with the fixed cutoff interval, source exponent and earlier residual estimate explicitly identified. The scoped check passed 11 input hashes, five Markdown files, 455 relative links, eight Python syntax checks and fourteen JSON parses; all six added heading links and whitespace passed. The task-scoped batch preserves concurrent temporary investigations and changes no fixed input, instruction, code or numerical output.
+
 ## Limit
 
 Independent agent review and high-precision residuals can detect mistakes but do not replace a complete proof for the full class. The canonical result therefore retains the unresolved status of Conjecture C and does not treat any truncated example as a torus spectrum.
