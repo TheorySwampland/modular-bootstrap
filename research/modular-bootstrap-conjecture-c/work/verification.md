@@ -163,6 +163,8 @@ The [individual spin note](spin-sector-integer-route.md) received independent fu
 
 The [spin-graded integer note](graded-integer-route.md) received independent complete-artifact review and a separate fixed-modulus audit. Review accepted the irrational-phase residue proof, weighted-tail convergence, nonmodular counterexample to dimension aggregation, absolute coefficient majorant and fixed-modulus lower bound. The lead made the positive-definiteness equivalence elementary and stated the uniform degree-prefix consequence explicitly. The angular phases in the power sums carry the factor \(nJ\); the theorem does not infer all-temperature convergence from one temperature.
 
+The [actual odd radial note](linear-odd-crossing-route.md) received independent complete-artifact and algebra reviews, with a separate check of the two-row and sign-change identities. Review accepted the full null finite difference, low-degree root comparison, all-degree exponential estimate, explicit \(A\geq10000\) threshold and negative margin at the physical scalar label. The lead read the entire proof and directly verified the uniform Laguerre bound against [DLMF 18.14.8](https://dlmf.nist.gov/18.14.E8), accessed 12 September 2026. The Bessel integral evaluates an already odd polynomial and adds no even-moment constraint. The note explicitly leaves general signed radial and mixed functionals open.
+
 ## Numerical experiment
 
 The reproducible [script](elliptic-witness.py) and [saved JSON](elliptic-witness.json) use the Python standard-library decimal module at 90-digit precision. The [experiment note](elliptic-witness.md) gives the invocation, derivative normalization, and scope.
@@ -264,6 +266,8 @@ Before the twelfth continuation's degree-extension batch, the full artifact chec
 Before the thirteenth continuation's uniform-background batch, all 11 fixed input hashes, seven batch Markdown files and 253 relative links passed, with seven Python syntax checks and thirteen JSON parses. Independent synthesis review replaced a stale unproved-positivity status with a conditional admissibility statement, since both specified constructions are now excluded. The seven-path batch includes the two earlier construction cross-references and excludes concurrent analytic, spin and graded-integer notes. No retained executable, numerical output, fixed input or instruction changed.
 
 Before the thirteenth continuation's spin-and-integer batch, all 11 fixed input hashes, six batch Markdown files and 262 relative links passed, with seven Python syntax checks and thirteen JSON parses. Synthesis review and a separate graded subreview accepted the corrected example normalization and the uniform degree prefix. The six-path batch excludes the frozen linear-odd and row-overlap drafts. No retained executable, saved numerical output, fixed input or instruction changed.
+
+Before the thirteenth continuation's actual-odd batch, all 11 fixed input hashes, five batch Markdown files and 260 relative links passed, with seven Python syntax checks and thirteen JSON parses. Synthesis review added the gap and charge thresholds to the README's coefficient-family description. The five-path batch excludes the row-overlap note and changes no retained executable, saved numerical output, fixed input or instruction.
 
 ## Limit
 
