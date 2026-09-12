@@ -1392,6 +1392,8 @@ Combining this scalar normalization, the full norm in (P2), (R33), and (R34) giv
 
 Thus the scalar first-action defect is larger than the entire scalar input in its ordinary norm, despite vanishing relative error in the fixed upper boundary strip. It remains small compared with the many-spin source in the full ordinary norm. Neither statement estimates the nonzero-spin components of the defect or gives an upper bound for its full dual energy \(J_b(\delta_a)\). In particular, the latter ordinary-norm comparison is not an inverse estimate.
 
+The separate [fixed nonzero-output calculation](cutoff-response.md#full-first-action-at-fixed-nonzero-output-spin) now gives \(\delta_{a,j}(e)=O_j(e^{S_a}a^{-1/4})\) for each fixed \(j\ne0\) on compact positive ranges of \(e/a\) inside the low band. Its upper boundary-strip relative error also tends to zero. Constants may depend on the fixed spin; this does not yet estimate the full defect norm, whose source occupies a growing spin range, or its dual Gram energy.
+
 ## Scope and verification
 
 The subsequent [cutoff-response note](cutoff-response.md) derives exact finite transfer and boundary evolution for the actual threshold-compatible source, including integer-spin openings and low-atom jumps. Its generally nonsymmetric kernel has mixed signs. Fixed-source Gram energy controls a sum of squared responses and does not supply a positive continuum flow.

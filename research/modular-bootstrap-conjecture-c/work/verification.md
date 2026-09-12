@@ -462,6 +462,12 @@ Independent full mathematical review accepted the [microscopic scalar law](low-b
 
 Complete five-path integration review accepted the proof and summaries without correction. The scoped check passed 11 input hashes, five Markdown files, 461 relative links, eight Python syntax checks and fourteen JSON parses; all seven added heading links and whitespace passed. The explicit task-scoped batch excludes the concurrent fixed-spin first-action work and changes no fixed input, instruction, code or numerical output.
 
+## Thirty-second continuation: fixed nonzero output spin
+
+The lead independently reconstructed the [fixed-output first-action proof](cutoff-response.md#full-first-action-at-fixed-nonzero-output-spin): global Gaussian total-variation reduction, energy and phase errors, complete auxiliary modular Fourier decomposition, annular multiplier bounds, reciprocal denominator mean and discrepancy, integrated variation, and the symmetric shifted Gaussian bound at exact resonance. The continued constants and higher-order auxiliary remainder remain explicit. Review clarified the even product of the vacuum-null factors. The statement fixes output spin before taking the charge limit and leaves the full defect norm, inverse and repaired positivity open. No numerical experiment or new arithmetic hypothesis is used.
+
+Complete-file and independent six-path synthesis reviews accepted C1–C33 and the shared summaries. The full unit check passed 11 input hashes, 99 Markdown files, 839 relative links, eight Python syntax checks and fourteen JSON parses; all seven added heading links and whitespace passed. The explicit six-path batch follows release of concurrent ownership and changes only existing proof and record files. Fixed input, instructions, executable code and numerical output are preserved.
+
 ## Limit
 
 Independent agent review and high-precision residuals can detect mistakes but do not replace a complete proof for the full class. The canonical result therefore retains the unresolved status of Conjecture C and does not treat any truncated example as a torus spectrum.
