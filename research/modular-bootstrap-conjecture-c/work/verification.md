@@ -149,6 +149,8 @@ The [Newton hierarchy note](newton-integer-route.md) received an independent com
 
 The [background-row construction](background-row-route.md) received separate independent reviews of the rank-two example, all-index compact metrics, complete artifact and infinite completion. Additional subreviews checked the explicit Gaussian bound and the integer-flux extension through primary convolution. Review accepted the two exact charged chiral lines, the global charge gap proof, both uniform vacuum projections and simultaneous dyadic choices. It corrected a necessity claim to the sufficient condition that scaling lie outside \(\mathbb Q(\gamma)\), and retained the counterexample to combining arbitrary irrational \(\gamma\) with ordinary transcendence. Positivity is required in the ambient space including the boundary, and the rank-two gap is not assigned to the appended spectators or the signed completion.
 
+The [coalescent comparison note](coalescent-comparison-route.md) received an independent derivation review, a separate positive finite moment lemma review, and a complete finished-artifact review with an operator subreview. The lead read the entire proof. Review accepted the full four-null vacuum variance, both limiting Gaussian comparisons, finite reserve correction, actual-rounded normalization and exact cancellation of arbitrary lower coefficients. All 74 equation tags and display spacing were checked. Fixed seed degrees and fixed distinct offsets are explicit; no growing-seed or varying-central-rapidity extension is asserted.
+
 ## Numerical experiment
 
 The reproducible [script](elliptic-witness.py) and [saved JSON](elliptic-witness.json) use the Python standard-library decimal module at 90-digit precision. The [experiment note](elliptic-witness.md) gives the invocation, derivative normalization, and scope.
@@ -238,6 +240,8 @@ Before the eleventh continuation's nonlinear batch, the complete artifact check 
 Before the twelfth continuation's Newton batch, all 11 fixed input hashes, five batch Markdown files and 224 relative links passed, with seven Python syntax checks and thirteen JSON parses. Independent synthesis review made pure atomicity explicit and distinguished the generating function's coefficients from the alternating coefficients of its logarithm. The five-path batch excludes the concurrent packet, moment and construction work and changes no retained executable, saved numerical output, fixed input or instruction.
 
 Before the twelfth continuation's background batch, all 11 fixed input hashes, five batch Markdown files and 227 relative links passed, with seven Python syntax checks and thirteen JSON parses. Independent synthesis review clarified that a nonzero background can lift the half-dimension companion rather than necessarily doing so. The five-path batch excludes the concurrent coalescent and moment work and changes no retained executable, saved numerical output, fixed input or instruction.
+
+Before the twelfth continuation's coalescent batch, all 11 fixed input hashes, five batch Markdown files and 231 relative links passed, with seven Python syntax checks and thirteen JSON parses. Independent synthesis review made the Gaussian centering, scaled coordinates and normalized vacuum variance explicit. The five-path batch excludes the concurrent third-moment and background-positivity work and changes no retained executable, saved numerical output, fixed input or instruction.
 
 ## Limit
 
