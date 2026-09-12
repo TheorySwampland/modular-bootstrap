@@ -786,6 +786,57 @@ On the energy interval \(I=\cosh U\) for any fixed nondegenerate compact interva
 
 For a fixed positive modular reference whose spin-one density is bounded on this interval, one fixed rescaling of the bump makes the perturbed density have negative mass bounded away from zero as \(T\to\infty\). The continuous Di Ubaldo–Perlmutter reference at sufficiently large allowed \(c=48k+1\), reviewed in the linked note, supplies the threshold application with its exact unit vacuum. Closeness is measured by the difference \(H_T\); the vacuum-bearing reference itself is not in \(L^2\). This construction relaxes discreteness, stays at gap infimum \(a\), and fails positivity. It gives neither an admissible counterexample nor a uniform large-\(c\) correction estimate. In particular, no neighborhood defined only by finitely many of these modular Sobolev bounds can guarantee primary positivity there. Neither this audit nor cumulative-order rigidity proves C.
 
+## Ordinary measure constraint from the Hecke wave
+
+The [Hecke wave note](../work/hecke-wave-route.md) gives a coupled low-spin condition on every fully modular high-gap target, including the exact integer class. Put \(a=(c-1)/12>2\), \(E=\Delta-a\), and \(F=\sqrt y|\eta|^2Z\). The canonical signed baseline
+
+\[
+B=F_{\rm MWK}+6\Theta,\qquad
+\Theta=\sqrt y\sum_{m,n\in\mathbb Z}e^{-\pi y(m^2+n^2)+2\pi imnx}
+\]
+
+has the exact unit vacuum and cancels the MWK scalar atom \(-6\delta_0\). Its induced primary measure has local finite variation and absolute thermal convergence at every positive temperature. Its scalar continuum is regular at zero. Thus a target with shifted gap \(b>0\) gives \(U=F_{\rm target}-B\in L^2(\mathcal F)\). The baseline is signed; its positivity is not needed or asserted. Subtracting the positive Di Ubaldo–Perlmutter threshold reference directly would leave scalar and spinning atoms at \(E=0\), giving logarithmic divergence of this difference's squared norm.
+
+For a prime \(p\), let \(T_p\) have its normalized factor \(p^{-1/2}\) and write \(\mathscr D=-y^2(\partial_x^2+\partial_y^2)\). The known Lindenstrauss–Venkatesh operator obeys
+
+\[
+\mathcal A_p=T_p-2\cos\!\left(\log p\sqrt{\mathscr D-1/4}\right),\qquad
+V=\mathcal A_pU=\mathcal A_p\Pi_{\rm cusp}U,
+\quad
+\|V\|_2\leq2(\sqrt p+p^{-1/2})\|\Pi_{\rm cusp}U\|_2.
+\]
+
+The entire cosine includes eigenvalues below \(1/4\). Both terms have identical eigenvalues on constants and Eisenstein series, so the output is cuspidal without a parity assumption. The operator, norm bound and finite wave propagation are established prior work, directly checked in [Lindenstrauss–Venkatesh, arXiv:math/0503724v1, section 2](https://arxiv.org/html/math/0503724v1#S2) and [Booker–Strömbergsson–Venkatesh, section 3.1, (20)–(22)](https://math.stanford.edu/~akshay/research/bsv.pdf).
+
+Assume \(b>p\), and let \(\nu_j=\mu_{{\rm target},j}-\mu_{B,j}\) denote actual primary measures. The note derives their wave action using the local wave equation and all-temperature total variation:
+
+\[
+\frac{V_1(pY)}{\sqrt{pY}}
+=\int e^{-2\pi YE}\,
+d\left[\nu_p-\Phi_{p,+*}\nu_1-\Phi_{p,-*}\nu_1\right]\!(E),
+\qquad
+\Phi_{p,\pm}(E)=
+\frac{(p^2+1)E\pm(p^2-1)\sqrt{E^2-1}}2.
+\]
+
+This identity uses ordinary measures and does not exchange a harmonic series with its inverse transform. The energy variable on the right is \(p\) times the spin-one shifted energy of \(V\). Both proper maps satisfy \(\Phi_{p,+}\geq\Phi_{p,-}\geq E\). For a target in the exact integer class, the transported target difference is therefore a locally finite signed integer atomic measure supported on \(E\geq b\). No integrality of dimensions is assumed. On \((p,b)\), the measure in brackets is exactly minus the baseline defect. The fixed theta contribution cancels identically for prime \(p\).
+
+Write \(q_{B,j}(u)=\sqrt{E^2-j^2}\,r_{B,j}(E)\) at \(E=j\cosh u\), with even extension. For any fixed nondegenerate compact interval \(I\Subset(0,\log p)\), and \(b>p\cosh(\sup I)\), the folded positive-rapidity inverse density of \(V\) is forced to be
+
+\[
+\begin{aligned}
+D_{a,p}(u)
+&=q_{B,1}(u+\log p)+q_{B,1}(u-\log p)-q_{B,p}(u)\\
+&=\frac{\pi^2(p-p^{-1})e^{-u}}a
+\exp\!\left(2\pi\sqrt{2ap}\,e^{u/2}\right)
+\left[1+O_I(a^{-1/2})\right]>0.
+\end{aligned}
+\]
+
+The last inequality holds uniformly on \(I\) for sufficiently large \(a\). The proof retains the exact vacuum null subtraction, finite regularized zeroth term and the full higher-denominator tail. It does not use the uniform-spin Kloosterman bound labelled conjectural in Keller–Maloney's Appendix B. All-temperature variation instead follows from the explicit higher-order density bound and smooth Fourier coefficients at any fixed height.
+
+Every fixed-margin violating sequence eventually satisfies the displayed conditions with fixed \(p,I\). Thus its correction has a nonzero cuspidal part with this prescribed inverse density. An ordinary \(L^2\) constant-plus-Eisenstein correction of \(B\) cannot produce such a target. This necessary condition does not show that the unrestricted infinite Maass system is inconsistent. Its fixed-spin growth is of order \(e^{O(\sqrt c)}\), and no norm lower bound follows from its raw inverse density. A bounded test retaining controlled higher-energy contributions would be needed for that further step; none is obtained here.
+
 ## Angular consequence and a conditional norm criterion
 
 For a hypothetical sequence with gap at least \((1/12+\varepsilon)c\), define the fixed-spin canonical mass \(M_J(y)=\sum_{J_\alpha=J}d_\alpha e^{-2\pi y\Delta_\alpha}\), with \(M(y)\) the sum over spins. The [angular integral derivation](../work/angular-integral-route.md) proves, for fixed \(0<y<y_0\) and uniformly for \(|J|\le K\sqrt a\),
@@ -1783,6 +1834,8 @@ For the primal direction, the new [shared-schedule criterion](../work/global-pri
 The [global correction audit](../work/global-integer-correction.md) adds necessary conditions to that primal requirement: above \(a\), a distinct exact total-dimension distribution must cross the reference's cumulative count in both directions arbitrarily far out; bounded corrections must meet the thermal accuracy test and the quantitative finite-column range condition. Compactness prevents a general bounded Banach inverse in the tested analytic norm, but does not exclude a construction for special residuals. Exact harmonic packets now also show that smallness in every fixed modular Sobolev norm need not preserve primary positivity, even near a positive continuous threshold reference. A viable correction proposal must supply an actual reference, a specified rounding or quantization rule and a justified correction estimate with direct control of coefficient signs and the shared boundary schedule. None has been obtained. The exact chiral Gaussian transform was also tested; at \(c>25\), its nonzero direct real-parameter kernels and their positive mixtures have the wrong vacuum sign, while signed mixtures still require a new primary-positivity argument.
 
 Two direct global integer dual tests are now closed in the [integer-transform note](../work/integer-transform-route.md): optimizing a modular image before taking primary absolute values leaves a time-averaged envelope with zero exponential rate, and transposing a sharp finite interval gives a divergent signed action even when its exact vacuum signal is \(1/2\). The subsequent [finite Gram test](../work/research-log.md#twenty-second-continuation-finite-gram-test) gives a Schur disk with radius tending to one for fixed separated hot anchors; it supplies no missing exponential suppression. Further use of the quadratic integer floor requires a cancellation estimate on the actual average that retains its atomic plateau. Further use of interval integrality requires a different convergent action with global primary inequalities and absolute error below the integer spacing. These tests do not eliminate either general mechanism, and further variants of the failed direct constructions are paused.
+
+The [Hecke wave condition](../work/hecke-wave-route.md) adds an exact full-class relation to this handoff. After a signed threshold-atom subtraction that makes the actual correction square-integrable, a high gap forces an explicit nonzero cuspidal inverse density, and the transported integer target defect remains signed integer atomic above the gap. The open question is whether the same infinite cusp coefficients can satisfy these relations at all spins together with scalar scattering and positivity of every final primary measure. A useful norm argument must test the ordinary measure through a bounded functional and control its higher-energy contribution; the large raw inverse density alone supplies no norm bound. Excluding constant-plus-Eisenstein corrections is a consequence of the relation, not a proof against the full cusp system.
 
 The reassessments and subsequent tests have not supplied a complete-class gap bound or construction. A new branch should begin with a concrete identity, estimate or construction whose success would constrain the near-\(c/12\) region under the exact torus axioms, and an explicit test of its key step. Another compatible asymptotic law or excluded member of a restricted family is insufficient reason by itself to reopen the paused investigations.
 
