@@ -8,6 +8,8 @@ The subsequent [full-spin thermal null test](low-band-kernel.md#thermal-null-tes
 
 The later [linear-window theorem](#a-linear-window-for-actual-positivity) proves that global nonnegativity of this actual continuum is equivalent to checking every spin only on \(b<e\le C_0a\), at every admitted proportional cutoff. A quantitative mixed-sign theorem for the universal scalar forcing direction makes positivity on a fixed multiple of the band force \(|\lambda_b|\le e^{Ca}\); the preceding coefficient-dependent tail then covers the omitted energies. The finite-window premise, and an unconditional linear positive-tail onset, remain unproved.
 
+The [uniform-doubling proposition](#uniform-doubling-of-the-actual-continuum) proves that this actual limiting continuum, conditional on its finite-window nonnegativity, has one finite doubling constant across all spins and unit cells. The remote tail has a bound of the form \(Ce^{Ca}\); analytic zeros handle the compact region. The total compact-region constant and the absolute local quadrature masses remain uncontrolled, so this regularity result does not establish an integer completion.
+
 ## Setting and exact finite increment
 
 Use the exact canonical kernel \(Q\) of the linked low-band note. Write \(R(z,p)=Q(z,p)+12g(z)g(p)\), with \(z=(e,j)\), \(g(e,0)=\sqrt e\), and \(g(e,j)=0\) otherwise. The reference weights are \(w_0(e)=e\), \(w_j(e)=\sqrt{e^2-j^2}\) for \(j\ne0\), and \(d\mu_j(e)=de/w_j(e)\). The band \(L_b\) consists of the intervals \((|j|,b)\), \(|j|<b\), and \(\mathcal H_b=L^2(L_b,d\mu)\). Thus \(P_b=I+R_{LL}\) is strictly positive on \(\mathcal H_b\). Unless stated otherwise, sources are real. They are fixed global functions on an interval of cutoffs containing neither a spin birth nor an atom-preprocessing change. They are smooth up to nonzero-spin edges and are \(O(\sqrt e)\) in the scalar coordinate at zero. This includes the actual analytic source and an added modular constant.
@@ -2880,6 +2882,195 @@ If (W15) holds, (F22) makes the full actual continuum strictly positive for \(e\
 
 The selected-cutoff tail (F27) remains an unconditional sufficient onset. The present result instead proves that any actual exterior negativity, at any admitted proportional cutoff, is witnessed below \(C_0a\). It gives no numerical value for that constant, no existence of a cutoff satisfying (W1), and no discrete integer completion. The outstanding continuum task is now exactly the all-spin sign on a fixed macroscopic energy window.
 
+## Uniform doubling of the actual continuum
+
+The actual limiting family has uniform doubling across all output spins and energies whenever its finite-window nonnegativity condition holds. The proof uses a positive comparison profile in the remote tail, including the transition from the vacuum term to the censored-pair term near a spin edge. Analyticity handles the remaining compact region. This removes a qualitative regularity hypothesis from the [moment-matched integer construction](global-integer-correction.md#moment-matched-integer-construction); it does not establish that construction's absolute local-mass condition.
+
+### Statement and scope
+
+Fix a sufficiently large allowed \(a=100K/31\) and \(b\in[a/400,a/200]\) with \(H_b\ne0\). Use exactly the prescribed [limiting constant-anchor family](#the-actual-threshold-compatible-correction), including its low theta preprocessing and scalar threshold cancellation. Its ordinary continuum density is \(\rho_{b,j}(e)=q_b(e,j)/w_j(e)\), with \(w_0(e)=e\) and \(w_j(e)=\sqrt{e^2-j^2}\) at nonzero spin. Assume (W1), or equivalently the resulting global exterior nonnegativity.
+
+**Proposition.** There is a finite \(D_{a,b}\) such that the continuum measure restricted to every cell
+
+\[
+I=[L,U],\qquad L\ge\max(b,|j|),\qquad
+\frac12\le U-L\le1
+\tag{G1}
+\]
+
+is doubling with constant at most \(D_{a,b}\), uniformly over every integer spin and every unbounded cell location. Precisely, writing \(\nu_I=\rho_{b,j}(e)\mathbf1_I\,de\), this means
+
+\[
+\nu_I([x-2r,x+2r])\le D_{a,b}\nu_I([x-r,x+r])
+\qquad(x\in I,\ r>0).
+\]
+
+The definition is unchanged by affine rescaling of the cell. The density is positive almost everywhere on its exterior support. There is also a finite \(T_{a,b}\) such that cells with \(L\ge T_{a,b}\) have doubling constant at most \(Ce^{Ca}\), with absolute \(C\). The onset retains the full actual scalar coefficient and seed measure. No effective bound on the compact-region contribution to \(D_{a,b}\), and no charge-uniform bound for that total constant, is asserted.
+
+### Full-denominator positive comparison
+
+Put \(j_*=|j|\), \(u=e+j_*\), \(v=e-j_*\), and
+
+\[
+\alpha=2\pi\sqrt a,\quad \beta=2\pi\sqrt{a-2},\quad
+\omega=2\pi\sqrt m,\quad m=\frac{3a}{10},\quad n=\frac{8a}{25},
+\]
+
+\[
+D_a(x)=\cosh(\alpha\sqrt x)-\cosh(\beta\sqrt x),
+\quad V=2D_a(u)D_a(v),\quad P=2\cosh(\omega\sqrt u),
+\quad W=V+P.
+\tag{G2}
+\]
+
+The vacuum denominator-one numerator is \(V\). The censored pair's denominator-one numerator is exactly
+
+\[
+T_1=2\cosh(\omega\sqrt u)\cos(2\pi\sqrt{nv})
++2\cos(2\pi\sqrt{nu})\cosh(\omega\sqrt v)-4.
+\tag{G3}
+\]
+
+These formulas also hold at \(j=0\). The [scalar baseline formula](gapped-continuous-reference.md#scalar-margin), (11), gives denominator-one vacuum contribution \(2D_a(e)^2\); its pair formula (13), multiplied by four, is (G3) at \(u=v=e\). The scalar continued central coefficient is zero.
+
+The existing [full-denominator estimates](gapped-continuous-reference.md#nonzero-spin-margin), (18)–(19), give
+
+\[
+q_{C_a,j}(e)=V+T_1+\mathcal R_a(e,j),
+\]
+
+\[
+|\mathcal R_a(e,j)|
+\le C_a(1+e)\left[
+e^{\alpha(\sqrt u+\sqrt v)/2}
++e^{\omega(\sqrt u+\sqrt v)/2}+1
+\right].
+\tag{G4}
+\]
+
+This includes every denominator \(s\ge2\) and the continued zeroth coefficients. The same proof covers the scalar sector: each subtracted denominator product is bounded by \(C_ae\,s^{-2}\) times its indicated exponential with the \(1/s\) factor in the exponent. Then \(|S(j,J;s)|/s\le1\) and \(\sum s^{-2}<\infty\) give (G4). The [proved fixed-input arithmetic bound](spinning-seed-route.md#fixed-input-spin-estimate) makes the remaining central term \(O_a(1+|j|)\). No conjectural uniform Kloosterman-zeta estimate is used.
+
+Let \(\delta=1/(100a)\). On \(0\le v\le\delta\), the cosine multiplying the first term in (G3) is at least \(3/4\), while the absolute value of its second term minus four is bounded by an absolute constant. Thus
+
+\[
+\frac34P-C\le T_1\le P+C.
+\tag{G5}
+\]
+
+Since \(\omega>\alpha/2\), equation (G4) is \(o(P)\), uniformly in this edge region as \(e\to\infty\) at fixed \(a\). Here \(\sqrt v\) is bounded, \(u\to\infty\), and the polynomial factor cannot close the strictly positive exponential gap. The pair denominator tail has a still smaller rate. Consequently, beyond a finite onset depending on \(a\),
+
+\[
+\frac12(V+P)\le q_{C_a,j}(e)\le2(V+P)
+\qquad(0\le v\le\delta).
+\tag{G6}
+\]
+
+For \(v\ge\delta\), both \(u\) and \(v\) are at least \(\delta\). The positive function \(D_a(x)e^{-\beta\sqrt x}\) has a strictly positive infimum on \([\delta,\infty)\): it is continuous and positive and tends to infinity. Hence
+
+\[
+V\ge c_a e^{\beta(\sqrt u+\sqrt v)}.
+\tag{G7}
+\]
+
+The pair term and \(P\) are bounded by \(C_ae^{\omega(\sqrt u+\sqrt v)}\). For sufficiently large allowed \(a\), one has \(\beta>\max(\alpha/2,\omega)\). Therefore (G4), the complete pair term and \(P\) are all \(o(V)\), uniformly over \(v\ge\delta\) as \(e\to\infty\). The uniformity follows from \(\sqrt u+\sqrt v\ge\sqrt{2e}\). After increasing the onset, (G6) holds throughout this region as well, including the scalar sector.
+
+The actual formula (F12) retains the exact finite measure and rank-one coefficient:
+
+\[
+q_b(e,j)=q_{C_a,j}(e)-\Lambda g(e,j)-Q_\nu(e,j),
+\qquad
+|\Lambda g+Q_\nu|\le\mathcal U_a\sqrt e,
+\tag{G8}
+\]
+
+with \(\mathcal U_a\) from (F13). All atoms and the scalar threshold remain separate as in (F9)–(F12). Since \(W\ge P\ge e^{\omega\sqrt u}\ge e^{\omega\sqrt e}\), the error in (G8) is \(o(W)\), uniformly in every output spin at each fixed admitted \((a,b)\). There is consequently a finite \(T_{a,b}\ge\max(2,b)\) with
+
+\[
+\boxed{
+\frac14W(e,j)\le q_b(e,j)\le4W(e,j)
+\qquad(e\ge T_{a,b},\ |j|\le e).
+}
+\tag{G9}
+\]
+
+The constants are deliberately loose. This comparison retains every denominator, the continued central coefficients, \(\lambda\), its rank-one addition to \(\Lambda\), and the actual ordinary low measure. It does not infer an actual derivative estimate from a Hilbert-norm bound.
+
+### Uniform doubling of the comparison density
+
+At every spin, including \(j=0\), one has \(w_j(e)=\sqrt{uv}\). Define
+
+\[
+p_a=\pi(\sqrt a+\sqrt{a-2}),\qquad
+r_a=\pi(\sqrt a-\sqrt{a-2}),\qquad
+F_t(x)=\frac{\sinh(t\sqrt x)}{t\sqrt x},\quad F_t(0)=1.
+\tag{G10}
+\]
+
+The exact difference-of-coshes factorization is
+
+\[
+D_a(x)=2p_ar_a\,xF_{p_a}(x)F_{r_a}(x).
+\tag{G11}
+\]
+
+Every power-series coefficient is positive. Comparing coefficients in \(F_t'\) and \(F_t\) gives
+
+\[
+0\le F_t'(x)\le\frac{t^2}{6}F_t(x),\qquad x\ge0.
+\tag{G12}
+\]
+
+Indeed the coefficient ratio at degree \(k\) is \(t^2/[2(2k+3)]\le t^2/6\). Similarly, for \(C_m(x)=\cosh(\omega\sqrt x)\), that ratio is \(\omega^2/[2(2k+1)]\), so
+
+\[
+0\le C_m'(x)\le2\pi^2m\,C_m(x).
+\tag{G13}
+\]
+
+Consequently \(H_a(x)=D_a(x)/x\), continuously defined at zero, is positive and satisfies
+
+\[
+0\le(\log H_a)'(x)\le\frac{2\pi^2(a-1)}3.
+\tag{G14}
+\]
+
+The two positive pieces of the ordinary comparison density are
+
+\[
+\frac V{\sqrt{uv}}=2\sqrt{uv}\,H_a(u)H_a(v),
+\qquad
+\frac P{\sqrt{uv}}=2u^{-1/2}v^{-1/2}C_m(u).
+\tag{G15}
+\]
+
+On a unit cell with \(L\ge\max(2,j_*)\), the variable \(u\) changes by at most one and \(u\ge2\). Each density in (G15) is a power weight \(v^{1/2}\) or \(v^{-1/2}\), times a positive factor whose ratio anywhere on the cell is at most \(e^{Ca}\). This follows from (G13)–(G14); the additional power \(u^{\pm1/2}\) has ratio at most \(\sqrt{3/2}\). Therefore, on each cell, (G15) is comparable, with constants depending only on \(a\), to
+
+\[
+A_I(e-j_*)^{1/2}+B_I(e-j_*)^{-1/2},
+\qquad A_I,B_I>0,
+\tag{G16}
+\]
+
+without any bound on the amplitude ratio \(A_I/B_I\).
+
+The power weights \(x^{\pm1/2}\) on the half-line are doubling with an absolute constant. Their ball masses are explicit differences of powers with exponent \(1/2\) or \(3/2\). After rescaling the radius, the ratio of doubled-ball mass to ball mass is a continuous function of center divided by radius on \([0,\infty)\), tending to two at infinity; its denominator is positive throughout. It therefore has a finite absolute supremum.
+
+Restricting a doubling measure on the half-line to any interval preserves a bounded doubling constant. To check this directly, let \(J_r\) be the intersection with a radius-\(r\) ball centered in that interval. Its doubled-radius intersection \(J_{2r}\) has length at most twice that of \(J_r\). If \(z\) is the midpoint of \(J_r\) and \(\ell_r\) its length, then \(J_r\) is the radius-\(\ell_r/2\) ball about \(z\), whereas \(J_{2r}\) lies in the radius-\(3\ell_r/2\) ball. Two doublings of the original measure suffice. This includes intervals beginning at the edge \(x=0\).
+
+Positive sums of weights with one common doubling constant retain that constant, independently of their coefficients. Bounded positive comparison of densities also preserves doubling. Equations (G15)–(G16) therefore give a bound \(Ce^{Ca}\) for \(W/\sqrt{uv}\) on every unit cell, uniformly in spin and cell position, including cells beginning at a spin edge. Equation (G9) transfers this bound to the actual tail density. The oscillatory pair term was not treated as separately positive outside the edge region.
+
+### The compact region and analytic zeros
+
+For each fixed output spin, the complete exterior numerator \(q_b(e,j)\) is real analytic on a neighborhood of every positive compact interval meeting its physical exterior. At nonzero spin, the full subtracted cosine or cosh kernel is entire in \(e\): its series converges normally on complex compact sets by the \(s^{-2}\) bound. The central coefficient is independent of \(e\), and integration against the actual compact finite measure preserves analyticity. The scalar \(g=\sqrt e\) is analytic near every positive interval, and \(b>0\) excludes its branch point. The baseline obeys the same normal-convergence argument. These facts include nonzero-spin edges: the numerator, rather than its ordinary density, extends analytically there.
+
+The tail comparison shows that \(q_b\) is not identically zero in any spin sector. Under the global nonnegativity premise, each compact exterior interval therefore has only finitely many numerator zeros, each of finite order. Interior zeros have even order. A lower-endpoint zero may have any nonnegative integer order. Near an ordinary interior zero, division by \(w_j\) gives a positive smooth factor times \(|e-e_0|^{2r}\); near a spin edge it gives a positive smooth factor times \((e-|j|)^{r-1/2}\), with \(r\ge0\). At a cutoff \(b>|j|\), the denominator is smooth and positive. All resulting power exponents are greater than \(-1\).
+
+Such a fixed density is uniformly doubling on all cells in a fixed compact interval. Isolate its finitely many numerator zeros and any included spin-edge endpoint in disjoint relative neighborhoods. This includes a spin edge with nonzero numerator, where the density still has exponent \(-1/2\). In each neighborhood the density is boundedly comparable to one integrable power weight; away from these zeros and edges it is bounded above and below by positive constants. The same elementary power-weight calculation gives a uniform bound for sufficiently small radii. For radii bounded below, cell lengths are at least \(1/2\), so every denominator intersection contains an interval of uniformly positive length. Its mass has a positive minimum by continuity and compactness, while numerator masses are bounded by the finite total mass of the compact region. This controls the remaining radii uniformly. No uniform bound on the number or order of these finitely many zeros is needed at fixed \((a,b)\).
+
+Only finitely many spins meet \(e\le T_{a,b}+1\). Apply the compact argument in each and take the maximum of the finitely many constants. Cells beginning above \(T_{a,b}\) are covered by (G9)–(G16); every cell beginning below it lies in the compact region already treated. This proves the proposition, including positivity almost everywhere of the actual continuum.
+
+The result removes existence of uniform doubling as a separate assumption for the actual limiting family once (W1) is proved. It does not prove (W1), does not control the compact-region constant \(D_{a,b}\) effectively in \(a\) or \(b\), and does not verify the absolute quadrature mass inequality involving \(C(2D_{a,b})\) in the [integer construction](global-integer-correction.md#conditional-theorem). The finite initial mass requirement remains a separate quantitative step.
+
 ## Verification
 
 The exact Schur identity and interior derivative were independently reconstructed. A separate endpoint derivation established the integer-spin expansion through order \(\delta\), its differentiated form, the old- and new-sector solution changes, and the distinct scalar zero-endpoint behavior. The threshold mass-functional domain and its multiplier derivatives received independent checks. The lead independently checked the full temporary proof, including the explicit atom-preprocessing jump and the two small-band kernel signs, and separately reconstructed the bordered finite increment and its inverse criterion. Complete-file review accepted that transcription. The fixed-source, small-cutoff corollary and its passage to remote finite anchors were then independently checked by both the lead and the endpoint reviewer. A final prose correction distinguishes this negative small-cutoff conclusion from the unresolved proportional-cutoff regime.
@@ -2907,3 +3098,5 @@ The denominator-tail corollary was checked against the complete actual-numerator
 The selected-cutoff corollary was independently checked against both complete denominator proofs, including the single-valued complex domain, trace-class determinant growth, nonzero bordered germ and polynomial-cost propagation. The lead and a separate reviewer accepted the full retained (F25)–(F27) and every changed opening and historical scope statement. Their checks included the varying cutoff ratio, source-independent selection, actual scalar quotient, physical spin set, atom preprocessing and the ninth-power sufficient onset. The scoped check passed 11 input hashes, one Markdown file, 24 relative links, eight Python syntax parses and fourteen JSON parses. All 182 equation tags are unique; eight added heading links, 256 internal equation references, 278 display pairs, heading nesting and whitespace passed. The selection supplies a quantitative positive tail at every sufficiently large allowed charge, with no sign conclusion for the remaining interval or global gapped reference.
 
 The linear-window theorem was independently reconstructed and accepted by the lead and three complete proof reviewers. The full durable W1–W15 retains the ordinary all-spin thermal null, scalar capacity anchor, quantitative analytic propagation, both signs after tail removal, actual unshifted source bound, real coefficient constraint and final constant ordering. A separate source reviewer accepted the full-spin application. All 197 equation tags are unique, including W1–W15; their new references, all 293 display pairs, heading nesting and whitespace passed. The full unit check passed 11 fixed input hashes, 99 Markdown files, 932 relative links, eight Python syntax checks and fourteen JSON parses; all thirty-three added heading links passed. No new source, numerical artifact or temporary proof dependency is used. The result reduces global continuum nonnegativity to the stated finite linear window without proving that window condition.
+
+The actual-continuum doubling proof was independently derived and checked in full before integration. The lead and a separate reviewer accepted the scalar normalization, full denominator and central-coefficient remainder, exact actual threshold correction, uniform positive tail comparison, edge power-weight mixtures and the compact analytic-zero argument. Complete durable review accepted (G1)–(G16), the opening pointer and the final scope. A further source and kernel review clarified that the compact proof isolates included spin edges even when their numerator is nonzero; the resulting integrable exponent \(-1/2\) is now explicit. Scoped checks preserved every prior proof and verification paragraph, confirmed all 213 equation tags are unique, and checked the new equation references, nineteen added display pairs, six dependency heading links and whitespace. These checks retain the fixed admitted cutoff and the full actual coefficient; they infer no effective compact-region doubling constant or absolute quadrature capacity. No new external source or numerical artifact is needed for this proof.

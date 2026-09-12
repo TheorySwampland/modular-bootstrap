@@ -969,13 +969,84 @@ $$
 \tag{Q29}
 $$
 
-for all subintervals \(I'\) of all eligible unit cells, with fixed \(A,d,p>0\) and uniform doubling. The smallest interval in (Q17) has length at least \(1/(4k^2)\). Thus (Q29) implies (Q22) once \(Ae^{d\sqrt L}k(L)^{-2p}\) is sufficiently large. In fact (Q20) already gives a tail version with \(p=1\): since \(w_J(E)\le E\), its ordinary density is at least \(mE^{-1/2}e^{C_0\sqrt E}\), which is at least \(Ae^{d\sqrt L}\) on a unit cell for sufficiently large \(L\) and any fixed \(0<d<C_0\). Thus, assuming uniform doubling, the local-mass budget is affordable eventually at fixed \(c\). This does not verify the first finite interval of cells, and does not independently verify uniform doubling.
+for all subintervals \(I'\) of all eligible unit cells, with fixed \(A,d,p>0\) and uniform doubling. The smallest interval in (Q17) has length at least \(1/(4k^2)\). Thus (Q29) implies (Q22) once \(Ae^{d\sqrt L}k(L)^{-2p}\) is sufficiently large. In fact (Q20) already gives a tail version with \(p=1\): since \(w_J(E)\le E\), its ordinary density is at least \(mE^{-1/2}e^{C_0\sqrt E}\), which is at least \(Ae^{d\sqrt L}\) on a unit cell for sufficiently large \(L\) and any fixed \(0<d<C_0\). Thus, assuming uniform doubling, the local-mass budget is affordable eventually at fixed \(c\). This argument does not verify the first finite interval of cells or itself establish doubling. For the actual limiting family, the separate [uniform-doubling theorem](cutoff-response.md#uniform-doubling-of-the-actual-continuum) supplies a finite common doubling constant under its finite-window positivity premise.
 
-The [actual positive-tail theorem](cutoff-response.md#quantitative-positive-tail) supplies a strong numerator lower bound only beyond its proved onset. It does not yet prove the initial proportional reference is positive. The calibration height \(E_*\) may be chosen at that onset; the [conditional linear onset](cutoff-response.md#a-linear-window-for-actual-positivity) would permit \(E_*=O(a)\) if its finite-window positivity premise were proved. No strict pointwise minimum is needed below \(E_*\), since all exterior corrections begin above it. Nevertheless, finite-window nonnegativity by itself supplies neither the absolute local masses (Q22) nor quantitative doubling bounds. For initial \(L=O(a)\) and \(E_*=O(a)\), the required degree is \(O(a^5\log a)\), up to the dependence of \(K\) on the actual reference constants, and the smallest resolution length is of order \(a^{-10}(\log a)^{-2}\). These constants must be controlled before drawing any asymptotic conclusion. For a nonatomic positive cell measure of total integer mass \(M\), no \(M\)-node quadrature can match every polynomial through degree \(2M\): the square of the polynomial vanishing at its nodes is a direct contradiction. Thus a fixed finite first-cell mass cannot give arbitrarily high exact moment order. Conditions (Q20)–(Q22), or a sharper finite initial construction, are substantive hypotheses.
+The [actual positive-tail theorem](cutoff-response.md#quantitative-positive-tail) supplies a strong numerator lower bound only beyond its proved onset. It does not yet prove the initial proportional reference is positive. Under the [finite-window positivity premise](cutoff-response.md#a-linear-window-for-actual-positivity), the [actual calibration below](#actual-reference-calibration) permits \(m=1\), \(E_*=C_*a\), and one charge-independent degree constant \(K\). No strict pointwise minimum is needed below \(E_*\), since all exterior corrections begin above it. The same premise supplies a finite common doubling constant \(D_{a,b}\), but neither an effective bound on its compact-region contribution nor the absolute local masses (Q22). For initial \(L=O(a)\), the required degree is therefore \(O(a^5\log a)\) with a charge-independent constant, and the smallest resolution length is of order \(a^{-10}(\log a)^{-2}\). The masses at these resolutions and the threshold \(2C(2D_{a,b})\) still require quantitative control. For a nonatomic positive cell measure of total integer mass \(M\), no \(M\)-node quadrature can match every polynomial through degree \(2M\): the square of the polynomial vanishing at its nodes is a direct contradiction. Thus a fixed finite first-cell mass cannot give arbitrarily high exact moment order. The initial half-cell mass and (Q22), or a sharper finite initial construction, remain substantive requirements.
 
 The theorem assumes all retained atoms already have integer weights. The actual [selected limiting constant-anchor family](cutoff-response.md#selected-cutoff-positive-tail) satisfies this atomic requirement: its surviving high atoms are the multiplicity-one censored pair and the integer theta atoms, its scalar threshold is cancelled, and its limiting constant direction is continuous. A finite remote-anchor variant is a different family and may retain a noninteger scalar atom. To apply the theorem to such a variant, a separate finite preprocessing or a quadrature theorem for mixed atomic and continuous input would be needed; the doubling-weight theorem above does not directly cover arbitrary mixed measures.
 
 The conclusion is therefore an exact conditional route from a quantitative reserve to the complete integer class. It does not assert that arbitrary positive continuous modular spectra can be integerized, does not establish the quantitative start hypotheses for the current reference, and gives no unconditional Conjecture C counterexample.
+
+### Actual reference calibration
+
+Assume the prescribed [limiting constant-anchor family](cutoff-response.md#the-actual-threshold-compatible-correction) satisfies the finite-window positivity condition (W1) at an admitted \(b=\kappa a\), with \(\kappa\in[1/400,1/200]\) and sufficiently large \(a=100K_{\rm pair}/31\). Its continuum is then globally nonnegative. All surviving theta and censored-pair atoms have positive integer weights and shifted energies at least \(b\): the pair energy is \(a/100>b\), the low theta atoms have been removed by the prescribed preprocessing, and the scalar threshold atom is canceled. There is no independently growing reserve. The following calibration is conditional on that actual positivity premise.
+
+Let \(\mu\) be the full nonvacuum ordinary primary measure, including every remaining atom and spin, and define \(\mathcal M(t)=\int e^{-tE}\,d\mu(E,J)\). The exact reduced partition function on the imaginary axis is
+
+$$
+F(iy)=V_a(y)+\sqrt y\,\mathcal M(2\pi y),
+\qquad
+V_a(y)=\sqrt y\,e^{2\pi ay}(1-e^{-2\pi y})^2.
+\tag{Q30}
+$$
+
+The two vacuum null factors are retained. All-temperature convergence justifies one derivative at \(y=1\), since a slightly smaller positive temperature dominates the extra energy factor. By \(S\) invariance, the derivative at this self-dual point is zero. Consequently
+
+$$
+\int(2\pi E-\tfrac12)e^{-2\pi E}\,d\mu
+=V_a'(1)
+=e^{2\pi a}
+\left[
+(\tfrac12+2\pi a)(1-e^{-2\pi})^2
++4\pi e^{-2\pi}(1-e^{-2\pi})
+\right].
+\tag{Q31}
+$$
+
+The right side is at most \(Ca e^{2\pi a}\). Since \(E\ge b\) throughout this positive measure, and \(2\pi b-\tfrac12\ge ca\) uniformly in the stated cutoff ratios for large \(a\), it follows that
+
+$$
+\mathcal M(2\pi)\le Ce^{2\pi a},\qquad
+\mathcal M(4\pi^2)\le
+e^{-(4\pi^2-2\pi)b}\mathcal M(2\pi).
+\tag{Q32}
+$$
+
+These bounds concern the complete nonnegative measure after the positivity premise is imposed. They are not bounds on the signed continuum without that premise. Apply \(S\) invariance again, between \(y=1/(2\pi)\) and \(y=2\pi\). Equation (Q30) gives the exact identity
+
+$$
+\mathcal M(1)
+=2\pi e^{4\pi^2a}(1-e^{-4\pi^2})^2
++2\pi\mathcal M(4\pi^2)
+-e^a(1-e^{-1})^2.
+\tag{Q33}
+$$
+
+Thus the constant in (Q25), including its fixed current-to-reference mass factor, can be chosen with \(C_{\rm ref}\le Ce^{4\pi^2a}\). In particular, \(\log(2+C_{\rm ref})=O(a)\) with an absolute constant. The actual inverse coefficient and compatibility denominator do not appear in this thermal bound.
+
+The finite-window theorem also gives \(|\lambda_b|\le e^{Ca}\). Insert this into the [quantitative half-baseline estimate](cutoff-response.md#quantitative-positive-tail), (F21). There is an absolute \(C_*\ge1\) such that \(E_*=C_*a\) gives
+
+$$
+q_{b,j}(e)\ge\frac{c_*}{2}a^{-3/2}e^{D_*\sqrt{ae}},
+\qquad e\ge\max(E_*,|j|),\qquad
+D_*=2\pi\sqrt{0.59},
+\tag{Q34}
+$$
+
+uniformly at all sufficiently large allowed charges and admitted cutoffs satisfying the premise. Fix the universal \(C_0\) required in (Q20). The ratio of the right side of (Q34) to \(\sqrt e\,e^{C_0\sqrt e}\) is \(\frac{c_*}{2a^{3/2}\sqrt e}\exp[(D_*\sqrt a-C_0)\sqrt e]\). For large \(a\), this is increasing for \(e\ge E_*\), and its value at \(E_*\) tends to infinity. Hence (Q20) holds with the single choice \(m=1\).
+
+The [actual-continuum doubling theorem](cutoff-response.md#uniform-doubling-of-the-actual-continuum) supplies a finite \(D_{a,b}\), common to every spin and every eligible cell at each fixed admitted pair \((a,b)\). Its analytic-zero argument also gives positivity almost everywhere and the full continuum support required by (Q19), with \(b_0=b\). That theorem supplies no effective compact-region bound on \(D_{a,b}\). In particular, these conclusions do not bound the number, order, amplitude or spacing of the initial analytic zeros uniformly as the charge varies.
+
+Write \(K_{\rm quad}\) for the constant called \(K\) in (Q21), to distinguish it from the charge label. For a cell with front \(L\), put \(T=3+\max(E_*,L)\). The mass bound (Q25) and (Q33) give \(\log(2M)\le Ca+L+C\). All constants in (Q3)–(Q16) are universal, the selected cutoff satisfies \(B<T\), and the ellipse parameter is at least \(9/8\). The logarithm of the prefactor that must be dominated to achieve both smallness requirements (Q15) and (Q26) is bounded by
+
+$$
+C_1T^5\log T+C_2a+L+C_3\log T+C_4.
+\tag{Q35}
+$$
+
+The first term includes the inverse-denominator cost. The remaining terms include the cell mass, the square-root cutoff prefactor, and the logarithm of the budget \(\delta_*(2+L)^{-4}\). There is no loss from \(m^{-1}\), since \(m=1\). As \(T\ge E_*=C_*a\ge a\) and \(T\ge L\), one absolute \(K_{\rm quad}\), fixed independently of the charge, makes \(k(L)\log(9/8)\) dominate (Q35). This proves both required smallness inequalities with the degree in (Q21).
+
+For initial \(L=O(a)\), the resulting degree is \(O(a^5\log a)\) with a charge-independent constant, and the smallest resolution length in (Q17) is of order \(a^{-10}(\log a)^{-2}\). Thus the actual reference constants do not introduce an additional asymptotic loss in this degree scale. The separate mass threshold \(2C(2D_{a,b})\), every initial half-cell mass, and the initial resolution-interval masses remain unverified. This calibration exhibits neither enough initial quadrature mass nor a subunit-mass interval of the actual reference.
 
 ## Relation to the existing route
 
@@ -999,4 +1070,6 @@ The moment-matched kernel estimate and ordinary completion were independently ch
 
 A fresh independent reviewer then read the complete durable construction and its opening, relation and handoff changes, accepting the proof and actual-family qualification. Scoped checks confirmed that every earlier proof was unchanged, all 29 new equation tags were unique and their references resolved, all local file targets existed, and display and inline delimiters were balanced. No numerical computation was needed.
 
-The new conditional theorem leaves concrete starting data to establish: positivity of the actual finite window, sufficiently large absolute masses at the required quadrature resolutions, and uniform doubling. The limiting reference already has the required integer atomic part; a finite remote-anchor variant need not. No claim that a merely nonnegative continuous reference automatically yields an integer spectrum is made.
+The conditional theorem leaves concrete starting data to establish: positivity of the actual finite window, the initial half-cell masses, and sufficiently large absolute masses at the required quadrature resolutions relative to the actual doubling threshold. Under that positivity premise, the separate actual-continuum theorem proves existence of a finite common doubling constant, and (Q30)–(Q35) fix the reserve and degree calibration uniformly in charge. Effective compact-region control of the doubling constant and the initial absolute masses remain open. The limiting reference already has the required integer atomic part; a finite remote-anchor variant need not. No claim that a merely nonnegative continuous reference automatically yields an integer spectrum is made.
+
+The actual-reference calibration was independently derived and reviewed before integration. The lead and a separate reviewer accepted the complete durable (Q30)–(Q35) and all changed application-limit paragraphs, including the exact reduced vacuum factor, both thermal transformations, surviving atom support, half-baseline reserve, charge-independent degree constant and distinction between finite doubling and effective compact-region control. Scoped checks passed eleven fixed input hashes, one Markdown file, sixteen relative links, eight Python syntax checks and fourteen JSON parses. All seven added heading links, 78 unique equation tags, 45 local Q references, 101 display pairs, inline delimiters, heading nesting and whitespace passed. Every equation (Q1)–(Q29) and every proof preceding the application-limit discussion was preserved exactly. No new external source, numerical artifact or initial-mass conclusion is used in this calibration.

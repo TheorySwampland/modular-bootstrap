@@ -2522,3 +2522,83 @@ The tail reserve gives eventual local mass growth at each fixed charge, once dou
 The lead read the complete durable Q1–Q29 and every shared change. A final five-path synthesis review accepted the construction, all summaries and the actual-family qualification after clarifying moment degree and gap preservation. The proof-note author released the file before this exact-path batch. The full unit check passed 11 fixed input hashes, 99 Markdown files, 944 relative links, eight Python syntax checks and fourteen JSON parses; all twelve added heading links and whitespace passed. The integer note also passed 72 unique equation tags, its new internal references, 95 display pairs and heading nesting. The five-path batch preserves the first committed linear-window theorem, fixed input, instructions, code, numerical data and concurrent temporary work.
 
 This second batch develops the integer correction mechanism beyond a formal compactness criterion. Its next required input is a reference satisfying the explicit hypotheses, or a sharper treatment of the initial cells. The new linear-window theorem isolates the actual continuum sign task but does not supply the quadrature hypotheses. Conjecture C remains unresolved.
+
+## Forty-first continuation: actual continuum regularity
+
+The lead reread ENTRY.md in full and continued from the clean committed state `1cd6812`. The preceding continuation was substantive progress: it reduced actual continuum nonnegativity to a linear energy window and supplied a conditional exact integer construction. The present investigation tests the latter construction's remaining reference hypotheses against the prescribed limiting family. The sign premise remains unproved.
+
+### Uniform doubling from finite-window nonnegativity
+
+The [actual doubling theorem](cutoff-response.md#uniform-doubling-of-the-actual-continuum) proves that, at every fixed sufficiently large allowed charge and admitted proportional cutoff, the finite-window nonnegativity premise implies one finite doubling constant for all exterior spinwise continuum cells of width between one half and one. It also establishes positive density almost everywhere and full exterior support. This removes a qualitative regularity hypothesis from the actual application of the integer theorem, while leaving its absolute mass requirements separate.
+
+The proof first retains the complete source and correction. Write \(u=e+|j|\), \(v=e-|j|\), \(m=3a/10\), and \(D_a(x)=\cosh(2\pi\sqrt{ax})-\cosh(2\pi\sqrt{(a-2)x})\). The positive comparison numerator is
+
+\[
+W(e,j)=2D_a(u)D_a(v)+2\cosh(2\pi\sqrt{mu}).
+\]
+
+When \(v\le1/(100a)\), the leading pair cosine is at least \(3/4\); the vacuum contribution is nonnegative, and every higher denominator has an exponentially smaller rate than the positive pair floor. In the complementary region the vacuum denominator-one term dominates the entire pair and every higher denominator. The continued central terms grow only polynomially in the output. The actual finite-measure correction, with its full scalar coefficient, is \(O_{a,b}(\sqrt e)\). Consequently \(W/4\le q_b\le4W\) beyond a finite onset, uniformly through all spins and their edges. This tail comparison itself needs no assumption on the sign in the compact region and no prior upper bound on \(\lambda_b\).
+
+The factorization \(D_a(x)=xH_a(x)\) gives \(H_a>0\) and \(0\le(\log H_a)'\le2\pi^2(a-1)/3\). The remaining cosh factor has logarithmic derivative at most \(2\pi^2m\). After division by \(\sqrt{uv}\), each unit cell is therefore comparable to \(A_Iv^{1/2}+B_Iv^{-1/2}\), with positive amplitudes of arbitrary ratio and a comparison constant at most \(Ce^{Ca}\). The two shifted power measures have an absolute doubling constant, interval restriction preserves a bounded constant, and positive mixtures preserve their common constant. This proves \(Ce^{Ca}\) tail doubling uniformly over all spins.
+
+The complete numerator is analytic through every positive physical endpoint. Its positive tail excludes an identically zero spin row. Under global nonnegativity, every compact region therefore has finitely many numerator zeros of finite order in each of finitely many spins. Isolating both zeros and spin edges gives integrable power weights with exponent greater than \(-1\); away from those points the density is bounded above and below. Compactness handles the remaining interval radii. The maximum of these finitely many constants and the tail constant is the required \(D_{a,b}<\infty\). No effective bound on the compact-region constant or the quadrature threshold \(C(2D_{a,b})\) follows.
+
+The lead and independent investigators reconstructed the complete proof. Full source review accepted the scalar normalization, all denominator rates and actual measure correction; separate local review checked interval restriction and the compact analytic argument. One wording correction explicitly includes a spin edge even when its numerator is nonzero, because its ordinary density still has an inverse-square-root singularity there. No new external theorem or numerical truncation is used in this regularity result.
+
+### Actual thermal and degree calibration
+
+The [actual reference calibration](global-integer-correction.md#actual-reference-calibration) controls the remaining reference constants in the moment degree under the same finite-window sign premise. Let \(\mathcal M(t)=\int e^{-tE}d\mu\) for the full positive nonvacuum primary measure. Every surviving atom and continuum point has \(E\ge b\). The exact vacuum factor and first self-dual thermal derivative give
+
+\[
+\int(2\pi E-\tfrac12)e^{-2\pi E}d\mu
+=e^{2\pi a}\left[(\tfrac12+2\pi a)(1-e^{-2\pi})^2
++4\pi e^{-2\pi}(1-e^{-2\pi})\right].
+\]
+
+Since \(b\ge a/400\), positivity bounds \(\mathcal M(2\pi)\le Ce^{2\pi a}\). Crossing between \(y=1/(2\pi)\) and \(y=2\pi\) then gives \(\mathcal M(1)\le Ce^{4\pi^2a}\), with both vacuum null factors retained. The full thermal cell-mass constant therefore has logarithm \(O(a)\). This concerns the complete positive reference, not the signed inverse response.
+
+The finite-window coefficient constraint also gives the strong half-baseline lower bound above \(E_*=C_*a\). At every sufficiently large charge it dominates \(\sqrt e\,e^{C_0\sqrt e}\) throughout that tail, so the integer construction can set \(m=1\). Its moment-error exponent needs to dominate only \(CT^5\log T+Ca+L+C\log T+C\), where \(T=3+\max(E_*,L)\). Since \(T\ge a,L\), one absolute degree constant suffices. Thus \(k(L)=O(a^5\log a)\) on initial linear-energy cells, with a charge-independent constant, and the smallest resolution is of order \(a^{-10}(\log a)^{-2}\).
+
+The lead independently reconstructed this calibration and read the complete durable Q30–Q35. Separate review accepted the thermal normalization, surviving atom energies, constant ordering and absence of hidden dependence on the doubling threshold in the chosen degree. It supplies no initial half-cell mass, no absolute mass at the fine resolution and no effective compact-region \(D_{a,b}\). Analytic continuation alone can give very small positive local mass; it has not supplied the unit-scale mass needed by the quadrature theorem. No subunit-mass interval of the actual source has been established either.
+
+### The absolute edge remainder cannot isolate the central response
+
+A separate bounded test checked the existing sufficient condition for extracting the central arithmetic mass response at an actual high-spin edge. It supplies no continuum sign. Let \(r=\rho_L\) be the actual preprocessed source, let \(\nu^{\rm at}\) be its prescribed removed theta atoms, and put
+
+\[
+\nu_\eta=\nu^{\rm at}+[P_b^{-1}(r-\eta g_b)]d\mu,
+\qquad \eta\in\mathbb C.
+\]
+
+The actual compatible response is obtained by setting \(\eta=\lambda_b\). All these measures are parity even: source preprocessing is invariant under spin reflection, the full kernel commutes with that reflection, and its inverse is unique. Total variation preserves the reflection, including the ordinary edge measure and singular atoms. If \(M_s(\nu)=\sum_J\int E^s d|\nu_J|\), the original oriented moment in the complete Weil bound therefore satisfies
+
+\[
+\sum_J\int(E+J)^{1/4}d|\nu_{\eta,J}|
+\ge2^{-3/4}M_{1/4}(\nu_\eta)
+\ge2^{-3/4}b^{-1/4}M_{1/2}(\nu_\eta).
+\]
+
+The [actual moment theorem](low-band-kernel.md#actual-absolute-moment-amplification), equation (R219), applies before selecting the scalar coefficient. Together with \(\|r\|\ge c a^{-1/4}e^{S_a}\), \(S_a=4\pi a\sqrt\kappa\), it gives, for \(n=\lfloor\varepsilon a\rfloor\), \(\varepsilon=10^{-6}\) and \(\beta=\log(33/31)-160\pi\varepsilon>0\),
+
+\[
+M_{1/2}(\nu_\eta)
+\ge c a^{-7/2}(n+1)^{-1/2}
+[\log(2+a)]^{-1}e^{S_a+\beta n}.
+\]
+
+For every integer \(b<k\le20b/3\), multiply by the remaining factors in the [full edge remainder bound](cutoff-response.md#actual-large-output-response), namely \(k^{1/4}\sigma_{-1/2}(k)\log(2+kb)\). Since \(2\pi\sqrt{3ak/5}\le S_a\), the existing absolute majorant divided by the positive pair-edge scale obeys
+
+\[
+\frac{k^{1/4}\sigma_{-1/2}(k)\log(2+kb)
+\sum_J\int(E+J)^{1/4}d|\nu_{\eta,J}|}
+{\exp(2\pi\sqrt{3ak/5})}
+\ge c a^{-4}e^{\beta\varepsilon a}\longrightarrow\infty.
+\]
+
+The same conclusion holds for the relaxed fourth-root majorant in (F18). Constants are uniform in the admitted cutoff ratio, the displayed spin range and every complex \(\eta\). Thus the stated sufficient small-remainder condition cannot hold for the actual response at these edges, even if finite-window positivity bounds its selected scalar coefficient. This is a lower bound on the absolute majorant, not on the signed higher sum or on the actual error. A useful edge asymptotic must control the higher-term cancellation together with the inverse, or evaluate the combined central and higher response. No primality assumption is needed. The lead and an independent reviewer checked the complete derivation, including the powers, original oriented moment and endpoint conventions.
+
+### Verification and handoff
+
+The lead read the complete durable G1–G16 and Q30–Q35. Independent proof reviewers and a final complete six-path synthesis review accepted both integrations, the actual edge diagnostic and every shared scope statement. Both proof-note authors released their files before the exact-path batch. The full unit check passed 11 fixed input hashes, 99 Markdown files, 962 relative links, eight Python syntax checks and fourteen JSON parses; all twenty-six added heading links and whitespace passed. The cutoff note also passed 213 unique equation tags, its new references, 312 display pairs and heading nesting; the integer note passed 78 unique tags, its local Q references, 101 display pairs and heading nesting. The six-path batch preserves fixed input, instructions, code, numerical data and concurrent temporary work.
+
+This continuation is progress: actual finite-window nonnegativity would now provide positive support, uniform doubling, a unit tail reserve above a linear calibration height, and a charge-independent constant in the required moment degree. The initial absolute quadrature masses remain unproved, including their comparison with the effective compact doubling threshold. The next substantive input must settle the actual finite-window sign on an unbounded charge sequence, control those actual local masses, or give a sharper finite initial construction. For the edge sign route, the full inverse response must be treated with its higher arithmetic terms; the present absolute majorant cannot isolate the central term near the cutoff. No generic analytic-weight example substitutes for a claim about this source. Conjecture C remains unresolved.
