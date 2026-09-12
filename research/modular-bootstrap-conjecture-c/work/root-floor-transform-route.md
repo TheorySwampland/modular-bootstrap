@@ -202,6 +202,8 @@ f_{s,P}(-A)-2f_{s,P}(4\pi-A)+f_{s,P}(8\pi-A)>0.
 
 The coefficientwise lower bound is on nonnegative powers and does not control cancellations at these negative arguments. It cannot replace the reference expectation and hot-vacuum comparison in the linked construction. Nor does it by itself produce roots with a specified small threshold \(r\). The subsequent [growing radial certificate](growing-radial-certificate-route.md) supplies those additional estimates in a positive linear degree range, obtaining an eventual coefficient \(1/6-1/30000\), still weaker than the published baseline. The coefficient theorem alone does not imply that bound or Conjecture C.
 
+The later [small-root theorem](small-root-transform-route.md) treats one simple root separately: \(r\geq2s\) and \(m\) other roots at least \(2s(m+2)\) suffice for nonnegative coefficients. Its full primary-ray sign can start at \(r=2s\). A separate vacuum estimate nevertheless constrains the parameter \(r\); approaching C through that root-sign threshold requires additional degree and root degeneration. Earlier positivity of the same functional through Gaussian cancellation remains outside that obstruction.
+
 ## Source and verification
 
 The generalized Laguerre generating identity in (7) is [DLMF 18.12.13](https://dlmf.nist.gov/18.12.E13), with parameter \(-m-1\). It is used as a power-series identity, without importing an orthogonality claim for that parameter. The identity and its domain were checked in DLMF version 1.2.7, released 15 June 2026, during this exploration on 12 September 2026. Equations (5)–(13) are derived explicitly above.
