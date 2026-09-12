@@ -2353,3 +2353,109 @@ The previously constructed positive integer comparator also obeys these Laplace 
 The lead read the complete durable R179–R221 and F23–F24. A separate complete six-path synthesis review accepted every proof and shared change after three prose corrections: explicitly squaring both variations on the original squared Hilbert scale, identifying the still-open compatibility quotient, and requiring an admitted nonzero denominator in the dual diagnostic. Both proof-note authors released their files before the exact-path commit. The full unit check passed 11 fixed input hashes, 99 Markdown files, 913 relative links, eight Python syntax checks and fourteen JSON parses; all forty-one added heading links and whitespace passed. The kernel note also passed 284 unique equation tags, 453 display pairs and heading nesting; the cutoff note passed 179 unique tags, 240 internal references, 275 display pairs and heading nesting. No fixed input, instruction, code or numerical data changed, and concurrent temporary investigations remain separate.
 
 This continuation is progress: both full finite-measure inverses now have proved exponential growth order, and a separate projected equation proves actual absolute-moment amplification after arbitrary scalar subtraction. The actual compatibility numerator is quantitatively bounded, and the positive-tail onset can be written in terms of the universal band denominator. C remains unresolved. The next consequential step is quantitative denominator selection, an estimate using cancellation in the actual quotient, control of the signed exterior response in the finite interval above the cutoff, or a new complete-class remainder or integer-feasibility mechanism. Absolute variation growth alone settles none of those signs or the discrete positive-integer requirement.
+
+## Thirty-ninth continuation: quantitative denominator selection
+
+The lead reread ENTRY.md in full and inspected the clean worktree at `775f20f`. The preceding continuation is progress: it proved the finite-measure inverse bounds, actual absolute-moment amplification and the compatibility-numerator upper estimate. The new work targets the remaining denominator and actual exterior sign, with a separate complete-class arithmetic test. Repeated variants of the amplification degree, tail constants and already closed functional families remain paused.
+
+### Quantitative selection
+
+The [new denominator theorem](low-band-kernel.md#quantitative-denominator-selection) turns the earlier locally finite zero result into quantitative cutoff selection. The lead proposed continuing the full fixed-spin operator and replacing its possibly meromorphic inverse response by a holomorphic bordered determinant. Separate investigators completed the determinant growth bound and the propagation estimate, and the lead and independent reviewers read both complete proofs.
+
+For spins \(|j|\le N\), put \(B=N+1\) and use scalar coordinates \(e=bx^2\), \(f_0=xF_0\), alongside the retained arcosh coordinates for nonzero spin. The resulting operator acts on a fixed sum of \(2N+1\) ordinary \(L^2([0,1])\) spaces. The exact scalar zeros remove every output division by \(x\), the scalar rank kernel becomes \(24by\), and the threshold row has scalar component \(-2\int F_0\). The arcosh branches glue on the upper half disk \(|b|<10B\) and two endpoint neighborhoods. They need not cross the real spin branch points.
+
+Taking output Taylor radius \(1+1/\log(100B)\) keeps the magnitudes of both energies at most \(CB\) on this entire complex domain. The intact cosine bracket, including every modulus and the continued zeroth term, therefore has bound \(e^{CB}\). Its Taylor rows form a normally convergent trace-class series. A degree-\(m\) approximation has rank at most \((2N+1)(m+1)\), and the geometric remainder bounds the singular values. Summing \(\log(1+s_k)\) gives
+
+\[
+|\Delta_N(b)|,\ |\mathcal F_N(b)|
+\le\exp\!\bigl[CB^3\log(2+B)\bigr].
+\]
+
+The border adds only two ranks. At zero the nonzero-spin block is \(I+iT_N\), with \(T_N\) self-adjoint and trace class; hence \(|\Delta_N(0)|\ge1\) and \(\mathcal F_N(0)=-2\Delta_N(0)\). At real physical cutoffs, the coordinate map is injective into the positive Hilbert compression, proving \(\Delta_N\ne0\) and \(H_b=\sqrt b\,\mathcal F_N/\Delta_N\). No bounded inverse in the complex domain is assumed.
+
+The separate propagation proof uses a single annular estimate and an explicit harmonic barrier. If \(|F|\le M\), \(M\ge2\), and \(|F(0)|\ge1\) on the stated domain, the annular estimate finds a point near \(i/32\) with \(|F|\ge M^{-3}\). The Poisson integral of \([N+3/8,N+5/8]\), minus a linear height term chosen to be nonpositive on the semicircle of radius \(4B\), has value at least \((192\pi B^2)^{-1}\) at that point. The subharmonic maximum principle gives
+
+\[
+\max_{x\in[N+3/8,N+5/8]}|F(x)|\ge M^{-768\pi B^2}.
+\]
+
+Uniform interior boundedness handles the omitted real branch points. Applying this to the bordered determinant gives, for every \(N\ge1\), a cutoff
+
+\[
+b_N\in[N+3/8,N+5/8],\qquad
+|H_{b_N}|\ge\exp\![-C(N+1)^5\log(N+3)].
+\]
+
+The ordinary trace-class determinant facts were checked in [Bornemann, arXiv:0804.2543v2, Section 3, printed page 10](https://arxiv.org/pdf/0804.2543v2), equations (3.1)–(3.5) and the invertibility statement. The accessed PDF carries the arXiv v2 stamp of 24 June 2008 and a manuscript date of 26 November 2024; both were inspected on 13 September 2026. The proof derives its own exterior-power modulus bound and border sign. It does not use the paper's later perturbation lemma. No new source snapshot or numerical data is required.
+
+For the actual allowed charges set \(N_a=\lfloor3a/800\rfloor\), \(b(a)=b_{N_a}\). Then \(b(a)/a\to3/800\) inside the stipulated interval. The previous numerator theorem includes all prescribed atom preprocessing uniformly over that interval, so
+
+\[
+|\lambda_{b(a)}|\le\exp\!\bigl[Ca^5\log(2+a)\bigr].
+\]
+
+The [selected-cutoff tail corollary](cutoff-response.md#selected-cutoff-positive-tail) now yields actual all-spin continuum positivity for
+
+\[
+e\ge Ca^9\log^2(2+a),\qquad j\in\mathbb Z,\quad |j|\le e.
+\]
+
+This is a uniform sufficient onset, with all unbounded output spins and energies retained and the high atoms nonnegative separately. The cutoff ratio varies with charge; no prescribed fixed ratio has been quantitatively separated. The bound is not asserted sharp or necessary. An \(O(a)\) sufficient onset, the actual continuum sign in the remaining interval and the discrete positive-integer construction remain unresolved.
+
+### Thermal scale check
+
+A separate exact thermal calculation checks whether the positive diagonal response can stand in for the signed denominator. Put \(u_b=P_b^{-1}g_b\), \(C_b=\langle g_b,u_b\rangle>0\), and retain \(H_b=\mathfrak a_b(u_b)\). Here \(c\) is the threshold coefficient vector, \(c_0=-1\), \(c_j=2d(|j|)\) for \(j\ne0\). Divide the ordinary thermal crossing difference \(\sqrt y e^{-2\pi yE}-y^{-1/2}e^{-2\pi E/y}\) by its scalar value at zero, then take the limit \(y\to1\). This gives the all-spin test
+
+\[
+f_{*,j}(E)=(1-4\pi E)e^{-2\pi E},\qquad
+f_*+Rf_*=-c,\qquad \langle g,f_*\rangle=0.
+\]
+
+The scalar coordinate of this test tends to one, so it is outside the ordinary Hilbert and mass spaces. Its kernel action and half moment are nevertheless ordinary absolute integrals. On the low band, \(f_{*,L}+c_L\) is in the Hilbert-and-mass intersection. With \(\zeta_L=c_L-P_b^{-1}t_b\), the extended response equation gives \(f_{*,L}=-\zeta_L-P_b^{-1}R_{LH}f_{*,H}\) and \(\langle g_b,\zeta_L\rangle=H_b\). Pairing with \(g_b\), and using the full zero half moment, proves
+
+\[
+H_b=\langle g-R_{HL}u_b,f_{*,H}\rangle,
+\qquad
+H_b+2\sqrt b\,e^{-2\pi b}
+=-\langle u_b,R_{LH}f_{*,H}\rangle.
+\]
+
+The centered term follows from the exact scalar tail integral \(\int_b^\infty E^{-1/2}(1-4\pi E)e^{-2\pi E}dE=-2\sqrt b e^{-2\pi b}\). The full reference mass of every unit energy slab \([B,B+1]\), \(B\ge1\), is \(O(1)\), uniformly through spin openings: the old edge integrals are bounded by \(CB^{-1/2}(\sqrt{d+1}-\sqrt d)\), where \(d=B-|j|\), and their spin sum telescopes; the newly opened pair costs \(O(B^{-1/2})\). Thus the tail squared Hilbert norm is at most \(Cb^2e^{-4\pi b}\), its half-energy moment at most \(Cb^{3/2}e^{-2\pi b}\), and its logarithmic half-energy moment costs only \(\log(2+b)\). Reciprocity and the full square-root-energy kernel bound give tail Gram energy at most \(Cb^3\log(2+b)e^{-4\pi b}\). Compact energy truncation proves positivity and Gram Cauchy–Schwarz for these convergent tail pairings. Since the compact vector's Gram energy is \(C_b\), and capacity monotonicity gives \(C_b\ge C_1>0\),
+
+\[
+\frac{|H_b|^2}{C_b}\le Cb^3\log(2+b)e^{-4\pi b},\qquad b\ge1.
+\]
+
+The lead and separate reviewers accepted the full ordinary-domain argument, including the centered sign and every spin endpoint. This is a relative upper bound, not a denominator lower or a sign theorem. It excludes a polynomial lower comparison of \(|H_b|\) with \(\sqrt{C_b}\); the selectable absolute lower bound instead comes from the determinant proof. The calculation is retained here as a scale diagnostic, without a separate route note.
+
+### Complete-class phase test
+
+The independent arithmetic investigation tested whether integer multiplicities could be used through an ordinary power series with bounded rational denominators in the conformal weights. The [retained complexification and vacuum projection](infinite-completion-route.md#vacuum-projection) give a stronger obstruction to that premise: at each eligible \(c>1\), the residues \(h\bmod1\) are dense in the circle, even after deleting all states with bounded \(\bar h\). The symmetric statement follows by exchanging the two sides. Integrality is unnecessary.
+
+Here is the complete short derivation. Fix \(t>0\) and define a positive circle measure with vacuum weight \(e^{-\pi cY/12}\chi_{\rm vac}(it)\chi_{\rm vac}(i/Y)\) at phase \(e^{-2\pi ic/24}\), and primary weights \(e^{-\pi cY/12}d_\alpha\chi_{h_\alpha}(it)\chi_{\bar h_\alpha}(i/Y)\) at phases \(e^{2\pi i(h_\alpha-c/24)}\). Normal convergence, the integer character-translation law and simultaneous \(S\) give its Fourier coefficients
+
+\[
+\widehat\mu_Y(n)=e^{-\pi cY/12}\mathcal Z(n+it,i/Y)
+=e^{-\pi cY/12}\mathcal Z\!\left(-\frac1{n+it},iY\right)
+\longrightarrow\chi_{\rm vac}\!\left(-\frac1{n+it}\right).
+\]
+
+Put \(a_0=(c-1)/24>0\). An elementary Gaussian integral gives
+
+\[
+\chi_{\rm vac}(-1/\tau)=\int_0^\infty
+2\sqrt2\left[\cosh(4\pi\sqrt{a_0}P)-\cosh(4\pi\sqrt{a_0-1}P)\right]
+\chi_{a_0+P^2}(\tau)\,dP.
+\]
+
+When \(a_0<1\), the second cosh is the corresponding cosine. The bracket is strictly positive for every \(P>0\). At \(\tau=n+it\), the phase is \(e^{2\pi in(P^2-1/24)}\). The limiting circle measure is therefore the pushforward of the displayed positive Gaussian-weighted density at \(it\) under \(P\mapsto e^{2\pi i(P^2-1/24)}\). It has full circle support. Fourier convergence, including the total mass at \(n=0\), implies weak convergence by trigonometric polynomial approximation.
+
+For any fixed \(B\), the mixed thermal trace gives \(\sum_{\bar h_\alpha\le B}d_\alpha e^{-2\pi t h_\alpha}<\infty\). The eta transformation bounds these states' entire normalized measure mass by \(O_{c,t,B}(Y^{-1/2}e^{-\pi(c-1)Y/12})\), which tends to zero. The vacuum also vanishes. Applying weak convergence to an open phase arc consequently supplies primaries in that arc with \(\bar h>B\). This proves the density statement and excludes any common bounded rational denominator for the weights. The lead independently checked the exact Gaussian constant, phases, deletion estimate and absence of a uniform twist-gap assumption.
+
+The normalized circle weights are real and temperature dependent, so no integer-measure closure can be applied to this limit. The argument gives no charge-uniform onset or information near the total gap. It clarifies a failed arithmetic premise and does not furnish a new full-class upper estimate. The separate actual-source edge test also remains open: the exact central dual reduces to the known finite seed evaluations, while its scalar zero half moment does not determine the signed packet pairing or the nonzero-spin contribution. No repeated transport identity or generic-source example is promoted to a new sign theorem.
+
+### Verification and handoff
+
+The lead read the complete durable R222–R250, F25–F27 and every changed proof-note handoff. Separate complete reviews accepted both integrations. A complete six-path synthesis review accepted every shared change and both retained log proofs after clarifying the thermal test as a limit of the normalized crossing difference, rather than a derivative of that quotient. Both proof-note authors released their files before the exact-path commit. The full unit check passed 11 fixed input hashes, 99 Markdown files, 922 relative links, eight Python syntax checks and fourteen JSON parses; all forty-four added heading links and whitespace passed. The kernel note also passed 313 unique equation tags, 482 display pairs and heading nesting; the cutoff note passed 182 unique tags, 256 internal references, 278 display pairs and heading nesting. The batch preserves fixed input, instructions, code, numerical data and concurrent temporary work.
+
+This continuation is progress: the actual denominator and compatibility quotient now have uniform quantitative bounds along selected proportional cutoffs, and the actual all-spin positive tail has a uniform ninth-power logarithmic sufficient onset. The next target is the signed response near the proportional cutoff or a new complete-class remainder or integer-feasibility mechanism. Improving the polynomial exponent alone would still leave that sign problem. A selected exponential-in-charge coefficient bound could shorten the sufficient tail to linear energy, but even that would require positivity in the intervening interval. C remains unresolved, with no admissible fixed-margin discrete integer spectrum constructed.
