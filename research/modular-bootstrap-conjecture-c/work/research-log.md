@@ -1314,3 +1314,118 @@ Applying complexified crossing improves the available height dependence but leav
 This is the limitation of the obtained estimates, not a theorem excluding all stronger consequences of modular positivity. No arbitrary signed perturbation was substituted for a physical spectrum, and no new barrier artifact was created. The next useful estimate must control actual target–baseline cancellation, either in the noncuspidal norm or in the even cusp coefficients, or supply a common cusp sequence whose completed primary measures are positive. The canonical comparison resolves the reference-dependence question while leaving that physical problem and Conjecture C open.
 
 Final independent review accepted the complete comparison, cusp overlap and six-file synthesis. Its sole precision correction makes the norm of an orthogonal sum have the maximum component norm rate, avoiding confusion with the doubled rates of squared norms. The full artifact check passed all 11 fixed input hashes, 94 Markdown files, 701 relative links, seven Python syntax checks and thirteen JSON parses; new internal anchors resolve. The natural six-path batch updates the existing remainder and Hecke notes and the four shared record files. It contains no fixed input, instruction, executable or numerical-output change, and its explicit paths preserve concurrent work.
+
+## Twenty-sixth continuation: regulated cusp pairing
+
+The previous goal turn is progress: commit 1b9f3e6 identified the canonical remainder rates. The lead reread the complete ENTRY.md and statement and checked the clean authoritative worktree. The full objective remains active. One independent investigation tested a convergent identity for controlling the low even cusp coefficients from actual positive primary measures. Another refreshed the source audit, including new 2026 analytic, numerical and construction papers. The lead independently checked the pairing kernels and the exact spectral-class exclusions.
+
+Fix \(a>2\), a positive shifted gap, the ordinary correction \(U=F-B_a\), and a nonzero real even Maass cusp form \(\phi\). The product \(U\phi\) is smooth, modular and rapidly decaying in the fundamental cusp. Ordinary Eisenstein unfolding therefore gives
+
+\[
+\mathcal R_\phi(s)
+=\int_{\mathcal F}U\phi E_s\,d\mu
+=\int_0^\infty y^{s-2}
+\int_{-1/2}^{1/2}U(x+iy)\phi(x+iy)\,dx\,dy,
+\qquad \Re s>1.
+\]
+
+The integrals are absolute in this half-plane. The standard normalization \(\operatorname{Res}_{s=1}E_s=3/\pi\) recovers
+
+\[
+u_\phi=\langle U,\phi\rangle
+=\frac\pi3\operatorname{Res}_{s=1}\mathcal R_\phi(s).
+\]
+
+The investigator and lead checked the normalization against [the harmonic-analysis review, section 2.2, (2.11)–(2.14)](https://arxiv.org/html/2107.10744v3#S2.SS2). This applies a known identity to an ordinary rapidly decaying product; it does not pair the divergent full vacuum partition function directly with an Eisenstein series.
+
+Write \(\phi_J(y)=\rho_\phi(J)\sqrt yK_{it_\phi}(2\pi|J|y)\). If the height integral is cut off at \(\eta>0\), the exact physical kernel is
+
+\[
+L_{s,\eta}(E,J)=\rho_\phi(-J)
+\int_\eta^\infty y^{s-1}e^{-2\pi Ey}
+K_{it_\phi}(2\pi|J|y)\,dy\quad(J\ne0),
+\qquad L_{s,\eta}(E,0)=0.
+\]
+
+The ordinary target-minus-baseline spin measures can be interchanged with this cutoff integral absolutely. All-temperature variation bounds their thermal mass; Fourier bounds for \(\phi\) at height \(\eta/2\) control the spin sum. Positive support in each nonzero spin gives exponential decay at the upper endpoint, so the cutoff expression is entire in \(s\). Its residue at one is zero. The coefficient \(u_\phi\), which may itself be zero, is recovered only after removing the cutoff in \(\Re s>1\) and continuing the resulting function. The limit and residue cannot be exchanged in general.
+
+There is a stronger obstruction to an ordinary coefficientwise estimate. For fixed real \(s>1\), real \(t_\phi\ne0\), and fixed \(J\ne0\), the uncut single-state kernel has asymptotic
+
+\[
+L_{s,0}(E,J)
+=\rho_\phi(-J)(2\pi E)^{-s}
+\operatorname{Re}\!\left[
+\Gamma(it_\phi)\Gamma(s-it_\phi)
+\left(\frac{2E}{|J|}\right)^{it_\phi}
+\right]
++O_{\phi,s,J}(E^{-s-2}).
+\]
+
+This follows by Laplace integration of the two small-argument powers of \(K_{it}\); the relevant expansions are recorded in [DLMF 10.30](https://dlmf.nist.gov/10.30) and [10.45](https://dlmf.nist.gov/10.45). The leading amplitude is nonzero when \(\rho_\phi(J)\ne0\). At \(t_\phi=0\), the leading order is \(E^{-s}\log E\); at an exceptional parameter \(t_\phi=i\sigma\), \(0<\sigma<1/2\), it is \(E^{-s+\sigma}\). These single-state integrals are holomorphic near \(s=1\), but none has exponential decay in \(E\).
+
+The discrete target makes the failure of absolute action particularly direct. The full baseline formula in the [Hecke wave note](hecke-wave-route.md#nonzero-requirement-at-large-central-charge), at fixed \(a>2\) and fixed nonzero \(J\), implies
+
+\[
+r_{B,J}(E)\sim\frac1{2E}e^{4\pi\sqrt{aE}}
+\qquad(E\to\infty).
+\]
+
+In denominator one, the first cosh in each exact null difference dominates; the mixed null terms and all denominators at least two lose a positive multiple of \(\sqrt E\) in their exponents. The fixed zeroth term is smaller as well. This verifies the asymptotic for the complete density, including its positive leading sign.
+
+Since the target is atomic, the absolutely continuous part of \(\mu_{U,J}\) is precisely \(-r_{B,J}(E)\,dE\). Choose any \(J\) with \(\rho_\phi(J)\ne0\), which exists for a nonzero cusp form. For every real \(s>1\),
+
+\[
+\int^\infty |L_{s,0}(E,J)|\,d|\mu_{U,J}|(E)=\infty.
+\]
+
+For real nonzero \(t_\phi\), take successive fixed-length intervals in \(\log E\) where the leading cosine is bounded away from zero. The continuous baseline mass grows exponentially in \(\sqrt E\) on those intervals. The zero and exceptional parameters have the same divergence without oscillation. No fixed-spin Cardy theorem for the unknown target is needed, and no placement of its atoms can cancel this continuous part in total variation. Thus no finite Mellin half-plane permits the proposed absolute primary-measure interchange. The ordinary automorphic integral remains convergent because it retains cancellation before taking the absolute value. This does not exclude another justified continued or contour functional with a new positivity argument.
+
+## Twenty-sixth continuation: fixed cusp kernel at the elliptic corner
+
+The same investigator tested the direct coefficient kernel from the preceding continuation,
+
+\[
+K_\phi(E,J)=\int_{\mathcal F}y^{-3/2}e^{-2\pi Ey}
+\cos(2\pi Jx)\phi(x+iy)\,dx\,dy.
+\]
+
+Its large-energy behavior can be computed for every fixed nonzero real even cusp form, including one that vanishes at the elliptic point. Put \(y_0=\sqrt3/2\), \(\rho=1/2+iy_0\), \(u=x-1/2\) and \(t=y-y_0\). Analytic elliptic regularity gives a finite vanishing order \(\ell\). The leading Taylor polynomial is harmonic by the Laplace eigenvalue equation. The order-three stabilizer forces \(\ell=3k\), and reflection together with periodicity makes it even in \(u\). Hence, for a real \(A\ne0\),
+
+\[
+\phi(1/2+u+i(y_0+t))
+=A\operatorname{Re}\bigl[(t+iu)^\ell\bigr]
++O((|u|+|t|)^{\ell+1}).
+\]
+
+For \(\ell=0\), the same formula is simply the nonzero constant value. Near the right corner the horizontal segment is \(-\sqrt3t+O(t^2)\leq u\leq0\); the reflected left corner contributes equally. At fixed integer \(J\), the cosine equals \((-1)^J[1+O_J(t^2)]\). The nonzero leading angular integral is
+
+\[
+I_\ell=\int_0^{\sqrt3}\operatorname{Re}\bigl[(1+iv)^\ell\bigr]\,dv
+=\frac{(-1)^k\sqrt3\,2^\ell}{\ell+1}.
+\]
+
+Laplace integration at \(y_0\) now gives
+
+\[
+\boxed{
+K_\phi(E,J)
+=(-1)^J\,
+2\sqrt3\,y_0^{-3/2}A(-1)^k2^\ell\ell!\,
+\frac{e^{-2\pi y_0E}}{(2\pi E)^{\ell+2}}
+\left[1+O_{\phi,J}(E^{-1})\right].
+}
+\]
+
+The curved boundary and Taylor remainder contribute one extra power of \(t\) after angular integration, proving the relative error. The rest of the domain is exponentially smaller. The lead derived the same corner integral and coefficient independently; a separate synthesis review and its corner checker accepted the result.
+
+Every elliptic zero therefore changes only the polynomial factor in this fixed-kernel estimate. The scalar and spin-one kernels have opposite eventual signs, and neither absolute kernel is bounded by a fixed multiple of the cold weight \(e^{-2\pi E}\). These statements concern individual kernels on the allowed primary cone, not an actual fully modular spectrum's coefficient sum. They do not show that \(u_\phi\) attains the cap exponent or bound its target–baseline cancellation. The regulated pairing and direct fixed-kernel tests consequently supply no improvement on the physical upper rate. Their useful conclusions are retained here, without a new barrier artifact or further tuning of the failed estimate.
+
+## Twenty-sixth continuation: source refresh and decision
+
+The independent source investigator and construction subreview checked additional 2026 papers and revised construction claims, with direct equations and character conventions recorded in the [source audit](source-audit.md#september-2026-source-refresh). The lead inspected the thermal-line neural ansatz, finite derivative-flow example, negative-effective-central-charge functional, product Ising vacuum and lattice-orbifold spectrum. The checked sources do not change the verified HMR coefficient or provide an admissible asymptotic counterexample; this is a bounded search conclusion.
+
+The recent magic functional bounds the total floor in a negative-effective-central-charge character problem, with convergence using that sign. It does not distinguish the exact Virasoro vacuum from the first nonvacuum state in the present class. The proposed gravity ensemble retains product Ising vacuum modules, and relative stress tensors give forbidden \((2,0)\) primaries. The revised Barnes–Wall construction retains forbidden weight-four chiral primaries; its conditional holomorphic product has gap four rather than twice that. These direct class exclusions are distinct from the absence of an unbounded family. Perturbative coupled-model fixed points and finite-grid reconstructions also lack a complete certified torus spectrum.
+
+The new evidence closes the proposed absolute residue estimate and the attempted cold domination of a fixed even cusp kernel. It does not close the general cusp or noncuspidal growth problem. Further progress requires a cancellation estimate on the actual completed function that survives the positive-primary action, or an admissible construction with all signs and boundary conditions controlled. No repeated numerical truncation, scalar residue formalism, or changed reference by itself supplies that step. The full Conjecture C objective remains active.
+
+Independent complete review accepted the two mathematical tests and the five-file synthesis. A final source check corrected the description of Dymarsky's bulk/code sum: its general identification with the boundary ensemble remains unproved, and the Ising chiral-primary exclusion does not rely on that identification. The lead directly verified this limitation in the source. The full artifact check passed all 11 fixed input hashes, 94 Markdown files, 708 relative links, seven Python syntax checks and thirteen JSON parses; new internal anchors resolve. The five-path batch updates the source audit and four shared record files, with no new standalone route artifact, executable, numerical output, fixed input or instruction. Explicit paths preserve concurrent work.
