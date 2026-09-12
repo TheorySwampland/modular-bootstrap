@@ -177,6 +177,8 @@ The [signed radial resummation note](signed-radial-resummation-route.md) receive
 
 The lead directly verified the special-function identities used there against [DLMF 10.32.2](https://dlmf.nist.gov/10.32.E2), with order two, and [DLMF 18.12.13](https://dlmf.nist.gov/18.12.E13), with Laguerre parameter zero, on 12 September 2026, in DLMF version 1.2.7, released 15 June 2026. The note distinguishes these identities from the bounds derived in the proof. Its full thermal function includes the vacuum explicitly. The valid certificate does not improve the applicable published leading coefficient, and no growing-degree vacuum estimate is assumed.
 
+The [linear root-floor note](root-floor-transform-route.md) received complete independent proof review and a separate algebra review. Both accepted the inverse-transform scaling, negative-parameter formal Laguerre identity, coefficientwise equal-root bound, positive subset expansion and sharp next-to-top coefficient. The generalized-binomial convention is explicit; no negative-parameter orthogonality is assumed. The full-ray application reaches the stated positive linear degree range and leaves the full vacuum sign separate. No external root-location theorem or numerical evidence is used.
+
 ## Numerical experiment
 
 The reproducible [script](elliptic-witness.py) and [saved JSON](elliptic-witness.json) use the Python standard-library decimal module at 90-digit precision. The [experiment note](elliptic-witness.md) gives the invocation, derivative normalization, and scope.
@@ -290,6 +292,8 @@ Before the fourteenth continuation's individual-total-spin batch, all 11 fixed i
 Before the fourteenth continuation's explicit-compensation batch, all 11 fixed input hashes, six batch Markdown files and 279 relative links passed, with seven Python syntax checks and thirteen JSON parses. Synthesis review restricted the strict winding bound to the first block and retained the separate spectator arithmetic. The six-path batch includes the original overlap note's cross-reference, excludes the signed-resummation artifact, and changes no retained executable, numerical output, fixed input or instruction.
 
 Before the fourteenth continuation's final signed-radial batch, the complete artifact check passed all 11 fixed input hashes, 81 research Markdown files, 544 relative links, seven Python syntax checks and thirteen JSON parses. Independent synthesis review accepted the exact certificate and all restricted scopes without correction. The five-path batch completes the continuation's shared record and handoff. All four commits use explicit path lists; no retained executable, numerical output, fixed input or instruction changed, and C remains unresolved.
+
+Before the fifteenth continuation's root-floor batch, all 11 fixed input hashes, six batch Markdown files, 286 relative links, seven Python syntax checks and thirteen JSON parses passed. Synthesis review clarified the source of the older restrictions and the root floor proportional to A required for linear degree. The six-path batch includes the earlier resummation cross-reference, excludes the three concurrent route notes, and changes no retained executable, numerical output, fixed input or instruction.
 
 ## Limit
 
