@@ -498,6 +498,12 @@ The lead and an independent reviewer checked the complete fixed-angular-window p
 
 Complete durable and independent six-path synthesis reviews accepted N24–N35 and the shared record without correction. The scoped check passed 11 fixed input hashes, six Markdown files, 491 relative links, eight Python syntax checks and fourteen JSON parses; all ten added heading links and whitespace passed. The explicit batch follows release of kernel ownership and excludes the concurrent temporary quantitative-source proof. Fixed input, instructions, code and data remain unchanged.
 
+## Thirty-fourth continuation: quantitative actual-source amplification
+
+The lead and an independent reviewer checked the full growing-family proof before integration: uniform coefficient-sum dependence of every tail, source and mixed error; exact scalar cancellation; physical-edge and scalar-origin bounds; Cauchy inverse cofactors and factorial spacing; the constrained projection; uniform lower norm; and the logarithmically growing matrix size. All charge thresholds are independent of the rate count before that choice is made. The explicit power \(\varepsilon_*=\log(41/39)/(8\log(2^{15}))\) is a lower bound for both original-source and unshifted-defect subtraction ratios, uniformly in the cutoff ratio and arbitrary scalar coefficient. The shifted-source defect is explicitly excluded from that second formulation. No upper growth estimate or continuum sign follows.
+
+Complete durable and independent six-path synthesis reviews accepted R88–R108 and the shared record without mathematical correction. The full unit check passed 11 fixed input hashes, 99 Markdown files, 865 relative links, eight Python syntax checks and fourteen JSON parses; all twelve added heading links and whitespace passed. The explicit batch follows release of kernel ownership and completes the continuation's four commits, preserving fixed input, instructions, code and numerical data. C remains unresolved.
+
 ## Limit
 
 Independent agent review and high-precision residuals can detect mistakes but do not replace a complete proof for the full class. The canonical result therefore retains the unresolved status of Conjecture C and does not treat any truncated example as a torus spectrum.

@@ -8,7 +8,7 @@ This note proves that the low-band equation is a rank-one subtraction from a str
 \sqrt{\frac{\zeta(3)}{4\pi^2\zeta(2)}}<b_*<\frac14.
 \]
 
-Every cutoff \(b\ge1/4\) is consequently invertible. The constant-response denominator \(\mathfrak a_b(P_b^{-1}g_b)\) has only locally finitely many zeros, so a proportional cutoff can also avoid those zeros. Fixed angular-window thermal nulls prove that both full Hilbert-space inverse norms have lower logarithmic growth rate at least \(4\pi\): \(\liminf_{b\to\infty}b^{-1}\log\|P_b^{-1}\|\ge4\pi\) and the same for \(A_b^{-1}\). Thus even a subexponential full-inverse bound is impossible. The actual preprocessed continuum also has no bounded global Gram representative, although every finite-band Riesz representative exists. For the actual source, its full Gram Rayleigh quotient tends to one, but exact thermal crossing null tests show that both its inverse energy and its dual defect energy grow beyond every fixed multiple of its ordinary squared norm. This amplification is uniform over the prescribed proportional-cutoff interval. It also survives [arbitrary scalar subtraction](#amplification-after-scalar-subtraction), including the exact threshold-compatible inverse source, with the original source squared norm retained as the comparison scale. Quantitative actual-source growth and exterior sign estimates remain unresolved. These results do not determine the sign of the repair continuum or prove Conjecture C.
+Every cutoff \(b\ge1/4\) is consequently invertible. The constant-response denominator \(\mathfrak a_b(P_b^{-1}g_b)\) has only locally finitely many zeros, so a proportional cutoff can also avoid those zeros. Fixed angular-window thermal nulls prove that both full Hilbert-space inverse norms have lower logarithmic growth rate at least \(4\pi\): \(\liminf_{b\to\infty}b^{-1}\log\|P_b^{-1}\|\ge4\pi\) and the same for \(A_b^{-1}\). Thus even a subexponential full-inverse bound is impossible. The actual preprocessed continuum also has no bounded global Gram representative, although every finite-band Riesz representative exists. For the actual source, its full Gram Rayleigh quotient tends to one, but exact thermal crossing null tests show that both its inverse energy and its dual defect energy grow beyond every fixed multiple of its ordinary squared norm. This amplification is uniform over the prescribed proportional-cutoff interval. It also survives [arbitrary scalar subtraction](#amplification-after-scalar-subtraction), including the exact threshold-compatible inverse source, with the original source squared norm retained as the comparison scale. The [growing thermal family](#quantitative-amplification-from-a-growing-thermal-family) gives the quantitative lower bound \(c a^{\varepsilon_*}\), with \(\varepsilon_*=\log(41/39)/(8\log(2^{15}))\approx0.00060125\), for the source and defect themselves after arbitrary scalar subtraction, normalized by the original source squared norm. Upper inverse-energy bounds and exterior sign estimates remain unresolved. These results do not determine the sign of the repair continuum or prove Conjecture C.
 
 ## Convention
 
@@ -2014,7 +2014,7 @@ The source is the same exact preprocessed censored-pair reference as in (R36), w
 \tag{R50}
 \]
 
-The conclusion is uniform over the compact cutoff-ratio interval, as justified at the end. Each variational test uses finitely many fixed thermal heights before taking \(a\to\infty\). No divergence rate or exterior-continuum sign is asserted. This is a source-dependent amplification result; a lower bound on the norm of a generic inverse would not imply it.
+The conclusion is uniform over the compact cutoff-ratio interval, as justified at the end. Each variational test uses finitely many fixed thermal heights before taking \(a\to\infty\). This fixed-family argument gives no divergence rate; the growing-family estimate (R88) below supplies an explicit power. No exterior-continuum sign is asserted. This is a source-dependent amplification result; a lower bound on the norm of a generic inverse would not imply it.
 
 Retain \(X=\sqrt a\), \(b=\kappa a\), \(S=S_a\), \(A=A_\kappa\), \(\lambda=2\pi/\sqrt\kappa\), and \(\gamma=\pi/(2\kappa^{3/2})\). For the constants in the proof, put
 
@@ -2308,9 +2308,9 @@ For example choose \(\alpha_i=\pi+\pi i/[2(N+1)]\), independently of \(\kappa\).
 \tag{R67}
 \]
 
-For each fixed \(N\), the coefficient vector \(\mathsf C^{-1}v(\lambda_\kappa)\) varies continuously over the compact cutoff-ratio interval, and its nonzero squared norm has a positive minimum. The fixed-test estimates are uniform for this compact family of coefficients. Thus one can choose a finite \(N\) to exceed any target in (R67), and then take \(a\) uniformly large. This gives a finite-matrix proof of (R65) as well. It still gives no rate in \(a\), because no dependence of the asymptotic charge threshold on \(N\) is claimed.
+For each fixed \(N\), the coefficient vector \(\mathsf C^{-1}v(\lambda_\kappa)\) varies continuously over the compact cutoff-ratio interval, and its nonzero squared norm has a positive minimum. The fixed-test estimates are uniform for this compact family of coefficients. Thus one can choose a finite \(N\) to exceed any target in (R67), and then take \(a\) uniformly large. This gives a finite-matrix proof of (R65) as well. At this fixed-family stage no rate in \(a\) follows, because the charge threshold has not been bounded in terms of \(N\). The growing-family argument below supplies that additional control.
 
-This conclusion excludes a bounded multiple of the ordinary squared source norm for either inverse energy. It gives no divergence rate, no sign of the solved continuum, and no exclusion of all proportional-cutoff repairs. The next subsection proves that scalar subtraction cannot remove this amplification. Exterior columns and the discrete positive-integer spectrum conditions of Conjecture C remain separate.
+This fixed-family conclusion excludes a bounded multiple of the ordinary squared source norm for either inverse energy, without yet giving a rate. It gives no sign of the solved continuum and no exclusion of all proportional-cutoff repairs. The next subsection proves that scalar subtraction cannot remove this amplification. Exterior columns and the discrete positive-integer spectrum conditions of Conjecture C remain separate.
 
 ### Amplification after scalar subtraction
 
@@ -2581,7 +2581,7 @@ For any desired lower threshold, first choose one fixed finite \(F\in V_0\) usin
 
 The conclusion is also uniform over the compact cutoff-ratio interval when using the uniform fixed-family estimates already established there. For a target bound and each \(\kappa\), choose a fixed \(F\in V_0\) whose right side in (R81) exceeds twice that bound. This quotient is continuous in \(\kappa\). Each chosen \(F\) therefore works on a neighborhood; compactness gives a finite subcover and only finitely many fixed probes. Use the same \(H\) in (R76) throughout. The finitely many coefficient corrections, moment expansions and overlap errors are uniform, proving the corresponding limit after taking an additional infimum over \(\kappa\).
 
-For the actual threshold-compatible solution, wherever its scalar compatibility denominator is nonzero, the inverse source has the form \(r-\lambda_b g_b\). Equation (R68) applies to that coefficient without any estimate of \(\lambda_b\). It proves divergent Gram-energy amplification relative to the ordinary squared norm of the original actual source. It supplies no quantitative divergence rate, pointwise inverse sign, or exterior continuum sign. Additional independently growing reserves still change the source and remain outside the claim. The second assertion in (R68) concerns subtraction from the defect itself. The defect of the shifted source \(r-\eta g_b\) is instead \(\delta-\eta(P_b-I)g_b\), and no claim about that different quantity is used.
+For the actual threshold-compatible solution, wherever its scalar compatibility denominator is nonzero, the inverse source has the form \(r-\lambda_b g_b\). Equation (R68) applies to that coefficient without any estimate of \(\lambda_b\). It proves divergent Gram-energy amplification relative to the ordinary squared norm of the original actual source. This fixed-family argument supplies no quantitative divergence rate; (R88) below provides one. Neither argument supplies a pointwise inverse or exterior continuum sign. Additional independently growing reserves still change the source and remain outside the claim. The second assertion in (R68) concerns subtraction from the defect itself. The defect of the shifted source \(r-\eta g_b\) is instead \(\delta-\eta(P_b-I)g_b\), and no claim about that different quantity is used.
 
 #### Explicit finite zero-integral certificate
 
@@ -2683,13 +2683,374 @@ Substitution into (R86) yields the explicit uniform lower certificate
 
 For each fixed \(N\), the coefficients \(c_N(\kappa)\) are continuous and bounded on the compact cutoff-ratio interval, and \(\|F_N\|_2^2\) has a positive minimum there. The last fact follows from the established nonzero projection for every \(\lambda\) in that compact interval. Thus the fixed-basis estimates used in (R75)–(R78) are uniform for this explicit family.
 
-To obtain exact threshold orthogonality, apply (R76) to \(F_N\) and the fixed auxiliary \(H(t)=e^{-\alpha_0t}\). The coefficient correction is \(O_N(b^{-1})\) uniformly in \(\kappa\), and preserves the limiting quotient (R86). It follows from (R81) that each of its two left sides, with an additional infimum over \(\kappa\), is bounded below by the right side of (R87). First choose one fixed finite \(N\) for a prescribed target bound, then take \(a\) large. This proves the uniform version of (R68) by an explicit finite matrix construction, independently of the Laplace/Riesz contradiction. It still gives no divergence rate in \(a\): the charge threshold and error constants may depend on the chosen finite \(N\).
+To obtain exact threshold orthogonality, apply (R76) to \(F_N\) and the fixed auxiliary \(H(t)=e^{-\alpha_0t}\). The coefficient correction is \(O_N(b^{-1})\) uniformly in \(\kappa\), and preserves the limiting quotient (R86). It follows from (R81) that each of its two left sides, with an additional infimum over \(\kappa\), is bounded below by the right side of (R87). First choose one fixed finite \(N\) for a prescribed target bound, then take \(a\) large. This proves the uniform version of (R68) by an explicit finite matrix construction, independently of the Laplace/Riesz contradiction. A rate does not follow by varying \(N\) in these fixed-family asymptotics. The next subsection bounds the coefficients and errors uniformly before choosing a growing \(N(a)\).
+
+### Quantitative amplification from a growing thermal family
+
+The source \(r=r_{a,\kappa}\) is exactly the prescribed preprocessed censored-pair reference used in (R50)–(R87), with no additional growing reserve. Put \(\delta=(P_b-I)r\), \(X=\sqrt a\), \(b=\kappa a\), and \(\kappa\in[1/400,1/200]\). All limits use the allowed sequence \(a=100K_{\mathrm{seed}}/31\).
+
+There are constants \(c>0,a_0<\infty\), independent of \(\kappa\), such that, for all allowed \(a\ge a_0\),
+
+\[
+\boxed{
+\inf_{\eta\in\mathbb C}\frac{J_b(r-\eta g_b)}{\|r\|^2}
+\ge c a^{\varepsilon_*},\qquad
+\inf_{\eta\in\mathbb C}\frac{J_b(\delta-\eta g_b)}{\|r\|^2}
+\ge c a^{\varepsilon_*},}
+\tag{R88}
+\]
+
+where one explicit choice is
+
+\[
+\boxed{
+\varepsilon_*=\frac{\log(41/39)}{8\log(2^{15})}
+\approx0.00060125.}
+\tag{R89}
+\]
+
+The small exponent is chosen for a simple error margin. No claim of optimality is made. The second expression concerns subtraction from the defect itself, not the defect of the shifted source. The result gives no pointwise inverse or exterior-continuum sign.
+
+#### Uniform finite-family estimate
+
+The first step supplies the uniformity that a fixed-family asymptotic by itself would not provide. Allow an arbitrary finite real sum
+
+\[
+F(t)=\sum_{i=1}^N c_i e^{-\alpha_i t},
+\qquad \pi\le\alpha_i\le3\pi/2,
+\qquad B=\sum_i|c_i|.
+\]
+
+The constants in this subsection do not depend on \(N\), rate spacing, or coefficients. The endpoints of the rate interval are harmless for these estimates. Write
+
+\[
+\lambda=\frac{2\pi}{\sqrt\kappa},\quad
+\gamma=\frac{\pi}{2\kappa^{3/2}},\quad
+S=4\pi a\sqrt\kappa,\quad
+A=\tfrac12(1-e^{-2\pi\sqrt\kappa})^2,\quad
+D_\kappa=\kappa^{-1/4},\quad
+\epsilon_X=X^{-1/2}\log(2X).
+\]
+
+The constants \(A,D_\kappa,\lambda\) are bounded above and below by positive absolute constants on the stated interval.
+
+For every fixed nonnegative integer \(k\),
+
+\[
+|F(t)|\le B e^{-\pi t}\quad(t\ge0),\qquad
+|F(-t)|\le B e^{(3\pi/2)t},\qquad
+\int_0^\infty t^k|F(t)|dt\le \frac{k!}{\pi^{k+1}}B.
+\tag{R90}
+\]
+
+These bounds replace every implicit fixed-\(F\) constant in the retained argument. No rate derivative or inverse rate-spacing factor enters that analytic argument.
+
+Use the exact thermal construction \(f_a(F)\) in (R70), with the same periodized Gaussian and balancing height \(y_*=4/5\). Its construction is linear in the coefficients. Uniformly for \(y_i=\alpha_i/(2\pi)\in[1/2,3/4]\), the balancing denominator is bounded away from zero and the height coefficients are bounded. All transformed heights are at least \(12/13\), or \(80/89\) for the balance. Thus, with \(q_*=8\pi/5\),
+
+\[
+f_a(F)_j(E)=W_jF(E-b)+h_{a,F,j}(E),
+\qquad
+|h_{a,F,j}(E)|\le C B e^{(3\pi/2)b}e^{-q_*E},
+\quad W_j=e^{-\gamma j^2/X^2}.
+\tag{R91}
+\]
+
+The uniform tail gap is at least \(\pi/10\). The exact identities \(Pf_a(F)=0\), \(\langle g,f_a(F)\rangle=0\), and \(f_a(F)_0(0)=0\) hold for every finite sum at every \(a\), irrespective of \(B\). Each such vector has the full moment domain required for the canonical kernel identities.
+
+##### Quadratic tail error
+
+The retained two-measure calculation gives the quantitative form
+
+\[
+\left|
+\mathcal B_P(f_H(F),f_H(F))
+-\frac{D_\kappa}{X}\|F\|_2^2
+\right|
+\le \frac{C D_\kappa}{X}B^2\epsilon_X.
+\tag{R92}
+\]
+
+Here and below \(X\ge X_0\), for an absolute \(X_0\), suffices. Details of coefficient dependence are as follows.
+
+Trim first to \(b\le E\le2b\), \(|j|\le b/2\). Replacing its ordinary measure by \(b^{-1}W_jF(E-b)dE\) costs weighted variation at most \(CBX^{-3}\), with weight \(1+|j|/X\), from (R90) and
+
+\[
+|w_j(E)^{-1}-b^{-1}|
+\le C[(E-b)b^{-2}+j^2b^{-3}].
+\]
+
+Its mass, first-spin moment, and square-root-energy moment are \(O(B/X)\), \(O(B)\), and \(O(B)\). Its absolute excess-energy moment is \(O(B/X)\). The omitted physical spin edges and energies have exponential loss, uniformly in rates, and (R91) has the fixed gap \(\pi/10\). Their polynomial moments are \(O(B e^{-cX^2})\), after reducing \(c>0\) to absorb polynomial factors.
+
+The joint bound \(|Q_{jJ}(e,E)|\le C(|jJ|+\sqrt{eE})\) therefore gives two-measure replacement errors \(CB^2X^{-2}\). Energy collapse and phase linearization give \(CB^2X^{-2}\log(2X)\). Both energy variables remain physically central along the collapse to \(b\). The continued zeroth double sum is \(O(X^{5/2}\log(2X))\); the full higher double sum is \(O(X^2\log^3(2X))\), including its scalar row, all denominators and resonance. The collapsed mass factor in each variable is \(b^{-1}\int F\), bounded by \(CB/X^2\). Hence their kernel pairing is at most
+
+\[
+CB^2[X^{-3/2}\log(2X)+X^{-2}\log^3(2X)]
+\le CB^2X^{-3/2}\log(2X).
+\]
+
+The scalar rank-one term is \(O(B^2X^{-2})\). The ordinary tail norm has error \(O(B^2X^{-3})\) from the same reciprocal-weight expansion, Gaussian summation and fixed exponential tails. These statements prove (R92). Equivalently, apply these uniform estimates to every ordered pair of basis rates and sum \(|c_i c_j|\); this is exactly \(B^2\), not an additional factor depending on \(N\).
+
+##### Actual-source and mixed errors
+
+The same proof with one actual-source variable gives
+
+\[
+|\mathcal B_R(r,f_H(F))|
+\le C B e^S X^{-3/2}\log(2X).
+\tag{R93}
+\]
+
+Indeed the actual-source weighted replacement and moment estimates in (R38)–(R39) have amplitudes \(e^S\), while the other variable has amplitudes \(B\) just listed. Every bilinear error is therefore proportional to \(Be^S\). The central and higher sums depend on the common spin Gaussian and common collapsed energy, not on the thermal rate. The same scalar row and rank-one terms remain included.
+
+The direct low-source overlap has the stronger bound
+
+\[
+\left|
+\langle r,f_L(F)\rangle
+-\frac{Ae^SD_\kappa}{X}L_\lambda(F)
+\right|
+\le \frac{CAe^SD_\kappa}{X}B X^{-2},
+\qquad
+L_\lambda(F)=\sum_i\frac{c_i}{\lambda-\alpha_i}.
+\tag{R94}
+\]
+
+To check all exponential scales in this assertion, first replace the actual source by its exact positive vacuum packet. The retained global error is \(C a^L e^{S/2}\), with fixed absolute \(L\), and \(\sup|f_L(F)|\le CB e^{(3\pi/2)b}\). Its overlap cost is \(CBa^L e^{S/2+(3\pi/2)b}\). Uniformly in \(\kappa\),
+
+\[
+S/2-(3\pi/2)b
+=[2\pi\sqrt\kappa-(3\pi/2)\kappa]a\ge c a.
+\]
+
+It is therefore at most the right side of (R94) for sufficiently large absolute \(X\), without any restriction on \(B\) or \(N\).
+
+On the central packet region, the pointwise ordinary-density error is at most
+
+\[
+\frac{Ce^S}{bX^2}e^{-\lambda t-\gamma j^2/X^2}
+(1+t^2+j^4/X^4),\qquad t=b-E.
+\]
+
+Multiplication by \(W_jF(-t)\), followed by (R90), leaves the uniform positive energy gap \(\lambda-3\pi/2\). Summation and integration cost \(CB e^SX^{-3}\). The main Gaussian sum is \(X\kappa^{3/4}\) up to exponentially small error, giving the coefficient \(D_\kappa/X\) in (R94).
+
+For the complementary exact-packet region, use the global square-root bound, for \(E\le b\) and \(0\le s\le q_*\),
+
+\[
+2\pi\sqrt a[\sqrt{E+j}+\sqrt{E-j}]-sE
+\le S-sb-(\lambda-s)(b-E)-\gamma j^2/X^2.
+\tag{R95}
+\]
+
+The first part is concavity in \(E\); the spin part follows from \(\sqrt{1+u}+\sqrt{1-u}\le2-u^2/4\) for \(|u|\le1\), and \(E\le b\). On \(E<b/2\) there is a fixed energy loss; on \(E\ge b/2\), \(|j|>E/2\), there is a fixed Gaussian loss. The endpoint prefactor can be bounded explicitly. For \(a\ge2\), integrating the derivative of \(\cosh(2\pi\sqrt{av})\) and using \(\sinh t/t\le e^t\) gives
+
+\[
+0\le D_a(v)\le4\pi^2v e^{2\pi\sqrt{av}},
+\qquad
+\frac{q_j^{[1]}(E)}{w_j(E)}
+\le32\pi^4\sqrt{E^2-j^2}\,
+e^{2\pi\sqrt a[\sqrt{E+j}+\sqrt{E-j}]}
+\le CE e^{2\pi\sqrt a[\sqrt{E+j}+\sqrt{E-j}]}.
+\]
+
+Thus the exact vacuum-null factors remove the scalar-origin and physical spin-edge singularities, with only polynomial prefactors. The complementary region is \(CB\operatorname{poly}(a)e^{S-ca}\), after the compensating \(e^{\alpha_i b}\) factors.
+
+Finally (R91), integrated against the positive packet with \(s=q_*\) in (R95), contributes at most \(CB\operatorname{poly}(a)e^{S-(\pi/10)b}\). Its actual-source replacement has already been included above. These uniform gaps justify absorbing all exponential errors into \(CB e^SX^{-3}\). This proves (R94), with additive error even if \(L_\lambda(F)=0\).
+
+The same retained packet estimates give a uniform source normalization
+
+\[
+\|r\|^2=\frac{A^2e^{2S}D_\kappa}{2\lambda X}(1+o(1)),
+\tag{R96}
+\]
+
+where the \(o(1)\) is independent of \(F,N,B\), since it concerns only the prescribed source.
+
+#### Exact scalar annihilation with quantitative error
+
+Now impose \(M(F)=\sum_i c_i/\alpha_i=0\). Choose the fixed auxiliary \(H(t)=e^{-(5\pi/4)t}\). Its rate may coincide with a rate of \(F\); no independence is needed for this correction.
+
+Let \(d_F(a)=\langle g,f_H(F)\rangle\). From (R90), (R91), and \(|(b+t)^{-1/2}-b^{-1/2}|\le t/(2b^{3/2})\), one obtains
+
+\[
+|d_F(a)|\le CB b^{-3/2},
+\qquad
+d_H(a)=\frac{b^{-1/2}}{5\pi/4}(1+O(b^{-1})).
+\tag{R97}
+\]
+
+The exponential error is bounded by \(CBb^{-1/2}e^{-(\pi/10)b}\) and absorbed. Thus \(d_H(a)\ne0\) for every sufficiently large absolute \(X\), and
+
+\[
+\theta=\frac{d_F(a)}{d_H(a)},\qquad
+|\theta|\le CB/X^2.
+\]
+
+Define the exact null \(\widetilde f=f_a(F)-\theta f_a(H)\) and \(v_a=\mathbf1_{E<b}\widetilde f\). Then
+
+\[
+\boxed{\langle g_b,v_a\rangle=0}
+\tag{R98}
+\]
+
+exactly, not merely asymptotically. This holds for every finite \(F\), including the growing family chosen below. The tail moment has been canceled exactly, and both component probes have zero full moment.
+
+The corrected profile \(F^\sharp=F-\theta H\) has coefficient sum at most \(CB\), and
+
+\[
+\big|\|F^\sharp\|_2^2-\|F\|_2^2\big|\le CB^2X^{-2},
+\qquad |L_\lambda(F^\sharp)-L_\lambda(F)|\le CBX^{-2}.
+\]
+
+Apply (R92)–(R94) directly to this finite profile. The exact complementary-tail null identity and (R93) prove
+
+\[
+\begin{aligned}
+\langle v_a,P_bv_a\rangle
+&=\frac{D_\kappa}{X}\left[\|F\|_2^2+O(B^2\epsilon_X)\right],\\
+\langle r,v_a\rangle
+&=\frac{Ae^SD_\kappa}{X}\left[L_\lambda(F)+O(B\epsilon_X)\right],\\
+\langle\delta,v_a\rangle
+&=-\frac{Ae^SD_\kappa}{X}\left[L_\lambda(F)+O(B\epsilon_X)\right].
+\end{aligned}
+\tag{R99}
+\]
+
+Every constant here is absolute, independent of \(N\), rate spacing and coefficients. The looser common overlap error accommodates the mixed defect pairing. This uniform statement, rather than an extrapolated fixed-\(N\) limit, is the input to the growing-family argument.
+
+#### Uniform coefficient estimate for the constrained Cauchy test
+
+Choose, for \(N\ge2\),
+
+\[
+\alpha_i=\pi+\frac{\pi i}{2(N+1)},\quad
+\mathsf C_{ij}=\frac1{\alpha_i+\alpha_j},\quad
+v_i=\frac1{\lambda-\alpha_i},\quad m_i=\frac1{\alpha_i},
+\quad A_\Sigma=\sum_i\frac1{\alpha_i}.
+\]
+
+Use exactly the constrained coefficient vector in (R82)–(R86):
+
+\[
+c_N=\mathsf C^{-1}(v-\zeta_N m),
+\qquad
+\zeta_N=\frac{v^T\mathsf C^{-1}m}{m^T\mathsf C^{-1}m}
+=\frac{1-(-1)^N\mathscr P_N}{2\lambda A_\Sigma},
+\qquad
+\mathscr P_N=\prod_i\frac{\lambda+\alpha_i}{\lambda-\alpha_i}.
+\tag{R100}
+\]
+
+Its real profile \(F_N\) satisfies \(M(F_N)=0\), and, writing \(h_N=\|F_N\|_2^2\),
+
+\[
+L_\lambda(F_N)=h_N>0,\qquad
+2\lambda h_N
+=\mathscr P_N^2-1-
+\frac{[1-(-1)^N\mathscr P_N]^2}{\lambda A_\Sigma}.
+\tag{R101}
+\]
+
+These are exact finite algebraic identities, not numerical matrix inversions.
+
+Here is a bound on \(B_N=\sum_i|c_{N,i}|\) uniform in \(\kappa,N\). Set
+
+\[
+t_i=\frac{\prod_k(\alpha_i+\alpha_k)}
+{\prod_{k\ne i}|\alpha_i-\alpha_k|}.
+\]
+
+The Cauchy inverse cofactor formula gives \(|(\mathsf C^{-1})_{ij}|=t_i t_j/(\alpha_i+\alpha_j)\). For spacing \(\Delta=\pi/[2(N+1)]\),
+
+\[
+t_i\le
+\frac{3\pi[6(N+1)]^{N-1}}{(i-1)!(N-i)!},
+\quad
+\sum_i t_i
+\le\frac{3\pi[12(N+1)]^{N-1}}{(N-1)!}
+\le3\pi(36e)^{N-1}.
+\tag{R102}
+\]
+
+The last inequality uses \((N-1)!\ge[(N-1)/e]^{N-1}\) and \((N+1)/(N-1)\le3\). Therefore
+
+\[
+\sum_{i,j}|(\mathsf C^{-1})_{ij}|
+\le\frac1{2\pi}\left(\sum_i t_i\right)^2
+\le C(36e)^{2N}.
+\]
+
+Since \(20\sqrt2\,\pi\le\lambda\le40\pi\), each factor in \(\mathscr P_N\) is below two, while \(\lambda A_\Sigma\ge(40\sqrt2/3)N\). Hence \(|\zeta_N|\le C2^N\), and the entries of \(v,m\) are uniformly bounded. It follows that
+
+\[
+\boxed{
+B_N\le C[2(36e)^2]^N\le C K_*^N,\qquad K_*=2^{15}.}
+\tag{R103}
+\]
+
+For the last inequality it suffices to use \(e<3\), giving \(2(36e)^2<23328<32768=K_*\). The constant \(C\) is absolute; it has no hidden rate-spacing dependence.
+
+The retained exact lower certificate is, with \(\rho=41/39\),
+
+\[
+2\lambda h_N
+\ge\left(1-\frac{3}{10\sqrt2\,N}\right)\rho^{2N}-1.
+\tag{R104}
+\]
+
+Thus, for all \(N\) above an absolute \(N_0\),
+
+\[
+2\lambda h_N\ge\tfrac12\rho^{2N},
+\qquad h_N\ge c_0>0
+\tag{R105}
+\]
+
+uniformly in \(\kappa\). This lower norm bound suffices; no condition-number estimate is used in the analytic errors.
+
+#### Growing family and error propagation
+
+Now choose the actual cutoff-dependent integer
+
+\[
+N(a)=\left\lfloor\frac{\log a}{16\log K_*}\right\rfloor.
+\tag{R106}
+\]
+
+For sufficiently large \(a\), \(N(a)\ge N_0\). Equation (R103) gives \(B_N\le Ca^{1/16}\). Since \(\epsilon_X=X^{-1/2}\log(2X)=O(a^{-1/4}\log(2a))\), all errors in (R99) obey the explicit uniform bounds
+
+\[
+B_N^2\epsilon_X=O(a^{-1/8}\log(2a))\to0,\qquad
+B_N\epsilon_X=O(a^{-3/16}\log(2a))\to0.
+\tag{R107}
+\]
+
+The exact annihilation correction also satisfies \(|\theta|\le Ca^{-15/16}\). In particular it uses an admitted finite probe at every \(a\), and its smallness is now quantitative rather than a fixed-family assertion.
+
+By (R105), the errors in (R99) are \(o(h_N)\), uniformly in \(\kappa\). The source normalization (R96) has its own uniform relative error independent of the test. Thus both variational quotients, using the same \(v_a\), are at least
+
+\[
+(1-o(1))\,2\lambda h_N.
+\tag{R108}
+\]
+
+This statement remains valid for arbitrary complex scalar subtractions because (R98) annihilates their contribution exactly. It applies separately to \(r-\eta g_b\) and \(\delta-\eta g_b\), with the denominator \(\langle v_a,P_bv_a\rangle\) unchanged. The denominator is positive for large \(a\) by (R99) and (R105), and also by strict positivity of \(P_b\).
+
+Finally, since \(N(a)\ge\log a/(16\log K_*)-1\),
+
+\[
+\rho^{2N(a)}
+\ge\rho^{-2}a^{\log\rho/(8\log K_*)}.
+\]
+
+Combining (R105)–(R108) proves (R88)–(R89), uniformly in the cutoff ratio and the scalar subtraction. Every use of growing \(N\) follows the proved coefficient and analytic error bounds; no fixed-\(N\) asymptotic has been interchanged with this choice.
+
+The claimed rate concerns the prescribed original source squared norm. It includes its scalar-compatible inverse source wherever that coefficient is defined, without bounding the coefficient. Independently growing reserves change the source and remain outside the theorem. This is an inverse-energy lower bound, with no divergence upper bound or sign conclusion for the solved continuum.
 
 ## Scope and verification
 
 The subsequent [cutoff-response note](cutoff-response.md) derives exact finite transfer and boundary evolution for the actual threshold-compatible source, including integer-spin openings and low-atom jumps. Its generally nonsymmetric kernel has mixed signs. Fixed-source Gram energy controls a sum of squared responses and does not supply a positive continuum flow.
 
-The operator results isolate the remaining issue for a proportional positive gap. The rank-one formula (3) isolates the indefinite part of \(A_b\), and no large cutoff is exceptional. Theorem 3 also permits choosing a proportional cutoff with nonzero constant-response denominator; it supplies neither its sign nor a quantitative lower bound. The fixed-window estimate (N24) gives lower logarithmic growth rate at least \(4\pi\) for both \(\|P_b^{-1}\|\) and \(\|A_b^{-1}\|\), excluding every subexponential upper bound for either full Hilbert inverse. For the actual vacuum and spinning-pair source, (R48) now proves \(J_b(\rho_L)=\|\rho_L\|^2+J_b((P_b-I)\rho_L)+o(\|\rho_L\|^2)\). The thermal null tests now show that both inverse energies divided by \(\|\rho_L\|^2\) diverge, excluding an approximation of the inverse by the identity at this scale. Equation (R68) further shows that subtraction of any scalar multiple of \(g_b\) from the actual inverse source preserves divergence relative to the original \(\|\rho_L\|^2\). This includes the exact threshold-compatible coefficient wherever its denominator is nonzero. Quantitative actual-source growth, constant-response size and exterior-column sign estimates remain necessary for the repair analysis. Quadratic positivity supplies no pointwise sign for that solution or for the exterior continuum. The full torus-class discreteness and integrality requirements remain separate as well.
+The operator results isolate the remaining issue for a proportional positive gap. The rank-one formula (3) isolates the indefinite part of \(A_b\), and no large cutoff is exceptional. Theorem 3 also permits choosing a proportional cutoff with nonzero constant-response denominator; it supplies neither its sign nor a quantitative lower bound. The fixed-window estimate (N24) gives lower logarithmic growth rate at least \(4\pi\) for both \(\|P_b^{-1}\|\) and \(\|A_b^{-1}\|\), excluding every subexponential upper bound for either full Hilbert inverse. For the actual vacuum and spinning-pair source, (R48) now proves \(J_b(\rho_L)=\|\rho_L\|^2+J_b((P_b-I)\rho_L)+o(\|\rho_L\|^2)\). The thermal null tests now show that both inverse energies divided by \(\|\rho_L\|^2\) diverge, excluding an approximation of the inverse by the identity at this scale. Equation (R68) further shows that subtraction of any scalar multiple of \(g_b\) from the actual inverse source preserves divergence relative to the original \(\|\rho_L\|^2\). This includes the exact threshold-compatible coefficient wherever its denominator is nonzero. Equation (R88) strengthens this to the uniform lower power \(c a^{\varepsilon_*}\), including arbitrary scalar subtraction from either the inverse source or the defect itself. Upper inverse-energy bounds, constant-response size and exterior-column sign estimates remain necessary for the repair analysis. Quadratic positivity supplies no pointwise sign for that solution or for the exterior continuum. The full torus-class discreteness and integrality requirements remain separate as well.
 
 The full-spin constant-response proof was independently reconstructed and reviewed, including its regular Banach domain, real reciprocal kernel on reversed energy intervals, common imaginary integration weight, nonzero continued germ and triangular operator at each integer opening. The lead independently accepted the complete derivation, and a separate review accepted its full integration into this note. The exact parameterized point-pair identity, scalar endpoint continuation, spectral test domain, constant residue and strict-compression argument were independently reconstructed and accepted. The scalar cutoff bracket was independently checked from its cosine inequalities. The explicit Mellin null seed and its lift by ordinary incomplete Eisenstein summation were separately derived and reviewed in full, including the all-spin residual bound. The author read and checked both complete derivations before combining them. A final independent review accepted the complete combined file, including every-spin conditioning and all domain qualifications; it corrected the large-order Bessel estimate to state an additive error relative to its amplitude, without asserting relative control at cosine zeros. The lead independently read and accepted the complete note. After the constant-response addition, the scoped artifact check verified 11 input hashes, one Markdown file, eight relative links, seven Python syntax parses and 13 JSON parses. A separate check verified all seven heading anchors and found no trailing whitespace. No numerical spectral or positivity truncation is used.
 
@@ -2706,3 +3067,5 @@ The thermal null proof received independent reconstructions of its scalar-axis c
 The scalar-subtraction proof and its constrained Cauchy certificate were independently reconstructed and accepted in full before integration. Review checked the exact scalar tail moment, finite-cutoff annihilation, bounded perturbation within a fixed thermal basis, the algebraic mass constraint, both real and complex subtraction coefficients and uniformity over the cutoff-ratio interval. The retained (R68)–(R87) explicitly distinguish subtraction from the defect itself from the defect of a shifted source. A separate reviewer accepted the complete retained proof, its opening and scope handoffs, and the uniform fixed-basis argument. Review corrected the dependency range in (R73) to include the mixed estimate (R57). The scoped check passed 11 input hashes, one Markdown file, 23 relative links, eight Python syntax parses and fourteen JSON parses. Both added heading links, all 138 unique equation tags, equation references, display spacing, heading nesting and whitespace passed. The result preserves divergence after arbitrary scalar subtraction, relative to the original actual source squared norm, without a charge-dependent rate or exterior-continuum sign.
 
 The fixed angular-window proof was independently reconstructed and accepted before integration. The lead and a separate reviewer accepted the complete retained (N24)–(N35) and all changed scope statements, including the full thermal crossing formula, exact scalar threshold cancellation, ordinary moment domain, uniform integer-opening estimates, complementary-tail identity and two-dimensional min–max argument for the indefinite inverse. The fixed-height limit is taken before the supremum over heights; no uniform endpoint prefactor is claimed. The scoped check passed 11 input hashes, one Markdown file, 23 relative links, eight Python syntax parses and fourteen JSON parses. All 150 equation tags are unique; equation references, the new heading anchor, display spacing, heading nesting and whitespace passed. Both full Hilbert inverse norms have lower logarithmic growth rate at least \(4\pi\), without a source-specific growth rate, total-variation norm bound or exterior-continuum sign conclusion.
+
+The quantitative source proof was independently reconstructed before integration. The lead and a separate reviewer accepted the complete retained (R88)–(R108) and all changed opening, handoff and scope statements. Review checked the entrywise Cauchy inverse bound, the constrained coefficient sum, the uniform thermal and physical-edge estimates, the exact scalar correction, and the nonasymptotic errors before choosing the growing number of rates. The actual-to-packet replacement and explicit vacuum-null endpoint inequality received independent checks. The document check passed all 171 unique equation tags and their internal references, 26 relative links, 19 relative heading links, display spacing, heading nesting and whitespace. No temporary dependency remains in the proof, and no code or numerical artifact was added. The result is the uniform power lower bound (R88), including arbitrary real or complex scalar subtraction from the source or defect itself; it gives neither an inverse-energy upper bound nor a solved-continuum sign.
