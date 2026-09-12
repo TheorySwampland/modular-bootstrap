@@ -817,10 +817,12 @@ The [exact cutoff-response equation](cutoff-response.md#threshold-compatible-flo
 
 ## Verification
 
+The separate [remote-anchor edge certificate](remote-anchor-edge.md) proves failure of the unreserved construction at \(b=1/2\) for every sufficiently remote fixed \(M\), at all sufficiently large allowed charges. Its anchor is positive, but the spin-\(\pm2\) continuum is negative on an open interval above its edge. Exact Taylor coefficients include the full scalar low-band kernel, with a verified analytic remainder. This does not change Proposition 4 or determine proportional-cutoff signs.
+
 The fixed-input arithmetic estimate is inherited from the independently reviewed seed note. The Selberg reduction, scalar coefficient comparison and nonzero-spin two-region argument were independently reconstructed during this investigation. The low-band kernel, Hilbert and total-variation correspondence, strict cutoff monotonicity and scalar compatibility also received independent subagent checks.
 
 A complete independent review accepted the original baseline and signed-gap proof. A comparison with the detailed baseline derivation caught a missing addition sign in the transcription of (8); it was corrected before that review.
 
 The positive-anchor limit, its scalar normalization, the constant and theta reserve argument, and the endpoint Bernoulli signs received independent derivations and complete proof reviews. Two independent branches checked the fixed-cutoff construction, including the exact \(b=0.01\), \(M=0.02\) constants, the global scalar loss below \(0.128r_b\), the full-denominator scalar upper bound and the uniform nonzero-spin comparison. The lead independently accepted these complete derivations.
 
-A final independent review accepted this integrated note and its shared summaries, including the finite-variation source formulation, all atom bookkeeping, exact support infimum and unresolved proportional-cutoff qualification. Sequential equation labels, local paths, display delimiters and spacing, and whitespace were checked. No finite spin cutoff, numerical positivity scan or conjectural arithmetic estimate is used.
+A final independent review accepted this integrated note and its shared summaries, including the finite-variation source formulation, all atom bookkeeping, exact support infimum and unresolved proportional-cutoff qualification. Sequential equation labels, local paths, display delimiters and spacing, and whitespace were checked. The positive-reference and exact-cancellation proofs use no finite spin cutoff, numerical positivity scan or conjectural arithmetic estimate; the separate negative-edge result retains its full-kernel numerical certificate and analytic error proof.

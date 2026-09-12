@@ -1,0 +1,36 @@
+{
+  "scope": "Full scalar low-band kernel at b=1/2; output spin-two edge; remote endpoint-source response.",
+  "parameters": {
+    "b": "1/2",
+    "spin": 2,
+    "terms": 26,
+    "digits": 100,
+    "edge_terms": 40
+  },
+  "environment": {
+    "python": "3.14.6",
+    "python_flint": "0.9.0",
+    "flint": "3.6.0",
+    "precision_bits": 336
+  },
+  "source_sha256": "05b4adb9d6004109ed2c59dd7db4d2c8df526919b05fb4a4a5c16d420dcb3e87",
+  "mass_R_delta": "[-0.291998298576748406238436213228 +/- 2.42e-31]",
+  "mass_R_g_div_sqrt_b": "[-0.00299074938302255360578064998050 +/- 4.85e-33]",
+  "scaled_response_coefficient": "[97.6338238952154993936000149114 +/- 9.94e-30]",
+  "mass_R_delta_error": "[2.01479236036413216014669766060e-25 +/- 2.60e-55]",
+  "mass_R_g_scaled_error": "[5.82313121406499713470635978867e-27 +/- 2.43e-58]",
+  "coefficient_error": "[2.57465171732632873240068061643e-22 +/- 7.68e-53]",
+  "finite_inverse_norm_bound": "[415.051966076859754336802005763 +/- 3.61e-28]",
+  "full_inverse_norm_bound": "[415.051966076859754336802005938 +/- 2.56e-29]",
+  "operator_tail_bound": "[1.01391397690065412037830795449e-30 +/- 1.94e-60]",
+  "norm_RN_kN": "[1.31812860647432370379501455196 +/- 2.41e-30]",
+  "norm_RN_v": "[0.250481078668523966926703868958 +/- 1.30e-31]",
+  "edge_truncated_response": "[-1.35176204941515734772872915710 +/- 5.66e-32]",
+  "edge_analytic_error": "[4.21021269673489818912791749506e-23 +/- 3.64e-53]",
+  "edge_certified_lower": "[-1.35176204941515734772877125923 +/- 3.09e-30]",
+  "edge_certified_upper": "[-1.35176204941515734772868705497 +/- 2.98e-30]",
+  "edge_function_tail": "[7.83616702432957129379264231487e-45 +/- 2.41e-75]",
+  "edge_functional_norm_bound": "[2560.72926763014440707286352523 +/- 2.58e-27]",
+  "witness": "-1.352 < H_(1/2,2) < -1.351",
+  "all_required_inequalities_certified": true
+}
