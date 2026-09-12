@@ -1449,9 +1449,45 @@ It holds for every \(T,y>0\); a Gaussian window obeys the same bound. The first 
 
 Under a fixed violating gap and fixed \(0<y<1/2\), the normalized integer floor \(M(2y)/M(y)^2\) has exponential rate \(-\pi/(4y)\). A coherent peak around \(t=x=0\), present for arbitrary positive weights, already gives \(\mathcal I_T/M(y)^2\geq C\min(c^{-1},c^{-2}T^{-1})\). Therefore the integer floor adds no leading exponential restriction when \(\log T=o(c)\), and is still dominated by this peak whenever \(\limsup c^{-1}\log T<\pi/(4y)\). No sufficiently strong upper bound at exponentially long times is known here.
 
+The [exact complex-time test](../work/integer-transform-route.md#complex-time-and-diagonal-modular-reduction) excludes a direct modular-reduction upper estimate at those long times. Use \(z=t+x+iy\), \(w=t-x+iy\) in the two-character holomorphic extension. For \(\gamma=\left(\begin{smallmatrix}m&n\\r&s\end{smallmatrix}\right)\), the exact action is
+
+\[
+z'=\frac{mz+n}{rz+s},\qquad
+w'=\frac{mw-n}{-rw+s}.
+\]
+
+When \(r\ne0\), the transformed heights obey \(Y_LY_R\leq1/(4r^4t^2)\). For \(y<1\) and \(|t|>1/2\), no diagonal modular image reaches a rotating cold domain \(Y_LY_R\geq1\). More quantitatively, write exact primary crossing as \(A=C_\gamma A'+D_{\rm vac}\), retaining the eta multiplier and the exact vacuum difference. Taking absolute values only of the transformed primary terms gives \(Q_\gamma=|C_\gamma|M(Y_L,Y_R)+|D_{\rm vac}|\), where \(M(Y_L,Y_R)=\sum_\alpha d_\alpha e^{-2\pi(Y_Lh_\alpha+Y_R\bar h_\alpha)}\). At sufficiently large \(c\) under the same fixed violating margin,
+
+\[
+K_{\varepsilon,y}M(y)\leq\inf_\gamma Q_\gamma(t,x;y)\leq M(y),
+\qquad |t|\geq\sqrt{1-y^2}.
+\]
+
+This holds uniformly in \(x,t\) and every modular matrix, even when they grow with \(c\). Thermal \(S\), the positive reciprocal-temperature vacuum and exact determinant bounds prove the lower estimate. Integrating the optimized envelope gives normalized exponential rate zero whenever \(T(c)\to\infty\). This is a lower bound on the size of that upper envelope, not on the actual average. Angular Parseval and the existing Gaussian spin bound give the separate actual estimate \(\mathcal I_T/M(y)^2=O(c^{-1/2})\), uniformly in \(T>0\). A new cancellation estimate could be stronger; no such estimate is proved here.
+
 At every fixed \(c>1\), exact thermal crossing instead gives \(M(y)\sim y^{-1}e^{2\pi a/y}\) as \(y\downarrow0\). It proves that the positive primary counting measure and its pushforward to \((\sqrt h,\sqrt{\bar h})\) are not tempered; when \(\Delta>a\), the real radial pushforward is also not tempered. Thus the inspected Fourier-quasicrystal classifications cannot be applied to these measures. Thermal weighting produces a finite measure with a continuous Fourier transform and does not restore the required discrete Fourier support.
 
 An interval-count certificate does transfer to the full class: globally certified upper and lower functionals can bound a finite spin-resolved count between two numbers containing no nonnegative integer. Constructing such certificates uniformly at large \(c\), with justified tails and sufficient absolute precision, remains unresolved. The reviewed low-central-charge numerical literature supplies no such asymptotic certificate.
+
+The [direct interval-transform test](../work/integer-transform-route.md#direct-interval-transform-and-its-physical-tail) now treats an exactly tuned half-unit proposal. For shifted energy \(E=\Delta-a\), the single-character \(S\) kernel is \(2\pi J_0(4\pi\sqrt{EE'})\). Transposing the indicator of \(0<u<v\) gives
+
+\[
+H_{u,v}(E')=
+\frac{\sqrt v\,J_1(4\pi\sqrt{vE'})-
+\sqrt u\,J_1(4\pi\sqrt{uE'})}{\sqrt{E'}}.
+\]
+
+It has both signs arbitrarily far out on allowed scalar labels. More strongly, at every fixed \(c>1\), the known all-spin primary window lower bound and fixed-width sign windows of this Bessel kernel prove
+
+\[
+\sum_\alpha d_\alpha[H_{u,v}(\Delta_\alpha-a)]_+
+=\sum_\alpha d_\alpha[-H_{u,v}(\Delta_\alpha-a)]_+
+=+\infty
+\]
+
+on every eligible spectrum. The energy-ordered signed cutoff sums also fail the Cauchy condition. This conclusion uses a justified local count lower bound; polynomial kernel decay alone would not suffice. Its onset can depend on the spectrum and the chosen interval, and no uniform large-\(c\) count asymptotic is imported.
+
+For \(c>25\), the full vacuum action \(Q_{a;u,v}=H_{u,v}(-a)-2H_{u,v}(1-a)+H_{u,v}(2-a)\) is strictly positive. For any \(u>0\), a unique \(v>u\) tunes it to exactly \(1/2\). With \(u=\eta c\), \(\eta>0\) fixed, that width has rate \(c^{-1}\log(v-u)\to-4\pi\sqrt{\eta/12}\). The narrow interval retains the tail sign failure and both divergences at every fixed \(c\). Thus this exact sub-unit signal is not a valid integer-count certificate. A different regulated action must prove convergence, the full primary inequalities and the required absolute error; arbitrary globally certified interval functionals remain open.
 
 The [nonlinear integer theorem](../work/nonlinear-source-route.md) supplies exact improvements to positive real-weight bounds. Define
 
@@ -1727,6 +1763,8 @@ Vacuum-only renormalization does not repair the [tested scalar elimination](../w
 For the primal direction, the new [shared-schedule criterion](../work/global-primal-reassessment.md) expresses every admissibility condition through finite integer constraints and one schedule chosen before their orders. It neither supplies the schedule nor proves the finite problems feasible. A counterexample requires solving those problems at every order at each member of an unbounded central-charge sequence, retaining one fixed positive gap margin. A proof through infeasibility requires excluding every schedule at sufficiently large central charge for every positive margin. The new high-gap boundary insertion shows that a fixed complete mixed jet cannot enforce the schedule; it does not settle the fully modular high-gap closure question. Further work must obtain boundary control from exact global crossing information, or establish its impossibility, before an approximating construction is promoted toward an admissible spectrum.
 
 The [global correction audit](../work/global-integer-correction.md) adds necessary conditions to that primal requirement: above \(a\), a distinct exact total-dimension distribution must cross the reference's cumulative count in both directions arbitrarily far out; bounded corrections must meet the thermal accuracy test and the quantitative finite-column range condition. Compactness prevents a general bounded Banach inverse in the tested analytic norm, but does not exclude a construction for special residuals. A viable correction proposal must supply an actual reference, a specified rounding or quantization rule and a justified correction estimate while retaining the shared boundary control. None has been obtained. The exact chiral Gaussian transform was also tested; at \(c>25\), its nonzero direct real-parameter kernels and their positive mixtures have the wrong vacuum sign, while signed mixtures still require a new primary-positivity argument.
+
+Two direct global integer dual tests are now closed in the [integer-transform note](../work/integer-transform-route.md): optimizing a modular image before taking primary absolute values leaves a time-averaged envelope with zero exponential rate, and transposing a sharp finite interval gives a divergent signed action even when its exact vacuum signal is \(1/2\). Further use of the quadratic integer floor requires a cancellation estimate on the actual average that retains its atomic plateau. Further use of interval integrality requires a different convergent action with global primary inequalities and absolute error below the integer spacing. These tests do not eliminate either general mechanism, and further variants of the two failed direct constructions are paused.
 
 The reassessments and subsequent tests have not supplied a complete-class gap bound or construction. A new branch should begin with a concrete identity, estimate or construction whose success would constrain the near-\(c/12\) region under the exact torus axioms, and an explicit test of its key step. Another compatible asymptotic law or excluded member of a restricted family is insufficient reason by itself to reopen the paused investigations.
 

@@ -1047,3 +1047,58 @@ A_-(z)A_-(w)-e^{\pi(z^2+w^2)}A_+(z)A_+(w)<0
 for every nonzero real \((z,w)\). Positive mixtures retain this wrong sign. Reversing a single kernel's orientation fails primary positivity on allowed scalar labels \(x=y\to\infty\). These labels are tests of a proposed dual kernel, not a constructed spectrum. Signed combinations remain an unresolved positivity problem; this calculation gives no near-C certificate. The finite test is retained here without a new route artifact or further parameter tuning.
 
 A fresh complete-note review and independent synthesis review accepted the global correction proof and shared record. Review aligned the summaries with the actual \(H^\infty(U)\) codomain and distinguished bounded chart coordinates from arbitrary bounded physical shifts in the linearized tail test; rescaling each nonzero column establishes the latter statement. The source attribution and chiral transform were independently checked as well. The complete artifact check passed all 11 fixed input hashes, 93 Markdown files, 664 relative links, seven Python syntax checks and thirteen JSON parses. New log anchors were checked against their headings. The five-path batch contains the new correction note and the four shared record files; explicit paths preserve concurrent work. No retained executable, numerical output, fixed input or instruction changed. C remains unresolved and the full goal stays active. Further work must establish a physical remainder estimate or solve an actual exact integer correction problem, rather than infer either from the necessary conditions proved here.
+
+## Twenty-first continuation: global integer dual test
+
+The previous goal turn is progress: commit 879aab8 established cumulative-order rigidity and precise necessary conditions for exact integer correction. The lead reread ENTRY.md in full and the complete statement, then checked the clean authoritative worktree. The unfinished goal remained the full-class proof or an admissible fixed-margin counterexample. Two fresh independent tasks tested the open quadratic-average and interval-count mechanisms from the existing [integer-transform note](integer-transform-route.md). The lead independently audited convergence of the proposed interval action. Completed radial, compensation, exterior-positivity and endpoint variants remained paused.
+
+The complex-time investigator retained the full holomorphic character extension on \(\mathbb H^2\), with \(z=t+x+iy\) and \(w=t-x+iy\). Physical modular invariance supplies the coupled action
+
+\[
+z'=\frac{mz+n}{rz+s},\qquad
+w'=\frac{mw-n}{-rw+s}.
+\]
+
+It does not give independent chiral transformations or periodicity of the dimension phase. Explicit inversion gives four transformed real coordinates; the equal-temperature slice generally acquires unequal chiral temperatures. The diagonal-invariant hyperbolic distance obeys \(\cosh d(z,-\bar w)=1+2t^2/y^2\), so varying \(t\) does not follow a fixed-distance diagonal orbit.
+
+For \(r\ne0\), the transformed temperatures have the exact product bound \(Y_LY_R\leq1/(4r^4t^2)\). At \(y<1\) and \(|t|>1/2\), no diagonal image lies in the rotating cold domain \(Y_LY_R\geq1\). The investigator then strengthened this geometric test to the actual primary triangle bound, keeping cancellation of the two vacuum terms before taking their absolute value. Write \(A=C_\gamma A'+D_{\rm vac}\) and \(Q_\gamma=|C_\gamma|M(Y_L,Y_R)+|D_{\rm vac}|\). The eta phase and its determinant modulus are retained exactly, and \(Q_I=M(y)\).
+
+Fix \(0<y<1/2\) and the violating-gap margin. For \(|t|\geq t_0=\sqrt{1-y^2}\), the reciprocal heights are individually at least \(y\), their sum is at least \(2/y\), and their original product is at most \(1/(4t_0^2)<1\). Thermal \(S\) and the positive reciprocal-temperature vacuum make \(M(Y_L,Y_R)\) at least half of that vacuum's transformed contribution once \(c\) is sufficiently large. Multiplication by the exact eta and energy-shift modulus gives
+
+\[
+K_{\varepsilon,y}M(y)\leq\inf_\gamma Q_\gamma(t,x;y)\leq M(y),
+\qquad |t|\geq t_0.
+\]
+
+The bounds are uniform in every real \(x\), all stated times and all modular matrices, even at arbitrarily fast growth with \(c\). The lead independently checked the reciprocal-height proof. No factor depending on time or matrix entries is discarded as merely polynomial. Integrating the pointwise optimum gives a normalized upper envelope at least \(K_{\varepsilon,y}^2(1-t_0/T)^2\) for \(T>t_0\). Its rate is zero for \(T(c)\to\infty\), including the exponential schedules where the integer floor could matter. This lower bound concerns the envelope, not the actual quadratic average.
+
+The actual average still admits the separate bound \(\mathcal I_T/M(y)^2=O(c^{-1/2})\), uniformly for \(T>0\), by spin Parseval and the existing unit-prefactor angular Gaussian. This gives no exponential time suppression. An averaging argument retaining cancellations is not excluded, but it must also retain the exact nonzero atomic plateau at fixed \(c\). No mixing theorem or uniform recurrence scale was assumed. A complete independent review accepted the exact action, determinant factors, vacuum cancellation, uniform bounds and both integration consequences.
+
+## Twenty-first continuation: exact half-unit count and divergent action
+
+The interval investigator tested the transpose of the exact thermal character kernel \(2\pi J_0(4\pi\sqrt{EE'})\), where \(E=\Delta-a\). The transform of \(\mathbf1_{[u,v]}\), \(0<u<v\), is
+
+\[
+H_{u,v}(E')=
+\frac{\sqrt v\,J_1(4\pi\sqrt{vE'})-
+\sqrt u\,J_1(4\pi\sqrt{uE'})}{\sqrt{E'}}.
+\]
+
+The single-character integral includes the exact \(\sqrt y\) normalization. Its transpose is not automatically defined on the infinite physical counting measure. The leading large-\(E'\) expression has the two cosines with amplitudes \(v^{1/4}\) and \(u^{1/4}\), a common factor \((\pi\sqrt2)^{-1}E'^{-3/4}\), and remainder \(O(E'^{-5/4})\). At
+
+\[
+E_{n,+}=\frac{(8n+3)^2}{256v},\qquad
+E_{n,-}=\frac{(8n+7)^2}{256v},
+\]
+
+the larger cosine is respectively \(+1\) and \(-1\). Its amplitude difference dominates the other cosine and remainder. Both signs therefore occur arbitrarily far out on physical scalar test labels; their existence is not a numerical grid claim.
+
+The lead required an actual convergence argument: polynomial decay alone cannot exclude support concentrated near the kernel's zeros. The investigator identified, and the lead and synthesis reviewer directly inspected, [Mukhametzhanov–Pal, arXiv:2003.14316v3, 22 May 2020, section 7, (116)–(128)](https://arxiv.org/html/2003.14316v3#S7). Its all-spin primary count lower bound uses the same null-subtracted thermal partition function and no parity, uniform twist gap or OPE input. The application is at one fixed \(c>1\), with a spectrum-dependent high-energy onset; it does not supply a uniform large-\(c\) near-gap density.
+
+On a fixed-width neighborhood of either sequence, phase variation tends to zero, so \(\pm H\geq\kappa_{u,v}E_{n,\pm}^{-3/4}\). The primary count in the central width-two window, centered at \(\Delta=E_{n,\pm}+a\), then gives a signed block contribution bounded below by \(C E_{n,\pm}^{-1}e^{4\pi\sqrt{aE_{n,\pm}}}\to\infty\). The positive and negative parts of the transformed primary series each diverge on every eligible spectrum. Using a wider sign window around that central count also proves failure of the Cauchy condition for energy-ordered cutoff sums, independently of endpoint conventions. Separate reviewers accepted this implication. Other orderings or independently justified regulated actions are outside the conclusion.
+
+The formal vacuum signal itself can be tuned exactly. At \(a>2\), the complete null subtraction gives \(Q_{a;u,v}=H(-a)-2H(1-a)+H(2-a)>0\), since the \(I_0\) series has a strictly positive second backward difference after its first two powers cancel. For each \(u>0\), there is a unique \(v>u\) with \(Q_{a;u,v}=1/2\). At \(u=\eta c\), fixed \(\eta>0\), its width has logarithm \(-4\pi\sqrt{\eta/12}\,c+o(c)\). The lead checked this through the uniform positive \(I_0\) density on \([u,u+1]\), with the nonzero null factor retained. The \(J_1\) and \(I_0\) expansions were checked in DLMF 10.17.2–3 and 10.40.1, version 1.2.7, accessed 12 September 2026; direct links are in the note.
+
+This half-unit tuning does not produce a count identity or inequality: the same interval has both global tail signs and a divergent action, however narrow its width. Every tail claim is taken at fixed \(c,u,v\) before sending energy to infinity, so no uniform onset for exponentially small widths is presumed. The two reviewed tests are incorporated into the existing integer-transform note instead of creating another route artifact. They close the direct proposals and identify the required cancellation or convergent dual action; neither proves C or supplies an admissible counterexample.
+
+Final independent synthesis review accepted all five files without correction, including the coupled eta modulus, envelope-versus-average distinction, unrestricted time and matrix uniformity, exact half-unit width and endpoint-safe sign windows. The full artifact check passed all 11 fixed input hashes, 93 Markdown files, 671 relative links, seven Python syntax checks and thirteen JSON parses. New section anchors were checked against their headings. The five-path batch updates the existing integer-transform note and four shared record files, preserving concurrent work. No retained executable, numerical output, fixed input or instruction changed. The full Conjecture C goal remains active; the next substantive advance must supply a physical cancellation or positivity estimate, or an actual admissible construction, rather than another variant of these completed direct tests.
