@@ -1,8 +1,8 @@
 # The cutoff response
 
-Date: 12 September 2026. Scope: the [low-band kernel](low-band-kernel.md) and the [threshold-compatible limiting source](research-log.md#threshold-compatible-limiting-source) of the continuous reference construction. This note derives exact finite-cutoff and differential identities for the remaining exterior continuum. Scalar threshold atoms remain separate throughout.
+Date: 12 September 2026. Scope: the [low-band kernel](low-band-kernel.md) and the [threshold-compatible limiting source](research-log.md#threshold-compatible-limiting-source) of the continuous reference construction. This note derives exact finite-cutoff and differential identities for the remaining exterior continuum, and a uniform scalar first-action asymptotic at proportional cutoff. Scalar threshold atoms remain separate throughout.
 
-The positive Gram energy has a boundary derivative equal to a sum of squares. The actual threshold-compatible response instead evolves through a generally nonsymmetric kernel. Its scalar and nonzero-spin couplings have opposite signs already near a zero cutoff. A separate fixed-source corollary proves negative scalar continuum when the anchor is taken sufficiently remote and the cutoff is then sufficiently small. At proportional cutoff, an exponentially accurate exact vacuum packet reduces the first kernel action to a continued denominator and spin sum, with one Bessel channel evaluated explicitly. No sign of the actual repaired continuum at cutoffs proportional to the central charge, or resolution of Conjecture C, follows.
+The positive Gram energy has a boundary derivative equal to a sum of squares. The actual threshold-compatible response instead evolves through a generally nonsymmetric kernel. Its scalar and nonzero-spin couplings have opposite signs already near a zero cutoff. A separate fixed-source corollary proves negative scalar continuum when the anchor is taken sufficiently remote and the cutoff is then sufficiently small. At proportional cutoff, an exponentially accurate exact vacuum packet reduces the first kernel action to a continued denominator and spin sum. The full scalar-output action is strictly negative on fixed macroscopic positive scalar intervals, with an explicit leading term, which cancels in the rank-one-corrected Gram kernel. The nonzero-spin first action and the sign of the actual repaired continuum at proportional cutoff remain unresolved; no resolution of Conjecture C follows.
 
 ## Setting and exact finite increment
 
@@ -728,14 +728,224 @@ The error is an absolute envelope estimate; it is not relative near zeros of the
 
 This individual channel has an oscillatory sign and an exponential envelope only slightly below the source rate \(4\pi\sqrt\kappa\). Equations (A15) and (A13) prevent using its sign as the full first-action sign. The coefficient in (A17) includes the kernel's factor two; it simplifies to \((2\kappa)^{1/4}\ell^{-3/2}H/\pi\).
 
-Equations (A3) and (A7) reduce the actual first-action problem, with exponentially controlled error, to a completely explicit exact vacuum packet. Equation (A13) treats the full spin sum and the continued zeroth term together, and (A16)–(A18) provide an exact and controlled example of the resulting oscillatory transform. What remains is a uniform asymptotic evaluation or a bound controlling the cancellations in the coprime \((c,N)\) sum after continuation. Neither the local Gaussian nor a fixed-denominator calculation supplies that bound. The sign of \(P_b^{-1}\rho_L\), its threshold-corrected exterior response, and the proportional-gap construction remain open in this calculation.
+Equations (A3) and (A7) reduce the actual first-action problem, with exponentially controlled error, to a completely explicit exact vacuum packet. Equation (A13) treats the full spin sum and the continued zeroth term together, and (A16)–(A18) provide an exact and controlled example of the resulting oscillatory transform. For nonzero output spin, what remains is a uniform asymptotic evaluation or a bound controlling the cancellations in the coprime \((c,N)\) sum after continuation. Neither the local Gaussian nor a fixed-denominator calculation supplies that bound. The following section controls the full scalar-output action directly. The sign of \(P_b^{-1}\rho_L\), its threshold-corrected exterior response, and the proportional-gap construction remain open in this calculation.
+
+## Full scalar first action
+
+The scalar output admits a direct estimate of the full continued sum. Its leading term comes from the scalar input and cancels exactly in the rank-one-corrected kernel \(R\). All nonzero input spins are included in the error below.
+
+### Scalar kernel
+
+For integer input spin \(J\), define the even function
+
+\[
+\mathcal R_J(t)=\sum_{c\ge1}\frac{c_c(J)}c[\cos(t/c)-1],
+\tag{B1}
+\]
+
+where \(c_c(J)\) is the Ramanujan sum. This series is absolutely convergent: \(|c_c(J)|\le c\), and the cosine difference is \(O(t^2/c^2)\). The exact canonical zeroth coefficient is zero when either spin index is zero. Thus the full scalar-output kernel is
+
+\[
+Q_{0J}(e,E)=\mathcal R_J(t_+)+\mathcal R_J(t_-),\qquad
+ t_\pm=2\pi\sqrt e\,[\sqrt{E+J}\pm\sqrt{E-J}].
+\tag{B2}
+\]
+
+This follows directly from twice the cosine-product identity. All input energies obey \(E\ge|J|\), and scalar threshold atoms remain separate.
+
+For \(J\ne0\), use \(c_c(J)=\sum_{d\mid(c,J)}d\mu(c/d)\). Since there are only finitely many divisors of \(J\), absolute convergence permits reindexing:
+
+\[
+\mathcal R_J(t)=\sum_{d\mid |J|}\sum_{k\ge1}\frac{\mu(k)}k
+ [\cos(t/(dk))-1].
+\tag{B3}
+\]
+
+For \(x=|t|/d\), the terms \(k\le\max(1,x)\) are bounded by a harmonic sum, and the remaining terms by \(x^2\sum k^{-3}\). Consequently
+
+\[
+|\mathcal R_J(t)|\le C\sum_{d\mid|J|}\log(2+|t|/d)
+\le C d(|J|)\log(2+|t|).
+\tag{B4}
+\]
+
+For \(J=0\), the coefficient is \(c_c(0)=\phi(c)\). The identity \(\phi(c)/c=\sum_{d\mid c}\mu(d)/d\) gives
+
+\[
+A(X):=\sum_{c\le X}\frac{\phi(c)}c
+=\frac{6}{\pi^2}X+O(\log(2+X)).
+\tag{B5}
+\]
+
+Indeed, exchange the finite divisor sum and replace \(\lfloor X/d\rfloor\) by \(X/d+O(1)\). The error is a harmonic sum, while the tail of \(\sum\mu(d)/d^2=1/\zeta(2)\) contributes \(O(1)\).
+
+Put \(f_t(x)=\cos(t/x)-1\). For \(t\ge1\), split the sum and its comparison integral at \(X=\sqrt t\). The two initial pieces are \(O(X)\), since \(\phi(c)/c\le1\) and \(|f_t|\le2\). On the tail, Stieltjes integration using (B5), \(|f'_t(x)|\le t/x^2\), and the vanishing boundary term at infinity gives an error
+
+\[
+O\!\left(\log(2+X)+t\int_X^\infty\frac{\log(2+x)}{x^2}\,dx\right)
+=O(\sqrt t\log(2+t)).
+\]
+
+Finally,
+
+\[
+\frac6{\pi^2}\int_0^\infty[\cos(t/x)-1]dx
+=\frac{6t}{\pi^2}\int_0^\infty\frac{\cos u-1}{u^2}du
+=-\frac{3t}{\pi}.
+\]
+
+The last integral follows by integration by parts and the Abel evaluation \(\int_0^\infty e^{-su}\sin u\,du/u=\arctan(1/s)\). For \(0\le t\le1\), the quadratic cosine bound directly gives \(\mathcal R_0(t)=O(t^2)\), which supplies the same stated error. Hence
+
+\[
+\mathcal R_0(t)=-\frac{3|t|}{\pi}
++O\!\left(\sqrt{|t|}\log(2+|t|)\right).
+\tag{B6}
+\]
+
+In particular, (B2) at \(J=0\) has \(t_+=4\pi\sqrt{eE}\), \(t_-=0\), so
+
+\[
+Q_{00}(e,E)=-12\sqrt{eE}
++O\!\left((eE)^{1/4}\log(2+eE)\right).
+\tag{B7}
+\]
+
+All constants in (B4), (B6), and (B7) are absolute.
+
+### Packet estimate
+
+Keep the preceding notation and baseline sequence: \(a=100K/31\to\infty\), \(b=\kappa a\), \(\kappa\in[1/400,1/200]\),
+
+\[
+S_a=4\pi a\sqrt\kappa,\qquad
+A_\kappa=\tfrac12(1-e^{-2\pi\sqrt\kappa})^2.
+\]
+
+Let \(\nu_a\) be the actual low continuum source after subtracting the complete Poincaré completions of the prescribed low theta atoms. Retain its exact scalar moment
+
+\[
+m_a=\int_0^b\sqrt E\,d\nu_{a,0}(E)=\langle g_b,\rho_L\rangle.
+\tag{B8}
+\]
+
+The positive exact vacuum packet is (A1)–(A2), and (A3) gives
+
+\[
+\|\nu_a-\nu^{[1]}\|_{\rm TV}
+\le C a^L e^{S_a/2}.
+\tag{B9}
+\]
+
+We record the weighted bound needed to avoid a generic \(a^\epsilon\) divisor loss. On the central region \(E\ge b/2\), \(|J|\le E/2\), the concavity estimate from (P1) and the weight \(\sqrt{E^2-J^2}\asymp a\) imply
+
+\[
+\nu^{[1]}_J\{E\ge b/2,\ |J|\le E/2\}
+\le \frac{C e^{S_a}}a e^{-\gamma J^2/a}
+\tag{B10}
+\]
+
+with fixed \(\gamma>0\), uniformly in \(\kappa\). The energy factor is integrable because the numerator is bounded by \(C e^{S_a-\lambda(b-E)-\gamma J^2/a}\), with fixed \(\lambda>0\).
+
+The complementary region has total variation at most a polynomial in \(a\) times \(e^{S_a-\delta a}\), for fixed \(\delta>0\). For \(E<b/2\), this follows from the rate \(4\pi\sqrt{aE}\le S_a/\sqrt2\). For \(E\ge b/2\), \(|J|>E/2\), the quadratic spin loss in the concavity inequality is at least a fixed multiple of \(a\). The endpoint weights cost only a polynomial. More explicitly, the mean-value theorem gives \(D_a(x)\le Cx e^{2\pi\sqrt{ax}}\), so the packet density is bounded by a fixed multiple of \(\sqrt{E^2-J^2}\) times the exponential. This is integrable even at the scalar origin and every nonzero-spin edge.
+
+The elementary divisor bound \(\sum_{n\le X}d(n)\le X(1+\log X)\), followed by partial summation or dyadic decomposition, gives
+
+\[
+\sum_{n\ge1}d(n)e^{-\gamma n^2/a}
+=O(\sqrt a\log(2+a)).
+\tag{B11}
+\]
+
+Combining (B10), (B11), and the exponentially smaller complement therefore yields
+
+\[
+\sum_{J\ne0}d(|J|)\|\nu^{[1]}_J\|_{\rm TV}
+\le C\frac{e^{S_a}}{\sqrt a}\log(2+a),
+\qquad
+\|\nu^{[1]}_0\|_{\rm TV}\le C\frac{e^{S_a}}a.
+\tag{B12}
+\]
+
+### Actual first action
+
+Fix \(\eta_1>0\) and take \(0\le e\le\eta_1a\). Since \(|t_\pm|\le C a\), (B2), (B4), and (B12) bound all nonzero input spins together by
+
+\[
+\left|\sum_{J\ne0}\int Q_{0J}(e,E)d\nu^{[1]}_J(E)\right|
+\le C\frac{e^{S_a}}{\sqrt a}[\log(2+a)]^2.
+\tag{B13}
+\]
+
+For the scalar input, (B7) and \(E\le b\) give
+
+\[
+\left|\int Q_{00}(e,E)d\nu^{[1]}_0(E)
++12\sqrt e\int\sqrt E\,d\nu^{[1]}_0(E)\right|
+\le C\frac{e^{S_a}}{\sqrt a}\log(2+a).
+\tag{B14}
+\]
+
+This includes all scalar input energies, not only the central strip. The actual-source replacement is exponentially negligible: on these input/output ranges, (B4) and the crude divisor bound make every scalar-output kernel coefficient polynomial in \(a\), and \(\sqrt{eE}=O(a)\). Thus (B9) changes the left-hand sides of (B13)–(B14), combined with the exact moment in (B8), by at most \(C a^{L+2}e^{S_a/2}\).
+
+Consequently the actual full canonical first action satisfies
+
+\[
+\boxed{
+q_{K\nu_a,0}(e)=-12\sqrt e\,m_a
++O\!\left(\frac{e^{S_a}}{\sqrt a}[\log(2+a)]^2\right),
+\qquad 0\le e\le\eta_1a.
+}
+\tag{B15}
+\]
+
+The constants may depend on \(\eta_1\) and the fixed compact \(\kappa\) interval, but not on the output energy or the allowed large \(a\). The scalar threshold atom is excluded from both sides.
+
+The retained source moment (P2) states \(m_a\sim A_\kappa e^{S_a}/(2\pi\sqrt a)\). Therefore, for \(\eta\) in any compact subinterval of \((0,\infty)\),
+
+\[
+\boxed{
+\frac{q_{K\nu_a,0}(\eta a)}{e^{S_a}}
+\longrightarrow-\frac{6A_\kappa\sqrt\eta}{\pi}.
+}
+\tag{B16}
+\]
+
+The convergence is uniform on such output intervals. Thus the actual full first action is strictly negative on every fixed macroscopic scalar interval for sufficiently large \(a\). Choosing \(\eta\ge\kappa\) makes the output exterior to the canceled band. In particular, the full \(K\)-action cannot obey a fixed exponential improvement over \(e^{S_a}\) uniformly even in this scalar sector.
+
+The rank-one-corrected kernel \(R=K+12|g\rangle\langle g|\) instead obeys
+
+\[
+\boxed{
+q_{R\nu_a,0}(e)
+=O\!\left(\frac{e^{S_a}}{\sqrt a}[\log(2+a)]^2\right),
+\qquad 0\le e\le\eta_1a.
+}
+\tag{B17}
+\]
+
+This is a uniform all-denominator cancellation in one application of the actual Gram kernel. In the fixed scalar boundary strip \(e=b-t\), with bounded \(t\ge0\), (P1) and (B17) also give \((P_b\rho_L)_0(e)/\rho_{L,0}(e)\to1\) uniformly in weighted coordinates, using the continuous boundary value at \(t=0\). It gives no estimate for \(P_b^{-1}\rho_L\), the threshold quotient, or the exterior continuum after solving the low-band equation. In particular, a sign for the first \(K\)-action cannot be used as the sign of that solved response. The physical nonzero-spin edge \(e=j\sim b\) remains unresolved.
+
+### Scalar-anchor consequence
+
+Kernel reciprocity and (B2), (B4), (B7) also give, for each fixed \(j\ne0\),
+
+\[
+Q_{j0}(e,M)=O_j(\log(2+Me)),\qquad
+Q_{00}(e,M)=-12\sqrt{eM}
++O((eM)^{1/4}\log(2+eM)).
+\tag{B18}
+\]
+
+On any fixed compact output-energy interval in the corresponding physical sector, division by \(\sqrt M\) supplies respective large-anchor errors \(O_j(M^{-1/2}\log M)\) and \(O(M^{-1/4}\log M)\). These are explicit local rates for the existing large-scalar-input limit; no numerical anchor threshold is inferred.
 
 ## Verification
 
 The exact Schur identity and interior derivative were independently reconstructed. A separate endpoint derivation established the integer-spin expansion through order \(\delta\), its differentiated form, the old- and new-sector solution changes, and the distinct scalar zero-endpoint behavior. The threshold mass-functional domain and its multiplier derivatives received independent checks. The lead independently checked the full temporary proof, including the explicit atom-preprocessing jump and the two small-band kernel signs, and separately reconstructed the bordered finite increment and its inverse criterion. Complete-file review accepted that transcription. The fixed-source, small-cutoff corollary and its passage to remote finite anchors were then independently checked by both the lead and the endpoint reviewer. A final prose correction distinguishes this negative small-cutoff conclusion from the unresolved proportional-cutoff regime.
 
-The scoped artifact, local heading-link and whitespace checks passed. The conclusions concern the exact actual-source response at fixed finite cutoffs and the stated small-cutoff regime; no positivity-preserving inverse, uniform large-cutoff estimate, or sign of the proportional-cutoff repaired continuum is claimed.
+The scoped artifact, local heading-link and whitespace checks passed. The inverse-response conclusions concern fixed finite cutoffs and the stated small-cutoff regime; no positivity-preserving inverse, uniform large-cutoff inverse estimate, or sign of the proportional-cutoff repaired continuum is claimed.
 
 The proportional-cutoff packet was independently derived and then reviewed in full after integration into this note. The lead checked its exact vacuum-null coefficient and all Gaussian integrals. Final review accepted the three norm and moment constants, the scalar correlation, and the full-denominator domination after separating the polynomial theta endpoint term and restricting the positivity statement to the leading packet.
 
 The first-action derivation received independent checks of its exponential total-variation error, auxiliary continuation, spin-Poisson regularity, coprimality phase and factor eight. The disk identity, both vacuum-null shifts and the Bessel prefactor were separately reconstructed, and the sector of the cited DLMF expansion was inspected directly. Complete-file review accepted (A1)–(A18) after integration, including the physical integer-output qualification and the distinction between an absolute channel error and a full-sum or inverse estimate. The scoped artifact, heading-link, equation-tag, display-spacing and whitespace checks passed again.
+
+The full scalar first-action proof was independently reconstructed by the lead and a separate reviewer. Their checks covered absolute Ramanujan reindexing, the totient comparison and its coefficient, the divisor-weighted Gaussian mass, every input endpoint, and replacement of both the packet and its scalar moment by the actual preprocessed source. Complete integration review accepted (B1)–(B18), the nonzero negative scalar limit, the exact rank-one cancellation, the scalar boundary-strip consequence and the local anchor rates. The same scoped checks passed after integration. These estimates concern one action on the actual source; they do not estimate its inverse response or determine a nonzero-spin exterior sign.
