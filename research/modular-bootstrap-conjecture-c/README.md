@@ -80,6 +80,7 @@ The [reviewed result](output/result.md) records ongoing progress on 2026-09-12. 
 * [Integer transform route](work/integer-transform-route.md) proves a quadratic integer bound, its limitation at subexponential averaging times, and the failure of tempered Fourier classification for the primary counting measure.
 * [Nonlinear integer constraint](work/nonlinear-source-route.md) proves sharp thermal mass-and-energy and two-temperature inequalities, quantifies their exponentially small correction under a violating gap, and checks selected current primary sources.
 * [Newton integer test](work/newton-integer-route.md) characterizes integer thermal measures by an infinite coefficient-sign hierarchy and proves a sharp automatic-positivity range that grows exponentially under a violating gap.
+* [Sharp third thermal moment](work/third-thermal-moment-route.md) proves the exact capped integer lower boundary for three masses, including countable spectra, and quantifies its correction beyond Cauchy–Schwarz.
 * [Numerical illustration](work/elliptic-witness.md) supplies a standard-library Python experiment, saved integer multiplicities, and explicit residuals for an elliptic truncation.
 * [Verification](work/verification.md) distinguishes independent proof review, numerical evidence, and source-integrity checks.
 * `work/` contains derivations, source checks, and rejected approaches.

@@ -151,6 +151,8 @@ The [background-row construction](background-row-route.md) received separate ind
 
 The [coalescent comparison note](coalescent-comparison-route.md) received an independent derivation review, a separate positive finite moment lemma review, and a complete finished-artifact review with an operator subreview. The lead read the entire proof. Review accepted the full four-null vacuum variance, both limiting Gaussian comparisons, finite reserve correction, actual-rounded normalization and exact cancellation of arbitrary lower coefficients. All 74 equation tags and display spacing were checked. Fixed seed degrees and fixed distinct offsets are explicit; no growing-seed or varying-central-rapidity extension is asserted.
 
+The [third thermal moment note](third-thermal-moment-route.md) received independent global-minimization review and a separate completed-artifact review. A subreview checked countable equality and the sharp small-\(s\) correction. The lead read the full note. Review accepted all 33 equations, cap feasibility and endpoints, unit-entry normalization, the stipulated-cap comparison with Newton signs, the exact hot-regime rate of \(s\), and its distinction from the possibly vanishing improvement. The final statement makes no novelty or modular gap claim.
+
 ## Numerical experiment
 
 The reproducible [script](elliptic-witness.py) and [saved JSON](elliptic-witness.json) use the Python standard-library decimal module at 90-digit precision. The [experiment note](elliptic-witness.md) gives the invocation, derivative normalization, and scope.
@@ -242,6 +244,8 @@ Before the twelfth continuation's Newton batch, all 11 fixed input hashes, five 
 Before the twelfth continuation's background batch, all 11 fixed input hashes, five batch Markdown files and 227 relative links passed, with seven Python syntax checks and thirteen JSON parses. Independent synthesis review clarified that a nonzero background can lift the half-dimension companion rather than necessarily doing so. The five-path batch excludes the concurrent coalescent and moment work and changes no retained executable, saved numerical output, fixed input or instruction.
 
 Before the twelfth continuation's coalescent batch, all 11 fixed input hashes, five batch Markdown files and 231 relative links passed, with seven Python syntax checks and thirteen JSON parses. Independent synthesis review made the Gaussian centering, scaled coordinates and normalized vacuum variance explicit. The five-path batch excludes the concurrent third-moment and background-positivity work and changes no retained executable, saved numerical output, fixed input or instruction.
+
+Before the twelfth continuation's third-moment batch, all 11 fixed input hashes, five batch Markdown files and 237 relative links passed, with seven Python syntax checks and thirteen JSON parses. Independent synthesis review accepted the normalization, feasible-cap sharpness, Newton comparison, thermal upper envelope and unresolved scope without correction. The five-path batch excludes the concurrent background-positivity proof and changes no retained executable, saved numerical output, fixed input or instruction.
 
 ## Limit
 
