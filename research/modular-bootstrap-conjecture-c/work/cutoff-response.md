@@ -6,6 +6,8 @@ The positive Gram energy has a boundary derivative equal to a sum of squares. Th
 
 The subsequent [full-spin thermal null test](low-band-kernel.md#thermal-null-test-and-actual-source-amplification) proves that the actual source's inverse energy and its dual defect energy both diverge relative to its ordinary squared norm at proportional cutoff. The [linear-degree thermal theorem](low-band-kernel.md#exponential-actual-source-amplification) proves positive exponential lower rates for the inverse-energy ratio and ordinary inverse-vector squared-norm ratio, even after arbitrary scalar threshold subtraction. The [quantitative compression theorem](low-band-kernel.md#exponential-inverse-upper-bound) now bounds both full inverse norms by \(e^{Cb}\). This establishes exponential growth order for the unshifted actual source and defect, and for the scalar-subtraction infima. The arbitrary-input upper bound uses the shifted input's own norm. The [quantitative positive tail](#quantitative-positive-tail) has a sufficient onset \(C_3a+C_4a^{-1}\log^2(2+|H_b|^{-1})\) at every admitted cutoff, using the actual compatibility-numerator bound. The [selected-cutoff corollary](#selected-cutoff-positive-tail) supplies \(|H_b|\ge\exp[-Ca^5\log(2+a)]\) at one prescribed selection for each sufficiently large allowed charge, giving the polynomial onset above. An \(O(a)\) onset and the continuum sign between the cutoff and the proved tail remain unresolved; numerator cancellation may make the coefficient-dependent onset smaller.
 
+The later [linear-window theorem](#a-linear-window-for-actual-positivity) proves that global nonnegativity of this actual continuum is equivalent to checking every spin only on \(b<e\le C_0a\), at every admitted proportional cutoff. A quantitative mixed-sign theorem for the universal scalar forcing direction makes positivity on a fixed multiple of the band force \(|\lambda_b|\le e^{Ca}\); the preceding coefficient-dependent tail then covers the omitted energies. The finite-window premise, and an unconditional linear positive-tail onset, remain unproved.
+
 ## Setting and exact finite increment
 
 Use the exact canonical kernel \(Q\) of the linked low-band note. Write \(R(z,p)=Q(z,p)+12g(z)g(p)\), with \(z=(e,j)\), \(g(e,0)=\sqrt e\), and \(g(e,j)=0\) otherwise. The reference weights are \(w_0(e)=e\), \(w_j(e)=\sqrt{e^2-j^2}\) for \(j\ne0\), and \(d\mu_j(e)=de/w_j(e)\). The band \(L_b\) consists of the intervals \((|j|,b)\), \(|j|<b\), and \(\mathcal H_b=L^2(L_b,d\mu)\). Thus \(P_b=I+R_{LL}\) is strictly positive on \(\mathcal H_b\). Unless stated otherwise, sources are real. They are fixed global functions on an interval of cutoffs containing neither a spin birth nor an atom-preprocessing change. They are smooth up to nonzero-spin edges and are \(O(\sqrt e)\) in the scalar coordinate at zero. This includes the actual analytic source and an added modular constant.
@@ -2705,7 +2707,178 @@ e\ge\max\!\left\{|j|,C_*a^9\log^2(2+a)\right\}.
 \tag{F27}
 \]
 
-This is a statement about the actual inverse response, including the scalar compatibility coefficient, all denominators and every physical spin. It includes continuous numerator limits at nonzero-spin edges. The remaining theta and censored-pair direct atoms have nonnegative multiplicities and remain separate; the scalar threshold atom is canceled by the exact compatibility equation. Any adopted preprocessing convention for an atom at the cutoff is retained. The selection ensures an admitted response at every sufficiently large allowed charge, but gives no sign for \(H_b\) and no uniform separation at every cutoff. The constants are not optimized or numerically certified. The interval between \(b\) and the polynomial tail, an \(O(a)\) sufficient onset, and global positivity of the gapped reference all remain unresolved. No integer discrete spectrum or resolution of Conjecture C is asserted.
+This is a statement about the actual inverse response, including the scalar compatibility coefficient, all denominators and every physical spin. It includes continuous numerator limits at nonzero-spin edges. The remaining theta and censored-pair direct atoms have nonnegative multiplicities and remain separate; the scalar threshold atom is canceled by the exact compatibility equation. Any adopted preprocessing convention for an atom at the cutoff is retained. The selection ensures an admitted response at every sufficiently large allowed charge, but gives no sign for \(H_b\) and no uniform separation at every cutoff. The constants are not optimized or numerically certified. An unconditional \(O(a)\) sufficient onset and global positivity of the gapped reference remain unresolved. The [linear-window theorem](#a-linear-window-for-actual-positivity) below nevertheless reduces the entire sign problem to \(b<e\le C_0a\), without assuming a coefficient or denominator bound. No integer discrete spectrum or resolution of Conjecture C is asserted.
+
+## A linear window for actual positivity
+
+There is an absolute finite constant \(C_0\) such that, for every sufficiently large allowed charge \(a=100K/31\), every \(b/a\in[1/400,1/200]\) with \(H_b\ne0\), and the prescribed actual preprocessing, exterior continuum nonnegativity is equivalent to the finite condition
+
+\[
+\boxed{
+q_{b,j}(e)\ge0
+\quad\text{for every }j\in\mathbb Z,\quad
+\max(b,|j|)<e\le C_0a.
+}
+\tag{W1}
+\]
+
+The equivalent global condition replaces \(C_0a\) by infinity. Numerator limits at physical edges are included by continuity. The constant is independent of the charge, cutoff, source quotient and adopted fixed convention for an atom at the cutoff. It is not optimized or numerically certified. This is a reduction of the sign problem; (W1) itself is not proved for any unbounded charge sequence. In particular it does not assert an unconditional linear positive-tail onset at every cutoff.
+
+The mechanism is quantitative. The universal scalar forcing direction has positive and negative mass in a fixed multiple of the cutoff. If the actual coefficient is larger than \(e^{Ca}\), one of those portions already gives a negative continuum value in that window. Otherwise (F22) supplies a linear positive tail. No lower bound for \(H_b\) is used in this dichotomy.
+
+### A positive thermal null weight
+
+Write \(u_b=P_b^{-1}g_b\), \(C_b=\langle g_b,u_b\rangle\), and
+
+\[
+\eta_{g,b}(e,j)=g(e,j)-R_{(e,j)L}u_b.
+\tag{W2}
+\]
+
+This direction is defined at every finite cutoff, including zeros of \(H_b\). Set \(D_y=y\partial_y\), \(T_y(E)=\sqrt y e^{-2\pi yE}\), and \(x=2\pi E\). Direct differentiation gives \(D_yT_y|_1=e^{-x}(1/2-x)\) and \(D_y^3T_y|_1=e^{-x}(1/8-13x/4+9x^2/2-x^3)\). Thus the same function in every spin channel,
+
+\[
+h_j(E)=(-D_y^3+D_y/4)T_y(E)|_{y=1}
+=e^{-x}x(x^2-9x/2+3),
+\tag{W3}
+\]
+
+is an ordinary full-spin crossing null with zero scalar threshold value. To verify this directly, apply the odd differential operator to the thermal expansion of each canonical uncensored completion. Its values at \(iy\) and \(i/y\) agree, so the derivative at one vanishes. The direct seed contributes \(h_J(E)\), the induced continuum contributes \(Qh\) by reciprocity, and its scalar atom contributes \(c_Jh_0(0)=0\). The three derivatives are justified by ordinary thermal convergence on a neighborhood of \(y=1\), with polynomial energy factors absorbed into a decaying exponential. Hence \(h+Qh=0\).
+
+Moreover,
+
+\[
+\langle g,h\rangle
+=(2\pi)^{-1/2}\bigl[\Gamma(7/2)-(9/2)\Gamma(5/2)+3\Gamma(3/2)\bigr]=0,
+\qquad Ph=0.
+\tag{W4}
+\]
+
+All these pairings are absolute. The scalar coordinate of \(h\) is \(O(E)\) at zero; its other coordinates are bounded at their physical lower endpoints. For later use, the reference mass of every unit energy slab \([B,B+1]\), summed over all physical spins, is \(O(1)\), uniformly for real \(B\ge1\). One detailed bound is to write \(d=B-|j|\ge0\) for each old nonzero spin. Its edge integral is at most \(CB^{-1/2}(\sqrt{d+1}-\sqrt d)\); summing the consecutive values of \(d\) telescopes. Each of the at most two newborn spins costs \(O(B^{-1/2})\), and the scalar row costs \(O(B^{-1})\). Every polynomial energy moment of an exponentially decreasing function is consequently integrable. The scalar-input energy factor of \(Q\), or the half-energy factor of its rank term, also makes the required kernel pairings ordinary at zero.
+
+Restrict (W4) to the low band. Since \(P_bh_L=-R_{LH}h_H\) and \(P_bu_b=g_b\), symmetry and absolute Fubini give
+
+\[
+\langle h_H,\eta_{g,b}\rangle
+=\langle h_H,g_H\rangle+\langle P_bh_L,u_b\rangle
+=\langle h,g\rangle=0.
+\tag{W5}
+\]
+
+The largest root of the polynomial in (W3) occurs at
+
+\[
+b_{\rm th}=\frac{9+\sqrt{33}}{8\pi}<1.
+\tag{W6}
+\]
+
+For \(b\ge b_{\rm th}\), \(h\) is strictly positive in every strict exterior sector. The direction \(\eta_{g,b}\) cannot vanish identically there: each nonzero-spin coordinate is entire in energy, and the scalar coordinate is entire in its square root. Analytic continuation to the old intervals would give \(\eta_g=u_b=0\), contradicting \(P_bu_b=g_b\). Therefore (W5) already proves that \(\eta_g\) takes both signs at finite strict exterior points. This statement concerns the complete spin collection; both signs in the scalar sector alone are not established.
+
+### Quantitative mass of both signs
+
+There are absolute constants \(L>3\) and \(K<\infty\) such that, for every real \(b\ge1\),
+
+\[
+\boxed{
+m_\pm(b):=\sum_{|j|<Lb}\int_{\max(b,|j|)}^{Lb}
+h_j(E)(\pm\eta_{g,b}(E,j))_+d\mu_j(E)
+\ge e^{-Kb}.
+}
+\tag{W7}
+\]
+
+Here \(v_+=\max(v,0)\). No denominator or actual-source hypothesis enters this assertion.
+
+First, the full inverse upper bound gives \(\|u_b\|\le e^{Cb}\sqrt b\). The full comparison vector \(v_J(E)=\sqrt E\) has \(\|v\|_{\mathcal H_b}\le Cb\): its scalar squared norm is \(b\), and each nonzero-spin squared norm is \(\sqrt{b^2-J^2}\le b\). By (F5), including the scalar rank term,
+
+\[
+|\eta_{g,b}(E,j)|\le e^{Ab}\sqrt E,
+\qquad E\ge\max(b,|j|),\quad b\ge1,
+\tag{W8}
+\]
+
+after enlarging an absolute \(A\). This bounds the entire output-spin range and proves absolute convergence of (W5).
+
+For a lower bound, consider the entire function
+
+\[
+F_b(t)=\frac{\eta_{g,b}(bt^2,0)}{\sqrt b\,t}
+=1-12C_b-\frac{Q_{(bt^2,0)L}u_b}{\sqrt b\,t},
+\qquad F_b(0)=1-12C_b.
+\tag{W9}
+\]
+
+The quotient is removable at zero because the scalar \(Q\) row is \(O(t^2)\). The [unique exceptional cutoff theorem](low-band-kernel.md#unique-exceptional-cutoff) and capacity monotonicity imply \(C_b\ge C_1>1/12\) for \(b\ge1\). Thus \(|F_b(0)|\ge\delta:=12C_1-1>0\), with \(\delta\) independent of \(b\).
+
+The [full complex-energy bound](low-band-kernel.md#full-complex-energy-bound-in-the-correct-input-domain), (R165)–(R168), applied to \(u_b/\|u_b\|\), bounds \(|F_b|\le M_b=e^{A_1b}\) on \(|t|<1000\), after enlarging \(A_1\). That estimate includes the scalar input energy factor, all old spin edges and the complete continued zeroth terms. Dividing by \(t\) uses its removable zero and the maximum principle, as in the cited proof; it introduces no unbounded scalar mass functional.
+
+Apply the [fixed-disk propagation estimate](low-band-kernel.md#a-fixed-disk-propagation-estimate), (R161), with \(I=[\sqrt2,\sqrt3]\). It gives
+
+\[
+\|F_b\|_{L^2(I)}\ge(\delta/14)^3M_b^{-2},
+\qquad
+\int_I|F_b(t)|dt\ge\frac{\|F_b\|_{L^2(I)}^2}{M_b}
+\ge(\delta/14)^6M_b^{-5}.
+\tag{W10}
+\]
+
+This is a quantitative use of the retained polynomial proof, rather than an unquantified identity-theorem argument. With \(E=bt^2\), the scalar absolute mass on \([2b,3b]\) is \(2\sqrt b\int_I|F_b|dt\). Also \(h(E)\ge e^{-A_2b}\) on that interval, for one absolute \(A_2\) and all \(b\ge1\). Hence
+
+\[
+\sum_j\int_{\max(b,|j|)}^\infty h_j(E)|\eta_{g,b}(E,j)|d\mu_j(E)
+\ge\int_{2b}^{3b}h_0(E)|\eta_{g,b}(E,0)|\frac{dE}{E}
+\ge e^{-K_0b}.
+\tag{W11}
+\]
+
+Because (W5) is zero and its weight is positive, the full positive and negative masses are each at least \(\tfrac12e^{-K_0b}\). On the other hand, (W8), the unit-slab estimate and \(|h(E)|\le C(1+E)^3e^{-2\pi E}\) give the uniform tail bound
+
+\[
+\sum_j\int_{\max(Lb,|j|)}^\infty
+h_j(E)|\eta_{g,b}(E,j)|d\mu_j(E)
+\le C e^{Ab-\pi Lb},\qquad L\ge3.
+\tag{W12}
+\]
+
+The polynomial factor has been absorbed into one half of the exponential, with an absolute constant independent of \(L,b\). Choose \(L\) once, after \(A,K_0\), so this is at most \(\tfrac14e^{-K_0b}\) for every \(b\ge1\). Subtracting that tail from each signed mass proves (W7), with a changed \(K\). The scalar observation was used only to obtain a nonzero absolute mass; its sign is not prescribed.
+
+### Actual-source bound and coefficient constraint
+
+Fix this \(L\), and use the exact preprocessed source \(\rho\). Its unshifted residual is
+
+\[
+\eta_{\rho,b}(e,j)=\rho(e,j)-R_{(e,j)L}P_b^{-1}\rho_L.
+\tag{W13}
+\]
+
+For the four vacuum-null and two censored-pair inputs, all input energies and spins have magnitude at most \(Ca\). On \(b\le e\le Lb\), \(|j|\le e\), the squared cosine arguments in the exact continued kernel are bounded by \(C_La^2/s^2\). Its product-minus-one estimate and \(|S(j,J;s)|/s\le1\) bound the complete higher sum by \(C_La^2\sum_{s\ge1}s^{-2}e^{C_La/s}\le C_L'a^2e^{C_La}\). The continued zeroth bound \(|Z_{jJ}(1/2)|\le C|jJ|\) is polynomial and vanishes if either index is scalar. The \(O(a)\) preprocessed theta atoms contribute at most \(C_La^2\log(2+a)\) by (F5); their original theta function has no ordinary continuum. These are bounds on the actual entire-energy source, with all denominators and original multiplicities retained. Consequently \(|\rho(e,j)|\le e^{C_La}\) throughout this physical window.
+
+The full row norm is \(\|R_{(e,j)L}\|_{\mathcal H_b}\le C\sqrt e\,b\log(2+b)\), by the comparison vector used above. The actual packet norm and inverse upper bound give \(\|P_b^{-1}\rho_L\|\le e^{Cb}\|\rho_L\|\le Ce^{Cb+S_a}a^{-1/4}\), with \(S_a=4\pi a\sqrt\kappa\). Since \(e\le Lb\) and \(\kappa\) lies in its prescribed compact interval, this proves
+
+\[
+\sup_{b\le e\le Lb,\ |j|\le e}|\eta_{\rho,b}(e,j)|\le e^{C_1'a},
+\qquad
+A_{a,b}:=\sum_j\int_{\max(b,|j|)}^{Lb}
+h_j(E)|\eta_{\rho,b}(E,j)|d\mu_j(E)\le e^{C_2'a}.
+\tag{W14}
+\]
+
+The sum is over nonempty intervals, and its second estimate follows from the unit-slab mass bound and integrability of \(h\). The scalar rank term remains inside \(R\). This argument also applies at \(H_b=0\); it estimates the source residual without the actual quotient.
+
+Now assume the actual \(q_b=\eta_{\rho,b}-\lambda_b\eta_{g,b}\) is nonnegative on this entire window, in every spin. Integrate the inequality separately over the positive and negative sets of \(\eta_g\), with weight \(h\). Equations (W7) and (W14) give
+
+\[
+\lambda_bm_+(b)\le A_{a,b},\qquad
+-\lambda_bm_-(b)\le A_{a,b},\qquad
+\boxed{|\lambda_b|\le e^{C_3'a}.}
+\tag{W15}
+\]
+
+In particular, \(|\lambda_b|>e^{C_3'a}\) forces a strictly negative numerator at some physical interior point with \(b<e<Lb\). A negative continuous density on an open interval cannot be repaired by the separately nonnegative high atoms. Equivalently, writing \(\mathcal N_a(b)=\mathfrak a_b(P_b^{-1}\rho_L)-D\), positivity on this window requires \(|\mathcal N_a(b)|\le e^{C_3'a}|H_b|\). This is a necessary relation between numerator and denominator, not an independent numerator lower bound or denominator separation theorem.
+
+If (W15) holds, (F22) makes the full actual continuum strictly positive for \(e\ge\max(|j|,C_4'a)\), after increasing a fixed \(C_4'\). Choose \(C_0\ge\max(L/200,C_4')\). The finite hypothesis (W1) then includes the complete window needed for (W15), and the positive tail covers every omitted energy and spin. This proves the claimed equivalence. Integer spin openings and preprocessing energies require no continuity in the cutoff for this argument: each bound applies to the full band at the chosen cutoff, with its prescribed finite atom convention.
+
+The selected-cutoff tail (F27) remains an unconditional sufficient onset. The present result instead proves that any actual exterior negativity, at any admitted proportional cutoff, is witnessed below \(C_0a\). It gives no numerical value for that constant, no existence of a cutoff satisfying (W1), and no discrete integer completion. The outstanding continuum task is now exactly the all-spin sign on a fixed macroscopic energy window.
 
 ## Verification
 
@@ -2732,3 +2905,5 @@ The large-output proof was independently reconstructed and accepted before integ
 The denominator-tail corollary was checked against the complete actual-numerator proof, including the upper bound's original-source scope and the possible cancellation in its quotient. A separate reviewer accepted the full retained (F23)–(F24), its dependency, and every changed opening and scope statement. The scoped check passed 11 input hashes, one Markdown file, 23 relative links, eight Python syntax parses and fourteen JSON parses. All five added heading links, 179 unique equation tags, 240 internal equation references, 275 display pairs, heading nesting and whitespace passed. The sufficient denominator-dependent onset does not assert that denominator separation is necessary, and the finite interval above the cutoff remains unresolved.
 
 The selected-cutoff corollary was independently checked against both complete denominator proofs, including the single-valued complex domain, trace-class determinant growth, nonzero bordered germ and polynomial-cost propagation. The lead and a separate reviewer accepted the full retained (F25)–(F27) and every changed opening and historical scope statement. Their checks included the varying cutoff ratio, source-independent selection, actual scalar quotient, physical spin set, atom preprocessing and the ninth-power sufficient onset. The scoped check passed 11 input hashes, one Markdown file, 24 relative links, eight Python syntax parses and fourteen JSON parses. All 182 equation tags are unique; eight added heading links, 256 internal equation references, 278 display pairs, heading nesting and whitespace passed. The selection supplies a quantitative positive tail at every sufficiently large allowed charge, with no sign conclusion for the remaining interval or global gapped reference.
+
+The linear-window theorem was independently reconstructed and accepted by the lead and three complete proof reviewers. The full durable W1–W15 retains the ordinary all-spin thermal null, scalar capacity anchor, quantitative analytic propagation, both signs after tail removal, actual unshifted source bound, real coefficient constraint and final constant ordering. A separate source reviewer accepted the full-spin application. All 197 equation tags are unique, including W1–W15; their new references, all 293 display pairs, heading nesting and whitespace passed. The full unit check passed 11 fixed input hashes, 99 Markdown files, 932 relative links, eight Python syntax checks and fourteen JSON parses; all thirty-three added heading links passed. No new source, numerical artifact or temporary proof dependency is used. The result reduces global continuum nonnegativity to the stated finite linear window without proving that window condition.
