@@ -1605,6 +1605,49 @@ on the entire physical cone above one fixed energy. The linear Fourier exponent 
 
 uniformly over the admitted cutoff ratios. The coefficient follows from the transformed vacuum's unique height maximum at zero angle. The balancing height, positive-energy censored pair and preprocessed theta list contribute smaller terms. This positive pairing does not imply pointwise nonnegativity of the continuum. Its exponential scale is fixed by the transformed vacuum and does not control the response near the removed band. The same sign limitation holds for the stated fixed finite combinations of thermal heights with positive slowest tail; charge-dependent cancellations require a separate estimate.
 
+The [actual large-output theorem](../work/cutoff-response.md#actual-large-output-response) supplies a pointwise upper estimate for the complete compact correction. Subtract twice the radius-one theta function from the fixed canonical auxiliary \(\mathcal P_{1,1}\). The two scalar threshold terms cancel, leaving a smooth modular function bounded on the full upper half-plane. The fixed-height Fourier bootstrap proves thermal convergence before any index-dependent height is used. At height \(1/|j|\), its higher-order row, direct seed and theta row are uniformly bounded, while the central row is \(2Z_{j,1}(1/2)|j|^{-1/2}K_0(2\pi)\). Hence
+
+\[
+|Z_{j,1}(1/2)|\le C\sqrt{|j|},\qquad
+|Z_{m,n}(1/2)|\le C\sqrt{|mn|}\,
+\sigma_{-1}(\gcd(|m|,|n|)),\quad mn\ne0.
+\]
+
+The second bound uses the exact finite Selberg divisor identity at its regular central value. Both index signs are included; a single zero index has zero central value. Combining this estimate with the full higher-order kernel gives
+
+\[
+|Q_\nu(e,j)|\le C\sqrt e\log(2+b)M_{1/2}(\nu),
+\qquad M_s(\nu)=\sum_J\int E^s\,d|\nu_J|(E),
+\]
+
+for every finite signed uncensored measure supported on \(0<E\le b\), \(|J|\le E\), and every physical output \(e\ge|j|\). Physical endpoint atoms are allowed; a scalar threshold atom remains separate. Nonzero-spin edges use continuous numerator limits.
+
+For the prescribed actual repair, let \(f=P_b^{-1}(\rho_L-\lambda g_b)\), with \(\lambda\) fixed by the threshold condition, and include the removed low theta atoms in \(\nu=\nu^{\rm at}+f\,d\mu\). The scalar band equation gives \(f_0(E)=-(\lambda+12\langle g_b,f\rangle)\sqrt E+O(E)\), proving finite ordinary mass without presuming it from the Hilbert norm. Restoring the atoms makes the complete input threshold exactly \(\sum_Jc_Jm_J=4d(K)\), where \(c_0=-1\), \(c_J=2d(|J|)\) and \(m_J=\nu_J((0,b])\). The actual exterior is therefore
+
+\[
+q_b(e,j)=q_{C_a,j}(e)
+-\bigl(\lambda+12\langle g_b,f\rangle\bigr)g(e,j)-Q_\nu(e,j).
+\]
+
+The rank-one coefficient is retained in the scalar sector. Set \(\mathcal U_a=|\lambda|+C\log(2+b)M_{1/2}(\nu)\), with one sufficiently large absolute constant. The full baseline lower bound gives \(q_b(e,j)\ge c_*a^{-3/2}e^{2\pi\sqrt{0.59ae}}-\sqrt e\,\mathcal U_a\). The full inverse upper theorem and Cauchy–Schwarz for the half-energy moment give \(\mathcal U_a\le Ca^2e^{Cb}(e^{S_a}+|\lambda|)\). Thus the [quantitative positive tail](../work/cutoff-response.md#quantitative-positive-tail) is
+
+\[
+\boxed{q_b(e,j)>0\quad\text{for}\quad
+e\ge C_1a+\frac{C_2}{a}\log^2(2+|\lambda|),
+\qquad j\in\mathbb Z,\quad |j|\le e.}
+\]
+
+The constants are absolute and finite for the stipulated cutoff-ratio interval, but are not optimized or numerically certified. The result holds for every sufficiently large allowed charge and every admitted \(H_b\ne0\), regardless of the coefficient's size or sign; the proof controls unbounded output energies uniformly. A uniform \(O(a)\) onset would follow from \(\log(2+|\lambda|)=O(a)\), which remains unproved. The high atoms stay separately nonnegative. Positivity from the cutoff up to this onset is still unresolved.
+
+At a positive integer edge \(e=j=k>b\), the vacuum denominator-one term vanishes exactly. The censored pair supplies the leading exponential, and the [exact edge formula](../work/cutoff-response.md#exact-nonzero-spin-edge) is
+
+\[
+q_b(k,k)=e^{2\pi\sqrt{0.6ak}}
+-2\sum_{J\ne0}Z_{k,J}(1/2)m_J+\mathcal E_{a,k},
+\]
+
+with \(|\mathcal E_{a,k}|\le Cak e^{\pi\sqrt{2ak}}+Ck^{1/4}\sigma_{-1/2}(k)\log(2+kb)M_{1/4}(\nu)\). The complete higher-order bound follows from the [finite-modulus Weil estimate](https://arxiv.org/pdf/2208.01295v2), page 1, (1.1)–(1.2), and retains scalar input and the subtracted cosine bracket. Along an allowed integer sequence \(k/a\to\sigma>\kappa_+\), if this error is negligible at the pair's exponential scale, a limiting normalized signed arithmetic response above one forces a negative edge and an open negative interval, while one below one proves a positive edge. No such signed mass estimate or uniform interval width is asserted. The single threshold constraint does not evaluate that distinct arithmetic response, and inverse norm lower bounds do not determine its sign.
+
 The [infinite-seed investigation](../work/infinite-seed-route.md) replaces that threshold-convergence assumption with a necessary cancellation estimate for standard finite regulators. At fixed \(c\), nonnegative spinning-seed weights have induced nonvacuum scalar threshold coefficient \(D_N=-6+2\sum_n w_{n,N}\sigma_0(|J_n|)\). If \(D_N\to\infty\) and the scalar Laplace transforms \(Q_N(y)\) remain bounded at a fixed \(y>0\), the negative weighted variation is at least \(D_N-Q_N(y)\) and diverges. Positive integer limiting weights on infinitely many distinct seeds suffice for this divergence. Thus these completed regulators cannot all be positive with bounded thermal trace. Final-spectrum integrality does not imply integer seed weights, and a thermally convergent signed resummation remains possible: an explicit nonmodular measure example has divergent cancellation and a positive atomic limit.
 
 For positive integers \(M,B\) and the quadratic lattice \(E_n=Mn^2-B,\ J_n=Mn^2+B\), the fixed-denominator Abel limit produces atoms at \(e=\ell^2/(2M)\) after removing a smooth term that diverges already at denominator one. The ordinary denominator series for its first atom then fails the necessary term condition, as proved using coherent roots modulo prime powers. These facts do not permit exchanging regulators or exclude a combined continuation.
@@ -2356,7 +2399,7 @@ The earlier [spinwise zero-mass equation](../work/research-log.md#twenty-seventh
 
 When the constant response is nonzero, the [threshold-compatible large-anchor limit](../work/research-log.md#threshold-compatible-limiting-source) cancels the rank-one inverse denominator and expresses the exterior continuum directly through \(P_b^{-1}\rho\) and \(P_b^{-1}g_b\). The positive constant addition cancels from that limiting continuum as well. Its exact pointwise sign, or a sufficient sign estimate for finite anchors, remains unproved.
 
-The [locally finite zero theorem](../work/low-band-kernel.md#constant-response-zero) permits choosing proportional cutoffs with this nonzero response. It resolves availability of the formula, while leaving its source-dependent continuum sign and quantitative conditioning open.
+The [locally finite zero theorem](../work/low-band-kernel.md#constant-response-zero) permits choosing proportional cutoffs with this nonzero response. It resolves availability of the formula. Quantitative separation from its zeros and the resulting threshold-compatible coefficient remain open.
 
 The [exact cutoff transfer](../work/cutoff-response.md#exact-threshold-increment) supplies a source-preserving way to study that sign, with explicit spin openings and preprocessing jumps. Its nonsymmetric kernel does not support a general positivity-preserving flow argument. The fixed-source, small-cutoff negative regime also shows that taking the anchor to infinity can lose positivity; estimates for a useful finite anchor remain relevant.
 
@@ -2364,11 +2407,11 @@ The [exact thermal observable](../work/cutoff-response.md#positive-thermal-obser
 
 The [full-kernel spin-two certificate](../work/remote-anchor-edge.md#finite-positive-anchor) additionally excludes every sufficiently remote fixed anchor at \(b=1/2\) for large allowed charge, despite a positive anchor coefficient. This controls an actual failed branch, while leaving the proportional-cutoff inverse problem and other finite-anchor choices unresolved.
 
-For the actual proportional-cutoff source, the [uniform Gaussian-spin estimate](../work/cutoff-response.md#full-first-action-through-the-gaussian-spin-range) controls the complete rank-one-corrected first action for \(|j|\le L\sqrt a\), at macroscopic energy. A weighted Gaussian reduction, positive Hecke averages for the central coefficients and full reciprocal denominator summation give relative source-scale bound \(O_L(a^{-1/4}\log(2+a))\). Thus the entire Gaussian boundary strip is controlled. The physical edge \(j\sim a\), the threshold-compatible inverse and the exterior continuum still require estimates.
+For the actual proportional-cutoff source, the [uniform Gaussian-spin estimate](../work/cutoff-response.md#full-first-action-through-the-gaussian-spin-range) controls the complete rank-one-corrected first action for \(|j|\le L\sqrt a\), at macroscopic energy. A weighted Gaussian reduction, positive Hecke averages for the central coefficients and full reciprocal denominator summation give relative source-scale bound \(O_L(a^{-1/4}\log(2+a))\). Thus the entire Gaussian boundary strip is controlled. The later [actual large-output theorem](../work/cutoff-response.md#actual-large-output-response) controls the solved correction by its half-energy variation and proves all-spin positivity above \(C_1a+C_2a^{-1}\log^2(2+|\lambda|)\). The physical edge \(j\sim a\) near the cutoff retains an explicit signed arithmetic mass response. A quantitative estimate for \(\lambda\) and the continuum sign in the remaining finite interval are the unresolved tasks.
 
 The [full scalar estimate](../work/cutoff-response.md#actual-first-action) establishes the first such cancellation: its negative leading \(K\)-term is the rank-one piece, and its removal leaves \(O(e^{S_a}\log^2a/\sqrt a)\). This also rules out asking for a fixed exponential saving in the entire first \(K\)-action. The scalar boundary-strip identity estimate for \(P_b\rho_L\) must still be upgraded to control of the inverse on the actual source; it does not supply that upgrade by itself.
 
-The [full-source Gram estimate](../work/low-band-kernel.md#actual-source-gram-rayleigh-estimate) controls the mixed term in the exact inverse identity. The subsequent [linear-degree theorem](../work/low-band-kernel.md#exponential-actual-source-amplification) proves a lower logarithmic rate at least \(2\cdot10^{-6}[\log(33/31)-160\pi\cdot10^{-6}]>0\) for the actual inverse energy relative to \(\|\rho_L\|^2\), uniformly in the cutoff-ratio interval and after arbitrary scalar subtraction. A polynomial upper bound for \(P_b\) transfers the same positive rate bound to the ordinary inverse-vector squared-norm ratio. The new [full inverse upper bound](../work/low-band-kernel.md#exponential-inverse-upper-bound) establishes exponential growth order for the unshifted source and defect, and for the normalized scalar-subtraction infima. It uses complete Gram positivity, the exact complex kernel and a quantitative fixed-disk propagation lemma. The next source-specific estimate must control the specified threshold-compatible coefficient or the exterior pointwise cancellation. A bound for an arbitrary shifted input uses its own norm, so the original-source upper estimate still needs that coefficient. The scalar defect's small ordinary norm cannot replace its dual energy. A fixed global Riesz representative is unavailable; finite-cutoff lifts still exist. No continuum sign or complete-class conclusion has been established.
+The [full-source Gram estimate](../work/low-band-kernel.md#actual-source-gram-rayleigh-estimate) controls the mixed term in the exact inverse identity. The subsequent [linear-degree theorem](../work/low-band-kernel.md#exponential-actual-source-amplification) proves a lower logarithmic rate at least \(2\cdot10^{-6}[\log(33/31)-160\pi\cdot10^{-6}]>0\) for the actual inverse energy relative to \(\|\rho_L\|^2\), uniformly in the cutoff-ratio interval and after arbitrary scalar subtraction. A polynomial upper bound for \(P_b\) transfers the same positive rate bound to the ordinary inverse-vector squared-norm ratio. The new [full inverse upper bound](../work/low-band-kernel.md#exponential-inverse-upper-bound) establishes exponential growth order for the unshifted source and defect, and for the normalized scalar-subtraction infima. It uses complete Gram positivity, the exact complex kernel and a quantitative fixed-disk propagation lemma. The next source-specific estimate must control the specified threshold-compatible coefficient or the exterior pointwise cancellation. A bound for an arbitrary shifted input uses its own norm, so the original-source upper estimate still needs that coefficient. The scalar defect's small ordinary norm cannot replace its dual energy. A fixed global Riesz representative is unavailable; finite-cutoff lifts still exist. The quantitative positive tail does not settle the finite interval above the cutoff or supply a complete-class conclusion.
 
 The [fixed angular thermal theorem](../work/low-band-kernel.md#fixed-angular-window-and-exponential-conditioning) gives lower logarithmic rate at least \(4\pi\) in \(b\) for both full inverse norms. The new upper bound \(e^{Cb}\) establishes their exponential growth order, with no sharp rate. The [null-seed concentration bound](../work/null-seed-concentration.md#the-absolute-tail-budget-for-finite-laguerre-degree) still limits its distinct scalar Laguerre family: subexponential-degree differential null seeds cannot give an exponential-in-charge certificate through their absolute omitted-tail estimate alone. It does not restrict the full-spin thermal construction or the quantitative compression upper argument.
 
