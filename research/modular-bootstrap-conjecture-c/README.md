@@ -40,6 +40,7 @@ The [reviewed result](output/result.md) records ongoing progress on 2026-09-12. 
 * [Algebraic collision](work/algebraic-collision-route.md) controls shrinking spectral tests using algebraic separation and exponential transport, proving a negative dimension-\(1/2\) primary test for the specified dyadic shear repair.
 * [Background row seed](work/background-row-route.md) gives a nonzero-background rank-two row pair with charge gap above \(1/2\), constructs compact exact \(\theta_M\) seeds for every index, and proves their signed modular completion has both isolated vacuum rows.
 * [Background positivity obstruction](work/background-positivity-route.md) proves a negative primary shrinking-test limit \(-4K\) for the optional improved first metric in the exponentially bounded dyadic completion.
+* [Uniform background obstruction](work/uniform-background-route.md) excludes the unreplaced first metric through an elementary all-index charge classification and another negative primary limit \(-4K\).
 * [Mixed evaluation route](work/mixed-evaluation-route.md) proves the \(1/3\) barrier for a fixed thermal evaluation pair plus elliptic derivatives of sublinear order.
 * [Exact elliptic basis](work/elliptic-basis.md) derives the allowed Laguerre product space and factorized vacuum row for high-order searches.
 * [Fourier product route](work/fourier-product-route.md) expresses the full finite parity-averaged \(S\)-derivative space through rotated Fourier partners, retains the mixed chiral sector, and proves single-product tail restrictions.

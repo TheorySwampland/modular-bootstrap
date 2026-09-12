@@ -157,6 +157,8 @@ The [background positivity note](background-positivity-route.md) received two co
 
 The [coalescent degree extension](coalescent-degree-route.md) received an independent bounded estimate review, a separate derivative and commutator audit, and a complete finished-artifact review. The lead read the full proof and checked all 78 consecutive equation tags and referenced section anchors. Review accepted the root-product amplitude error, differentiated logarithmic-amplitude factor count, full-null signed variance, positive-rapidity branch suppression, zero-rapidity mixture term and exact finite reserve correction. The fixed offset data, arbitrary coefficient dependence and \(N=o(\sqrt a)\) scope remain explicit.
 
+The [uniform background note](uniform-background-route.md) received two independent complete-artifact reviews after independent arithmetic checks. The lead read the full proof. Reviews accepted the parity and rational-square step, winding inversion, divisibility condition and eight-charge classification for every index. They also checked spectator and base exclusion, algebraic separation, zero-weight treatment, transcendence without a distinct-scale assumption, grouped transport and the primary test on \(0<\Delta<1\). No finite search or external transcendence measure is used.
+
 ## Numerical experiment
 
 The reproducible [script](elliptic-witness.py) and [saved JSON](elliptic-witness.json) use the Python standard-library decimal module at 90-digit precision. The [experiment note](elliptic-witness.md) gives the invocation, derivative normalization, and scope.
@@ -254,6 +256,8 @@ Before the twelfth continuation's third-moment batch, all 11 fixed input hashes,
 Before the twelfth continuation's background-positivity batch, all 11 fixed input hashes, six batch Markdown files and 241 relative links passed, with seven Python syntax checks and thirteen JSON parses. Independent synthesis review restricted state-primary equality explicitly to the open band \(0<\Delta<1\), excluding the vacuum. The six-path batch updates the earlier construction note's interpretation and excludes the concurrent coalescent-degree extension. No retained executable, saved numerical output, fixed input or instruction changed.
 
 Before the twelfth continuation's degree-extension batch, the full artifact check passed for all 11 fixed input hashes, 72 research Markdown files, 480 relative links, seven Python syntax checks and thirteen JSON parses. New internal section anchors were checked against their target headings. Independent complete-artifact and synthesis reviews accepted the extension without mathematical correction. The six-path batch includes the original comparison note's new cross-reference and changes no retained executable, saved numerical output, fixed input or instruction. All six continuation batches retain C's unresolved status.
+
+Before the thirteenth continuation's uniform-background batch, all 11 fixed input hashes, seven batch Markdown files and 253 relative links passed, with seven Python syntax checks and thirteen JSON parses. Independent synthesis review replaced a stale unproved-positivity status with a conditional admissibility statement, since both specified constructions are now excluded. The seven-path batch includes the two earlier construction cross-references and excludes concurrent analytic, spin and graded-integer notes. No retained executable, numerical output, fixed input or instruction changed.
 
 ## Limit
 

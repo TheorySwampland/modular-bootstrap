@@ -307,6 +307,8 @@ A positive distribution is nonnegative on every nonnegative smooth test. Equatio
 
 The obstruction has moved from dimension \(1/2\) to the target (8). It specifically uses the proposed \(G_\gamma\) first-metric replacement and the base and scaling family stated here. It proves neither failure of every fixed-background completion nor an upper bound for conjecture C. The uniform-formula first metric, different row seeds, compensating modular corrections, and positivity outside this class remain separate questions.
 
+The later [uniform background theorem](uniform-background-route.md) separately excludes the unreplaced first metric by an elementary all-index classification at a different energy. Thus both first-metric choices explicitly proposed in the background construction fail positivity; the present theorem retains its stated optional-metric scope.
+
 ## Verification
 
 The target multiplicity was derived independently by two agents. Two further full-artifact reviews accepted the exact eight-charge classification, spectator exclusion, algebraic decomposition and denominator, quadratic-field separation, transcendence including \(A=0\), zero-weight handling, uniform transport, shrinking-test limit, and primary convolution. The lead also read the full proof and accepted its mathematical argument. Review corrected the inline math rendering and one denominator's formatting; no mathematical correction or additional assumption was needed. Math delimiters and trailing whitespace were checked. The first-metric replacement, both chiral rows, all-index compactness, and the underlying completion were independently reviewed in the background construction. No numerical truncation or transcendence measure is used in the proof. This note is frozen.
