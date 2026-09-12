@@ -2668,3 +2668,66 @@ This excludes indefinite long-cell enlargement with linear or higher exact energ
 The lead read the complete durable A1–A18 and every shared change. A final five-path synthesis review accepted the proof, the fixed-reference diagnostic and all summaries after clarifying the bounded inverse of a positive operator and three measure multiplications. The proof-note author released the file before this exact-path batch. The full unit check passed 11 fixed input hashes, 99 Markdown files, 969 relative links, eight Python syntax checks and fourteen JSON parses; all sixteen added heading links and whitespace passed. The integer note also passed 96 unique equation tags, its new references, 120 display pairs and heading nesting. The five-path batch preserves fixed input, instructions, code, numerical data and concurrent temporary work.
 
 This first batch is progress toward an exact integer construction: it removes the correction denominator and its fifth-power degree cost. Actual finite-window positivity and the weakened initial local-mass condition remain open. The parallel finite initial investigation now tests square-root energy moments and uniform estimates at smaller fixed cutoff ratios. Those provisional calculations are outside this batch until their complete source, approximation, quadrature and convergence arguments have been reviewed. Conjecture C remains unresolved.
+
+### Small-cutoff calibration and complete conditional integerization
+
+The second batch closes the initial integer-conversion condition at sufficiently small fixed cutoff ratio. Two ingredients must be used together: a source estimate uniform as \(b/a\) decreases, and a finite long cell whose moments are taken in square-root energy. The preceding fixed-reference obstruction concerns indefinite energy-polynomial enlargement and does not apply to this finite construction.
+
+The complete [small-cutoff calibration](cutoff-response.md#small-cutoff-calibration), (T1)–(T34), applies to the prescribed actual family at every \(1\le b<a/100\), with \(H_b\ne0\). The full source bound \(|q_{C_a,j}(e)|\le Cae\,e^{4\pi\sqrt{ae}}\) retains all six vacuum/pair inputs and every denominator. Scalar vanishing and physical edge integrability give a uniform low-band source norm. Combining the existing two-sign mass theorem with positivity on \(b<e<Lb\) yields
+
+\[
+\log(2+|\lambda|+\mathcal U_a)
+\le A\sqrt{ab}+Bb+C\log a.
+\]
+
+The baseline margin \(c_*a^{-3/2}e^{D_*\sqrt{ae}}\), \(D_*=2\pi\sqrt{0.59}>2\), then dominates the complete response error \(\sqrt e\,\mathcal U_a\) above \(R_*b\), with one absolute \(R_*>L\). This uses \(b\le\sqrt{ab}/10\) and \(\log a/\sqrt{ab}\to0\) uniformly for \(b\ge1\); no hidden onset \(e\ge Ca\) is imposed. The actual exterior is at least half its positive baseline there. Ordinary absolute mass through every finite \(V\ge b\) obeys \(\log(2+M_{\rm abs}(V))\le A\sqrt{aV}+BV+C\log a\), including the sum over spins. The extension past \(V=a\) follows by absorbing \(\log V\) into the linear term. None of these implications proves the initial sign premise.
+
+The full [integer theorem](global-integer-correction.md#integer-completion-at-a-small-proportional-cutoff), (B1)–(B23), uses \(x=\sqrt{E-|J|}\). For \(A\ge0\), the elementary inequality \(|\operatorname{Im}\sqrt{z^2+A}|\le|\operatorname{Im}z|\) controls the entire full kernel on a large ellipse. The continued central term cancels with the zeroth moment, and the scalar rank term cancels with the first. For an initial cell ending at \(V\ll a\), the ellipse has parameter \(1+\eta\sqrt a/d_x\), while the full kernel grows only as \(\sqrt{ae}\,e^{\gamma\sqrt{ae}}\), with \(\gamma=2\pi\eta\le D_*/8\).
+
+Continuous-anchor completion gives exterior error
+
+\[
+C\|\nu\|_{\rm TV}\sqrt a\,\varrho^{-k}
+e^{CB+\gamma\sqrt{aB}}\sqrt e\,e^{\gamma\sqrt{ae}},
+\qquad e>B,
+\]
+
+including the signed direct density on \([2B,3B]\). Below \(B\), its complete output is exactly the prescribed cell difference, with no threshold atom. The low-output exponential is retained; on \(e>B\) it may be absorbed by changing \(\gamma\) to \(2\gamma<D_*/2\). The baseline lower bound consequently permits a uniform relative error estimate.
+
+Set \(E_*=R_*b\), \(U=8E_*\), and process each \(|J|\le E_*\) on \([\max(b,|J|),V_J]\), where \(U\le V_J\le U+1\). The upper half of its \(x\)-interval lies in the positive reserve and has density at least \(ca^{-3/2}V_J^{-1/2}e^{(D_*/2)\sqrt{aV_J}}\). For every nonnegative degree-\(k\) polynomial, Chebyshev extrapolation and a derivative estimate give
+
+\[
+\int p\,d\mu
+\ge ca^{-3/2}k^{-4}
+e^{(D_*/2)\sqrt{aV_J}-k\log6}\operatorname{Var}(p).
+\]
+
+Choose \(k=\lfloor[D_*/(4\log6)]\sqrt{aU}\rfloor\). Its exponential lower margin verifies the prescribed integer-count criterion from [Kane, arXiv:1112.4900v3, Proposition 20](https://arxiv.org/pdf/1112.4900v3). The lead and independent reviewers directly inspected the source definition and proposition: nodes may repeat, and normalizing an integer-mass measure by its mass gives exactly the criterion \(\inf_{\operatorname{Var}p=1}\int p\,d\mu>1/2\). The version stamp is 25 June 2012; the served manuscript title page reads 15 June 2018. Inspection was on 13 September 2026.
+
+The positive mass increment on \([U,U+1]\) exceeds one, so the endpoint can be chosen to make the cell's entire continuum mass an integer. Kane then supplies exactly that many unit nodes. Use the same completion cutoff \(B=2U+4\) for all initial rows. The uniform logarithmic error budget is
+
+\[
+A'\sqrt{a(U+1)}+A'B+C'\log(2+a)
+-k\log\!\left(\eta\sqrt{\frac a{U+1}}\right).
+\]
+
+Fix every absolute source and kernel constant first. With \(\tau=U/a=8R_*\kappa\), the negative term divided by \(\sqrt{aU}\) tends to \(c_0\log(\eta/\sqrt\tau)\), which becomes arbitrarily large as \(\tau\downarrow0\), whereas \(B/\sqrt{aU}\to2\sqrt\tau\). Thus sufficiently small fixed \(\kappa\), followed by sufficiently large allowed \(a\), makes the sum of all initial relative errors at most \(1/16\). Every unprocessed initial row stays exactly equal to its reference below the common cutoff.
+
+After this finite block, all remaining fronts lie above \(E_*\). The permanent calibration \(U+2\) ensures later corrections do not disturb any initial long cell. A separate ellipse of parameter two proves arbitrary-energy unit-cell completion, so no small-\(V/a\) restriction is carried into the infinite tail. Degree \(k_{\rm tail}=\lceil K_{\rm tail}(a+L)\rceil\) makes each relative error at most \(\delta_*(2+L)^{-4}\). At every \(L\ge R_*\kappa a\), the reserve gives a Kane margin bounded below by a constant times
+
+\[
+\frac{e^{D_*\sqrt{aL}}}
+{a^{3/2}(L+1)(a+L)^4},
+\]
+
+which diverges uniformly as \(a\to\infty\) at fixed \(\kappa>0\). Hence the tail quadrature counts and half-cell masses are also verified without doubling. There are \(O(L+1)\) fronts in each unit energy interval, so tail budgets sum to at most \(1/16\). Compact stabilization, integer endpoint collisions, unchanged original atoms and summability of complete outputs in every thermal variation norm give the complete torus axioms and gap at least \(a+b\).
+
+This proves the stated theorem at every sufficiently small fixed admitted ratio, uniformly on compact subintervals of that ratio range. It leaves only the actual finite sign condition and initial definition \(H_b\ne0\) as unverified application premises. The older local-mass inequalities are no longer required for this procedure. Conjecture C remains unresolved.
+
+### Second-batch review
+
+The lead read the complete temporary and durable T1–T34 and B1–B23. Separate investigators reconstructed the full small-cutoff source estimate, all-\(V\) mass bound, square-root ellipse, ordinary anchor completion and Kane schedule. A fresh combined reviewer independently accepted the complete durable proofs and their opening and handoff statements. Review explicitly retained the low-output exponential, signed remote density, original rank and threshold normalizations, initial admitted-cutoff condition, arbitrary-energy tail estimate and permanent calibration above the initial long cells. Both authors released their owned files before integration. The new possibility of replacing a signed initial continuum is being tested separately and is not a premise or conclusion of this batch.
+
+The full unit check passed 11 fixed input hashes, 99 Markdown files, 980 relative links, eight Python syntax checks and fourteen JSON parses; all thirty-five added heading links and whitespace passed. The cutoff note passed 247 unique equation tags and 362 display pairs, and the integer note passed 119 unique tags and 143 display pairs. Their scoped reviews also checked heading structure, local equation references, display spacing and preservation of prior proofs. Only the six stated unit documentation paths are included in this batch; fixed input, instructions, code, numerical data and concurrent temporary work are preserved.
+
+A final independent six-path synthesis review accepted every shared statement and its distinction between this conditional integer theorem and the separate signed-reference investigation. No correction was required.
