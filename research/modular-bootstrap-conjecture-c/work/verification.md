@@ -169,6 +169,8 @@ The [mixed row note](row-overlap-route.md) received independent derivation and c
 
 The [growing-modulus note](growing-modulus-route.md) received an independent full-artifact review and a separate cycle-algebra review. They accepted the central-minorization proof of a Gaussian characteristic-function bound with unit prefactor, the finite residue normalization, the fixed-point convolution bound and \(\sqrt{k}T_k\leq C_0\delta\). The lead checked the full proof and included the explicit two-sided remainder for equipartition. The exponential modulus range is coupled to the degree; for large moduli the automatic-positive band need not start at degree one. No integer measure or modular spectrum is inferred from this finite information.
 
+The [individual graded-spin note](graded-spin-saddle-route.md) received full independent analytic review and a separate written cycle-algebra check. The lead read the complete artifact. Reviews accepted the complex cold-image remainder before differentiation, exact mean saddle, unit-prefactor angular bound, uniform local convolution and the full Fourier-inverted cycle estimate. Small degrees are explicitly handled in the long-cycle bound. The exponential degree range retains the actual mass, mean and variance; no vacuum asymptotic is raised to an uncontrolled power. The theorem concerns individual total spin, and uses no integer multiplicity.
+
 ## Numerical experiment
 
 The reproducible [script](elliptic-witness.py) and [saved JSON](elliptic-witness.json) use the Python standard-library decimal module at 90-digit precision. The [experiment note](elliptic-witness.md) gives the invocation, derivative normalization, and scope.
@@ -276,6 +278,8 @@ Before the thirteenth continuation's actual-odd batch, all 11 fixed input hashes
 Before the thirteenth continuation's final row-overlap batch, the complete artifact check passed all 11 fixed input hashes, 77 research Markdown files, 518 relative links, seven Python syntax checks and thirteen JSON parses. Synthesis review explicitly retained the sole unit-charge seed assumption and nonnegative smooth compactly supported corner tests along one sequence. The five-path batch closes the continuation's shared synthesis and handoff; every batch used explicit path lists. No retained executable, saved numerical output, fixed input or instruction changed.
 
 Before the fourteenth continuation's growing-modulus batch, all 11 fixed input hashes, five batch Markdown files and 267 relative links passed, with seven Python syntax checks and thirteen JSON parses. Synthesis review retained both limits in the equipartition statement. The five-path batch excludes the concurrent individual-spin, row-compensation and signed-radial artifacts, and changes no retained executable, numerical output, fixed input or instruction.
+
+Before the fourteenth continuation's individual-total-spin batch, all 11 fixed input hashes, five batch Markdown files and 271 relative links passed, with seven Python syntax checks and thirteen JSON parses. Independent synthesis review accepted all normalization, compact-domain and degree-range statements. The five-path batch excludes concurrent compensation and signed-resummation notes and changes no retained executable, numerical output, fixed input or instruction.
 
 ## Limit
 
