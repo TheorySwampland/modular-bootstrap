@@ -145,6 +145,24 @@ An exact periodic contour shift, full complex \(S\) crossing and the rotating bo
 
 At fixed \(J/a\), neighboring temperatures then give exponential conditional concentration of \(\Delta/a\) at \(D_*=1+\tfrac12(t_L^{-2}+t_R^{-2})\). The multiplicity-weighted count at that exact spin in a window \(|\Delta/a-D_*|<\delta\) has logarithm divided by \(a\) within \(2\pi y\delta+O_\delta(\log a/a)\) of \(2\pi(t_L^{-1}+t_R^{-1})\). Since \(D_*>7/3\), these forced individual-spin windows have limiting dimension ratio above \(7/36\), beyond the region needed for C. This law already holds for positive real multiplicities; its integer-test consequences are recorded below.
 
+The [extreme-spin theorem](../work/exterior-transition-route.md) treats a different, noncompact tilted regime under the same hypothetical violating gap. Fix \(y\) in a compact subinterval of \((0,1/2)\), take \(t_L=\tau\), \(t_R=2y-\tau\), and solve the preceding saddle equation for \(J>0\). For all sufficiently small \(\tau\), the same mass formula holds with relative error \(O_Y(\tau/a)+O_{\varepsilon,Y}(e^{-\kappa a})\), uniformly at every rate \(\tau\to0\), including rates faster than exponential in \(a\). Interchanging the two chiral temperatures gives the same leading law for negative spin, without assuming parity. Here \(\tau\sim\sqrt{a/(2|J|)}\), and the actual angular width is \([a(\tau^{-3}+(2y-\tau)^{-3})]^{-1/2}\). A full-period bound absorbs the hot transformed channel even after division by this shrinking width; no positive infimum twist gap is assumed.
+
+With \(A_J(y)=e^{2\pi y|J|}M_J(y)\), the prefactor is essential to the uniform normalization
+
+\[
+\log\!\left[\sqrt{|J|}\,e^{-2\pi\sqrt{2a|J|}}A_J(y)\right]
+=\pi a\left(\frac1{2y}-2y\right)+O_Y(a\tau+1).
+\]
+
+Neighboring temperatures therefore imply exponential conditional concentration
+
+\[
+\frac{\Delta-|J|}{a}\longrightarrow1+\frac1{4y^2},
+\qquad a\to\infty,\quad |J|/a\to\infty.
+\]
+
+Every such integer-spin sector is eventually nonempty. Taking these limits before \(y\uparrow1/2\) gives \(\limsup(\Delta_{\min}(J)-|J|)/a\leq2\). The forced dimensions satisfy \(\Delta\geq|J|\gg c\), so this does not bound the all-spin primary gap at the required scale. Also \(\log A_J(y)/\sqrt{a|J|}\to2\pi\sqrt2\): these sectors retain large masses, and the previously tested integer corrections retain the stated small relative upper envelopes. No contradiction follows from these estimates. No extension beyond the controlled exterior fugacity disc is proved. For each fixed \(c\), dominated convergence gives a separate relative \(o(1)\) version as \(|J|\to\infty\) without the violating-gap assumption; its onset and rate need not be uniform in \(c\).
+
 The [rotating functional investigation](../work/rotating-functional-route.md) then tests explicit analytic families. The change \(w=\tanh(s/2)\) and an even multiplier turn the odd derivative span into kernels \(\tfrac12\sum_\sigma e^{-t_\sigma}L_n^{(0)}(2t_\sigma)\), \(n\) odd. For any common polynomial \(P\) integrated against a compact signed rapidity measure \(\mu\), global primary positivity forces its leading coefficient times the even part of \(\mu\) to be a nonnegative measure. The proof uses exact integer spins \(J=k\) and shifted energies \(E=k\coth v\), which form Gaussian approximate identities in rapidity as \(k\to\infty\); a scalar test treats an atom at zero.
 
 Consequently, for \(c\geq25\), a common nonnegative combination of odd Laguerre degrees cannot have both globally nonnegative primary action and positive vacuum action. This includes a single degree and arbitrary finite degree depending on \(c\), even proportional to \(c\). The exact four-term vacuum row has a positive mixed-difference integral, while primary positivity forces the rapidity measure to be nonpositive. One exact geometric resummation likewise fails for every \(c>1\), including any displacement and compact measure finite at each \(c\). Opposite Laguerre signs, independently weighted degrees, and mixtures of displacements remain outside these restrictions.
