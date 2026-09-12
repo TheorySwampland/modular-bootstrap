@@ -1280,7 +1280,24 @@ J_b(r)=\|r\|^2-\langle r,\delta\rangle+J_b(\delta),
 \|P_b^{-1}r-r\|_{P_b}^2=J_b(\delta).
 \]
 
-The scalar boundary-strip estimate controls only one component of this defect. A bound for its full dual Gram energy is still missing, as are the threshold mass and exterior-column estimates needed for positivity. One global shortcut is excluded: at fixed sufficiently large \(a\), with the reference preprocessing frozen, the actual continuum has no finite-norm Gram representative on all compact energy tests. Scalar translated bumps have uniformly bounded Gram norm but source pairings tending to infinity. This gives no obstruction to a useful representing vector at one chosen proportional cutoff. A separate continued cusp-feature calculation confirms divergence of the naive vacuum assignment, without identifying that divergent sum with the canonical entire kernel.
+The scalar boundary-strip estimate controls only one component of this defect. A useful upper bound for its full dual Gram energy is still missing, as are the threshold mass and exterior-column estimates needed for positivity. One global shortcut is excluded: at fixed sufficiently large \(a\), with the reference preprocessing frozen, the actual continuum has no finite-norm Gram representative on all compact energy tests. Scalar translated bumps have uniformly bounded Gram norm but source pairings tending to infinity. This gives no obstruction to a useful representing vector at one chosen proportional cutoff. A separate continued cusp-feature calculation confirms divergence of the naive vacuum assignment, without identifying that divergent sum with the canonical entire kernel.
+
+The [microscopic actual-source test](../work/low-band-kernel.md#microscopic-scalar-scale) now gives a complementary sign and lower bound. For the specified preprocessed reference, at fixed \(\kappa\in[1/400,1/200]\), put \(C_\kappa=A_\kappa\kappa^{1/4}/(\sqrt2\pi)\) and \(\delta_a=(P_b-I)\rho_L\). Locally uniformly for fixed \(x>0\),
+
+\[
+\sqrt a e^{-S_a}\delta_{a,0}(x/a)
+\longrightarrow C_\kappa[\cos(4\pi\sqrt{\kappa x})-1].
+\]
+
+The same limit holds for \((P_b\rho_L)_0(x/a)\), so that first action is strictly negative on every fixed compact \(x\)-interval excluding the zeros \(n^2/(4\kappa)\), for sufficiently large allowed charge. Gaussian input spins become uniform modulo each fixed denominator; the Ramanujan residue average kills every denominator greater than one, while a uniform \(O_X(1/N)\) tail justifies the full sum. This is an interior first-action statement, with no sign inferred for the inverse or exterior continuum.
+
+Scalar tests supported at \(e=O(1/a)\) have Gram energy approaching their ordinary norm. The [dual defect estimate](../work/low-band-kernel.md#actual-dual-defect-energy-lower-bound) consequently gives
+
+\[
+a e^{-2S_a}J_b(\delta_a)\longrightarrow\infty.
+\]
+
+It excludes an \(O(e^{2S_a}/a)\) bound, without giving a divergence rate or deciding smallness relative to \(\|\rho_L\|^2\asymp e^{2S_a}/\sqrt a\). The [ordinary scalar norm estimate](../work/low-band-kernel.md#scalar-norm-versus-full-source-norm) makes that distinction explicit: \(a e^{-2S_a}\|\delta_{a,0}\|_0^2\to\infty\), but \(\|\delta_{a,0}\|_0^2=O(e^{2S_a}\log^5(2+a)/a)\). Thus the scalar defect exceeds the scalar input in norm, while its ratio to the full source norm is \(O(a^{-1/4}\log^{5/2}(2+a))\to0\). Neither ordinary-norm conclusion controls the nonzero-spin defect or supplies a dual-energy upper bound.
 
 There is nevertheless an exact [finite-column identity](../work/low-band-kernel.md#exact-source-identity) for the threshold-compatible exterior response:
 
@@ -2052,7 +2069,7 @@ For the actual proportional-cutoff source, the [continued first-action formula](
 
 The [full scalar estimate](../work/cutoff-response.md#actual-first-action) establishes the first such cancellation: its negative leading \(K\)-term is the rank-one piece, and its removal leaves \(O(e^{S_a}\log^2a/\sqrt a)\). This also rules out asking for a fixed exponential saving in the entire first \(K\)-action. The scalar boundary-strip identity estimate for \(P_b\rho_L\) must still be upgraded to control of the inverse on the actual source; it does not supply that upgrade by itself.
 
-The [source-specific defect identity](../work/low-band-kernel.md#actual-source-defect) makes the remaining inverse step concrete: it requires control of \(J_b((P_b-I)\rho_L)\), along with the threshold quotient and exterior response columns. The current scalar first-action bound does not bound that full quantity. A fixed global Riesz representative of the reference continuum is unavailable, but a cutoff-dependent lift or a defect estimate on the actual source is not excluded. The exact finite-column formula supplies another way to organize the same required sign estimate.
+The [source-specific defect identity](../work/low-band-kernel.md#actual-source-defect) makes the remaining inverse step concrete: it requires an upper estimate for \(J_b((P_b-I)\rho_L)\), along with the threshold quotient and exterior response columns. The microscopic scalar test now proves that this energy grows faster than \(e^{2S_a}/a\), while leaving its ratio to the full source scale unresolved. The scalar defect is small relative to the full source in ordinary norm; this cannot substitute for its dual Gram energy. A fixed global Riesz representative is unavailable, but a cutoff-dependent lift is not excluded. The exact finite-column formula supplies another way to organize the same required sign estimate.
 
 The [null-seed concentration bound](../work/null-seed-concentration.md#the-absolute-tail-budget-for-finite-laguerre-degree) also limits one conditioning test: subexponential-degree differential null seeds cannot improve it to an exponential-in-charge certificate through the absolute omitted-tail estimate alone. A proof using the actual residual's cancellations remains outside that bound.
 

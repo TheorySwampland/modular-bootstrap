@@ -456,6 +456,12 @@ The lead derived and a separate reviewer reconstructed the complete complementar
 
 Complete five-path integration review accepted the proof and synthesis, with the fixed cutoff interval, source exponent and earlier residual estimate explicitly identified. The scoped check passed 11 input hashes, five Markdown files, 455 relative links, eight Python syntax checks and fourteen JSON parses; all six added heading links and whitespace passed. The task-scoped batch preserves concurrent temporary investigations and changes no fixed input, instruction, code or numerical output.
 
+## Thirty-second continuation: microscopic actual defect
+
+Independent full mathematical review accepted the [microscopic scalar law](low-band-kernel.md#microscopic-scalar-scale), its full dual-energy lower bound and ordinary scalar norm corollary. The author and lead checked the complete derivation and retained R23–R35: residue-class mass, all-denominator tail, actual-source replacement, negligible rank-one and origin terms, scaled Gram tests, logarithmic fixed-interval exhaustion and the split ordinary-norm upper bound. The sign excludes the explicit cosine zeros and concerns interior first action. The dual result is a lower bound, with no comparison to the full source scale established. No numerical experiment or new source is needed.
+
+Complete five-path integration review accepted the proof and summaries without correction. The scoped check passed 11 input hashes, five Markdown files, 461 relative links, eight Python syntax checks and fourteen JSON parses; all seven added heading links and whitespace passed. The explicit task-scoped batch excludes the concurrent fixed-spin first-action work and changes no fixed input, instruction, code or numerical output.
+
 ## Limit
 
 Independent agent review and high-precision residuals can detect mistakes but do not replace a complete proof for the full class. The canonical result therefore retains the unresolved status of Conjecture C and does not treat any truncated example as a torus spectrum.

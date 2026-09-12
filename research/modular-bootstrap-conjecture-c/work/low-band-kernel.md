@@ -1115,6 +1115,283 @@ For the actual source along \(a=100K/31\to\infty\), the [full scalar first actio
 
 This controls only the indicated scalar component of \(\delta=(P_b-I)\rho_L\). It does not estimate the full defect or \(J_b(\delta)\). Even a small ordinary Hilbert norm of the defect would not imply a small dual Gram norm in the presence of a poorly conditioned positive operator. The actual threshold quotient remains part of (R16)–(R20). A source-specific bound on this defect energy is a concrete remaining inverse target.
 
+#### Microscopic scalar scale
+
+The source is the exact preprocessed censored-pair reference, with no additional constant or theta reserve whose coefficient grows independently. Fix \(\kappa\in[1/400,1/200]\), take the allowed sequence \(a=100K/31\to\infty\), and put \(b=\kappa a\). All coordinates below are weighted primary numerators, and scalar threshold atoms remain separate.
+
+Write
+
+\[
+S_a=4\pi a\sqrt\kappa,
+\quad A_\kappa=\tfrac12(1-e^{-2\pi\sqrt\kappa})^2,
+\quad \lambda_\kappa=\frac{2\pi}{\sqrt\kappa},
+\quad \gamma_\kappa=\frac{\pi}{2\kappa^{3/2}},
+\quad C_\kappa=\frac{A_\kappa\kappa^{1/4}}{\sqrt2\pi}.
+\]
+
+Let \(\rho_L\in\mathcal H_b\) be the actual preprocessed source, \(\nu_a\) its primary measure, and
+
+\[
+\delta_a=(P_b-I)\rho_L,
+\qquad
+J_b(\delta_a)=\langle\delta_a,P_b^{-1}\delta_a\rangle.
+\tag{R23}
+\]
+
+The microscopic variable is \(x=ae\); thus the output energy is \(e=x/a\), not \(e=xa\). The following statements hold locally uniformly for \(x\in(0,\infty)\):
+
+\[
+\boxed{
+\sqrt a\,e^{-S_a}\delta_{a,0}(x/a)
+\longrightarrow
+C_\kappa\,[\cos(4\pi\sqrt{\kappa x})-1].}
+\tag{R24}
+\]
+
+The same limit holds with \(\delta_{a,0}\) replaced by \((P_b\rho_L)_0\). Consequently this actual first Gram action is strictly negative on every fixed compact \(x\)-interval disjoint from \(\{n^2/(4\kappa):n\in\mathbb Z_{\ge0}\}\), for all sufficiently large allowed \(a\). This concerns microscopic interior scalar output, not the solved inverse response or exterior continuum.
+
+#### Residue-class packet limit
+
+Use the exact positive denominator-one vacuum packet from the [cutoff-response note](cutoff-response.md) (A1)–(A2), where \(D_a(v)=\cosh(2\pi\sqrt{av})-\cosh(2\pi\sqrt{(a-2)v})\):
+
+\[
+q^{[1]}_J(E)=2D_a(E+J)D_a(E-J),
+\qquad
+d\nu^{[1]}_J(E)=\frac{q^{[1]}_J(E)}{\sqrt{E^2-J^2}}dE.
+\]
+
+The scalar denominator is \(E\). The exact packet has the same leading Gaussian expansion and integrated domination as (P1)–(P2), and the actual-source replacement is
+
+\[
+\|\nu_a-\nu^{[1]}\|_{\rm TV}\le Ca^L e^{S_a/2}.
+\tag{R25}
+\]
+
+For every fixed positive integer \(c\) and residue \(d\bmod c\),
+
+\[
+\boxed{
+\sqrt a\,e^{-S_a}
+\sum_{\substack{J\in\mathbb Z\\J\equiv d\pmod c}}
+\int_{|J|}^b d\nu^{[1]}_J(E)
+\longrightarrow \frac{C_\kappa}{c}.}
+\tag{R26}
+\]
+
+To prove this with all input endpoints included, set \(E=b-t\), \(s=J/\sqrt a\). On bounded \(t\ge0\), \(s\), the weighted edge denominator satisfies \(w_J(E)=\kappa a(1+o(1))\), uniformly, and the packet density is
+
+\[
+\frac{A_\kappa e^{S_a}}{\kappa a}
+e^{-\lambda_\kappa t-\gamma_\kappa J^2/a}(1+o(1))dt.
+\]
+
+Along one residue class, the mesh in \(s\) is \(c/\sqrt a\). Multiplication by \(\sqrt a e^{-S_a}\), Riemann summation and integration therefore give the limit
+
+\[
+\frac{A_\kappa}{c\kappa}
+\int_0^\infty e^{-\lambda_\kappa t}dt
+\int_{\mathbb R}e^{-\gamma_\kappa s^2}ds
+=\frac{C_\kappa}{c}.
+\]
+
+Passage from bounded scaled sets to the whole input uses exactly the positive Gaussian domination already proved for (P2): the central region has an integrable Gaussian-energy envelope, and the complementary origin/edge region has exponentially smaller total mass. Restricting a positive packet to one residue class cannot increase either tail. Its origin is integrable and its nonzero-spin edge densities vanish as a square root, so no endpoint atom is present. This also proves the uniform bound \(\sqrt a e^{-S_a}\|\nu^{[1]}\|_{\rm TV}=O(1)\).
+
+#### Full scalar denominator sum at microscopic output
+
+Because the continued zeroth coefficient vanishes at scalar output, the complete ordinary scalar-output numerator kernel is
+
+\[
+Q_{0J}(x/a,E)
+=2\sum_{c\ge1}\frac{c_c(J)}c
+\left[
+\cos\!\left(\frac{2\pi}{c}\sqrt{\frac{x(E+J)}a}\right)
+\cos\!\left(\frac{2\pi}{c}\sqrt{\frac{x(E-J)}a}\right)-1
+\right],
+\tag{R27}
+\]
+
+where \(c_c(J)\) is the Ramanujan sum. All input energies are uncensored, so both square roots in (R27) are real. For fixed \(c\), on bounded scaled packet sets \((t,J/\sqrt a)\), the bracket tends locally uniformly in \(x\) to
+
+\[
+B_c(x)=\cos^2(2\pi\sqrt{\kappa x}/c)-1.
+\]
+
+The Ramanujan coefficient is constant on a residue class. Its complete residue sum is
+
+\[
+\sum_{d\bmod c}c_c(d)=
+\begin{cases}1,&c=1,\\0,&c>1.\end{cases}
+\tag{R28}
+\]
+
+For \(c>1\), this follows by summing each nontrivial additive character \(e^{2\pi iud/c}\), \((u,c)=1\), over \(d\). The convention \(c_1(J)=1\) gives the first case. Equations (R26)–(R28), with the dominated scaled packet limit, show that the normalized action of every fixed \(c>1\) tends to zero. The \(c=1\) action tends to
+
+\[
+2C_\kappa B_1(x)
+=C_\kappa[\cos(4\pi\sqrt{\kappa x})-1].
+\]
+
+Unlike the macroscopic nonzero-output problem, the denominator tail here is uniformly controlled before taking the limit. Put the two cosine arguments equal to \(u,v\). The elementary identity
+
+\[
+|\cos u\cos v-1|
+\le |\cos u-1|+|\cos v-1|
+\le\frac{u^2+v^2}{2}
+=\frac{4\pi^2xE}{ac^2}
+\]
+
+and \(|c_c(J)|\le c\) yield, for \(0\le x\le X\), all \(|J|\le E\le b\),
+
+\[
+\left|2\sum_{c>N}\frac{c_c(J)}c[\cos u\cos v-1]\right|
+\le8\pi^2\kappa X\sum_{c>N}c^{-2}
+\le\frac{8\pi^2\kappa X}{N}.
+\tag{R29}
+\]
+
+Multiplying (R29) by the packet total variation and its normalization gives an \(O_X(N^{-1})\) action error uniformly in \(a\). Thus one may take \(a\to\infty\) at fixed \(N\), then \(N\to\infty\), obtaining the asserted locally uniform full-kernel limit. This is a full-denominator estimate, not an isolated-channel sign inference.
+
+Taking the same bound from \(c=1\) gives a kernel bound depending only on \(X,\kappa\). Therefore (R25) changes the normalized action by at most \(C_X a^{L+1/2}e^{-S_a/2}\to0\), and the limit holds for the exact actual source.
+
+The rank-one part of \(P_b-I\) is negligible on this scale. Its scalar contribution is \(12\sqrt{x/a}\,m_a\), where the exact source moment obeys \(m_a\sim A_\kappa e^{S_a}/(2\pi\sqrt a)\). Hence its normalized contribution is
+
+\[
+\sqrt a e^{-S_a}\,12\sqrt{x/a}\,m_a
+=\frac{6A_\kappa\sqrt x}{\pi\sqrt a}(1+o(1))\to0
+\]
+
+uniformly on bounded \(x\). This proves (R24).
+
+Finally the retained scalar-origin bounds give
+
+\[
+|\rho_{L,0}(e)|
+\le C ae\,e^{4\pi\sqrt{ae}}+C b^2e.
+\]
+
+At \(e=x/a\), this is \(O_X(1+a)\). Its normalization \(\sqrt a e^{-S_a}\) tends to zero. Thus \(P_b\rho_L\) has the same microscopic limit as its defect, with the strict sign and zero exclusions stated above. The original threshold atom at \(e=0\) is absent from all these continuum statements.
+
+#### Actual dual defect-energy lower bound
+
+Let \(F\in C_c^\infty((0,\infty))\) and define a scalar test \(f_{a,0}(e)=F(ae)\), with every nonzero-spin component zero. For large \(a\), this is in \(\mathcal D_b\). Change variables \(x=ae\) to obtain
+
+\[
+\|f_a\|^2=\int_0^\infty|F(x)|^2\frac{dx}{x},
+\qquad
+\langle g_b,f_a\rangle
+=a^{-1/2}\int_0^\infty F(x)\frac{dx}{\sqrt x}.
+\]
+
+The global quadratic scalar bound \(|Q_{00}(e,E)|\le C eE\) proves
+
+\[
+\langle f_a,P_bf_a\rangle
+=\int_0^\infty|F(x)|^2\frac{dx}{x}
++\frac{12}{a}\left|\int_0^\infty F(x)\frac{dx}{\sqrt x}\right|^2
++O_F(a^{-2}).
+\tag{R30}
+\]
+
+This deals directly with the scalar endpoint; there is no finite-reference-mass assumption near zero. The support of each individual test is separated from zero. New integer-spin sectors affect neither this scalar quadratic form nor the validity of the full positive-operator variational bound.
+
+Using the exact variational characterization of \(J_b\), (R24), and (R30),
+
+\[
+\liminf_{a\to\infty}a e^{-2S_a}J_b(\delta_a)
+\ge C_\kappa^2
+\frac{\left|\int_0^\infty [\cos(4\pi\sqrt{\kappa x})-1]F(x)\,dx/x\right|^2}
+{\int_0^\infty |F(x)|^2dx/x}.
+\]
+
+Taking smooth tests approximating the cosine difference on any fixed compact interval \(I\subset(0,\infty)\) gives
+
+\[
+\boxed{
+\liminf_{a\to\infty}a e^{-2S_a}J_b(\delta_a)
+\ge C_\kappa^2\int_I
+[\cos(4\pi\sqrt{\kappa x})-1]^2\frac{dx}{x}.}
+\tag{R31}
+\]
+
+The right side is unbounded as the upper endpoint of \(I\) tends to infinity, with its lower endpoint fixed positive. Indeed, setting \(u=4\pi\sqrt{\kappa x}\) gives \(dx/x=2du/u\), while
+
+\[
+(\cos u-1)^2=\tfrac32-2\cos u+\tfrac12\cos(2u).
+\]
+
+The oscillatory integrals against \(du/u\) have finite tails by one integration by parts. Therefore the integral in (R31), on \([\epsilon,M]\), is \(\tfrac32\log M+O_{\epsilon,\kappa}(1)\). Since each such interval is fixed before taking \(a\to\infty\), (R31) proves
+
+\[
+\boxed{a e^{-2S_a}J_b(\delta_a)\longrightarrow+\infty.}
+\tag{R32}
+\]
+
+No rate of this divergence is asserted: the proof does not exchange a growing \(x\)-window with the charge limit. It rules out \(J_b(\delta_a)=O(e^{2S_a}/a)\), and in particular any fixed exponential saving from that scale. This is an actual-source defect estimate, not an inference from the norm of the whole inverse or from a generic near-null vector.
+
+The established source norm is \(\|\rho_L\|^2\sim A_\kappa^2\kappa^{1/4}e^{2S_a}/(4\pi\sqrt a)\). Thus (R32) does not decide whether \(J_b(\delta_a)=o(\|\rho_L\|^2)\), is comparable to that source norm, or exceeds it. It does not control the threshold quotient, exterior-column factors, or the solved continuum sign. It shows that the scalar identity estimate near the upper cutoff cannot be made a global pointwise description of the actual first action, and gives a quantitative lower target that a source-specific inverse estimate must respect.
+
+#### Scalar norm versus full-source norm
+
+The same local limit yields a distinction between the scalar component and the full source. Let \(\|\cdot\|_0\) denote the ordinary scalar \(L^2((0,b),de/e)\) norm. For every fixed compact \(I\subset(0,\infty)\), (R24) directly gives
+
+\[
+a e^{-2S_a}\int_{I/a}|\delta_{a,0}(e)|^2\frac{de}{e}
+\longrightarrow C_\kappa^2\int_I
+[\cos(4\pi\sqrt{\kappa x})-1]^2\frac{dx}{x}.
+\]
+
+The same fixed-interval exhaustion used for (R32) therefore proves
+
+\[
+\boxed{a e^{-2S_a}\|\delta_{a,0}\|_0^2\longrightarrow+\infty.}
+\tag{R33}
+\]
+
+There is also a uniform upper bound in this ordinary norm. Summing the quadratic estimate in (R27) from \(c=1\) gives \(|Q_{0J}(e,E)|\le CeE\), with an absolute constant for every uncensored input. The actual packet total variation and scalar moment obey
+
+\[
+\|\nu_a\|_{\rm TV}=O(e^{S_a}/\sqrt a),
+\qquad |m_a|=O(e^{S_a}/\sqrt a).
+\]
+
+Since \(E\le b=\kappa a\), this implies at the scalar origin
+
+\[
+|\delta_{a,0}(e)|
+\le C e^{S_a}\left(\sqrt a\,e+\frac{\sqrt e}{\sqrt a}\right).
+\]
+
+Squaring and integrating with \(de/e\) over \((0,1/a)\) gives \(O(e^{2S_a}/a)\). On \([1/a,b]\), the complete scalar action estimate (B17) gives a squared supremum bound \(O(e^{2S_a}\log^4(2+a)/a)\); the remaining reference mass is \(\log(ab)=O(\log(2+a))\). Hence
+
+\[
+\boxed{
+\|\delta_{a,0}\|_0^2
+\le C\frac{e^{2S_a}}a[\log(2+a)]^5.}
+\tag{R34}
+\]
+
+For comparison, the scalar source itself has an explicit smaller normalization:
+
+\[
+\|\rho_{L,0}\|_0^2
+\sim\frac{A_\kappa^2}{4\pi\sqrt\kappa\,a}e^{2S_a}.
+\]
+
+Indeed the \(J=0\) instance of (P1), squared and integrated at \(E=b-t\), gives \(A_\kappa^2e^{2S_a}(\kappa a)^{-1}\int_0^\infty e^{-2\lambda_\kappa t}dt\). The result is the displayed constant. The same scalar-origin bounds and exponentially smaller complementary region used for (P2) justify this one-spin integration for the actual source, including its polynomial theta preprocessing.
+
+Combining this scalar normalization, the full norm in (P2), (R33), and (R34) gives
+
+\[
+\boxed{
+\frac{\|\delta_{a,0}\|_0}{\|\rho_{L,0}\|_0}\longrightarrow\infty,
+\qquad
+\frac{\|\delta_{a,0}\|_0}{\|\rho_L\|_{\mathcal H_b}}
+=O\!\left(a^{-1/4}[\log(2+a)]^{5/2}\right)\longrightarrow0.}
+\tag{R35}
+\]
+
+Thus the scalar first-action defect is larger than the entire scalar input in its ordinary norm, despite vanishing relative error in the fixed upper boundary strip. It remains small compared with the many-spin source in the full ordinary norm. Neither statement estimates the nonzero-spin components of the defect or gives an upper bound for its full dual energy \(J_b(\delta_a)\). In particular, the latter ordinary-norm comparison is not an inverse estimate.
+
 ## Scope and verification
 
 The subsequent [cutoff-response note](cutoff-response.md) derives exact finite transfer and boundary evolution for the actual threshold-compatible source, including integer-spin openings and low-atom jumps. Its generally nonsymmetric kernel has mixed signs. Fixed-source Gram energy controls a sum of squared responses and does not supply a positive continuum flow.
@@ -1126,3 +1403,5 @@ The full-spin constant-response proof was independently reconstructed and review
 The actual-source Riesz argument and full formal feature calculation were independently reconstructed and accepted before integration. The lead and a separate reviewer accepted the complete retained (R1)–(R22), including the self-contained Hecke proof, branch choice, frozen-preprocessing limit, entire input continuation, separate scalar threshold and defect-energy identity. The reviewer also checked the scalar first-action proof supplying (R22). A final scope correction confines the global obstruction to the actual-source factor; the exterior-column factor requires its own estimate. The scoped check passed 11 input hashes, one Markdown file, 15 relative links, eight Python syntax parses and fourteen JSON parses. Both added heading links, all 67 unique equation tags, display spacing and whitespace passed. No new numerical experiment or operator-norm estimate is used.
 
 The complementary-tail Gram identity and actual-source overlap (N18)–(N23) were independently rederived in full. Review corrected the tail-vector domain and the asymptotic equality symbol in the source coefficient. The stronger conditioning result applies to the positive compression; the source test provides only a lower bound below the ordinary source-norm scale, with no upper bound on amplification or the dual defect.
+
+The microscopic actual-source proof and scalar norm corollary were independently reconstructed and accepted before integration. The lead accepted the complete temporary argument, and a separate reviewer accepted the retained (R23)–(R35), including residue-class normalization, the full denominator tail, the actual-source replacement, both scalar endpoint bounds, fixed-window limit order and the distinction between scalar and full-source norms. The scoped check passed 11 input hashes, one Markdown file, 18 relative links, eight Python syntax parses and fourteen JSON parses. All 86 equation tags are unique; display spacing and whitespace passed. No new numerical experiment or inverse-energy upper bound is claimed.
