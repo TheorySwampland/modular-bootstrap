@@ -667,6 +667,8 @@ At every such nonexceptional cutoff,
 
 Thus a polynomial Hilbert-space inverse bound is impossible even after selecting generic large cutoffs. The lower bound remains subexponential in \(b\); it supplies no contradiction to a desired upper bound \(e^{o(b)}\), no quantitative total-variation inverse estimate, and no conclusion about the inverse applied to the particular low-band source. This conditioning estimate alone gives no sign information for a direct anchor or for the finite energy continuum. The [reference construction](gapped-continuous-reference.md#positive-scalar-anchor) separately obtains a positive anchor by adding a positive modular reserve. Its proportional-cutoff continuum signs remain unresolved.
 
+The [cutoff-dependent null-family analysis](null-seed-concentration.md) tests a stronger estimate using the same absolute moment \(T_b\). For exact Laguerre null seeds of degree at most \(2N\), it proves \(T_b(f)\ge c b^{1/4}(N+1)^{-1/2}e^{-C\sqrt b}\|f\|\). Thus subexponential degree growth cannot produce an \(e^{-\gamma b}\) residual certificate by making the right side of the absolute-tail estimate (N15) that small. This is a lower bound on the omitted absolute moment, not on the actual residual after oscillatory cancellations. The finite-band compressions are not conjugated by the arithmetic dilation used in that proof.
+
 ## Scope and verification
 
 The subsequent [cutoff-response note](cutoff-response.md) derives exact finite transfer and boundary evolution for the actual threshold-compatible source, including integer-spin openings and low-atom jumps. Its generally nonsymmetric kernel has mixed signs. Fixed-source Gram energy controls a sum of squared responses and does not supply a positive continuum flow.

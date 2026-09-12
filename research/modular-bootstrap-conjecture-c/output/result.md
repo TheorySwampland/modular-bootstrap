@@ -1200,6 +1200,16 @@ An [explicit null seed](../work/low-band-kernel.md#exact-null-seed-and-condition
 
 for all sufficiently large \(b\). This is a lower bound on the operator norm, not an estimate of the response to the actual vacuum and spinning-pair source. It remains compatible with subexponential upper control and supplies no sign conclusion.
 
+The [cutoff-dependent null-family test](../work/null-seed-concentration.md) determines a limitation of strengthening that bound through the same absolute-tail estimate. Arithmetic dilation of even Laguerre eigenfunctions, with two explicit endpoint conditions, gives exact full-spin null seeds. For Laguerre degree at most \(2N\), their omitted moment satisfies
+
+\[
+T_b(f):=\int_b^\infty E^{-1/2}|f(E)|dE
+\ge c_1 b^{1/4}(N+1)^{-1/2}e^{-C_1\sqrt b}
+\|f\|_{L^2(de/e)}.
+\]
+
+The proof transfers a four-dimensional Fourier concentration bound through arithmetic dilation in weighted spaces, then uses finite-degree Laguerre and Sobolev estimates. It includes even differential modifications of the original Bose seed. At \(b=a/400\) and \(\log(N_a+1)=o(a)\), this absolute-tail budget cannot certify residuals of size \(e^{-\gamma a}\) by the existing estimate, for fixed \(\gamma>0\). No lower bound on the actual oscillatory residual, inverse upper bound or exterior density sign follows.
+
 The anchor proof uses an ordinary large-input limit \(k_M/\sqrt M\to-12g_b\) in finite variation, where \(g_b=e^{-1/2}de\) in the low scalar sector. If \(L_b=-\mathfrak a_bA_b^{-1}g_b\ne0\), a positive constant modular addition makes its compatibility sign opposite to that of a sufficiently high scalar anchor. If \(L_b=0\), positive circle theta functions supply compatibility of both signs: Euler–Maclaurin summation at a nonintegral cutoff leaves a first nonzero endpoint derivative multiplied by a Bernoulli polynomial, which has both signs. This covers every generic cutoff without assuming nonvanishing of \(L_b\). The added function has a nonnegative primary measure and changes no vacuum term. Its coefficient and the positive anchor coefficient need not be integers.
 
 The [constant-response theorem](../work/low-band-kernel.md#constant-response-zero) now proves that \(d_b=\mathfrak a_b(P_b^{-1}g_b)\) has locally finite zeros, including across integer spin openings. The proof continues a fixed finite spin system to imaginary interval weights, where its nonzero-spin block is \(I+iT\) with \(T\) self-adjoint; its normalized scalar response has nonzero germ \(-2\). Analytic Fredholm continuation and the triangular operator at each spin opening exclude accumulation of zeros. Thus the constant-compatible Schur response is available at generic cutoffs in any proportional interval. No sign or lower magnitude bound is obtained, and this additional nonvanishing is not proved for the prescribed sequence \(b=a/400\).
@@ -1985,6 +1995,8 @@ The [locally finite zero theorem](../work/low-band-kernel.md#constant-response-z
 The [exact cutoff transfer](../work/cutoff-response.md#exact-threshold-increment) supplies a source-preserving way to study that sign, with explicit spin openings and preprocessing jumps. Its nonsymmetric kernel does not support a general positivity-preserving flow argument. The fixed-source, small-cutoff negative regime also shows that taking the anchor to infinity can lose positivity; estimates for a useful finite anchor remain relevant.
 
 The [full-kernel spin-two certificate](../work/remote-anchor-edge.md#finite-positive-anchor) additionally excludes every sufficiently remote fixed anchor at \(b=1/2\) for large allowed charge, despite a positive anchor coefficient. This controls an actual failed branch, while leaving the proportional-cutoff inverse problem and other finite-anchor choices unresolved.
+
+The [null-seed concentration bound](../work/null-seed-concentration.md#the-absolute-tail-budget-for-finite-laguerre-degree) also limits one conditioning test: subexponential-degree differential null seeds cannot improve it to an exponential-in-charge certificate through the absolute omitted-tail estimate alone. A proof using the actual residual's cancellations remains outside that bound.
 
 The [threshold-removal residual](../work/research-log.md#twenty-eighth-continuation-exact-threshold-removal-residual) further rules out corrections summable in inverse-energy variation or reciprocal-energy transport cost when the removed threshold mass is positive. Exact thermal crossing forces a negative tail with divergent critical cost. This does not preclude a tail small relative to Cardy growth, and it does not exclude compact Poincaré inputs, whose induced output is noncompact. It identifies a tail that an actual iterative construction must accommodate.
 
