@@ -2,7 +2,7 @@
 
 Date: 12 September 2026. Scope: the [low-band kernel](low-band-kernel.md) and the [threshold-compatible limiting source](research-log.md#threshold-compatible-limiting-source) of the continuous reference construction. This note derives exact finite-cutoff and differential identities for the remaining exterior continuum. Scalar threshold atoms remain separate throughout.
 
-The positive Gram energy has a boundary derivative equal to a sum of squares. The actual threshold-compatible response instead evolves through a generally nonsymmetric kernel. Its scalar and nonzero-spin couplings have opposite signs already near a zero cutoff. A separate fixed-source corollary proves negative scalar continuum when the anchor is taken sufficiently remote and the cutoff is then sufficiently small. No sign of the actual repaired continuum at cutoffs proportional to the central charge, or resolution of Conjecture C, follows.
+The positive Gram energy has a boundary derivative equal to a sum of squares. The actual threshold-compatible response instead evolves through a generally nonsymmetric kernel. Its scalar and nonzero-spin couplings have opposite signs already near a zero cutoff. A separate fixed-source corollary proves negative scalar continuum when the anchor is taken sufficiently remote and the cutoff is then sufficiently small. At proportional cutoff, an exponentially accurate exact vacuum packet reduces the first kernel action to a continued denominator and spin sum, with one Bessel channel evaluated explicitly. No sign of the actual repaired continuum at cutoffs proportional to the central charge, or resolution of Conjecture C, follows.
 
 ## Setting and exact finite increment
 
@@ -464,8 +464,271 @@ Since \(\|g_b\|^2=b\),
 
 Thus the leading part of the actual source is a thin energy strip with a positive Gaussian spin profile; it is not asymptotically parallel to the scalar vector. Its energy width \(\sqrt\kappa/(2\pi)\) stays fixed as \(a\) grows. In particular its scalar low mass divided by the scalar density at \(b\) tends to that positive width; the fixed-cutoff endpoint gain of order \(a^{-1/2}\) does not persist.
 
-
 These are estimates for the actual unprojected input to (S9) and (S20), with all low spin sectors included. They do not control the inverse acting on that packet, its threshold quotient, or its exterior response at proportional cutoff. In particular, the vanishing normalized scalar correlation (P3) cannot be substituted for a statement about \(P_b^{-1}\rho_L\).
+
+## First kernel action
+
+Keep the preceding baseline sequence and preprocessing, with \(b=\kappa a\). The estimates in this section are uniform when \(\kappa\) ranges over a fixed compact subinterval of \((0,1/100)\), including \([1/400,1/200]\). The first action below means \(q_{K\nu,j}(e)=\sum_J\int Q_{jJ}(e,E)\,d\nu_J(E)\), with the full induced kernel and arbitrary physical output \(e\ge|j|\). It does not apply a low-band inverse. Write \(q_J(E)=w_J(E)\rho_J(E)\), with \(w_0(E)=E\); scalar threshold atoms remain separate.
+
+### Exact packet
+
+Using the vacuum-null difference \(D_a\) already defined above, the vacuum denominator-one contribution is exactly
+
+\[
+q^{[1]}_J(E)=2D_a(E+J)D_a(E-J),\qquad |J|\le E\le b.
+\tag{A1}
+\]
+
+Use its exact density
+
+\[
+d\nu^{[1]}_J(E)=\frac{q^{[1]}_J(E)}{\sqrt{E^2-J^2}}\,dE.
+\tag{A2}
+\]
+
+The extension at the scalar origin is integrable. At a nonzero input edge the numerator vanishes linearly, so the density vanishes as the square root of the distance from that edge.
+
+Let \(\nu_a\) be the actual low continuum source after low-atom preprocessing. For some fixed integer \(L\), uniformly over the specified \(\kappa\) interval,
+
+\[
+\|\nu_a-\nu^{[1]}\|_{\mathrm{TV}}
+\le C a^L\exp(2\pi a\sqrt\kappa).
+\tag{A3}
+\]
+
+Here and below the claim concerns sufficiently large \(a\) on the baseline sequence. The exact power \(L\) is immaterial; its existence follows from the following explicit bounds.
+
+For vacuum denominators \(c\ge2\), the higher-order numerator is bounded by a fixed multiple of
+
+\[
+\frac{aE}{c^2}
+\exp\!\left(\frac{2\pi\sqrt a}{c}
+ [\sqrt{E+J}+\sqrt{E-J}]\right)
+\le \frac{aE}{c^2}\exp(2\pi\sqrt{aE}).
+\tag{A4}
+\]
+
+The continued zeroth terms are polynomial by the [joint zeta bound](gapped-continuous-reference.md#joint-arithmetic-estimate). Summing (A4), dividing by the input edge weight, and integrating over the finitely many \(|J|\le b\) costs only a power of \(a\). At scalar energy zero the higher-order numerator has the factor \(E\), so no logarithmic divergence occurs.
+
+The censored pair has a sharper bound than the deliberately looser two-square-root bound used in the [positive-baseline proof](gapped-continuous-reference.md#positive-censored-pair). With \(m=.3a\), \(n=.32a\), each orientation contains exactly one hyperbolic factor:
+
+\[
+\cosh\!\left(\frac{2\pi}{c}\sqrt{m(E+J)}\right)
+\cos\!\left(\frac{2\pi}{c}\sqrt{n(E-J)}\right),
+\tag{A5}
+\]
+
+or its reflection. The absolute value of the product minus one is at most
+
+\[
+\frac{C aE}{c^2}
+\exp\!\left(\frac{2\pi}{c}\sqrt{m(E+|J|)}\right)
+\le \frac{C aE}{c^2}
+\exp\!\left(\frac{2\pi a}{c}\sqrt{.6\kappa}\right).
+\tag{A6}
+\]
+
+Indeed, write the product minus one as \((\cosh x-1)\cos y+(\cos y-1)\), and use \(\cosh x-1\le Cx^2e^x\) and \(|\cos y-1|\le Cy^2\). This controls the full pair denominator sum, not just its central-spin value. Its rate \(2\pi\sqrt{.6\kappa}\) is strictly below the vacuum remainder rate \(2\pi\sqrt\kappa\). Its zeroth terms and the finitely many low-theta preprocessing terms are polynomial, again using the joint bound and the polynomial number, masses and labels of these atoms. The direct censored atoms have \(E_0=.01a>b\) and are not part of the low source.
+
+If the output obeys \(0\le e\le C_1a\), \(|j|\le e\), then the full continued kernel satisfies
+
+\[
+\sup_{E\le b,\ |J|\le E}|Q_{jJ}(e,E)|\le C_2a^2.
+\]
+
+Consequently its first induced numerator action obeys the controlled reduction
+
+\[
+\left|q_{K\nu_a,j}(e)-q_{K\nu^{[1]},j}(e)\right|
+\le Ca^{L+2}\exp(2\pi a\sqrt\kappa).
+\tag{A7}
+\]
+
+This includes the output-edge continuous extension. It is a statement about the full continued kernel; the zeroth sum has not been dropped.
+
+### Gaussian remainder
+
+For bounded \(t\ge0\) and bounded \(z=J/\sqrt a\), direct expansion of (A1) gives
+
+\[
+q^{[1]}_J(b-t)
+=A_\kappa e^{4\pi a\sqrt\kappa}
+ e^{-\lambda_\kappa t-\gamma_\kappa J^2/a}
+ [1+O(a^{-1})],
+\tag{A8}
+\]
+
+with the constants of (P1).
+
+Equation (A8) sharpens the local packet approximation used for the nonoscillatory masses and norms in (P2). It cannot be substituted into a Fourier integral whose result is exponentially below \(e^{4\pi a\sqrt\kappa}\): its relative algebraic error is then larger than the proposed answer. An exponentially accurate steepest-descent argument must start from (A1), or control the entire analytic remainder on the relevant complex contour. No such replacement is made below.
+
+### Denominator continuation and spin sum
+
+For an auxiliary parameter \(\epsilon\), initially \(\Re\epsilon>1/2\), define
+
+\[
+Q^{\epsilon}_{jJ}(e,E)
+=2\sum_{c\ge1}\frac{S(j,J;c)}{c^{1+2\epsilon}}
+ \cos\!\left(\frac{2\pi}{c}\sqrt{(E+J)(e+j)}\right)
+ \cos\!\left(\frac{2\pi}{c}\sqrt{(E-J)(e-j)}\right).
+\tag{A9}
+\]
+
+This is an auxiliary analytic family of kernels. There is no assertion that it equals the original primary inverse at a shifted Poincaré parameter. Splitting the cosine product into one and its difference from one gives
+
+\[
+Q^{\epsilon}_{jJ}
+=2Z_{j,J}(\tfrac12+\epsilon)
++2\sum_{c\ge1}\frac{S(j,J;c)}{c^{1+2\epsilon}}
+  [\cos\cos-1].
+\tag{A10}
+\]
+
+The second term continues normally to \(\Re\epsilon>-1/2\), and the first is regular at zero in the accepted prescription. At \(\epsilon=0\), (A10) is exactly the continuous numerator kernel, including the continued zeroth coefficient. For zero indices its continued zeroth coefficient vanishes; scalar threshold atoms still remain separate.
+
+Set
+
+\[
+X=\sqrt{E+J},\quad Y=\sqrt{E-J},\quad
+R=\sqrt{2b},\quad u=e+j,\quad v=e-j.
+\]
+
+Then
+
+\[
+E=\tfrac12(X^2+Y^2),\quad J=\tfrac12(X^2-Y^2),
+\quad dE\,dJ=2XY\,dX\,dY,
+\]
+
+and the continuous-spin extension of the density in (A2), integrated against \(dJ\), becomes
+
+\[
+4D_a(X^2)D_a(Y^2)\,dX\,dY.
+\tag{A11}
+\]
+
+For \(c\ge1\) and an integer \(N\) coprime to \(c\), put
+
+\[
+\begin{aligned}
+I_{c,N}(u,v)={}&
+\int_{X,Y\ge0,\ X^2+Y^2\le2b}
+D_a(X^2)D_a(Y^2)\\
+&\quad\times\cos(2\pi X\sqrt u/c)
+\cos(2\pi Y\sqrt v/c)
+\exp\!\left(\frac{i\pi N}{c}(X^2-Y^2)\right)
+\,dX\,dY.
+\end{aligned}
+\tag{A12}
+\]
+
+Spin Poisson summation and expansion of the Kloosterman sum give the exact representation
+
+\[
+\boxed{
+q_{K\nu^{[1]},j}(e)
+=8\,\operatorname{AC}_{\epsilon=0}\!\left[
+\sum_{c\ge1}c^{-1-2\epsilon}
+\sum_{\substack{N\in\mathbb Z\\(N,c)=1}}
+e^{2\pi i jN^{-1}/c}I_{c,N}(u,v)\right].}
+\tag{A13}
+\]
+
+For \(c=1\), all integers \(N\), including zero, occur and the inverse residue phase is one. At other denominators zero does not occur. The inner sum is taken before continuation of the outer sum.
+
+For clarity, in the Kloosterman sum let \(r=d^{-1}\bmod c\). The integer-spin comb with multiplier \(e^{2\pi irJ/c}\) becomes the Fourier sum with frequencies \(n+r/c\), and hence \(N=cn+r\). This gives the phase and the coprimality in (A13). The factor eight is the product of the kernel factor two and the transformed density factor four in (A11).
+
+For each fixed \(c,a,e,j\), this Poisson identity can be justified by ordinary absolutely convergent Fourier series. Integrating the input density over \(E\in[|J|,b]\), with the smooth cosine factors, gives a compactly supported function of the continuous variable \(J\). It is \(O((b-|J|)^{3/2})\) at the two outer endpoints. At zero its possible nonsmooth term is \(O(J^2\log|J|)\). Thus its second weak derivative is integrable and its Fourier coefficients are \(O((1+|n|)^{-2})\). The outer sum is first defined in the absolutely convergent half-plane through (A9). This argument does not license exchanging the analytically continued outer sum with an asymptotic expansion.
+
+### Growing denominator
+
+Take \(e=j=\sigma a\), with \(\sigma\) near \(\kappa\). Physical outputs require \(j=\sigma a\in\mathbb Z\); for example, \(j=\lceil\kappa a\rceil\) gives \(\sigma=j/a\to\kappa\). The formulas for an individual integral \(I_{c,N}\) also define a continuous auxiliary expression in \(\sigma\). Accordingly, the specialization \(\sigma=\kappa\) is either this auxiliary comparison or a subsequence with integer \(\kappa a\). At the central input point \(E=b,J=0\), the derivative in input spin of the nontrivial output cosine phase is
+
+\[
+\frac{\pi}{c}\sqrt{\frac{2\sigma}{\kappa}}
+=\frac{2\pi}{c}\alpha,
+\qquad \alpha=\sqrt{\frac{\sigma}{2\kappa}}.
+\tag{A14}
+\]
+
+After spin Poisson summation, the combined local frequencies are
+
+\[
+\frac{2\pi}{c}(N\pm\alpha).
+\tag{A15}
+\]
+
+In particular, at \(\sigma=\kappa\), \(\alpha=1/\sqrt2\). The \(N=1\) channel exists for every positive denominator. Its local mismatch is \((1-1/\sqrt2)/c\), tending to zero as \(c\to\infty\). Consequently, this mismatch does not provide a denominator-independent exponential suppression. Even at \(c=1\), the \(N=1\) mismatch is smaller than the \(N=0\) mismatch; the latter is not automatically the leading Poisson channel.
+
+This is a concrete issue with a proposed fixed-denominator approximation, not a proof of a negative exterior density. The residue factor \(e^{2\pi i jN^{-1}/c}\), the continued zeroth term, and growing denominators may cancel. Equation (A13) retains all three.
+
+### Bessel channel
+
+The single channel \(c=1,N=0\) has a closed form preserving exponential accuracy. Define
+
+\[
+A=2\pi\sqrt a,\quad A'=2\pi\sqrt{a-2},\quad
+B=2\pi\sqrt{2\sigma a},\quad R=\sqrt{2\kappa a},
+\]
+
+and
+
+\[
+L(p,q)=\sqrt{(p+iB)^2+q^2}
+\]
+
+with the branch of positive real part. The disk Fourier–Laplace identity gives
+
+\[
+8I_{1,0}(2\sigma a,0)
+=4\pi R\,\Re
+\sum_{p,q\in\{A,A'\}}\varepsilon_p\varepsilon_q
+\frac{I_1(RL(p,q))}{L(p,q)},
+\qquad \varepsilon_A=1,\quad\varepsilon_{A'}=-1.
+\tag{A16}
+\]
+
+Indeed, the quadrant integral of \(\cosh(pX)\cosh(qY)\cos(BX)\) is one quarter of the full-disk integral of \(e^{pX+qY}\cos(BX)\), hence equals \((\pi R/2)\Re[I_1(RL)/L]\).
+
+Put
+
+\[
+\ell=\sqrt{2-2\sigma+2i\sqrt{2\sigma}},\qquad
+z=2\pi\sqrt{2\kappa}\,\ell,
+\]
+
+\[
+\delta_1=\frac{2\pi\sqrt{2\kappa}(1+i\sqrt{2\sigma})}{\ell},
+\qquad
+\delta_2=\frac{2\pi\sqrt{2\kappa}}{\ell},
+\qquad H=(1-e^{-\delta_1})(1-e^{-\delta_2}).
+\]
+
+The four arguments in (A16) obey \(RL(A,A)=az\), \(RL(A',A)=az-\delta_1+O(a^{-1})\), \(RL(A,A')=az-\delta_2+O(a^{-1})\), and \(RL(A',A')=az-\delta_1-\delta_2+O(a^{-1})\). Thus the two vacuum-null shifts produce the factor \(H\). Their arguments remain in a closed sector \( |\arg w|\le\pi/2-\varepsilon\) for some fixed \(\varepsilon>0\). The standard large-argument expansion of the entire Bessel function ([NIST DLMF 10.40.1](https://dlmf.nist.gov/10.40#E1), inspected 12 September 2026), uniformly on compact positive \(\kappa,\sigma\) ranges here, gives
+
+\[
+8I_{1,0}(2\sigma a,0)
+=a^{-1/2}\Re\!\left[
+\frac{2\sqrt{2\kappa}\,H}{\ell\sqrt{2\pi z}}e^{az}
+\right]
++O\!\left(a^{-3/2}e^{a\Re z}\right).
+\tag{A17}
+\]
+
+The error is an absolute envelope estimate; it is not relative near zeros of the displayed real part. At \(\sigma=\kappa\),
+
+\[
+\Re z=4\pi\sqrt\kappa
+\sqrt{\frac{1-\kappa+\sqrt{1+\kappa^2}}2},
+\qquad
+\Im z=2\pi\sqrt{2\kappa}
+\sqrt{-1+\kappa+\sqrt{1+\kappa^2}}.
+\tag{A18}
+\]
+
+This individual channel has an oscillatory sign and an exponential envelope only slightly below the source rate \(4\pi\sqrt\kappa\). Equations (A15) and (A13) prevent using its sign as the full first-action sign. The coefficient in (A17) includes the kernel's factor two; it simplifies to \((2\kappa)^{1/4}\ell^{-3/2}H/\pi\).
+
+Equations (A3) and (A7) reduce the actual first-action problem, with exponentially controlled error, to a completely explicit exact vacuum packet. Equation (A13) treats the full spin sum and the continued zeroth term together, and (A16)–(A18) provide an exact and controlled example of the resulting oscillatory transform. What remains is a uniform asymptotic evaluation or a bound controlling the cancellations in the coprime \((c,N)\) sum after continuation. Neither the local Gaussian nor a fixed-denominator calculation supplies that bound. The sign of \(P_b^{-1}\rho_L\), its threshold-corrected exterior response, and the proportional-gap construction remain open in this calculation.
 
 ## Verification
 
@@ -474,3 +737,5 @@ The exact Schur identity and interior derivative were independently reconstructe
 The scoped artifact, local heading-link and whitespace checks passed. The conclusions concern the exact actual-source response at fixed finite cutoffs and the stated small-cutoff regime; no positivity-preserving inverse, uniform large-cutoff estimate, or sign of the proportional-cutoff repaired continuum is claimed.
 
 The proportional-cutoff packet was independently derived and then reviewed in full after integration into this note. The lead checked its exact vacuum-null coefficient and all Gaussian integrals. Final review accepted the three norm and moment constants, the scalar correlation, and the full-denominator domination after separating the polynomial theta endpoint term and restricting the positivity statement to the leading packet.
+
+The first-action derivation received independent checks of its exponential total-variation error, auxiliary continuation, spin-Poisson regularity, coprimality phase and factor eight. The disk identity, both vacuum-null shifts and the Bessel prefactor were separately reconstructed, and the sector of the cited DLMF expansion was inspected directly. Complete-file review accepted (A1)–(A18) after integration, including the physical integer-output qualification and the distinction between an absolute channel error and a full-sum or inverse estimate. The scoped artifact, heading-link, equation-tag, display-spacing and whitespace checks passed again.
