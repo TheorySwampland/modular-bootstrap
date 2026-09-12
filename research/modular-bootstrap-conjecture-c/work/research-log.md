@@ -2260,3 +2260,96 @@ e\ge C_1a+\frac{C_2}{a}\log^2(2+|\lambda|),
 for every sufficiently large allowed charge and every admitted proportional cutoff. The estimate is uniform through all integer output spins and unbounded energies, and the remaining high atoms are nonnegative separately. The constants are not optimized or numerically certified. An \(O(a)\) onset from this bound follows if \(\log(2+|\lambda|)=O(a)\), which remains unproved; no separation from the scalar denominator's zeros has been proved. Even that estimate would leave a finite interval from the cutoff to the onset. This is actual tail positivity, with the near-cutoff continuum and complete discrete integer problem still unresolved.
 
 The lead and two independent reviewers accepted the complete durable F1–F22, including all expanded auxiliary details and changed scope statements. A separate complete five-path synthesis review accepted the batch after clarifying that the coefficient bound is sufficient for an \(O(a)\) onset from this estimate, rather than a necessary condition for actual positivity. The full unit check passed 11 fixed input hashes, 99 Markdown files, 896 relative links, eight Python syntax checks and fourteen JSON parses; all twenty-five added heading links and whitespace passed. The cutoff note also passed 177 unique equation tags, 233 internal references, 273 display pairs and heading nesting. Its owner released the file before the explicit five-path commit. This second batch completes the continuation's retained progress and preserves concurrent temporary work, fixed input, instructions, code and numerical data. C remains unresolved. Further work must address the actual coefficient or the finite interval above the cutoff, or advance a complete-class remainder or integer-feasibility mechanism.
+
+## Thirty-eighth continuation: finite-measure inverse
+
+The lead reread ENTRY.md in full and inspected the clean worktree at `9076567`. The preceding continuation made progress in two commits, proving a full inverse upper bound and an actual all-spin positive tail. This continuation tests the actual compatibility quotient, the arithmetic response near the cutoff and a distinct complete-class positivity constraint. Repeated amplification-degree and tail-constant tuning remains paused.
+
+The [quantitative mass theorem](low-band-kernel.md#quantitative-threshold-mass) proves a uniform exponential upper bound for the actual compatibility numerator. The starting point is the full pointwise bound \(|Q_{jJ}(e,E)|\le C\log(2+b)\sqrt{eE}\) for input energy at most \(b\). The full-input half-energy moment is finite for every Hilbert vector, with norm at most \(Cb\). The divisor-weighted output integral of \(\sqrt e\) is at most \(Cb^{3/2}\log(2+b)\): each nonzero-spin integral is at most \(2\sqrt b\), and the full divisor sum is at most \(b(1+\log b)\). This includes every integer opening.
+
+Let \(\mathcal Y_b\) denote absolute mass weighted by \(|c_J|\), where \(c_0=-1\) and \(c_J=2d(|J|)\). Absolute Fubini gives a real Hilbert row \(t_b\) representing the composition \(\mathfrak a_bR_b\), with
+
+\[
+\|R_bf\|_{\mathcal Y_b}\le Cb^{5/2}\log^2(2+b)\|f\|,
+\qquad
+\mathfrak a_b(R_bf)=\langle t_b,f\rangle,
+\qquad \|t_b\|\le Cb^{5/2}\log^2(2+b).
+\]
+
+The exact rank-one row is \(-24\sqrt b\,g_b\). The stronger scalar bound \(|Q_{0J}(e,E)|\le8\pi^2\zeta(2)eE\) follows directly from the intact cosine bracket and bounds the remaining scalar row by \(Cb^2\log(2+b)E\). Thus the proof uses no Hilbert bound for the unweighted scalar mass itself. For \(s\in\mathcal H_b\cap\mathcal Y_b\), the equation \(x=s-R_bx\), \(x=P_b^{-1}s\), gives both \(x\in\mathcal Y_b\) and \(\mathfrak a_b(x)=\mathfrak a_b(s)-\langle t_b,P_b^{-1}s\rangle\). The new content is quantitative control of this previously admitted mass-domain composition.
+
+The actual signed source has absolute divisor-weighted mass at most \(Ce^{S_a}\), by the retained total-variation and first-spin estimates, and Hilbert norm at most \(Ce^{S_a}a^{-1/4}\). The prescribed low theta atoms number \(O(b)\) with multiplicity; each threshold coefficient has size at most \(4\sqrt b\). Restoring the exact threshold \(4d(K)\) gives \(|D|\le Ca^{3/2}\). The full inverse upper theorem therefore proves
+
+\[
+|\mathfrak a_b(P_b^{-1}\rho_L)|+|D|\le e^{Ca},
+\qquad
+|\lambda_b|\le\frac{e^{Ca}}{|H_b|}\quad(H_b\ne0).
+\]
+
+The numerator estimate is uniform in the prescribed proportional-cutoff interval, includes all atom changes and spin openings, and also holds when \(H_b=0\). The same domain argument gives an exponential upper bound for \(|H_b|\), but supplies no lower bound. The lead and separate reviewers read and accepted the complete proof and checked the retained source-moment dependencies. No numerical truncation supports this theorem.
+
+The [positive-tail corollary](cutoff-response.md#quantitative-positive-tail) combines that numerator estimate with the preceding actual tail theorem. The elementary bound \(2+|\lambda_b|\le e^{Ca}(2+|H_b|^{-1})\), after increasing the exponent constant, proves
+
+\[
+q_b(e,j)>0\quad\text{whenever}\quad
+e\ge C_3a+\frac{C_4}{a}\log^2(2+|H_b|^{-1}),
+\qquad j\in\mathbb Z,\quad |j|\le e.
+\]
+
+This sufficient onset uses the universal full-band denominator, with the actual source already accounted for. A lower bound \(|H_b|\ge e^{-C_0a}\) along selectable proportional cutoffs would make it \(O(a)\). That is sufficient for this estimate, not necessary for actual positivity or for a bounded quotient: the numerator could cancel a small denominator. No such quantitative cutoff selection or quotient cancellation was proved. Even an \(O(a)\) onset would leave the finite interval above the cutoff.
+
+### Finite-measure inverse
+
+The same smoothing estimates give a stronger operator theorem on every finite signed or complex measure in the physical band. Its norm is ordinary total variation, or divisor-weighted total variation. The measure may have positive-energy edge atoms, singular continuous parts, or scalar mass accumulating towards zero. A scalar atom exactly at zero remains separate. The measure-to-Hilbert kernel norm is at most \(Cb^{3/2}\log(2+b)\), its measure-to-measure norm at most \(Cb^2\log(2+b)\), and its Hilbert-to-measure norm at most \(Cb^{5/2}\log(2+b)\). These follow from the same absolute square-root-energy kernel bound and finite output integrals.
+
+For arbitrary finite \(\nu\), set \(u=P_{b,H}^{-1}R_b\nu\). The equation \(u=R_b\nu-R_bu\) first proves ordinary finite mass. Then \(P_{b,M}^{-1}\nu=\nu-u\,d\mu\) is an inverse with total-variation norm at most \(e^{Cb}\). A homogeneous measure solution must be a Hilbert density, where uniqueness is already proved. Replacing \(R\) by \(Q\) gives the full indefinite inverse as well. The inverse changes only the absolutely continuous part of the input, so every atom and singular continuous component is preserved. The closed upper-endpoint convention also works: at an integer cutoff a new spin may carry its upper edge atom while contributing no continuous output interval. No atomic Gram form or order-preserving inverse is asserted.
+
+The lead supplied the matching lower transfer. Each Hilbert operator is a self-adjoint compact perturbation of the identity. At large cutoff its inverse norm exceeds one, so a discrete eigenvalue \(0<|\theta_b|<1\) attains that norm. Its eigenfunction satisfies \((\theta_b-1)f=R_bf\), or \(Q_bf\), and hence is an ordinary finite-mass density. The same measure eigenvector gives inverse norm at least \(|\theta_b|^{-1}\), exactly the Hilbert inverse norm, in either variation norm. Thus both full finite-measure inverses have lower logarithmic rate at least \(4\pi\) and upper bound \(e^{Cb}\). Divisor weights cost only the equivalence factor \(4\sqrt b\). The complete proof, including every endpoint, singular part and both operators, received independent full review and is retained in the [existing kernel note](low-band-kernel.md#finite-measure-inverse).
+
+### Actual absolute-moment amplification
+
+The lead then found a distinct projected-equation estimate for the actual source. For \(f=P_b^{-1}(s-\eta g_b)\), let \(\Pi\) project onto \(g_b^\perp\), and write \(m_{1/2}(f)=\sum\int\sqrt E|f_J|d\mu_J\). The full kernel gives \(\|R_bf\|\le Cb\log(2+b)m_{1/2}(f)\), while \(|\langle g_b,f\rangle|\le m_{1/2}(f)\). Since \(\Pi f=\Pi s-\Pi R_bf\),
+
+\[
+\|f\|\le\|s\|+\bigl(Cb\log(2+b)+b^{-1/2}\bigr)m_{1/2}(f).
+\]
+
+This removes arbitrary complex \(\eta\) before taking an absolute estimate. For \(s=r=\rho_L\) or \(s=\delta=(P_b-I)r\), the retained exponential lower for \(\|f\|\) dominates the polynomial bound \(\|s\|\le Cb^3\|r\|\). With \(n=\lfloor10^{-6}a\rfloor\), \(N=n+1\), and the previously proved \(\beta_*>0\), one obtains
+
+\[
+\min_{s\in\{r,\delta\}}\inf_{\eta\in\mathbb C}
+\frac{m_{1/2}(P_b^{-1}(s-\eta g_b))^2}{\|r\|^2}
+\ge\frac{c_*a^{-13/2}}{N\log^2(2+a)}e^{2\beta_*n}.
+\]
+
+The ordinary mass domain follows from the response equation, and \(m_{1/2}(f)\le\sqrt b\|f\,d\mu\|_{\rm TV}\). The corresponding squared total-variation ratio therefore has lower bound \(c_*a^{-15/2}e^{2\beta_*n}/[N\log^2(2+a)]\). Both have lower logarithmic rate at least \(2\cdot10^{-6}\beta_*\), uniformly over the cutoff ratios and every complex scalar subtraction. The denominator is always the original unshifted source's squared Hilbert norm. Choosing zero subtraction and using the inverse upper gives exponential upper bounds for the unshifted responses and all four infima. No original-source-normalized upper bound for arbitrary subtraction is inferred.
+
+For \(s=r\), choosing \(\eta=\lambda_b\) includes the actual compatible response. The defect remains a separate test quantity. Restoring the mandatory theta atoms adds to each absolute variation, because they are singular to the continuous inverse measure. The [full projected proof](low-band-kernel.md#actual-absolute-moment-amplification) was independently read and accepted by two reviewers and the integrating author. This establishes actual absolute-moment amplification through an additional source equation; it does not infer that conclusion from the full measure-operator eigenvalue alone. No signed arithmetic mass or pointwise continuum sign follows.
+
+### Arithmetic dual diagnostic
+
+A separate complete derivation specializes the existing threshold-compatible response to the exact central edge coefficient. Its useful information is the dual's domain and scalar endpoint. For fixed nonzero output spin \(k\), let \((z_k)_0=0\), \((z_k)_J=2Z_{k,J}(1/2)\) for \(J\ne0\), \(h_k=P_b^{-1}z_k\), and \(\mu_k=\langle g_b,h_k\rangle\). The finite nonzero-spin masses make \(z_k\) a genuine Hilbert vector. Its exact response is \(\mathcal A_k(\nu)=\mathcal A_k^{\rm at}+\langle h_k,\rho_L\rangle-\lambda_b\mu_k\).
+
+The spinwise constant threshold vector \(c\) is not Hilbert because \(c_0=-1\), but \(R_bc=t_b\) exists by the just-proved absolute kernel estimate. At an admitted cutoff \(H_b\ne0\), set \(u=P_b^{-1}t_b\), \(\zeta=c-u\), \(\beta_k=\mu_k/H_b\), and \(\xi_k=h_k-\beta_k\zeta\). For every Hilbert source with finite absolute scalar mass, \(\mathfrak a_b(P_b^{-1}s)=\langle\zeta,s\rangle\) as an ordinary integral. Substituting the actual threshold quotient gives
+
+\[
+\mathcal A_k(\nu)=\mathcal A_k^{\rm at}+\beta_kD
++\langle\xi_k,\rho_L\rangle,
+\qquad \langle\xi_k,g_b\rangle=0.
+\]
+
+The extended domain \(\mathcal H_b+\operatorname{span}\{c\}\) gives \(P_b\zeta=c\) and \((I+Q_b)\xi_k=z_k-\beta_kc\). The scalar row therefore obeys \((\xi_k)_0(E)=\beta_k+O(E)\), with entire energy continuation and exact zero half moment. Equivalently, the rank-one square roots in \((h_k)_0=-12\mu_k\sqrt E+O(E)\) and \(u_0=12H_b\sqrt E+O(E)\) cancel. When \(\beta_k\ne0\), this dual lies outside the ordinary Hilbert space, but its pairing with the actual \(\rho_0(E)=O(E)\) is finite. Every nonzero scalar row changes sign because its continuous integral against \(E^{-1/2}\) is zero. No nonvanishing theorem for that row at every \(k,b\) is asserted.
+
+The lead and independent reviewers accepted this complete domain calculation. Its boundary derivative and atom increment are projections of the existing cutoff-transfer identities, so no new transport mechanism or proof note is introduced. Applying its entire row to the finite actual seed list likewise recovers the existing source identity. Eliminating the explicit \(\lambda_b\) leaves the signed pairing against the prescribed source uncontrolled; Gram positivity and the amplification lower bound give it no sign. Further structural and scalar-only exploratory checks gave no proved lower bound for the actual \(H_b\); they remain temporary and are not used as large-cutoff evidence.
+
+### Complete-class constraint check
+
+The distinct full-class investigation tested joint Laplace Gram positivity against the scalar scattering residual. If \(p\) is the positive scalar target transform, \(B\) the positive scalar baseline transform and \(\ell=p-B\), then every finite matrix \([p(y_i+y_j)]\) is positive semidefinite. This gives \([\ell(y_i+y_j)]\succeq-[B(y_i+y_j)]\), a lower matrix bound. The gap-weighted and two-independent-chiral-temperature versions follow by the same positive-measure integral; neither is an upper estimate on the difference. On a compact height interval, the scalar norm expansion still needs the mixed cancellation between \(p\) and \(B\). Dropping that term leaves separate positive bounds that diverge at the hot endpoint. Testing exact scattering with a compact scalar observable recovers the existing noncuspidal variational mechanism; testing with the unknown remainder itself would need a new primary-kernel sign or coercivity estimate.
+
+The previously constructed positive integer comparator also obeys these Laplace Gram constraints, while still failing exact modularity at its known rational cusp. It is no counterexample to a theorem using all crossing equations. The lead checked the matrix argument, and an independent investigator and reviewer reached the same bounded conclusion. No new full-class upper estimate, feasible spectrum or general obstruction to a different positivity mechanism is claimed. This check remains a synthesis of the existing constraints, with no new route note.
+
+### Verification and handoff
+
+The lead read the complete durable R179–R221 and F23–F24. A separate complete six-path synthesis review accepted every proof and shared change after three prose corrections: explicitly squaring both variations on the original squared Hilbert scale, identifying the still-open compatibility quotient, and requiring an admitted nonzero denominator in the dual diagnostic. Both proof-note authors released their files before the exact-path commit. The full unit check passed 11 fixed input hashes, 99 Markdown files, 913 relative links, eight Python syntax checks and fourteen JSON parses; all forty-one added heading links and whitespace passed. The kernel note also passed 284 unique equation tags, 453 display pairs and heading nesting; the cutoff note passed 179 unique tags, 240 internal references, 275 display pairs and heading nesting. No fixed input, instruction, code or numerical data changed, and concurrent temporary investigations remain separate.
+
+This continuation is progress: both full finite-measure inverses now have proved exponential growth order, and a separate projected equation proves actual absolute-moment amplification after arbitrary scalar subtraction. The actual compatibility numerator is quantitatively bounded, and the positive-tail onset can be written in terms of the universal band denominator. C remains unresolved. The next consequential step is quantitative denominator selection, an estimate using cancellation in the actual quotient, control of the signed exterior response in the finite interval above the cutoff, or a new complete-class remainder or integer-feasibility mechanism. Absolute variation growth alone settles none of those signs or the discrete positive-integer requirement.

@@ -8,7 +8,7 @@ This note proves that the low-band equation is a rank-one subtraction from a str
 \sqrt{\frac{\zeta(3)}{4\pi^2\zeta(2)}}<b_*<\frac14.
 \]
 
-Every cutoff \(b\ge1/4\) is consequently invertible. The constant-response denominator \(\mathfrak a_b(P_b^{-1}g_b)\) has only locally finitely many zeros, so a proportional cutoff can also avoid those zeros. Fixed angular-window thermal nulls prove that both full Hilbert-space inverse norms have lower logarithmic growth rate at least \(4\pi\): \(\liminf_{b\to\infty}b^{-1}\log\|P_b^{-1}\|\ge4\pi\) and the same for \(A_b^{-1}\). The [quantitative compression proof](#exponential-inverse-upper-bound) also gives \(\|P_b^{-1}\|,\|A_b^{-1}\|\le e^{Cb}\) for \(b\ge1\). Both full Hilbert inverses therefore have exponential growth order, with no sharp rate claimed. The actual preprocessed continuum also has no bounded global Gram representative, although every finite-band Riesz representative exists. For the actual source, its full Gram Rayleigh quotient tends to one, but exact thermal crossing null tests show that both its inverse energy and its dual defect energy grow beyond every fixed multiple of its ordinary squared norm. This amplification is uniform over the prescribed proportional-cutoff interval. It also survives [arbitrary scalar subtraction](#amplification-after-scalar-subtraction), including the exact threshold-compatible inverse source, with the original source squared norm retained as the comparison scale. The [linear-degree Laguerre family](#exponential-actual-source-amplification) strengthens this to a positive lower logarithmic rate in \(a\), uniformly in the prescribed cutoff ratio, for the source and defect themselves after arbitrary complex scalar subtraction and with the original source squared norm as denominator. A polynomial bound for \(P_b\) transfers this positive lower rate to the ordinary squared norms of the corresponding inverse vectors. The inverse upper bound proves exponential growth order for the unshifted source and defect on this original-source scale, and for the corresponding infima over scalar subtraction. For a specified shifted source, the upper bound instead uses its own norm; the actual threshold-compatible scalar coefficient remains uncontrolled near zeros of its denominator. The exterior sign remains unresolved. These results do not determine the sign of the repair continuum or prove Conjecture C.
+Every cutoff \(b\ge1/4\) is consequently invertible. The constant-response denominator \(\mathfrak a_b(P_b^{-1}g_b)\) has only locally finitely many zeros, so a proportional cutoff can also avoid those zeros. Fixed angular-window thermal nulls prove that both full Hilbert-space inverse norms have lower logarithmic growth rate at least \(4\pi\): \(\liminf_{b\to\infty}b^{-1}\log\|P_b^{-1}\|\ge4\pi\) and the same for \(A_b^{-1}\). The [quantitative compression proof](#exponential-inverse-upper-bound) also gives \(\|P_b^{-1}\|,\|A_b^{-1}\|\le e^{Cb}\) for \(b\ge1\). Both full Hilbert inverses therefore have exponential growth order, with no sharp rate claimed. The [finite-measure transfer](#finite-measure-inverse) gives exponential growth order for both inverses in ordinary and divisor-weighted total variation as well, including positive-energy atoms and other singular input parts. Scalar threshold atoms at zero remain separate. The actual preprocessed continuum also has no bounded global Gram representative, although every finite-band Riesz representative exists. For the actual source, its full Gram Rayleigh quotient tends to one, but exact thermal crossing null tests show that both its inverse energy and its dual defect energy grow beyond every fixed multiple of its ordinary squared norm. This amplification is uniform over the prescribed proportional-cutoff interval. It also survives [arbitrary scalar subtraction](#amplification-after-scalar-subtraction), including the exact threshold-compatible inverse source, with the original source squared norm retained as the comparison scale. The [linear-degree Laguerre family](#exponential-actual-source-amplification) strengthens this to a positive lower logarithmic rate in \(a\), uniformly in the prescribed cutoff ratio, for the source and defect themselves after arbitrary complex scalar subtraction and with the original source squared norm as denominator. A polynomial bound for \(P_b\) transfers this positive lower rate to the ordinary squared norms of the corresponding inverse vectors. The inverse upper bound proves exponential growth order for the unshifted source and defect on this original-source scale, and for the corresponding infima over scalar subtraction. The [projected response estimate](#actual-absolute-moment-amplification) now proves exponential growth order for their squared absolute half-energy moments and squared total variations as well, after taking the same scalar-subtraction infima and retaining the original source squared Hilbert norm as denominator. The lower bounds include the actual compatible response and survive restoring its mandatory low atoms. For a specified shifted source, the upper bound instead uses its own norm. The [quantitative threshold-mass estimate](#quantitative-threshold-mass) now bounds the full actual compatibility numerator by \(e^{Ca}\), including preprocessing and even at denominator zeros. The scalar coefficient remains uncontrolled because its denominator has no proved quantitative separation from zero, and actual numerator cancellation has not been established. The exterior sign remains unresolved. These results do not determine the sign of the repair continuum or prove Conjecture C.
 
 ## Convention
 
@@ -3759,7 +3759,7 @@ There is an absolute finite constant \(C\) such that, for every real \(b\ge1\),
 \tag{R158}
 \]
 
-The same upper bound, after enlarging \(C\), holds for \(A_b^{-1}= (I+K_b)^{-1}\). The constant is not optimized or numerically certified. This is a full Hilbert-space upper bound; it does not assert a total-variation inverse bound or control the scalar compatibility quotient near its zeros.
+The same upper bound, after enlarging \(C\), holds for \(A_b^{-1}= (I+K_b)^{-1}\). The constant is not optimized or numerically certified. This theorem gives a full Hilbert-space upper bound. The later [finite-measure transfer](#finite-measure-inverse) gives a total-variation inverse bound as well. Neither controls the scalar compatibility quotient near zeros of its denominator.
 
 Use
 
@@ -3991,11 +3991,457 @@ At \(b=\kappa a\) in the prescribed compact interval, these give exponential-in-
 
 The upper bounds in (R178) normalize each arbitrary input by its own norm. They do not give an upper bound uniform over arbitrary \(\eta\) relative to the original \(\|r\|^2\), and they do not bound the actual threshold-compatible scalar coefficient near a zero of its denominator. No pointwise or exterior continuum sign follows.
 
+### Quantitative threshold mass
+
+The Hilbert inverse upper bound also controls the actual compatibility numerator. The proof first constructs a bounded threshold-mass functional on the kernel output, retaining the scalar origin and all spin endpoints. It then uses the prescribed source and its exact atom preprocessing.
+
+#### Domain and input estimate
+
+Use the retained real reciprocal kernel and conventions
+
+\[
+\mathcal H_b=\bigoplus_{|j|<b}L^2((|j|,b),d\mu_j),\qquad
+d\mu_0=de/e,\quad d\mu_j=de/\sqrt{e^2-j^2},
+\]
+
+\[
+P_b=I+R_b,\qquad R=Q+12gg^*,\qquad
+g_0(e)=\sqrt e,\quad g_j=0\ (j\ne0),
+\]
+
+\[
+c_0=-1,\quad c_j=2d(|j|)\ (j\ne0),\qquad
+\mathfrak a_b(s)=\sum_{|j|<b}c_j\int_{|j|}^b s_j(e)d\mu_j(e).
+\tag{R179}
+\]
+
+Here \(d(n)\) is the positive-divisor count and the inner product is antilinear in its first argument. The mass functional is defined on the absolute weighted mass domain
+
+\[
+\mathcal Y_b=\left\{s:\ \|s\|_{\mathcal Y_b}:=
+\sum_{|j|<b}|c_j|\int_{|j|}^b|s_j(e)|d\mu_j(e)<\infty\right\}.
+\tag{R180}
+\]
+
+The intersection \(\mathcal H_b\cap\mathcal Y_b\) is equipped with the sum norm \(\|s\|+\|s\|_{\mathcal Y_b}\). No bound for \(\mathfrak a_b\) on \(\mathcal H_b\) is assumed. All estimates below hold for every real \(b\ge1\). Write \(L_b=\log(2+b)\).
+
+The refined compact-input estimate (F5) in the [cutoff-response note](cutoff-response.md#complete-compact-kernel-estimate), applied to a unit point mass at \((E,J)\), gives
+
+\[
+|Q_{jJ}(e,E)|\le C L_b\sqrt{eE},
+\qquad 0<E\le b,\quad |J|\le E,\quad |j|\le e.
+\tag{R181}
+\]
+
+The scalar output does not need \(L_b\). The pointwise estimate therefore also holds for \(R\), with a changed absolute constant. This is valid at physical nonzero-spin edges by continuity. For \(f\in\mathcal H_b\), its half-energy moment is finite even if its scalar total variation is infinite:
+
+\[
+\sum_J\int\sqrt E\,|f_J(E)|d\mu_J(E)
+\le\|v_b\|\|f\|\le Cb\|f\|,\qquad (v_b)_J(E)=\sqrt E.
+\tag{R182}
+\]
+
+Indeed \(\|v_b\|^2=b+2\sum_{1\le m<b}\sqrt{b^2-m^2}\le Cb^2\), including the scalar contribution \(b\).
+
+#### Explicit bounded row for the mass of the kernel output
+
+The weighted output integral of \(\sqrt e\) obeys
+
+\[
+\begin{aligned}
+W_b&:=\sum_{|j|<b}|c_j|\int_{|j|}^b\sqrt e\,d\mu_j(e)\\
+&=2\sqrt b+4\sum_{1\le m<b}d(m)
+\int_m^b\frac{\sqrt e\,de}{\sqrt{e^2-m^2}}
+\le Cb^{3/2}L_b.
+\end{aligned}
+\tag{R183}
+\]
+
+For each nonzero spin, \(\sqrt e/\sqrt{e^2-m^2}\le(e-m)^{-1/2}\), so that its integral is at most \(2\sqrt{b-m}\le2\sqrt b\). Also \(\sum_{1\le m<b}d(m)\le b(1+\log b)\), by counting divisor pairs and summing \(b/d\). Thus (R183) is uniform as \(b\) crosses an integer and uses no reciprocal distance to the next spin threshold.
+
+Define the real row
+
+\[
+t_{b,J}(E)=\sum_{|j|<b}c_j
+\int_{|j|}^b R_{jJ}(e,E)d\mu_j(e).
+\tag{R184}
+\]
+
+Equations (R181) and (R183) prove absolute convergence, and
+
+\[
+|t_{b,J}(E)|\le Cb^{3/2}L_b^2\sqrt E,
+\qquad
+\|t_b\|_{\mathcal H_b}\le Cb^{5/2}L_b^2.
+\tag{R185}
+\]
+
+Moreover Tonelli applied to the absolute kernel bound, followed by (R182), gives directly for every \(f\in\mathcal H_b\)
+
+\[
+\|R_bf\|_{\mathcal Y_b}
+\le Cb^{5/2}L_b^2\|f\|,
+\qquad
+\mathfrak a_b(R_bf)=\langle t_b,f\rangle.
+\tag{R186}
+\]
+
+The second identity uses the reality of the kernel and coefficients. It is valid for complex \(f\). This constructs a Hilbert representative for the composition \(\mathfrak a_bR_b\), not for \(\mathfrak a_b\) itself. One can equivalently truncate the scalar input away from zero and pass to the limit in (R182) and (R186). No finite unweighted scalar input mass is needed.
+
+The rank-one contribution in (R184) is exactly
+
+\[
+t_b^{\rm rank}=12\mathfrak a_b(g_b)g_b
+=-24\sqrt b\,g_b,\qquad
+\|t_b^{\rm rank}\|=24b.
+\tag{R187}
+\]
+
+#### Scalar refinement and endpoint structure
+
+For scalar output the continued zeroth term vanishes. In the exact cosine sum, let \(u_s=(2\pi/s)\sqrt{e(E+J)}\), \(v_s=(2\pi/s)\sqrt{e(E-J)}\). These arguments are real for physical input. Using \(|\cos u\cos v-1|\le(u^2+v^2)/2\), \(|S(0,J;s)|/s\le1\), and the outer factor two in the exact kernel gives the global bound
+
+\[
+|Q_{0J}(e,E)|\le C_0 eE,\qquad
+C_0=8\pi^2\zeta(2),\quad e\ge0,\quad E\ge|J|.
+\tag{R188}
+\]
+
+The input-energy vector \(E\) belongs to \(\mathcal H_b\), with squared norm at most \(Cb^3\): the scalar integral is \(b^2/2\), and each nonzero-spin integral is bounded by \(b\sqrt{b^2-J^2}\le b^2\). Hence
+
+\[
+|(K_bf)_0(e)|\le C b^{3/2}e\|f\|,
+\qquad
+(R_bf)_0(e)=12\sqrt e\langle g_b,f\rangle
++O(b^{3/2}e\|f\|).
+\tag{R189}
+\]
+
+This quantifies the scalar-origin mass domain. At each nonzero spin the kernel output is continuous up to its physical edge by dominated convergence in (R181)–(R182), and its reference weight has only the integrable square-root singularity used in (R183).
+
+Reciprocity in (R188) also gives \(|Q_{j0}(e,E)|\le C_0 eE\). Consequently the scalar component of the bounded row itself has the more precise form
+
+\[
+t_{b,0}(E)=-24\sqrt b\sqrt E+O(b^2L_b E).
+\tag{R190}
+\]
+
+To verify the error, integrate \(e\) against the absolute output mass weights: \(\int_0^b e\,de/e=b\) and \(\int_m^b e\,de/\sqrt{e^2-m^2}=\sqrt{b^2-m^2}\le b\). The divisor sum used in (R183) then gives \(Cb^2L_b\). In particular \(t_b\) has no forbidden nonzero scalar constant at zero.
+
+#### Response equation
+
+Let \(s\in\mathcal H_b\cap\mathcal Y_b\), and put \(x=P_b^{-1}s\). The exact response equation and (R186) imply
+
+\[
+x=s-R_bx\in\mathcal Y_b,
+\qquad
+\mathfrak a_b(x)=\mathfrak a_b(s)-\langle t_b,P_b^{-1}s\rangle.
+\tag{R191}
+\]
+
+Thus the retained full Hilbert inverse upper bound gives
+
+\[
+|\mathfrak a_b(P_b^{-1}s)|
+\le |\mathfrak a_b(s)|
++Cb^{5/2}L_b^2e^{C b}\|s\|.
+\tag{R192}
+\]
+
+The same reasoning controls the absolute weighted mass of the response by replacing \(|\mathfrak a_b(s)|\) with \(\|s\|_{\mathcal Y_b}\). Together with the Hilbert inverse bound, this proves that \(P_b^{-1}\) is bounded on \(\mathcal H_b\cap\mathcal Y_b\) with its sum norm, by \(e^{C b}\) after enlarging \(C\). This estimate uses the sum norm; the [finite-measure theorem](#finite-measure-inverse) below proves a bound in total variation alone by another application of kernel smoothing. If \(s_0(e)=O(e)\), then (R189) yields \(x_0(e)=-12\langle g_b,x\rangle\sqrt e+O_{b,s}(e)\). For \(s=g_b\), the admitted \(O(\sqrt e)\) source gives the analogous finite mass domain and the upper bound
+
+\[
+|H_b|=|\mathfrak a_b(P_b^{-1}g_b)|
+\le2\sqrt b+Cb^3L_b^2e^{Cb}\le e^{C'b}.
+\tag{R193}
+\]
+
+This is only an upper bound for \(H_b\); it makes no nonvanishing claim.
+
+#### Actual preprocessing and numerator
+
+Take the prescribed source at
+
+\[
+a=100K/31,\quad K\in\mathbb Z_{>0},\qquad
+b=\kappa a,\quad 1/400\le\kappa\le1/200,\quad
+S_a=4\pi a\sqrt\kappa.
+\tag{R194}
+\]
+
+The source \(r=\rho_L\) is the continuum after subtracting the full Poincaré completions of every prescribed low positive-energy theta atom. The retained actual-source estimates (R38)–(R39) and (R135) give, uniformly in this cutoff interval,
+
+\[
+m_0(r\,d\mu)\le Ce^{S_a}/\sqrt a,\quad
+m_1(r\,d\mu)\le Ce^{S_a},\quad
+\|r\|\le Ce^{S_a}a^{-1/4},
+\tag{R195}
+\]
+
+where \(m_1=\sum_j\int|j|\,|r_j|d\mu_j\). These are estimates for the actual signed source. Their proof includes its exponentially accurate replacement by the positive exact vacuum packet, the signed preprocessing remainder \(Ca^L e^{S_a/2}\), and the scalar and nonzero-spin physical endpoints. No positive-packet sign is assumed for \(r\). Since \(d(m)\le m\) for every positive integer,
+
+\[
+\|r\|_{\mathcal Y_b}\le m_0(r\,d\mu)+2m_1(r\,d\mu)
+\le Ce^{S_a}.
+\tag{R196}
+\]
+
+For completeness the threshold datum has an independent polynomial bound with the actual atom subtraction included. Let \(\nu^{\rm at}\) be the positive measure of all removed theta atoms with their original multiplicities. The exact bookkeeping from (F9)–(F11) in the [actual threshold-compatible correction](cutoff-response.md#the-actual-threshold-compatible-correction) is
+
+\[
+D=4d(K)-\sum_J c_J\int d\nu_J^{\rm at}(E).
+\tag{R197}
+\]
+
+The vacuum threshold \(-6\) and the threshold of \(6\Theta\) cancel; the censored pair contributes \(4d(K)\), and its direct energies \(a/100\) lie above the entire cutoff interval. The fixed theta has energy \((m^2+n^2)/2\), spin \(mn\), and multiplicity six per lattice pair in \(6\Theta\). The number of lattice pairs with \(0<m^2+n^2<2b\) is \(O(b)\), including multiplicity and every nonzero-spin edge atom. Thus \(\|\nu^{\rm at}\|_{\rm TV}\le Cb\). For all such input spins, \(|c_J|\le4\sqrt b\), using \(d(n)\le2\sqrt n\), with the scalar coefficient bounded by one. Equation (R197) implies
+
+\[
+|D|\le C\bigl(\sqrt a+b^{3/2}\bigr)\le Ca^{3/2}.
+\tag{R198}
+\]
+
+Any convention at an atom exactly equal to the cutoff satisfies the same counting bound; no jump size is omitted. Combining (R192), (R195), (R196) and (R198), and absorbing fixed polynomial factors into an exponential, proves for all sufficiently large allowed \(a\)
+
+\[
+\boxed{
+|\mathfrak a_b(P_b^{-1}\rho_L)|+|D|\le e^{Ca},
+\qquad 1/400\le\kappa\le1/200.
+}
+\tag{R199}
+\]
+
+The constant is finite and independent of \(a\), \(\kappa\), spin openings, and the finitely many atom-preprocessing changes at a given charge. In particular (R199) holds even when \(H_b=0\). At every admitted cutoff with \(H_b\ne0\), it yields exactly
+
+\[
+|\lambda_b|=
+\left|\frac{\mathfrak a_b(P_b^{-1}\rho_L)-D}{H_b}\right|
+\le\frac{e^{Ca}}{|H_b|}.
+\tag{R200}
+\]
+
+A choice with \(|H_b|\ge e^{-C a}\) would therefore suffice for an exponential upper bound on the actual compatibility coefficient. Such separation is not proved here. It is sufficient rather than necessary: cancellation in the actual numerator could also control the quotient. The locally finite zero set gives nonzero choices, without a lower bound for their magnitude. No sign of the solved continuum follows.
+
+### Finite-measure inverse
+
+Both full compact-band inverse operators have exponential growth order in ordinary total variation and in divisor-weighted total variation. The proof transfers the Hilbert inverse through the kernel smoothing map; it does not assign an atomic Gram quadratic form. Scalar threshold atoms at zero remain separate.
+
+Fix real \(b\ge1\). Let \(\mathcal M_b\) consist of finite complex measures in the finitely many spin channels \(|j|<b\), supported on \(\{(E,j):0<E<b,\ |j|\le E\}\), with norm \(\|\nu\|_{\rm TV}=\sum_j\|\nu_j\|_{\rm TV}\). Thus nonzero-spin atoms at \(E=|j|\) are included. The operator's induced part is absolutely continuous and has no atom in any channel. The same proof also allows the closed upper-endpoint convention \(E\le b\); in that convention a channel \(|j|=b\) at an integer cutoff can contain its edge atom, although it has no continuous interval.
+
+Define the measure operator \(\mathcal R_b\) by its ordinary density
+
+\[
+d(\mathcal R_b\nu)_j(e)=
+\left[\sum_J\int R_{jJ}(e,E)d\nu_J(E)\right]d\mu_j(e),
+\qquad |j|<e<b.
+\tag{R201}
+\]
+
+An endpoint convention at \(e=b\) does not affect this density. The numerator in square brackets will also be written \(R_b\nu\). Put \(L_b=\log(2+b)\). Equations (R181) and (R188) give the all-spin physical bound and scalar refinement
+
+\[
+|R_{jJ}(e,E)|\le C L_b\sqrt{eE},\qquad
+|Q_{0J}(e,E)|\le8\pi^2\zeta(2)eE.
+\tag{R202}
+\]
+
+Thus \(\mathcal R_b\nu\) has finite scalar mass even if the input measure accumulates at zero. Every nonzero-spin endpoint singularity in \(d\mu_j\) is integrable. The relevant norms follow directly from
+
+\[
+\sum_J\int\sqrt E\,d|\nu_J|\le\sqrt b\|\nu\|_{\rm TV},\qquad
+\|v_b\|_{\mathcal H_b}\le Cb,\qquad
+\sum_{|j|<b}\int_{|j|}^b\sqrt e\,d\mu_j(e)\le Cb^{3/2},
+\quad(v_b)_j(e)=\sqrt e.
+\tag{R203}
+\]
+
+The last sum uses \(2\sqrt b\) in the scalar channel and at most \(2\sqrt b\) in each of \(O(b)\) nonzero channels. In particular
+
+\[
+\|R_b\nu\|_{\mathcal H_b}\le Cb^{3/2}L_b\|\nu\|_{\rm TV},\quad
+\|\mathcal R_b\nu\|_{\rm TV}\le Cb^2L_b\|\nu\|_{\rm TV}.
+\tag{R204}
+\]
+
+For a Hilbert vector \(f\), the same bounds apply to its induced output without requiring \(f\,d\mu\) itself to have finite mass: Cauchy--Schwarz gives \(\sum\int\sqrt E|f_J|d\mu_J\le Cb\|f\|\). Hence
+
+\[
+\|\mathcal R_b f\|_{\rm TV}\le Cb^{5/2}L_b\|f\|_{\mathcal H_b}.
+\tag{R205}
+\]
+
+Here \(\mathcal R_b f\) means the induced measure whose numerator is the Hilbert operator \(R_bf\), a consistent convention on the intersection. All these estimates use absolute kernel bounds, so Fubini and dominated convergence apply to arbitrary finite complex measures. They are uniform at every integer spin opening.
+
+Let \(P_{b,H}=I+R_b\) be the retained Hilbert compression, with \(\|P_{b,H}^{-1}\|\le e^{Cb}\). Given arbitrary \(\nu\in\mathcal M_b\), set
+
+\[
+u=P_{b,H}^{-1}R_b\nu.
+\tag{R206}
+\]
+
+Equation \(u=R_b\nu-R_bu\), together with (R204)--(R205), proves that \(u\,d\mu\) is an ordinary finite measure. Its norm satisfies
+
+\[
+\|u\,d\mu\|_{\rm TV}
+\le Cb^2L_b\|\nu\|_{\rm TV}
++Cb^4L_b^2e^{Cb}\|\nu\|_{\rm TV}.
+\tag{R207}
+\]
+
+Define \(P_{b,M}=I+\mathcal R_b\) on \(\mathcal M_b\). The measure
+
+\[
+P_{b,M}^{-1}\nu:=\nu-u\,d\mu
+\tag{R208}
+\]
+
+is a right inverse: the Hilbert equality \(u+R_bu=R_b\nu\) is an equality of finite measures by (R204)--(R207), so \(P_{b,M}(\nu-u\,d\mu)=\nu\). It is also the unique solution. If \(P_{b,M}\nu=0\), then \(\nu=-\mathcal R_b\nu\) is an ordinary density whose numerator lies in \(\mathcal H_b\) by (R204). Its Hilbert equation is \(P_{b,H}f=0\), and hence \(\nu=0\). Thus, after absorbing polynomial factors for \(b\ge1\),
+
+\[
+\boxed{\|P_{b,M}^{-1}\|_{\mathcal M_b\to\mathcal M_b}\le e^{C'b}.}
+\tag{R209}
+\]
+
+The solution keeps the entire singular part of the input unchanged and adds an ordinary density. This includes atoms at positive nonzero-spin edges, singular continuous input, and atoms at the upper cutoff if that endpoint convention is chosen. Scalar threshold atoms at zero remain outside the space and the theorem.
+
+The same argument applies to \(A_{b,M}=I+\mathcal K_b\), with \(Q\) in place of \(R\). The bounds (R202)--(R205) hold for \(Q\), and \(A_{b,H}^{-1}\) has the same exponential upper for \(b\ge1\). Therefore
+
+\[
+\boxed{\|A_{b,M}^{-1}\|_{\mathcal M_b\to\mathcal M_b}\le e^{C'b}.}
+\tag{R210}
+\]
+
+For the divisor-weighted measure norm \(\|\nu\|_c=\sum_j|c_j|\|\nu_j\|_{\rm TV}\), where \(c_0=-1\) and \(c_j=2d(|j|)\), one has
+
+\[
+\|\nu\|_{\rm TV}\le\|\nu\|_c\le4\sqrt b\|\nu\|_{\rm TV},\qquad b\ge1.
+\tag{R211}
+\]
+
+This follows from \(1\le|c_j|\le4\sqrt b\), including scalar spin zero and every allowed nonzero spin. Consequently (R209)--(R210) imply exponential upper bounds in this weighted norm as well.
+
+#### Transfer of the full inverse lower rate
+
+Let \(B_{b,H}\) be either \(P_{b,H}\) or \(A_{b,H}\), and use the corresponding measure operator \(B_{b,M}\). Both choices of \(B_{b,H}\) are bounded self-adjoint compact perturbations of the identity on \(\mathcal H_b\). For all sufficiently large \(b\), the retained full inverse lower rate implies \(\|B_{b,H}^{-1}\|>1\). Thus the spectral distance from zero is attained at an eigenvalue \(\theta_b\) with
+
+\[
+0<|\theta_b|<1,\qquad
+|\theta_b|^{-1}=\|B_{b,H}^{-1}\|.
+\tag{R212}
+\]
+
+Indeed the spectrum is a compact subset of the real line, excludes zero by invertibility, and has only the essential point one. Any spectral point of modulus below one is therefore a discrete eigenvalue of finite multiplicity. For \(P\) it is positive; for \(A\) its sign need not be chosen in advance. The norm of the self-adjoint inverse is exactly the reciprocal distance from zero.
+
+Take a nonzero Hilbert eigenvector \(f_b\) for \(\theta_b\). If \(K_b^{B}=B_{b,H}-I\), then
+
+\[
+f_b=(\theta_b-1)^{-1}K_b^{B}f_b.
+\tag{R213}
+\]
+
+The denominator is nonzero by (R212). The already proved Hilbert-to-mass bound, for either \(R\) or \(Q\), makes \(f_b\,d\mu\) an ordinary finite-mass measure and also gives finite divisor-weighted variation. Its scalar density numerator is \(O(\sqrt E)\) for \(P\), and \(O(E)\) for \(A\); nonzero-spin endpoints are continuous with integrable reference weights. By consistency of the kernel, it is also a measure eigenvector with exactly the same eigenvalue. Therefore for either the ordinary or the divisor-weighted measure norm,
+
+\[
+\|B_{b,M}^{-1}\|
+\ge\frac{\|B_{b,M}^{-1}(f_b\,d\mu)\|}{\|f_b\,d\mu\|}
+=|\theta_b|^{-1}
+=\|B_{b,H}^{-1}\|.
+\tag{R214}
+\]
+
+No comparison of the Hilbert and measure norm of the eigenvector is needed; homogeneity gives the exact eigenvalue quotient in each norm. Combining (R209)--(R211), (R214), and the retained Hilbert lower rate proves
+
+\[
+\boxed{
+\liminf_{b\to\infty}\frac1b\log\|P_{b,M}^{-1}\|\ge4\pi,
+\qquad
+\liminf_{b\to\infty}\frac1b\log\|A_{b,M}^{-1}\|\ge4\pi,
+\qquad
+\|P_{b,M}^{-1}\|,\|A_{b,M}^{-1}\|\le e^{Cb}\quad(b\ge1).
+}
+\tag{R215}
+\]
+
+Both inverse norms therefore have exponential growth order on the full finite-measure space, in both of its stated norms. The same lower follows already on its absolutely continuous subspace, because the eigenvectors in (R213) are ordinary densities. There is no optimized or sharp rate assertion. These are norm bounds, not positivity-preservation statements. No Gram quadratic form for arbitrary atomic input was required or asserted.
+
+For an input in the original Hilbert-and-mass intersection, uniqueness makes the measure inverse agree with the Hilbert inverse. For the actual threshold-compatible source, these upper bounds use its own measure norm, including the coefficient multiplying \(g_b\). They do not bound that coefficient relative to the original unshifted source. The existing actual-numerator estimate is consistent with this strengthening, but no denominator lower follows. In particular no uniform exponential bound for the actual compatibility quotient is supplied without denominator control or additional cancellation in its numerator. The full-operator lower in (R215) does not by itself transfer the earlier actual-source Hilbert-norm lower to an actual-source total-variation lower. The [projected source equation](#actual-absolute-moment-amplification) below supplies that additional transfer. The solved continuum's pointwise sign and the full torus spectrum conditions remain unresolved.
+
+### Actual absolute-moment amplification
+
+The projected response equation gives a source-specific transfer from the retained Hilbert inverse-vector lower bound to absolute moments. Take the prescribed source at \(a=100K/31\), \(K\in\mathbb Z_{>0}\), and \(b=\kappa a\), \(1/400\le\kappa\le\kappa_+=1/200\), for sufficiently large allowed charges. All estimates are uniform over this cutoff interval.
+
+Write \(m_{1/2}(f)=\sum_J\int\sqrt E\,|f_J(E)|d\mu_J(E)\). This is finite for every \(f\in\mathcal H_b\), since the comparison vector \(v_J(E)=\sqrt E\) has norm at most \(Cb\). The complete physical kernel satisfies \(|R_{jJ}(e,E)|\le C\log(2+b)\sqrt{eE}\). Therefore, with \(L_b=\log(2+b)\),
+
+\[
+\|R_bf\|_{\mathcal H_b}\le CbL_bm_{1/2}(f),
+\qquad |\langle g_b,f\rangle|\le m_{1/2}(f).
+\tag{R216}
+\]
+
+The first inequality follows by taking the ordinary Hilbert norm of the pointwise bound \(|R_bf(e,j)|\le CL_b\sqrt e\,m_{1/2}(f)\); no unweighted mass assumption is needed. The second uses only the scalar sector and the exact \(g_0=\sqrt E\).
+
+For any \(s\in\mathcal H_b\), any complex \(\eta\), and \(f=P_b^{-1}(s-\eta g_b)\), let \(\Pi\) be the ordinary orthogonal projection onto \(g_b^\perp\). Since \(\Pi f=\Pi s-\Pi R_bf\), \(\|g_b\|=\sqrt b\), and \(\|f\|\le\|\Pi f\|+|\langle g_b,f\rangle|/\sqrt b\), one has
+
+\[
+\boxed{\|f\|_{\mathcal H_b}
+\le\|s\|_{\mathcal H_b}+(CbL_b+b^{-1/2})m_{1/2}(f).}
+\tag{R217}
+\]
+
+This removes \(\eta\) before taking any absolute bound. For \(b\ge1\), the parenthesized constant is at most \(C'bL_b\).
+
+Let \(r=\rho_L\), \(\delta=(P_b-I)r\), \(n=\lfloor\varepsilon a\rfloor\), \(N=n+1\), \(\varepsilon=10^{-6}\), and \(\beta_* =\log(33/31)-160\pi\varepsilon>0\). The retained vector theorem gives, uniformly for both \(s=r\) and \(s=\delta\), and every complex \(\eta\),
+
+\[
+\|P_b^{-1}(s-\eta g_b)\|^2
+\ge c_*\frac{a^{-9/2}}{N}e^{2\beta_*n}\|r\|^2.
+\tag{R218}
+\]
+
+Also \(\|s\|\le Cb^3\|r\|\) for either source at \(b\ge1\), after changing the constant. The exponential square root of (R218) eventually exceeds twice this polynomial bound, uniformly over the cutoff interval and \(\eta\). Applying (R217), using \(b\le\kappa_+a\) and \(L_b\le\log(2+a)\), yields
+
+\[
+\boxed{
+\min_{s\in\{r,\delta\}}\inf_{\eta\in\mathbb C}
+\frac{m_{1/2}(P_b^{-1}(s-\eta g_b))^2}{\|r\|_{\mathcal H_b}^2}
+\ge c_*\frac{a^{-13/2}}{N\log^2(2+a)}e^{2\beta_*n}.}
+\tag{R219}
+\]
+
+These response vectors have finite ordinary mass: the actual source and its defect lie in \(\mathcal H_b\cap\mathcal Y_b\), as does \(g_b\), and the admitted response equation preserves that mass domain. The full finite-measure inverse theorem also gives this conclusion. Since their support lies below \(b\),
+
+\[
+m_{1/2}(f)\le\sqrt b\,\|f\,d\mu\|_{\rm TV}.
+\]
+
+Consequently
+
+\[
+\boxed{
+\min_{s\in\{r,\delta\}}\inf_{\eta\in\mathbb C}
+\frac{\|(P_b^{-1}(s-\eta g_b))d\mu\|_{\rm TV}^2}{\|r\|_{\mathcal H_b}^2}
+\ge c_*\frac{a^{-15/2}}{N\log^2(2+a)}e^{2\beta_*n}.}
+\tag{R220}
+\]
+
+Each of the four displayed normalized infima has lower logarithmic rate at least \(2\varepsilon\beta_*>0\). Their normalization is the original unshifted source's squared Hilbert norm, not the mass of a shifted source or the squared norm of the defect. The same statements apply to the unshifted responses by taking \(\eta=0\). For \(s=r\), taking \(\eta=\lambda_b\) gives the actual compatible response; the shifted defect is a separate test quantity.
+
+For completeness these infima also have exponential upper bounds on that same scale. For the half-energy moment choose \(\eta=0\), use \(m_{1/2}(f)\le Cb\|f\|\), the full inverse upper, and \(\|\delta\|\le Cb^3\|r\|\). For ordinary mass, the mixed-domain bound gives
+
+\[
+\|(P_b^{-1}s)d\mu\|_{\rm TV}
+\le\|s\,d\mu\|_{\rm TV}+Cb^{5/2}L_be^{Cb}\|s\|.
+\tag{R221}
+\]
+
+The retained actual source satisfies \(\|r\,d\mu\|_{\rm TV}\le Ce^{S_a}/\sqrt a\) and \(\|r\|\asymp e^{S_a}a^{-1/4}\). The defect has \(\|\delta\,d\mu\|_{\rm TV}\le Cb^{5/2}L_b\|r\|\) by (R205). Thus the right side of (R221) is at most \(e^{Ca}\|r\|\) for each unshifted source. Both unshifted responses and all four infima therefore have exponential growth order in their stated normalized squared quantities. No upper bound uniform in arbitrary \(\eta\) on this original-source scale is asserted.
+
+For the actual restored measure \(\nu^{\rm at}+f\,d\mu\), its atomic and continuous parts are mutually singular. Hence its total variation and half-energy variation are at least the corresponding values for \(f\,d\mu\); the actual lower bounds apply with the mandatory low atoms restored as well. These are absolute moments. They supply no sign for the signed central arithmetic coefficient, no pointwise continuum sign, and no bound for the actual threshold denominator. An upper estimate for the compatible source still retains its actual coefficient.
+
 ## Scope and verification
 
 The subsequent [cutoff-response note](cutoff-response.md) derives exact finite transfer and boundary evolution for the actual threshold-compatible source, including integer-spin openings and low-atom jumps. Its generally nonsymmetric kernel has mixed signs. Fixed-source Gram energy controls a sum of squared responses and does not supply a positive continuum flow.
 
-The operator results isolate the remaining issue for a proportional positive gap. The rank-one formula (3) isolates the indefinite part of \(A_b\), and no large cutoff is exceptional. Theorem 3 also permits choosing a proportional cutoff with nonzero constant-response denominator; it supplies neither its sign nor a quantitative lower bound. The fixed-window estimate (N24) gives lower logarithmic growth rate at least \(4\pi\) for both \(\|P_b^{-1}\|\) and \(\|A_b^{-1}\|\), excluding every subexponential upper bound for either full Hilbert inverse. For the actual vacuum and spinning-pair source, (R48) now proves \(J_b(\rho_L)=\|\rho_L\|^2+J_b((P_b-I)\rho_L)+o(\|\rho_L\|^2)\). The thermal null tests now show that both inverse energies divided by \(\|\rho_L\|^2\) diverge, excluding an approximation of the inverse by the identity at this scale. Equation (R68) further shows that subtraction of any scalar multiple of \(g_b\) from the actual inverse source preserves divergence relative to the original \(\|\rho_L\|^2\). This includes the exact threshold-compatible coefficient wherever its denominator is nonzero. Equation (R134) strengthens the earlier Laguerre bound (R109) to a positive lower logarithmic rate at least \(2\varepsilon\beta_*\) in \(a\), including arbitrary complex scalar subtraction from either the inverse source or the defect itself, uniformly in the prescribed cutoff ratio. Equation (R157) gives the same lower rate for the ordinary squared norms of their positive-Gram inverse vectors, using the proved polynomial upper bound for \(P_b\). Every subexponential upper bound for these ratios to the original source squared norm is therefore excluded. Equations (R158) and (R177) now bound both full Hilbert inverses by \(e^{Cb}\). Equation (R178) gives exponential upper bounds for arbitrary inputs normalized by their own norms; combined with (R134) and (R157), it fixes exponential growth order for the unshifted actual source and defect on the original-source scale, and for the corresponding scalar-subtraction infima. It does not control the actual threshold-compatible coefficient near zeros of its denominator. Constant-response size and exterior-column sign estimates remain necessary for the repair analysis. Quadratic positivity supplies no pointwise sign for that solution or for the exterior continuum. The full torus-class discreteness and integrality requirements remain separate as well.
+The operator results isolate the remaining issue for a proportional positive gap. The rank-one formula (3) isolates the indefinite part of \(A_b\), and no large cutoff is exceptional. Theorem 3 also permits choosing a proportional cutoff with nonzero constant-response denominator; it supplies neither its sign nor a quantitative lower bound. The fixed-window estimate (N24) gives lower logarithmic growth rate at least \(4\pi\) for both \(\|P_b^{-1}\|\) and \(\|A_b^{-1}\|\), excluding every subexponential upper bound for either full Hilbert inverse. For the actual vacuum and spinning-pair source, (R48) now proves \(J_b(\rho_L)=\|\rho_L\|^2+J_b((P_b-I)\rho_L)+o(\|\rho_L\|^2)\). The thermal null tests now show that both inverse energies divided by \(\|\rho_L\|^2\) diverge, excluding an approximation of the inverse by the identity at this scale. Equation (R68) further shows that subtraction of any scalar multiple of \(g_b\) from the actual inverse source preserves divergence relative to the original \(\|\rho_L\|^2\). This includes the exact threshold-compatible coefficient wherever its denominator is nonzero. Equation (R134) strengthens the earlier Laguerre bound (R109) to a positive lower logarithmic rate at least \(2\varepsilon\beta_*\) in \(a\), including arbitrary complex scalar subtraction from either the inverse source or the defect itself, uniformly in the prescribed cutoff ratio. Equation (R157) gives the same lower rate for the ordinary squared norms of their positive-Gram inverse vectors, using the proved polynomial upper bound for \(P_b\). Every subexponential upper bound for these ratios to the original source squared norm is therefore excluded. Equations (R158) and (R177) now bound both full Hilbert inverses by \(e^{Cb}\). Equation (R178) gives exponential upper bounds for arbitrary inputs normalized by their own norms; combined with (R134) and (R157), it fixes exponential growth order for the unshifted actual source and defect on the original-source scale, and for the corresponding scalar-subtraction infima. The finite-measure transfer (R201)–(R215) also establishes exponential growth order for both full inverses in ordinary and divisor-weighted total variation. Its inverse formula preserves the entire singular part of each positive-energy input, while its lower bound uses a regular Hilbert eigenvector; no positivity of atomic Gram forms or of the inverse is inferred. The projected response inequality (R217) supplies a separate actual-source transfer. Equations (R219)–(R221) give exponential growth order for the unshifted source and defect inverse vectors and their scalar-subtraction infima in squared half-energy variation and squared total variation, normalized by the original source squared Hilbert norm. These lower bounds apply to the compatible source and to the actual measure with its removed atoms restored; the upper bound on that original-source scale is only for unshifted responses and infima, and an upper for a specified compatible response still retains its scalar coefficient. The mixed Hilbert and absolute-mass estimate (R186)–(R192) now transfers the inverse bound to the complete actual compatibility numerator. Equation (R199) bounds that numerator uniformly by \(e^{Ca}\), with the original positive-energy theta preprocessing and threshold datum retained, even when \(H_b=0\). Equation (R200) isolates a sufficient denominator-separation condition for bounding the actual coefficient; that condition is not proved, and possible actual numerator cancellation remains open. One sufficient route is to control the constant-response size or such cancellation and then the continuum below the established positive tail; a direct sign argument without a separate coefficient bound also remains open. Quadratic positivity supplies no pointwise sign for that solution or for the exterior continuum. The full torus-class discreteness and integrality requirements remain separate as well.
 
 The full-spin constant-response proof was independently reconstructed and reviewed, including its regular Banach domain, real reciprocal kernel on reversed energy intervals, common imaginary integration weight, nonzero continued germ and triangular operator at each integer opening. The lead independently accepted the complete derivation, and a separate review accepted its full integration into this note. The exact parameterized point-pair identity, scalar endpoint continuation, spectral test domain, constant residue and strict-compression argument were independently reconstructed and accepted. The scalar cutoff bracket was independently checked from its cosine inequalities. The explicit Mellin null seed and its lift by ordinary incomplete Eisenstein summation were separately derived and reviewed in full, including the all-spin residual bound. The author read and checked both complete derivations before combining them. A final independent review accepted the complete combined file, including every-spin conditioning and all domain qualifications; it corrected the large-order Bessel estimate to state an additive error relative to its amplitude, without asserting relative control at cosine zeros. The lead independently read and accepted the complete note. After the constant-response addition, the scoped artifact check verified 11 input hashes, one Markdown file, eight relative links, seven Python syntax parses and 13 JSON parses. A separate check verified all seven heading anchors and found no trailing whitespace. No numerical spectral or positivity truncation is used.
 
@@ -4020,3 +4466,9 @@ The Laguerre thermal proof and its complex-height domain estimate were independe
 The linear-degree Laguerre proof and its complete high-tail domain lemma were independently reconstructed and accepted before integration, including the ordinary inverse-vector corollary. The lead and a separate reviewer accepted the complete retained (R133)–(R157), its source dependencies, and all changed opening, handoff and scope statements. Review checked the fixed linear-degree margins, every physical spin edge, the positive exact scalar packet before signed replacement, its truncated tilted integral, the coarse signed scalar correction and the full mixed defect pairing. The ordinary inverse-vector conclusion separately uses Hilbert comparison vectors at the scalar origin and integer cutoffs to bound \(P_b\). The scoped check passed 11 input hashes, one Markdown file, 23 relative links, eight Python syntax parses and fourteen JSON parses. Both added heading links, all 220 unique equation tags and their internal references, all 381 display pairs, heading nesting and whitespace passed. No temporary dependency, code or numerical artifact was added. The result is a positive lower logarithmic rate for both actual-source inverse energies and ordinary squared inverse-vector norms, uniformly in the cutoff ratio and after arbitrary complex scalar subtraction, normalized by the original source squared norm. No upper growth rate, sharpness or exterior-continuum sign is claimed.
 
 The quantitative compression upper bound and its full polynomial propagation lemma were independently reconstructed and accepted by the lead before integration. A separate reviewer accepted the complete retained (R158)–(R178) and all changed opening, handoff and scope statements. The proof includes the Rodrigues normalization, fixed-disk Taylor propagation, scalar input energy factor, analytic square-root-energy quotient, larger-band positive observation and every low-band endpoint weight. Review separately checked the indefinite codimension-one argument and the distinction between upper bounds normalized by a shifted input's own norm and bounds on the original-source scale after taking an infimum. The scoped check passed 11 input hashes, one Markdown file, 23 relative links, eight Python syntax parses and fourteen JSON parses. All three added heading links, all 241 unique equation tags and their internal references, all 407 display pairs, heading nesting and whitespace passed. No temporary dependency, external observability theorem, code or numerical artifact was added. The full Hilbert inverse norms, the actual unshifted source and defect quantities, and their scalar-subtraction infima now have exponential growth order. The constants are not sharp; the actual scalar compatibility coefficient and exterior-continuum sign remain uncontrolled.
+
+The quantitative threshold-mass proof was independently reconstructed and accepted before integration. The lead accepted the complete source derivation, and a separate reviewer accepted the complete retained (R179)–(R200) and all changed opening and scope statements. Review checked the absolute divisor-weighted output norm, exact scalar rank row, ordinary scalar and spin-edge domain, complex pairing convention, mixed-norm inverse bound, full signed source moments and prescribed theta preprocessing. The scoped check passed 11 input hashes, one Markdown file, 25 relative links, eight Python syntax parses and fourteen JSON parses. All six added heading links, all 263 unique equation tags and their internal references, all 431 display pairs, heading nesting and whitespace passed. No temporary dependency, numerical artifact or new external theorem was added. The result bounds the actual numerator at every cutoff in the prescribed interval, including denominator zeros. A denominator lower bound is sufficient for an actual coefficient upper, while possible actual numerator cancellation remains separate; neither that bound nor a continuum sign is asserted.
+
+The finite-measure inverse transfer was independently reconstructed and accepted before integration. The lead and separate reviewers checked both operators, both measure norms, ordinary and closed upper-endpoint conventions, scalar-zero exclusion, arbitrary singular components and the discrete-eigenvector lower bound. A separate reviewer accepted the complete retained (R201)–(R215) and all changed opening and scope statements. Review verified the measure-to-Hilbert map, response mass domain, two-sided inverse, singular-part preservation and exact eigenvalue quotient in each Banach norm. No actual compatibility-coefficient upper or actual-source total-variation lower is inferred from the full-operator norm theorem by itself; the following projected response proof supplies the latter additional inference.
+
+The projected actual-source mass proof was independently reconstructed and accepted before integration, including exact removal of arbitrary complex scalar forcing, both source and defect domains, the original-source squared Hilbert normalization, upper bounds obtained at zero scalar subtraction and restored-atom variation. A separate reviewer accepted the complete retained (R216)–(R221) and gave final combined acceptance of (R179)–(R221) and every changed opening, handoff and scope statement. The scoped check passed 11 input hashes, one Markdown file, 25 relative links, eight Python syntax parses and fourteen JSON parses. All eleven added heading links, all 284 unique equation tags and their internal references, all 453 display pairs, heading nesting and whitespace passed. No temporary dependency, numerical artifact or new external theorem was added. The theorem gives actual absolute-moment amplification without a signed arithmetic coefficient, pointwise continuum sign or denominator bound; upper bounds on the original-source scale concern unshifted quantities and scalar-subtraction infima.
