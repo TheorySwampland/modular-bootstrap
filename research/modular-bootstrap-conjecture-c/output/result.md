@@ -1,6 +1,6 @@
 # Conjecture C: reviewed progress
 
-Date: 12 September 2026, including the thirty-fourth continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
+Date: 12 September 2026, including the thirty-fifth continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
 
 ## Target and applicable baseline
 
@@ -1468,6 +1468,34 @@ q_b(z)=\sum_i m_iT_b(z,p_i)+\frac{6\eta_{g,b}(z)}{H_b},
 
 The finite list contains the four vacuum rows, the censored pair and the negatives of the positive-energy low-theta atoms removed during preprocessing. The separate \(+6\) term accounts for the original scalar threshold of \(6\Theta\). Every scalar input square-root term cancels from \(T_b\), so its input energy continues as an entire function at fixed input spin. Thus the censored values use the canonical entire kernel, with no termwise continuation of the divergent feature sum. The formula preserves all threshold data but does not assign a sign to the solved continuum.
 
+The [actual exterior observable](../work/cutoff-response.md#positive-thermal-observable-of-the-actual-exterior) gives a related exact identity that removes the inverse from a tested response. If \(f\) is an exponentially decaying full thermal null with \(Pf=0\), \(f_0(0)=0\) and \(\langle g,f\rangle=0\), then at every finite cutoff with \(H_b\ne0\),
+
+\[
+\langle f_H,q_H\rangle=\langle f,\rho\rangle
+=-\sum_i m_i f(p_i).
+\]
+
+The first equality follows by pairing the low null equation with \(P_b^{-1}(\rho_L-\lambda_b g_b)\); the scalar coefficient cancels exactly. The second uses the ordinary canonical modular completion of each seed, including censored input. All integrals converge absolutely at fixed charge, including the scalar origin and nonzero-spin edges. Direct atoms remain separate.
+
+A positive periodic Poisson angular weight \(p_h(x)=\sinh h/[\cosh h-\cos(2\pi x)]\) has Fourier coefficients \(e^{-h|j|}\). Balance a crossing at a fixed height \(y\in(1/2,3/4)\) against height \(4/5\) to cancel the scalar origin. For fixed \(0<h<8\pi/5-2\pi y\), the resulting null satisfies
+
+\[
+f_j(E)=\sqrt y\,e^{-2\pi yE-h|j|}+O(e^{-(8\pi/5)E}),
+\qquad
+f_j(E)>0
+\]
+
+on the entire physical cone above one fixed energy. The linear Fourier exponent is essential to this estimate at \(|j|=E\). Hence it is a positive test of every exterior sector once \(b=\kappa a\) is sufficiently large. For the prescribed preprocessed source, with no independently growing reserve, its exact signed-continuum pairing is
+
+\[
+\langle f_H,q_H\rangle
+=\frac{p_h(0)y}{\sqrt{2a}}
+(1-e^{-2\pi/y})^2 e^{2\pi a/y}
+\bigl(1+O(a^{-1})\bigr)>0,
+\]
+
+uniformly over the admitted cutoff ratios. The coefficient follows from the transformed vacuum's unique height maximum at zero angle. The balancing height, positive-energy censored pair and preprocessed theta list contribute smaller terms. This positive pairing does not imply pointwise nonnegativity of the continuum. Its exponential scale is fixed by the transformed vacuum and does not control the response near the removed band. The same sign limitation holds for the stated fixed finite combinations of thermal heights with positive slowest tail; charge-dependent cancellations require a separate estimate.
+
 The [infinite-seed investigation](../work/infinite-seed-route.md) replaces that threshold-convergence assumption with a necessary cancellation estimate for standard finite regulators. At fixed \(c\), nonnegative spinning-seed weights have induced nonvacuum scalar threshold coefficient \(D_N=-6+2\sum_n w_{n,N}\sigma_0(|J_n|)\). If \(D_N\to\infty\) and the scalar Laplace transforms \(Q_N(y)\) remain bounded at a fixed \(y>0\), the negative weighted variation is at least \(D_N-Q_N(y)\) and diverges. Positive integer limiting weights on infinitely many distinct seeds suffice for this divergence. Thus these completed regulators cannot all be positive with bounded thermal trace. Final-spectrum integrality does not imply integer seed weights, and a thermally convergent signed resummation remains possible: an explicit nonmodular measure example has divergent cancellation and a positive atomic limit.
 
 For positive integers \(M,B\) and the quadratic lattice \(E_n=Mn^2-B,\ J_n=Mn^2+B\), the fixed-denominator Abel limit produces atoms at \(e=\ell^2/(2M)\) after removing a smooth term that diverges already at denominator one. The ordinary denominator series for its first atom then fails the necessary term condition, as proved using coherent roots modulo prime powers. These facts do not permit exchanging regulators or exclude a combined continuation.
@@ -2222,6 +2250,8 @@ When the constant response is nonzero, the [threshold-compatible large-anchor li
 The [locally finite zero theorem](../work/low-band-kernel.md#constant-response-zero) permits choosing proportional cutoffs with this nonzero response. It resolves availability of the formula, while leaving its source-dependent continuum sign and quantitative conditioning open.
 
 The [exact cutoff transfer](../work/cutoff-response.md#exact-threshold-increment) supplies a source-preserving way to study that sign, with explicit spin openings and preprocessing jumps. Its nonsymmetric kernel does not support a general positivity-preserving flow argument. The fixed-source, small-cutoff negative regime also shows that taking the anchor to infinity can lose positivity; estimates for a useful finite anchor remain relevant.
+
+The [exact thermal observable](../work/cutoff-response.md#positive-thermal-observable-of-the-actual-exterior) tests the solved exterior directly and cancels the inverse and scalar threshold coefficient. The exhibited all-spin positive weight has a positive pairing with transformed-vacuum rate \(e^{2\pi a/y}\). Thus this fixed-height observable cannot witness a negative continuum sector or control the boundary response. A sign test using this identity needs a different weight with justified cancellations on that scale.
 
 The [full-kernel spin-two certificate](../work/remote-anchor-edge.md#finite-positive-anchor) additionally excludes every sufficiently remote fixed anchor at \(b=1/2\) for large allowed charge, despite a positive anchor coefficient. This controls an actual failed branch, while leaving the proportional-cutoff inverse problem and other finite-anchor choices unresolved.
 

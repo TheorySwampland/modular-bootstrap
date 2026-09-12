@@ -504,6 +504,12 @@ The lead and an independent reviewer checked the full growing-family proof befor
 
 Complete durable and independent six-path synthesis reviews accepted R88–R108 and the shared record without mathematical correction. The full unit check passed 11 fixed input hashes, 99 Markdown files, 865 relative links, eight Python syntax checks and fourteen JSON parses; all twelve added heading links and whitespace passed. The explicit batch follows release of kernel ownership and completes the continuation's four commits, preserving fixed input, instructions, code and numerical data. C remains unresolved.
 
+## Thirty-fifth continuation: actual exterior observable
+
+The lead and an independent reviewer accepted the complete exterior thermal proof: exact inverse and scalar cancellation, censored canonical pairing with ordinary convergence, finite seed and direct-atom bookkeeping, positive Poisson angular kernel, uniform full-spin tail positivity and the actual transformed-vacuum Laplace coefficient. Uniformity is restricted to admitted nonzero compatibility denominators, with no lower size bound required. The exhibited observable has a positive pairing and supplies no pointwise continuum sign; its fixed-family scope remains explicit. No numerical test is used.
+
+Complete durable and independent five-path synthesis reviews accepted E1–E10 and all summaries. Final wording retains the transformed-vacuum rate without asserting physical energy localization of the signed pairing. The scoped check passed 11 fixed input hashes, five Markdown files, 481 relative links, eight Python syntax checks and fourteen JSON parses; all six added heading links and whitespace passed. The explicit batch follows release of cutoff-note ownership and preserves concurrent temporary work, fixed input, instructions, code and data.
+
 ## Limit
 
 Independent agent review and high-precision residuals can detect mistakes but do not replace a complete proof for the full class. The canonical result therefore retains the unresolved status of Conjecture C and does not treat any truncated example as a torus spectrum.

@@ -2012,6 +2012,167 @@ Output spins in this supremum are integers, the scalar sector uses its separate 
 
 This first-action estimate and positive boundary strip do not control the complete defect in Hilbert norm, \(P_b^{-1}\rho_L\), the threshold quotient, the physical edge \(e=|j|\asymp a\), or the solved exterior continuum. Microscopic scalar output lies outside the macroscopic energy range, and can retain the [separately established negative defect](low-band-kernel.md#microscopic-scalar-scale). No positive proportional-gap construction, discrete integer spectrum, or resolution of Conjecture C follows from (D1)–(D37).
 
+## Positive thermal observable of the actual exterior
+
+The exact threshold-compatible response admits a positive weighted observable whose value can be computed without estimating the inverse. This subsection concerns the prescribed preprocessed source at \(b=\kappa a\), \(\kappa\in[1/400,1/200]\), \(a=100K/31\to\infty\), with no independently growing reserve and with \(H_b\ne0\). The resulting weighted integral is positive. This is a diagnostic of the actual exterior response, not a proof that its continuum is pointwise positive.
+
+### Exact response identity
+
+At one fixed admitted cutoff, retain (S9) and write
+
+\[
+s=\rho-\lambda_b g,\qquad x=P_b^{-1}s_L,
+\qquad q_H=s_H-R_{HL}x,\qquad R=Q+12gg^*.
+\tag{E1}
+\]
+
+Let \(f\) be an ordinary exponentially decaying real full-spin thermal crossing null with scalar coordinate \(f_0(E)=O(E)\), \(Pf=0\) and \(\langle g,f\rangle=0\). Pairings use \(dE/w_j(E)\), retaining every physical endpoint \(E\ge|j|\). The null equation on the low band is \(P_bf_L+R_{LH}f_H=0\). Symmetry and the equation for \(x\) give
+
+\[
+\begin{aligned}
+\langle f_H,q_H\rangle
+&=\langle f_H,s_H\rangle-\langle R_{LH}f_H,x\rangle\\
+&=\langle f_H,s_H\rangle+\langle P_bf_L,x\rangle\\
+&=\langle f_H,s_H\rangle+\langle f_L,s_L\rangle
+=\langle f,\rho\rangle.
+\end{aligned}
+\tag{E2}
+\]
+
+The last equality uses the full zero \(g\)-moment. This linear response identity is independent of the magnitude or sign of \(\lambda_b\).
+
+The finite signed direct-seed list \((m_i,p_i)\) in equations (R19)–(R20) of the [exact source identity](low-band-kernel.md#exact-source-identity) satisfies \(\rho(z)=\sum_i m_iQ(z,p_i)\). Apply the signed spatial crossing functional defining \(f\) to the canonical completion of one seed \(p=(E,J)\). Its direct term, scalar threshold atom and ordinary continuum give
+
+\[
+\langle f,Q(\cdot,p)\rangle=-f(p)-c_Jf_0(0)=-f(p),
+\qquad c_0=-1,\quad c_J=2d(|J|)\ (J\ne0).
+\]
+
+Thus the actual exterior continuum satisfies the exact finite formula
+
+\[
+\boxed{\langle f_H,q_H\rangle=-\sum_i m_i f(p_i).}
+\tag{E3}
+\]
+
+The list consists of the vacuum four null rows, the two censored-pair rows, and negatives of the preprocessed low positive-energy theta atoms. The original threshold mass \(+6\) multiplies \(f_0(0)=0\). The original theta function has no continuum. Its surviving exterior atoms can instead be included in the observable: their evaluations cancel the preprocessing contribution because the full theta atom sum has zero crossing evaluation. The censored-pair direct atoms remain separate unless also included explicitly.
+
+All exchanges in (E2)–(E3) are ordinary absolute integrals. At each fixed \(a,b\), the actual continuum has at most \(\exp(C_a\sqrt E)\) growth times polynomial factors, while \(f\) decays exponentially in \(E\), uniformly in spin. The compact correction contributes at most polynomial exterior growth with fixed finite coefficients, by the full joint bound \(|Q_{jJ}(e,E)|\le C(|jJ|+\sqrt{eE})\). At scalar zero the tested canonical output is \(O(E)\), and \(f_0=O(E)\). Nonzero-spin square-root endpoints are integrable. The scalar mass domain of \(x\) follows from its equation, as in (S7)–(S9); no bounded mass functional on the full Hilbert space is assumed. These estimates also justify the mixed form in (E2). For a censored input, (E3) follows from its actual canonical modular completion and ordinary thermal expansion, not from interchanging the pairing with a divergent spectral continuation.
+
+### Positive test on the exterior cone
+
+Fix \(y\in(1/2,3/4)\), put \(y_*=4/5\), and fix
+
+\[
+0<h<\beta-\alpha,\qquad \alpha=2\pi y,\quad \beta=8\pi/5.
+\]
+
+Use the positive normalized periodic Poisson kernel
+
+\[
+p_h(x)=\frac{\sinh h}{\cosh h-\cos(2\pi x)},\qquad -\tfrac12\le x\le\tfrac12,
+\qquad \widehat p_h(j)=e^{-h|j|},\quad p_h(0)=\coth(h/2).
+\tag{E4}
+\]
+
+The Fourier identity follows by summing \(1+2\sum_{j\ge1}e^{-hj}\cos(2\pi jx)\), an absolutely convergent geometric series. For \(S(x+iv)=x'_v+iY_v\), where \(x'_v=-x/(x^2+v^2)\) and \(Y_v=v/(x^2+v^2)\), define the exact crossing coordinates
+
+\[
+U_{v,j}(E)=\int_{-1/2}^{1/2}p_h(x)
+\left[\sqrt v\,e^{-2\pi vE+2\pi ijx}
+-\sqrt{Y_v(x)}e^{-2\pi Y_v(x)E+2\pi ijx'_v(x)}\right]dx.
+\]
+
+Reflection in \(x\) makes these coordinates real and even in \(j\). Let \(\tau(v)=U_{v,0}(0)\), and set
+
+\[
+f=U_y-\frac{\tau(y)}{\tau(y_*)}U_{y_*}.
+\tag{E5}
+\]
+
+Every transformed height exceeds \(y_*\): for \(v\in[1/2,3/4]\) its minimum over the full period is at least \(12/13\), while for \(v=4/5\) it is \(80/89\). In particular \(\tau(y_*)<0\). The [thermal null identity](low-band-kernel.md#two-fixed-thermal-crossing-nulls), or the direct modular calculation used in (E3), gives \(f_0(0)=0\), \(Af=0\) and \(Pf=0\). Each thermal point has scalar half moment
+
+\[
+\sqrt v\int_0^\infty E^{-1/2}e^{-2\pi vE}dE=1/\sqrt2,
+\]
+
+so its crossing difference has zero \(g\)-moment. The periodic Poisson kernel is smooth, positive and bounded. The exponential energy decay, scalar zero and physical endpoint estimates therefore give the same ordinary full-spin null domain, without requiring compact angular support.
+
+The direct Fourier transform and the uniform transformed-height bound give, on the entire physical cone,
+
+\[
+f_j(E)=\sqrt y\,e^{-\alpha E-h|j|}+\mathcal E_j(E),
+\qquad |\mathcal E_j(E)|\le C_{y,h}e^{-\beta E}.
+\tag{E6}
+\]
+
+Since \(|j|\le E\), the leading term is at least \(\sqrt y\,e^{-(\alpha+h)E}\). The positive gap \(\beta-\alpha-h\) consequently supplies a fixed \(B_0(y,h)\) such that
+
+\[
+\boxed{f_j(E)\ge\tfrac12\sqrt y\,e^{-\alpha E-h|j|}>0
+\quad\text{for every integer }j\text{ and }E\ge\max(B_0,|j|).}
+\tag{E7}
+\]
+
+This positivity is uniform through every spin edge, including \(E=|j|\). Hence \(f_H\) is strictly positive on every exterior continuum sector for all sufficiently large \(a\), uniformly in the prescribed cutoff-ratio interval. Gaussian Fourier decay would not yield (E7) from the same remainder estimate: its spin suppression is faster than the remainder envelope at the physical edge.
+
+### Evaluation on the actual finite source
+
+For the vacuum list, write
+
+\[
+V_f(a)=f_0(-a)-f_1(1-a)-f_{-1}(1-a)+f_0(2-a).
+\]
+
+Its value for one crossing \(U_v\), \(v=y\) or \(y_*\), is exactly
+
+\[
+\begin{aligned}
+V_{U_v}(a)=\int_{-1/2}^{1/2}p_h(x)\big[&
+\sqrt v\,e^{2\pi av}|1-e^{-2\pi v+2\pi ix}|^2\\
+-&\sqrt{Y_v(x)}e^{2\pi aY_v(x)}
+|1-e^{-2\pi Y_v(x)+2\pi ix'_v(x)}|^2\big]dx.
+\end{aligned}
+\tag{E8}
+\]
+
+The transformed height has its unique maximum at \(x=0\), with
+
+\[
+Y_v(x)=v^{-1}-v^{-3}x^2+O(x^4).
+\]
+
+The multiplying amplitude is smooth and strictly positive at zero. Substitution \(x=t/\sqrt a\) and one-dimensional Laplace asymptotics give
+
+\[
+V_{U_v}(a)
+=-\frac{p_h(0)v}{\sqrt{2a}}
+(1-e^{-2\pi/v})^2e^{2\pi a/v}(1+O(a^{-1})).
+\tag{E9}
+\]
+
+The direct term has only exponential rate \(2\pi v<2\pi/v\). The coefficient follows from \(\sqrt{Y_v(0)}=v^{-1/2}\) and the Gaussian integral \(\sqrt{v^3/(2a)}\). A fixed neighborhood of zero supplies a dominating Gaussian after scaling, and its compact complement has a strict height loss. Smoothness and evenness give the stated relative remainder. Since \(y<y_*\), the balancing term in (E5) has smaller transformed-vacuum rate \(2\pi/y_*\); (E9), with \(v=y\), therefore also gives the leading asymptotic for \(V_f(a)\).
+
+The prescribed pair has \(E_0=a/100\) and spins \(\pm K\), \(K=31a/100\). For every positive energy \(E\), the integral formula bounds \(|f_j(E)|\le C e^{-\alpha E}\) uniformly in \(j\), including censored inputs with \(|j|>E\). Its two direct evaluations are consequently \(O(e^{-\alpha a/100})\). The preprocessed theta list has \(O(a)\) entries with bounded multiplicity and \(E\ge0\), and every evaluation is bounded by a fixed constant. Its total contribution is \(O(a)\), uniformly in \(\kappa\). These errors are exponentially negligible relative to (E9). Equation (E3) proves
+
+\[
+\boxed{
+\sum_j\int_{\max(b,|j|)}^\infty
+f_j(E)q_{b,j}(E)\frac{dE}{w_j(E)}
+=\frac{p_h(0)y}{\sqrt{2a}}
+(1-e^{-2\pi/y})^2e^{2\pi a/y}
+(1+O(a^{-1}))>0.}
+\tag{E10}
+\]
+
+The expansion holds uniformly over all admitted \(b=\kappa a\), however small \(H_b\) is: the exact cancellation (E2) precedes the large-charge estimate. Every pairing at each finite cutoff is convergent even if the inverse coefficient is large. Adding the surviving theta atoms and the two censored direct atoms to the observable gives exactly \(-V_f(a)\), with the same leading asymptotic. This alternative bookkeeping does not change the continuum-only statement (E10).
+
+### Diagnostic scope
+
+The weight is strictly positive on the entire exterior cone, and its actual continuum pairing is strictly positive. It consequently gives a positive observable of the prescribed response, but cannot certify a negative continuum sector. Its exponential scale \(2\pi a/y\) is set by the transformed vacuum, far above the low-band packet exponent \(4\pi a\sqrt\kappa\). It is not a controlled approximation to a boundary-localized response.
+
+The same conclusion holds for a fixed finite combination of distinct crossing heights in \((1/2,3/4)\), balanced at \(4/5\) with this angular kernel, whenever its slowest nonzero coefficient is positive. That smallest height controls the eventual scalar tail and has the largest transformed-vacuum rate. Choose \(h\) smaller than the gap between that direct rate and every other direct or balancing rate. Equations (E6)–(E7) then give a positive full-spin exterior tail, while (E8)–(E10) give a positive actual pairing. Charge-dependent coefficients or heights, or observables with cancellations on the Cardy energy scale, require another estimate. This fixed-test diagnostic neither settles those possibilities nor extracts a continuum sign from inverse-energy amplification.
+
 ## Verification
 
 The exact Schur identity and interior derivative were independently reconstructed. A separate endpoint derivation established the integer-spin expansion through order \(\delta\), its differentiated form, the old- and new-sector solution changes, and the distinct scalar zero-endpoint behavior. The threshold mass-functional domain and its multiplier derivatives received independent checks. The lead independently checked the full temporary proof, including the explicit atom-preprocessing jump and the two small-band kernel signs, and separately reconstructed the bordered finite increment and its inverse criterion. Complete-file review accepted that transcription. The fixed-source, small-cutoff corollary and its passage to remote finite anchors were then independently checked by both the lead and the endpoint reviewer. A final prose correction distinguishes this negative small-cutoff conclusion from the unresolved proportional-cutoff regime.
@@ -2027,3 +2188,5 @@ The full scalar first-action proof was independently reconstructed by the lead a
 The fixed-nonzero-spin theorem received independent checks of the global Gaussian variation error, the null-product cancellation, energy collapse, phase linearization and the exact central coefficient. A separate reciprocal-sum audit checked both signs of the Poisson index, the periodic mean and discrepancy, the scaled variation estimate, and absolute summability of the symmetric shifted branch at resonance. The lead read the complete durable proof, and complete-file review accepted (C1)–(C33), including the boundary-strip ratio and the fixed-output-spin quantifier. Artifact, relative-link, heading-link, equation-reference, display-spacing, heading-nesting and whitespace checks passed; no temporary proof dependency remains.
 
 The extension through the Gaussian spin range received independent checks of the weighted source variation, uniform phase reduction and every growing-spin occurrence in the reciprocal sum. The cited finite-modulus Weil bound was inspected directly, and its full auxiliary remainder was reconstructed with both index signs. Separate reviews accepted the positive Hecke average, exact arithmetic-progression selection, Selberg transfer and explicit approach to the Eisenstein pole. The lead read the complete durable (D1)–(D37), and two independent reviewers accepted the full integration, including the one-log bound and the all-spin boundary ratio. Final wording distinguishes scalar \(K\) from its rank-one-corrected action \(R\). Scoped artifact, relative-link, equation-reference, display-spacing, heading-nesting and whitespace checks passed; all 137 equation tags are unique. No inverse response or repaired-continuum sign follows from this first-action estimate.
+
+The actual-exterior observable was independently reconstructed and accepted before integration. The lead accepted the complete temporary proof, and a separate reviewer accepted the full durable (E1)–(E10), including the exact inverse cancellation, scalar threshold and theta-atom bookkeeping, censored thermal pairing, absolute domain, positive Poisson weight through every spin edge and transformed-vacuum coefficient. Review also checked uniformity over admitted cutoffs without a lower bound on the compatibility denominator and the fixed finite-family qualification. The scoped check passed 11 input hashes, one Markdown file, fourteen relative links, eight Python syntax parses and fourteen JSON parses. All 147 equation tags are unique; both new dependency heading links, equation references, display spacing, heading nesting and whitespace passed. The conclusion is a positive weighted observable of the actual exterior continuum, with no pointwise positivity or negative-continuum witness.
