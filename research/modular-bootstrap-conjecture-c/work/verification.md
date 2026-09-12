@@ -171,6 +171,8 @@ The [growing-modulus note](growing-modulus-route.md) received an independent ful
 
 The [individual graded-spin note](graded-spin-saddle-route.md) received full independent analytic review and a separate written cycle-algebra check. The lead read the complete artifact. Reviews accepted the complex cold-image remainder before differentiation, exact mean saddle, unit-prefactor angular bound, uniform local convolution and the full Fourier-inverted cycle estimate. Small degrees are explicitly handled in the long-cycle bound. The exponential degree range retains the actual mass, mean and variance; no vacuum asymptotic is raised to an uncontrolled power. The theorem concerns individual total spin, and uses no integer multiplicity.
 
+The [explicit row-compensation note](row-compensation-route.md) received complete independent mathematical review, a separate exhaustive low-band review and an additional boost-algebra check. The lead read the full artifact. These checks accepted the algebraic fields, exact chiral rows, mixed count and six low-energy coefficients. The lead then proposed testing the correction against the full unreplaced background completion at its first negative target. Two reviewers accepted the resulting all-index exclusion and transport argument. The half-background base has coefficients in \(\tfrac1{16}\mathbb Z\), rather than \(\tfrac14\mathbb Z\); that corrected arithmetic is explicit. The combined negative test requires no prior extraction at \((1,1)\).
+
 ## Numerical experiment
 
 The reproducible [script](elliptic-witness.py) and [saved JSON](elliptic-witness.json) use the Python standard-library decimal module at 90-digit precision. The [experiment note](elliptic-witness.md) gives the invocation, derivative normalization, and scope.
@@ -280,6 +282,8 @@ Before the thirteenth continuation's final row-overlap batch, the complete artif
 Before the fourteenth continuation's growing-modulus batch, all 11 fixed input hashes, five batch Markdown files and 267 relative links passed, with seven Python syntax checks and thirteen JSON parses. Synthesis review retained both limits in the equipartition statement. The five-path batch excludes the concurrent individual-spin, row-compensation and signed-radial artifacts, and changes no retained executable, numerical output, fixed input or instruction.
 
 Before the fourteenth continuation's individual-total-spin batch, all 11 fixed input hashes, five batch Markdown files and 271 relative links passed, with seven Python syntax checks and thirteen JSON parses. Independent synthesis review accepted all normalization, compact-domain and degree-range statements. The five-path batch excludes concurrent compensation and signed-resummation notes and changes no retained executable, numerical output, fixed input or instruction.
+
+Before the fourteenth continuation's explicit-compensation batch, all 11 fixed input hashes, six batch Markdown files and 279 relative links passed, with seven Python syntax checks and thirteen JSON parses. Synthesis review restricted the strict winding bound to the first block and retained the separate spectator arithmetic. The six-path batch includes the original overlap note's cross-reference, excludes the signed-resummation artifact, and changes no retained executable, numerical output, fixed input or instruction.
 
 ## Limit
 

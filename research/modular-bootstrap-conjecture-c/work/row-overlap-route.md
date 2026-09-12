@@ -138,6 +138,8 @@ Arbitrary signed mixtures are different. The variation \((b,\ell,r)\mapsto(b+t,\
 
 For example, the aggregate weights \(b=K^2/2\) and \(\ell=r=-K(K+1)/2\) satisfy (11) and give \([P]_{11}=K^2>0\). This is an algebraic illustration of the permitted compensation, not a construction of a positive full spectrum. The identity does not bound \(b\), establish the required low-charge isolation for an arbitrary family, or control other primary coefficients.
 
+The subsequent [explicit compensation](row-compensation-route.md) realizes the signed overlap using four algebraic Narain seeds with both complete chiral rows cancelling. It contributes \(+4\) at \((1,1)\), but its exact low spectrum has negative scalar coefficients. A separate application proves a negative primary shrinking-test limit when this correction is added with positive weight to the unreplaced uniform background completion. These results supply an actual compensating ingredient and exclude that specified combined construction; the general overlap freedom above remains.
+
 ## Scope and verification
 
 The result identifies an order-\(K^2\) mixed charge requirement that is invisible to cancellation of the separate chiral rows. It obstructs seed strategies with insufficient mixed contributions when the finite or distributional hypotheses above hold. It does not establish those hypotheses for the full background family or rule out additional modular corrections.
