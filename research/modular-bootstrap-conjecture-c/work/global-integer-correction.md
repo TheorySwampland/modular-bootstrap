@@ -1,10 +1,12 @@
 # Global integer correction
 
-Date: 12 September 2026. Scope: Conjecture C and the exact spectrum class in [ENTRY.md](../ENTRY.md) and [the statement](../input/statement.md). This note gives necessary conditions and obstructions for turning a positive modular reference into a discrete integer spectrum. It does not supply a positive modular high-gap reference, construct an admissible counterexample, or prove C.
+Date: 13 September 2026. Scope: Conjecture C and the exact spectrum class in [ENTRY.md](../ENTRY.md) and [the statement](../input/statement.md). This note gives necessary conditions, obstructions and a conditional exact construction for turning a positive modular reference into a discrete integer spectrum. It does not supply a positive modular high-gap reference, construct an admissible counterexample, or prove C.
 
 The main result is an order restriction on any two exact spectra above the threshold \(a=(c-1)/12\): unless their total dimension distributions agree, their cumulative primary counts differ with both signs arbitrarily far out in energy. A second result bounds the thermal error that bounded dimension shifts can repair. A third tests a specific infinite-dimensional Newton mechanism: its energy derivative is compact and fails surjectivity onto the analytic Banach completion of its own residual span. A fourth constructs exact modular packets that tend to zero in every fixed modular Sobolev norm while retaining nonzero negative primary mass on a fixed energy interval. This last result applies near a positive continuous threshold reference and does not assume the missing high-gap reference.
 
 The first two statements use exact thermal modularity and positivity. They do not require parity, OPE, a uniform twist gap, or finite character blocks. Integrality is not assumed for a reference; this makes the restrictions applicable before a proposed integer conversion. Full modularity is retained wherever an exact reference or target is assumed.
+
+The [moment-matched construction](#moment-matched-integer-construction) gives a separate conditional positive result. Quantitative local quadrature capacity, uniform doubling and a positive tail envelope permit an exact shell construction with unit-weight atoms. Every finite correction is fully modular; its completed outputs converge in absolute thermal variation. The initial capacity and reference positivity have not been verified for the proportional-gap family, so this does not construct an admissible counterexample.
 
 ## Exact vacuum cancellation
 
@@ -677,11 +679,309 @@ This does not exclude an inverse theorem for specially constrained residuals, a 
 
 The inverse Bessel normalization, scattering-compatible Plancherel coefficient, spectral Sobolev estimate, fixed-interval variation limits and perturbation lower bound were independently checked. The full scalar primitive argument and all-spin thermal variation estimate were included to distinguish an ordinary signed spectral measure from a merely formal inverse. The versioned external sources above were inspected on 12 September 2026; DLMF was version 1.2.7, released 15 June 2026. No finite-jet computation or numerical positivity extrapolation enters the propositions proved here.
 
+## Moment-matched integer construction
+
+The following theorem gives a conditional construction in the complete torus class. It uses the proved finite-measure inverse and selected denominator to complete each finite moment-matched cell exactly, while a quantitative positive reserve controls every later output. The reserve and initial quadrature capacity are assumptions, not consequences of positivity alone. No such complete reference has been verified for the conjecture-violating gap.
+
+### Convention and retained input
+
+Write shifted energy as \(E=\Delta-a\), with \(a=(c-1)/12\), and spin as \(J\). The uncensored input region is \(E\ge |J|\). Put
+
+$$
+w_0(E)=E,\qquad w_J(E)=\sqrt{E^2-J^2}\ (J\ne0),\qquad d\mu_J=dE/w_J.
+\tag{Q1}
+$$
+
+The full kernel is the canonical \(Q\) of the [low-band note](low-band-kernel.md), its positive rank-one modification is \(R=Q+12gg^*\), and \(g\) has scalar component \(\sqrt E\) and all other components zero. An ordinary measure is represented by \(f\,d\mu\) when it has numerator \(f\). The scalar threshold row is
+
+$$
+\mathfrak a(\sigma)=-\sigma_0((0,B))+
+\sum_{0<|J|<B}2d(|J|)\sigma_J([|J|,B)).
+\tag{Q2}
+$$
+
+Write \(\mathcal L_B=\{(E,J):0<E<B,\ |J|\le E\}\) for the full low band. The scalar atom at \(E=0\) is separate and is excluded from these measure spaces. The retained [finite-measure inverse](low-band-kernel.md#finite-measure-inverse) and [denominator selection](low-band-kernel.md#quantitative-denominator-selection) give, at selected \(B=b_N\in[N+3/8,N+5/8]\),
+
+$$
+P_B=I+R_{\mathcal L_B\mathcal L_B},\qquad
+\|P_{B,\mathcal M}^{-1}\|\le e^{CB},\qquad
+|H_B|=|\mathfrak a(P_B^{-1}g)|
+\ge e^{-CB^5\log(2+B)}.
+\tag{Q3}
+$$
+
+The norm bound holds in ordinary and divisor-weighted total variation as well as in the retained Hilbert space. Constants may change from line to line. All kernels and completions below use the ordinary compact-seed Poincaré prescription of the existing notes. No analytic continuation of an infinite aggregate seed is asserted.
+
+### A moment-cancelled shell and its exact completion
+
+Fix an integer input spin \(J\), an interval \(I=[L,U]\) with \(L\ge\max(2,|J|)\), and \(0<U-L=\ell\le1\). For an integer \(k\ge0\), let \(\nu\) be a finite real signed measure on \(I\) with
+
+$$
+\int_I E^r\,d\nu(E)=0\qquad(0\le r\le k).
+\tag{Q4}
+$$
+
+Take a selected cutoff \(B>U\). For the approximation argument choose the Bernstein ellipse of \(I\) with parameter
+
+$$
+\varrho=1+\frac1{4(1+\ell)}.
+\tag{Q5}
+$$
+
+It stays within distance \(\ell(\varrho-1)/2\le1/8\) of \(I\). Thus, throughout the ellipse, \(|\operatorname{Im}\sqrt{E\pm J}|\le1\), including when the interval starts at the input edge. The square-root scalar rank term is analytic there because \(L\ge2\). The higher part of the [exact input kernel](low-band-kernel.md#quantitative-denominator-selection) is a sum of products of cosines,
+
+$$
+2\sum_{s\ge1}\frac{S(j,J;s)}s
+\left[
+\cos\!\left(\frac{2\pi}{s}\sqrt{e+j}\sqrt{E+J}\right)
+\cos\!\left(\frac{2\pi}{s}\sqrt{e-j}\sqrt{E-J}\right)-1
+\right].
+\tag{Q6}
+$$
+
+The entire power-series interpretation makes this independent of square-root branch choices. On the physical output cone \(|j|\le e\), use \(|S(j,J;s)|/s\le1\) and
+
+$$
+|\cos u\cos v-1|
+\le C\min(1,|u|^2+|v|^2)e^{|\Im u|+|\Im v|}.
+\tag{Q7}
+$$
+
+The ellipse bounds give \(|\operatorname{Im}u|+|\operatorname{Im}v|\le C\sqrt e/s\) and \(|u|^2+|v|^2\le CeB/s^2\). Consequently the sum in (Q6) is bounded by
+
+$$
+Ce^{C\sqrt e}\sum_{s\ge1}\min(1,eB/s^2)
+\le C\sqrt{eB}\,e^{C\sqrt e}.
+\tag{Q8}
+$$
+
+The central Kloosterman-zeta coefficient is independent of \(E\) and vanishes after integration against \(\nu\), by its zero mass. The rank term obeys the same bound. To justify the approximation explicitly, map \(I\) to \([-1,1]\), and put \(z=(\zeta+\zeta^{-1})/2\). A function bounded by \(M_{\rm ell}\) on the ellipse becomes a symmetric analytic Laurent series on \(\varrho^{-1}<|\zeta|<\varrho\). Cauchy estimates bound its degree-\(n\) Chebyshev coefficient by \(2M_{\rm ell}\varrho^{-n}\). Summing the tail after degree \(k\) bounds the uniform approximation error on \(I\) by \(2M_{\rm ell}\varrho^{-k}/(\varrho-1)\). Approximate the higher kernel and rank term this way and use (Q4). Since \((\varrho-1)^{-1}=4(1+\ell)\), this proves the uniform numerator estimate
+
+$$
+|(R\nu)_j(e)|
+\le C\varepsilon\sqrt e\,e^{C\sqrt e},\qquad
+\varepsilon=\|\nu\|_{\rm TV}(1+\ell)\varrho^{-k}\sqrt B.
+\tag{Q9}
+$$
+
+This is a numerator bound; the ordinary density is obtained by dividing by \(w_j(e)\), with its integrable edge singularity. No absolute summation of uncancelled central coefficients is needed here.
+
+Put \(r=(R\nu)|_{\mathcal L_B}\), \(u=P_B^{-1}r\), \(y=P_B^{-1}g\), and define
+
+$$
+\eta=-\frac{\mathfrak a(u\,d\mu)}{H_B},\qquad
+\sigma=\nu-u\,d\mu-\eta y\,d\mu.
+\tag{Q10}
+$$
+
+Here and below the conventional abbreviated row on a numerator means its associated ordinary measure. The finite-measure inverse formula and zero mass of \(\nu\) give
+
+$$
+P_{B,\mathcal M}\sigma=\nu-\eta g\,d\mu,
+\qquad \mathfrak a(\sigma)=0.
+\tag{Q11}
+$$
+
+Complete \(\sigma\) by the ordinary [compact-seed Poincaré operation](spinning-seed-route.md). It has no induced scalar threshold atom because its row in (Q11) is zero. Add the reduced modular constant
+
+$$
+\frac{\eta+12m_g(\sigma)}{\sqrt2},\qquad
+m_g(\sigma)=\int g\,d\sigma.
+\tag{Q12}
+$$
+
+Indeed a continuum numerator \(\gamma g\) represents the reduced constant \(\gamma/\sqrt2\). Denote the resulting modular spectral correction by \(C_B(\nu)\). Its complete restriction to \(0<E<B\) is exactly \(\nu\), while its exterior numerator is
+
+$$
+q_{C_B(\nu),j}(e)=(R\sigma)_j(e)+\eta g_j(e),
+\qquad e>B.
+\tag{Q13}
+$$
+
+It has no vacuum change and no scalar threshold atom. Its exterior has no new atoms. Its only direct atoms are those of \(\nu\), which lie strictly below \(B\). Backward seed corrections are allowed; their total modular output on the old band is exactly zero outside the prescribed \(\nu\).
+
+The retained Hilbert-to-measure and smoothing estimates, applied first to \(r\) and then to \(y\), give
+
+$$
+\|u\|_H+\|u\,d\mu\|_c+|\mathfrak a(u\,d\mu)|
+\le\varepsilon e^{CB},\qquad
+\|y\|_H+\|y\,d\mu\|_c\le e^{CB}.
+\tag{Q14}
+$$
+
+The \(c\)-subscript denotes divisor-weighted total variation. Combining these with (Q3), and using the physical compact-input bound for the correction \(\sigma-\nu\), yields
+
+$$
+|\eta|+\|\sigma-\nu\|_c+
+|\eta+12m_g(\sigma)|
+\le \varepsilon e^{CB^5\log(2+B)},
+\tag{Q15}
+$$
+
+$$
+|q_{C_B(\nu),j}(e)|
+\le\varepsilon e^{CB^5\log(2+B)}
+\sqrt e\,e^{C\sqrt e},\qquad e>B,\quad |j|\le e.
+\tag{Q16}
+$$
+
+For (Q15), \(m_g(\nu)\) is itself small by Chebyshev approximation of \(\sqrt E\). All constants are source-independent. This lemma was independently checked, including the scalar normalization and ordinary measure domain.
+
+### Equal-weight quadrature input
+
+The external input is [Gilboa–Peled, *Chebyshev-type Quadratures for Doubling Weights*, arXiv:1507.01505v2, Theorem 1.1, printed page 3](https://arxiv.org/pdf/1507.01505v2), inspected on 13 September 2026. The arXiv version stamp is 17 June 2017; the served manuscript title page is dated 3 August 2018. For a doubling weight \(w\) on \([-1,1]\), the theorem bounds the node threshold above which every prescribed integer node count admits degree-\(k\) equal-weight quadrature by \(C(D)\) times total mass divided by the smallest mass of a window of radius \(\sqrt{1-x^2}/k+1/k^2\). Repeated nodes are allowed and give integer multiplicity here.
+
+For a cell \(I=[L,U]\), let \(z\) be its affine coordinate in \([-1,1]\), and define the physical resolution interval
+
+$$
+W_{I,k}(z)=I\cap
+\left[L+\frac\ell2(1+z)-\frac\ell2\Delta_k(z),
+L+\frac\ell2(1+z)+\frac\ell2\Delta_k(z)\right],
+\quad
+\Delta_k(z)=\frac{\sqrt{1-z^2}}k+\frac1{k^2}.
+\tag{Q17}
+$$
+
+If the actual cell mass is the integer \(M\) and
+
+$$
+\inf_{z\in[-1,1]}\mu(W_{I,k}(z))\ge C(D),
+\tag{Q18}
+$$
+
+then the theorem applies with exactly \(M\) nodes, each of weight one. This is a sufficient absolute local-mass condition. It is not asserted to be a necessary condition for all possible quadrature constructions.
+
+### Conditional theorem
+
+**Theorem.** Fix \(c>1\) and \(a=(c-1)/12\). Suppose an exactly \(S,T\)-modular, all-temperature positive ordinary reference at this \(c\) has a unique unit vacuum, no nonvacuum chiral primary, and nonvacuum spectral measure
+
+$$
+\mu^{\rm ref}=\mu^{\rm at}+\sum_J\rho^{\rm ref}_J(E)\,dE,
+\qquad \operatorname{supp}\rho^{\rm ref}_J=[L_J^0,\infty),
+\quad L_J^0=\max(b_0,|J|),\quad b_0\ge2.
+\tag{Q19}
+$$
+
+The atomic measure \(\mu^{\rm at}\) is already locally finite with positive integer weights. It may contain physical censored atoms or any other fixed strictly nonchiral atoms; these are retained as a fixed summand. The continuum is locally integrable, positive almost everywhere in its support, and obeys the following quantitative hypotheses.
+
+* Choose an absolute \(C_0>0\) at least as large as the coefficient of \(\sqrt e\) in the exponent in (Q16). There are \(m>0\) and a fixed calibration height \(E_*\ge b_0\) such that its numerator satisfies
+
+$$
+q^{\rm ref}_j(e)=w_j(e)\rho^{\rm ref}_j(e)
+\ge m\sqrt e\,e^{C_0\sqrt e}
+\qquad(e\ge\max(E_*,L_j^0)).
+\tag{Q20}
+$$
+
+* There is a fixed doubling constant \(D\) such that the restriction of \(\rho_J^{\rm ref}(E)dE\) to every cell \([L,U]\), \(L\ge L_J^0\), \(1/2\le U-L\le1\), becomes a doubling weight of constant at most \(D\) after affine rescaling. Its mass on every half interval \([L+1/2,L+1]\) is at least four.
+
+* For the degree function
+
+$$
+T(L)=3+\max(E_*,L),\qquad
+k(L)=\left\lceil K T(L)^5\log T(L)\right\rceil,
+\tag{Q21}
+$$
+
+every such cell satisfies
+
+$$
+\inf_z\mu^{\rm ref}_J(W_{I,k(L)}(z))
+\ge 2C(2D).
+\tag{Q22}
+$$
+
+Here \(K\) is a sufficiently large finite constant depending only on \(m\), the reference thermal mass at \(t=1\), and the universal constants in (Q3)–(Q16). In particular, it is fixed before (Q22) is tested, and does not grow during the construction.
+
+Then there exists an exactly modular, discrete locally finite positive integer primary spectrum at this \(c\), with the same vacuum and with gap at least the reference gap. It satisfies all-temperature convergence and has no nonvacuum chiral primary.
+
+### Construction and proof
+
+**Proof.** Maintain one unprocessed front \(L_J\) for each integer spin, initially \(L_J^0\). Choose a spin with minimal front \(L\) and process it; break ties deterministically. At every finite stage, the density on the unprocessed set will lie between \(3/4\) and \(5/4\) of \(\rho^{\rm ref}\), while processed cells contain only their new integer atoms together with the original atomic measure.
+
+Choose \(U\in[L+1/2,L+1]\) so that the current continuum mass \(M\) on \([L,U]\) is an integer. This is possible by continuity of the mass function: take the ceiling of the mass through \(L+1/2\), and use the remaining half interval, which has current mass at least three. An integer at the first endpoint is also allowed. Condition (Q22) and the invariant density comparison imply (Q18) for the current density: its doubling constant is at most \((5/3)D<2D\) and its window masses are at least \(3/4\) of the reference masses. Hence degree-\(k(L)\) equal-weight quadrature with exactly \(M\) nodes exists. Let
+
+$$
+\nu=\sum_{i=1}^M\delta_{E_i}
+-\rho_J^{\rm current}(E)\,\mathbf 1_{[L,U]}dE.
+\tag{Q23}
+$$
+
+It satisfies (Q4), has total variation \(2M\), and replaces only the continuum, retaining the original atomic measure as a fixed summand.
+
+Take \(N=\lceil\max(E_*,L+1)\rceil\), and use the selected \(B=b_N\). All previously processed cells have left endpoints at most \(L\) and length at most one; hence their entire support lies below \(B\). The new cell also lies strictly below \(B\). Moreover \(B>E_*\) and \(B<T(L)\). Apply the completion \(C_B(\nu)\) above. It changes the complete spectrum below \(B\) exactly by \(\nu\), and is exactly zero on every other spin there and below \(L\) in the current spin. Quadrature nodes may lie at endpoints: the current left endpoint \(L\) can receive further integer weight, in addition to the previous cell’s right-endpoint atoms. Such shared-endpoint additions never remove an atom or change an integer weight to a noninteger weight; each endpoint belongs to at most two cells in its spin. Away from that shared endpoint, previous processed cells are frozen exactly. Until processed, the whole interval below \(E_*\) is unchanged exactly. In particular, its reference density need not have a positive pointwise minimum.
+
+To check positivity outside \(B\), assign this cell the budget
+
+$$
+\delta(L)=\delta_*(2+L)^{-4}.
+\tag{Q24}
+$$
+
+For each fixed unit interval of fronts \([r,r+1]\), there are \(O(r+1)\) cells: there are \(O(r+1)\) admissible spins, and each front advances by at least \(1/2\). Thus \(\delta_*\) can be chosen universally so that the sum of all budgets is at most \(1/8\).
+
+The current cell mass is at most \(5/4\) of the reference mass. Since the reference has finite thermal mass at \(t=1\),
+
+$$
+M\le C_{\rm ref}e^{L+1},\qquad \log(2M)=O_{\rm ref}(1+L).
+\tag{Q25}
+$$
+
+On cells of length between \(1/2\) and one, \(\varrho\ge9/8\). With \(B<T(L)\), the degree (Q21), for sufficiently large fixed \(K\), therefore makes the prefactor on the right of (Q16) at most \(m\delta(L)\). It can simultaneously make the right of (Q15) at most \(\delta(L)\). The former bound and (Q20), which applies throughout \(e>B>E_*\), imply
+
+$$
+|q_{C_B(\nu),j}(e)|\le\delta(L)q^{\rm ref}_j(e)
+\qquad(e>B).
+\tag{Q26}
+$$
+
+The unprocessed continuum consequently stays between \(7/8\) and \(9/8\) of the reference after any number of stages, which is stronger than the invariant used to apply quadrature. The original atomic measure remains a fixed summand; a new node at one of its locations only adds integer weight. New atoms have unit weights, with repeated positions and shared endpoints giving positive integer multiplicities. The vacuum and scalar threshold atom remain fixed exactly.
+
+Every compact energy interval meets finitely many spins and finitely many cells. The minimal front tends to infinity because each chosen front advances at least \(1/2\) and there are finitely many cell starts below a fixed energy. Thus every continuum point is eventually processed, up to irrelevant cell endpoints of Lebesgue measure zero. Once every relevant front has passed strictly above a compact energy threshold, all future corrections vanish exactly on that compact region, including its endpoints.
+
+It remains to justify the full modular limit, not merely compact stabilization. For every \(t>0\), let \(\|\cdot\|_t\) be ordinary total variation weighted by \(e^{-tE}\), summed over all spins. On a cell of width at most one, the direct quadrature and density masses obey
+
+$$
+\|\nu\|_t\le C_t\int_I e^{-tE}\rho_J^{\rm ref}(E)dE.
+\tag{Q27}
+$$
+
+The cell interiors are disjoint within each spin and their density measures give zero mass to the shared endpoints, so these bounds sum to a finite number. The exterior part of each completed output is bounded by (Q26), so its weighted variation sums to at most \((\sum\delta)\|\mu^{\rm ref}_{\rm cont}\|_t\). Hence
+
+$$
+\sum_{\rm cells}\|C_B(\nu)\|_t<\infty
+\qquad\hbox{for every }t>0.
+\tag{Q28}
+$$
+
+Each summand is itself an ordinary exactly modular correction. On compact sets of independent chiral temperatures, the physical cone \(E\ge|J|\) makes an appropriate \(e^{-tE}\) majorant sufficient. Therefore the partition functions converge normally, preserve exact \(S,T\) crossing, and have the claimed all-temperature ordinary spectrum. Compact stabilization proves discreteness and local finiteness. Every new node satisfies \(E_i\ge b_0\), so the gap is preserved together with the fixed original atomic measure. New atoms are uncensored, hence both chiral weights are at least \(a/2>0\). The fixed original atoms were strictly nonchiral by hypothesis. This proves the conditional theorem.
+
+### Convergence of completed outputs
+
+The absolute half-energy variation of the aggregate direct seed sum is generally infinite. The proof does not interchange the ungrouped all-shell seed integral with the Poincaré kernel. It sums the ordinary completed modular output of each finite cell. Equation (Q9) gives moment-cancelled kernel convergence, (Q15) makes the backward continuous seed corrections and modular constants summable, and (Q27)–(Q28) give absolute thermal variation convergence of the complete outputs. Thus the argument specifies the needed grouping and ordinary domain rather than replacing divergent total variation by a formal kernel sum.
+
+### Quantitative start requirement and application limit
+
+A useful sufficient local regularity estimate is
+
+$$
+\mu_J^{\rm ref}(I')\ge A e^{d\sqrt L}|I'|^p
+\tag{Q29}
+$$
+
+for all subintervals \(I'\) of all eligible unit cells, with fixed \(A,d,p>0\) and uniform doubling. The smallest interval in (Q17) has length at least \(1/(4k^2)\). Thus (Q29) implies (Q22) once \(Ae^{d\sqrt L}k(L)^{-2p}\) is sufficiently large. In fact (Q20) already gives a tail version with \(p=1\): since \(w_J(E)\le E\), its ordinary density is at least \(mE^{-1/2}e^{C_0\sqrt E}\), which is at least \(Ae^{d\sqrt L}\) on a unit cell for sufficiently large \(L\) and any fixed \(0<d<C_0\). Thus, assuming uniform doubling, the local-mass budget is affordable eventually at fixed \(c\). This does not verify the first finite interval of cells, and does not independently verify uniform doubling.
+
+The [actual positive-tail theorem](cutoff-response.md#quantitative-positive-tail) supplies a strong numerator lower bound only beyond its proved onset. It does not yet prove the initial proportional reference is positive. The calibration height \(E_*\) may be chosen at that onset; the [conditional linear onset](cutoff-response.md#a-linear-window-for-actual-positivity) would permit \(E_*=O(a)\) if its finite-window positivity premise were proved. No strict pointwise minimum is needed below \(E_*\), since all exterior corrections begin above it. Nevertheless, finite-window nonnegativity by itself supplies neither the absolute local masses (Q22) nor quantitative doubling bounds. For initial \(L=O(a)\) and \(E_*=O(a)\), the required degree is \(O(a^5\log a)\), up to the dependence of \(K\) on the actual reference constants, and the smallest resolution length is of order \(a^{-10}(\log a)^{-2}\). These constants must be controlled before drawing any asymptotic conclusion. For a nonatomic positive cell measure of total integer mass \(M\), no \(M\)-node quadrature can match every polynomial through degree \(2M\): the square of the polynomial vanishing at its nodes is a direct contradiction. Thus a fixed finite first-cell mass cannot give arbitrarily high exact moment order. Conditions (Q20)–(Q22), or a sharper finite initial construction, are substantive hypotheses.
+
+The theorem assumes all retained atoms already have integer weights. The actual [selected limiting constant-anchor family](cutoff-response.md#selected-cutoff-positive-tail) satisfies this atomic requirement: its surviving high atoms are the multiplicity-one censored pair and the integer theta atoms, its scalar threshold is cancelled, and its limiting constant direction is continuous. A finite remote-anchor variant is a different family and may retain a noninteger scalar atom. To apply the theorem to such a variant, a separate finite preprocessing or a quadrature theorem for mixed atomic and continuous input would be needed; the doubling-weight theorem above does not directly cover arbitrary mixed measures.
+
+The conclusion is therefore an exact conditional route from a quantitative reserve to the complete integer class. It does not assert that arbitrary positive continuous modular spectra can be integerized, does not establish the quantitative start hypotheses for the current reference, and gives no unconditional Conjecture C counterexample.
+
 ## Relation to the existing route
 
 The [growing-jet theorem](growing-jet-route.md) proves finite-dimensional right-inverse estimates in a specified derivative range. Its witnesses have finite primary support and do not obey full thermal modularity. Equation (27) identifies why a fixed Banach inverse bound cannot be inferred by simply completing that finite-dimensional target. The cumulative theorem and (19) impose additional exact conditions on an eventual global correction; they are not additional finite jet constraints.
 
-The [shared-schedule criterion](global-primal-reassessment.md) remains a separate route to exact integer compactness with strict chiral support. The chart (21) preserves strict support around a fixed spectrum, but supplies neither such a spectrum nor the shared schedule needed to construct it by compactness.
+The [shared-schedule criterion](global-primal-reassessment.md) remains a separate route to exact integer compactness with strict chiral support. The chart (21) preserves strict support around a fixed spectrum, but supplies neither such a spectrum nor the shared schedule needed to construct it by compactness. Under its explicit reserve hypotheses, the [moment-matched theorem](#moment-matched-integer-construction) instead proves compact spectral stabilization and absolute thermal convergence directly. Its new uncensored atoms have both chiral weights at least \(a/2\); fixed original atoms retain their strict support. The construction is not a bounded smooth transport or an application of the failed surjective Newton chart.
 
 The checked external motivation is [Keller–Maloney, arXiv:1407.6008v1, 22 July 2014, §5 near Equation (104)](https://arxiv.org/html/1407.6008v1), accessed 12 September 2026. That passage asserts a discrete modular completion involving order-one changes of weights. It gives no right-inverse estimate or rounding asymptotic that verifies the mechanisms tested here. This observation concerns the displayed argument, not the impossibility of every completion.
 
@@ -694,3 +994,9 @@ A separate checker independently accepted the bounded-shift thermal obstruction,
 The lead then read the full draft and accepted its proofs. A fresh full-note reviewer independently accepted the cumulative theorem, threshold block, bounded repair estimates, explicit complex-domain bounds, passage from local to global modularity, infinite rank, compactness conclusion and rounding prerequisites. That review requested a clarification distinguishing bounded chart coordinates from bounded physical shifts in (28); the column rescaling justification is now stated there. A delegated source audit also checked the exact Keller–Maloney version, date and attribution. No numerical truncation or finite jet computation is used in these results.
 
 No globally positive modular reference with conjecture-violating gap was produced. The surviving construction problem requires such a reference or an independent primal construction, a quantization obeying the necessary thermal and cumulative conditions, and an exact correction theorem for its actual residual while preserving every spectral requirement.
+
+The moment-matched kernel estimate and ordinary completion were independently checked before integration. Review verified the complex ellipse estimate at input edges, cancellation of the central coefficient by zero mass, the finite-measure inverse, the sign of the threshold correction, the modular constant normalization, and the all-output numerator bound. A separate full construction check accepted the stable doubling and local-mass conditions, prescribed integer node count, calibrated cutoffs, summable positive reserve, local finiteness and absolute thermal convergence of completed outputs. The lead separately checked the complete proof and corrected shared-endpoint wording: a neighboring cell may add further integer weight at its left endpoint, and compact stabilization holds once all fronts pass strictly beyond the compact threshold. The Gilboa–Peled theorem and both recorded dates were checked directly on 13 September 2026.
+
+A fresh independent reviewer then read the complete durable construction and its opening, relation and handoff changes, accepting the proof and actual-family qualification. Scoped checks confirmed that every earlier proof was unchanged, all 29 new equation tags were unique and their references resolved, all local file targets existed, and display and inline delimiters were balanced. No numerical computation was needed.
+
+The new conditional theorem leaves concrete starting data to establish: positivity of the actual finite window, sufficiently large absolute masses at the required quadrature resolutions, and uniform doubling. The limiting reference already has the required integer atomic part; a finite remote-anchor variant need not. No claim that a merely nonnegative continuous reference automatically yields an integer spectrum is made.
