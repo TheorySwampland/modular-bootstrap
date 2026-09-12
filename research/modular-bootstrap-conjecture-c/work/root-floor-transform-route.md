@@ -200,7 +200,7 @@ f_{s,P}(-A)-2f_{s,P}(4\pi-A)+f_{s,P}(8\pi-A)>0.
 \tag{18}
 \]
 
-The coefficientwise lower bound is on nonnegative powers and does not control cancellations at these negative arguments. It cannot replace the reference expectation and hot-vacuum comparison in the linked construction. Nor does it by itself produce roots with a specified small threshold \(r\). Those are the remaining analytic tasks before asserting a growing-degree gap certificate.
+The coefficientwise lower bound is on nonnegative powers and does not control cancellations at these negative arguments. It cannot replace the reference expectation and hot-vacuum comparison in the linked construction. Nor does it by itself produce roots with a specified small threshold \(r\). The subsequent [growing radial certificate](growing-radial-certificate-route.md) supplies those additional estimates in a positive linear degree range, obtaining an eventual coefficient \(1/6-1/30000\), still weaker than the published baseline. The coefficient theorem alone does not imply that bound or Conjecture C.
 
 ## Source and verification
 

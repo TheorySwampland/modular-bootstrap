@@ -279,7 +279,7 @@ $$
 
 Thus roots bounded below by a fixed positive multiple of \(A\), with \(s\) bounded above, retain this positivity for \(d=o(\sqrt A)\), and throughout an explicit sufficiently small \(d/\sqrt A\) range. This is only the primary sign part of the construction. It does not bound the hot vacuum relative to the positive reference expectation at growing degree, or prove that the required roots and Rayleigh expectation have the necessary uniform behavior. Those estimates remain necessary before claiming a growing-degree certificate.
 
-The subsequent [linear root-floor theorem](root-floor-transform-route.md) improves this sufficient condition to \(R_0>2sd\), with a sharp uniform threshold and an explicit coefficientwise lower bound. Roots above a fixed positive multiple of \(A\) then permit a positive linear degree range. That theorem supplies the primary sign; vacuum control is still a separate requirement.
+The subsequent [linear root-floor theorem](root-floor-transform-route.md) improves this sufficient condition to \(R_0>2sd\), with a sharp uniform threshold and an explicit coefficientwise lower bound. Roots above a fixed positive multiple of \(A\) then permit a positive linear degree range. The separate [growing radial certificate](growing-radial-certificate-route.md) supplies uniform Gauss-node estimates and full vacuum control in such a range. It yields an eventual coefficient \(1/6-1/30000\), still weaker than the published baseline.
 
 ## Fixed squeeze and growing polynomial order
 
