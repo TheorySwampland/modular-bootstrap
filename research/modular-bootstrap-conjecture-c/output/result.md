@@ -540,6 +540,15 @@ At \(\kappa=10^{-6}\), the right side is strictly less than \(1-1/2500\), yieldi
 
 This remains weaker than the verified published coefficient \(0.1176008\ldots\). It proves that the signed construction can maintain a positive full vacuum and global primary sign at growing degree. Its degree \(2n+1\) concerns finite derivatives at the two positive temperatures \(s,1/s\); its self-dual odd-Laguerre expansion is generally infinite, with the previously proved convergence. No finite self-dual jet certificate is inferred. For sublinear \(n\to\infty\) with \(\log A=o(\sqrt{An})\), the same construction has \(s\to1\) and \(R\leq A-(1/2-o(1))\sqrt{An}\). Approaching C would require a much smaller \(R/A\), while preserving both signs outside the current estimates.
 
+The [radial-edge construction](../work/radial-edge-route.md) gives a larger explicit improvement within this method. Take \(s=23/20\), \(n=\lfloor A/25\rfloor\), \(z=3681/2500\), and \(q_A(x)=(zA-x)^n\). Define \(R_A=1+\int yq_A^2\,d\nu_{s,A}/\int q_A^2\,d\nu_{s,A}\), then \(Q_A=(R_A-x)q_A^2\) and \(P_A=T_{1/s}Q_A\). A uniform large-degree Laplace argument, with both competing saddles and the unbounded first-moment tail controlled, gives \(R_A/A\to81/100\). Exact rational estimates make the normalized hot vacuum exponentially smaller than the cold norm, with a rate margin exceeding \(191/28750\). The existing coefficient criterion proves the full ray sign, so
+
+\[
+\limsup_{c\to\infty}\frac{G_{\mathrm{torus}}(c)}c
+\leq\frac{181}{1200}.
+\]
+
+This remains weaker than the applicable published bound. For arbitrary fixed \(s>1,z>0,\kappa>0\), \(n/A\to\kappa\), the same repeated-root profile with \(R_A\geq0\), \(R_A=O(A)\), and eventually positive full vacuum must satisfy \(\liminf R_A/A>5/7\). The full hot null bracket has a positive limiting factor, so exponential cancellation cannot evade that parameter restriction. This again concerns the threshold furnished by \(Q_A\leq0\); earlier positivity of the same functional is not excluded. Following the strategic reassessment, further refinements of this repeated-root family are paused.
+
 The [signed resummation note](../work/signed-radial-resummation-route.md) also bounds the specified family. At any fixed \(s>1\), arbitrary signed polynomial profiles with sublinear degree allowances including degree one have sharp leading physical threshold \((1+s^2)a\). Below \((s^2-\epsilon)A\) in the \(x\) variable, every \(D=o(A)\) and a sufficiently small positive linear degree range are excluded. The proof uses a positive reference density on a central interval, interpolation and exponentially controlled tails, without a coefficient sign premise. Separately, for any \(s(A)\to1\), every fixed polynomial degree fails to certify a leading physical gap strictly below \(2a\). An exponential-polynomial differential equation proves that statement even when the vacuum action is degenerate in the leading asymptotic. Neither restriction covers jointly growing degree and coalescing squeeze or the unrestricted radial and mixed spaces.
 
 ## Fourier product formulation and bounded test
