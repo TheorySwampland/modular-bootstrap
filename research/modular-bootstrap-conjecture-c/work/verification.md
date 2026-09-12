@@ -165,6 +165,8 @@ The [spin-graded integer note](graded-integer-route.md) received independent com
 
 The [actual odd radial note](linear-odd-crossing-route.md) received independent complete-artifact and algebra reviews, with a separate check of the two-row and sign-change identities. Review accepted the full null finite difference, low-degree root comparison, all-degree exponential estimate, explicit \(A\geq10000\) threshold and negative margin at the physical scalar label. The lead read the entire proof and directly verified the uniform Laguerre bound against [DLMF 18.14.8](https://dlmf.nist.gov/18.14.E8), accessed 12 September 2026. The Bessel integral evaluates an already odd polynomial and adds no even-moment constraint. The note explicitly leaves general signed radial and mixed functionals open.
 
+The [mixed row note](row-overlap-route.md) received independent derivation and complete-artifact review, followed by a separate distribution-focused review. The lead read the full note. Reviews accepted the four finite charge corners, full primary subtraction, forced lattice sums, separate-axis deficit and signed compensation. For the infinite extension, they checked locally finite oscillator convolution and the shared shrinking-test sequence. The finite head may contain arbitrarily close perturbed endpoints, while the tail must obey the stated vanishing or test-limit condition. Analytic row projection alone is explicitly insufficient.
+
 ## Numerical experiment
 
 The reproducible [script](elliptic-witness.py) and [saved JSON](elliptic-witness.json) use the Python standard-library decimal module at 90-digit precision. The [experiment note](elliptic-witness.md) gives the invocation, derivative normalization, and scope.
@@ -268,6 +270,8 @@ Before the thirteenth continuation's uniform-background batch, all 11 fixed inpu
 Before the thirteenth continuation's spin-and-integer batch, all 11 fixed input hashes, six batch Markdown files and 262 relative links passed, with seven Python syntax checks and thirteen JSON parses. Synthesis review and a separate graded subreview accepted the corrected example normalization and the uniform degree prefix. The six-path batch excludes the frozen linear-odd and row-overlap drafts. No retained executable, saved numerical output, fixed input or instruction changed.
 
 Before the thirteenth continuation's actual-odd batch, all 11 fixed input hashes, five batch Markdown files and 260 relative links passed, with seven Python syntax checks and thirteen JSON parses. Synthesis review added the gap and charge thresholds to the README's coefficient-family description. The five-path batch excludes the row-overlap note and changes no retained executable, saved numerical output, fixed input or instruction.
+
+Before the thirteenth continuation's final row-overlap batch, the complete artifact check passed all 11 fixed input hashes, 77 research Markdown files, 518 relative links, seven Python syntax checks and thirteen JSON parses. Synthesis review explicitly retained the sole unit-charge seed assumption and nonnegative smooth compactly supported corner tests along one sequence. The five-path batch closes the continuation's shared synthesis and handoff; every batch used explicit path lists. No retained executable, saved numerical output, fixed input or instruction changed.
 
 ## Limit
 
