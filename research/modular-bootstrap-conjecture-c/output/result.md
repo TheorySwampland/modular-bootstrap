@@ -1331,9 +1331,39 @@ There is also an explicit finite certificate. For distinct rates, let \(\mathsf 
 
 The identity follows from a finite Cauchy determinant and its Schur complement. The bound is uniform in the cutoff ratio; \(N\) stays fixed during each charge limit. It is not a growth rate in \(a\).
 
-Thus the source itself cannot approximate its inverse in relative Gram energy, and a bounded multiple of its squared norm cannot upper-bound the dual defect. The proved first-action boundary ratio and Gram Rayleigh quotient remain valid. Quantitative amplification rates, the threshold-compatible subtraction and exterior continuum signs still need separate estimates; this result does not exclude every proportional-cutoff construction or produce an admissible spectrum.
+Thus the source itself cannot approximate its inverse in relative Gram energy, and a bounded multiple of its squared norm cannot upper-bound the dual defect. The proved first-action boundary ratio and Gram Rayleigh quotient remain valid.
 
-The boundary-strip estimates control the spin components of this defect uniformly through \(|j|\le L\sqrt a\), for each fixed \(L\). A quantitative upper bound allowing the established amplification is still missing, as are the threshold mass and exterior-column estimates needed for positivity. One global shortcut is excluded: at fixed sufficiently large \(a\), with the reference preprocessing frozen, the actual continuum has no finite-norm Gram representative on all compact energy tests. Scalar translated bumps have uniformly bounded Gram norm but source pairings tending to infinity. This gives no obstruction to a finite representing vector at one chosen proportional cutoff. A separate continued cusp-feature calculation confirms divergence of the naive vacuum assignment, without identifying that divergent sum with the canonical entire kernel.
+The [scalar-subtraction theorem](../work/low-band-kernel.md#amplification-after-scalar-subtraction) strengthens this to
+
+\[
+\inf_{\eta\in\mathbb C}\frac{J_b(r-\eta g_b)}{\|r\|^2}
+\longrightarrow\infty,
+\qquad
+\inf_{\eta\in\mathbb C}\frac{J_b(\delta-\eta g_b)}{\|r\|^2}
+\longrightarrow\infty,
+\]
+
+uniformly over the same cutoff-ratio interval. The infimum is taken at each finite cutoff and allows arbitrary coefficient size and dependence on charge. The normalization is the ordinary squared norm of the original prescribed source. In particular the first assertion applies to the exact threshold-compatible source \(r-\lambda_b g_b\) wherever its compatibility denominator is nonzero, without first bounding \(\lambda_b\).
+
+For the proof, restrict the finite exponential profile to \(M(F)=\int_0^\infty F(t)dt=0\). Its scalar tail half-moment is \(O_F(b^{-3/2})\), whereas a fixed auxiliary exponential \(H\) has a nonzero half-moment of order \(b^{-1/2}\). Subtracting the exact ratio of these moments times the auxiliary thermal null test therefore costs only \(O_F(b^{-1})\) in the finite coefficient vector and makes the low test exactly orthogonal to \(g_b\) at each finite cutoff. Its leading tail energy and source overlap are unchanged. Exact orthogonality, rather than a small moment, removes an arbitrarily large scalar subtraction from the variational pairing.
+
+The functional \(L_{\lambda_\kappa}\) remains unbounded on this zero-integral subspace. If it were bounded, its Riesz representative would have Laplace transform \(1/(\lambda_\kappa-z)-c/z\) on the positive interval of rates. The pole at \(z=\lambda_\kappa\) still contradicts holomorphy. This uses only the algebraic codimension-one condition inside the finite exponential span and assumes no continuity of \(M\) on all of \(L^2\).
+
+There is again an explicit finite certificate. Put \(m_i=1/\alpha_i\), \(A_\Sigma=\sum_i1/\alpha_i\), and \(\mathscr P_N=\prod_i(\lambda_\kappa+\alpha_i)/(\lambda_\kappa-\alpha_i)\). Project \(\mathsf G^{-1}v\) to \(m^Tc=0\) in the \(\mathsf G\) metric. For \(N\ge2\), its attained quotient is
+
+\[
+\mathscr P_N^2-1-
+\frac{[1-(-1)^N\mathscr P_N]^2}{\lambda_\kappa A_\Sigma}
+\ge\left(1-\frac{3}{10\sqrt2\,N}\right)
+\left(\frac{41}{39}\right)^{2N}-1
+\longrightarrow\infty.
+\]
+
+Here the rates can be fixed as \(\alpha_i=\pi+\pi i/[2(N+1)]\). The constrained Cauchy identities follow by rational interpolation; the exact finite-cutoff half-moment correction preserves their limiting quotient. Choose a finite \(N\) first, then take the charge limit. No growth rate in \(a\) follows from this limit order.
+
+Thus scalar threshold subtraction cannot reduce the inverse energy to a bounded multiple of the original source's squared norm. Quantitative amplification rates and exterior continuum signs still need separate estimates; the theorem does not exclude every proportional-cutoff construction or produce an admissible spectrum. The assertion about \(\delta-\eta g_b\) concerns subtraction from the defect itself. The defect of the shifted source is instead \(\delta-\eta(P_b-I)g_b\), and no conclusion about that different quantity is used.
+
+The boundary-strip estimates control the spin components of the unshifted defect \(\delta=(P_b-I)r\) uniformly through \(|j|\le L\sqrt a\), for each fixed \(L\). A quantitative upper bound allowing the established amplification is still missing, as are the threshold mass and exterior-column estimates needed for positivity. One global shortcut is excluded: at fixed sufficiently large \(a\), with the reference preprocessing frozen, the actual continuum has no finite-norm Gram representative on all compact energy tests. Scalar translated bumps have uniformly bounded Gram norm but source pairings tending to infinity. This gives no obstruction to a finite representing vector at one chosen proportional cutoff. A separate continued cusp-feature calculation confirms divergence of the naive vacuum assignment, without identifying that divergent sum with the canonical entire kernel.
 
 The [complete fixed-spin calculation](../work/cutoff-response.md#full-first-action-at-fixed-nonzero-output-spin) supplies the nonzero-output estimate just used. Fix \(j\ne0\) and \(0<\eta_0<\eta_1\), before \(a\to\infty\). Uniformly for \(\eta_0a\le e\le\eta_1a\), the actual preprocessed source obeys
 
@@ -2153,7 +2183,7 @@ For the actual proportional-cutoff source, the [uniform Gaussian-spin estimate](
 
 The [full scalar estimate](../work/cutoff-response.md#actual-first-action) establishes the first such cancellation: its negative leading \(K\)-term is the rank-one piece, and its removal leaves \(O(e^{S_a}\log^2a/\sqrt a)\). This also rules out asking for a fixed exponential saving in the entire first \(K\)-action. The scalar boundary-strip identity estimate for \(P_b\rho_L\) must still be upgraded to control of the inverse on the actual source; it does not supply that upgrade by itself.
 
-The [full-source Gram estimate](../work/low-band-kernel.md#actual-source-gram-rayleigh-estimate) controls the mixed term in the exact inverse identity. The subsequent [thermal null theorem](../work/low-band-kernel.md#thermal-null-test-and-actual-source-amplification) proves that both \(J_b(\rho_L)/\|\rho_L\|^2\) and \(J_b((P_b-I)\rho_L)/\|\rho_L\|^2\) diverge uniformly in the cutoff-ratio interval. A bounded-amplification upper estimate and the proposed asymptotically identity inverse are therefore excluded for this actual source. The proof fixes each finite thermal test before the charge limit and supplies no growth rate. A useful continuation must account for that amplification in the threshold-compatible subtraction and exterior response, or estimate their pointwise cancellation directly. The scalar defect's small ordinary norm cannot replace its dual energy. A fixed global Riesz representative is unavailable; finite-cutoff lifts still exist. No continuum sign or complete-class conclusion has been established.
+The [full-source Gram estimate](../work/low-band-kernel.md#actual-source-gram-rayleigh-estimate) controls the mixed term in the exact inverse identity. The subsequent [thermal null theorem](../work/low-band-kernel.md#thermal-null-test-and-actual-source-amplification) proves that both \(J_b(\rho_L)/\|\rho_L\|^2\) and \(J_b((P_b-I)\rho_L)/\|\rho_L\|^2\) diverge uniformly in the cutoff-ratio interval. The [scalar-subtraction theorem](../work/low-band-kernel.md#amplification-after-scalar-subtraction) further proves \(\inf_\eta J_b(\rho_L-\eta g_b)/\|\rho_L\|^2\to\infty\), so every threshold-compatible coefficient retains the amplification. A bounded-amplification upper estimate and the proposed asymptotically identity inverse are excluded for this actual source. Each proof fixes a finite thermal family before the charge limit and supplies no growth rate. A useful continuation must quantify that amplification and its exterior response, or estimate the pointwise cancellation directly. The scalar defect's small ordinary norm cannot replace its dual energy. A fixed global Riesz representative is unavailable; finite-cutoff lifts still exist. No continuum sign or complete-class conclusion has been established.
 
 The [null-seed concentration bound](../work/null-seed-concentration.md#the-absolute-tail-budget-for-finite-laguerre-degree) also limits one conditioning test: subexponential-degree differential null seeds cannot improve it to an exponential-in-charge certificate through the absolute omitted-tail estimate alone. A proof using the actual residual's cancellations remains outside that bound.
 

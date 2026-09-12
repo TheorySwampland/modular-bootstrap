@@ -486,6 +486,12 @@ Independent full proofs establish the exact thermal crossing null, its scalar-or
 
 Two independent complete durable reviews and the six-path synthesis review accepted R50–R67 and the shared record. The scoped check passed 11 fixed input hashes, six Markdown files, 486 relative links, eight Python syntax checks and fourteen JSON parses; all six added heading links and whitespace passed. The explicit batch follows release of kernel ownership and preserves concurrent temporary investigations, fixed input, instructions, code and data.
 
+## Thirty-fourth continuation: scalar subtraction
+
+The lead and independent reviewers checked the complete scalar-subtraction theorem: exact finite-cutoff half-moment cancellation, bounded finite-basis correction, unchanged source and defect pairings, constrained Laplace/Riesz contradiction, rational Cauchy interpolation and its uniform finite certificate. The scalar coefficient is arbitrary at each cutoff, and every normalization uses the original source's ordinary squared norm. The proof distinguishes subtraction from the defect from the defect of a shifted source. Independent transcription review corrected the dependency range for the mixed estimate. No numerical experiment, divergence rate or continuum-sign claim is used.
+
+Complete durable and independent five-path synthesis reviews accepted R68–R87 and all summaries. Final wording identifies the unshifted boundary defect and the direct inverse-source scope. The scoped check passed 11 fixed input hashes, five Markdown files, 480 relative links, eight Python syntax checks and fourteen JSON parses; all nine added heading links and whitespace passed. The explicit batch follows release of kernel ownership and preserves concurrent temporary investigations, fixed input, instructions, code and data.
+
 ## Limit
 
 Independent agent review and high-precision residuals can detect mistakes but do not replace a complete proof for the full class. The canonical result therefore retains the unresolved status of Conjecture C and does not treat any truncated example as a torus spectrum.
