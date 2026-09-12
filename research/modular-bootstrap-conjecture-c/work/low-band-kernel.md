@@ -8,7 +8,7 @@ This note proves that the low-band equation is a rank-one subtraction from a str
 \sqrt{\frac{\zeta(3)}{4\pi^2\zeta(2)}}<b_*<\frac14.
 \]
 
-Every cutoff \(b\ge1/4\) is consequently invertible. The constant-response denominator \(\mathfrak a_b(P_b^{-1}g_b)\) has only locally finitely many zeros, so a proportional cutoff can also avoid those zeros. Fixed angular-window thermal nulls prove that both full Hilbert-space inverse norms have lower logarithmic growth rate at least \(4\pi\): \(\liminf_{b\to\infty}b^{-1}\log\|P_b^{-1}\|\ge4\pi\) and the same for \(A_b^{-1}\). Thus even a subexponential full-inverse bound is impossible. The actual preprocessed continuum also has no bounded global Gram representative, although every finite-band Riesz representative exists. For the actual source, its full Gram Rayleigh quotient tends to one, but exact thermal crossing null tests show that both its inverse energy and its dual defect energy grow beyond every fixed multiple of its ordinary squared norm. This amplification is uniform over the prescribed proportional-cutoff interval. It also survives [arbitrary scalar subtraction](#amplification-after-scalar-subtraction), including the exact threshold-compatible inverse source, with the original source squared norm retained as the comparison scale. The [growing thermal family](#quantitative-amplification-from-a-growing-thermal-family) gives the quantitative lower bound \(c a^{\varepsilon_*}\), with \(\varepsilon_*=\log(41/39)/(8\log(2^{15}))\approx0.00060125\), for the source and defect themselves after arbitrary scalar subtraction, normalized by the original source squared norm. Upper inverse-energy bounds and exterior sign estimates remain unresolved. These results do not determine the sign of the repair continuum or prove Conjecture C.
+Every cutoff \(b\ge1/4\) is consequently invertible. The constant-response denominator \(\mathfrak a_b(P_b^{-1}g_b)\) has only locally finitely many zeros, so a proportional cutoff can also avoid those zeros. Fixed angular-window thermal nulls prove that both full Hilbert-space inverse norms have lower logarithmic growth rate at least \(4\pi\): \(\liminf_{b\to\infty}b^{-1}\log\|P_b^{-1}\|\ge4\pi\) and the same for \(A_b^{-1}\). Thus even a subexponential full-inverse bound is impossible. The actual preprocessed continuum also has no bounded global Gram representative, although every finite-band Riesz representative exists. For the actual source, its full Gram Rayleigh quotient tends to one, but exact thermal crossing null tests show that both its inverse energy and its dual defect energy grow beyond every fixed multiple of its ordinary squared norm. This amplification is uniform over the prescribed proportional-cutoff interval. It also survives [arbitrary scalar subtraction](#amplification-after-scalar-subtraction), including the exact threshold-compatible inverse source, with the original source squared norm retained as the comparison scale. The [Laguerre thermal family](#laguerre-thermal-amplification) strengthens the earlier power bound to \(c\exp(2\log(33/31)\Xi(a))\), where \(\Xi(a)=\sqrt{\sqrt a/\log(2\sqrt a)}\), for the source and defect themselves after arbitrary complex scalar subtraction, normalized by the original source squared norm. This excludes every polynomial upper bound for those normalized actual-source inverse energies. Their growth beyond this lower bound and the exterior sign remain unresolved. These results do not determine the sign of the repair continuum or prove Conjecture C.
 
 ## Convention
 
@@ -3044,13 +3044,357 @@ Finally, since \(N(a)\ge\log a/(16\log K_*)-1\),
 
 Combining (R105)–(R108) proves (R88)–(R89), uniformly in the cutoff ratio and the scalar subtraction. Every use of growing \(N\) follows the proved coefficient and analytic error bounds; no fixed-\(N\) asymptotic has been interchanged with this choice.
 
-The claimed rate concerns the prescribed original source squared norm. It includes its scalar-compatible inverse source wherever that coefficient is defined, without bounding the coefficient. Independently growing reserves change the source and remain outside the theorem. This is an inverse-energy lower bound, with no divergence upper bound or sign conclusion for the solved continuum.
+The claimed rate concerns the prescribed original source squared norm. It includes its scalar-compatible inverse source wherever that coefficient is defined, without bounding the coefficient. Independently growing reserves change the source and remain outside the theorem. The following Laguerre construction strengthens this power bound beyond every polynomial. Both results are inverse-energy lower bounds, with no divergence upper bound or sign conclusion for the solved continuum.
+
+### Laguerre thermal amplification
+
+The same prescribed preprocessed censored-pair source admits a stronger lower bound than (R88). No independently growing reserve is added. Retain
+
+\[
+a=\frac{100K_{\mathrm{seed}}}{31},\qquad
+X=\sqrt a,\qquad b=\kappa a,\qquad
+\frac1{400}\le\kappa\le\frac1{200},\qquad
+r=\rho_L,\qquad \delta=(P_b-I)r,
+\]
+
+and define
+
+\[
+C_X=\frac{\kappa^{-1/4}}X,\qquad
+\Xi(a)=\sqrt{\frac{X}{\log(2X)}}.
+\]
+
+There are constants \(c>0\) and \(a_0<\infty\), independent of \(\kappa\), such that every allowed \(a\ge a_0\) satisfies
+
+\[
+\boxed{
+\inf_{\eta\in\mathbb C}\frac{J_b(r-\eta g_b)}{\|r\|^2}
+\ge c\exp\!\bigl(2\log(33/31)\Xi(a)\bigr),\qquad
+\inf_{\eta\in\mathbb C}\frac{J_b(\delta-\eta g_b)}{\|r\|^2}
+\ge c\exp\!\bigl(2\log(33/31)\Xi(a)\bigr).}
+\tag{R109}
+\]
+
+The normalization is the original source's ordinary squared norm. The second assertion concerns subtraction from the defect itself; the defect of \(r-\eta g_b\) is instead \(\delta-\eta(P_b-I)g_b\). Equation (R109) excludes every polynomial upper bound for these normalized inverse energies, including the actual threshold-compatible source wherever its scalar coefficient is defined. It supplies neither an inverse-energy upper bound nor a continuum sign. The proof uses a positive upper bound for the test's Gram energy; no asymptotic equality for that energy is required at the final degree.
+
+#### Laguerre profile and source transform
+
+Fix \(\alpha=5\pi/4\), and set
+
+\[
+L_n(x)=\sum_{k=0}^n\binom nk\frac{(-x)^k}{k!},\qquad
+\ell_n(t)=\sqrt{2\alpha}\,e^{-\alpha t}L_n(2\alpha t),\qquad
+F_n=\ell_n+\ell_{n+1}.
+\tag{R110}
+\]
+
+Rodrigues' formula \(L_n(x)=e^x\partial_x^n(e^{-x}x^n)/n!\) follows by the product rule. Integrating by parts \(n\) times gives orthogonality against polynomials of degree below \(n\), with weight \(e^{-x}dx\), and
+
+\[
+\int_0^\infty e^{-x}L_n(x)x^n dx=(-1)^n n!.
+\]
+
+The leading coefficient of \(L_n\) is \((-1)^n/n!\), so its squared norm is one. Thus the \(\ell_n\) are real orthonormal in \(L^2(0,\infty)\), and \(\|F_n\|_2^2=2\).
+
+Termwise integration of the finite polynomial gives, for \(\Re z>-\alpha\),
+
+\[
+\int_0^\infty e^{-zt}\ell_n(t)dt
+=\sqrt{2\alpha}\frac{(z-\alpha)^n}{(z+\alpha)^{n+1}}.
+\tag{R111}
+\]
+
+Consequently \(M(F_n)=\int_0^\infty F_n(t)dt=0\). On the backward axis, all coefficients of \(L_n(-2\alpha t)\) are nonnegative, so \(F_n(-t)>0\) for \(t\ge0\). With the actual-source constants \(S=4\pi a\sqrt\kappa\), \(A=(1-e^{-2\pi\sqrt\kappa})^2/2\), \(\lambda=2\pi/\sqrt\kappa\), and \(\gamma=\pi/(2\kappa^{3/2})\), its positive source functional is
+
+\[
+\mathcal L_n(\lambda):=\int_0^\infty e^{-\lambda t}F_n(-t)dt
+=\frac{\sqrt{2\alpha}}{\lambda-\alpha}(1+\rho_\lambda)\rho_\lambda^n,
+\qquad
+\rho_\lambda=\frac{\lambda+\alpha}{\lambda-\alpha}\ge\frac{33}{31}.
+\tag{R112}
+\]
+
+This is another finite polynomial integral. The last inequality uses \(\lambda\le40\pi\); its prefactor is bounded above and below by positive constants uniformly in \(\kappa\).
+
+The coefficient formula also verifies
+
+\[
+xL_n(x)=(2n+1)L_n(x)-(n+1)L_{n+1}(x)-nL_{n-1}(x).
+\tag{R113}
+\]
+
+Iteration shows \(\|t^k\ell_n\|_2\le C_k(n+1)^k\) for every fixed integer \(k\ge0\). To obtain absolute moments, use Cauchy–Schwarz with the scaled factor \((1+t/(n+1))^{-2}\), whose integral is \(n+1\). The other factor has norm
+
+\[
+\bigl\|t^k(1+t/(n+1))F_n\bigr\|_2\le C_k(n+1)^k.
+\]
+
+It follows that
+
+\[
+\int_0^\infty t^k|F_n(t)|dt\le C_k(n+1)^{k+1/2},\qquad
+\int_0^\infty t|F_n(t)|^2dt\le C(n+1).
+\tag{R114}
+\]
+
+These constants do not depend on the exponentially large polynomial coefficient sum. For complementary regions, the elementary bound
+
+\[
+|L_n(x)|\le\sum_{k=0}^n\frac{(n|x|)^k}{(k!)^2}
+\le e^{2\sqrt{n|x|}}
+\tag{R115}
+\]
+
+suffices. Compare each term with the \(2k\)-th term of the exponential, using \(\binom{2k}{k}\le4^k\). In particular, \(|F_n(t)|\le C e^{C(n+1)}e^{-\alpha t/2}\) for \(t\ge0\).
+
+For \(k=0,1,2\), positivity on the backward axis and differentiation of (R112) give
+
+\[
+\int_0^\infty t^k e^{-\lambda t}F_n(-t)dt
+\le C_k(n+1)^k\mathcal L_n(\lambda).
+\tag{R116}
+\]
+
+The first two derivatives of \(\log\mathcal L_n\) are \(O(n+1)\) on a fixed slightly larger positive \(\lambda\) interval. Thus these bounds are uniform in the prescribed cutoff ratio and remain relative bounds for the positive backward profile.
+
+#### Analytic thermal height and its full domain
+
+Hold \(a,b,\kappa\) and the positive periodized Gaussian \(p_a(x)\) in (R70) fixed while differentiating the thermal rate \(\beta\). Its Fourier coefficients are \(W_j=e^{-\gamma j^2/a}\). Complexify only the explicit thermal formulas to \(|\beta-\alpha|\le\varrho=\pi/50\). Put
+
+\[
+y=\frac\beta{2\pi}=u+iv,\qquad
+Y=\frac{y}{x^2+y^2},\qquad x_S=-\frac{x}{x^2+y^2},\qquad |x|\le\frac12.
+\]
+
+The following estimate even holds for any real center in \([\pi,3\pi/2]\). On that larger set, \(u\in[49/100,76/100]\) and \(|v|\le1/100\). The exact identity \(Y\pm ix_S=1/(y\pm ix)\) gives
+
+\[
+\Re Y-|\Im x_S|
+=\min_\pm\Re\frac1{y\pm ix}
+=\frac{u}{u^2+(|v|+|x|)^2}\ge\frac9{10}.
+\tag{R117}
+\]
+
+To check the last inequality, replace \(|v|+|x|\) by \(51/100\). The function \(u/(u^2+(51/100)^2)\) has a single maximum, so its minimum on the given interval is an endpoint value; both \(4900/5002\) and \(7600/8377\) exceed \(9/10\). For every physical \(|j|\le E\), including equality,
+
+\[
+\left|e^{-2\pi YE+2\pi ijx_S}\right|
+\le e^{-2\pi E(\Re Y-|\Im x_S|)}
+\le e^{-(9\pi/5)E}.
+\]
+
+This retains the complex angular factor at the spin edge. The principal square roots of \(y,Y\), and \(1/\sqrt y\), are analytic and uniformly bounded on a neighborhood of the disk, with their arguments in the right half-plane.
+
+Use the same analytic formula for \(u_{y,j}\) as in (R51), and \(\tau_a(y)=u_{y,0}(0)\). Keep the balancing height \(y_*=4/5\) real. Since its transformed height is at least \(80/89\),
+
+\[
+|\tau_a(y_*)|\ge\sqrt{80/89}-\sqrt{4/5}>0.
+\]
+
+The normalized balanced base map is
+
+\[
+\mathfrak f_{a,j}(E;\beta)
+=\frac{e^{\beta b}}{\sqrt y}u_{y,j}(E)
+-\frac{e^{\beta b}\tau_a(y)}{\sqrt y\,\tau_a(y_*)}u_{y_*,j}(E)
+=W_j e^{-\beta(E-b)}+h_{a,j}(E;\beta).
+\tag{R118}
+\]
+
+All its normalization and balancing factors are differentiated below. The scalar value at zero vanishes identically on the complex disk. Set \(q=8\pi/5\). The transformed varying-height terms have the stronger decay from (R117); the original balancing term decays at rate \(q\), and its transformed term decays faster. Hence
+
+\[
+|h_{a,j}(E;\beta)|\le C e^{(\alpha+\varrho)b}e^{-qE},\qquad
+|\partial_\beta^k h_{a,j}(E;\alpha)|
+\le Ck!\varrho^{-k}e^{(\alpha+\varrho)b}e^{-qE}.
+\tag{R119}
+\]
+
+The second estimate is Cauchy's inequality on the fixed disk. Its constants are independent of the physical energy, spin, cutoff ratio and derivative order.
+
+Freeze the coefficients of the finite operator at the real \(\alpha\), and define
+
+\[
+\mathcal D_n=
+\sqrt{2\alpha}\sum_{k=0}^n\binom nk\frac{(2\alpha)^k}{k!}
+\left.\partial_\beta^k\right|_{\beta=\alpha},\qquad
+f_n=(\mathcal D_n+\mathcal D_{n+1})\mathfrak f_a.
+\tag{R120}
+\]
+
+Neither the displayed \((2\alpha)^k\) nor the external square root is differentiated. The direct term in (R118) gives \(W_jF_n(E-b)\). The Cauchy factorial cancels the factorial in (R120), and the remaining binomial sum is \((1+2\alpha/\varrho)^n\le151^n\). Since \(q-\alpha-\varrho\ge2\pi/25\),
+
+\[
+f_{n,j}(E)=W_jF_n(E-b)+h_{n,j}(E),\qquad
+|h_{n,j}(b+t)|
+\le C151^{n+1}e^{-(2\pi/25)b}e^{-qt},\quad t\ge0.
+\tag{R121}
+\]
+
+Before shifting energy, the bound is \(C151^{n+1}e^{(\alpha+\varrho)b}e^{-qE}\). Cauchy's estimate on the full base map also gives \(\sup|f_{n,L}|\le C151^{n+1}e^{(\alpha+\varrho)b}\). Because \(b\ge a/400\), the faster-tail factor is at most \(\exp((n+1)\log151-\pi a/5000+C)\). It retains a fixed exponential loss whenever \(n=o(a)\).
+
+Here is the domain justification for the exact null identities. Let \(\mathcal Z\) be the intersection of the full ordinary Hilbert space with the absolute mass, first-spin and half-energy moment domains, with the sum of these four norms. On the complex disk the base map is bounded by
+
+\[
+|\mathfrak f_{a,j}(E;\beta)|\le C e^{(\alpha+\varrho)b}e^{-p_0E},\qquad p_0=49\pi/50>0.
+\]
+
+At the scalar origin its exact zero improves this to \(C e^{(\alpha+\varrho)b}E\) for \(0\le E\le1\), by bounded energy derivatives. At nonzero spin \(m=|j|\), writing \(E=m+t\) gives \(w_j(E)^{-1}\le(mt)^{-1/2}\). These common majorants are integrable in all four norms, including the spin sum, and with every fixed additional polynomial weight. They justify holomorphy in \(\mathcal Z\), contour differentiation and all finite thermal jets. For a tail beginning at any real \(b\), the estimate \(\int_d^\infty t^{-1/2}e^{-p_0t}dt\le Ce^{-p_0d}\) makes the bounds uniform in the distance from \(b\) to an integer. No endpoint distribution is introduced.
+
+For real \(\beta\) near \(\alpha\), the canonical modular identity (R53), with its canceled scalar atom, gives \(P\mathfrak f_a(\beta)=0\), zero full \(g\)-moment and zero scalar value at the origin. These identities can be differentiated at the real point under ordinary absolutely convergent integrals. For fixed output, the kernel term is a bounded functional of the first-spin and half-energy moments by the global joint bound; its direct coordinate is analytic by (R118). Thus
+
+\[
+P f_n=0,\qquad \langle g,f_n\rangle=0,\qquad f_{n,0}(0)=0.
+\tag{R122}
+\]
+
+The vectors are real and even in spin. All full and restricted quadratic forms are ordinary absolutely convergent forms; compact approximation in \(\mathcal Z\) preserves positivity and the complementary-tail identities. Complex heights were used only to estimate derivatives of explicit formulas. No modularity at a nonphysical complex point or formal continued spectral feature is assumed.
+
+#### Cancellation of the complete collapsed tail kernel
+
+Take \(1\le n\le\Xi(a)\). Every fixed polynomial times \(\exp(Cn-ca)\) is uniformly smaller than any fixed inverse power of \(a\) in this range. For the high restriction, first trim to \(b\le E\le2b\), \(|j|\le b/2\). The omitted spin and energy regions have exponential loss by (R115), the Gaussian weight and (R121). The scalar tail is away from zero. Every nonzero-spin endpoint is bounded after \(E=|j|+t\) by \((|j|t)^{-1/2}\), as in (N30)–(N31), so all omitted polynomial moments have this uniform exponential loss, including every newly opened spin.
+
+On the retained physical rectangle,
+
+\[
+|w_j(E)^{-1}-b^{-1}|
+\le C\left[(E-b)b^{-2}+j^2b^{-3}\right].
+\]
+
+Use (R114) and Gaussian spin moments to replace the ordinary tail measure by \(b^{-1}W_jF_n(E-b)dE\). With weight \(1+|j|/X+\sqrt E/X\), its total-variation error and principal moments satisfy
+
+\[
+\begin{aligned}
+\text{weighted error}&\le C(n+1)^{3/2}X^{-3},\\
+\text{absolute mass}&\le C(n+1)^{1/2}X^{-1},\\
+\text{first-spin and half-energy moments}&\le C(n+1)^{1/2},\\
+\text{absolute excess-energy moment}&\le C(n+1)^{3/2}X^{-1}.
+\end{aligned}
+\tag{R123}
+\]
+
+The error's first-spin and half-energy moments are at most \(C(n+1)^{3/2}X^{-2}\). Exponentially small complementary terms have been absorbed with a threshold independent of the chosen degree in this range.
+
+The full joint bound \(|Q_{jJ}(e,E)|\le C(|jJ|+\sqrt{eE})\) controls the omitted regions and gives a two-tail replacement error \(C(n+1)^2X^{-2}\). Both retained energies can then move to \(b\) while remaining in central physical sectors. The full energy derivative is \(O(\log(2X))\), uniformly there. In the exact cosine series, the continued zeroth term has zero energy derivative, each phase derivative is \(O(1/c)\), and its sine is bounded by \(\min(1,Cb/c)\). The trivial bound \(|S(j,J;c)|\le c\) therefore reduces the derivative sum to \(C\sum_{c\ge1}c^{-1}\min(1,Cb/c)=O(\log(2X))\). The rank term has bounded derivative on the same central region. Equation (R123) makes the cost of collapsing both energies at most \(C(n+1)^2X^{-2}\log(2X)\).
+
+After this collapse, extend each tail integral from \(0\le t\le b\) to \(0\le t<\infty\), keeping the finite spin restriction \(|j|\le b/2\). Equation (R115) controls the extension by \(\operatorname{poly}(a,n)e^{Cn-ca}\). Each resulting signed spin mass vanishes exactly:
+
+\[
+\frac{W_j}{b}\int_0^\infty F_n(t)dt=0.
+\tag{R124}
+\]
+
+Thus the complete collapsed kernel pairing is zero, including its continued zeroth term, every denominator and the rank term. There is no phase approximation or extension to unphysical spin pairs. The ordinary tail squared norm is \(2C_X+O((n+1)X^{-3})\), by the squared moment in (R114) and the reciprocal-weight expansion. Consequently
+
+\[
+\mathcal B_P(f_{n,H},f_{n,H})
+=2C_X+O\!\left((n+1)^2X^{-2}\log(2X)\right).
+\tag{R125}
+\]
+
+For one actual-source variable, first use its retained weighted Gaussian replacement on \(b/2\le e\le b\), \(|j|\le e/2\). Its absolute mass and first deficit moment are \(O(e^S/X)\), and its first-spin and half-energy moments are \(O(e^S)\). The weighted replacement, the tail replacement and both energy collapses now cost \(Ce^S(n+1)^{3/2}X^{-2}\log(2X)\). The tail's spin and energy restrictions are independent, so (R124) kills the entire remaining mixed pairing for every collapsed source coordinate, even if the source deficit integral depends on its spin. Hence
+
+\[
+|\mathcal B_R(r,f_{n,H})|
+\le Ce^S(n+1)^{3/2}X^{-2}\log(2X).
+\tag{R126}
+\]
+
+All physical spins and the full kernel remain included. These estimates use exact zero signed mass before any arithmetic phase reduction.
+
+#### Relative overlap with the exact source
+
+The actual-to-positive-vacuum-packet total-variation error is at most \(\operatorname{poly}(a)e^{S/2}\). Its pairing with the full low jet costs at most
+
+\[
+\operatorname{poly}(a)\exp\!\left(Cn+S/2+(\alpha+\varrho)b\right).
+\]
+
+The uniform gap \(S/2-(\alpha+\varrho)b\ge ca\) makes this negligible relative to \(e^SC_X\mathcal L_n(\lambda)\), uniformly for \(n\le\Xi(a)\).
+
+On the central physical packet, the pointwise ordinary-density Gaussian error retained in (R94) is
+
+\[
+\frac{Ce^S}{ba}e^{-\lambda t-\gamma j^2/a}
+(1+t^2+j^4/a^2),\qquad t=b-E.
+\]
+
+Multiplication by the positive \(W_jF_n(-t)\), Gaussian spin summation and (R116) bound its integral by \(Ce^SC_X\mathcal L_n(\lambda)(n+1)^2/a\). The main Gaussian sum gives \(C_X\). To control complementary regions, (R115) gives \(F_n(-t)\le C\exp(\alpha t+C\sqrt{(n+1)t})\). Absorb its square-root term into half of \((\lambda-\alpha)t\); the remaining factor is only \(e^{Cn}\), with a fixed loss on the energy complement. The independent Gaussian spin loss handles \(|j|>E/2\) when \(E\ge b/2\).
+
+The exact packet has the explicit nonsingular envelope proved after (R95): its null factor obeys \(0\le D_a(v)\le4\pi^2v e^{2\pi\sqrt{av}}\), and therefore \(q_j^{[1]}(E)/w_j(E)\le32\pi^4E e^{\Phi(E,j)}\), where \(\Phi=2\pi\sqrt a(\sqrt{E+j}+\sqrt{E-j})\). The global concavity inequality (R95) controls the exact complementary packet for rates \(\alpha\) and \(q\), including the scalar origin and both spin edges. The faster jet remainder (R121) contributes only \(\operatorname{poly}(a)e^{S+Cn-ca}\). These facts prove the uniform relative overlap
+
+\[
+\langle r,f_{n,L}\rangle
+=Ae^SC_X\mathcal L_n(\lambda)
+\left[1+O((n+1)^2/a)+o(1)\right].
+\tag{R127}
+\]
+
+The additional error is exponentially small uniformly in the specified degree range. The source norm remains \(\|r\|^2=A^2e^{2S}C_X/(2\lambda)(1+o(1))\), uniformly in \(\kappa\).
+
+#### Exact scalar correction and inverse-energy lower bound
+
+Define the signed scalar high moment \(d_n=\langle g,f_{n,H}\rangle\). Since \(M(F_n)=0\), it satisfies
+
+\[
+|d_n|
+\le C(n+1)^{3/2}b^{-3/2}+e^{Cn-cb}.
+\tag{R128}
+\]
+
+Use \(|(b+t)^{-1/2}-b^{-1/2}|\le t/(2b^{3/2})\), (R114) and (R121). Choose \(H(t)=e^{-\alpha t}\), with the fixed-height exact null \(f(H)\). Its high half-moment is \(d_H=b^{-1/2}\alpha^{-1}(1+O(b^{-1}))\), so it is nonzero for large \(a\). Set
+
+\[
+\theta=\frac{d_n}{d_H},\qquad
+v=\mathbf1_{E<b}\bigl[f_n-\theta f(H)\bigr],\qquad
+|\theta|\le C(n+1)^{3/2}/b,\qquad
+\langle g_b,v\rangle=0.
+\tag{R129}
+\]
+
+The last equality is exact: both full vectors have zero total half-moment, and their tail moments have been canceled before restricting to the low band.
+
+Only a crude fixed-\(H\) estimate is needed to bound the corrected Gram energy. Its high tail has ordinary squared norm \(O(X^{-1})\) and first-spin and half-energy moments \(O(1)\), so the global joint kernel bound gives \(0\le\mathcal B_P(f_H(H),f_H(H))\le C\). Meanwhile (R125) gives \(0\le\mathcal B_P(f_{n,H},f_{n,H})\le CC_X\), because \((n+1)^2\log(2X)/X\) is bounded throughout \(n\le\Xi(a)\). Positive Gram Cauchy–Schwarz bounds the correction by \(C(|\theta|\sqrt{C_X}+\theta^2)\). Relative to \(C_X\) it is at most
+
+\[
+C\left[\frac{(n+1)^{3/2}}{X^{3/2}}+\frac{(n+1)^3}{X^3}\right]
+=O\!\left(X^{-3/4}\log(2X)^{-3/4}
++X^{-3/2}\log(2X)^{-3/2}\right)\longrightarrow0.
+\]
+
+The exact complementary-tail identity therefore gives
+
+\[
+0<\langle v,P_bv\rangle\le CC_X.
+\tag{R130}
+\]
+
+Its strict positivity follows from finite-band strict positivity once the nonzero overlap below shows \(v\ne0\). There is no assertion that the left side is asymptotic to \(2C_X\) at the final degree.
+
+The normalized mixed error (R126) is \(O((n+1)^{3/2}\log(2X)/X)=O(X^{-1/4}\log(2X)^{1/4})\to0\). Subtracting \(\theta\) times the fixed-\(H\) source overlap changes (R127) by \(O(|\theta|e^SC_X)\), negligible against its positive \(\mathcal L_n\). The actual-source first-spin and half-energy moments are \(O(e^S)\), so the same crude joint bound gives \(|\mathcal B_R(r,f_H(H))|\le Ce^S\). Its corrected contribution divided by \(e^SC_X\) is \(O(|\theta|X)=O((n+1)^{3/2}/X)\to0\). Thus no fixed-\(H\) arithmetic estimate is required. The exact disjoint-block null identity yields
+
+\[
+\langle r,v\rangle=Ae^SC_X\mathcal L_n(\lambda)(1+o(1)),\qquad
+\langle\delta,v\rangle=-Ae^SC_X\mathcal L_n(\lambda)(1+o(1)).
+\tag{R131}
+\]
+
+All errors are uniform in \(\kappa\) and \(1\le n\le\Xi(a)\). In particular the source overlap is nonzero for sufficiently large \(a\). For every complex \(\eta\), (R129) removes its contribution exactly before the positive-inverse variational inequality. Using (R130) and the original source norm, both normalized variational lower quotients are at least
+
+\[
+c\mathcal L_n(\lambda)^2\ge c'\rho_\lambda^{2n}.
+\tag{R132}
+\]
+
+Now choose \(n=\lfloor\Xi(a)\rfloor\), after proving every uniform estimate. Since \(\rho_\lambda\ge33/31\) and \(n\ge\Xi(a)-1\), the floor costs only a fixed factor and (R132) proves (R109). For each fixed \(0<\sigma<1/4\), one also has \(\Xi(a)/a^\sigma\to\infty\); hence the theorem implies a lower bound \(c_\sigma e^{c_\sigma a^\sigma}\) after a possibly \(\sigma\)-dependent charge threshold.
+
+This excludes every polynomial upper bound for the prescribed source's normalized inverse energy, even after arbitrary scalar subtraction. It is a direct source estimate, independent of any inference from the norm of the full inverse. The result gives no sharp growth order, actual-source upper estimate, threshold quotient bound or exterior continuum sign. The complete discrete positive-integer torus class remains unresolved.
 
 ## Scope and verification
 
 The subsequent [cutoff-response note](cutoff-response.md) derives exact finite transfer and boundary evolution for the actual threshold-compatible source, including integer-spin openings and low-atom jumps. Its generally nonsymmetric kernel has mixed signs. Fixed-source Gram energy controls a sum of squared responses and does not supply a positive continuum flow.
 
-The operator results isolate the remaining issue for a proportional positive gap. The rank-one formula (3) isolates the indefinite part of \(A_b\), and no large cutoff is exceptional. Theorem 3 also permits choosing a proportional cutoff with nonzero constant-response denominator; it supplies neither its sign nor a quantitative lower bound. The fixed-window estimate (N24) gives lower logarithmic growth rate at least \(4\pi\) for both \(\|P_b^{-1}\|\) and \(\|A_b^{-1}\|\), excluding every subexponential upper bound for either full Hilbert inverse. For the actual vacuum and spinning-pair source, (R48) now proves \(J_b(\rho_L)=\|\rho_L\|^2+J_b((P_b-I)\rho_L)+o(\|\rho_L\|^2)\). The thermal null tests now show that both inverse energies divided by \(\|\rho_L\|^2\) diverge, excluding an approximation of the inverse by the identity at this scale. Equation (R68) further shows that subtraction of any scalar multiple of \(g_b\) from the actual inverse source preserves divergence relative to the original \(\|\rho_L\|^2\). This includes the exact threshold-compatible coefficient wherever its denominator is nonzero. Equation (R88) strengthens this to the uniform lower power \(c a^{\varepsilon_*}\), including arbitrary scalar subtraction from either the inverse source or the defect itself. Upper inverse-energy bounds, constant-response size and exterior-column sign estimates remain necessary for the repair analysis. Quadratic positivity supplies no pointwise sign for that solution or for the exterior continuum. The full torus-class discreteness and integrality requirements remain separate as well.
+The operator results isolate the remaining issue for a proportional positive gap. The rank-one formula (3) isolates the indefinite part of \(A_b\), and no large cutoff is exceptional. Theorem 3 also permits choosing a proportional cutoff with nonzero constant-response denominator; it supplies neither its sign nor a quantitative lower bound. The fixed-window estimate (N24) gives lower logarithmic growth rate at least \(4\pi\) for both \(\|P_b^{-1}\|\) and \(\|A_b^{-1}\|\), excluding every subexponential upper bound for either full Hilbert inverse. For the actual vacuum and spinning-pair source, (R48) now proves \(J_b(\rho_L)=\|\rho_L\|^2+J_b((P_b-I)\rho_L)+o(\|\rho_L\|^2)\). The thermal null tests now show that both inverse energies divided by \(\|\rho_L\|^2\) diverge, excluding an approximation of the inverse by the identity at this scale. Equation (R68) further shows that subtraction of any scalar multiple of \(g_b\) from the actual inverse source preserves divergence relative to the original \(\|\rho_L\|^2\). This includes the exact threshold-compatible coefficient wherever its denominator is nonzero. Equation (R109) strengthens the power bound (R88) to \(c\exp(2\log(33/31)\Xi(a))\), including arbitrary complex scalar subtraction from either the inverse source or the defect itself, uniformly in the prescribed cutoff ratio. Every polynomial upper bound for these normalized actual-source inverse energies is therefore excluded. Useful inverse-energy upper bounds must accommodate this faster growth; constant-response size and exterior-column sign estimates also remain necessary for the repair analysis. Quadratic positivity supplies no pointwise sign for that solution or for the exterior continuum. The full torus-class discreteness and integrality requirements remain separate as well.
 
 The full-spin constant-response proof was independently reconstructed and reviewed, including its regular Banach domain, real reciprocal kernel on reversed energy intervals, common imaginary integration weight, nonzero continued germ and triangular operator at each integer opening. The lead independently accepted the complete derivation, and a separate review accepted its full integration into this note. The exact parameterized point-pair identity, scalar endpoint continuation, spectral test domain, constant residue and strict-compression argument were independently reconstructed and accepted. The scalar cutoff bracket was independently checked from its cosine inequalities. The explicit Mellin null seed and its lift by ordinary incomplete Eisenstein summation were separately derived and reviewed in full, including the all-spin residual bound. The author read and checked both complete derivations before combining them. A final independent review accepted the complete combined file, including every-spin conditioning and all domain qualifications; it corrected the large-order Bessel estimate to state an additive error relative to its amplitude, without asserting relative control at cosine zeros. The lead independently read and accepted the complete note. After the constant-response addition, the scoped artifact check verified 11 input hashes, one Markdown file, eight relative links, seven Python syntax parses and 13 JSON parses. A separate check verified all seven heading anchors and found no trailing whitespace. No numerical spectral or positivity truncation is used.
 
@@ -3069,3 +3413,5 @@ The scalar-subtraction proof and its constrained Cauchy certificate were indepen
 The fixed angular-window proof was independently reconstructed and accepted before integration. The lead and a separate reviewer accepted the complete retained (N24)–(N35) and all changed scope statements, including the full thermal crossing formula, exact scalar threshold cancellation, ordinary moment domain, uniform integer-opening estimates, complementary-tail identity and two-dimensional min–max argument for the indefinite inverse. The fixed-height limit is taken before the supremum over heights; no uniform endpoint prefactor is claimed. The scoped check passed 11 input hashes, one Markdown file, 23 relative links, eight Python syntax parses and fourteen JSON parses. All 150 equation tags are unique; equation references, the new heading anchor, display spacing, heading nesting and whitespace passed. Both full Hilbert inverse norms have lower logarithmic growth rate at least \(4\pi\), without a source-specific growth rate, total-variation norm bound or exterior-continuum sign conclusion.
 
 The quantitative source proof was independently reconstructed before integration. The lead and a separate reviewer accepted the complete retained (R88)–(R108) and all changed opening, handoff and scope statements. Review checked the entrywise Cauchy inverse bound, the constrained coefficient sum, the uniform thermal and physical-edge estimates, the exact scalar correction, and the nonasymptotic errors before choosing the growing number of rates. The actual-to-packet replacement and explicit vacuum-null endpoint inequality received independent checks. The document check passed all 171 unique equation tags and their internal references, 26 relative links, 19 relative heading links, display spacing, heading nesting and whitespace. No temporary dependency remains in the proof, and no code or numerical artifact was added. The result is the uniform power lower bound (R88), including arbitrary real or complex scalar subtraction from the source or defect itself; it gives neither an inverse-energy upper bound nor a solved-continuum sign.
+
+The Laguerre thermal proof and its complex-height domain estimate were independently reconstructed and accepted before integration. The lead and two separate reviewers accepted the complete retained (R109)–(R132) and all changed opening, handoff and scope statements. The proof includes the scaled absolute moments, complex angular factor at every physical spin edge, ordinary scalar-origin domain, full differentiated balancing coefficient, complete collapsed-kernel mass cancellation and coarse fixed-height correction. Review clarified the ordinary squared norm and the signed scalar moment used for exact cancellation. The scoped check passed 11 input hashes, one Markdown file, 23 relative links, eight Python syntax parses and fourteen JSON parses. Both added heading links, all 195 unique equation tags and their internal references, all 342 display pairs, heading nesting and whitespace passed. No temporary dependency, code or numerical artifact was added. The degree is chosen only after the uniform estimates, and its final Gram denominator uses a positive upper bound. Equation (R109) excludes every polynomial upper bound for the normalized actual-source inverse energies after arbitrary complex scalar subtraction, without a sharp growth order, inverse-energy upper bound or exterior-continuum sign.

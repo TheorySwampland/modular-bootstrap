@@ -8,6 +8,8 @@ This is a restriction on the absolute-tail estimate. It does not lower-bound the
 
 The subsequent [fixed angular thermal theorem](low-band-kernel.md#fixed-angular-window-and-exponential-conditioning) proves exponential conditioning of both full Hilbert inverses, with lower logarithmic rate at least \(4\pi\) in the cutoff. Its null vectors have nonzero input spin components and lie outside the scalar Laguerre family treated here. Thus this note's restricted absolute-tail obstruction remains valid alongside that stronger full-spin construction.
 
+The [Laguerre thermal source theorem](low-band-kernel.md#laguerre-thermal-amplification) likewise uses nonzero input-spin components: adjacent Laguerre functions form the shifted energy profile of a full-spin thermal null. Its stretched exponential actual-source lower bound does not alter the scalar-family estimate proved in this note.
+
 ## Arithmetic Hankel factorization
 
 Set \(A=2\pi\sqrt2\), \(H_0=L^2((0,\infty),de/e)\), and \(\mathcal M f(s)=\int_0^\infty f(e)e^sde/e\). The scalar multiplier from the [Mellin identity](low-band-kernel.md#mellin-identity) factors exactly as
