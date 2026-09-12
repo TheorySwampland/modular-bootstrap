@@ -1,6 +1,6 @@
 # Conjecture C: reviewed progress
 
-Date: 12 September 2026, including the eighteenth continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
+Date: 12 September 2026, including the nineteenth continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
 
 ## Target and applicable baseline
 
@@ -935,7 +935,29 @@ F_0(y)\sim\sqrt y\,e^{2\pi ay}
 
 Absolute action is therefore equivalent to two exponential weighted \(L^1\) conditions, including their exact polynomial factors. The measurable Möbius transform lies in radial \(L^1(\mathbb R^4)\); a Gaussian-damped Mellin inversion proves Fourier self-duality without derivative bounds. A critical weighted uncertainty theorem then forces zero even at \(c=7\). For \(1<c<7\), the explicit theta weight has finite absolute full-scalar action, so this transition is sharp for the stated class.
 
-This result concerns absolute action on the full scalar function. Vacuum-only integrability does not supply the small-height exponential weight. It also concerns universal packet cancellation, and does not exclude inequalities that use physical overlaps, conditional or continued actions, or distributions not represented by measurable height weights. It is not an emptiness theorem for the torus spectrum class. The [versioned source comparison](../work/theta-source-audit.md#source-comparison) retains the separate convergence hypotheses of the inspected subtracted scalar and Lorentzian modular formulas; those formulas supply no missing large-\(c\) positive sum rule here.
+The [hot-end extension](../work/integrable-scalar-route.md#critical-small-height-bound) strengthens the underlying measurable theorem. Suppose an exact packet annihilator has
+
+\[
+\int_1^\infty|\psi(y)|y^{-3/2}e^{Ay}\,dy<\infty,
+\qquad
+\int_0^1|\psi(y)|y^{-1}e^{B/y}\,dy<\infty,
+\qquad A,B>0.
+\]
+
+It vanishes whenever \(\max(A,B)\geq\pi\), including equality. Self-duality makes the measurable Möbius transform Schwartz. Two theta inversions and a radial projection transfer the hot weighted moment to the same critical four-dimensional uncertainty bound. Thus a nonzero exact annihilator with polynomial exponential envelopes also has \(\max(A,B)\leq\pi\), without derivative assumptions; this sharpens the preceding envelope conclusions.
+
+The [vacuum-subtraction application](../work/integrable-scalar-route.md#vacuum-subtraction-and-positive-summation) retains one cold moment \(A>0\), but no absolute cold vacuum action. Removing the two scalar vacuum terms leaves the hot asymptotic unchanged. At \(c\geq7\), absolute height interchange with the nonvacuum primary sum therefore forces \(B=2\pi a\geq\pi\), hence \(\psi=0\). Assigning the vacuum a finite part cannot repair that nonvacuum divergence.
+
+Within the same moment class, suppose a nonzero real exact annihilator has \(\sigma\psi\geq0\) almost everywhere on some \((0,\eta)\), with \(\sigma\in\{-1,1\}\). Its kernel \(k_\psi(E)\) eventually has the strict sign \(\sigma\), and every admissible spectrum at fixed \(c\geq7\) obeys, for sufficiently large finite \(E_0\),
+
+\[
+\sum_{\substack{J_\alpha=0\\\Delta_\alpha-a>E_0}}
+d_\alpha\,\sigma k_\psi(\Delta_\alpha-a)=+\infty.
+\]
+
+The fixed hot sign transfers the divergent critical moment through Tonelli, while the complementary-height absolute action is finite. The explicit theta kernel has \(\sigma=-1\), with hot integrand asymptotic to a positive multiple of \(y^{-4}e^{(2\pi a-\pi)/y}\). No finite order-preserving extension of finite summation can assign these tails a value if its domain includes the tail and its finite truncations.
+
+The general endpoint theorem concerns absolute height interchange, which is stronger than convergence of already integrated kernels. The stronger series result uses the fixed hot sign. At \(c\geq7\), convergence of the scalar kernel series for a nonzero real weight in this exact-annihilation moment class would require both positive and negative height weight on sets of positive measure arbitrarily close to zero. The results retain exact cancellation of every Eisenstein packet and one positive cold exponential moment. They do not exclude arbitrary conditional or continued actions, complex contours, spectrum-dependent subtractions or inequalities on physical overlaps. No emptiness theorem or proof of C follows. The [versioned source comparison](../work/theta-source-audit.md#source-comparison) retains the separate convergence hypotheses of the inspected scalar and Lorentzian formulas.
 
 ## Construction obstruction
 
@@ -1665,6 +1687,8 @@ For the analytic direction, the unresolved quantity is a physical upper bound on
 The [fundamental-domain support theorem](../work/cap-positive-functional.md) excludes an ordinary linear cap estimate whose kernel is nonnegative on the entire physical primary tail: even with signed height cancellations and a cold component, the weight vanishes below height one. This does not cover arbitrary transformed crossing functionals or quadratic overlaps. The [quadratic audit](../work/research-log.md#eighteenth-continuation-actual-quadratic-overlap) now quantifies the missing step. The completion difference has exact projected norm rate \(\pi/6\); the proposed bound requires its relative norm matching to the actual nonvacuum projection at rate \(k=\pi/6-2\pi\delta\), and normalized real overlap deficit at rate \(2k\). The exact product retains that uncontrolled mixed term. Neither Gram positivity, vacuum-only product subtraction nor the covariant source supplies the required estimate.
 
 The [signed integer cusp construction](../work/integer-cusp-rigidity-test.md) rules out replacing coefficientwise positivity with signed rigidity: fully modular signed integer perturbations can preserve the vacuum and chiral rows with a support-gap ratio approaching \(1/8\), while their noncuspidal norm rate is arbitrarily large. Every power has explicit negative primary coefficients, including pointwise nonnegative even powers. A physical argument must bound their exact overlap with positive coefficients of an eligible spectrum; no such base or bound has been obtained. This finite test is complete, and further variants are paused.
+
+Vacuum-only renormalization does not repair the [tested scalar elimination](../work/integrable-scalar-route.md#vacuum-subtraction-and-positive-summation). Under one cold exponential moment, absolute nonvacuum height interchange already fails for a nonzero exact packet annihilator at \(c\geq7\). Within the theorem's two-moment class, a nonzero real weight of one sign near zero also has a divergent positive kernel tail after sign normalization. A proposed continued or contour action must establish its own convergence, crossing identity and primary positivity; finite-part notation alone supplies none of them. This test is complete, with no further endpoint refinement planned.
 
 For the primal direction, the new [shared-schedule criterion](../work/global-primal-reassessment.md) expresses every admissibility condition through finite integer constraints and one schedule chosen before their orders. It neither supplies the schedule nor proves the finite problems feasible. A counterexample requires solving those problems at every order at each member of an unbounded central-charge sequence, retaining one fixed positive gap margin. A proof through infeasibility requires excluding every schedule at sufficiently large central charge for every positive margin. The new high-gap boundary insertion shows that a fixed complete mixed jet cannot enforce the schedule; it does not settle the fully modular high-gap closure question. Further work must obtain boundary control from exact global crossing information, or establish its impossibility, before an approximating construction is promoted toward an admissible spectrum.
 

@@ -928,3 +928,48 @@ Independent complete-note review checked the exact modular matrices, all exponen
 The result excludes a rate or vanishing theorem based only on signed modularity, integrality and high support. It provides no eligible vacuum reference, positive pair or counterexample. The two investigations isolate complementary missing estimates: coefficientwise positivity must constrain the exact signed overlap, while the proposed norm proof needs exponential matching of the actual projected spectrum and completion. The new power family is frozen after this test; no further amplitude or family tuning is planned. C remains unresolved.
 
 Final independent synthesis review accepted the full cusp note and shared record, including the source hypotheses, exact quadratic identities, projected completion rate, cutoff implication and two conditional matching exponents. Review clarified that support is preserved by nonzero integer multiples. The complete artifact check passed all 11 fixed input hashes, 92 Markdown files, 645 relative links, seven Python syntax checks and thirteen JSON parses; new internal anchors were checked against their headings. The five-path commit preserves concurrent work and changes no retained executable, numerical output, fixed input or instruction. The full Conjecture C goal remains active.
+
+## Nineteenth continuation: vacuum subtraction and the hot scalar endpoint
+
+The previous goal turn is progress: commit 3808505 added a reviewed signed integer cusp construction and quantified the actual quadratic overlap requirement. The lead read ENTRY.md in full and verified a clean authoritative worktree. Initial independent investigator turns terminated with explicit model-capacity errors before producing results; no mathematical failure was inferred from those errors. Subsequent bounded proof and application reviews ran successfully. The exact chiral-transform investigation did not run and remains untested in this continuation.
+
+The lead tested whether a finite-part vacuum action can rescue exact scalar elimination at large \(c\). The existing [theta construction](theta-functional-route.md) gives a well-defined annihilator of every ordinary modular \(L^2\) remainder, but its vacuum integral diverges. The [measurable converse](integrable-scalar-route.md) previously proved vanishing from a critical large-height weighted moment. Its direct physical application used cold vacuum integrability, leaving weights with only weaker cold exponential moments untreated.
+
+The [new endpoint proof](integrable-scalar-route.md#critical-small-height-bound), incorporated into the same note, proves the complementary result under the same measurable hypotheses:
+
+\[
+M_+(A)+M_-(B)<\infty,\quad A,B>0,\quad
+W(s)+\varphi(s)W(1-s)=0
+\quad\Longrightarrow\quad
+\bigl[\max(A,B)\geq\pi\ \Rightarrow\ \psi=0\bigr].
+\]
+
+The weighted moments retain exactly \(y^{-3/2}e^{Ay}\) at infinity and \(y^{-1}e^{B/y}\) at zero. The new argument imposes no pointwise envelope or derivative bound. Existing Mellin continuation gives a radial self-Fourier \(g\) on \(\mathbb R^4\) with every positive moment in \(L^1\). Self-duality bounds all derivatives; a local mass estimate and Taylor finite differences make \(g\) Schwartz. The ordinary Mellin value \(G(3)=0\) supplies the zero mode needed for Poisson summation of \(f(t)=t^2g(|t|)\).
+
+Two absolutely justified Möbius inversions turn the hot weighted moment into \(\int_1^\infty|\widehat f(t)|e^{\pi t^2}dt/t<\infty\). Fourier projection and an explicit Abel inverse then recover the four-dimensional critical Gaussian moment. The same weighted uncertainty theorem with \(N=d=4\) proves vanishing, including \(B=\pi\). A nonzero exact annihilator with polynomial exponential envelopes consequently has both endpoint rates at most \(\pi\), even without smoothness assumptions.
+
+The lead and reviewer inspected [Bonami–Demange–Jaming, arXiv:math/0102111v1, 14 February 2001, Theorem 1.1](https://arxiv.org/pdf/math/0102111v1) directly. The new transfer argument is derived in the note. A separate bounded literature search returned no new theorem used in this batch; the fixed source snapshots remain unchanged.
+
+The application uses the actual scalar spectrum, without assuming a positive uniform twist gap. At fixed \(c\), removing the complete two-term scalar vacuum changes \(F_0(y)\) by \(O(\sqrt y)\) at zero, so its nonvacuum part still has leading asymptotic \(y e^{2\pi a/y}/\sqrt{2a}\). Therefore absolute height interchange with the primary sum supplies the critical hot moment as soon as \(c\geq7\). Retaining any one cold exponential moment \(A>0\), the new theorem forces the weight to vanish even if the cold vacuum is assigned a finite part.
+
+The application reviewer insisted on a necessary distinction: convergence of already integrated kernels can be weaker than absolute height interchange. An explicit comparison, not an exact annihilator, makes this visible. Put \(B=2\pi a\), \(A>0\), and take sufficiently small nonzero real \(\gamma\). For
+
+\[
+\psi_\gamma(y)=e^{-Ay-(B-i\gamma)/y},
+\qquad
+k_\gamma(E)=
+\frac{\sqrt\pi}{\sqrt{B-i\gamma}}
+e^{-2\sqrt{A+2\pi E}\sqrt{B-i\gamma}},
+\]
+
+the effective rate \(B_{\mathrm{eff}}=(\Re\sqrt{B-i\gamma})^2\) is strictly greater than \(B\). On any admissible spectrum with \(g>a\), the absolute kernel series converges by comparison with the positive height weight \(e^{-Ay-B_{\mathrm{eff}}/y}\), while the absolute height action of \(\psi_\gamma\) diverges logarithmically at the hot endpoint. For sufficiently small \(\gamma\), its constant action remains nonzero by continuity from \(\gamma=0\), so it fails exact annihilation. This example illustrates only the logical difference between the two convergence requirements; it supplies no new spectrum or gap constraint.
+
+For the explicit theta annihilator, the reviewer independently closed that particular distinction. After removing finitely many scalar primaries below any \(E_0>E_*\), the weight \(-\psi\) is positive near zero and its aggregate integrand is asymptotic to a positive multiple of \(y^{-4}e^{(2\pi a-\pi)/y}\). Its hot integral diverges at every \(c\geq7\), including the critical value, whereas the complementary-height absolute integral is finite. Tonelli therefore proves that the nonnegative tail \(\sum d_\alpha[-k(\Delta_\alpha-a)]\) diverges to \(+\infty\). Local finiteness suffices for the removed prefix; no gap above \(a\) is needed for this tail result.
+
+The lead then generalized this same implication within the measurable moment class. If a nonzero real exact annihilator has \(\sigma\psi\geq0\) almost everywhere near zero, \(\sigma\in\{-1,1\}\), its divergent critical hot moment prevents the weight from vanishing there. A positive-mass interval \([l,u]\subset(0,\eta)\) gives \(\sigma k_\psi(E)\geq m e^{-2\pi uE}-C e^{-2\pi\eta E}>0\) eventually. The unchanged scalar cusp asymptotic and finite complementary-height action then give \(\sum_{\mathrm{tail}}d_\alpha\sigma k_\psi(\Delta_\alpha-a)=+\infty\). Both reviewers independently accepted this argument. Consequently, at \(c\geq7\), convergence of the scalar kernel series for a nonzero real weight in this exact-annihilation moment class would require positive and negative height weight on sets of positive measure in every interval \((0,\eta)\). No convergence claim for such oscillatory weights is made.
+
+A finite order-preserving extension of finite summation cannot assign that tail a value when its domain includes the tail and its finite truncations. A rule defined only on complete modular spectra may exclude those truncations, but then the termwise positivity argument does not justify it. The broader theorem retains exact packet cancellation and one cold exponential moment. Arbitrary conditional sums, contour functionals and physical overlap inequalities remain outside its conclusion.
+
+Independent proof review accepted the full measurable derivation, including exceptional sets, both zero modes, Abel constants and the critical bound. Independent application review accepted the scalar subtraction, general fixed-sign tail divergence and explicit theta example, with the convergence and domain qualifications above. Synthesis review corrected a historical sentence: the older theorem's direct physical application used cold vacuum integrability, but its abstract \(A\geq\pi\) condition was already weaker than that requirement at \(c>7\). This closes the tested vacuum-only repair, not Conjecture C. The endpoint test is now frozen; further work must obtain an actual physical overlap estimate or an independently justified functional outside these hypotheses.
+
+Final synthesis review accepted the complete five-file batch after the summaries explicitly retained the nonzero-weight qualification and \(c\geq7\) in the oscillation requirement. The complete artifact check passed all 11 fixed input hashes, 92 Markdown files, 654 relative links, seven Python syntax checks and thirteen JSON parses. New heading anchors were checked, including the absence of stale references to the renamed large-height section. The explicit five-path commit updates the existing scalar note and four shared record files, preserving concurrent work. No retained executable, numerical output, fixed input or instruction changed; the full Conjecture C goal remains active.

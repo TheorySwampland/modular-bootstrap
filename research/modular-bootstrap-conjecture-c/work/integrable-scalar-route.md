@@ -1,6 +1,6 @@
 # Ordinarily integrable scalar annihilator
 
-Date: 11 September 2026. Scope: the complete torus class in the [authoritative statement](../input/statement.md). This note extends the [smooth scalar converse](hardy-scalar-route.md) to measurable weights with ordinary absolute action. Pointwise envelopes, derivative bounds and a chosen theta representation are no longer hypotheses.
+Date: 12 September 2026, including the hot-end extension. Scope: the complete torus class in the [authoritative statement](../input/statement.md). This note extends the [smooth scalar converse](hardy-scalar-route.md) to measurable weights with ordinary absolute action. Pointwise envelopes, derivative bounds and a chosen theta representation are not hypotheses. The endpoint theorem also constrains vacuum subtraction when the nonvacuum height action is kept absolutely convergent.
 
 ## Result
 
@@ -13,7 +13,7 @@ Let \(Z\) be any admissible spectrum at fixed \(c\geq7\), and let \(F_0(y)\) be 
 
 and exact annihilation of every scalar Eisenstein mode hold. Equivalently, it cannot annihilate every smooth compact spectral Eisenstein packet. Constant annihilation follows automatically.
 
-The hypothesis is absolute action on the full physical scalar function. Absolute action on the vacuum alone is weaker and is not enough for the argument. The conclusion concerns universal packet cancellation; it does not identify physical remainders with all packets, exclude inequalities on physical overlaps, or settle Conjecture C.
+This first application assumes absolute action on the full physical scalar function. Absolute action on the vacuum alone is weaker. The hot-end extension below needs only absolute action on the nonvacuum scalar part near zero, together with one positive exponential moment of the weight at infinity. The conclusion concerns universal packet cancellation; it does not identify physical remainders with all packets, exclude inequalities on physical overlaps, or settle Conjecture C.
 
 Here is the analytic theorem used. For fixed \(A,B>0\), define
 
@@ -45,12 +45,12 @@ s=\tfrac12+it,
 with removable points understood by continuation. Then
 
 \[
-\boxed{A\geq\pi\quad\Longrightarrow\quad\psi=0
+\boxed{\max(A,B)\geq\pi\quad\Longrightarrow\quad\psi=0
 \text{ almost everywhere}.}
 \tag{5}
 \]
 
-The value of \(B\) may be any positive number. The polynomial powers in the weighted integrals (2) matter at \(A=\pi\). This theorem does not say that an exponential envelope with rate exactly \(\pi\) is impossible: the explicit theta annihilator has such envelopes, but fails (2) at that rate.
+Either endpoint reaching the critical value suffices; the other parameter may be any positive number. The polynomial powers in the weighted integrals (2) matter at equality. This theorem does not say that an exponential envelope with rate exactly \(\pi\) is impossible: the explicit theta annihilator has such envelopes, but fails both weighted moments at their critical rates.
 
 ## Entire Mellin transform from integral bounds
 
@@ -207,7 +207,7 @@ On the left-hand line, the just-proved integrability of \(G\) permits dominated 
 
 The continuous Fourier transform supplies a representative through the origin. In particular, \(g\) is bounded and \(g\in L^2\), because it was already in \(L^1\). No distribution at the origin or derivative hypothesis is introduced.
 
-## Critical uncertainty bound
+## Critical large-height bound
 
 Assume \(A\geq\pi\). The weight in (2) transfers through the Möbius sum with precisely the polynomial loss needed at the critical Gaussian rate:
 
@@ -252,7 +252,146 @@ Consequently
 \tag{20}
 \]
 
-[Bonami–Demange–Jaming, arXiv:math/0102111v1, 14 February 2001, Theorem 1.1, printed page 2](https://arxiv.org/pdf/math/0102111v1) proves that an \(L^2(\mathbb R^d)\) function with this weighted Fourier product integral is zero when the denominator power \(N\) satisfies \(N\leq d\). Its Fourier convention is exactly the one above. Here \(N=d=4\), so \(g=0\). Equation (10) then gives \(W=0\), and Mellin uniqueness gives \(\psi=0\) almost everywhere. This proves (5), including the equality case.
+[Bonami–Demange–Jaming, arXiv:math/0102111v1, 14 February 2001, Theorem 1.1, printed page 2](https://arxiv.org/pdf/math/0102111v1) proves that an \(L^2(\mathbb R^d)\) function with this weighted Fourier product integral is zero when the denominator power \(N\) satisfies \(N\leq d\). Its Fourier convention is exactly the one above. Here \(N=d=4\), so \(g=0\). Equation (10) then gives \(W=0\), and Mellin uniqueness gives \(\psi=0\) almost everywhere. This proves the \(A\geq\pi\) part of (5), including equality.
+
+## Critical small-height bound
+
+Now suppose \(B\geq\pi\), retaining only \(A>0\). The construction through (17) used \(A,B>0\), without requiring either to reach \(\pi\). We transfer the small-height moment to the same four-dimensional critical norm (18).
+
+### Regularity supplied by self-duality
+
+Equation (9), with \(\sigma=N+4\), gives \(\int_{\mathbb R^4}|x|^N|g(x)|\,dx<\infty\) for every nonnegative integer \(N\). Self-duality therefore makes every Cartesian derivative of \(g\) bounded and continuous. These facts imply that \(g\) is Schwartz, without differentiating the original measurable weight.
+
+Here is an elementary justification of the decay step. Let \(C\geq1\) bound both \(|g|\) and \(|\nabla g|\). If \(|g(x)|=v>0\), a ball of radius \(v/(2C)\leq1/2\) about \(x\) has \(|g|\geq v/2\). The weighted \(L^1\) moments then give \(v^5\leq C_N(1+|x|)^{-N}\). Thus \(g\) decreases faster than every inverse power. For any smooth function \(h\) with bounded second derivatives, Taylor's formula gives
+
+\[
+|\partial_e h(x)|
+\leq \frac{|h(x+te)|+|h(x)|}{t}
++\frac t2\|\partial_e^2h\|_\infty
+\]
+
+for a coordinate unit vector \(e\). Taking \(t=(1+|x|)^{-M}\) and applying this successively to derivatives proves their rapid decay as well.
+
+Define the even Schwartz function on \(\mathbb R\)
+
+\[
+f(t)=t^2g(|t|).
+\tag{21}
+\]
+
+The now ordinary Mellin transform of \(g\) is holomorphic on \(\Re u>0\). Equation (10) continues to \(u=3\), where the pole of \(\zeta(u-2)\) gives \(G(3)=0\). Hence
+
+\[
+f(0)=0,\qquad
+\widehat f(0)=2\int_0^\infty r^2g(r)\,dr=2G(3)=0.
+\tag{22}
+\]
+
+### Two theta inversions
+
+Möbius inversion in (8) gives an almost-everywhere representative
+
+\[
+\psi(r^2)=r^3\sum_{n\geq1}n^2g(nr)
+=r\sum_{n\geq1}f(nr).
+\tag{23}
+\]
+
+The interchange is absolute almost everywhere. Indeed, for every \(\sigma>0\), the grouped absolute double sum obeys
+
+\[
+\int_0^\infty r^{\sigma-1}
+\sum_{k\geq1}\frac{d(k)}k|\psi(k^2r^2)|\,dr
+=\frac{\zeta(\sigma+1)^2}{2}
+\int_0^\infty|\psi(y)|y^{\sigma/2-1}\,dy<\infty,
+\tag{24}
+\]
+
+where \(d(k)\) counts divisors. The inner Möbius coefficient is \(\sum_{m\mid k}\mu(m)\), so it cancels every \(k>1\). Countably many dilation exceptional sets still have measure zero. The right side of (23) defines a smooth representative \(\psi_*\) on \((0,\infty)\), with the same weighted moments as \(\psi\).
+
+Poisson summation for \(f\), using (22), now yields
+
+\[
+\psi_*(y)=\sum_{n\geq1}\widehat f(n/\sqrt y).
+\]
+
+A second, ordinarily absolutely convergent Möbius inversion gives
+
+\[
+\widehat f(t)=\sum_{n\geq1}\mu(n)\psi_*(1/(n^2t^2)),
+\qquad t>0.
+\tag{25}
+\]
+
+Put \(H_\pi=\int_0^1|\psi(y)|y^{-1}e^{\pi/y}\,dy<\infty\). Tonelli and \(s=nt\) give
+
+\[
+\begin{aligned}
+J_f&:=\int_1^\infty|\widehat f(t)|e^{\pi t^2}\frac{dt}{t}\\
+&\leq\int_1^\infty|\psi_*(s^{-2})|
+\left(\sum_{n\leq s}e^{\pi s^2/n^2}\right)\frac{ds}{s}
+\leq C H_\pi.
+\end{aligned}
+\tag{26}
+\]
+
+For the last step, the \(n=1\) term is \(e^{\pi s^2}\), and all remaining terms sum to at most \(s e^{\pi s^2/4}\leq C e^{\pi s^2}\).
+
+### Recovering the radial Gaussian moment
+
+Let \(p(s)=\int_{\mathbb R^3}g(s,v)\,dv\). Fourier projection and \(g=\widehat g\) show that \(p\) is the one-dimensional Fourier transform of the restriction \(s\mapsto g(|s|)\). Thus
+
+\[
+\widehat f(s)=-\frac{p''(s)}{4\pi^2},
+\qquad
+p'(s)=4\pi^2\int_s^\infty\widehat f(t)\,dt.
+\tag{27}
+\]
+
+Both boundary values used here vanish at infinity. Write \(\mathcal G(u)=g(\sqrt u)\) and \(P(u)=p(\sqrt u)\). Radial integration gives
+
+\[
+P(u)=2\pi\int_u^\infty \mathcal G(v)\sqrt{v-u}\,dv,
+\qquad
+\mathcal G(u)=\frac1{\pi^2}
+\int_u^\infty\frac{P''(v)}{\sqrt{v-u}}\,dv.
+\tag{28}
+\]
+
+For completeness, substitute the first formula into the second and differentiate under the integral after writing \(v=u+t\). The inner beta integral is \(\int_u^w(v-u)^{-1/2}(w-v)^{1/2}dv=\pi(w-u)/2\). Two integrations by parts in \(\int_u^\infty(w-u)\mathcal G''(w)dw\) recover \(\mathcal G(u)\). Schwartz decay justifies all operations at \(u>0\).
+
+Equations (27)–(28) imply
+
+\[
+P''(v)=-\pi^2\left[
+\frac{\widehat f(\sqrt v)}v
++\frac1{v^{3/2}}\int_{\sqrt v}^\infty\widehat f(t)\,dt
+\right].
+\tag{29}
+\]
+
+Tonelli on the absolute majorant and \(\int_0^\infty e^{-\pi w}w^{-1/2}dw=1\) bound the first term by \(2J_f\) after integration of \(|\mathcal G(u)|e^{\pi u}\) over \(u\geq1\). For the second term, use
+
+\[
+\int_1^{t^2}\frac{e^{\pi v}}{v^{3/2}}\,dv
+\leq\frac1{\pi-1/2}\frac{e^{\pi t^2}}{t},
+\qquad t\geq1.
+\tag{30}
+\]
+
+This follows by differentiating \(e^{\pi v}/\sqrt v\). It bounds the second term by a constant times \(J_f\). Consequently,
+
+\[
+\int_1^\infty|g(\sqrt u)|e^{\pi u}\,du<\infty,
+\qquad
+\int_{\mathbb R^4}
+\frac{|g(x)|e^{\pi|x|^2}}{1+|x|^2}\,dx<\infty.
+\tag{31}
+\]
+
+The second conclusion uses \(r^3dr/(1+r^2)\leq r\,dr=du/2\) for \(r\geq1\); boundedness handles the origin. The same critical product estimate (20) and the same \(N=d=4\) uncertainty theorem now force \(g=0\). Mellin uniqueness proves \(\psi=0\) almost everywhere. This completes (5).
+
+As a corollary, every nonzero locally integrable exact annihilator with polynomial-times-\(e^{-Ay}\) and polynomial-times-\(e^{-B/y}\) envelopes, \(A,B>0\), has both \(A\leq\pi\) and \(B\leq\pi\). If either envelope rate were larger, choose a strictly smaller rate still above \(\pi\), and a smaller positive rate at the other endpoint, to absorb the polynomial prefactors and apply (5). This also strengthens the [earlier smooth converse](hardy-scalar-route.md) without requiring its derivative hypotheses. The nonzero theta example attains both envelope rates, but not the critical weighted moments.
 
 ## Application to the full torus scalar function
 
@@ -265,7 +404,7 @@ F_0(y)&\sim \sqrt y\,e^{2\pi ay},
 F_0(y)&\sim \frac{y}{\sqrt{2a}}e^{2\pi a/y},
 &&y\downarrow0.
 \end{aligned}
-\tag{21}
+\tag{32}
 \]
 
 The first asymptotic uses the isolated vacuum; the second uses the dominant modular \(S\) arc and a strict exponential bound on every other arc. Both are at fixed \(c\) and fixed spectrum, without parity or a positive uniform twist gap.
@@ -276,8 +415,82 @@ For \(1<c<7\), the [explicit theta weight](theta-functional-route.md) is nonzero
 
 This does not justify splitting a conditionally convergent or analytically continued formula. It does not exclude distributions that are not represented by measurable height weights, or functionals based on a physical inequality rather than cancellation of every packet. The [bounded scalar gap functional](growing-scalar-route.md) is outside the exact-annihilation premise. No conclusion that the torus spectrum class is empty, and no proof of C, follows.
 
+## Vacuum subtraction and positive summation
+
+Let \(c\geq7\) and let \(Z\) be an admissible spectrum at that fixed central charge. Its nonvacuum scalar contribution is
+
+\[
+P_0(y)=F_0(y)-\sqrt y
+\left[e^{2\pi ay}+e^{2\pi(a-2)y}\right]
+=\sqrt y\sum_{J_\alpha=0}d_\alpha e^{-2\pi(\Delta_\alpha-a)y}.
+\tag{33}
+\]
+
+The subtracted vacuum is \(O(\sqrt y)\) at zero. Thus (32) gives \(P_0(y)\sim y e^{2\pi a/y}/\sqrt{2a}\). If a measurable exact annihilator has a large-height moment \(M_+(A)<\infty\) for some \(A>0\), and its nonvacuum action allows the absolute interchange
+
+\[
+\sum_{J_\alpha=0}d_\alpha
+\int_0^\infty|\psi(y)|y^{-3/2}
+e^{-2\pi(\Delta_\alpha-a)y}\,dy<\infty,
+\tag{34}
+\]
+
+then Tonelli and the small-height lower bound give \(M_-(2\pi a)<\infty\). Since \(2\pi a\geq\pi\), (5) forces \(\psi=0\). No absolute vacuum action at large height was assumed. Assigning that vacuum a finite part therefore cannot make (34) valid for a nonzero weight in this class.
+
+This does not exclude mere absolute convergence of the series of already integrated kernels \(\sum d_\alpha|k(\Delta_\alpha-a)|\): cancellation inside each primary integral can make that requirement weaker than (34). Nor does it cover exact annihilators lacking every positive exponential moment at large height, arbitrary complex contours, or spectrum-dependent subtractions.
+
+A stronger spectral conclusion holds for real weights with one sign near zero. Let \(\psi\ne0\) satisfy (2)–(4) for some \(A,B>0\), and suppose \(\sigma\psi\geq0\) almost everywhere on \((0,\eta)\), for \(\sigma\in\{-1,1\}\). The moment conditions give \(\int_0^\infty|\psi|y^{-3/2}dy<\infty\), so each kernel \(k_\psi(E)=\int_0^\infty\psi(y)y^{-3/2}e^{-2\pi Ey}dy\) is ordinary for \(E\geq0\).
+
+For \(c\geq7\), contraposition of (5) gives \(M_-(2\pi a)=\infty\). In particular, \(\psi\) cannot vanish on \((0,\eta)\). Choose \(0<l<u<\eta\) with \(m=\int_l^u\sigma\psi(y)y^{-3/2}dy>0\), and put \(C=\int_\eta^\infty|\psi(y)|y^{-3/2}dy<\infty\). Then
+
+\[
+\sigma k_\psi(E)\geq
+m e^{-2\pi uE}-C e^{-2\pi\eta E}>0
+\]
+
+for all sufficiently large \(E\). Remove the finitely many scalar primaries with \(E=\Delta-a\leq E_0\), choosing \(E_0>0\) above that threshold. Their contribution is \(O(\sqrt y)\) at zero. The remaining mode \(P_{\mathrm{tail}}\) has the same leading asymptotic as \(P_0\), so \(\int_0^\eta\sigma\psi(y)P_{\mathrm{tail}}(y)dy/y^2=\infty\). The aggregate absolute integral on \([\eta,\infty)\) is finite by thermal convergence, \(E>E_0>0\), and the moment assumptions. Tonelli on \((0,\eta)\), followed by this finite complementary contribution, proves
+
+\[
+\sum_{\substack{J_\alpha=0\\\Delta_\alpha-a>E_0}}
+d_\alpha\,\sigma k_\psi(\Delta_\alpha-a)=+\infty.
+\]
+
+Thus any nonzero real exact annihilator in this moment class with a convergent scalar kernel series must have both positive and negative weight on sets of positive measure arbitrarily close to zero. This is a necessary condition, not a construction of such an annihilator.
+
+For the explicit [theta kernel](theta-functional-route.md#primary-kernel-and-the-old-radius-derivative), \(\sigma=-1\), and the divergence is visible directly. Its weight satisfies
+
+\[
+\psi(y)\sim-\pi^3y^{-3}e^{-\pi/y}
+\quad(y\downarrow0),
+\]
+
+and \(k(E)<0\) for \(E>E_*\), where \(E_*\) is the zero specified in that note. Choose \(E_0>E_*>0\) and remove the finitely many scalar primaries with \(\Delta-a\leq E_0\). Local finiteness makes this a finite subtraction, which is again \(O(\sqrt y)\) at zero. The remaining scalar mode \(P_{\mathrm{tail}}\) has the same leading cusp asymptotic as \(P_0\).
+
+For sufficiently small fixed \(\eta>0\), \(-\psi(y)>0\) on \((0,\eta)\), and
+
+\[
+\frac{[-\psi(y)]P_{\mathrm{tail}}(y)}{y^2}
+\sim\frac{\pi^3}{\sqrt{2a}}y^{-4}
+e^{(2\pi a-\pi)/y}.
+\tag{35}
+\]
+
+Its integral diverges for \(a\geq1/2\), including equality. The aggregate absolute integral on \(y\geq\eta\) is finite: thermal convergence and \(E>E_0>0\) bound the primary sum by its value at \(\eta\) times \(e^{-2\pi E_0(y-\eta)}\), while the theta weight decays exponentially at infinity. Tonelli on \((0,\eta)\), followed by this finite complementary contribution, proves
+
+\[
+\boxed{\sum_{\substack{J_\alpha=0\\\Delta_\alpha-a>E_0}}
+d_\alpha[-k(\Delta_\alpha-a)]=+\infty.}
+\tag{36}
+\]
+
+No primary gap above \(a\) is needed for this tail assertion; the finitely many omitted kernels need not be assigned values. For a hypothetical violating spectrum, all its primary energies are eventually positive as well.
+
+For any of the divergent nonnegative tails just proved, there is no finite order-preserving extension of finite summation whose domain contains that summand sequence and its finite truncations: its value would have to dominate every partial sum. In particular, no positive linear extension on that domain repairs the divergence. A prescription defined only on complete modular spectra might omit those truncations from its domain; these tail results do not by themselves rule out such a prescription, but it cannot then be justified by this termwise positivity argument.
+
 ## Verification
 
 The lead derived the weighted Möbius estimates and damped inversion. An independent reviewer checked the measurable representative, absolute Mellin and Bessel domains, quotient growth, contour damping, approximate identity and equality through the origin. The scalar cusp asymptotic and weighted-action equivalence received a separate derivation and review.
 
 The critical uncertainty theorem was inspected in its primary PDF by the lead and source investigator. Two independent checks verified \(L^2\) membership, the product majorant and the exact \(N=d=4\) application. The direct theorem avoids an unnecessary Gaussian smoothing and polynomial-Hardy argument. The result is a restriction on ordinary exact scalar elimination, with the full Conjecture C objective still unresolved.
+
+The hot-end extension received an independent check of the measurable-to-Schwartz implication, both Möbius inversions, exceptional sets, \(G(3)=0\), Fourier projection, Abel constants, weighted estimates (26) and (30), and the critical uncertainty transfer. The primary theorem was reread at the linked v1. A separate investigator checked the nonvacuum subtraction, the distinction between (34) and the series of kernels, theta divergence including \(c=7\), and the domain requirement for an order-preserving extension. Both reviewers checked the fixed-sign hot-weight corollary and its eventual kernel sign. No numerical experiment is used.
