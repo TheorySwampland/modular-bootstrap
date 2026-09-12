@@ -867,6 +867,26 @@ The fixed strip functional \(\mathcal L[V]=\int_Y^{Y+d}V_1(pt)/\sqrt{pt}\,dt\), 
 
 The limit inferior is along any hypothetical sequence with that fixed margin. This is a bounded functional estimate on the actual correction, and does not infer a norm from unsmoothed inverse density. It needs positivity and exact modularity but not integrality. No contradictory upper norm estimate is proved.
 
+The [canonical subtraction comparison](../work/remainder-rate-route.md#canonical-vacuum-subtraction) now relates this ordinary baseline to the cutoff remainder. For fixed \(a_0>2\), \(a\geq a_0\), and \(0<\eta<\sqrt3/2\), it proves
+
+\[
+\|B_a-P_{a,\eta}\|_2
+\leq C_{a_0,\eta}+C(a-a_0)e^{2\pi a\eta}.
+\]
+
+The MWK charge difference is an ordinarily convergent Poincaré sum: the difference of its regulated seeds gains one power of height. Removing the cutoff leaves only seed heights below \(\eta\). On the fundamental domain the identity coset vanishes, and the remaining sum is bounded by a multiple of \(E_{3/2}-y^{3/2}\in L^2\). This extends the earlier compact-height scalar comparison to the full norm; the scalar threshold atom is cancelled by the fixed theta term.
+
+Consequently, for each full or orthogonal spectral projection \(\Pi\),
+
+\[
+\lim_{\eta\downarrow0}\limsup_{c\to\infty}
+\frac{\log(1+\|\Pi(F-P_{a,\eta})\|_2)}c
+=\limsup_{c\to\infty}
+\frac{\log(1+\|\Pi(F-B_a)\|_2)}c.
+\]
+
+At every fixed \(\eta<\min(\sqrt3/2,12\varepsilon)\), the cuspidal limit-inferior lower bound transfers as well. It can be strengthened to the even cuspidal projection for either subtraction: average the target with its reflection, apply the positive real-multiplicity theorem, and use that both references are even. This imposes no parity on the original target. Conversely, the established cutoff noncuspidal lower rate \(1.0397\pi\sqrt{\varepsilon/3}\) transfers to \(F-B_a\). The available full upper rate remains \(\pi/(3\sqrt3)\); it supplies no contradiction. These statements compare the specified canonical subtractions, not arbitrary charge-dependent signed modular additions.
+
 The [growing-prime test](../work/hecke-wave-route.md#ceiling-of-the-single-thermal-comparison-with-a-growing-prime) also treats \(p/a\to r\in(0,\kappa)\), \(b/a\to\kappa\in(0,1)\), at fixed \(Y>1\). Its full baseline action is
 
 \[
@@ -1883,7 +1903,7 @@ The [global correction audit](../work/global-integer-correction.md) adds necessa
 
 Two direct global integer dual tests are now closed in the [integer-transform note](../work/integer-transform-route.md): optimizing a modular image before taking primary absolute values leaves a time-averaged envelope with zero exponential rate, and transposing a sharp finite interval gives a divergent signed action even when its exact vacuum signal is \(1/2\). The subsequent [finite Gram test](../work/research-log.md#twenty-second-continuation-finite-gram-test) gives a Schur disk with radius tending to one for fixed separated hot anchors; it supplies no missing exponential suppression. Further use of the quadratic integer floor requires a cancellation estimate on the actual average that retains its atomic plateau. Further use of interval integrality requires a different convergent action with global primary inequalities and absolute error below the integer spacing. These tests do not eliminate either general mechanism, and further variants of the failed direct constructions are paused.
 
-The [Hecke wave condition](../work/hecke-wave-route.md) now gives a bounded physical norm lower estimate as well as an exact measure relation. For every \(0<\varepsilon<1/12\), a fixed-margin violating sequence forces the ordinary baseline correction's cuspidal norm rate to be at least \(2\pi\varepsilon\). The proof controls the actual negative target tail; it does not infer norm growth from raw inverse density. The same single thermal comparison cannot improve this rate by taking \(p/a\to r\in(0,12\varepsilon)\) at fixed height. Formal compatibility of finitely many prime relations is automatic. The open question is whether one common square-summable cusp coefficient sequence can satisfy all ordinary-measure conditions, scalar scattering and final primary positivity, or whether a physical upper estimate contradicts the new lower rate. No such upper estimate or completion has been obtained; further tuning of this tested thermal comparison is paused.
+The [Hecke wave condition](../work/hecke-wave-route.md) now gives a bounded physical norm lower estimate as well as an exact measure relation. For every \(0<\varepsilon<1/12\), a fixed-margin violating sequence forces even cuspidal norm rate at least \(2\pi\varepsilon\), without a parity assumption. The [canonical comparison](../work/remainder-rate-route.md#equality-of-projected-rates) proves equality of the ordinary-baseline and successive cutoff rates, so reference choice no longer separates these two formulations. The proof controls the actual negative target tail; it does not infer norm growth from raw inverse density. The same single thermal comparison cannot improve this rate by taking \(p/a\to r\in(0,12\varepsilon)\) at fixed height. Formal compatibility of finitely many prime relations is automatic. The [physical upper audit](../work/research-log.md#twenty-fifth-continuation-physical-cusp-upper-estimate) isolates an uncontrolled target–baseline difference in the low even cusp coefficients. The available positive thermal and analytic majorants retain an upper exponent larger than the lower rate. A stronger cancellation estimate, or one common square-summable cusp sequence satisfying all ordinary-measure conditions, scalar scattering and final primary positivity, remains necessary. Neither has been obtained; further tuning of the tested single thermal comparison is paused.
 
 The reassessments and subsequent tests have not supplied a complete-class gap bound or construction. A new branch should begin with a concrete identity, estimate or construction whose success would constrain the near-\(c/12\) region under the exact torus axioms, and an explicit test of its key step. Another compatible asymptotic law or excluded member of a restricted family is insufficient reason by itself to reopen the paused investigations.
 

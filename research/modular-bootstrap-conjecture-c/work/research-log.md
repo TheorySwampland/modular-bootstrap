@@ -1247,3 +1247,70 @@ A compact signed diagnostic confirms that genuine Maass cuspidality does not res
 Independent complete reviews accepted the bounded norm theorem, fixed-prime saddle, full remainder, growing-prime phase proof and comparison ceiling. The shared record distinguishes the established baseline rate from an upper-bound action on the target, and retains \(0<\varepsilon<1/12\), fixed test parameters and the order of limits. The existing Hecke wave note now contains the proof and compatibility test. The objective remains a complete-class bound or admissible counterexample; the necessary cusp growth and automatic overlaps do not complete it. The next substantive input must improve physical norm or tail control, or construct one common cusp coefficient sequence satisfying final primary positivity.
 
 The complete artifact check passed all 11 fixed input hashes, 94 Markdown files, 688 relative links, seven Python syntax checks and thirteen JSON parses. New section anchors were checked against their headings. This five-path batch expands the existing Hecke wave note and the four shared record files. Explicit commit paths preserve concurrent tasks; no fixed input, instruction, retained executable or numerical output changed.
+
+## Twenty-fifth continuation: canonical vacuum subtraction
+
+The previous goal turn is progress: commit 6c1d9c9 proved an exponential cuspidal norm requirement. The lead reread the complete ENTRY.md and statement and verified the clean authoritative worktree. Two investigators separately audited baseline dependence and a physical upper estimate; the lead independently examined the ordinary Poincaré difference. No paused parameter family was reopened.
+
+The lead and baseline investigator obtained the same global comparison. Let \(B_a=F_{{\rm MWK},a}+6\Theta_1\), \(D_{a,\eta}=B_a-P_{a,\eta}\), and fix \(a_0>2\). The charge difference of the exact vacuum seed \(V_a=\sqrt y e^{2\pi ay}|1-q|^2\) gains a power of \(y\) at zero. Its ordinary Poincaré sum equals the difference of canonical MWK completions. Charge subtraction had already been used for compact scalar tests in the physical overlap note. Here the extension is a global \(L^2\) majorant and its consequence for every cusp projection.
+
+An independent source checker inspected Keller–Maloney v1 section 3, (38)–(39). The regulator replaces \(y^{1/2}\) by \(y^s\), initially for \(\Re s>1\). The difference converges normally on \(\Re s>0\), so uniqueness of continuation proves its equality at the regular point \(s=1/2\). The lead directly inspected the same source and its complete vacuum combination (92). The fixed theta term cancels in a charge difference; no charge-dependent continuation anomaly or conjectural arithmetic estimate is used.
+
+For \(a\geq a_0\), the exact remaining difference is
+
+\[
+D_{a,\eta}=D_{a_0,\eta}
++\mathcal P[(1-\chi_\eta)(V_a-V_{a_0})].
+\]
+
+The seed in the sum is nonnegative and bounded by \(8\pi(a-a_0)e^{2\pi a\eta}y^{3/2}\). At \(\eta<\sqrt3/2\), its identity coset vanishes on the fundamental domain. The sum of nonidentity majorants is \(E_{3/2}-y^{3/2}\), which has cusp behavior \(O(y^{-1/2})\) and finite \(L^2\) norm. The fixed term \(D_{a_0,\eta}\) also belongs to \(L^2\) because the baseline threshold atom is removed. Hence
+
+\[
+\|B_a-P_{a,\eta}\|_2
+\leq C_{a_0,\eta}+C(a-a_0)e^{2\pi a\eta}.
+\]
+
+Its projected exponential rate is at most \(\pi\eta/6\). Both triangle inequalities then identify every projected rate of \(F-B_a\) with the successive cutoff rate, with \(c\to\infty\) before \(\eta\downarrow0\). This does not assert uniformity in \(\eta\) or allow an arbitrary diagonal cutoff schedule. At fixed \(\eta<12\varepsilon\), the error is strictly below the Hecke lower rate, so its limit-inferior conclusion also transfers. Conversely, the existing scalar lower rate \(1.0397\pi\sqrt{\varepsilon/3}\) transfers to the ordinary baseline correction. The full upper rate transfers unchanged and is still too large.
+
+The baseline investigator also found a parity refinement. Averaging the actual target with its reflection preserves positivity, the vacuum, the gap and modularity; it may give noninteger multiplicities. Since the bounded Hecke proof does not use integrality, it forces the even cuspidal projection itself to have rate at least \(2\pi\varepsilon\). Both references are even, and the refinement transfers to the cutoff remainder. Thus no reflection assumption on the target is needed. The earlier odd signed diagnostic does not address this forced even component, and is not used to obstruct a physical upper estimate.
+
+An ordinary overlap formula follows by absolutely unfolding only the charge difference against a cusp form. The scalar vacuum rows vanish and the spin \(\pm1\) null rows give (25) of the [extended remainder note](remainder-rate-route.md#ordinary-cusp-overlap-of-the-baseline-difference). The charge-difference bracket cancels the lower-end divergence. The global norm majorant proves absolute unfolding without separately pairing either divergent vacuum completion or summing a raw cusp expansion.
+
+The independent synthesis reviewer checked the regulator, full norm estimate, constants, order of limits and reflection averaging. The comparison supplies a well-defined common norm problem for the two canonical subtractions. It does not claim independence under arbitrary charge-dependent signed modular additions and does not give a contradiction to C.
+
+## Twenty-fifth continuation: physical cusp upper estimate
+
+The physical upper investigator used the actual positive target throughout. On \(\mathcal F\), write \(N=F-V_a\), \(W=B_a-V_a\), and \(U=N-W\). Both \(N,W\) are square-integrable as functions on the domain, although separately they are not modular spectral-domain vectors. For a real orthonormal even cusp basis \(\phi_n\), the exact coefficient is
+
+\[
+u_n=\sum_\alpha d_\alpha K_n(E_\alpha,J_\alpha)-w_n,
+\quad w_n=\langle W,\phi_n\rangle,
+\quad
+K_n(E,J)=\int_{\mathcal F}y^{-3/2}e^{-2\pi Ey}
+\cos(2\pi Jx)\phi_n(x+iy)\,dx\,dy.
+\]
+
+The primary sum is absolutely interchangeable: the positive thermal envelope on the fundamental domain is in \(L^2\), so Cauchy–Schwarz against \(|\phi_n|\) controls its absolute integral. Reflection symmetry of \(\phi_n\) removes the sine term without assuming symmetry of the spectrum. Coefficient positivity alone does not evaluate the cancellation between this target sum and \(w_n\).
+
+For \(\mathscr D\phi_n=\lambda_n\phi_n\), the exact spectral split gives
+
+\[
+\|\Pi_{{\rm cusp},+}U\|_2^2
+\leq\sum_{\lambda_n\leq\Lambda}|u_n|^2
++(1+\Lambda)^{-2m}\|(1+\mathscr D)^mU\|_2^2.
+\]
+
+Fixed-order positive derivative estimates, obtained by reserving a thermal margin of order \(1/a\), retain the exponent \(2\pi a/y_0\), where \(y_0=\sqrt3/2\). Polynomial spectral cutoffs and fixed derivative order therefore supply no improved exponential upper rate. Derivatives of \(N,W\) must be combined into the modular function \(U\) before using the spectral Laplacian. No separate nonmodular term is treated as a vector in its spectral domain.
+
+The investigator and a separate analytic audit checked that complex extension also retains an exponential majorant. For \(P_a(x,y)=\sum d_\alpha e^{-2\pi E_\alpha y+2\pi iJ_\alpha x}\), strict positive chiral weights imply a holomorphic extension to \(\Re w>|\Im z|\) and
+
+\[
+|P_a(z,w)|\leq e^{2\pi a|\Im z|}
+M_a(\Re w-|\Im z|).
+\]
+
+Applying complexified crossing improves the available height dependence but leaves an order-\(c\) exponential cost. Such an uncentered bound does not measure cancellation in \(U\). Even an additional analytic bound suppressing its high spectral tail would still leave the displayed low even cusp coefficient block to control. The established full norm upper rate \(\pi/(3\sqrt3)\) exceeds \(2\pi\varepsilon\) throughout \(0<\varepsilon<1/12\).
+
+This is the limitation of the obtained estimates, not a theorem excluding all stronger consequences of modular positivity. No arbitrary signed perturbation was substituted for a physical spectrum, and no new barrier artifact was created. The next useful estimate must control actual target–baseline cancellation, either in the noncuspidal norm or in the even cusp coefficients, or supply a common cusp sequence whose completed primary measures are positive. The canonical comparison resolves the reference-dependence question while leaving that physical problem and Conjecture C open.
+
+Final independent review accepted the complete comparison, cusp overlap and six-file synthesis. Its sole precision correction makes the norm of an orthogonal sum have the maximum component norm rate, avoiding confusion with the doubled rates of squared norms. The full artifact check passed all 11 fixed input hashes, 94 Markdown files, 701 relative links, seven Python syntax checks and thirteen JSON parses; new internal anchors resolve. The natural six-path batch updates the existing remainder and Hecke notes and the four shared record files. It contains no fixed input, instruction, executable or numerical-output change, and its explicit paths preserve concurrent work.
