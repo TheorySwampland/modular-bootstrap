@@ -159,6 +159,10 @@ The [coalescent degree extension](coalescent-degree-route.md) received an indepe
 
 The [uniform background note](uniform-background-route.md) received two independent complete-artifact reviews after independent arithmetic checks. The lead read the full proof. Reviews accepted the parity and rational-square step, winding inversion, divisibility condition and eight-charge classification for every index. They also checked spectator and base exclusion, algebraic separation, zero-weight treatment, transcendence without a distinct-scale assumption, grouped transport and the primary test on \(0<\Delta<1\). No finite search or external transcendence measure is used.
 
+The [individual spin note](spin-sector-integer-route.md) received independent full-artifact review, with a separate algebra audit. The lead read the complete proof and checked its dependence on the rotating wedge. Review accepted the exact contour shift, global angular estimate, saddle normalization and error, fixed-spin concentration, count window and normalized sector-mass bound. The integer applications use only the cap when a second temperature falls outside the proved domain. No parity or uniform twist gap is added.
+
+The [spin-graded integer note](graded-integer-route.md) received independent complete-artifact review and a separate fixed-modulus audit. Review accepted the irrational-phase residue proof, weighted-tail convergence, nonmodular counterexample to dimension aggregation, absolute coefficient majorant and fixed-modulus lower bound. The lead made the positive-definiteness equivalence elementary and stated the uniform degree-prefix consequence explicitly. The angular phases in the power sums carry the factor \(nJ\); the theorem does not infer all-temperature convergence from one temperature.
+
 ## Numerical experiment
 
 The reproducible [script](elliptic-witness.py) and [saved JSON](elliptic-witness.json) use the Python standard-library decimal module at 90-digit precision. The [experiment note](elliptic-witness.md) gives the invocation, derivative normalization, and scope.
@@ -258,6 +262,8 @@ Before the twelfth continuation's background-positivity batch, all 11 fixed inpu
 Before the twelfth continuation's degree-extension batch, the full artifact check passed for all 11 fixed input hashes, 72 research Markdown files, 480 relative links, seven Python syntax checks and thirteen JSON parses. New internal section anchors were checked against their target headings. Independent complete-artifact and synthesis reviews accepted the extension without mathematical correction. The six-path batch includes the original comparison note's new cross-reference and changes no retained executable, saved numerical output, fixed input or instruction. All six continuation batches retain C's unresolved status.
 
 Before the thirteenth continuation's uniform-background batch, all 11 fixed input hashes, seven batch Markdown files and 253 relative links passed, with seven Python syntax checks and thirteen JSON parses. Independent synthesis review replaced a stale unproved-positivity status with a conditional admissibility statement, since both specified constructions are now excluded. The seven-path batch includes the two earlier construction cross-references and excludes concurrent analytic, spin and graded-integer notes. No retained executable, numerical output, fixed input or instruction changed.
+
+Before the thirteenth continuation's spin-and-integer batch, all 11 fixed input hashes, six batch Markdown files and 262 relative links passed, with seven Python syntax checks and thirteen JSON parses. Synthesis review and a separate graded subreview accepted the corrected example normalization and the uniform degree prefix. The six-path batch excludes the frozen linear-odd and row-overlap drafts. No retained executable, saved numerical output, fixed input or instruction changed.
 
 ## Limit
 
