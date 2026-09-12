@@ -1,6 +1,6 @@
 # Conjecture C: reviewed progress
 
-Date: 12 September 2026, including the thirty-third continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
+Date: 12 September 2026, including the thirty-fourth continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
 
 ## Target and applicable baseline
 
@@ -1214,7 +1214,7 @@ The [complementary-tail Gram identity](../work/low-band-kernel.md#complementary-
 \|P_b^{-1}\|\ge c_1 b^{-9/2}[\log(2+b)]^{-1}e^{4\pi\sqrt{2b}}.
 \]
 
-This remains a subexponential lower bound in \(b\). The [actual-source overlap](../work/low-band-kernel.md#null-direction-source-overlap) with this fixed null direction is also explicit: at \(b=\kappa a\), with fixed \(\kappa\in[1/400,1/200]\) and \(S_a=4\pi a\sqrt\kappa\), its normalized magnitude is of order \(a^{7/4}e^{-2\pi\sqrt{2\kappa a}}\). The resulting certified dual-energy lower bound is \(J_b(\rho_L)\ge c_\kappa e^{2S_a}/(a^{3/2}\log(2+a))\). This is below the ordinary source-norm scale \(e^{2S_a}/\sqrt a\) and therefore does not itself force amplification. It is not an upper bound on the null-direction variational quotient or the source response; the defect energy and continuum sign remain open.
+This remains a subexponential lower bound in \(b\). The [actual-source overlap](../work/low-band-kernel.md#null-direction-source-overlap) with this fixed null direction is also explicit: at \(b=\kappa a\), with fixed \(\kappa\in[1/400,1/200]\) and \(S_a=4\pi a\sqrt\kappa\), its normalized magnitude is of order \(a^{7/4}e^{-2\pi\sqrt{2\kappa a}}\). The resulting certified dual-energy lower bound is \(J_b(\rho_L)\ge c_\kappa e^{2S_a}/(a^{3/2}\log(2+a))\). This is below the ordinary source-norm scale \(e^{2S_a}/\sqrt a\) and therefore does not itself force amplification. It is not an upper bound on the null-direction variational quotient or the source response; the amplification rate and continuum sign remain open.
 
 The [cutoff-dependent null-family test](../work/null-seed-concentration.md) determines a limitation of strengthening the earlier residual estimate (N15) through its absolute-tail bound. Arithmetic dilation of even Laguerre eigenfunctions, with two explicit endpoint conditions, gives exact full-spin null seeds. For Laguerre degree at most \(2N\), their omitted moment satisfies
 
@@ -1298,9 +1298,42 @@ The exact inverse identity therefore becomes
 J_b(r)=\|r\|^2+J_b(\delta)+o(\|r\|^2).
 \]
 
-Hence \(J_b(r)/\|r\|^2\to1\) if and only if \(J_b(\delta)/\|r\|^2\to0\). Positive-operator Cauchy–Schwarz also gives \(J_b(r)\ge\|r\|^2/[1+Ca^{-1/4}\log(2+a)]\). These are actual-source statements; neither controls the inverse from above. The microscopic lower bound for the dual defect remains compatible with either behavior at the full source scale.
+Hence \(J_b(r)/\|r\|^2\to1\) if and only if \(J_b(\delta)/\|r\|^2\to0\). Positive-operator Cauchy–Schwarz also gives \(J_b(r)\ge\|r\|^2/[1+Ca^{-1/4}\log(2+a)]\). These are actual-source statements; neither controls the inverse from above. The following full-spin test now settles the previously unresolved normalized behavior.
 
-The boundary-strip estimates control the spin components of this defect uniformly through \(|j|\le L\sqrt a\), for each fixed \(L\). A useful upper bound for its full dual Gram energy is still missing, as are the threshold mass and exterior-column estimates needed for positivity. One global shortcut is excluded: at fixed sufficiently large \(a\), with the reference preprocessing frozen, the actual continuum has no finite-norm Gram representative on all compact energy tests. Scalar translated bumps have uniformly bounded Gram norm but source pairings tending to infinity. This gives no obstruction to a useful representing vector at one chosen proportional cutoff. A separate continued cusp-feature calculation confirms divergence of the naive vacuum assignment, without identifying that divergent sum with the canonical entire kernel.
+The [thermal null theorem](../work/low-band-kernel.md#thermal-null-test-and-actual-source-amplification) proves, for the same prescribed source and uniformly over \(\kappa\in[1/400,1/200]\),
+
+\[
+\frac{J_b(\delta)}{\|r\|^2}\longrightarrow\infty,
+\qquad
+\frac{J_b(r)}{\|r\|^2}\longrightarrow\infty.
+\]
+
+The test uses a periodized Gaussian angular average of exact thermal S-crossing differences. A second thermal height cancels the scalar value at zero, which removes the canonical seed's threshold atom from the null identity. Each difference already has zero rank-one moment. Applying the functional directly to the full canonical completion gives an exact all-spin Gram null vector, with ordinary convergence and all scalar axes accounted for.
+
+After scaling a finite collection of heights, the high restriction of that vector has profile \(W(j/\sqrt a)F(E-b)\), where \(F(t)=\sum_i c_i e^{-\alpha_i t}\) and \(\pi<\alpha_i<3\pi/2\). The balancing and transformed terms are exponentially smaller on the tail. The tail Gram energy is asymptotic to its ordinary squared norm, by the complete double Gaussian estimate, while the actual-source overlap tests
+
+\[
+L_{\lambda_\kappa}(F)=\sum_i\frac{c_i}{\lambda_\kappa-\alpha_i},
+\qquad \lambda_\kappa=2\pi/\sqrt\kappa.
+\]
+
+The source-overlap error uses the exponentially accurate exact vacuum packet first and then its pointwise Gaussian remainder with the thermal weight retained. The mixed low-source/high-tail Gram term is smaller than the overlap; positivity alone would not give that comparison. Consequently every fixed nonzero finite \(F\) yields normalized dual-defect lower bound \(2\lambda_\kappa|L_{\lambda_\kappa}(F)|^2/\|F\|_2^2\).
+
+This functional is unbounded on the finite exponential span in \(L^2(0,\infty)\). Boundedness would give an \(L^2\) Laplace transform agreeing with \(1/(\lambda_\kappa-z)\) on an open positive interval, contradicting its pole inside the transform's holomorphy domain. Choose a finite test first, then take the charge limit; arbitrarily large fixed-test quotients prove the divergence. Compactness of the cutoff-ratio interval gives the uniform version using finitely many tests at each desired lower bound. No growing-complexity interchange or divergence rate is claimed.
+
+There is also an explicit finite certificate. For distinct rates, let \(\mathsf G_{ij}=1/(\alpha_i+\alpha_j)\), \(v_i=1/(\lambda_\kappa-\alpha_i)\), and choose \(c=\mathsf G^{-1}v\). Its normalized quotient equals
+
+\[
+2\lambda_\kappa v^T\mathsf G^{-1}v
+=\prod_{i=1}^N\left(\frac{\lambda_\kappa+\alpha_i}{\lambda_\kappa-\alpha_i}\right)^2-1
+\ge(41/39)^{2N}-1.
+\]
+
+The identity follows from a finite Cauchy determinant and its Schur complement. The bound is uniform in the cutoff ratio; \(N\) stays fixed during each charge limit. It is not a growth rate in \(a\).
+
+Thus the source itself cannot approximate its inverse in relative Gram energy, and a bounded multiple of its squared norm cannot upper-bound the dual defect. The proved first-action boundary ratio and Gram Rayleigh quotient remain valid. Quantitative amplification rates, the threshold-compatible subtraction and exterior continuum signs still need separate estimates; this result does not exclude every proportional-cutoff construction or produce an admissible spectrum.
+
+The boundary-strip estimates control the spin components of this defect uniformly through \(|j|\le L\sqrt a\), for each fixed \(L\). A quantitative upper bound allowing the established amplification is still missing, as are the threshold mass and exterior-column estimates needed for positivity. One global shortcut is excluded: at fixed sufficiently large \(a\), with the reference preprocessing frozen, the actual continuum has no finite-norm Gram representative on all compact energy tests. Scalar translated bumps have uniformly bounded Gram norm but source pairings tending to infinity. This gives no obstruction to a finite representing vector at one chosen proportional cutoff. A separate continued cusp-feature calculation confirms divergence of the naive vacuum assignment, without identifying that divergent sum with the canonical entire kernel.
 
 The [complete fixed-spin calculation](../work/cutoff-response.md#full-first-action-at-fixed-nonzero-output-spin) supplies the nonzero-output estimate just used. Fix \(j\ne0\) and \(0<\eta_0<\eta_1\), before \(a\to\infty\). Uniformly for \(\eta_0a\le e\le\eta_1a\), the actual preprocessed source obeys
 
@@ -1348,7 +1381,7 @@ Scalar tests supported at \(e=O(1/a)\) have Gram energy approaching their ordina
 a e^{-2S_a}J_b(\delta_a)\longrightarrow\infty.
 \]
 
-It excludes an \(O(e^{2S_a}/a)\) bound, without giving a divergence rate or deciding smallness relative to \(\|\rho_L\|^2\asymp e^{2S_a}/\sqrt a\). The [ordinary scalar norm estimate](../work/low-band-kernel.md#scalar-norm-versus-full-source-norm) makes that distinction explicit: \(a e^{-2S_a}\|\delta_{a,0}\|_0^2\to\infty\), but \(\|\delta_{a,0}\|_0^2=O(e^{2S_a}\log^5(2+a)/a)\). Thus the scalar defect exceeds the scalar input in norm, while its ratio to the full source norm is \(O(a^{-1/4}\log^{5/2}(2+a))\to0\). Neither ordinary-norm conclusion controls the nonzero-spin defect or supplies a dual-energy upper bound.
+This scalar test alone excludes an \(O(e^{2S_a}/a)\) bound without deciding smallness relative to \(\|\rho_L\|^2\asymp e^{2S_a}/\sqrt a\); the full-spin thermal theorem above proves a divergent ratio. The [ordinary scalar norm estimate](../work/low-band-kernel.md#scalar-norm-versus-full-source-norm) makes the norm distinction explicit: \(a e^{-2S_a}\|\delta_{a,0}\|_0^2\to\infty\), but \(\|\delta_{a,0}\|_0^2=O(e^{2S_a}\log^5(2+a)/a)\). Thus the scalar defect exceeds the scalar input in norm, while its ratio to the full source norm is \(O(a^{-1/4}\log^{5/2}(2+a))\to0\). Neither ordinary-norm conclusion controls the nonzero-spin defect or supplies a dual-energy upper bound.
 
 There is nevertheless an exact [finite-column identity](../work/low-band-kernel.md#exact-source-identity) for the threshold-compatible exterior response:
 
@@ -2120,7 +2153,7 @@ For the actual proportional-cutoff source, the [uniform Gaussian-spin estimate](
 
 The [full scalar estimate](../work/cutoff-response.md#actual-first-action) establishes the first such cancellation: its negative leading \(K\)-term is the rank-one piece, and its removal leaves \(O(e^{S_a}\log^2a/\sqrt a)\). This also rules out asking for a fixed exponential saving in the entire first \(K\)-action. The scalar boundary-strip identity estimate for \(P_b\rho_L\) must still be upgraded to control of the inverse on the actual source; it does not supply that upgrade by itself.
 
-The [full-source Gram estimate](../work/low-band-kernel.md#actual-source-gram-rayleigh-estimate) controls the mixed term in the exact inverse identity and gives \(J_b(\rho_L)=\|\rho_L\|^2+J_b((P_b-I)\rho_L)+o(\|\rho_L\|^2)\). Thus a source-scale inverse asymptotic is equivalent to a vanishing normalized dual defect energy. An upper estimate for that energy remains the concrete inverse target, along with the threshold quotient and exterior response columns. The microscopic scalar test proves that the energy grows faster than \(e^{2S_a}/a\), while leaving its ratio to the full source scale unresolved. The scalar defect is small relative to the full source in ordinary norm; this cannot substitute for its dual Gram energy. A fixed global Riesz representative is unavailable, but a cutoff-dependent lift is not excluded. The exact finite-column formula supplies another way to organize the same required sign estimate.
+The [full-source Gram estimate](../work/low-band-kernel.md#actual-source-gram-rayleigh-estimate) controls the mixed term in the exact inverse identity. The subsequent [thermal null theorem](../work/low-band-kernel.md#thermal-null-test-and-actual-source-amplification) proves that both \(J_b(\rho_L)/\|\rho_L\|^2\) and \(J_b((P_b-I)\rho_L)/\|\rho_L\|^2\) diverge uniformly in the cutoff-ratio interval. A bounded-amplification upper estimate and the proposed asymptotically identity inverse are therefore excluded for this actual source. The proof fixes each finite thermal test before the charge limit and supplies no growth rate. A useful continuation must account for that amplification in the threshold-compatible subtraction and exterior response, or estimate their pointwise cancellation directly. The scalar defect's small ordinary norm cannot replace its dual energy. A fixed global Riesz representative is unavailable; finite-cutoff lifts still exist. No continuum sign or complete-class conclusion has been established.
 
 The [null-seed concentration bound](../work/null-seed-concentration.md#the-absolute-tail-budget-for-finite-laguerre-degree) also limits one conditioning test: subexponential-degree differential null seeds cannot improve it to an exponential-in-charge certificate through the absolute omitted-tail estimate alone. A proof using the actual residual's cancellations remains outside that bound.
 

@@ -480,6 +480,12 @@ The lead developed and independently checked the complete bilinear source reduct
 
 Complete durable and independent five-path synthesis reviews accepted the final proof and summaries. The full unit check passed 11 fixed input hashes, 99 Markdown files, 848 relative links, eight Python syntax checks and fourteen JSON parses; all nine added heading links and whitespace passed. Final prose specifies deficit moments, squared source norm and dual defect energy. The explicit batch follows release of concurrent ownership and changes no fixed input, instruction, executable or numerical data.
 
+## Thirty-fourth continuation: actual-source amplification
+
+Independent full proofs establish the exact thermal crossing null, its scalar-origin balance and zero rank-one moment, the unbounded-tail Gram domain, the actual-source weighted overlap, the mixed tail estimate and the finite exponential-span amplification theorem. The lead read each complete proof and independently reconstructed the constants and fixed-test limit order. A separate finite-matrix calculation gives explicit Cauchy certificates and uniformity in the cutoff ratio. Review corrected the high-tail spin range before energy collapse and retained the higher sum's third logarithm. These results exclude bounded inverse-energy amplification for the prescribed source; they supply neither a rate in central charge nor a repaired-continuum sign.
+
+Two independent complete durable reviews and the six-path synthesis review accepted R50–R67 and the shared record. The scoped check passed 11 fixed input hashes, six Markdown files, 486 relative links, eight Python syntax checks and fourteen JSON parses; all six added heading links and whitespace passed. The explicit batch follows release of kernel ownership and preserves concurrent temporary investigations, fixed input, instructions, code and data.
+
 ## Limit
 
 Independent agent review and high-precision residuals can detect mistakes but do not replace a complete proof for the full class. The canonical result therefore retains the unresolved status of Conjecture C and does not treat any truncated example as a torus spectrum.
