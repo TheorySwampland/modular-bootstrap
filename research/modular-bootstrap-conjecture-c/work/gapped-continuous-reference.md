@@ -813,6 +813,8 @@ Spinwise zero-moment endpoint compensation changes \(A_b\) by a finite-rank oper
 
 The scalar proof of Proposition 4 uses a small cutoff with only one spin sector, a positivity-preserving Neumann inverse and a global scalar kernel bound. These estimates do not extend to \(b\asymp a\) as stated. Positive coupling at a fixed asymptotic ratio margin remains unresolved; even such a continuous coupling would still require a separate discrete integer-spectrum construction for C.
 
+The [exact cutoff-response equation](cutoff-response.md#threshold-compatible-flow) tracks this continuum through finite band increments, integer-spin openings and mandatory atom-subtraction jumps. Its kernel has mixed signs. It also proves a distinct failure regime: at fixed baseline, first sending the anchor to infinity and then the cutoff to zero forces a negative scalar interval. That order of limits does not include the positive finite anchor \(M=2b\) used in Proposition 4. At proportional cutoff, the [actual source packet](cutoff-response.md#actual-proportional-cutoff-source) has a fixed energy width and a Gaussian spin width of order \(\sqrt a\); its inverse response and exterior signs still need control.
+
 ## Verification
 
 The fixed-input arithmetic estimate is inherited from the independently reviewed seed note. The Selberg reduction, scalar coefficient comparison and nonzero-spin two-region argument were independently reconstructed during this investigation. The low-band kernel, Hilbert and total-variation correspondence, strict cutoff monotonicity and scalar compatibility also received independent subagent checks.

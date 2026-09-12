@@ -275,6 +275,8 @@ Its mass integrals converge: the equation for \(P_b^{-1}g_b\) gives scalar coord
 
 In particular, for every interval \([\kappa_1a,\kappa_2a]\) with fixed \(\kappa_2>\kappa_1>0\), there are cutoffs outside this zero set. For sufficiently large \(a\), these also lie above the unique exceptional cutoff of \(A_b\), so the [threshold-compatible Schur formula](research-log.md#threshold-compatible-limiting-source) can be used there without an additional nonvanishing assumption. This does not justify a preassigned cutoff such as \(b=a/400\).
 
+For the allowed sequence \(a_K=100K/31\), one can also choose a single real \(\kappa\in[1/400,1/200]\) for which \(d_{\kappa a_K}\ne0\) for every \(K\). Indeed the locally finite zero set is countable, so the union of its rescaled copies \(\{z/a_K:d_z=0\}\) over all \(K\) is countable. Every \(\kappa\) outside that union works, and \(A_{\kappa a_K}\) is invertible for all sufficiently large \(K\). This existence statement does not specify a value or guarantee a rational choice. It permits the fixed-ratio source asymptotics to be combined with nonzero threshold denominators along the same sequence.
+
 ### Fixed finite spin system
 
 Fix an integer \(N\ge0\), keep the spin set \(|j|\le N\), and initially take real \(b>N\). For \(n=|j|\ge1\), use rapidity coordinates
@@ -666,6 +668,8 @@ At every such nonexceptional cutoff,
 Thus a polynomial Hilbert-space inverse bound is impossible even after selecting generic large cutoffs. The lower bound remains subexponential in \(b\); it supplies no contradiction to a desired upper bound \(e^{o(b)}\), no quantitative total-variation inverse estimate, and no conclusion about the inverse applied to the particular low-band source. This conditioning estimate alone gives no sign information for a direct anchor or for the finite energy continuum. The [reference construction](gapped-continuous-reference.md#positive-scalar-anchor) separately obtains a positive anchor by adding a positive modular reserve. Its proportional-cutoff continuum signs remain unresolved.
 
 ## Scope and verification
+
+The subsequent [cutoff-response note](cutoff-response.md) derives exact finite transfer and boundary evolution for the actual threshold-compatible source, including integer-spin openings and low-atom jumps. Its generally nonsymmetric kernel has mixed signs. Fixed-source Gram energy controls a sum of squared responses and does not supply a positive continuum flow.
 
 The operator results isolate the remaining issue for a proportional positive gap. The rank-one formula (3) isolates the indefinite part of \(A_b\), and no large cutoff is exceptional. Theorem 3 also permits choosing a proportional cutoff with nonzero constant-response denominator; it supplies neither its sign nor a quantitative lower bound. However, the positive operator \(P_b\) can become poorly conditioned, and the estimate (N17) shows that polynomial control of the full Hilbert inverse is impossible. An upper estimate compatible with the growing positive baseline, or an estimate of the inverse applied to the particular vacuum and spinning-pair source, remains necessary. Quadratic positivity supplies no pointwise sign for that solution or for the exterior continuum. The full torus-class discreteness and integrality requirements remain separate as well.
 

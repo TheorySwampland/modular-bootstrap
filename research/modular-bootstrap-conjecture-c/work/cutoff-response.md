@@ -1,0 +1,476 @@
+# The cutoff response
+
+Date: 12 September 2026. Scope: the [low-band kernel](low-band-kernel.md) and the [threshold-compatible limiting source](research-log.md#threshold-compatible-limiting-source) of the continuous reference construction. This note derives exact finite-cutoff and differential identities for the remaining exterior continuum. Scalar threshold atoms remain separate throughout.
+
+The positive Gram energy has a boundary derivative equal to a sum of squares. The actual threshold-compatible response instead evolves through a generally nonsymmetric kernel. Its scalar and nonzero-spin couplings have opposite signs already near a zero cutoff. A separate fixed-source corollary proves negative scalar continuum when the anchor is taken sufficiently remote and the cutoff is then sufficiently small. No sign of the actual repaired continuum at cutoffs proportional to the central charge, or resolution of Conjecture C, follows.
+
+## Setting and exact finite increment
+
+Use the exact canonical kernel \(Q\) of the linked low-band note. Write \(R(z,p)=Q(z,p)+12g(z)g(p)\), with \(z=(e,j)\), \(g(e,0)=\sqrt e\), and \(g(e,j)=0\) otherwise. The reference weights are \(w_0(e)=e\), \(w_j(e)=\sqrt{e^2-j^2}\) for \(j\ne0\), and \(d\mu_j(e)=de/w_j(e)\). The band \(L_b\) consists of the intervals \((|j|,b)\), \(|j|<b\), and \(\mathcal H_b=L^2(L_b,d\mu)\). Thus \(P_b=I+R_{LL}\) is strictly positive on \(\mathcal H_b\). Unless stated otherwise, sources are real. They are fixed global functions on an interval of cutoffs containing neither a spin birth nor an atom-preprocessing change. They are smooth up to nonzero-spin edges and are \(O(\sqrt e)\) in the scalar coordinate at zero. This includes the actual analytic source and an added modular constant.
+
+For a fixed source \(r\), define
+
+\[
+x_{r,b}=P_b^{-1}r_L,\qquad
+\eta_{r,b}(z)=r(z)-R_{zL}x_{r,b},
+\qquad
+S_b(z,p)=R(z,p)-R_{zL}P_b^{-1}R_{Lp}.
+\tag{S1}
+\]
+
+The source residual restricted inside the band is exactly \(x_{r,b}\). The kernel \(S_b\) is real symmetric. It has no identity delta; the exterior Schur complement includes that identity.
+
+For \(B>b\), let \(N=L_B\setminus L_b\), including any newly born spin sectors. Block elimination gives
+
+\[
+W_{b,B}=I_N+S_b|_{N\times N}>0,
+\qquad
+x_{r,B}|_N=W_{b,B}^{-1}\eta_{r,b}|_N,
+\]
+
+\[
+x_{r,B}|_{L_b}=x_{r,b}-P_b^{-1}R_{LN}W_{b,B}^{-1}\eta_{r,b}|_N.
+\tag{S2}
+\]
+
+Consequently, with \(J_r(b)=\langle r_L,P_b^{-1}r_L\rangle\),
+
+\[
+J_r(B)-J_r(b)
+=\langle\eta_{r,b}|_N,W_{b,B}^{-1}\eta_{r,b}|_N\rangle\ge0.
+\tag{S3}
+\]
+
+This is a positive quadratic Schur identity, not a pointwise sign of \(\eta\). For complex sources its polarized form is obtained by replacing the square with the corresponding sesquilinear pairing.
+
+## Noninteger shape derivative
+
+Let \(b\) lie strictly between consecutive integers and put \(p_j=(b,j)\), \(|j|<b\). The new reference mass in sector \(j\) over \((b,b+\delta)\) is \(\delta/w_j(b)+O(\delta^2)\). On this short band \(S_b\) is bounded and smooth, so \(W_{b,b+\delta}^{-1}=I+O(\delta)\). Equations (S2) and (S3) therefore give
+
+\[
+\frac{dJ_r}{db}=\sum_{|j|<b}\frac{|\eta_{r,b}(p_j)|^2}{w_j(b)},
+\tag{S4}
+\]
+
+\[
+\partial_bx_{r,b}(t)=-\sum_{|j|<b}\frac{(P_b^{-1}R_{Lp_j})(t)\eta_{r,b}(p_j)}{w_j(b)},
+\]
+
+\[
+\partial_b\eta_{r,b}(z)=-\sum_{|j|<b}\frac{S_b(z,p_j)\eta_{r,b}(p_j)}{w_j(b)}.
+\tag{S5}
+\]
+
+Here \(z\) is a fixed exterior point, and the formula is valid as long as it stays exterior. A derivative along \(z=(b,j)\) additionally includes the ordinary energy derivative. The kernel satisfies
+
+\[
+\partial_b S_b(z,p)=-\sum_{|j|<b}\frac{S_b(z,p_j)S_b(p_j,p)}{w_j(b)}.
+\tag{S6}
+\]
+
+Although (S6) is negative semidefinite as a kernel derivative, the positive object is \(I+S_b\) on an exterior band. The kernel \(S_b\) by itself need not be positive or have any prescribed pointwise sign.
+
+The short-band estimates prove the formulas in Hilbert norm on the old band and locally uniformly for exterior points. They also hold in mass variation for the response columns: \(R_b\) maps \(\mathcal H_b\) boundedly to finite mass variation, with scalar output \(O(\sqrt e)\). Thus \(P_b^{-1}R_{Lp}=R_{Lp}-R_bP_b^{-1}R_{Lp}\) has uniformly finite mass variation on compact parameter sets. This observation is needed below; the scalar mass functional is not bounded on all of \(\mathcal H_b\).
+
+## Threshold-compatible flow
+
+Let \(c_0=-1\) and \(c_j=2d(|j|)\) for \(j\ne0\), where \(d(n)\) is the divisor count, so
+
+\[
+\mathfrak a_b(f)=\sum_{|j|<b}c_j\int_{|j|}^b f_j(e)\,d\mu_j(e).
+\]
+
+Define the dual residual, for any positive-energy point \(p=(E,J)\), by
+
+\[
+\zeta_b(p)=c_J-\mathfrak a_b(P_b^{-1}R_{Lp}).
+\tag{S7}
+\]
+
+Every mass pairing here is finite by the response-column statement above. The scalar coordinate of \(\zeta_b\) tends to \(-1\) as its energy tends to zero; \(\zeta_b\) is therefore generally outside the Hilbert space. No Hilbert Riesz representative for \(\mathfrak a_b\) is asserted.
+
+Applying \(\mathfrak a_b\) to (S5), including the moving-boundary mass, gives
+
+\[
+\frac d{db}\mathfrak a_b(x_{r,b})
+=\sum_{|j|<b}\frac{\zeta_b(p_j)\eta_{r,b}(p_j)}{w_j(b)}.
+\tag{S8}
+\]
+
+Now take the fixed preprocessed source \(\rho\) and threshold coefficient \(D\). Put
+
+\[
+x=P_b^{-1}\rho_L,\quad y=P_b^{-1}g_L,\quad
+H_b=\mathfrak a_b(y)\ne0,\quad
+\lambda_b=\frac{\mathfrak a_b(x)-D}{H_b}.
+\]
+
+The accepted large-anchor limit has \(u=-x+\lambda_b y\) and exterior numerator
+
+\[
+q_b(z)=\eta_{\rho,b}(z)-\lambda_b\eta_{g,b}(z).
+\tag{S9}
+\]
+
+In particular \(q_b(p_j)=-u_j(b^-)\). Exact differentiation gives
+
+\[
+\lambda_b'=\frac1{H_b}\sum_{|j|<b}\frac{\zeta_b(p_j)q_b(p_j)}{w_j(b)},
+\tag{S10}
+\]
+
+\[
+\boxed{\partial_bq_b(z)
+=-\sum_{|j|<b}\frac{T_b(z,p_j)q_b(p_j)}{w_j(b)},\qquad
+T_b(z,p)=S_b(z,p)+\frac{\eta_{g,b}(z)\zeta_b(p)}{H_b}.}
+\tag{S11}
+\]
+
+The rank-one addition in \(T_b\) generally destroys symmetry. If \(D\) were explicitly varied while the source stayed fixed, (S10) acquires \(-D'/H_b\); source variations have their own linear terms. Neither is silently included in (S11).
+
+For fixed \(\lambda\), the positive energy associated with \(r=\rho-\lambda g\) has derivative \(\sum_j q_b(p_j)^2/w_j(b)\). Along the actual \(\lambda_b\), however,
+
+\[
+\frac d{db}\langle x-\lambda_by,P_b(x-\lambda_by)\rangle
+=\sum_{|j|<b}\frac{q_b(p_j)^2}{w_j(b)}
+-2\lambda_b'\langle g_b,x-\lambda_by\rangle.
+\tag{S12}
+\]
+
+There is no sign on the additional term. The scalar threshold constraint uses \(\mathfrak a_b\), whereas the forcing direction of the limiting anchor is \(g_b\). They are different functionals. Thus this actual solution is not a Lagrange-multiplier solution for minimizing the Gram quadratic form subject to scalar threshold mass.
+
+That attempted constrained minimization is additionally degenerate in this Hilbert topology. Consider the real functional \(\mathcal F_b(f)=\frac12\langle f,P_bf\rangle-\langle r_b,f\rangle\), whose unique unconstrained optimizer is \(P_b^{-1}r_b\). Smooth scalar functions supported in annuli \(\delta_n<e<\epsilon_n\), with \(\epsilon_n\downarrow0\) and \(\log(\epsilon_n/\delta_n)\to\infty\), can have any prescribed fixed mass \(\mathfrak a_b(f_n)=m\) but \(\|f_n\|_{\mathcal H_b}\to0\). Normalize an approximately constant function on the logarithmic interval by its logarithmic length. Since \(P_b\) is bounded, its quadratic cost also tends to zero. Adding these functions to a regular unconstrained optimizer enforces the prescribed mass with arbitrarily small change in \(\mathcal F_b\). Unless that optimizer already has the desired mass, the constrained infimum equals the unconstrained minimum and is not attained. This explains precisely why a closed Hilbert-space threshold constraint cannot be inferred from positivity of \(P_b\).
+
+### Exact threshold increment
+
+The actual response also has an exact finite-band formula. Retain \(N=L_B\setminus L_b\) and \(W=I_N+S_b|_{N\times N}>0\). Both \(H_b\) and \(H_B\) are assumed nonzero. All pairings over \(N\) use its reference measure. Because \(b>0\), this new band has finite reference mass, even when new integer-spin sectors enter.
+
+The threshold equation on the larger band is the bordered system
+
+\[
+P_B f_B+\lambda_B g_B=\rho_B,\qquad \mathfrak a_B(f_B)=D,
+\qquad f_B=-u_B.
+\]
+
+Eliminating the old band gives
+
+\[
+f_B|_{L_b}=x-P_b^{-1}R_{LN}f_B|_N-\lambda_B y,
+\qquad
+\lambda_B=\lambda_b+H_b^{-1}\langle\zeta_b|_N,f_B|_N\rangle_N.
+\]
+
+The remaining new-band equation is therefore
+
+\[
+\boxed{f_B|_N=(I_N+T_b|_{N\times N})^{-1}q_b|_N.}
+\tag{S20}
+\]
+
+The displayed inverse exists: applying the ordinary positive Schur calculation to the source \(g\) gives
+
+\[
+H_B=H_b+\langle\zeta_b|_N,W^{-1}\eta_{g,b}|_N\rangle_N.
+\]
+
+The rank-one inverse formula for \(W+\eta_{g,b}|_N\otimes\zeta_b|_N/H_b\) is consequently nonsingular exactly when \(H_B\ne0\). This argument uses neither symmetry nor positivity of \(I+T_b\).
+
+Explicitly,
+
+\[
+(I_N+T_b|_{N\times N})^{-1}
+=W^{-1}-\frac{W^{-1}\eta_{g,b}|_N\otimes(\zeta_b|_N W^{-1})}{H_B},
+\]
+
+where the right factor denotes the indicated integration row. Every such row is bounded on the new band; its contribution from the old scalar endpoint is controlled by the response-column mass estimate.
+
+For fixed exterior points beyond the larger band, substitution gives
+
+\[
+\boxed{q_B(z)=q_b(z)-T_{b,zN}(I_N+T_b|_{N\times N})^{-1}q_b|_N.}
+\tag{S21}
+\]
+
+The kernel obeys the companion elimination identity
+
+\[
+T_B(z,p)=T_b(z,p)-T_{b,zN}(I_N+T_b|_{N\times N})^{-1}T_{b,Np}.
+\tag{S22}
+\]
+
+To prove (S22), apply (S21) to the fixed source \(r(z)=R(z,p)\) and threshold datum \(D=c_J\), where \(p=(E,J)\). Then \(\lambda_b=-\zeta_b(p)/H_b\) and its residual is exactly \(T_b(z,p)\). Its differential form is particularly simple:
+
+\[
+\partial_b T_b(z,p)=-\sum_{|j|<b}\frac{T_b(z,p_j)T_b(p_j,p)}{w_j(b)}.
+\tag{S23}
+\]
+
+To verify the sign and ordering directly, (S8) for a column source gives \(\partial_b\zeta_b(p)=-\sum_j\zeta_b(p_j)S_b(p_j,p)/w_j(b)\), while \(H_b'=\sum_j\zeta_b(p_j)\eta_{g,b}(p_j)/w_j(b)\). Combining these with (S5) and (S6) in the derivative of \(T_b=S_b+\eta_g\otimes\zeta/H_b\) gives precisely (S23). The product is ordered as written; it is not a square of a symmetric kernel. Equations (S20)--(S23) retain the actual source and the threshold constraint throughout.
+
+## Spin birth
+
+Let \(n\ge1\) be an integer and assume the fixed sources have no preprocessing jump there. Let \(\tau=\pm n\), \(p_\tau=(n,\tau)\), and
+
+\[
+m_\delta=\int_n^{n+\delta}\frac{de}{\sqrt{e^2-n^2}}
+=\operatorname{arcosh}(1+\delta/n)
+=\sqrt{2\delta/n}+O(\delta^{3/2}).
+\]
+
+At \(b=n\), define exterior residuals and columns at \(p_\tau\) by their continuous weighted-edge limits. The newly born rows have mass \(m_\delta\); the old rows gain only \(O(\delta)\) mass. Exact block elimination gives
+
+\[
+J_r(n+\delta)-J_r(n)
+=m_\delta\sum_{\tau=\pm n}|\eta_{r,n}(p_\tau)|^2+O(\delta),
+\tag{S13}
+\]
+
+\[
+x_{r,n+\delta}|_{L_n}-x_{r,n}
+=-m_\delta\sum_{\tau=\pm n}\eta_{r,n}(p_\tau)P_n^{-1}R_{Lp_\tau}+O_{\mathcal H_n}(\delta).
+\]
+
+The error in the last equation also tends to zero at order \(\delta\) in mass variation, by the response-column property. Therefore, if \(H_n\ne0\),
+
+\[
+\lambda_{n+\delta}-\lambda_n
+=\frac{m_\delta}{H_n}\sum_{\tau=\pm n}\zeta_n(p_\tau)q_n(p_\tau)+O(\delta),
+\]
+
+\[
+q_{n+\delta}(z)-q_n(z)
+=-m_\delta\sum_{\tau=\pm n}T_n(z,p_\tau)q_n(p_\tau)+O(\delta).
+\tag{S14}
+\]
+
+Hence the positive source energy is continuous at an integer cutoff, but can have a right derivative diverging like \((b-n)^{-1/2}\). The exact leading term still contains squares only. The response itself is continuous, with the stated square-root increment. The scalar endpoint \(b=0\) is different: its reference measure is infinite near zero, but the admitted source \(O(\sqrt e)\) and the scalar zeros in \(R\) make all of the small-band estimates below finite.
+
+### Second-order opening
+
+The next term distinguishes the old-strip contribution from the coupling of the two new spins. Put
+
+\[
+v_\tau=\eta_{r,n}(p_\tau),\qquad
+M_{\tau\kappa}=S_n(p_\tau,p_\kappa),\qquad
+D_n=\sum_{|j|<n}\frac{|x_{r,n,j}(n)|^2}{w_j(n)}.
+\]
+
+Then
+
+\[
+J_r(n+\delta)=J_r(n)+\sqrt{\frac{2\delta}{n}}\|v\|^2
++\delta\left(D_n-\frac2n v^*Mv\right)+O(\delta^{3/2}).
+\tag{S24}
+\]
+
+Indeed the zeroth inverse term in (S3) contributes \(m_\delta\|v\|^2+\delta D_n+O(\delta^{3/2})\). The part of the first inverse correction involving two new spins is \(-m_\delta^2v^*Mv\); its mixed old/new terms are \(O(\delta^{3/2})\). The norm of the new-band integral operator is \(O(\sqrt\delta)\), while the squared source norm there is \(O(\sqrt\delta)\), so the remaining inverse terms are \(O(\delta^{3/2})\).
+
+Uniformly on the new interval, the solution is
+
+\[
+x_{r,n+\delta,\tau}(e)=v_\tau-\sqrt{\frac{2\delta}{n}}\sum_{\kappa=\pm n}M_{\tau\kappa}v_\kappa+O(\delta).
+\]
+
+Inserting this expansion in (S4), instead of differentiating an uncontrolled remainder, gives
+
+\[
+J_r'(n+\delta)=\frac{\|v\|^2}{\sqrt{2n\delta}}+D_n-\frac2n v^*Mv+O(\sqrt\delta).
+\tag{S25}
+\]
+
+The left derivative is \(D_n\). If both incoming residuals vanish, the function is differentiable at \(n\), with that derivative. These formulas count both spin orientations without assuming parity.
+
+### Scalar zero endpoint
+
+There is no universal square-root opening at \(b=0\). For example, write \(\kappa=8\pi^2\zeta(2)/\zeta(3)\). The exact scalar kernel has \(Q_{00}(e,E)=-\kappa eE+O(e^2E^2)\), hence \(\|K_b\|=O(b^2)\). The rank-one term has norm \(12b\).
+
+For the capacity source \(r=g\), exact rank-one inversion followed by the first \(K_b\) correction gives
+
+\[
+C(b):=\langle g_b,P_b^{-1}g_b\rangle
+=b-12b^2+\left(144+\frac{4\kappa}{9}\right)b^3+O(b^4).
+\tag{S26}
+\]
+
+The rank-one expression is \(b/(1+12b)\), and the first kernel correction is \((4\kappa/9)b^3/(1+12b)^2\), since \(\langle e,g_b\rangle=(2/3)b^{3/2}\). The next resolvent correction and the higher scalar-kernel terms contribute \(O(b^5)\). Thus \(C'_+(0)=1\). For an ordinary smooth scalar source \(r_0(e)=Ae+O(e^2)\), the same bounds instead give \(J_r(b)=|A|^2b^2/2+O(b^3)\), so \(J_r'(0)=0\). These weighted endpoint estimates supply the needed replacement for a finite-reference-mass argument at zero.
+
+## Explicit preprocessing jump
+
+Suppose a positive known uncensored atom of multiplicity \(m\) at \(p=(E_0,J)\) is crossed. At \(b=E_0\), the left limit has not removed this atom. Removing its full Poincaré completion changes the continuum and threshold data by
+
+\[
+\rho^+=\rho^--mQ_{\cdot p},\qquad D^+=D^--mc_J.
+\]
+
+The operator and \(H_b\) remain fixed at this limiting cutoff. Since \(Q_{Lp}=R_{Lp}-12g(p)g_L\), exact substitution gives
+
+\[
+\lambda^+-\lambda^-=m\frac{\zeta_b(p)}{H_b}+12mg(p),
+\]
+
+\[
+\boxed{q_b^+(z)-q_b^-(z)=-mT_b(z,p).}
+\tag{S15}
+\]
+
+This is a jump of the continuous numerator away from the crossed direct atom. The atom itself is removed exactly. Multiple atoms at the same energy are summed. At a simultaneous spin birth, apply this explicit source jump first at \(b=n\), then (S14) to the resulting source. Thus no smooth-cutoff formula conceals a change of the mandatory atom subtraction.
+
+## Small-band signs of the actual flow kernel
+
+For \(0<b<1\) only the scalar input sector is present. Write \(h(e)=e\) in this paragraph. On compact positive exterior energy sets, Taylor expansion of the exact scalar-input kernel gives
+
+\[
+Q_{j0}(e,E)=L_j(e)E+O_{e,j}(E^2),
+\]
+
+\[
+L_0(e)=-\frac{8\pi^2\zeta(2)}{\zeta(3)}e,
+\qquad L_j(e)=-\frac{8\pi^2\sigma_{-2}(|j|)}{\zeta(3)}e\quad(j\ne0).
+\tag{S16}
+\]
+
+The coefficient follows by expanding both cosines to first order in \(E\) and using the absolutely convergent Ramanujan sum identity at exponent three. This includes a fixed nonzero-spin edge \(e=|j|\).
+
+Treat \(I+12|g_b\rangle\langle g_b|\) exactly and \(Q_b\) as a perturbation of norm \(O(b^2)\). The required scalar quantities satisfy
+
+\[
+y(e)=\frac{\sqrt e}{1+12b}+O(e b^{3/2})+O(\sqrt e\,b^3),
+\qquad H_b=-\frac{2\sqrt b}{1+12b}+O(b^{5/2}).
+\tag{S17}
+\]
+
+One way to obtain the weighted pointwise remainder is to use \(|Q_{00}(e,E)|\le C eE\) and the equation for \(y\); its scalar correction is bounded by \(e\int|y(E)|dE=O(e b^{3/2})\), followed by the explicit rank-one inverse. In particular \(H_b<0\) for sufficiently small \(b\).
+
+For the actual moving boundary column \(p=(b,0)\),
+
+\[
+\boxed{T_b((e,0),(b,0))=\frac{\sqrt e}{2\sqrt b}+O_e(b)>0,}
+\tag{S18}
+\]
+
+and, for every fixed \(j\ne0\), \(e\ge|j|\),
+
+\[
+\boxed{T_b((e,j),(b,0))=\frac23L_j(e)b+O_{e,j}(b^2)<0.}
+\tag{S19}
+\]
+
+To see the cancellation in (S18), first set \(Q=0\). Then \(\eta_g(e)=\sqrt e/(1+12b)\), \(S(e,b)=12\sqrt{eb}/(1+12b)\), \(H_b=-2\sqrt b/(1+12b)\), and \(\zeta_b(b)=-1+24b/(1+12b)\). Their two rank-one terms cancel exactly, leaving \(\sqrt e/(2\sqrt b)\). Restoring \(Q\) changes the direct boundary kernel by \(O_e(b)\), \(\eta_g(e)\) by \(O_e(b^{3/2})\), and the threshold quotient by the corresponding integrable perturbations in (S17); the resulting total error is \(O_e(b)\).
+
+For (S19), \(g(e,j)=0\), and (S16)--(S17) give \(\eta_{g,b}(e,j)=-(2/3)L_j(e)b^{3/2}+O(b^{5/2})\), while \(S_b((e,j),(b,0))=L_j(e)b+O(b^2)\) and \(\zeta_b(b)/H_b=1/(2\sqrt b)+O(\sqrt b)\). Hence the rank-one threshold term removes exactly one third of the leading boundary kernel. This is a fixed-spin statement, not a uniform assertion for spins growing as \(b\downarrow0\).
+
+Thus the off-diagonal scalar entries of the flow generator \(-T_b\) are negative already near zero, while its couplings into each fixed nonzero-spin edge are positive. A cooperative, positivity-preserving cutoff-flow argument is not supported by this kernel. These signs do not show that the actual repaired continuum becomes negative; the actual source can still have special cancellations. They identify the missing sign issue more precisely than a squared energy derivative.
+
+### Fixed-source remote-anchor limit
+
+There is a more specific negative conclusion for one order of limits. Fix the baseline, including its central charge, with scalar threshold mass \(D>0\), scalar continuum numerator \(\rho_0(e)=r_1e+O(e^2)\) near zero, and no nonthreshold atom in some neighborhood of zero. These hypotheses hold for the explicit censored-pair baseline. For sufficiently small \(b\), no atom preprocessing is needed. At each fixed such \(b\), first take the remote-anchor limit \(M\to\infty\) defining (S9). Only then let \(b\downarrow0\).
+
+Rank-one inversion and \(\|Q_b\|=O(b^2)\) give
+
+\[
+\mathfrak a_b(P_b^{-1}\rho_L)=-r_1b+O(b^2),\qquad
+H_b=-2\sqrt b+O(b^{3/2}),\qquad
+\lambda_b=\frac{D}{2\sqrt b}+O(\sqrt b).
+\tag{S27}
+\]
+
+Uniformly on each fixed compact scalar interval \(I\subset(0,\infty)\), the same estimates give \(\eta_{\rho,b}(e,0)=\rho_0(e)+O_I(b^{3/2})\) and \(\eta_{g,b}(e,0)=\sqrt e+O_I(b)\). Therefore
+
+\[
+\boxed{q_b(e,0)=\rho_0(e)-\frac{D\sqrt e}{2\sqrt b}+O_I(\sqrt b),\qquad e\in I.}
+\tag{S28}
+\]
+
+This numerator is negative throughout \(I\) for sufficiently small \(b\). All constants here may depend on the fixed baseline; the limit is not uniform as the central charge grows. A positive constant modular addition cancels from (S9), so it does not alter this limiting conclusion.
+
+The negativity also persists for sufficiently remote finite anchors at any one of these fixed small cutoffs. On a compact scalar exterior interval, the canonical [large-input limit](gapped-continuous-reference.md#large-scalar-input) is locally uniform: \(Q_{00}(e,M)/\sqrt M\to-12\sqrt e\), obtained from the scalar kernel's \(q(eM)/\sqrt{eM}\to-12\) limit. The solved low seed converges in finite variation at that fixed cutoff, and its compact input support makes the induced numerator converge uniformly on the interval. Thus the finite-anchor numerator inherits a strictly negative interval once \(M\) is sufficiently large. This says nothing about anchors scaled with the cutoff, such as \(M=2b\) in the [positive fixed-cutoff construction](gapped-continuous-reference.md#positive-fixed-cutoff-construction), or about cutoffs proportional to the central charge. It shows that optimizing the finite anchor can matter even when the exact remote-anchor limit is available.
+
+## Actual proportional-cutoff source
+
+Take \(b=\kappa a\), with fixed \(\kappa\in[1/400,1/200]\), and \(a=100K/31\to\infty\). Preprocess the finitely many theta atoms below \(b\) as in the [reference construction](gapped-continuous-reference.md#exact-signed-cancellation). The censored pair lies above the band. Put
+
+\[
+A_\kappa=\frac12(1-e^{-2\pi\sqrt\kappa})^2,
+\quad S_a=4\pi a\sqrt\kappa,
+\quad \lambda_\kappa=\frac{2\pi}{\sqrt\kappa},
+\quad \gamma_\kappa=\frac{\pi}{2\kappa^{3/2}}.
+\]
+
+For bounded \(t\ge0\) and \(j/\sqrt a\), the actual weighted continuum source obeys
+
+\[
+q_{a,j}(b-t)
+=A_\kappa e^{S_a}
+\exp\!\left[-\lambda_\kappa t-\gamma_\kappa\frac{j^2}{a}\right]
+\bigl(1+o(1)\bigr),
+\tag{P1}
+\]
+
+uniformly on such scaled compact sets. Equivalently, the error is relative \(o(1)\) there because the displayed Gaussian is bounded away from zero on each fixed compact set.
+
+To verify the source rather than infer it from an operator norm, its dominant term is the exact vacuum denominator-one numerator
+
+\[
+2D_a(e+j)D_a(e-j),\qquad
+D_a(v)=\cosh(2\pi\sqrt{av})-\cosh(2\pi\sqrt{(a-2)v}).
+\]
+
+For \(e=\kappa a-t\), \(j=O(\sqrt a)\), each difference of the two hyperbolic arguments tends to \(2\pi\sqrt\kappa\), and
+
+\[
+2\pi\sqrt a(\sqrt{e+j}+\sqrt{e-j})
+=S_a-\lambda_\kappa t-\gamma_\kappa j^2/a+o(1).
+\]
+
+This proves the coefficient and exponent in (P1). The vacuum denominator tail has at most half the leading exponential rate; the pair has at most \(\sqrt{0.3}\) times that rate. The complete continued constants and the finitely preprocessed theta completions grow only polynomially in the parameters, apart from these smaller rates. For the theta correction, there are \(O(b)\) low atoms, each input has \(|J|,E\le b\), and the joint arithmetic estimate (8) of that construction gives polynomial bounds on both Hilbert norm and total variation. The low scalar threshold coefficient \(D\) is also polynomial in \(a,b\).
+
+Here are the bounds needed to justify integration of the limiting packet. Concavity and the even Taylor series give
+
+\[
+\sqrt{e+j}+\sqrt{e-j}\le2\sqrt e-\frac{j^2}{4e^{3/2}},
+\]
+
+and hence, for \(e\le b\),
+
+\[
+2\pi\sqrt a(\sqrt{e+j}+\sqrt{e-j})
+\le S_a-\lambda_\kappa(b-e)-\gamma_\kappa j^2/a.
+\]
+
+On \(e\ge b/2\), \(|j|\le e/2\), the weight is uniformly comparable to \(1/b\), so this is an integrable Gaussian domination after scaling \(j\) by \(\sqrt a\). The complementary region has an exponential loss in \(a\); its nonzero-spin endpoint weights have total mass \(O(b)\). At the scalar endpoint, the vacuum-plus-pair contribution obeys \(q_0(e)=O(ae\exp(4\pi\sqrt{ae}))\), which cancels the scalar weight singularity. The preprocessed theta contribution is treated separately: \(|Q_{0J}(e,E)|\le CeE\) follows from the quadratic cosine bound, and the sum of its input energies is \(O(b^2)\), so its scalar numerator is \(O(b^2e)\). Its Hilbert norm and total variation therefore retain the polynomial bound used above. Thus dominated Riemann summation and integration give
+
+\[
+\begin{aligned}
+\|\rho_L\|_{\mathcal H_b}^2
+&\sim\frac{A_\kappa^2\kappa^{1/4}}{4\pi\sqrt a}e^{2S_a},\\
+\|\rho_L\|_{\mathrm{TV}}
+&\sim\frac{A_\kappa\kappa^{1/4}}{\sqrt2\pi\sqrt a}e^{S_a},\\
+\langle g_b,\rho_L\rangle
+&\sim\frac{A_\kappa}{2\pi\sqrt a}e^{S_a}.
+\end{aligned}
+\tag{P2}
+\]
+
+In the Hilbert expression, \(\rho_L\) denotes its weighted coordinates; in the total-variation expression it denotes its measure. For example, the first line uses the energy integral \(1/(2\lambda_\kappa)\), the spin sum asymptotic \(\sqrt{\pi a/(2\gamma_\kappa)}\), and the weight \(1/b\). The total-variation line uses the corresponding unsquared integrals. The scalar pairing uses only \(j=0\).
+
+Since \(\|g_b\|^2=b\),
+
+\[
+\frac{\langle g_b,\rho_L\rangle}
+{\|g_b\|\,\|\rho_L\|_{\mathcal H_b}}
+\sim\frac1{\sqrt\pi}\kappa^{-5/8}a^{-3/4}\longrightarrow0.
+\tag{P3}
+\]
+
+Thus the leading part of the actual source is a thin energy strip with a positive Gaussian spin profile; it is not asymptotically parallel to the scalar vector. Its energy width \(\sqrt\kappa/(2\pi)\) stays fixed as \(a\) grows. In particular its scalar low mass divided by the scalar density at \(b\) tends to that positive width; the fixed-cutoff endpoint gain of order \(a^{-1/2}\) does not persist.
+
+
+These are estimates for the actual unprojected input to (S9) and (S20), with all low spin sectors included. They do not control the inverse acting on that packet, its threshold quotient, or its exterior response at proportional cutoff. In particular, the vanishing normalized scalar correlation (P3) cannot be substituted for a statement about \(P_b^{-1}\rho_L\).
+
+## Verification
+
+The exact Schur identity and interior derivative were independently reconstructed. A separate endpoint derivation established the integer-spin expansion through order \(\delta\), its differentiated form, the old- and new-sector solution changes, and the distinct scalar zero-endpoint behavior. The threshold mass-functional domain and its multiplier derivatives received independent checks. The lead independently checked the full temporary proof, including the explicit atom-preprocessing jump and the two small-band kernel signs, and separately reconstructed the bordered finite increment and its inverse criterion. Complete-file review accepted that transcription. The fixed-source, small-cutoff corollary and its passage to remote finite anchors were then independently checked by both the lead and the endpoint reviewer. A final prose correction distinguishes this negative small-cutoff conclusion from the unresolved proportional-cutoff regime.
+
+The scoped artifact, local heading-link and whitespace checks passed. The conclusions concern the exact actual-source response at fixed finite cutoffs and the stated small-cutoff regime; no positivity-preserving inverse, uniform large-cutoff estimate, or sign of the proportional-cutoff repaired continuum is claimed.
+
+The proportional-cutoff packet was independently derived and then reviewed in full after integration into this note. The lead checked its exact vacuum-null coefficient and all Gaussian integrals. Final review accepted the three norm and moment constants, the scalar correlation, and the full-denominator domination after separating the polynomial theta endpoint term and restricting the positivity statement to the leading packet.
