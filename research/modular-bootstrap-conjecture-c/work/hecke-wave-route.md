@@ -1,6 +1,6 @@
 # Ordinary primary measure and the cuspidal Hecke wave
 
-Date: 12 September 2026. Scope: [Conjecture C and the full torus spectrum class](../input/statement.md). This note applies the known Lindenstrauss–Venkatesh Hecke–wave annihilator to actual primary spectral measures. It derives an ordinary-measure transport formula and a necessary nonzero low-spin cuspidal defect, valid for every fully modular high-gap spectrum, including the discrete integer class. No positive reference with a gap above the threshold is constructed, and no such reference is excluded.
+Date: 12 September 2026. Scope: [Conjecture C and the full torus spectrum class](../input/statement.md). This note applies the known Lindenstrauss–Venkatesh Hecke–wave annihilator to actual primary spectral measures. It derives an ordinary-measure transport formula, a required low-spin cuspidal defect, and a bounded thermal test forcing an exponential cuspidal norm rate under a fixed violating gap. These necessary conditions apply to the complete torus class. No positive reference with a gap above the threshold is constructed, and no such reference is excluded.
 
 ## Baseline
 
@@ -374,9 +374,401 @@ D_{a,2}(\log(4/3))
 
 Hence every such target has \(\mathcal A_pU\ne0\). In particular, an ordinary \(L^2\) constant-plus-Eisenstein correction of the canonical baseline cannot produce a high-gap positive target: the required removal of its low spin-one measure would leave negative spin-\(p\) continuum on the interval in (15). This exclusion applies to corrections with actual thermally convergent signed measures; it does not require compact harmonic support or termwise inverse reconstruction. Arbitrary regularized or generalized spectral expansions are not included.
 
+## Bounded thermal test and exponential cuspidal rate
+
+The required inverse defect admits a bounded test with controlled target terms. Fix a prime \(p\), and define its complete baseline thermal response by
+
+\[
+H_{a,p}(t)=\int_0^\infty e^{-2\pi pt\cosh u}
+\bigl[q_{B,1}(u+\log p)+q_{B,1}(u-\log p)-q_{B,p}(u)\bigr]du.
+\tag{21}
+\]
+
+The continuum is understood in (21), together with the ordinary zeroth-order density; the theta contribution cancels identically. For every fixed \(p\) and compact positive-height interval, uniformly in \(t\) on that interval,
+
+\[
+\boxed{
+H_{a,p}(t)=
+\frac{\pi^2(p^2-1)t^{5/2}}{\sqrt2\,a^{5/2}}
+e^{2\pi(a-1)/t}\bigl[1+O(a^{-1})\bigr]>0.
+}
+\tag{22}
+\]
+
+The positivity in (22) refers to the complete thermal integral at sufficiently large \(a\). It does not assert positivity of the full inverse defect at every energy.
+
+### Exact cancellation and thermal saddle
+
+The fixed-rapidity asymptotic (19) cannot be integrated with a uniform error to obtain (22): its relevant saddle moves to \(u\sim\log a\). Instead put
+
+\[
+x=e^{u/2},\qquad
+C=\pi\sqrt{2p}(\sqrt a+\sqrt{a-2}),\qquad
+D=\pi\sqrt{2p}(\sqrt a-\sqrt{a-2}),
+\qquad CD=4\pi^2p.
+\]
+
+The denominator-one vacuum/null expression (16) gives the exact factorization
+
+\[
+\begin{aligned}
+q_p^{(1)}(u)
+&=2[\cosh(Cx)-\cosh(C/x)]
+     [\cosh(Dx)-\cosh(D/x)],\\
+q_1^{(1)}(u+\log p)
+&=2[\cosh(Cx)-\cosh(C/(px))]
+     [\cosh(Dx)-\cosh(D/(px))],\\
+q_1^{(1)}(u-\log p)
+&=2[\cosh(Cx/p)-\cosh(C/x)]
+     [\cosh(Dx/p)-\cosh(D/x)].
+\end{aligned}
+\tag{23}
+\]
+
+These identities hold for all \(x\ge1\), including \(u<\log p\), because the rapidity density is even. The denominator-one defect equals \(M(x)+R(x)\), where
+
+\[
+M(x)=2\cosh(Cx)[\cosh(D/x)-\cosh(D/(px))]>0,
+\tag{24}
+\]
+
+and the exact remainder is
+
+\[
+\begin{aligned}
+R(x)={}&2\cosh(C/x)[\cosh(Dx)-\cosh(Dx/p)]\\
+&+2\cosh(Cx/p)[\cosh(Dx/p)-\cosh(D/x)]\\
+&-2\cosh(C/(px))[\cosh(Dx)-\cosh(D/(px))].
+\end{aligned}
+\tag{25}
+\]
+
+Write \(\gamma=\pi pt\). The thermal factor is \(e^{-\gamma(x^2+x^{-2})}\), and \(du=2dx/x\). The positive term has saddle
+
+\[
+x_0=\frac{C}{2\gamma}
+=\sqrt{\frac{2a}{pt^2}}[1+O(a^{-1})],
+\qquad
+u_0=\log\frac{2a}{pt^2}+O(a^{-1}).
+\tag{26}
+\]
+
+In a fixed relative neighborhood of that saddle,
+
+\[
+M(x)=(1-p^{-2})D^2x^{-2}\cosh(Cx)[1+O(a^{-2})].
+\]
+
+The Gaussian saddle, with its exponentially negligible complement, therefore gives
+
+\[
+\int_0^\infty e^{-2\pi pt\cosh u}M(e^{u/2})du
+=(1-p^{-2})D^2x_0^{-3}\sqrt{\frac\pi\gamma}
+e^{C^2/(4\gamma)}[1+O(a^{-1})].
+\tag{27}
+\]
+
+Here the omitted factor \(e^{-\gamma/x_0^2}\) is \(1+O(a^{-1})\). Since
+
+\[
+\frac{C^2}{4\gamma}
+=\frac{\pi}{2t}(\sqrt a+\sqrt{a-2})^2
+=\frac{2\pi(a-1)}t+O(a^{-1}),
+\]
+
+the prefactor in (27) equals the one in (22). The first and third terms of (25) integrate to \(e^{O(\sqrt a)}\); its second term contributes at most
+
+\[
+O_{p,t}\!\left(e^{2\pi a/(p^2t)}\right).
+\tag{28}
+\]
+
+All these estimates are uniform for \(t\) in a fixed compact subset of \((0,\infty)\).
+
+The complete denominator tail also stays exponentially smaller. Use the subtracted expression (17a), \(|f_{j,J;s}|\le1\), and
+
+\[
+|C_{\alpha\beta;s}-1|
+\le C a(E+j)s^{-2}e^{K/s}.
+\]
+
+For all three rapidities in (21), \(E+j\le C_p x^2\) and \(K\le2\pi\sqrt{2ap}\,x\). Summing \(s\ge2\) bounds the absolute tail by
+
+\[
+C_p+C_p a x^2e^{\pi\sqrt{2ap}\,x}.
+\]
+
+The constant includes the finite, \(a\)-independent regularized zeroth-order coefficients at spins \(1,p\). Completing the square in its thermal integral gives
+
+\[
+O_{p,t}\!\left(a^{3/2}e^{\pi a/(2t)}\right).
+\tag{29}
+\]
+
+Equations (27)–(29) prove (22) for the full regularized baseline, without a denominator cutoff or a uniform-spin Kloosterman assumption. The dominant transported energy is \(p\cosh u_0=a/t^2+O(1)\).
+
+### Positive target tail
+
+Let the actual target have \(E\ge b\), and write its total shifted primary thermal sum as
+
+\[
+M_a(t)=\sum_\alpha d_\alpha e^{-2\pi E_\alpha t}.
+\]
+
+For \(b>1/(4\pi)\), the first derivative of exact thermal crossing at \(t=1\) yields
+
+\[
+M_a(1)\le Q(a,b)e^{2\pi a},\qquad
+Q(a,b)=\frac{(2\pi a+1/2)(1-q)^2+4\pi q(1-q)}{2\pi b-1/2},
+\quad q=e^{-2\pi}.
+\tag{30}
+\]
+
+Indeed, \(F(it)=\sqrt t[e^{2\pi at}(1-e^{-2\pi t})^2+M_a(t)]\) has zero derivative at \(1\), and \(M_a'(1)\le-2\pi bM_a(1)\). Thermal convergence justifies that derivative. For a fixed positive gap margin, \(Q(a,b)=O(1)\).
+
+In (12b), the target spin-\(p\) term has positive sign. Both negative terms are pushforwards of the positive spin-one measure, and \(\Phi_{p,\pm}(E)\ge E\). Hence for every \(t\ge1\),
+
+\[
+\frac{V_1(pt)}{\sqrt{pt}}
+\ge H_{a,p}(t)-2Q(a,b)
+e^{2\pi a-2\pi b(t-1)}.
+\tag{31}
+\]
+
+This inequality controls the complete higher-energy target contribution using the actual positive spectrum. It assumes neither a density for that spectrum nor parity symmetry.
+
+### Bounded strip functional
+
+Fix \(Y>1\), \(d>0\), and set
+
+\[
+\mathcal L_{p,Y,d}[V]
+=\int_Y^{Y+d}\frac{V_1(pt)}{\sqrt{pt}}dt,
+\qquad
+J_{Y,d}=\int_Y^{Y+d}t\,dt=dY+d^2/2.
+\tag{32}
+\]
+
+The strip \(pY\le y\le p(Y+d)\), \(|x|\le1/2\), lies in the fundamental cusp. Fourier extraction, Parseval, and Cauchy–Schwarz give
+
+\[
+\int_Y^{Y+d}\frac{|V_1(pt)|^2}{pt^2}dt\le\|V\|_2^2,
+\qquad
+|\mathcal L_{p,Y,d}[V]|
+\le\sqrt{J_{Y,d}}\,\|V\|_2
+\le2(\sqrt p+p^{-1/2})\sqrt{J_{Y,d}}\,
+\|\Pi_{\rm cusp}U\|_2.
+\tag{33}
+\]
+
+Thus this is a bounded \(L^2\) functional, with a central-charge-independent norm. Its complete baseline response follows from (22) by endpoint Laplace asymptotics:
+
+\[
+\int_Y^{Y+d}H_{a,p}(t)dt
+\sim
+\frac{\pi(p^2-1)Y^{9/2}}{2\sqrt2\,a^{7/2}}
+e^{2\pi(a-1)/Y}.
+\tag{34}
+\]
+
+The endpoint width is \(Y^2/(2\pi a)\). The negative target integral has the exact upper bound
+
+\[
+2Q(a,b)\int_Y^{Y+d}e^{2\pi a-2\pi b(t-1)}dt
+\le\frac{Q(a,b)}{\pi b}
+e^{2\pi a-2\pi b(Y-1)}.
+\tag{35}
+\]
+
+Suppose \(b/a\to\kappa\in(0,1)\). Choose each \(Y>1/\kappa\) and \(d>0\) fixed before the central-charge limit. The exponent difference between (34) and (35), divided by \(2\pi a\), tends to
+
+\[
+\frac1Y-1+\kappa(Y-1)
+=(Y-1)(\kappa-1/Y)>0.
+\tag{36}
+\]
+
+This also gives uniform pointwise separation on the fixed interval, but the integrated estimate (35) suffices and compares the correct shared lower endpoint. Combining (31)–(36) proves
+
+\[
+\boxed{
+\|\Pi_{\rm cusp}U\|_2
+\ge (1-o(1))
+\frac{\pi(p^2-1)Y^{9/2}}
+{4\sqrt2(\sqrt p+p^{-1/2})\sqrt{J_{Y,d}}\,a^{7/2}}
+e^{2\pi(a-1)/Y}.
+}
+\tag{37}
+\]
+
+For the fixed-margin Conjecture C question, use the guaranteed lower gap \(g\ge(1/12+\varepsilon)c\) and choose
+
+\[
+b=\varepsilon c+1/12,
+\qquad a=(c-1)/12,
+\qquad b/a\longrightarrow12\varepsilon.
+\]
+
+For every \(0<\varepsilon<1/12\), (37) holds for every fixed \(Y>1/(12\varepsilon)\). Taking the central-charge limit first, and only then taking \(Y\downarrow1/(12\varepsilon)\), gives the necessary cuspidal rate
+
+\[
+\boxed{
+\liminf_{c\to\infty}\frac1c
+\log\bigl(1+\|\Pi_{\rm cusp}(F_{\rm target}-B)\|_2\bigr)
+\ge2\pi\varepsilon.
+}
+\tag{38}
+\]
+
+The limit inferior is along any hypothetical sequence of actual targets satisfying the fixed-margin hypothesis. No existence of such a sequence is assumed. Larger margins can also be tested using any smaller fixed \(\varepsilon\) in this interval. The result applies to the full discrete positive-integer torus class and, in fact, does not require integrality. It forces exponential growth of the actual cuspidal correction; it does not provide the upper norm estimate needed for a gap contradiction.
+
+## Ceiling of the single thermal comparison with a growing prime
+
+Growing the prime does not improve the domination threshold within this single-height comparison and its available positive-tail bound. Here is an action-level inequality that isolates the obstruction; it is not a claim about arbitrary bounded wave functionals.
+
+Take \(p/a\to r\in(0,\kappa)\), where \(b/a\to\kappa\in(0,1)\). At a fixed rapidity, use the scaled spin-one source energy \(e=re^u/2\ge r/2\), and put
+
+\[
+G_r(e)=e+\frac{r^2}{4e}.
+\]
+
+The growing-prime denominator-one thermal action is
+
+\[
+\mathcal B(r,Y)
+=\sup_{e\ge r/2}\bigl[2\sqrt e-YG_r(e)\bigr]
+\le\frac1Y.
+\tag{39}
+\]
+
+The right inequality discards the nonnegative \(Yr^2/(4e)\) term and maximizes \(2\sqrt e-Ye\). The saddle action also describes the full baseline integral in this regime. To verify this without extrapolating (22), write \(r_a=p/a\). On each fixed compact interval of positive rapidity, (23)–(25) give the complete inverse defect
+
+\[
+\begin{aligned}
+D_{a,p}(u)
+={}&e^{2\pi\sqrt{2ap}\,e^{u/2}}\biggl\{
+e^{-\pi\sqrt{2r_a}\,e^{u/2}}
+\left[\cosh\!\left(\pi\sqrt{2r_a}\,e^{-u/2}\right)-1\right]
++o(1)\biggr\}.
+\end{aligned}
+\tag{39a}
+\]
+
+The limiting prefactor is strictly positive. Indeed, \(C=2\pi\sqrt{2ap}-\pi\sqrt{2r_a}+o(1)\), \(D=\pi\sqrt{2r_a}+o(1)\), and the main term (24) gives (39a); the other terms have smaller exponents there. The derivative of the action in (39) at \(e=r/2\) is \(\sqrt{2/r}>0\), while its derivative is strictly decreasing and tends to \(-Y\). Its unique maximizer is therefore interior. The largest competing \(C/x\) phase in (25) has its maximum at \(u=0\), strictly below this interior value. The remaining elementary terms have smaller action.
+
+At denominator \(s\geq2\), replace \(2\sqrt e\) by \(2\sqrt e/s\). Its action is at most \(\mathcal B-\sqrt{r/2}\), with the subtracted \(s^{-2}\) bound controlling the full sum. The regularized zeroth coefficient is independent of \(a\). Applying (2c) at one fixed baseline charge and arbitrary \(y_0>0\) gives \(\log(1+|q_p^{(0)}|)=o(p)\); its thermal action is at most \(-rY\), also below \(\mathcal B\). These bounds control the complement of a fixed neighborhood of the main saddle. Thus \(H_{a,p}(Y)>0\) eventually and
+
+\[
+\lim_{a\to\infty}\frac1{2\pi a}\log H_{a,p}(Y)
+=\mathcal B(r,Y).
+\tag{39b}
+\]
+
+This assertion requires \(p/a\to r\in(0,\kappa)\) and fixed \(Y>1\); it is separate from the fixed-prime prefactor theorem (22).
+
+The minus-branch target transport obeys \(\Phi_{p,-}(ae)/a\to G_r(e)\), uniformly for \(e\) in compact subsets of \([\kappa,\infty)\). The thermal estimate (30) therefore gives for its negative contribution the upper action
+
+\[
+\mathcal N(r,Y)
+=1-\inf_{z\ge\kappa}
+\left[(Y-1)z+\frac{Yr^2}{4z}\right],
+\qquad Y>1.
+\tag{40}
+\]
+
+The minimizing energies in (40) stay bounded because \(Y>1\). The plus branch has a superexponentially small upper bound on the \(a\) scale, since \(\Phi_{p,+}(E)\geq(p^2+1)E/2\) and \(E\geq b\). Here \(2\pi a\mathcal B\) is the established baseline exponent, while \(2\pi a\mathcal N\) is the available upper-bound exponent for the negative target term. The latter is not an established rate of the actual target contribution. For every \(1<Y\le1/\kappa\),
+
+\[
+\boxed{\mathcal B(r,Y)\le\mathcal N(r,Y).}
+\tag{41}
+\]
+
+To prove this, write \(h(z)=(Y-1)z+Yr^2/(4z)\). If \(e\ge\kappa\), then \(2\sqrt e\le1+e\) directly gives
+
+\[
+2\sqrt e-YG_r(e)\le1-h(e)
+\le1-\inf_{z\ge\kappa}h(z).
+\]
+
+If \(e<\kappa\), compare with the allowed endpoint \(z=\kappa\). Since \(Y\le1/\kappa\),
+
+\[
+\begin{aligned}
+2\sqrt e-YG_r(e)-[1-h(\kappa)]
+&=2\sqrt e-1-\kappa+Y(\kappa-e)
+  +\frac{Yr^2}{4}(\kappa^{-1}-e^{-1})\\
+&\le-\frac{(\sqrt e-\kappa)^2}{\kappa}
+  +\frac{Yr^2}{4}(\kappa^{-1}-e^{-1})
+\le0.
+\end{aligned}
+\]
+
+Taking the supremum proves (41). Thus the available upper bound on the negative target wave is at least as large, on the exponential scale, as the baseline signal throughout \(Y\le1/\kappa\). Increasing \(p\) cannot establish dominance there by this comparison. For \(Y>1/\kappa\), (39) also bounds the optimized signal rate by the fixed-prime limiting value \(\kappa\). This does not rule out improved control using modular relations, multiple tests, or a different bounded functional; it rules out an improvement from the growing-prime saddle alone paired with (30).
+
+## Compatibility of several primes
+
+The low-spin identities can be tested together, but their algebraic compatibility supplies no additional contradiction. For each involved nonzero positive spin, use the same even rapidity lift and define
+
+\[
+(H_pQ)_j=Q_{pj}+\mathbf1_{p\mid j}Q_{j/p},
+\qquad W_p=\tau_{\log p}+\tau_{-\log p},
+\qquad R_p=(H_p-W_p)Q.
+\tag{42}
+\]
+
+The normalized Hecke Fourier coefficient is
+
+\[
+(T_pU)_j(y)=\sqrt p\,U_{pj}(y/p)
++p^{-1/2}\mathbf1_{p\mid j}U_{j/p}(py).
+\]
+
+After division by \(\sqrt y\), both terms become exactly those in \(H_p\), without extra measure weights. All \(H_p,W_q\) commute on arbitrary such measure sequences. Hence
+
+\[
+(H_p-W_p)R_q=(H_q-W_q)R_p.
+\tag{43}
+\]
+
+This equality does not require modularity. The same is true of the prime-power and coprime-product identities
+
+\[
+\begin{aligned}
+H_p^2&=H_{p^2}+I,& W_p^2&=W_{p^2}+I,\\
+R_{p^2}&=(H_p+W_p)R_p,&
+R_{pq}&=H_pR_q+W_qR_p\quad(p\ne q),
+\end{aligned}
+\tag{44}
+\]
+
+where
+
+\[
+(H_nQ)_j=\sum_{d\mid(n,j)}Q_{nj/d^2},
+\qquad W_n=\sum_{d\mid n}\tau_{\log(n/d^2)},
+\qquad R_n=(H_n-W_n)Q.
+\]
+
+For any finite composition, real rapidity requires \(E\geq|j|\) at every spin used. Taking \(b\) larger than all those spins is sufficient; for example \(b>pqj\) suffices for (43) at spin \(j\). This is available eventually for each fixed test in a fixed-margin sequence, but is not a simultaneous all-prime assertion at finite \(c\). The target class allows \(E<|j|\) at larger spins. The global \(L^2\) commutativity of \(\mathcal A_p\) itself has no such restriction.
+
+On an overlap region where every underlying target argument lies below the gap, the prescribed defect is \(-R_p(Q_B)\). All relations (43)–(44) then hold automatically by applying the same algebra to the one baseline measure sequence. Folding the translated symmetric pairs retains signed integer masses for integer targets, so these overlaps add no independent integer obstruction.
+
+There is a separate analytic range condition. In a simultaneous cusp basis, prescribed functions \(V_p\) must have coefficients
+
+\[
+v_{p,n}=d_n(p)u_n,\qquad
+d_n(p)=\lambda_n(p)-2\cos(t_n\log p),
+\qquad (u_n)\in\ell^2.
+\tag{45}
+\]
+
+Pairwise compatibility gives \(d_n(p)v_{q,n}=d_n(q)v_{p,n}\), but does not prove that the common quotients are square-summable. If all tested multipliers at one mode vanish, its prescribed \(v_{p,n}\) must also vanish. The known low-energy inverse data do not determine the full coefficients \(v_{p,n}\). Baseline automaticity concerns the measure algebra only: the vacuum-bearing \(B\) is not itself an \(L^2\) correction or a proposed solution of (45).
+
 ## Scope and remaining condition
 
-The main statement is (12)–(14), with the nonzero asymptotic (19): it applies to every fully modular high-gap positive measure in the stated class, including a hypothetical admissible integer counterexample. It forces a specific nonzero cuspidal correction after the critical threshold subtraction. It does not show that the infinite cusp system is inconsistent, and no estimate from the raw inverse density to the \(L^2\) norm is claimed. Such an inference requires further control; the [harmonic instability construction](global-integer-correction.md#harmonic-inversion-and-coefficient-positivity) already excludes a general inverse-variation estimate from modular Sobolev norms. Here fixed \(p,I\) give growth of order \(e^{O(\sqrt c)}\), not a positive exponential rate in \(c\). No estimate with a growing prime is asserted. A next norm argument would need a bounded thermal or wave test and control of its higher-energy contribution after the required cancellations.
+The ordinary-measure identity (12)–(14), the local asymptotic (19), and the bounded norm estimate (38) apply to every eligible fixed-margin sequence. The new norm lower bound uses the moving thermal saddle and an actual bounded strip functional with controlled negative target contribution. It is not inferred from the raw inverse density; the [harmonic instability construction](global-integer-correction.md#harmonic-inversion-and-coefficient-positivity) still excludes a general inverse-variation estimate from modular Sobolev norms. The fixed-prime local density has order \(e^{O(\sqrt c)}\), whereas the thermal saddle at energy of order \(c\) forces the norm rate \(2\pi\varepsilon\).
+
+Neither this lower rate nor the growing-prime comparison supplies a contradictory upper estimate. The comparison ceiling concerns \(p/a\to r\in(0,\kappa)\), fixed \(Y>1\), and the particular thermal mass bound (30); it does not cover arbitrary bounded wave tests or additional global crossing information. Formal compatibility among finitely many primes is automatic, while the common analytic range and coefficient positivity conditions remain unresolved. Further tuning of this single thermal comparison is not a substitute for an improved physical upper estimate or a construction satisfying those conditions.
 
 A complete positive-reference construction would still need scalar scattering, all these coupled cusp conditions, and positivity of every final spin measure above the gap. Discreteness and integer multiplicity would be additional requirements for a counterexample to C. Nothing here imposes parity, finite character span, a uniform twist gap, OPE, or separate modularity of a vacuum row.
 
@@ -385,3 +777,5 @@ A complete positive-reference construction would still need scalar scattering, a
 The density conventions and exact vacuum/null expression are from [Di Ubaldo–Perlmutter, arXiv:2308.01787v1, equations (26), (28), (32), (36), and Appendix C](https://arxiv.org/html/2308.01787v1), using \(a=2\xi\), \(E=2t+j\), and the density Jacobian \(r_E=\rho_t/2\). The precise zeroth-order regularization is from [Keller–Maloney, arXiv:1407.6008v1, equations (53), (64), (78), and (96)](https://arxiv.org/html/1407.6008v1). The latter source's Appendix B final paragraph calls its full uniform-spin polynomial estimate (133) a conjecture, notwithstanding equation (89). That estimate is not used here: (18) needs only fixed-spin finiteness, and (2a)–(2d) prove all-temperature variation directly from the smooth completion. The cited sources, including the LV version and BSV author PDF identified above, were inspected on 12 September 2026.
 
 An independent reviewer checked the critical subtraction, exact wave conjugation, kernel identity, ordinary-measure justification, Hecke normalization, local gap relation, all constants in (20), and full denominator-tail estimate. After the lead identified the conjectural status of the KM uniform-spin bound, the reviewer independently accepted its replacement by (2a)–(2d). The lead independently checked the wave transport and identified the prior LV/BSV operator. The new application here is the measure transport, its gap-preserving signed integer atomic consequence and the required low-spin cuspidal defect. A small direct evaluation of the denominator-one expression gave ratios to (20) of approximately 0.0495, 0.2000, 0.4275, 0.6451, and 0.8002 at \(a=4,16,64,256,1024\), consistent with the slowly converging asymptotic; this numerical check is not part of the proof.
+
+The bounded extension received separate complete review. The lead independently reconstructed the cancellation in (23)–(25), Gaussian normalization and endpoint factor; the investigator's checker and an independent synthesis reviewer accepted all uniform errors, the complete denominator tail, positive target bound and strip norm. The interval \(0<\varepsilon<1/12\) and sequential choice of \(Y\) are explicit. The lead derived the growing-prime full-baseline justification (39a)–(39b), and the synthesis reviewer checked its positive prefactor, interior saddle, lower-order phases and subexponential zeroth coefficient. The negative target action remains only an upper-bound action. A separate investigator and checker accepted the finite-composition Hecke algebra, its real-rapidity domain, signed integer transport and distinction from the analytic range condition.

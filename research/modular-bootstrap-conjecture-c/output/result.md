@@ -835,7 +835,55 @@ D_{a,p}(u)
 
 The last inequality holds uniformly on \(I\) for sufficiently large \(a\). The proof retains the exact vacuum null subtraction, finite regularized zeroth term and the full higher-denominator tail. It does not use the uniform-spin Kloosterman bound labelled conjectural in Keller–Maloney's Appendix B. All-temperature variation instead follows from the explicit higher-order density bound and smooth Fourier coefficients at any fixed height.
 
-Every fixed-margin violating sequence eventually satisfies the displayed conditions with fixed \(p,I\). Thus its correction has a nonzero cuspidal part with this prescribed inverse density. An ordinary \(L^2\) constant-plus-Eisenstein correction of \(B\) cannot produce such a target. This necessary condition does not show that the unrestricted infinite Maass system is inconsistent. Its fixed-spin growth is of order \(e^{O(\sqrt c)}\), and no norm lower bound follows from its raw inverse density. A bounded test retaining controlled higher-energy contributions would be needed for that further step; none is obtained here.
+Every fixed-margin violating sequence eventually satisfies the displayed conditions with fixed \(p,I\). Thus its correction has a nonzero cuspidal part with this prescribed inverse density. An ordinary \(L^2\) constant-plus-Eisenstein correction of \(B\) cannot produce such a target. The raw local inverse density alone gives no norm lower bound.
+
+The [bounded thermal extension](../work/hecke-wave-route.md#bounded-thermal-test-and-exponential-cuspidal-rate) obtains a norm estimate by controlling the actual target contribution. For fixed prime \(p\), the complete baseline thermal response is
+
+\[
+H_{a,p}(t)=\int_0^\infty e^{-2\pi pt\cosh u}D_{a,p}(u)\,du
+\sim \frac{\pi^2(p^2-1)t^{5/2}}{\sqrt2\,a^{5/2}}
+e^{2\pi(a-1)/t},
+\]
+
+uniformly on each fixed compact positive-height interval. Here \(D_{a,p}\) is the baseline defect formula extended to all rapidities, not a claim that the target defect is known at every energy. The saddle moves to \(p\cosh u=a/t^2+O(1)\), so the previous compact-rapidity asymptotic cannot simply be integrated. An exact null-term factorization retains the cancellation of the leading exponentials. The full higher-denominator tail is bounded by \(O(a^{3/2}e^{\pi a/(2t)})\).
+
+For the shifted primary sum \(M_a(t)=\sum_\alpha d_\alpha e^{-2\pi t(\Delta_\alpha-a)}\), positivity and exact thermal crossing give \(M_a(1)\leq Q(a,b)e^{2\pi a}\), with \(Q=O_\varepsilon(1)\) under a fixed margin. Discarding the positive transported spin-\(p\) term and bounding both negative spin-one terms by \(\Phi_{p,\pm}\geq E\) yields
+
+\[
+\frac{V_1(pt)}{\sqrt{pt}}
+\geq H_{a,p}(t)-2Q(a,b)e^{2\pi a-2\pi b(t-1)},
+\qquad t\geq1.
+\]
+
+The fixed strip functional \(\mathcal L[V]=\int_Y^{Y+d}V_1(pt)/\sqrt{pt}\,dt\), \(Y>1,d>0\), has norm at most \(\sqrt{dY+d^2/2}\). Its baseline response is asymptotic to \(\pi(p^2-1)Y^{9/2}e^{2\pi(a-1)/Y}/(2\sqrt2\,a^{7/2})\). For a target with \(g\geq(1/12+\varepsilon)c\), set \(b=\varepsilon c+1/12\). Every fixed \(Y>1/(12\varepsilon)\) makes the complete negative target integral exponentially smaller when \(0<\varepsilon<1/12\). Taking the central-charge limit before optimizing \(Y\) proves
+
+\[
+\boxed{
+\liminf_{c\to\infty}\frac1c
+\log\!\left(1+\|\Pi_{\rm cusp}(F_{\rm target}-B)\|_2\right)
+\geq2\pi\varepsilon,\qquad 0<\varepsilon<1/12.
+}
+\]
+
+The limit inferior is along any hypothetical sequence with that fixed margin. This is a bounded functional estimate on the actual correction, and does not infer a norm from unsmoothed inverse density. It needs positivity and exact modularity but not integrality. No contradictory upper norm estimate is proved.
+
+The [growing-prime test](../work/hecke-wave-route.md#ceiling-of-the-single-thermal-comparison-with-a-growing-prime) also treats \(p/a\to r\in(0,\kappa)\), \(b/a\to\kappa\in(0,1)\), at fixed \(Y>1\). Its full baseline action is
+
+\[
+\mathcal B(r,Y)=\sup_{e\geq r/2}
+\left[2\sqrt e-Y\left(e+\frac{r^2}{4e}\right)\right]\leq\frac1Y.
+\]
+
+The available upper-bound action on the negative target term is
+
+\[
+\mathcal N(r,Y)=1-\inf_{z\geq\kappa}
+\left[(Y-1)z+\frac{Yr^2}{4z}\right].
+\]
+
+For \(1<Y\leq1/\kappa\), one has \(\mathcal B\leq\mathcal N\); for \(Y>1/\kappa\), the signal satisfies \(\mathcal B<\kappa\). Thus this prime scaling and the same thermal mass estimate cannot improve the fixed-prime limiting rate. The target action is only an upper bound, so the comparison makes no assertion about the actual amount of cancellation. Arbitrary bounded wave functionals and stronger physical tail estimates remain open.
+
+Finally, [finite-prime compatibility](../work/hecke-wave-route.md#compatibility-of-several-primes) is automatic on ordinary rapidity measures: with \(H_pQ_j=Q_{pj}+\mathbf1_{p\mid j}Q_{j/p}\), \(W_p=\tau_{\log p}+\tau_{-\log p}\), and \(R_p=(H_p-W_p)Q\), all the \(H_p,W_q\) commute. Hence \((H_p-W_p)R_q=(H_q-W_q)R_p\), even for nonmodular input sequences. The prescribed baseline defects satisfy all such overlaps automatically. Each finite measure test requires threshold support at its finitely many involved spins, supplied eventually by the growing gap; no all-spin uncensored-support assumption is added. Existence of one common square-summable cusp coefficient sequence and positivity of the final spectrum remain separate, unresolved conditions.
 
 ## Angular consequence and a conditional norm criterion
 
@@ -1835,7 +1883,7 @@ The [global correction audit](../work/global-integer-correction.md) adds necessa
 
 Two direct global integer dual tests are now closed in the [integer-transform note](../work/integer-transform-route.md): optimizing a modular image before taking primary absolute values leaves a time-averaged envelope with zero exponential rate, and transposing a sharp finite interval gives a divergent signed action even when its exact vacuum signal is \(1/2\). The subsequent [finite Gram test](../work/research-log.md#twenty-second-continuation-finite-gram-test) gives a Schur disk with radius tending to one for fixed separated hot anchors; it supplies no missing exponential suppression. Further use of the quadratic integer floor requires a cancellation estimate on the actual average that retains its atomic plateau. Further use of interval integrality requires a different convergent action with global primary inequalities and absolute error below the integer spacing. These tests do not eliminate either general mechanism, and further variants of the failed direct constructions are paused.
 
-The [Hecke wave condition](../work/hecke-wave-route.md) adds an exact full-class relation to this handoff. After a signed threshold-atom subtraction that makes the actual correction square-integrable, a high gap forces an explicit nonzero cuspidal inverse density, and the transported integer target defect remains signed integer atomic above the gap. The open question is whether the same infinite cusp coefficients can satisfy these relations at all spins together with scalar scattering and positivity of every final primary measure. A useful norm argument must test the ordinary measure through a bounded functional and control its higher-energy contribution; the large raw inverse density alone supplies no norm bound. Excluding constant-plus-Eisenstein corrections is a consequence of the relation, not a proof against the full cusp system.
+The [Hecke wave condition](../work/hecke-wave-route.md) now gives a bounded physical norm lower estimate as well as an exact measure relation. For every \(0<\varepsilon<1/12\), a fixed-margin violating sequence forces the ordinary baseline correction's cuspidal norm rate to be at least \(2\pi\varepsilon\). The proof controls the actual negative target tail; it does not infer norm growth from raw inverse density. The same single thermal comparison cannot improve this rate by taking \(p/a\to r\in(0,12\varepsilon)\) at fixed height. Formal compatibility of finitely many prime relations is automatic. The open question is whether one common square-summable cusp coefficient sequence can satisfy all ordinary-measure conditions, scalar scattering and final primary positivity, or whether a physical upper estimate contradicts the new lower rate. No such upper estimate or completion has been obtained; further tuning of this tested thermal comparison is paused.
 
 The reassessments and subsequent tests have not supplied a complete-class gap bound or construction. A new branch should begin with a concrete identity, estimate or construction whose success would constrain the near-\(c/12\) region under the exact torus axioms, and an explicit test of its key step. Another compatible asymptotic law or excluded member of a restricted family is insufficient reason by itself to reopen the paused investigations.
 

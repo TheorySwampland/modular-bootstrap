@@ -1194,3 +1194,56 @@ The source audit caught a consequential issue in the initial all-spin convergenc
 The ordinary-measure condition applies to every hypothetical fixed-margin violating sequence, because a fixed prime and interval eventually lie below its linearly growing shifted gap. It forces a nonzero cuspidal part, excluding ordinary \(L^2\) constant-plus-Eisenstein corrections of the baseline. That corollary does not rule out the infinite Maass system. Its coefficients must simultaneously satisfy the transported conditions, scalar scattering and every final primary positivity inequality. The fixed-spin asymptotic has order \(e^{O(\sqrt c)}\); it yields no norm lower bound from its raw inverse density. A bounded spectral test with a controlled high-energy contribution is the next missing estimate. The full Conjecture C goal remains active.
 
 Complete independent review accepted the wave identity, all-spin convergence replacement, scalar scattering relation, gap and integer transport, full denominator tail and asymptotic. Final wording distinguishes the folded rapidity density from its half-sized full-line density, retains the ordinary \(L^2\) scope of the Eisenstein-only exclusion, and states that scalar scattering alone supplies neither smoothness nor an ordinary primary inverse. Synthesis review also made the exact integer target hypothesis explicit before asserting signed integer atomic transport in the shared summaries. The complete artifact check passed all 11 fixed input hashes, 94 Markdown files, 683 relative links, seven Python syntax checks and thirteen JSON parses. The batch adds the Hecke wave note and updates only the four shared record files; explicit paths preserve concurrent work. No fixed input, instruction, retained executable or numerical output changed.
+
+## Twenty-fourth continuation: bounded cuspidal test
+
+The previous goal turn is progress: commit 9d37d5c established ordinary Hecke wave transport and a necessary low-spin cuspidal inverse. The lead reread ENTRY.md and the complete statement, verified the clean authoritative worktree, and kept the full objective active. Two independent investigators tested an actual bounded functional with controlled target tails and compatibility across several primes. The lead independently examined growing-prime scaling and the cancellation in the thermal saddle. No new search in the paused radial, compensation, finite Gram or direct interval families was started.
+
+The bounded-test investigator obtained a physical lower bound on the cuspidal correction \(U=F_{\rm target}-(F_{\rm MWK}+6\Theta_1)\). For fixed prime \(p\), the complete baseline thermal defect obeys
+
+\[
+H_{a,p}(t)\sim
+\frac{\pi^2(p^2-1)t^{5/2}}{\sqrt2\,a^{5/2}}
+e^{2\pi(a-1)/t}.
+\]
+
+This is uniform on every fixed compact positive-height interval. Its saddle is at transported energy \(a/t^2+O(1)\), with rapidity growing as \(\log a\). The previous fixed-rapidity asymptotic cannot be integrated with its existing error estimate. The investigator instead factored the exact denominator-one null expression in \(x=e^{u/2}\). The leading same-exponent terms cancel, leaving the positive term \(2\cosh(Cx)[\cosh(D/x)-\cosh(D/(px))]\), where \(C=\pi\sqrt{2p}(\sqrt a+\sqrt{a-2})\), \(D=\pi\sqrt{2p}(\sqrt a-\sqrt{a-2})\), and \(CD=4\pi^2p\). The lead independently reconstructed the factorization, order-\(a^{-2}\) saddle amplitude and Gaussian factor \(\sqrt{2t/a}\).
+
+The exact remaining denominator-one terms have rates at most \(2\pi a/(p^2t)\) or \(O(\sqrt a)\). The subtracted complete denominator tail is bounded by \(O(a^{3/2}e^{\pi a/(2t)})\), uniformly at fixed positive heights. The regularized zeroth terms are finite and independent of \(a\). Thus the displayed asymptotic concerns the full baseline, with the precise \(a^{-5/2}\) coefficient; it does not use a denominator cutoff or the conjectural uniform-spin Kloosterman bound.
+
+Positivity supplies control of the actual target's unknown higher-energy contribution. Thermal crossing gives \(M_a(1)\leq Q(a,b)e^{2\pi a}\), with \(Q=O_\varepsilon(1)\) under a fixed gap margin. The transported spin-\(p\) term has positive sign, so it can be discarded in a lower bound. Both negative spin-one terms obey the support-preserving inequality \(\Phi_{p,\pm}(E)\geq E\). Consequently \(V_1(pt)/\sqrt{pt}\geq H_{a,p}(t)-2Qe^{2\pi a-2\pi b(t-1)}\) for \(t\geq1\), where \(V=\mathcal A_pU\). This uses the actual positive measure and does not require a density or parity.
+
+The strip functional \(\mathcal L[V]=\int_Y^{Y+d}V_1(pt)/\sqrt{pt}\,dt\) is bounded on modular \(L^2\) by \(\sqrt{dY+d^2/2}\). The operator bound then controls it by \(2(\sqrt p+p^{-1/2})\sqrt{dY+d^2/2}\,\|\Pi_{\rm cusp}U\|_2\). Endpoint integration of the full baseline supplies the coefficient \(\pi(p^2-1)Y^{9/2}/(2\sqrt2\,a^{7/2})\). The exact negative-tail integral is bounded using the same lower endpoint \(Y\), not the opposite end of the interval.
+
+For \(b=\varepsilon c+1/12\), \(0<\varepsilon<1/12\), every fixed \(Y>1/(12\varepsilon)\) makes that negative tail exponentially smaller. Taking \(c\to\infty\) before optimizing \(Y\) proves
+
+\[
+\liminf_{c\to\infty}\frac1c
+\log\!\left(1+\|\Pi_{\rm cusp}(F_{\rm target}-B)\|_2\right)
+\geq2\pi\varepsilon.
+\]
+
+This holds along every hypothetical fixed-margin sequence in the complete positive torus class; integrality is not needed. It is an actual bounded-functional norm estimate. It does not reverse the previous harmonic-inversion instability theorem, and it supplies no contradictory upper norm estimate. No transfer from the earlier cutoff remainder to this ordinary baseline difference is presumed.
+
+The lead separately obtained the scaling \(p/a\to r>0\). At fixed positive rapidity, the leading defect has a strictly positive finite null factor multiplying \(e^{2\pi\sqrt{2ap}e^{u/2}}\). The synthesis reviewer checked this directly from the same exact factorization. At fixed \(Y>1\), its full thermal action is
+
+\[
+\mathcal B(r,Y)=
+\sup_{e\geq r/2}\left[2\sqrt e-Y\left(e+\frac{r^2}{4e}\right)\right].
+\]
+
+The maximizer is strictly interior. The other denominator-one phases are smaller; every denominator \(s\geq2\) loses at least \(\sqrt{r/2}\) in this action. Applying the already proved arbitrary-height Fourier bound at one fixed baseline charge gives \(\log(1+|q_p^{(0)}|)=o(p)\), so the zeroth term is also smaller. This justifies the full-baseline logarithmic limit, separately from the fixed-prime prefactor theorem.
+
+The negative target term is controlled only from above, with action \(\mathcal N=1-\inf_{z\geq\kappa}[(Y-1)z+Yr^2/(4z)]\), where \(\kappa=b/a\to12\varepsilon\). For \(0<r<\kappa<1\) and \(1<Y\leq1/\kappa\), the investigator proved \(\mathcal B\leq\mathcal N\) using \(2\sqrt e\leq1+e\) above \(\kappa\) and comparison with the endpoint \(\kappa\) below it. For \(Y>1/\kappa\), \(\mathcal B\leq1/Y<\kappa\). This closes improvement by the tested linear prime scaling and the same thermal mass bound. It does not claim that \(\mathcal N\) is the actual target rate or exclude stronger physical tail information, several coordinated tests, or other bounded functionals. Further tuning of this single comparison is paused.
+
+## Twenty-fourth continuation: finite-prime compatibility
+
+The compatibility investigator derived the ordinary rapidity operators \((H_pQ)_j=Q_{pj}+\mathbf1_{p\mid j}Q_{j/p}\) and \(W_p=\tau_{\log p}+\tau_{-\log p}\). Their commutativity makes every pairwise overlap identity for \(R_p=(H_p-W_p)Q\) automatic even on a nonmodular measure sequence. The prime-power and coprime-product identities also reproduce the formal Hecke algebra. On a common gap region, the prescribed defects are \(-R_p(Q_B)\), so the same algebra already supplies their consistency. Signed integer masses survive folded finite transports when the target is integer. This test yields no additional algebraic contradiction.
+
+The investigator and a separate checker retained an essential domain restriction: only the finitely many spins with real threshold-supported rapidity measures may be used at once. A growing gap eventually covers each fixed composition, but does not put every spin at every finite \(c\) above \(E=|j|\). Global \(L^2\) operator commutativity remains valid without that restriction. In a common cusp basis, the coefficients of all \(V_p\) must instead be \(v_{p,n}=[\lambda_n(p)-2\cos(t_n\log p)]u_n\) with one square-summable sequence \(u_n\). Formal compatibility alone does not prove this analytic range condition, and the known local inverse data do not determine all \(v_{p,n}\). The baseline itself has a vacuum divergence and is not a proposed common \(L^2\) solution.
+
+A compact signed diagnostic confirms that genuine Maass cuspidality does not restore integer rigidity. Let \(C\) be the previously reviewed seed in the [integer cusp note](integer-cusp-rigidity-test.md). Then \(\sqrt y|\eta|^2C^n(j-\bar j)\), \(n\geq12\), is reflection-odd and exponentially decaying, hence belongs to the genuine Maass cusp subspace. Its primary expansion has signed integer coefficients, minimum shifted energy \((n-11)/12\), and \(h,\bar h\geq(c-2n-24)/24>0\) when \(c>2n+24\). Its leading spin-\(-1\) coefficient is \((-4)^n\), with the opposite reflected coefficient. At \(c_n=2n+25\), its support-gap ratio tends to \(1/8\). These signs preclude a positive spectrum; no eligible base is supplied. The investigator, its checker and the lead verified the leading weights and scalar cancellation. The lead inspected [Zagier, author PDF pages 22 and 69](https://www.its.caltech.edu/~matilde/Zagier123ModularForms.pdf), for \(j=E_4^3/\Delta_{\rm mod}=q^{-1}+744+\cdots\), modular invariance and integral Fourier coefficients. This is retained only as a diagnostic, without reopening the signed family search or creating another artifact.
+
+Independent complete reviews accepted the bounded norm theorem, fixed-prime saddle, full remainder, growing-prime phase proof and comparison ceiling. The shared record distinguishes the established baseline rate from an upper-bound action on the target, and retains \(0<\varepsilon<1/12\), fixed test parameters and the order of limits. The existing Hecke wave note now contains the proof and compatibility test. The objective remains a complete-class bound or admissible counterexample; the necessary cusp growth and automatic overlaps do not complete it. The next substantive input must improve physical norm or tail control, or construct one common cusp coefficient sequence satisfying final primary positivity.
+
+The complete artifact check passed all 11 fixed input hashes, 94 Markdown files, 688 relative links, seven Python syntax checks and thirteen JSON parses. New section anchors were checked against their headings. This five-path batch expands the existing Hecke wave note and the four shared record files. Explicit commit paths preserve concurrent tasks; no fixed input, instruction, retained executable or numerical output changed.
