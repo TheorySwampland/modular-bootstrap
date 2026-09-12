@@ -8,7 +8,7 @@ This note proves that the low-band equation is a rank-one subtraction from a str
 \sqrt{\frac{\zeta(3)}{4\pi^2\zeta(2)}}<b_*<\frac14.
 \]
 
-Every cutoff \(b\ge1/4\) is consequently invertible. The constant-response denominator \(\mathfrak a_b(P_b^{-1}g_b)\) has only locally finitely many zeros, so a proportional cutoff can also avoid those zeros. An explicit full-spin null seed also shows that the Hilbert-space inverse cannot have a polynomial bound as \(b\to\infty\), even after choosing cutoffs. These results do not determine the sign of the repair continuum or prove Conjecture C.
+Every cutoff \(b\ge1/4\) is consequently invertible. The constant-response denominator \(\mathfrak a_b(P_b^{-1}g_b)\) has only locally finitely many zeros, so a proportional cutoff can also avoid those zeros. An explicit full-spin null seed also shows that the Hilbert-space inverse cannot have a polynomial bound as \(b\to\infty\), even after choosing cutoffs. The actual preprocessed continuum also has no bounded global Gram representative, although every finite-band Riesz representative exists. The exact source and threshold identity below leaves a local source-specific estimate to be obtained. These results do not determine the sign of the repair continuum or prove Conjecture C.
 
 ## Convention
 
@@ -669,6 +669,355 @@ Thus a polynomial Hilbert-space inverse bound is impossible even after selecting
 
 The [cutoff-dependent null-family analysis](null-seed-concentration.md) tests a stronger estimate using the same absolute moment \(T_b\). For exact Laguerre null seeds of degree at most \(2N\), it proves \(T_b(f)\ge c b^{1/4}(N+1)^{-1/2}e^{-C\sqrt b}\|f\|\). Thus subexponential degree growth cannot produce an \(e^{-\gamma b}\) residual certificate by making the right side of the absolute-tail estimate (N15) that small. This is a lower bound on the omitted absolute moment, not on the actual residual after oscillatory cancellations. The finite-band compressions are not conjugated by the arithmetic dilation used in that proof.
 
+## Actual-source Gram representation
+
+### Local Riesz lift
+
+Use the accepted positive kernel and conventions
+
+\[
+P_b=I+K_b+12|g_b\rangle\langle g_b|>0,
+\qquad g_0(e)=\sqrt e,\quad g_j(e)=0\quad(j\ne0),
+\]
+
+\[
+\mathcal H_b=\bigoplus_{|j|<b}L^2((|j|,b),de/w_j(e)).
+\]
+
+Let \(\mathcal D=\bigcup_b\mathcal D_b\), where each \(\mathcal D_b\) is the smooth compactly supported test domain in (G6). Compression consistency defines a positive definite inner product
+
+\[
+(f,h)_{\mathcal G}=\langle f,P_Bh\rangle_{\mathcal H_B}
+\tag{R1}
+\]
+
+for any common band \(B\) containing the two supports. Let \(\mathcal G\) be its completion. This is an abstract Gram completion; (G9) embeds it isometrically in the closure of the corresponding discrete-plus-continuous spectral feature range. No point-energy evaluation vector is assumed.
+
+For each finite \(b\), inclusion of tests extends to a bounded map \(E_b:\mathcal H_b\to\mathcal G\) with
+
+\[
+E_b^*E_b=P_b.
+\tag{R2}
+\]
+
+Strict positivity of \(P_b\) makes the range of \(E_b\) closed. Given any source \(r_b\in\mathcal H_b\), the unique minimum-norm vector \(V\in\mathcal G\) satisfying \(E_b^*V=r_b\) is
+
+\[
+V_b=E_bP_b^{-1}r_b,
+\qquad
+\|V_b\|_{\mathcal G}^2
+=J_b(r):=\langle r_b,P_b^{-1}r_b\rangle.
+\tag{R3}
+\]
+
+Indeed (R2) verifies the equation. Every other solution differs by a vector in \(\ker E_b^*=(\operatorname{ran}E_b)^\perp\), so Pythagoras proves minimality. In particular the relevant source-specific norm is exactly \(J_b\); bounded inversion at a fixed cutoff already gives this local Riesz vector.
+
+If \(r\) is one fixed source compatible under restriction, then
+
+\[
+J_b(r)=\sup_{0\ne f\in\mathcal H_b}
+\frac{|\langle r_b,f\rangle|^2}{\langle f,P_bf\rangle}
+\tag{R4}
+\]
+
+is nondecreasing. A finite-norm \(V\in\mathcal G\) representing \(r\) on every compact test exists if and only if \(\sup_bJ_b(r)<\infty\). The forward implication is Cauchy–Schwarz. Conversely (R4) makes the linear functional continuous on the dense test union, and Riesz representation on its completion supplies \(V\). This statement uses one fixed source as \(b\) varies, with its preprocessing frozen. Changing preprocessing creates the explicit source jumps already retained in the [cutoff-response note](cutoff-response.md).
+
+### Global actual-source obstruction
+
+Fix one sufficiently large allowed value \(a=100K/31\), so the positive censored-pair baseline \(C_a\) has the bound in the [reference construction](gapped-continuous-reference.md#positive-censored-pair), equation (24). Fix any finite compact uncensored preprocessing measure \(\mu\). The actual continuum source is
+
+\[
+r_j(e)=q_{C_a,j}(e)-q_{\mu,j}(e),
+\tag{R5}
+\]
+
+with all direct atoms and scalar threshold atoms kept separately. This includes the prescribed finite theta-atom subtraction at any one chosen proportional cutoff. The signs of \(\mu\) do not matter to the estimate.
+
+The exact scalar-input/scalar-output identity is
+
+\[
+Q_{00}(e,E)=\sum_{s\ge1}\frac{\phi(s)}s
+\left[\cos\!\left(\frac{4\pi\sqrt{eE}}s\right)-1\right]\le0,
+\qquad e,E>0.
+\tag{R6}
+\]
+
+The series converges absolutely at each positive \(e,E\), and each term is nonpositive. Choose once and for all a nonnegative \(\psi\in C_c^\infty((0,1))\) with \(\int\psi=1\), and define the scalar-only test
+
+\[
+(f_R)_0(e)=\sqrt e\,\psi(e-R),\qquad R>1.
+\]
+
+It lies in every sufficiently large \(\mathcal D_B\), including when other integer-spin sectors have entered; those components are exactly zero. Its ordinary norm and scalar pairing are
+
+\[
+\|f_R\|_{\mathcal H_B}^2=\int_0^1\psi(t)^2dt,
+\qquad \langle g_B,f_R\rangle=1.
+\]
+
+Since \(f_R\ge0\), (R6) gives the uniform positive-Gram upper bound
+
+\[
+0<\|f_R\|_{\mathcal G}^2
+=\langle f_R,P_Bf_R\rangle
+\le C_\psi:=\int_0^1\psi(t)^2dt+12.
+\tag{R7}
+\]
+
+This does not claim that \(P_B\) preserves positive functions. Only the sign of the explicit scalar quadratic kernel is used.
+
+On the other hand, reference equations (24) and (8) give
+
+\[
+q_{C_a,0}(e)\ge c_*a^{-3/2}
+e^{2\pi\sqrt{(59/100)ae}},
+\qquad
+|q_{\mu,0}(e)|\le C_\mu\sqrt e.
+\tag{R8}
+\]
+
+Here the arithmetic zeroth term vanishes at scalar output. All constants may depend on the one fixed source; \(c_*\) itself is uniform in the accepted baseline theorem. Hence
+
+\[
+\begin{aligned}
+\langle r_B,f_R\rangle
+&=\int_0^1\frac{r_0(R+t)}{\sqrt{R+t}}\psi(t)dt\\
+&\ge\frac{c_*a^{-3/2}}{\sqrt{R+1}}
+e^{2\pi\sqrt{(59/100)aR}}-C_\mu
+\longrightarrow+\infty.
+\end{aligned}
+\tag{R9}
+\]
+
+Equations (R7) and (R9) prove that the actual-source functional is unbounded on the global Gram completion. In particular:
+
+**There is no vector of finite global Gram norm that represents the actual preprocessed continuum on every compact uncensored energy test.**
+
+This is stronger than a failure of one choice of continued spectral coefficients: it is independent of any termwise spectral continuation or branch choice. Any finite constant modular reserve changes the scalar numerator by a constant multiple of \(\sqrt e\), which only changes the constant on the right of (R9). The same conclusion remains valid.
+
+Equivalently, the local source costs (R3) tend to infinity when the band grows at fixed \(a\) with this fixed preprocessing. Quantitatively, taking \(R=B-1\) in (R4), for all sufficiently large \(B\),
+
+\[
+J_B(r)\ge\frac1{C_\psi}
+\left[
+\frac{c_*a^{-3/2}}{\sqrt B}
+e^{2\pi\sqrt{(59/100)a(B-1)}}-C_\mu
+\right]^2.
+\tag{R10}
+\]
+
+The bracket is taken positive by increasing \(B\). This is a fixed-source statement, not a lower bound on inverse amplification relative to the already exponential size of the source. It does not show that the costs are unusually large at \(b=\kappa a\), and it does not rule out a useful local Riesz estimate whose representing vector depends on that chosen band.
+
+### Formal censored feature
+
+A separate spectral calculation identifies why the naive continued vacuum feature is not a finite vector. It is weaker in scope than the branch-free argument above, but records the failure of the proposed feature assignment explicitly.
+
+For an even \(L^2\)-normalized joint Hecke–Maass form with parameter \(r\), use the primary feature
+
+\[
+v_{u,j}(E)=\rho_u(j)\cos(r\operatorname{arcosh}(E/|j|)),
+\qquad j\ne0,\quad v_{u,0}=0.
+\]
+
+For completeness, the required Hecke and Fourier estimates admit an elementary proof in the normalization of (G7). The normalized Hecke correspondence is
+
+\[
+T_nu(z)=\frac1{\sqrt n}\sum_{ad=n}\sum_{b\bmod d}u((az+b)/d).
+\]
+
+It has \(\sigma_1(n)\) branches and is self-adjoint: reversing the finite correspondence replaces an integral determinant-\(n\) matrix by its adjugate, again an integral determinant-\(n\) matrix, while hyperbolic area is invariant under its projective map. This is the finite-cover unfolding argument and does not assert that an individual branch defines an operator on the quotient. Thus \(U_n=\sqrt n\,T_n/\sigma_1(n)\) is positive, unital and preserves the area integral. Its finite average satisfies \(|U_nu|^2\le U_n|u|^2\). Integration gives \(\|U_n\|_{2\to2}\le1\), proving \(|\lambda_u(n)|\le\sigma_1(n)/\sqrt n\le d(n)\sqrt n\).
+
+Taking the Fourier coefficient of index one in \(T_nu=\lambda_u(n)u\) gives the coefficient identity below. Explicitly, the sum over \(b\bmod d\) forces the original index to be \(d\ell\). An output index one then forces \(a=\ell=1,d=n\), and the prefactor \(n^{-1/2}d\sqrt{a/d}\) is exactly one. Hence
+
+\[
+\rho_u(n)=\lambda_u(n)\rho_u(1),
+\qquad |\lambda_u(n)|\le d(n)\sqrt n.
+\tag{R11}
+\]
+
+Put \(y_0=\sqrt3/2\). The usual fundamental domain is contained in \(\{|x|\le1/2,y\ge y_0\}\). Since \(u\) has norm one and is even, Parseval on that enclosing strip gives
+
+\[
+1\le2|\rho_u(1)|^2\sum_{n\ge1}|\lambda_u(n)|^2
+\int_{y_0}^\infty |K_{ir}(2\pi ny)|^2\frac{dy}{y}.
+\]
+
+The directly inspected integral representation [DLMF 10.32.9](https://dlmf.nist.gov/10.32.E9) gives
+
+\[
+K_{ir}(x)=\int_0^\infty e^{-x\cosh t}\cos(rt)dt,
+\qquad
+|K_{ir}(x)|\le K_0(x)\le\sqrt{\frac\pi{2x}}e^{-x},
+\]
+
+where the last inequality uses \(\cosh t\ge1+t^2/2\). Consequently
+
+\[
+1\le2|\rho_u(1)|^2\sum_{n\ge1}d(n)^2n
+\int_{\sqrt3/2}^\infty K_0(2\pi ny)^2\frac{dy}{y}
+=C_0|\rho_u(1)|^2,
+\tag{R12}
+\]
+
+where \(C_0<\infty\). For an explicit convergence check,
+
+\[
+\int_{y_0}^\infty K_0(2\pi ny)^2\frac{dy}{y}
+\le\frac{e^{-4\pi ny_0}}{16\pi n^2y_0^2},
+\]
+
+so even the elementary bound \(d(n)\le n\) is sufficient. Thus \(|\rho_u(1)|\ge c_0:=C_0^{-1/2}>0\) uniformly. This uses no Ramanujan hypothesis or symmetric-square estimate. Infinitely many even forms with unbounded parameters follow from [Lindenstrauss–Venkatesh, arXiv:math/0503724v1, §2, Proposition 2](https://arxiv.org/pdf/math/0503724v1), with the identification of even modular forms on page 2. Both this fixed arXiv version and the DLMF integral representation were directly inspected on 12 September 2026; the independent review checked them again.
+
+At fixed \(a>2\), the vacuum four-null combination has seed points \((-a,0),(1-a,1),(1-a,-1),(2-a,0)\), with signs \(+,-,-,+\). Continuing the identical spin \(\pm1\) functions coherently on the upper branch gives
+
+\[
+V_u^{\rm vac}=-2\rho_u(1)\cos(r(A+i\pi)),
+\qquad A=\operatorname{arcosh}(a-1)>0.
+\]
+
+The lower coherent branch has the same modulus. Since \(|\cos(x+iy)|^2=\cos^2x+\sinh^2y\),
+
+\[
+|V_u^{\rm vac}|\ge2|\rho_u(1)|\sinh(\pi r).
+\tag{R13}
+\]
+
+The actual censored pair has \(E_0/K=1/31\). On the standard upper or lower continuation without added windings, its feature has magnitude at most
+
+\[
+2d(K)\sqrt K\,|\rho_u(1)|\cosh(\theta r),
+\qquad \theta=\arccos(1/31)<\pi/2.
+\]
+
+Every fixed uncensored preprocessing atom has \(E\ge|J|\), so its feature is at most \(d(|J|)\sqrt{|J|}|\rho_u(1)|\) times its absolute multiplicity; scalar atoms contribute zero in this cuspidal calculation. The finite list therefore contributes in total at most
+
+\[
+C_{a,\mu}|\rho_u(1)|e^{\theta r}.
+\tag{R14}
+\]
+
+Consequently the actual finite formal assignment satisfies, for all sufficiently large \(r\) at this fixed \(a,\mu\),
+
+\[
+|V_u^{\rm actual}|\ge|\rho_u(1)|\sinh(\pi r),
+\qquad
+h(r)|V_u^{\rm actual}|^2
+\ge\pi c_0^2\frac{\sinh(\pi r)}r\longrightarrow\infty,
+\tag{R15}
+\]
+
+where \(h(r)=\pi/(r\sinh\pi r)\). The positive cusp sum diverges without use of the continuous spectrum.
+
+This formal calculation is deliberately narrower than (R7)–(R9). The canonical full kernel \(Q\) is entire in input energy, whereas the individual spectral feature has nontrivial continuation at \(E=-|J|\). A divergent positive feature sum cannot be identified termwise with that canonical continuation. Ordinary point-energy seeds also lie outside the dense Gram test domain. Equations (R13)–(R15) reject the proposed naive finite-norm assignment; equations (R7)–(R9) independently reject every bounded global representative of the actual continuum functional.
+
+### Local sign criterion
+
+At one nondegenerate cutoff, retain \(R=Q+12gg^*\), the actual threshold datum \(D\), and
+
+\[
+y=P_b^{-1}g_b,\qquad H_b=\mathfrak a_b(y)\ne0,
+\qquad
+\lambda=\frac{\mathfrak a_b(P_b^{-1}r_b)-D}{H_b}.
+\]
+
+The solved interior vector is \(f=P_b^{-1}(r_b-\lambda g_b)\), and the exterior numerator is
+
+\[
+q_b(z)=r(z)-\lambda g(z)-R_{zL}f.
+\tag{R16}
+\]
+
+For a fixed exterior point, including the continuous weighted limit at a nonzero-spin edge, \(R_{Lz}\in\mathcal H_b\). Therefore the exact local source-specific Cauchy–Schwarz estimate is
+
+\[
+|q_b(z)-r(z)+\lambda g(z)|^2
+\le D_b(z)\,J_b(r-\lambda g),
+\qquad
+D_b(z)=\langle R_{Lz},P_b^{-1}R_{Lz}\rangle.
+\tag{R17}
+\]
+
+It would suffice for continuum positivity to show
+
+\[
+r(z)-\lambda g(z)>\sqrt{D_b(z)J_b(r-\lambda g)}
+\]
+
+at every exterior point, with separate treatment of the direct and threshold atoms. This is only an exact criterion: neither factor on the right has been bounded at \(b=\kappa a\). For each fixed finite \(\lambda\), (R9) precludes replacing the source factor \(J_b(r-\lambda g)\) by a bounded global actual-source norm. A bound on the uncensored response-column factor \(D_b(z)\) requires its own argument. Also \(\mathfrak a_b\) is unbounded in the ordinary Hilbert topology and is used here only on the admitted response-column mass domain, as proved in the [cutoff-response note](cutoff-response.md). Thus the threshold quotient does not arise from an ordinary bounded Hilbert-space constraint without an additional domain argument.
+
+The useful surviving target is a bound for the actual finite-band minimum lift, or a controlled approximate lift whose defect is measured in the dual Gram norm. Global Gram positivity by itself provides neither a sign nor such a quantitative local estimate.
+
+### Exact source identity
+
+Use the threshold coefficients \(c_0=-1\) and \(c_J=2d(|J|)\) for \(J\ne0\). The threshold-compatible exterior kernel already defined in the [cutoff-response note](cutoff-response.md) is
+
+\[
+T_b(z,p)=S_b(z,p)+\frac{\eta_{g,b}(z)\zeta_b(p)}{H_b},
+\]
+
+where \(S_b=R-R_{\cdot L}P_b^{-1}R_{L\cdot}\), \(\eta_{g,b}=g-R_{\cdot L}P_b^{-1}g_b\), and \(\zeta_b(p)=c_J-\mathfrak a_b(P_b^{-1}R_{Lp})\). Initially let \(p=(E,J)\) be uncensored. Expanding \(R_{Lp}=Q_{Lp}+12g(p)g_b\) in both terms cancels every occurrence of \(g(p)\), giving
+
+\[
+\boxed{
+T_b(z,p)=Q(z,p)-R_{zL}P_b^{-1}Q_{Lp}
++\frac{\eta_{g,b}(z)}{H_b}
+\left[c_J-\mathfrak a_b(P_b^{-1}Q_{Lp})\right].}
+\tag{R18}
+\]
+
+For each fixed input spin \(J\), (R18) is entire in the input energy \(E\). On compact complex input sets the scalar output of \(Q_{Lp}\) is uniformly \(O(e)\), and every nonzero-spin row is uniformly bounded up to its finite-band endpoint. These estimates give holomorphic dependence in \(\mathcal H_b\). The inverse \(P_b^{-1}\) is fixed. Finally, if \(x=P_b^{-1}Q_{Lp}\), the equation \(x=Q_{Lp}-R_bx\) and the admitted bound \(R_b:\mathcal H_b\to L^1(de/w)\) show that its finite mass and threshold pairing are also locally bounded and holomorphic in the input parameter. One can equivalently take contour integrals in that equation; boundedness of the mass map permits passing them through. Thus the entire continuation of (R18) has no hidden scalar square-root branch. Real input energy gives real values. There is no claim of entire output energy: \(\eta_g(z)\) retains its scalar \(\sqrt e\) term.
+
+Let the finite signed list \((m_i,p_i)\) consist of the vacuum four-null rows, the two censored-pair rows, and the negative of every prescribed positive-energy low theta atom whose Poincare completion was subtracted. Then
+
+\[
+r(z)=\sum_i m_iQ(z,p_i),
+\qquad D=\sum_i m_i c_{J_i}+6.
+\tag{R19}
+\]
+
+To check the constant, the vacuum four rows contribute \(-1-2-2-1=-6\), the censored pair contributes \(4d(K)\), and the original \(6\Theta\) contributes its separate threshold mass \(+6\). That original threshold atom is not included in the positive-energy preprocessing list. Removing an atom changes both sides by \(-m c_J\). The theta continuum itself is zero. Every direct atom remains separate from the displayed continuum numerator.
+
+Linearity of (R16), (R18), and the threshold quotient therefore yields the exact finite-column formula
+
+\[
+\boxed{
+q_b(z)=\sum_i m_iT_b(z,p_i)
++\frac{6\eta_{g,b}(z)}{H_b}.}
+\tag{R20}
+\]
+
+The censored values here mean the entire continuation in (R18), not termwise continuation of the divergent positive spectral feature sum. Equations (R18)–(R20) expose the actual source and all its threshold data, but do not give a sign to its terms. They remain valid at every finite cutoff with \(H_b\ne0\), including integer cutoffs under the established endpoint interpretation. A change of preprocessing changes the list explicitly and agrees with the exact jump \(-mT_b(z,p)\).
+
+### Actual-source defect
+
+One exact identity connects a first-action calculation to the missing inverse estimate. At any fixed band, let \(r\in\mathcal H_b\), put \(\delta=(P_b-I)r\), and write \(\|v\|_{P_b}^2=\langle v,P_bv\rangle\). Then
+
+\[
+\boxed{
+J_b(r)=\|r\|^2-\langle r,\delta\rangle+J_b(\delta),
+\qquad
+\|P_b^{-1}r-r\|_{P_b}^2=J_b(\delta).}
+\tag{R21}
+\]
+
+The first equality follows from the bounded operator identity
+
+\[
+P_b^{-1}=2I-P_b+(P_b-I)P_b^{-1}(P_b-I).
+\]
+
+The second follows from \(P_b^{-1}r-r=-P_b^{-1}\delta\). Thus an approximate lift obtained by using \(r\) itself has error measured exactly by the dual Gram energy of its defect. This identity invokes no bound on the norm of the whole inverse.
+
+For the actual source along \(a=100K/31\to\infty\), the [full scalar first action](cutoff-response.md#full-scalar-first-action) proves at \(b=\kappa a\), with fixed \(\kappa\in[1/400,1/200]\) and uniformly for bounded \(t\ge0\),
+
+\[
+\frac{(P_b\rho_L)_0(b-t)}{\rho_{L,0}(b-t)}
+=1+O\!\left(\frac{\log^2a}{\sqrt a}\right).
+\tag{R22}
+\]
+
+This controls only the indicated scalar component of \(\delta=(P_b-I)\rho_L\). It does not estimate the full defect or \(J_b(\delta)\). Even a small ordinary Hilbert norm of the defect would not imply a small dual Gram norm in the presence of a poorly conditioned positive operator. The actual threshold quotient remains part of (R16)–(R20). A source-specific bound on this defect energy is a concrete remaining inverse target.
+
 ## Scope and verification
 
 The subsequent [cutoff-response note](cutoff-response.md) derives exact finite transfer and boundary evolution for the actual threshold-compatible source, including integer-spin openings and low-atom jumps. Its generally nonsymmetric kernel has mixed signs. Fixed-source Gram energy controls a sum of squared responses and does not supply a positive continuum flow.
@@ -676,3 +1025,5 @@ The subsequent [cutoff-response note](cutoff-response.md) derives exact finite t
 The operator results isolate the remaining issue for a proportional positive gap. The rank-one formula (3) isolates the indefinite part of \(A_b\), and no large cutoff is exceptional. Theorem 3 also permits choosing a proportional cutoff with nonzero constant-response denominator; it supplies neither its sign nor a quantitative lower bound. However, the positive operator \(P_b\) can become poorly conditioned, and the estimate (N17) shows that polynomial control of the full Hilbert inverse is impossible. An upper estimate compatible with the growing positive baseline, or an estimate of the inverse applied to the particular vacuum and spinning-pair source, remains necessary. Quadratic positivity supplies no pointwise sign for that solution or for the exterior continuum. The full torus-class discreteness and integrality requirements remain separate as well.
 
 The full-spin constant-response proof was independently reconstructed and reviewed, including its regular Banach domain, real reciprocal kernel on reversed energy intervals, common imaginary integration weight, nonzero continued germ and triangular operator at each integer opening. The lead independently accepted the complete derivation, and a separate review accepted its full integration into this note. The exact parameterized point-pair identity, scalar endpoint continuation, spectral test domain, constant residue and strict-compression argument were independently reconstructed and accepted. The scalar cutoff bracket was independently checked from its cosine inequalities. The explicit Mellin null seed and its lift by ordinary incomplete Eisenstein summation were separately derived and reviewed in full, including the all-spin residual bound. The author read and checked both complete derivations before combining them. A final independent review accepted the complete combined file, including every-spin conditioning and all domain qualifications; it corrected the large-order Bessel estimate to state an additive error relative to its amplitude, without asserting relative control at cosine zeros. The lead independently read and accepted the complete note. After the constant-response addition, the scoped artifact check verified 11 input hashes, one Markdown file, eight relative links, seven Python syntax parses and 13 JSON parses. A separate check verified all seven heading anchors and found no trailing whitespace. No numerical spectral or positivity truncation is used.
+
+The actual-source Riesz argument and full formal feature calculation were independently reconstructed and accepted before integration. The lead and a separate reviewer accepted the complete retained (R1)–(R22), including the self-contained Hecke proof, branch choice, frozen-preprocessing limit, entire input continuation, separate scalar threshold and defect-energy identity. The reviewer also checked the scalar first-action proof supplying (R22). A final scope correction confines the global obstruction to the actual-source factor; the exterior-column factor requires its own estimate. The scoped check passed 11 input hashes, one Markdown file, 15 relative links, eight Python syntax parses and fourteen JSON parses. Both added heading links, all 67 unique equation tags, display spacing and whitespace passed. No new numerical experiment or operator-norm estimate is used.

@@ -1264,6 +1264,25 @@ Thus \(q_{K\nu_a,0}(\eta a)/e^{S_a}\to-6A_\kappa\sqrt\eta/\pi\) uniformly on com
 
 The proof uses the exact Ramanujan divisor expansion at nonzero input spin, a totient summatory estimate for the scalar input and a divisor-weighted Gaussian sum. It accounts for the actual preprocessed source with exponentially smaller replacement error. It also supplies local large-anchor errors \(O(M^{-1/4}\log M)\) in the scalar sector and \(O_j(M^{-1/2}\log M)\) at each fixed nonzero spin, after normalization by \(\sqrt M\). No numerical anchor threshold or nonzero-spin exterior sign follows.
 
+The [actual-source Gram test](../work/low-band-kernel.md#actual-source-gram-representation) identifies what is needed to pass from a first action to an inverse estimate. At fixed band, the minimum norm of a Riesz vector representing a source \(r\) is \(J_b(r)^{1/2}\), where \(J_b(r)=\langle r,P_b^{-1}r\rangle\). With \(\delta=(P_b-I)r\),
+
+\[
+J_b(r)=\|r\|^2-\langle r,\delta\rangle+J_b(\delta),
+\qquad
+\|P_b^{-1}r-r\|_{P_b}^2=J_b(\delta).
+\]
+
+The scalar boundary-strip estimate controls only one component of this defect. A bound for its full dual Gram energy is still missing, as are the threshold mass and exterior-column estimates needed for positivity. One global shortcut is excluded: at fixed sufficiently large \(a\), with the reference preprocessing frozen, the actual continuum has no finite-norm Gram representative on all compact energy tests. Scalar translated bumps have uniformly bounded Gram norm but source pairings tending to infinity. This gives no obstruction to a useful representing vector at one chosen proportional cutoff. A separate continued cusp-feature calculation confirms divergence of the naive vacuum assignment, without identifying that divergent sum with the canonical entire kernel.
+
+There is nevertheless an exact [finite-column identity](../work/low-band-kernel.md#exact-source-identity) for the threshold-compatible exterior response:
+
+\[
+q_b(z)=\sum_i m_iT_b(z,p_i)+\frac{6\eta_{g,b}(z)}{H_b},
+\qquad H_b=\mathfrak a_b(P_b^{-1}g_b)\ne0.
+\]
+
+The finite list contains the four vacuum rows, the censored pair and the negatives of the positive-energy low-theta atoms removed during preprocessing. The separate \(+6\) term accounts for the original scalar threshold of \(6\Theta\). Every scalar input square-root term cancels from \(T_b\), so its input energy continues as an entire function at fixed input spin. Thus the censored values use the canonical entire kernel, with no termwise continuation of the divergent feature sum. The formula preserves all threshold data but does not assign a sign to the solved continuum.
+
 The [infinite-seed investigation](../work/infinite-seed-route.md) replaces that threshold-convergence assumption with a necessary cancellation estimate for standard finite regulators. At fixed \(c\), nonnegative spinning-seed weights have induced nonvacuum scalar threshold coefficient \(D_N=-6+2\sum_n w_{n,N}\sigma_0(|J_n|)\). If \(D_N\to\infty\) and the scalar Laplace transforms \(Q_N(y)\) remain bounded at a fixed \(y>0\), the negative weighted variation is at least \(D_N-Q_N(y)\) and diverges. Positive integer limiting weights on infinitely many distinct seeds suffice for this divergence. Thus these completed regulators cannot all be positive with bounded thermal trace. Final-spectrum integrality does not imply integer seed weights, and a thermally convergent signed resummation remains possible: an explicit nonmodular measure example has divergent cancellation and a positive atomic limit.
 
 For positive integers \(M,B\) and the quadratic lattice \(E_n=Mn^2-B,\ J_n=Mn^2+B\), the fixed-denominator Abel limit produces atoms at \(e=\ell^2/(2M)\) after removing a smooth term that diverges already at denominator one. The ordinary denominator series for its first atom then fails the necessary term condition, as proved using coherent roots modulo prime powers. These facts do not permit exchanging regulators or exclude a combined continuation.
@@ -2024,6 +2043,8 @@ The [full-kernel spin-two certificate](../work/remote-anchor-edge.md#finite-posi
 For the actual proportional-cutoff source, the [continued first-action formula](../work/cutoff-response.md#denominator-continuation-and-spin-sum) identifies a remaining quantity requiring a sharper estimate: the nonzero-output coprime denominator-frequency sum after continuation. The source replacement error is exponentially controlled, but a local Gaussian or one fixed-denominator channel cannot determine this sum. Even such a first-action bound would still need to be followed by control of the threshold-compatible inverse and exterior continuum.
 
 The [full scalar estimate](../work/cutoff-response.md#actual-first-action) establishes the first such cancellation: its negative leading \(K\)-term is the rank-one piece, and its removal leaves \(O(e^{S_a}\log^2a/\sqrt a)\). This also rules out asking for a fixed exponential saving in the entire first \(K\)-action. The scalar boundary-strip identity estimate for \(P_b\rho_L\) must still be upgraded to control of the inverse on the actual source; it does not supply that upgrade by itself.
+
+The [source-specific defect identity](../work/low-band-kernel.md#actual-source-defect) makes the remaining inverse step concrete: it requires control of \(J_b((P_b-I)\rho_L)\), along with the threshold quotient and exterior response columns. The current scalar first-action bound does not bound that full quantity. A fixed global Riesz representative of the reference continuum is unavailable, but a cutoff-dependent lift or a defect estimate on the actual source is not excluded. The exact finite-column formula supplies another way to organize the same required sign estimate.
 
 The [null-seed concentration bound](../work/null-seed-concentration.md#the-absolute-tail-budget-for-finite-laguerre-degree) also limits one conditioning test: subexponential-degree differential null seeds cannot improve it to an exponential-in-charge certificate through the absolute omitted-tail estimate alone. A proof using the actual residual's cancellations remains outside that bound.
 
