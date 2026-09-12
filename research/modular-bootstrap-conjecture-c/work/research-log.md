@@ -1102,3 +1102,56 @@ The formal vacuum signal itself can be tuned exactly. At \(a>2\), the complete n
 This half-unit tuning does not produce a count identity or inequality: the same interval has both global tail signs and a divergent action, however narrow its width. Every tail claim is taken at fixed \(c,u,v\) before sending energy to infinity, so no uniform onset for exponentially small widths is presumed. The two reviewed tests are incorporated into the existing integer-transform note instead of creating another route artifact. They close the direct proposals and identify the required cancellation or convergent dual action; neither proves C or supplies an admissible counterexample.
 
 Final independent synthesis review accepted all five files without correction, including the coupled eta modulus, envelope-versus-average distinction, unrestricted time and matrix uniformity, exact half-unit width and endpoint-safe sign windows. The full artifact check passed all 11 fixed input hashes, 93 Markdown files, 671 relative links, seven Python syntax checks and thirteen JSON parses. New section anchors were checked against their headings. The five-path batch updates the existing integer-transform note and four shared record files, preserving concurrent work. No retained executable, numerical output, fixed input or instruction changed. The full Conjecture C goal remains active; the next substantive advance must supply a physical cancellation or positivity estimate, or an actual admissible construction, rather than another variant of these completed direct tests.
+
+## Twenty-second continuation: finite Gram test
+
+The previous goal turn is progress: commit 1f0ab5b tested the global modular envelope and exact integer interval count. The lead reread ENTRY.md in full and the complete statement, checked the clean authoritative worktree, and retained the unresolved full-class goal. Two fresh investigators tested genuine positive Gram constraints and an actual modular reference correction. Completed radial, compensation, exterior-positivity, scalar-endpoint, direct-envelope and sharp-interval variants remained paused.
+
+The Gram investigator used the genuine Hilbert-space Gram matrix of primary exponential vectors. Write \(M(y)=\sum_\alpha d_\alpha e^{-2\pi y\Delta_\alpha}\), and \(A_y=\sum_\alpha d_\alpha e^{-2\pi y\Delta_\alpha}\chi_\alpha\), where each \(\chi_\alpha\) has modulus one; the dimension-spin characteristic function is an application. For \(r>0\) and two real anchors at \(y\) and \(y+2r\), put \(A=M(y)\), \(B=M(y+r)\), \(C=M(y+2r)\), \(D=A_y\), and \(E=A_{y+r}\). The exact Schur complement gives
+
+\[
+\left|D-\frac{BE}{C}\right|^2
+\leq\left(A-\frac{B^2}{C}\right)
+\left(A-\frac{|E|^2}{C}\right).
+\]
+
+After setting \(d=D/A\), \(e=E/\sqrt{AC}\), and \(q=B/\sqrt{AC}\), this becomes \(|d-qe|^2\leq(1-q^2)(1-|e|^2)\), with \(|e|\leq q\). Eliminating the uncomputed overlap permits every \(|d|\leq1\), since \(e=qd\) realizes it. Even when \(e\) is supplied exactly, the upper endpoint for the possible magnitude of \(d\) is \(q|e|+\sqrt{(1-q^2)(1-|e|^2)}\), between \(\sqrt{1-q^2}\) and one.
+
+Under a conjecture-violating gap, fixed \(y,y+r,y+2r<1\) obey
+
+\[
+\frac1c\log q^2\longrightarrow
+-\frac{\pi r^2}{3y(y+r)(y+2r)}<0.
+\]
+
+The disk therefore only improves an order-one amplitude bound by an exponentially small amount. Convexity of \(\log M\) makes \(q(r)\) nonincreasing, so any fixed admissible \(r_0>0\) also bounds all \(r\geq r_0\), including cold anchors. The lead checked the normalization and the exponent independently.
+
+The investigator also checked every fixed finite collection of distinct hot temperatures \(T_0=y,T_1,\ldots,T_n\in(0,1)\). Its normalized real Gram entries satisfy
+
+\[
+\frac1c\log
+\frac{M((T_i+T_j)/2)}{\sqrt{M(T_i)M(T_j)}}
+\longrightarrow
+-\frac{\pi(T_i-T_j)^2}{12T_iT_j(T_i+T_j)}
+\qquad(i\ne j).
+\]
+
+Condition only on the real vectors at \(T_1,\ldots,T_n\); their normalized Gram matrix tends to the identity. The two tested vectors are the unphased and phased vectors at \(T_0=y\). Each of their overlap vectors with those conditioning anchors is exponentially small in magnitude, uniformly in the phase. No self-overlap at \(T_0\) is included in either vector. The resulting Schur disk has radius \(1-O(e^{-\kappa c})\), even with those overlaps known. This tests fixed separated anchors only. Coalescing temperatures, growing matrices, and additional phase correlations are not covered. The finite test supplies no exponential suppression of the actual average and is retained here without a new route note or another parameter search.
+
+## Twenty-second continuation: harmonic positivity instability
+
+The reference investigator produced an exact Eisenstein packet whose modular \(L^2\) norm tends to zero exponentially while its spin-one inverse density stays negative at a fixed energy along a sequence. The lead strengthened this to every fixed modular Sobolev norm and to nonvanishing total variation on a fixed interval away from the spin threshold. The investigator and a separate synthesis reviewer checked the strengthening independently. The full proof is incorporated into the existing [global correction note](global-integer-correction.md#harmonic-inversion-and-coefficient-positivity).
+
+Use completed \(E_t^*=\Lambda(1/2+it)E_{1/2+it}\), and a fixed nonzero even nonnegative bump \(\beta\) with support in \([-\delta,\delta]\). For \(H_T=\int_0^\infty\beta(t-T)E_t^*dt\), the positive-half-line Plancherel normalization is \(2\pi\). The exact gamma identity gives \(|\Lambda(1/2+it)|^2=|\zeta(1+2it)|^2/\cosh(\pi t)\), hence \(\|(1+\mathcal L)^mH_T\|_2^2=O(T^{4m}\log^2T\,e^{-\pi T})\) for every fixed integer \(m\geq0\). Interior elliptic estimates give convergence of every derivative on each compact modular region; no global unweighted cusp supremum estimate is claimed.
+
+At spin one, the substitution \(E=\Delta-a=\cosh u\) gives the ordinary signed measure \(2C_\beta(u)\cos(Tu)du\). For a fixed compact interval \(U\subset(0,\pi/(2\delta))\), \(C_\beta\) is strictly positive. Periodic averaging gives total variation tending to \((4/\pi)\int_U C_\beta\), with each Jordan mass tending to \((2/\pi)\int_U C_\beta\). Thus even convergence in all the stated modular Sobolev norms does not imply local total-variation convergence of the inverse.
+
+The lead required the whole primary inverse, including the scalar term, before interpreting the packet as a spectral correction. Its scalar coefficient uses \(b_T(t)=\beta(t-T)\Lambda(1/2+it)(2\pi)^{-it}/\Gamma(-it)\). The density \(2\operatorname{Re}\int b_T(t)E^{-1-it}dt\) is integrable in total variation because its logarithmic-energy Fourier transform is Schwartz. Its primitive, obtained by division by \(-it\), vanishes at both energy endpoints. Laplace integration by parts then permits an absolutely justified interchange and reproduces the exact scalar constant term. Individual unregularized \(E^{-1-it}\) integrals are never interchanged. At each nonzero spin, the inverse starts at \(E=|J|\); a divisor sum of \(K_0(2\pi |J|y)\) bounds the full thermal total variation. The scalar variation constant may depend on \(T\). Together these give a real signed measure, finite on compact primary-energy sets and convergent at every positive temperature, with integer spin, strict \(h,\bar h>0\) and no vacuum. Its continuous support is explicitly outside the required discrete class.
+
+The reference application is made at one fixed central charge. On any fixed interval where a positive reference has bounded spin-one density, rescale the bump once so that the subintervals with \(\cos(Tu)\leq-1/2\) force negative mass bounded below. The measure of those subintervals tends to one third of the interval length. The correction still tends to zero in every fixed Sobolev norm. The lead inspected [Di Ubaldo–Perlmutter, arXiv:2308.01787v1, 3 August 2023, (4)–(13) and Appendix B](https://arxiv.org/html/2308.01787v1), whose continuous positive reference at sufficiently large allowed \(c=48k+1\) has the exact unit vacuum and gap \(a\). Its spinning density is smooth above threshold, so it supplies the stated application. No positivity assertion for every small allowed central charge is imported. The reference and perturbed function contain a vacuum divergence; their difference, not either full function, is measured in \(L^2\).
+
+The lead separately inspected [Benjamin–Collier–Fitzpatrick–Maloney–Perlmutter, arXiv:2107.10744v3, 27 May 2022, section 2.1 and Appendix A.1](https://arxiv.org/html/2107.10744v3), verifying the Laplacian sign, \(dt/(4\pi)\) full-line measure, completed reflection and the factor two for each nonzero complex Fourier coefficient. The packet's ordinary inverse and fixed-interval limits are derived in the note. The application retains a threshold continuum and fails positivity; it is not a conjecture-violating reference or an admissible counterexample. Its scaling constant can depend on the fixed reference and interval, so it supplies no uniform large-\(c\) estimate.
+
+This result closes the proposed inference from small modular Sobolev error to primary positivity. It does not rule out correction schemes with independent control of the spectral coefficients, special residuals, or stronger norms that actually control inverse variation. No positive modular high-gap reference was found, and no physical upper remainder estimate was obtained. The full Conjecture C goal remains active.
+
+Independent full-note review accepted the harmonic proof without correction. Final synthesis review identified an ambiguity in the finite Gram summary: the conditioning anchors must exclude the tested temperature \(T_0\), whose self-overlap is one. The corrected paragraph names \(T_1,\ldots,T_n\) as the conditioning matrix and the phased and unphased vectors at \(T_0\) as the two tested vectors; \(r>0\) is explicit in the two-anchor setup. The complete artifact check passed all 11 fixed input hashes, 93 Markdown files, 676 relative links, seven Python syntax checks and thirteen JSON parses. The new harmonic and Gram section anchors were checked against their headings. This five-path batch expands the existing correction note and four shared record files, with no new route artifact, executable or numerical output. Explicit commit paths preserve concurrent tasks; fixed input and instruction files remain unchanged.

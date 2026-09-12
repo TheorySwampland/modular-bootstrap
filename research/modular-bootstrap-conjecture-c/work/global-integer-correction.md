@@ -2,7 +2,7 @@
 
 Date: 12 September 2026. Scope: Conjecture C and the exact spectrum class in [ENTRY.md](../ENTRY.md) and [the statement](../input/statement.md). This note gives necessary conditions and obstructions for turning a positive modular reference into a discrete integer spectrum. It does not supply a positive modular high-gap reference, construct an admissible counterexample, or prove C.
 
-The main result is an order restriction on any two exact spectra above the threshold \(a=(c-1)/12\): unless their total dimension distributions agree, their cumulative primary counts differ with both signs arbitrarily far out in energy. A second result bounds the thermal error that bounded dimension shifts can repair. A third tests a specific infinite-dimensional Newton mechanism: its energy derivative is compact and fails surjectivity onto the analytic Banach completion of its own residual span.
+The main result is an order restriction on any two exact spectra above the threshold \(a=(c-1)/12\): unless their total dimension distributions agree, their cumulative primary counts differ with both signs arbitrarily far out in energy. A second result bounds the thermal error that bounded dimension shifts can repair. A third tests a specific infinite-dimensional Newton mechanism: its energy derivative is compact and fails surjectivity onto the analytic Banach completion of its own residual span. A fourth constructs exact modular packets that tend to zero in every fixed modular Sobolev norm while retaining nonzero negative primary mass on a fixed energy interval. This last result applies near a positive continuous threshold reference and does not assume the missing high-gap reference.
 
 The first two statements use exact thermal modularity and positivity. They do not require parity, OPE, a uniform twist gap, or finite character blocks. Integrality is not assumed for a reference; this makes the restrictions applicable before a proposed integer conversion. Full modularity is retained wherever an exact reference or target is assumed.
 
@@ -415,6 +415,267 @@ $$
 has locally finite strictly nonchiral support and weighted convergence at every temperature. Upward rounding gives \(m_n=1\), and the resulting sums diverge at every temperature. Any uniformly bounded dimension shifts preserve this divergence. This example is not asserted modular; it demonstrates a condition that a proposed modular reference must separately supply.
 
 For a continuous reference, a different chart issue arises. A spinwise \(C^1\) transport \(\Delta\mapsto\Delta+u_J(\Delta)\) with \(\|u_J'\|_\infty<1\) is locally bi-Lipschitz and preserves absolute continuity. It cannot convert a nonzero continuous component into a discrete spectrum. Quantizing by collapsing intervals leaves this small \(C^1\) chart. Arbitrary bounded measurable transports are outside this argument and may collapse intervals; the obstruction is not a claim about all transport schemes.
+
+## Harmonic inversion and coefficient positivity
+
+A correction estimate in modular function norms does not by itself control the signs of the primary spectral measure. This section gives explicit smooth, fully modular corrections that tend to zero in every fixed spectral Sobolev norm, and in every derivative on compact subsets of the upper half-plane, while their spin-one spectral measures retain a nonzero amount of negative mass on one fixed energy interval. Adding a fixed multiple of these corrections to any reference with bounded local spin-one density produces negative primary density. The construction does not need an eligible high-gap reference and does not supply one.
+
+The correction is an auxiliary signed continuous spectrum. Its full scalar inverse is an ordinary measure of finite total variation, not a formal finite part. Together with an all-spin absolute thermal bound, this makes the positivity failure a statement about actual spectral measures. The construction retains full modularity, strict positive chiral weights and any separately prescribed vacuum, but does not retain primary positivity or discreteness. The central charge is fixed while the harmonic frequency tends to infinity.
+
+### Normalization
+
+Put
+
+$$
+a=\frac{c-1}{12}>0,\qquad E=\Delta-a,\qquad
+F(\tau)=\sqrt y\,|\eta(\tau)|^2Z(\tau),\qquad
+\mathscr D=-y^2(\partial_x^2+\partial_y^2).
+\tag{30}
+$$
+
+The modular inner product uses \(dx\,dy/y^2\) on the standard fundamental domain. Let \(\mathcal E_s\) denote the Eisenstein series with constant Fourier coefficient \(y^s+\varphi(s)y^{1-s}\), and define
+
+$$
+\Lambda(s)=\pi^{-s}\Gamma(s)\zeta(2s),\qquad
+\varphi(s)=\frac{\Lambda(1-s)}{\Lambda(s)},\qquad
+\mathcal E_t^*=\Lambda(1/2+it)\mathcal E_{1/2+it}.
+\tag{31}
+$$
+
+These conventions, the Eisenstein functional equation and the continuous spectral measure \(dt/(4\pi)\) are those of [Benjamin–Collier–Fitzpatrick–Maloney–Perlmutter, arXiv:2107.10744v3, 27 May 2022, equations (2.7)–(2.10) and (A.2)–(A.4)](https://arxiv.org/html/2107.10744v3). The functional equation makes \(\mathcal E_t^*\) real and even in \(t\). Its constant Fourier coefficient is \(2\sqrt y\,\operatorname{Re}[\Lambda(1/2+it)y^{it}]\). At every nonzero integer spin \(j\), its coefficient is
+
+$$
+2\sqrt y\,\tau_{it}(|j|)K_{it}(2\pi|j|y),\qquad
+\tau_{it}(n)=n^{-it}\sigma_{2it}(n)\in\mathbb R,\qquad
+|\tau_{it}(n)|\le d(n),
+\tag{32}
+$$
+
+where \(d(n)\) is the divisor-counting function. Pairing divisors \(d\) and \(n/d\) proves reality, and the triangle inequality proves the bound. In particular, \(\tau_{it}(1)=1\). Also \(\mathscr D\mathcal E_t^*=(1/4+t^2)\mathcal E_t^*\).
+
+Fix \(\delta>0\) and a nonzero even function \(\beta\in C_c^\infty(\mathbb R)\), with \(\beta\ge0\) and support in \([-\delta,\delta]\). For \(T>\delta\), set
+
+$$
+\beta_T(t)=\beta(t-T),\qquad
+B=\int_{-\delta}^{\delta}\beta(v)\,dv>0,\qquad
+H_T(\tau)=\int_0^\infty\beta_T(t)\mathcal E_t^*(\tau)\,dt.
+\tag{33}
+$$
+
+Every \(H_T\) is a real, smooth, exactly \(S,T\)-modular function. No cutoff in spin or modular derivatives is taken.
+
+### Smallness in modular function norms
+
+**Lemma.** For every fixed nonnegative integer \(m\), the packet belongs to the domain of \((1+\mathscr D)^m\), and
+
+$$
+\begin{aligned}
+\|(1+\mathscr D)^mH_T\|_2^2
+&=2\pi\int_0^\infty\beta_T(t)^2
+\left(\frac54+t^2\right)^{2m}
+|\Lambda(1/2+it)|^2\,dt\\
+&=O_{\beta,m}\!\left(T^{4m}\log^2T\,e^{-\pi T}\right).
+\end{aligned}
+\tag{34}
+$$
+
+Consequently \(H_T\to0\) in every fixed spectral Sobolev norm, and in \(C^r(K)\) for every fixed nonnegative integer \(r\) and compact \(K\subset\mathbb H\).
+
+**Proof.** In the full-line spectral convention, the compatible coefficient representing (33) is
+
+$$
+\alpha_T(t)=2\pi\beta(|t|-T)\Lambda(1/2+it).
+$$
+
+It obeys \(\alpha_T(-t)=\varphi(1/2+it)\alpha_T(t)\). Thus the positive- and negative-frequency terms represent the same completed Eisenstein mode, rather than independent copies. Plancherel gives the first identity in (34), including its factor \(2\pi\).
+
+Square-integrability can also be seen directly at the cusp. The constant Fourier coefficient of \(H_T\) is \(\sqrt y\) times a Schwartz function of \(\log y\): it is the Fourier transform of a smooth compactly supported function of \(t\). Its squared norm in the cusp reduces to an integrable function of \(\log y\). The nonzero Fourier coefficients decay exponentially in \(y\). Multiplication of the harmonic weight by any fixed power of \(5/4+t^2\) preserves these properties.
+
+Gamma reflection, in the form [DLMF 5.4.4](https://dlmf.nist.gov/5.4.E4), gives
+
+$$
+|\Lambda(1/2+it)|^2
+=\frac{|\zeta(1+2it)|^2}{\cosh(\pi t)}.
+$$
+
+The elementary bound \(\zeta(1+2it)=O(\log t)\) follows from Euler summation with a cutoff comparable to \(t\). Since \(\beta_T\) has fixed support width, the second line of (34) follows. Local elliptic regularity for \(1+\mathscr D\), followed by Sobolev embedding on a compact neighborhood of \(K\), bounds any prescribed \(C^r(K)\) norm by finitely many norms in (34). This proves the final assertion. These are spectral Sobolev norms on the modular quotient; no claim about an unspecified uniform Euclidean norm throughout the cusp is used.
+
+### Full signed primary measure
+
+The [integral representation DLMF 10.32.9](https://dlmf.nist.gov/10.32.E9), with \(E=|j|\cosh u\), gives
+
+$$
+K_{it}(2\pi|j|y)
+=\int_{|j|}^\infty e^{-2\pi yE}
+\frac{\cos(t\,\operatorname{arcosh}(E/|j|))}
+{\sqrt{E^2-j^2}}\,dE.
+$$
+
+Therefore the nonzero-spin density of \(H_T/\sqrt y\) is the ordinary locally integrable function
+
+$$
+\rho_{T,j}(E)
+=\frac{2\mathbf1_{E>|j|}}{\sqrt{E^2-j^2}}
+\int_0^\infty\beta_T(t)\tau_{it}(|j|)
+\cos\!\left(t\,\operatorname{arcosh}(E/|j|)\right)dt,
+\qquad j\ne0.
+\tag{35}
+$$
+
+The endpoint singularity is integrable. There is no endpoint atom in this formula.
+
+The scalar inverse requires a separate convergence argument. Define, for each fixed \(T>\delta\),
+
+$$
+\begin{aligned}
+b_T(t)&=\frac{\beta_T(t)\Lambda(1/2+it)(2\pi)^{-it}}{\Gamma(-it)},\\
+\rho_{T,0}(E)&=2\operatorname{Re}\int_0^\infty
+b_T(t)E^{-1-it}\,dt,\qquad E>0.
+\end{aligned}
+\tag{36}
+$$
+
+Extend \(b_T\) by zero outside its positive compact support. It is a smooth compactly supported function. Its Fourier transform in \(v=\log E\) is Schwartz, so
+
+$$
+\int_0^\infty|\rho_{T,0}(E)|\,dE
+\le2\int_{\mathbb R}
+\left|\int_0^\infty b_T(t)e^{-itv}\,dt\right|dv<\infty.
+$$
+
+The primitive
+
+$$
+N_T(E)=2\operatorname{Re}\int_0^\infty
+\frac{b_T(t)}{-it}E^{-it}\,dt
+\tag{37}
+$$
+
+has derivative \(\rho_{T,0}\) and tends to zero at both \(E\downarrow0\) and \(E\to\infty\). This follows again from the Schwartz Fourier transform, because the support of \(b_T\) stays away from \(t=0\). For \(s=2\pi y>0\), integration by parts is now justified with no endpoint term. Fubini in the primitive integral is justified by \(|E^{-it}|=1\), compact \(t\) support and the integrability of \(e^{-sE}\). Hence
+
+$$
+\begin{aligned}
+\int_0^\infty e^{-2\pi yE}\rho_{T,0}(E)\,dE
+&=s\int_0^\infty e^{-sE}N_T(E)\,dE\\
+&=2\operatorname{Re}\int_0^\infty
+\frac{b_T(t)}{-it}\Gamma(1-it)s^{it}\,dt\\
+&=2\operatorname{Re}\int_0^\infty
+\beta_T(t)\Lambda(1/2+it)y^{it}\,dt.
+\end{aligned}
+\tag{38}
+$$
+
+The last step uses \(\Gamma(1-it)=(-it)\Gamma(-it)\). Equation (38) is exactly the scalar Fourier coefficient of \(H_T/\sqrt y\). It establishes the inverse as an ordinary finite signed measure and introduces no threshold atom or finite-part distribution. In particular, the total signed scalar mass is \(N_T(\infty)-N_T(0)=0\).
+
+Every nonzero spin also has an absolute thermal bound. Using (32), (35), and the same Bessel integral at \(t=0\), one obtains
+
+$$
+\begin{aligned}
+\int_{|j|}^\infty e^{-2\pi yE}|\rho_{T,j}(E)|\,dE
+&\le2B\,d(|j|)K_0(2\pi|j|y),\\
+\sum_{j\ne0}\int_{|j|}^\infty
+e^{-2\pi yE}|\rho_{T,j}(E)|\,dE
+&\le4B\sum_{j=1}^\infty d(j)K_0(2\pi jy)<\infty.
+\end{aligned}
+\tag{39}
+$$
+
+The last series converges for every \(y>0\), since \(K_0(2\pi jy)=O_y(j^{-1/2}e^{-2\pi jy})\). Together with the finite total variation of (36), this proves absolute all-temperature convergence of the full signed primary measure. It also proves finite total variation below every fixed total dimension: only finitely many spins have \(|j|\le E\) in that range. These statements concern local finiteness of a measure, not the finite number of primary weight pairs required in the discrete class.
+
+At the target central charge, the associated primary weights are
+
+$$
+h=\frac{a+E+j}{2},\qquad
+\bar h=\frac{a+E-j}{2}.
+$$
+
+The scalar density has \(E>0\), and each nonzero-spin density has \(E>|j|\), so both weights are strictly positive. No vacuum or chiral primary is added. Thus \(H_T/(\sqrt y|\eta|^2)\) has a genuine signed Virasoro-primary expansion satisfying the stated support and convergence properties, as well as full \(S,T\) modularity. It is continuous and signed; it is not an element of \(\mathcal T_c\).
+
+### Persistent variation on a fixed interval
+
+Define the cosine transform
+
+$$
+C_\beta(u)=\int_{-\delta}^{\delta}\beta(v)\cos(vu)\,dv.
+$$
+
+Choose once and for all a nondegenerate closed interval \(U=[u_1,u_2]\subset(0,\pi/(2\delta))\), and write \(I=[\cosh u_1,\cosh u_2]\). Then \(C_\beta(u)\ge B\cos(\delta u_2)>0\) on \(U\). Since \(\beta\) is even and \(\tau_{it}(1)=1\), the spin-one measure under \(E=\cosh u\) is exactly
+
+$$
+\rho_{T,1}(E)\,dE
+=2C_\beta(u)\cos(Tu)\,du.
+\tag{40}
+$$
+
+**Proposition.** Let \(\mu_{T,1}\) be the spin-one signed measure in (40). Its positive and negative parts on the fixed interval \(I\) obey
+
+$$
+\begin{aligned}
+|\mu_{T,1}|(I)
+&\longrightarrow\frac4\pi\int_U C_\beta(u)\,du>0,\\
+\mu_{T,1}^+(I),\ \mu_{T,1}^-(I)
+&\longrightarrow\frac2\pi\int_U C_\beta(u)\,du>0.
+\end{aligned}
+\tag{41}
+$$
+
+In contrast, \(H_T\to0\) in all the modular function norms in (34) and locally in \(C^\infty\).
+
+**Proof.** The means of the periodic functions \(|\cos v|\), \((\cos v)_+\), and \((\cos v)_-\) are \(2/\pi\), \(1/\pi\), and \(1/\pi\), respectively. For any continuous weight on \(U\), averaging these functions at frequency \(T\to\infty\) gives their means times the integral of the weight. This follows, for example, by uniform trigonometric approximation and the Riemann–Lebesgue lemma. Apply this to the weight \(2C_\beta\) in (40). The change of variable is a bijection on these fixed intervals and preserves the masses of the positive, negative and total-variation measures. This proves (41).
+
+Thus inverse transformation from modular functions to even the local spin-one spectral measure is not continuous from these modular Sobolev norms, or from local \(C^\infty\) convergence, into total variation on \(I\). The signed spin-one measures themselves converge weakly to zero on this interval; their positive and negative parts do not. This is an explicit failure of coefficient control, not a failure of modularity or of the inverse formula.
+
+### Perturbation of a reference
+
+**Proposition.** Suppose a reference reduced partition function \(F_{\mathrm{ref}}\) has, on the fixed spin-one interval \(I\), a nonnegative density \(r_{\mathrm{ref}}(E)\) whose pullback
+
+$$
+q(u)=r_{\mathrm{ref}}(\cosh u)\sinh u
+$$
+
+is bounded on \(U\). Then one fixed multiplier \(A>0\), independent of \(T\), makes
+
+$$
+F_T=F_{\mathrm{ref}}+A H_T
+\tag{42}
+$$
+
+have a negative spin-one spectral part of mass bounded below on \(I\) for all sufficiently large \(T\). Nevertheless \(F_T-F_{\mathrm{ref}}\to0\) in every fixed spectral Sobolev norm and locally in \(C^\infty\). This statement assumes no global existence or positivity theorem for a reference; it applies to any reference satisfying the displayed local density hypothesis.
+
+**Proof.** Put \(M=\|q\|_{L^\infty(U)}\), \(c_0=\min_U C_\beta>0\), and choose \(A\) with \(Ac_0\ge M+1\). On
+
+$$
+S_T=\{u\in U:\cos(Tu)\le-1/2\},
+$$
+
+the perturbed density in \(u\) is
+
+$$
+q(u)+2A C_\beta(u)\cos(Tu)
+\le M-Ac_0\le-1.
+$$
+
+The set where \(\cos v\le-1/2\) occupies one third of each period, so \(|S_T|\to|U|/3\). Therefore the negative part \(\nu_{T,1}^-\) of the perturbed spin-one measure satisfies
+
+$$
+\nu_{T,1}^-(I)\ge|S_T|\ge\frac{|U|}{4}
+\qquad\text{for every sufficiently large }T.
+\tag{43}
+$$
+
+The norm assertions follow from (34), because \(A\) is fixed. The same argument would work with any fixed positive lower bound in place of one. The multiplier may depend on the reference, the fixed central charge and the chosen interval; no uniform bound as \(c\to\infty\) is asserted.
+
+There is a published continuous reference to which this local test applies. [Di Ubaldo–Perlmutter, arXiv:2308.01787v1, 3 August 2023, equations (5)–(13) and Appendix B](https://arxiv.org/html/2308.01787v1) gives a fully modular unit-vacuum construction and states positivity for sufficiently large \(\xi=(c-1)/24\). Taking \(\xi=2k\) gives the allowed charges \(c=48k+1\). Fix one sufficiently large charge in that stated positive regime. Its spin-one continuum is smooth on every compact interval \(E>1\), so it satisfies the local hypothesis above. The positivity down to the smallest allowed charges is described in that source as numerical evidence; no assertion for every \(k\ge1\) is needed here. The published reference claim is an input to this application, not a new consequence of the instability proof.
+
+For this reference, (42) retains exact \(S,T\) modularity, the prescribed unit Virasoro vacuum, strict \(h,\bar h>0\) for the nonvacuum signed measure, and absolute all-temperature convergence. It fails primary positivity by (43). The reference itself has a continuous component and gap exactly \(a\). Its positive scalar threshold atom is unchanged, since (36) adds no atom at \(E=0\); therefore the perturbed signed spectrum also has support infimum \(a\), rather than a gap above \(a\). Neither the reference nor its perturbations meet the discrete target class. Also \(F_{\mathrm{ref}}\) itself is not in modular \(L^2\) because of its vacuum growth: only the difference in (42) is measured in the norms above.
+
+### Consequence and review
+
+A correction theorem formulated through small modular Sobolev norms or local smooth convergence still requires a separate estimate on its actual inverse primary measure. Positive weights in the completed Eisenstein expansion do not provide that estimate: the packets in (33) already have such weights, yet (41) gives persistent negative spectral mass. Applying a sufficiently large fixed multiplier produces the same defect around the stated continuous reference, even though the modular correction tends to zero in every fixed norm considered here.
+
+This does not exclude an inverse theorem for specially constrained residuals, a norm that directly controls the spectral measure, or a coupled correction that proves every required coefficient inequality. It supplies neither a positive discrete reference obtained by relaxing integrality alone, nor a positive continuous reference with a fixed gap margin above \(c/12\). The full Conjecture C construction problem remains open.
+
+The inverse Bessel normalization, scattering-compatible Plancherel coefficient, spectral Sobolev estimate, fixed-interval variation limits and perturbation lower bound were independently checked. The full scalar primitive argument and all-spin thermal variation estimate were included to distinguish an ordinary signed spectral measure from a merely formal inverse. The versioned external sources above were inspected on 12 September 2026; DLMF was version 1.2.7, released 15 June 2026. No finite-jet computation or numerical positivity extrapolation enters the propositions proved here.
 
 ## Relation to the existing route
 
