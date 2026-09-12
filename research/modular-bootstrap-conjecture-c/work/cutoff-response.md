@@ -1,8 +1,8 @@
 # The cutoff response
 
-Date: 12 September 2026. Scope: the [low-band kernel](low-band-kernel.md) and the [threshold-compatible limiting source](research-log.md#threshold-compatible-limiting-source) of the continuous reference construction. This note derives exact finite-cutoff and differential identities for the remaining exterior continuum, and uniform first-action estimates at proportional cutoff for scalar and fixed nonzero output spins. Scalar threshold atoms remain separate throughout.
+Date: 12 September 2026. Scope: the [low-band kernel](low-band-kernel.md) and the [threshold-compatible limiting source](research-log.md#threshold-compatible-limiting-source) of the continuous reference construction. This note derives exact finite-cutoff and differential identities for the remaining exterior continuum, and uniform first-action estimates at proportional cutoff through the Gaussian output-spin range \(|j|\le L\sqrt a\). Scalar threshold atoms remain separate throughout.
 
-The positive Gram energy has a boundary derivative equal to a sum of squares. The actual threshold-compatible response instead evolves through a generally nonsymmetric kernel. Its scalar and nonzero-spin couplings have opposite signs already near a zero cutoff. A separate fixed-source corollary proves negative scalar continuum when the anchor is taken sufficiently remote and the cutoff is then sufficiently small. At proportional cutoff, an exponentially accurate exact vacuum packet reduces the first kernel action to a continued denominator and spin sum. The full scalar-output action is strictly negative on fixed macroscopic positive scalar intervals, with an explicit leading term, which cancels in the rank-one-corrected Gram kernel. At each fixed nonzero output spin, on fixed macroscopic energy intervals, the full first action is smaller than the packet scale by a factor \(O_j(a^{-1/4})\). The growing-spin edge and the sign of the actual repaired continuum at proportional cutoff remain unresolved; no resolution of Conjecture C follows.
+The positive Gram energy has a boundary derivative equal to a sum of squares. The actual threshold-compatible response instead evolves through a generally nonsymmetric kernel. Its scalar and nonzero-spin couplings have opposite signs already near a zero cutoff. A separate fixed-source corollary proves negative scalar continuum when the anchor is taken sufficiently remote and the cutoff is then sufficiently small. At proportional cutoff, an exponentially accurate exact vacuum packet reduces the first kernel action to a continued denominator and spin sum. The full scalar-output action is strictly negative on fixed macroscopic positive scalar intervals, with an explicit leading term, which cancels in the rank-one-corrected Gram kernel. On fixed macroscopic energy intervals, the complete rank-one-corrected first action is smaller than the packet scale by \(O_L(a^{-1/4}\log a)\), uniformly for every integer output spin \(|j|\le L\sqrt a\). The ratio \(P_b\rho_L/\rho_L\) approaches one uniformly on each fixed boundary strip in that spin range. The physical edge with \(|j|\asymp a\) and the sign of the actual repaired continuum at proportional cutoff remain unresolved; no resolution of Conjecture C follows.
 
 ## Setting and exact finite increment
 
@@ -728,7 +728,7 @@ The error is an absolute envelope estimate; it is not relative near zeros of the
 
 This individual channel has an oscillatory sign and an exponential envelope only slightly below the source rate \(4\pi\sqrt\kappa\). Equations (A15) and (A13) prevent using its sign as the full first-action sign. The coefficient in (A17) includes the kernel's factor two; it simplifies to \((2\kappa)^{1/4}\ell^{-3/2}H/\pi\).
 
-Equations (A3) and (A7) reduce the actual first-action problem, with exponentially controlled error, to a completely explicit exact vacuum packet. Equation (A13) treats the full spin sum and the continued zeroth term together, and (A16)–(A18) provide an exact and controlled example of the resulting oscillatory transform. At the growing-spin edge \(e=j\sim b\), what remains is a uniform asymptotic evaluation or a bound controlling the cancellations in the coprime \((c,N)\) sum after continuation. Neither the local Gaussian nor a fixed-denominator calculation supplies that bound. The following sections control the full scalar-output action and give a vanishing normalized bound for every fixed nonzero output spin. The sign of \(P_b^{-1}\rho_L\), its threshold-corrected exterior response, and the proportional-gap construction remain open in this calculation.
+Equations (A3) and (A7) reduce the actual first-action problem, with exponentially controlled error, to a completely explicit exact vacuum packet. Equation (A13) treats the full spin sum and the continued zeroth term together, and (A16)–(A18) provide an exact and controlled example of the resulting oscillatory transform. At the growing-spin edge \(e=j\sim b\), what remains is a uniform asymptotic evaluation or a bound controlling the cancellations in the coprime \((c,N)\) sum after continuation. Neither the local Gaussian nor a fixed-denominator calculation supplies that bound. The following sections control the full scalar-output action and give a vanishing normalized bound for the rank-one-corrected action uniformly through \(|j|\le L\sqrt a\) on fixed macroscopic output-energy intervals. The sign of \(P_b^{-1}\rho_L\), its threshold-corrected exterior response, and the proportional-gap construction remain open in this calculation.
 
 ## Full scalar first action
 
@@ -1411,7 +1411,604 @@ which proves (C1). For a fixed boundary-strip width \(T_0\), (P1) gives \(\rho_{
 
 using the continuous boundary value at \(t=0\). Together with the scalar result (B17), this gives the same conclusion on every fixed finite set of output spins.
 
-The constants may depend on the chosen fixed nonzero spin. These estimates do not control spins growing with \(a\), the complete defect in Hilbert norm, or \(P_b^{-1}\rho_L\) and its threshold quotient. In particular, the physical edge \(e=j\sim\kappa a\) and the sign of the solved exterior continuum remain unresolved.
+The constants in (C1)–(C33) may depend on the chosen fixed nonzero spin. The following section extends the first-action and boundary-strip estimates uniformly through \(|j|\le L\sqrt a\). The complete defect in Hilbert norm, \(P_b^{-1}\rho_L\) and its threshold quotient, the physical edge \(e=j\sim\kappa a\), and the sign of the solved exterior continuum remain unresolved.
+
+## Full first action through the Gaussian spin range
+
+The rank-one-corrected first action is uniformly smaller than the packet scale throughout \(|j|\le L\sqrt a\), for each fixed \(L\). More precisely, fix \(L>0\), \(0<\eta_0<\eta_1<\infty\), \(\kappa\in[1/400,1/200]\), \(a=100K/31\to\infty\), and \(b=\kappa a\). For the actual low continuum \(\nu_a\), after subtracting the complete Poincaré completions of the prescribed low theta atoms, one has
+
+\[
+\boxed{
+|q_{K\nu_a,j}(e)|=|q_{R\nu_a,j}(e)|
+\le C_L e^{S_a}a^{-1/4}\log(2+a),
+\quad 1\le |j|\le L\sqrt a,
+\quad \eta_0a\le e\le\eta_1a.
+}
+\tag{D1}
+\]
+
+Output spins are integers. Constants may also depend on the fixed energy and \(\kappa\) intervals. The scalar output of \(R=K+12gg^*\) satisfies the stronger bound (B17), so the bound in (D1) holds for the rank-one-corrected defect on the full range \(|j|\le L\sqrt a\). All input spins, all denominators and the continued zeroth coefficient are retained. The scalar threshold atom remains separate. The result concerns one action on the actual source, before applying an inverse.
+
+### Uniform actual-source reduction
+
+Put \(X=\sqrt a\), retain the packet constants from (P1), and set
+
+\[
+S_a=4\pi a\sqrt\kappa,\qquad
+W_\kappa(s)=e^{-\gamma_\kappa s^2},\qquad
+M_a=\frac{A_\kappa e^{S_a}}{b\lambda_\kappa}
+=\frac{A_\kappa e^{S_a}}{2\pi\sqrt\kappa\,X^2}.
+\tag{D2}
+\]
+
+For every integer \(j\) with \(1\le |j|\le LX\), and every \(\eta_0a\le e\le\eta_1a\), put
+
+\[
+T=4\pi\sqrt{be},\qquad \alpha=\sqrt{e/b},\qquad
+\mathcal Z_j(X)=\sum_{J\ne0}Z_{j,J}(1/2)W_\kappa(J/X).
+\]
+
+Then the actual full first action satisfies
+
+\[
+q_{K\nu_a,j}(e)
+=M_a[2\mathcal Z_j(X)+H_j(X,T,\alpha)]
++O_L\!\left(e^{S_a}\frac{\log(2X)}X\right),
+\tag{D3}
+\]
+
+uniformly in all the stated variables. The suppressed constants may depend on the fixed energy and \(\kappa\) intervals. Here \(H_j\) is the complete absolutely convergent Gaussian higher-kernel sum in (C6) and (C11). Since \(j\ne0\), this is also the action of the rank-one-corrected kernel \(R\).
+
+#### Weighted Gaussian approximation
+
+Let \(\Omega_a=\{b/2\le E\le b,\ |J|\le E/2\}\), write \(t=b-E\), \(z=J/X\), and use the Gaussian measure from (C3):
+
+\[
+d\nu^G_J(E)=\frac{A_\kappa e^{S_a}}b
+ e^{-\lambda_\kappa t-\gamma_\kappa J^2/X^2}\,dE
+\quad\text{on }\Omega_a,
+\]
+
+extended by zero elsewhere. The strengthened error is
+
+\[
+\boxed{
+\sum_J(1+|J|/X)\|\nu_{a,J}-\nu^G_J\|_{\rm TV}
+\le C e^{S_a}X^{-3}.
+}
+\tag{D4}
+\]
+
+The proof of (C3) supplies, on \(\Omega_a\), the pointwise density error bound
+
+\[
+\frac{C e^{S_a}}{bX^2}
+ e^{-\lambda_\kappa t-\gamma_\kappa z^2}(1+t^2+z^4).
+\]
+
+Multiplying by \(1+|z|\) still leaves an integrable Gaussian polynomial. The spin sum has size \(O(X)\), and the energy integral has size \(O(1)\), so the resulting variation is \(O(e^{S_a}X^{-3})\). The null-factor estimate here is for their product: the odd linear terms in \(J/a\) cancel between the two orientations. The endpoint and theta remainders from (C3) remain exponentially smaller even after the additional weight: all actual low input spins obey \(|J|\le b\), hence \(1+|J|/X\le1+\kappa X\). This proves (D4) without changing a global pointwise estimate into a moment estimate without justification.
+
+The accepted full-kernel bound gives, uniformly on the physical input/output ranges,
+
+\[
+|Q_{jJ}(e,E)|\le C(|jJ|+\sqrt{eE})
+\le C_LX^2(1+|J|/X).
+\tag{D5}
+\]
+
+Therefore (D4) changes the actual first action by \(O_L(e^{S_a}/X)\). This is precisely where the weighted input-spin moment is needed: replacing \(|jJ|\) by the worst-case bound \(|j|b\) would lose a power of \(X\).
+
+#### Uniform energy collapse and phase reduction
+
+For sufficiently large \(a\), depending only on the fixed parameter bounds, \(e\ge2|j|\) throughout the output range. On \(\Omega_a\), also \(E\ge2|J|\). Thus the ratios
+
+\[
+\frac{e\pm j}{E\pm J}
+\]
+
+are bounded above and below by positive constants independent of the growing spin. The same remains true when \(E\) is increased to \(b\), keeping \(J\) fixed. Each differentiated cosine phase in the exact kernel is therefore \(O(1/c)\), and its sine is bounded by \(\min(1,CX^2/c)\). The normally convergent series gives
+
+\[
+|\partial_E Q_{jJ}(e,E)|
+\le C\sum_{c\ge1}\frac1c\min(1,X^2/c)
+\le C\log(2X).
+\tag{D6}
+\]
+
+The continued zeroth coefficient is independent of energy. Since \(\int t\,d\nu^G=O(e^{S_a}/X)\), (D6) permits collapsing the input energy to \(b\) at cost \(O(e^{S_a}\log(2X)/X)\), uniformly in \(j\). The collapsed mass in spin \(J\) is \(M_aW_\kappa(J/X)\), up to the same exponentially small tails already identified in (C6). Even multiplication by \(|jJ|\), with \(|j|\le LX\), leaves these tails negligible.
+
+At input energy \(b\), write
+
+\[
+p_\pm(J)=2\pi[\sqrt{(b+J)(e+j)}\pm\sqrt{(b-J)(e-j)}].
+\]
+
+For \(|J|\le b/2\), a Taylor expansion of \(\sqrt{(1+u)(1+v)}\), uniformly on \(|u|,|v|\le1/2\), gives
+
+\[
+\boxed{
+|p_+(J)-T|+
+|p_-(J)-(2\pi\alpha J+2\pi j/\alpha)|
+\le C\frac{J^2+j^2}{a}.
+}
+\tag{D7}
+\]
+
+Indeed, the linear part is \(1+(u+v)/2\), with remainder \(O(u^2+v^2)\); use \(u=J/b\), \(v=j/e\), and \(\sqrt{be}\asymp a\). This proves (D7) without a fixed-spin Taylor constant. On the stated spin range, its Gaussian average is bounded by a constant depending only on \(L\).
+
+The full-denominator cosine-difference bound from (C5),
+
+\[
+\sum_{c\ge1}\frac{|S(j,J;c)|}{c}
+|\cos(P/c)-\cos(Q/c)|
+\le C|P-Q|[1+\log(2+|P|+|Q|)],
+\]
+
+has an absolute constant. All phases in (D7) are \(O(X^2)\) on the truncated input range. Since
+
+\[
+\sum_J W_\kappa(J/X)\frac{J^2+j^2}{a}
+\le C_L X,
+\]
+
+the phase reduction costs \(O_L(e^{S_a}\log(2X)/X)\). The resulting model has only real cosine phases for every integer \(J\), and its kernel is bounded by
+
+\[
+C\bigl(|jJ|+|T|+|2\pi\alpha J+2\pi j/\alpha|\bigr).
+\]
+
+Thus extending the Gaussian over \(|J|>b/2\) also has exponentially small error, uniformly for \(|j|\le LX\). The zeroth coefficient was never changed in this phase reduction. These estimates prove (D3).
+
+### Uniform reciprocal sum
+
+The reciprocal proof (C12)–(C31) extends uniformly to growing output spins. Fix \(C_*>0\), \(C_T\ge0\), and compact positive intervals for \(\gamma\) and \(\alpha\). With the notation of (C11), including \(V=2\pi/\alpha\), the full higher sum satisfies
+
+\[
+|H_j(X,T,\alpha)|\le C Xd(|j|)\log^2(2X),
+\qquad X\ge2,\quad 1\le|j|\le C_*X,
+\quad |T|\le C_TX^2.
+\tag{D8}
+\]
+
+Here is a complete account of the changes in that proof. The Gaussian Poisson identities (C12)–(C15), the coprimality convention, and the bounded \(n=0,c=1\) term are unchanged. Absolute convergence before Poisson summation follows from the majorant \(C(1+|T|+|J|+|j|)e^{-\gamma J^2/X^2}\), since the finite Kloosterman sum can first be expanded and \(|S(j,J;c)|/c\le1\). The oscillatory branch after Poisson summation is absolutely summable as in (C14); convergence of the grouped shifted branch is checked below.
+
+For \(n\ne0\), put \(q=|n|\). The signed reciprocity identity (C16), the mean \(c_q(j)/q\), and the discrepancy bound \(2q\) in (C18) are independent of \(j\). In the mean estimate (C22), retain the finite divisor formula rather than the fixed-spin bound (C19):
+
+\[
+\begin{aligned}
+|c_q(j)|&\le\sum_{d\mid(q,|j|)}d,\\
+\sum_{n\ne0}|\mu_n I_n|
+&\le C\sum_{q\ge1}\frac1q
+\sum_{d\mid(q,|j|)}d\,\Phi(C_TX/q)\\
+&=C\sum_{d\mid|j|}\sum_{k\ge1}\frac1k
+\Phi(C_TX/(dk))
+\le C d(|j|)\log^2(2X),
+\end{aligned}
+\tag{D9}
+\]
+
+where \(\Phi(r)=r^2\) for \(r\le1\) and \(\Phi(r)=1+\log r\) for \(r\ge1\). To check the last step, for \(Y\le1\) the inner sum \(\sum k^{-1}\Phi(Y/k)\) equals \(Y^2\zeta(3)\). For \(Y>1\), its portion \(k\le Y\) is bounded by \(\sum_{k\le Y}k^{-1}[1+\log(Y/k)]=O(\log^2(2+Y))\), and its tail is \(Y^2\sum_{k>Y}k^{-3}=O(1)\). This gives the stated bound uniformly for \(Y=C_TX/d\).
+
+For the discrepancy term, use exactly the scaled derivative in (C24), now observing
+
+\[
+|\omega|=\frac{2\pi|j|}{Xq^2}\le\frac{2\pi C_*}{q^2},
+\qquad
+\int_0^\infty|f_n'(c)|\,dc
+\le\frac C{Xq}\min(r^2,r),
+\qquad r=\frac{|T|}{Xq}.
+\tag{D10}
+\]
+
+Indeed differentiation of \(ue^{-\beta u^2}\), the cosine, and \(e^{i\omega u}\) in (C24) contributes at most \(C\min(r^2,1)\), \(C\min(r^2,r)\), and \(C|\omega|\min(r^2,1)\), respectively. These give (D10) with no fixed-spin constant. Multiplying by the discrepancy \(2q\) and summing gives \(CX^{-1}\sum_{q\ge1}\min((C_TX/q)^2,C_TX/q)=O(\log(2X))\), by the split at a fixed multiple of \(X\) used in (C25).
+
+For the shifted branch, choose a fixed integer \(N_0>2\alpha_1\). For \(0<|n|\le N_0\), write \(\vartheta=Vj/c\), \(G_\pm=e^{-\beta X^2(n\pm\alpha)^2/c^2}\), and \(G_0=e^{-\beta X^2n^2/c^2}\). The exact grouping is
+
+\[
+h_{n,c}=\tfrac12[e^{i\vartheta}(G_+-1)
++e^{-i\vartheta}(G_--1)]-(G_0-1)+(\cos\vartheta-1).
+\]
+
+Since \(j^2\le C_*^2X^2\), the quadratic bounds for all four differences give \(|h_{n,c}|\le C\min(1,X^2/c^2)\). Hence each such index contributes \(O(\log(2X))\) to \(\sum_{c\ge1}|h_{n,c}|/c\). This includes exact resonances \(n\pm\alpha=0\) and retains the discrete lower limit \(c=1\).
+
+For \(q=|n|>N_0\), set \(u=Xq/c\), \(\delta=\alpha/n\), and \(\theta=Vj/(Xq)\) in the exact second-difference identity preceding (C28). Then
+
+\[
+|\delta|\le\alpha_1/q<1/2,\qquad
+|\theta|\le\frac{2\pi C_*}{\alpha_0q},\qquad
+|h_{n,c}|\le Cq^{-2}(u^2+u^4)e^{-\beta_0u^2/4},
+\quad \beta_0=\pi^2/\gamma_1.
+\tag{D11}
+\]
+
+The explicit derivative \(F_{\tau\tau}\) used there proves this inequality, because both \(\delta\) and \(\theta\) are bounded by a fixed constant times \(q^{-1}\). The elementary dyadic estimate (C29) gives \(\sum_c c^{-1}(u^2+u^4)e^{-\beta_0u^2/4}\le C\), independently of \(Xq\). Thus the entire large-index shifted branch is absolutely bounded by \(C\sum_{q>N_0}q^{-2}\). Combining it with the finite indices and \(n=0,c=1\), one has
+
+\[
+A=O(d(|j|)\log^2(2X)+\log(2X)),\qquad
+B=O(\log(2X)).
+\tag{D12}
+\]
+
+The factor \(C_\gamma X\) in (C13) proves (D8). This audit covers both signs of \(n\), all denominators, the continued central coefficient's separate status, and every occurrence of growing \(j\) in the earlier proof.
+
+### Auxiliary Weil remainder
+
+#### Source and normalization
+
+The primary research source [Blomer–Man, *Bounds for Kloosterman sums on GL(n)*, arXiv:2208.01295v2, 23 November 2023, page 1, equations (1.1)–(1.2)](https://arxiv.org/pdf/2208.01295v2) was directly inspected on 12 September 2026. Its equation (1.1) allows both parameters to be arbitrary integers and every positive integer modulus. Equation (1.2) states the classical Weil bound, complemented by Salié for powerful moduli:
+
+\[
+|S(m,m';c)|\le \tau(c)c^{1/2}(m,m',c)^{1/2}.
+\tag{D13}
+\]
+
+The paper uses the phase \(e((md+m'\bar d)/c)\). The repository uses \(e((n\bar r+r)/c)\) for \(S(n,1;c)\); substituting \(d=\bar r\) identifies the conventions exactly. Since \((n,1,c)=1\),
+
+\[
+|S(n,1;c)|\le\tau(c)\sqrt c
+\]
+
+holds with no dependence on the sign or size of the integer \(n\). The modulus-one convention \(S(n,1;1)=1\) satisfies the same bound. This is a proven finite exponential-sum estimate, not a conjectural estimate at the central continuation parameter of a Kloosterman zeta function.
+
+#### Complete higher-order numerator
+
+Let \(E\ge |n|\) be the physical output energy, with \(n\in\mathbb Z\). For the input seed `(1,1)`, one of the two square roots in the exact cosine product is zero. The complete higher-order numerator is consequently
+
+\[
+Q^{(\ge1)}_{n,1}(E,1)
+=2\sum_{c\ge1}\frac{S(n,1;c)}c
+\left[\cos\!\left(\frac{2\pi\sqrt{2(E+n)}}c\right)-1\right].
+\tag{D14}
+\]
+
+In particular, the subtraction of one and the factor two are retained. The continued zeroth coefficient is separate and is not included in (D14). Every argument is real, including for negative \(n\), because \(E+n\ge0\). At the negative-spin edge \(E=-n\), the complete expression vanishes exactly.
+
+Using (D13), \(|\cos u-1|\le\min(2,u^2/2)\), and \(0\le E+n\le2E\), one obtains
+
+\[
+\left|Q^{(\ge1)}_{n,1}(E,1)\right|
+\le C\sum_{c\ge1}\tau(c)c^{-1/2}
+\min(1,E/c^2).
+\tag{D15}
+\]
+
+The constants are absolute. For each fixed output \(E\), the original series and the majorant are absolutely convergent. Thus this step concerns the full summed bracket, not a finite denominator truncation or termwise continuation of a divergent series.
+
+Here are elementary weighted divisor bounds sufficient to sum (D15). For \(Y\ge1\),
+
+\[
+D(Y):=\sum_{c\le Y}\tau(c)
+=\sum_{d\le Y}\lfloor Y/d\rfloor
+\le Y(1+\log Y).
+\]
+
+Partial summation for the first estimate and a dyadic split for the second give
+
+\[
+\sum_{c\le Y}\tau(c)c^{-1/2}
+\le C Y^{1/2}\log(2+Y),
+\qquad
+\sum_{c>Y}\tau(c)c^{-5/2}
+\le C Y^{-3/2}\log(2+Y).
+\]
+
+Indeed, the first sum is bounded by \(D(Y)Y^{-1/2}+\tfrac12\int_1^Y D(t)t^{-3/2}dt\). On the tail block \(2^kY<c\le2^{k+1}Y\), the second sum is at most \((2^kY)^{-5/2}D(2^{k+1}Y)\), and the resulting geometric-logarithmic series converges.
+
+For \(E\ge1\), split (D15) at \(Y=\sqrt E\). Both pieces have size \(O(E^{1/4}\log(2+E))\). For \(0\le E\le1\), the quadratic estimate directly gives \(O(E)\), since \(\sum_c\tau(c)c^{-5/2}<\infty\). Therefore
+
+\[
+\boxed{
+\left|Q^{(\ge1)}_{n,1}(E,1)\right|
+\le C
+\begin{cases}
+E,&0\le E\le1,\\
+E^{1/4}\log(2+E),&E\ge1,
+\end{cases}
+\qquad n\in\mathbb Z,\ E\ge|n|.}
+\tag{D16}
+\]
+
+In particular the coarser bound \(C E^{1/4}\log(2+E)\) is valid throughout the physical region. The estimate is uniform in both signs and all sizes of \(n\); no fixed-output-spin constant is needed. The small-energy region only has scalar output, except its integer endpoints. More precisely, the same proof can use \(E+n\) in place of \(E\), preserving the exact negative-edge zero.
+
+#### Annular Fourier remainder
+
+Retain precisely the higher-order term in (C8):
+
+\[
+H_{n,1}(y)=\sqrt y\int_{|n|}^{\infty}
+Q^{(\ge1)}_{n,1}(E,1)
+\frac{e^{-2\pi yE}}{\sqrt{E^2-n^2}}dE,
+\qquad n\ne0.
+\]
+
+For \(N\ge1\) and \(N/2\le|n|\le2N\), let \(v=|n|/N\in[1/2,2]\) and set \(E=Nt\). Since the nonempty annulus has \(|n|\ge1\), (D16) gives
+
+\[
+|H_{n,1}(1/N)|
+\le C N^{-1/4}\int_v^\infty
+\frac{t^{1/4}\log(2+Nt)e^{-2\pi t}}
+{\sqrt{t^2-v^2}}dt.
+\]
+
+For \(N\ge1\), \(\log(2+Nt)\le\log(2+N)+\log(1+t)\). The remaining integrals, with either weight \(1\) or \(\log(1+t)\), are bounded uniformly for \(v\in[1/2,2]\): on \([v,v+1]\), the only singularity is bounded by a constant times \((t-v)^{-1/2}\); on \([v+1,\infty)\), the denominator is bounded below by \(t/\sqrt3\), and the exponential makes the integral finite. Hence
+
+\[
+\boxed{
+|H_{n,1}(1/N)|\le C N^{-1/4}\log(2+N),
+\qquad N/2\le|n|\le2N.}
+\tag{D17}
+\]
+
+This uniform estimate includes positive and negative output indices and their lower integration endpoints. No scalar threshold or direct-seed term has been merged into \(H\). The central term remains exactly \(2\sqrt y Z_{n,1}(1/2)K_0(2\pi|n|y)\) in (C8).
+
+### Central sum on arithmetic progressions
+
+Fix \(s>1\), put \(q=1/(2s)\), and let \(W\) be Schwartz on the real line. In this subsection, \(\mathcal Z_j(X)\) denotes the weighted central sum with \(W\) in place of \(W_\kappa\). For \(X\ge1\) and every nonzero integer \(j\), one has
+
+\[
+\boxed{
+\left|\sum_{J\ne0}Z_{j,J}(1/2)W(J/X)\right|
+\le C_{s,W}\left[X|j|^{1-q}
++X^{5/4}|j|^{1/4}\log(2+|j|X)\right].
+}
+\tag{D18}
+\]
+
+In particular, for \(1\le|j|\le L X\), this is \(O_{s,W,L}(X^{2-q}+X^{3/2}\log(2+X))=O_{s,W,L}(X^{2-q})\). Constants can be uniform when the Gaussian parameter in \(W(t)=e^{-\gamma t^2}\) lies in a fixed compact subset of \((0,\infty)\).
+
+#### Positive modular majorant
+
+Let \(F_1=\mathcal P_{1,1}\) be the accepted smooth canonical auxiliary completion. The existing fixed-input proof gives \(|F_1(x+iy)|\le C\sqrt y\) on the standard fundamental domain, with its compact lower part absorbed in the constant. This bound includes its original scalar threshold and every continued Fourier coefficient.
+
+Use the positive, absolutely convergent Eisenstein series
+
+\[
+\mathcal E_s(z)=\sum_{\Gamma_\infty\backslash\Gamma}(\Im\gamma z)^s,
+\qquad s>1.
+\]
+
+On the standard domain, \(\mathcal E_s(z)\ge y^s\). Therefore modularity gives everywhere
+
+\[
+|F_1(z)|\le C\mathcal E_s(z)^q.
+\tag{D19}
+\]
+
+The orbit sum also gives \(\mathcal E_s(x+iy)=y^s+O_s(y^{1-s})\) for \(y\ge1\), uniformly in \(x\). Indeed its terms with lower-left entry \(c\ne0\) are bounded by the unrestricted lattice sum \(y^s\sum_d[(cx+d)^2+c^2y^2]^{-s}\ll_s c^{1-2s}y^{1-s}\); summing over \(c\ge1\) converges for \(s>1\). Thus \(\mathcal E_s\ll_s y^s\) on the fundamental domain. Modular reduction to height \(Y\) has either \(Y=y\) or \(Y\le1/y\), so
+
+\[
+\mathcal E_s(x+iy)\le C_s\max(y,y^{-1})^s.
+\tag{D20}
+\]
+
+#### Finite rational-shift average
+
+For an integer \(m\ge1\), define
+
+\[
+(A_m f)(z)=\frac1m\sum_{r=0}^{m-1}f(z+r/m),
+\quad
+(T_m f)(z)=\frac1{\sqrt m}\sum_{ad=m}\sum_{r=0}^{d-1}f((az+r)/d).
+\]
+
+In these conventions,
+
+\[
+T_m\mathcal E_s=m^{s-1/2}\sigma_{1-2s}(m)\mathcal E_s.
+\tag{D21}
+\]
+
+Here is a normalization check and proof. The finite determinant-\(m\) correspondence preserves modularity and commutes with the invariant Laplacian. The \(y^s\) coefficient of its action on the Eisenstein series is \(m^{-1/2}\sum_{ad=m}d(a/d)^s=m^{s-1/2}\sum_{d\mid m}d^{1-2s}\). Subtracting this coefficient times \(\mathcal E_s\) leaves a smooth modular Laplace eigenfunction, of eigenvalue \(s(1-s)<0\), that is \(O_{m,s}(y^{1-s})\) at the cusp, with the same differentiated decay. It lies in \(L^2\) and has finite Dirichlet energy. Integration by parts on a truncated fundamental domain, whose cusp boundary term tends to zero, would give its nonnegative Dirichlet energy equal to \(s(1-s)\) times its squared norm. Hence it vanishes. This proves (D21) without assuming a Fourier eigenvalue convention.
+
+The \(a=1,d=m\) part of \(T_m\mathcal E_s(mz)\) is \(\sqrt m A_m\mathcal E_s(z)\). Positivity of every other term therefore implies
+
+\[
+A_m\mathcal E_s(z)
+\le m^{s-1}\sigma_{1-2s}(m)\mathcal E_s(mz).
+\tag{D22}
+\]
+
+Since \(\sigma_{1-2s}(m)\le\zeta(2s-1)\), Jensen's inequality applied to (D19) and (D22), followed by (D20), gives, whenever \(N\ge m/2\),
+
+\[
+\boxed{
+\sup_x(A_m|F_1|)(x+i/N)
+\le C_s\sqrt N\,m^{-q}.}
+\tag{D23}
+\]
+
+For clarity, \(m/N\le2\), so \(\max(m/N,N/m)\le4N/m\). The right side before applying the power \(q\) is consequently at most \(C_s m^{s-1}(N/m)^s=C_sN^s/m\). This proof concerns a finite positive average at every fixed \(m,N\); no equidistribution theorem or passage to a growing horocycle is used.
+
+#### Annular arithmetic progression
+
+Fix \(m\ge1\) and \(Y>0\). We first prove
+
+\[
+\boxed{
+\left|\sum_{\substack{n\ne0\\m\mid n}}Z_{1,n}(1/2)W(n/Y)\right|
+\le C_{s,W}\left[
+Ym^{-q}+\frac{Y^{5/4}}m\log(2+Y)\right].}
+\tag{D24}
+\]
+
+Use the smooth annular partition from the retained central-coefficient proof: \(\sum_{N=1,2,4,\ldots}\chi(|n|/N)=1\) for \(n\ne0\), with \(\chi\) supported on \([1/2,2]\). Write
+
+\[
+M_{N,Y}(\xi)=\frac{\chi(|\xi|)W(N\xi/Y)}{K_0(2\pi|\xi|)},
+\qquad
+P_{N,Y}(x)=\sum_n M_{N,Y}(n/N)e^{-2\pi i n x}.
+\]
+
+For every fixed \(B>0\), the existing Poisson and two-derivative bound gives
+
+\[
+\|P_{N,Y}\|_{L^1(\mathbb R/\mathbb Z)}+
+\|M_{N,Y}\|_\infty
+\le C_{W,B}(1+N/Y)^{-B}.
+\tag{D25}
+\]
+
+The reciprocal Bessel multiplier is evaluated only on the fixed annulus. To select \(m\mid n\), replace \(P_{N,Y}\) by \(A_mP_{N,Y}\). Pairing that multiplier with \(F_1(x+i/N)\), or moving the finite average to \(F_1\), yields an absolute bound
+
+\[
+C_{s,W,B}\sqrt N m^{-q}(1+N/Y)^{-B}
+\tag{D26}
+\]
+
+by (D23) and (D25). If the annulus contains any nonzero multiple of \(m\), it necessarily has \(N\ge m/2\); otherwise its entire contribution vanishes. The zero Fourier mode of the multiplier is zero, so the scalar threshold and scalar continuum are annihilated exactly.
+
+The exact nonzero Fourier coefficient is
+
+\[
+\widehat F_1(n;1/N)
+=\mathbf1_{n=1}N^{-1/2}e^{-2\pi/N}
++2N^{-1/2}Z_{n,1}(1/2)K_0(2\pi|n|/N)
++H_{n,1}(1/N).
+\tag{D27}
+\]
+
+The full Weil remainder bound (D17) proves
+
+\[
+|H_{n,1}(1/N)|\le C N^{-1/4}\log(2+N),
+\qquad N/2\le|n|\le2N.
+\tag{D28}
+\]
+
+It uses \(|S(n,1;c)|\le d(c)\sqrt c\) for every signed integer \(n\), all positive denominators, and the entire normally convergent higher bracket. It neither bounds nor discards the central term in (D27).
+
+There are at most \(C N/m\) selected nonzero frequencies in the annulus. Thus their weighted higher remainder has absolute value at most \(C_{W,B}N^{3/4}m^{-1}\log(2+N)(1+N/Y)^{-B}\). The direct term is bounded by \(C_{W,B}N^{-1/2}(1+N/Y)^{-B}\), and can occur only if \(m=1\). Undoing \(2N^{-1/2}\) in (D27) and using \(Z_{n,1}=Z_{1,n}\) therefore gives
+
+\[
+\left|\sum_{\substack{n\ne0\\m\mid n}}Z_{1,n}(1/2)\chi(|n|/N)W(n/Y)\right|
+\le C_{s,W,B}
+\left[Nm^{-q}+\frac{N^{5/4}}m\log(2+N)\right]
+(1+N/Y)^{-B}.
+\tag{D29}
+\]
+
+The displayed auxiliary term absorbs the direct term when it occurs. Summing over dyadic \(N\ge1\), with \(B>2\), proves (D24). For \(Y\ge1\), split at \(N=Y\). For \(0<Y<1\), use \((1+N/Y)^{-B}\le(Y/N)^B\), obtaining bounds \(CY^B\), which are bounded by the stated \(Y\) and \(Y^{5/4}\) terms. All original weighted sums are absolutely convergent by the accepted pointwise bound \(Z_{1,n}=O(|n|)\), so annular decompositions are legitimate.
+
+#### Selberg transfer
+
+The exact finite divisor identity proved in the [joint arithmetic estimate](gapped-continuous-reference.md#joint-arithmetic-estimate) gives, at the canonical parameter,
+
+\[
+Z_{j,J}(1/2)=\sum_{d\mid(j,J)}Z_{1,jJ/d^2}(1/2).
+\tag{D30}
+\]
+
+Take first \(j>0\). In the term indexed by \(d\mid j\), write \(J=dk\), \(m=j/d\), \(n=mk\), and \(Y=jX/d^2\). Then \(J/X=n/Y\), so (D24) applies. Summing its bounds over the finite divisor set gives
+
+\[
+\begin{aligned}
+\sum_{d\mid j}Ym^{-q}
+&=Xj^{1-q}\sum_{d\mid j}d^{q-2}
+\le\zeta(2-q)Xj^{1-q},\\
+\sum_{d\mid j}\frac{Y^{5/4}}m\log(2+Y)
+&\le X^{5/4}j^{1/4}\log(2+jX)
+\sum_{d\mid j}d^{-3/2}\\
+&\le\zeta(3/2)X^{5/4}j^{1/4}\log(2+jX).
+\end{aligned}
+\tag{D31}
+\]
+
+This proves (D18) for positive \(j\). For negative \(j\), use \(Z_{-j,J}=Z_{j,-J}\) and replace \(W(t)\) by \(W(-t)\), whose relevant seminorms are the same. This is an arithmetic symmetry of the kernel, not an assumption on a physical spectrum. In the present application the Gaussian is even anyway.
+
+#### Quantitative approach to the Eisenstein pole
+
+The dependence on \(s\) can be made explicit. Put \(s=1+\epsilon\), \(0<\epsilon\le1\). The bound for \(F_1\) in (D19) has an absolute constant independent of \(s\): on the fundamental domain it only uses \(|F_1|\le C\sqrt y\) and \(\mathcal E_s\ge y^s\). The unrestricted lattice estimate proving (D20) has bounded Gamma/integral constants throughout \(1\le s\le2\); its only divergent sum is
+
+\[
+\sum_{c\ge1}c^{1-2s}=\zeta(1+2\epsilon)
+\le1+(2\epsilon)^{-1}.
+\]
+
+The same estimate bounds \(\sigma_{1-2s}(m)\). Thus (D22) and (D20), before Jensen's power, give \(A_m\mathcal E_s\le C\epsilon^{-2}N^s/m\) for \(N\ge m/2\). Raising this to \(q=1/(2s)\) yields
+
+\[
+\sup_x A_m|F_1|(x+i/N)
+\le C\epsilon^{-1/s}\sqrt N m^{-1/(2s)}
+\le C\epsilon^{-1}\sqrt N m^{-1/(2s)}.
+\tag{D32}
+\]
+
+All remaining constants in (D25)–(D31) are uniform for \(q\in[1/4,1/2)\): the multiplier estimate is independent of \(s\), the dyadic powers are fixed, and \(\zeta(2-q)\le\zeta(3/2)\). The proof consequently gives
+
+\[
+|\mathcal Z_j(X)|\le C_W\left[
+\epsilon^{-1}X|j|^{1-1/(2(1+\epsilon))}
++X^{5/4}|j|^{1/4}\log(2+|j|X)\right].
+\tag{D33}
+\]
+
+Choose \(\epsilon=1/\log(2+|j|X)\), which lies in \((0,1]\) for \(X\ge1\), \(|j|\ge1\). Since \(\epsilon\log|j|\le1\), the factor
+
+\[
+|j|^{1-1/(2(1+\epsilon))}
+=\sqrt{|j|}\exp\!\left(\frac{\epsilon\log|j|}{2(1+\epsilon)}\right)
+\le e^{1/2}\sqrt{|j|}.
+\]
+
+Therefore
+
+\[
+\boxed{
+|\mathcal Z_j(X)|\le C_W\left[X\sqrt{|j|}
++X^{5/4}|j|^{1/4}\right]\log(2+|j|X).
+}
+\tag{D34}
+\]
+
+In particular \(\sup_{1\le|j|\le LX}|\mathcal Z_j(X)|\le C_{W,L}X^{3/2}\log(2+X)\). The Eisenstein parameter is always strictly greater than one; no value of the divergent series at its pole is substituted.
+
+### Full action and boundary consequence
+
+Combining the actual-source reduction (D3) and the complete higher estimate (D8) gives
+
+\[
+e^{-S_a}q_{R\nu_a,j}(e)
+=\frac{A_\kappa}{\pi\sqrt\kappa\,X^2}\mathcal Z_j(X)
++O_L\!\left(\frac{d(|j|)\log^2(2X)}X\right),
+\qquad 1\le |j|\le LX.
+\tag{D35}
+\]
+
+The central quantity is independent of the macroscopic output energy \(e\). By (D34), it is \(O_L(X^{3/2}\log(2X))\), uniformly for the compact Gaussian parameter range generated by \(\kappa\).
+
+The elementary bound \(d(n)\le C n^{1/4}\) suffices to absorb the higher term. Write \(n=\prod p^{r_p}\). For \(p\ge17\), \(r+1\le2^r\le p^{r/4}\). For each of the finitely many primes \(p<17\), \(\sup_{r\ge0}(r+1)p^{-r/4}<\infty\). Multiplying these finite constants proves the divisor bound. Therefore
+
+\[
+\frac{d(|j|)\log^2(2X)}X
+\le C_LX^{-3/4}\log^2(2X)
+\le C'_LX^{-1/2}\log(2X),
+\tag{D36}
+\]
+
+since \(X^{-1/4}\log(2X)\) is bounded for \(X\ge2\). Equations (D34)–(D36) prove (D1). The scalar defect is \(O(e^{S_a}X^{-1}\log^2(2X))\) by (B17), and is absorbed in the same final bound. No conjectural estimate for a central Kloosterman zeta coefficient is used: the central estimate follows from positive Hecke averaging of the fixed smooth auxiliary completion, the finite-modulus Weil estimate for its normally convergent higher remainder, and the exact Selberg identity.
+
+For every fixed boundary-strip width \(T_0\), (P1) is uniform on \(|j|\le L\sqrt a\), \(0\le t\le T_0\), and gives
+
+\[
+\rho_{L,j}(b-t)
+=A_\kappa e^{S_a}e^{-\lambda_\kappa t-\gamma_\kappa j^2/a}
+(1+o(1))\ge c_{L,T_0}e^{S_a}
+\]
+
+in weighted coordinates, for all sufficiently large \(a\). Choose the fixed macroscopic output-energy interval in (D1) to contain these strips uniformly in \(\kappa\). Since \(P_b\rho_L=\rho_L+R_{LL}\rho_L\),
+
+\[
+\boxed{
+\sup_{\substack{|j|\le L\sqrt a\\0\le t\le T_0}}
+\left|\frac{(P_b\rho_L)_j(b-t)}{\rho_{L,j}(b-t)}-1\right|
+\le C_{L,T_0}a^{-1/4}\log(2+a)\longrightarrow0.
+}
+\tag{D37}
+\]
+
+Output spins in this supremum are integers, the scalar sector uses its separate rank-one cancellation, and \(t=0\) means the continuous boundary value. In particular, \(P_b\rho_L\) is positive on each such boundary strip for all sufficiently large \(a\).
+
+This first-action estimate and positive boundary strip do not control the complete defect in Hilbert norm, \(P_b^{-1}\rho_L\), the threshold quotient, the physical edge \(e=|j|\asymp a\), or the solved exterior continuum. Microscopic scalar output lies outside the macroscopic energy range, and can retain the [separately established negative defect](low-band-kernel.md#microscopic-scalar-scale). No positive proportional-gap construction, discrete integer spectrum, or resolution of Conjecture C follows from (D1)–(D37).
 
 ## Verification
 
@@ -1426,3 +2023,5 @@ The first-action derivation received independent checks of its exponential total
 The full scalar first-action proof was independently reconstructed by the lead and a separate reviewer. Their checks covered absolute Ramanujan reindexing, the totient comparison and its coefficient, the divisor-weighted Gaussian mass, every input endpoint, and replacement of both the packet and its scalar moment by the actual preprocessed source. Complete integration review accepted (B1)–(B18), the nonzero negative scalar limit, the exact rank-one cancellation, the scalar boundary-strip consequence and the local anchor rates. The same scoped checks passed after integration. These estimates concern one action on the actual source; they do not estimate its inverse response or determine a nonzero-spin exterior sign.
 
 The fixed-nonzero-spin theorem received independent checks of the global Gaussian variation error, the null-product cancellation, energy collapse, phase linearization and the exact central coefficient. A separate reciprocal-sum audit checked both signs of the Poisson index, the periodic mean and discrepancy, the scaled variation estimate, and absolute summability of the symmetric shifted branch at resonance. The lead read the complete durable proof, and complete-file review accepted (C1)–(C33), including the boundary-strip ratio and the fixed-output-spin quantifier. Artifact, relative-link, heading-link, equation-reference, display-spacing, heading-nesting and whitespace checks passed; no temporary proof dependency remains.
+
+The extension through the Gaussian spin range received independent checks of the weighted source variation, uniform phase reduction and every growing-spin occurrence in the reciprocal sum. The cited finite-modulus Weil bound was inspected directly, and its full auxiliary remainder was reconstructed with both index signs. Separate reviews accepted the positive Hecke average, exact arithmetic-progression selection, Selberg transfer and explicit approach to the Eisenstein pole. The lead read the complete durable (D1)–(D37), and two independent reviewers accepted the full integration, including the one-log bound and the all-spin boundary ratio. Final wording distinguishes scalar \(K\) from its rank-one-corrected action \(R\). Scoped artifact, relative-link, equation-reference, display-spacing, heading-nesting and whitespace checks passed; all 137 equation tags are unique. No inverse response or repaired-continuum sign follows from this first-action estimate.

@@ -1,6 +1,6 @@
 # Conjecture C: reviewed progress
 
-Date: 12 September 2026, including the thirty-first continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
+Date: 12 September 2026, including the thirty-third continuation. **Conjecture C remains unresolved by this exploration.** No universal \(1/12\) upper bound and no admissible fixed-margin counterexample sequence have been established. The statements below distinguish existing literature from deductions proved and independently reviewed here; no novelty claim is made.
 
 ## Target and applicable baseline
 
@@ -1257,7 +1257,7 @@ At \(b=\kappa a\), the [actual input profile](../work/cutoff-response.md#actual-
 
 The [first complete kernel action](../work/cutoff-response.md#first-kernel-action) now has an exponentially accurate reduction. For fixed \(\kappa\in[1/400,1/200]\), the actual preprocessed low measure differs from the exact denominator-one vacuum packet by at most a polynomial in \(a\) times \(e^{2\pi a\sqrt\kappa}\) in total variation. The same exponential error controls the action of the full kernel uniformly at all output spins with \(|j|\leq e\leq C_1a\). The packet itself has rate \(e^{4\pi a\sqrt\kappa}\). Keeping its exact form matters because the local Gaussian approximation has only algebraic relative accuracy before the oscillatory transform.
 
-The exact action is a spin-Poisson sum over coprime denominator and frequency indices, retaining the inverse-residue phase and the analytically continued zeroth term. The inner Fourier sum is absolutely convergent, while continuation of the outer sum must precede any unproved interchange with large-\(a\) asymptotics. At the output edge near \(e=j=\kappa a\), one channel exists for every denominator \(s\) with local frequency mismatch approaching \((1-1/\sqrt2)/s\). This mismatch supplies no uniform exponential suppression as \(s\) grows. A separate denominator-one channel has an exact Bessel formula and an oscillatory asymptotic with its full vacuum-null factor and additive error. Its sign does not determine the complete action. Physical output spins are integer; one may take \(j=\lceil\kappa a\rceil\). The estimates below cover the full sum at scalar output and each fixed nonzero output spin; outputs whose spin grows with \(a\), followed by the threshold-compatible inverse, still require control.
+The exact action is a spin-Poisson sum over coprime denominator and frequency indices, retaining the inverse-residue phase and the analytically continued zeroth term. The inner Fourier sum is absolutely convergent, while continuation of the outer sum must precede any unproved interchange with large-\(a\) asymptotics. At the output edge near \(e=j=\kappa a\), one channel exists for every denominator \(s\) with local frequency mismatch approaching \((1-1/\sqrt2)/s\). This mismatch supplies no uniform exponential suppression as \(s\) grows. A separate denominator-one channel has an exact Bessel formula and an oscillatory asymptotic with its full vacuum-null factor and additive error. Its sign does not determine the complete action. Physical output spins are integer; one may take \(j=\lceil\kappa a\rceil\). The estimates below cover the full sum through the Gaussian spin range \(|j|\le L\sqrt a\) at macroscopic energy. The physical edge and threshold-compatible inverse still require control.
 
 For scalar output, the [full first-action estimate](../work/cutoff-response.md#full-scalar-first-action) now controls every denominator and every low input spin. Put \(S_a=4\pi a\sqrt\kappa\), \(A_\kappa=\tfrac12(1-e^{-2\pi\sqrt\kappa})^2\), and retain the exact actual-source moment \(m_a=\langle g_b,\rho_L\rangle\). For each fixed \(C>0\), uniformly on \(0\le e\le Ca\),
 
@@ -1280,7 +1280,7 @@ J_b(r)=\|r\|^2-\langle r,\delta\rangle+J_b(\delta),
 \|P_b^{-1}r-r\|_{P_b}^2=J_b(\delta).
 \]
 
-The boundary-strip estimates control each fixed finite set of spin components of this defect. A useful upper bound for its full dual Gram energy is still missing, as are the threshold mass and exterior-column estimates needed for positivity. One global shortcut is excluded: at fixed sufficiently large \(a\), with the reference preprocessing frozen, the actual continuum has no finite-norm Gram representative on all compact energy tests. Scalar translated bumps have uniformly bounded Gram norm but source pairings tending to infinity. This gives no obstruction to a useful representing vector at one chosen proportional cutoff. A separate continued cusp-feature calculation confirms divergence of the naive vacuum assignment, without identifying that divergent sum with the canonical entire kernel.
+The boundary-strip estimates control the spin components of this defect uniformly through \(|j|\le L\sqrt a\), for each fixed \(L\). A useful upper bound for its full dual Gram energy is still missing, as are the threshold mass and exterior-column estimates needed for positivity. One global shortcut is excluded: at fixed sufficiently large \(a\), with the reference preprocessing frozen, the actual continuum has no finite-norm Gram representative on all compact energy tests. Scalar translated bumps have uniformly bounded Gram norm but source pairings tending to infinity. This gives no obstruction to a useful representing vector at one chosen proportional cutoff. A separate continued cusp-feature calculation confirms divergence of the naive vacuum assignment, without identifying that divergent sum with the canonical entire kernel.
 
 The [complete fixed-spin calculation](../work/cutoff-response.md#full-first-action-at-fixed-nonzero-output-spin) supplies the nonzero-output estimate just used. Fix \(j\ne0\) and \(0<\eta_0<\eta_1\), before \(a\to\infty\). Uniformly for \(\eta_0a\le e\le\eta_1a\), the actual preprocessed source obeys
 
@@ -1291,7 +1291,27 @@ q_{K\nu_a,j}(e)=q_{R\nu_a,j}(e)
 
 The proof reduces the exact source to a Gaussian input-spin measure with total-variation error \(O(e^{S_a}a^{-3/2})\); energy collapse and phase linearization cost \(O(e^{S_a}\log(2+a)/\sqrt a)\). A smooth auxiliary modular completion bounds the entire central-zeta Gaussian sum by \(O_j(X^{3/2})\), \(X=\sqrt a\), including its higher-order Fourier remainder. For the remaining full higher-kernel sum, Poisson summation and reciprocal modular phases give a periodic mean \(c_{|n|}(j)/|n|\) with discrepancy \(O(|n|)\). Partial summation bounds its oscillatory branch by \(O_j(\log^2(2X))\), while a symmetric Gaussian second difference controls the shifted branch, including integer resonances. Restoring the Poisson factor gives \(O_j(X\log^2(2X))\). No continued constant or denominator has been discarded.
 
-Consequently \((P_b\rho_L)_j(b-t)/\rho_{L,j}(b-t)=1+O_j(a^{-1/4})\) for bounded \(t\ge0\); together with the sharper scalar estimate this holds on every fixed finite set of output spins. The constants may depend on that set. It does not cover the source's \(j=O(\sqrt a)\) bulk or the physical \(j\sim a\) edge, and supplies neither a full defect-norm estimate nor an inverse or solved-continuum sign.
+Consequently \((P_b\rho_L)_j(b-t)/\rho_{L,j}(b-t)=1+O_j(a^{-1/4})\) for bounded \(t\ge0\); together with the sharper scalar estimate this holds on every fixed finite set of output spins. The constants in this first version may depend on that set.
+
+The [uniform Gaussian-spin theorem](../work/cutoff-response.md#full-first-action-through-the-gaussian-spin-range) now extends the estimate to every integer \(|j|\le L\sqrt a\), for each fixed \(L>0\). For the prescribed preprocessed source, with no independently growing reserve, uniformly on compact positive ranges of \(e/a\),
+
+\[
+|q_{R\nu_a,j}(e)|\le C_L e^{S_a}a^{-1/4}\log(2+a).
+\]
+
+Here \(R\) is the rank-one-corrected kernel; at nonzero output spin it equals \(K\), while its scalar bound follows from the stronger earlier cancellation. The weighted Gaussian replacement and phase reduction are uniform in this range. The complete higher-kernel sum is \(O(Xd(|j|)\log^2(2X))\), \(X=\sqrt a\), for nonzero \(j\); its proof retains every reciprocal phase and exact resonance.
+
+The central arithmetic estimate is stronger in scope. For each Schwartz weight \(W\), all \(X\ge1\) and every nonzero integer \(j\),
+
+\[
+\left|\sum_{J\ne0}Z_{j,J}(1/2)W(J/X)\right|
+\le C_W\left(X\sqrt{|j|}+X^{5/4}|j|^{1/4}\right)
+\log(2+|j|X).
+\]
+
+Selberg's divisor identity reduces the sum to arithmetic progressions for a single fixed auxiliary modular completion. Positive Hecke averages of the absolutely convergent Eisenstein series bound those progressions. The finite-modulus Weil estimate bounds the complete auxiliary higher-order Fourier remainder by \(O(N^{-1/4}\log(2+N))\) at height \(1/N\), with both Fourier signs retained. Tracking the Eisenstein parameter explicitly before choosing it near one gives the single logarithmic loss. No conjectural central-zeta bound or evaluation at the Eisenstein pole is used.
+
+It follows that \((P_b\rho_L)_j(b-t)/\rho_{L,j}(b-t)=1+O_{L,T_0}(a^{-1/4}\log(2+a))\) uniformly for integer \(|j|\le L\sqrt a\) and \(0\le t\le T_0\). The Gram action \(P_b\rho_L\) is therefore positive on this entire boundary strip at sufficiently large charge. This gives neither a full ordinary or dual defect-norm estimate nor control of the physical edge \(e=|j|\asymp a\), the inverse, threshold quotient or solved continuum. The microscopic scalar sign below concerns a different energy range.
 
 The [microscopic actual-source test](../work/low-band-kernel.md#microscopic-scalar-scale) now gives a complementary sign and lower bound. For the specified preprocessed reference, at fixed \(\kappa\in[1/400,1/200]\), put \(C_\kappa=A_\kappa\kappa^{1/4}/(\sqrt2\pi)\) and \(\delta_a=(P_b-I)\rho_L\). Locally uniformly for fixed \(x>0\),
 
@@ -2076,7 +2096,7 @@ The [exact cutoff transfer](../work/cutoff-response.md#exact-threshold-increment
 
 The [full-kernel spin-two certificate](../work/remote-anchor-edge.md#finite-positive-anchor) additionally excludes every sufficiently remote fixed anchor at \(b=1/2\) for large allowed charge, despite a positive anchor coefficient. This controls an actual failed branch, while leaving the proportional-cutoff inverse problem and other finite-anchor choices unresolved.
 
-For the actual proportional-cutoff source, the [complete fixed-spin estimate](../work/cutoff-response.md#full-first-action-at-fixed-nonzero-output-spin) now controls the continued first action for every fixed nonzero output spin at macroscopic energy. Its proof uses a polynomially accurate Gaussian reduction suited to this bound, an auxiliary modular estimate for the continued constants, and full reciprocal denominator summation. The remaining first-action target includes growing output spins, particularly \(j=O(\sqrt a)\) in the source's bulk and \(j\sim a\) at the physical edge. Control of the threshold-compatible inverse and exterior continuum is still required after those estimates.
+For the actual proportional-cutoff source, the [uniform Gaussian-spin estimate](../work/cutoff-response.md#full-first-action-through-the-gaussian-spin-range) controls the complete rank-one-corrected first action for \(|j|\le L\sqrt a\), at macroscopic energy. A weighted Gaussian reduction, positive Hecke averages for the central coefficients and full reciprocal denominator summation give relative source-scale bound \(O_L(a^{-1/4}\log(2+a))\). Thus the entire Gaussian boundary strip is controlled. The physical edge \(j\sim a\), the threshold-compatible inverse and the exterior continuum still require estimates.
 
 The [full scalar estimate](../work/cutoff-response.md#actual-first-action) establishes the first such cancellation: its negative leading \(K\)-term is the rank-one piece, and its removal leaves \(O(e^{S_a}\log^2a/\sqrt a)\). This also rules out asking for a fixed exponential saving in the entire first \(K\)-action. The scalar boundary-strip identity estimate for \(P_b\rho_L\) must still be upgraded to control of the inverse on the actual source; it does not supply that upgrade by itself.
 

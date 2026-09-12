@@ -468,6 +468,12 @@ The lead independently reconstructed the [fixed-output first-action proof](cutof
 
 Complete-file and independent six-path synthesis reviews accepted C1–C33 and the shared summaries. The full unit check passed 11 input hashes, 99 Markdown files, 839 relative links, eight Python syntax checks and fourteen JSON parses; all seven added heading links and whitespace passed. The explicit six-path batch follows release of concurrent ownership and changes only existing proof and record files. Fixed input, instructions, executable code and numerical output are preserved.
 
+## Thirty-third continuation: full Gaussian spin range
+
+The full Gaussian-spin theorem received independent checks of weighted source variation, the uniform higher-kernel divisor loss, the fixed auxiliary seed's complete Weil remainder, positive Hecke progression averaging, the Selberg transfer and the explicit one-log optimization near the Eisenstein pole. The versioned finite-modulus source was directly inspected. The lead read every retained line of D1–D37, and two separate reviewers accepted the complete proof and boundary-strip consequence. The scalar result concerns the rank-one-corrected kernel; the uncorrected scalar leading term is preserved. No inverse, full defect-norm or solved-continuum conclusion is asserted.
+
+Independent five-path synthesis review accepted the corrected macroscopic range and explicit Gram boundary positivity. The scoped check passed 11 fixed input hashes, five Markdown files, 458 relative links, eight Python syntax checks and fourteen JSON parses; all six added heading links and whitespace passed. The explicit batch excludes the concurrent Rayleigh proof in the kernel note and changes no fixed input, instruction, code or data.
+
 ## Limit
 
 Independent agent review and high-precision residuals can detect mistakes but do not replace a complete proof for the full class. The canonical result therefore retains the unresolved status of Conjecture C and does not treat any truncated example as a torus spectrum.
