@@ -1259,7 +1259,35 @@ Its zeroth and first moments vanish. After aggregating equal parameters into \(\
 
 The stronger combined statement also allows arbitrary signed weights: no nontrivial tower in this class makes the specified unreplaced \(\mathcal F_K+\mathcal T_K\) positive. The background shrinking-test limit is zero at every positive rational tower endpoint \(d(1+r)\), \(0<r\leq1/16\), by targetwise arithmetic separation and exponential transport. Presumed combined positivity therefore forces \(\mu\) to be nonnegative away from zero. The spin-zero background has a locally integrable primitive, so presumed positivity also supplies such a primitive for \(\mu\) across zero. Normalize that primitive \(N\) to vanish below zero. Zero mass makes it vanish beyond the support; nonnegativity of \(\mu\) on \((0,\infty)\) makes \(N\leq0\), while the zero first moment gives \(\int N=0\). Hence \(\mu=0\), contradicting injectivity for a nontrivial tower.
 
-This theorem retains the fixed radius, bounded rational boosts, absolute weighted second moment, and unreplaced background with its stated dyadic transport. Varying radii and external compensating terms remain open. At the abstract level, moving centers can telescope to a positive atom, but the corresponding circle winding energies approach zero; full spectral convergence and positivity have not been established for such a construction.
+This theorem retains the fixed radius, bounded rational boosts, absolute weighted second moment, and unreplaced background with its stated dyadic transport. The following result treats a specific varying-radius extension; general signed radius sums and external compensating terms remain open.
+
+The [varying-radius investigation](../work/varying-radius-route.md) uses the same four-seed boost difference with arbitrary second-circle radius \(\rho>0\), fixed \(\sqrt2\) spectators, and \(0<u\leq1/32\). Put \(d=1/(2\rho^2)\) and \(\epsilon=\min(d,1/(4d))\). Momentum-winding exchange and the separate boost involutions give the exact full-spectrum identity \(\mathcal R_K(d,u)=\mathcal R_K(1/(4d),u)\). In the common open primary band \(0<\Delta<\sqrt2/4\), the complete correction is the restriction of
+
+\[
+\mu_{\epsilon,u}
+=2\sum_{m\geq1}\left[
+\delta_{\epsilon m^2}-2\delta_{(1+u)\epsilon m^2}
++\delta_{(1+2u)\epsilon m^2}\right].
+\]
+
+The proof excludes every first-circle charge, spectator, mixed momentum-winding state and oscillator in that band. All light harmonics must be retained as \(\epsilon\to0\). For arbitrary signed weights, the sufficient condition
+
+\[
+S:=\sum_j\frac{|w_j|u_j^2}{\sqrt{\epsilon_j}}<\infty
+\]
+
+gives normal modular convergence and convergence of full state and primary distributions, with agreement of their thermal transforms. A uniform Gaussian count supplies the radius factor \(\epsilon^{-1/2}\), while separate evenness of the boost difference supplies \(u^2\). Finite terms have both zero chiral rows under the note's arithmetic radius condition. The infinite chiral projection is not justified by this estimate and is not asserted.
+
+For nonnegative weights and an active sequence \(\epsilon_j\to0\), the condition is necessary: if \(S=\infty\), a fixed compact positive low-energy test and a fixed sufficiently cold thermal evaluation both diverge. The uniform small-\(\epsilon\) coefficient is proportional to \([1-2(1+u)^{-1/2}+(1+2u)^{-1/2}]/\sqrt\epsilon\), which is comparable to \(u^2/\sqrt\epsilon\). If \(S<\infty\), nonnegative weights give the exact distributional support edge
+
+\[
+\inf\operatorname{supp}\sum_jw_j\mu_{\epsilon_j,u_j}
+=\inf_{j:w_j>0}\epsilon_j.
+\]
+
+The proof handles colliding harmonics and excludes residual delta derivatives at zero before using a positive Laplace transform. Consequently, whenever the infimum is zero, adding this tower to a same-central-charge background empty on a positive interval cannot yield a positive locally finite primary spectrum. The specified unreplaced uniform background is empty on \(0<\Delta<1/72\), so it is covered. These conclusions require nonnegative weights; no necessity or support theorem for arbitrary signed sums is inferred.
+
+The actual arithmetic momentum telescoper makes the failure concrete. With \(d_0=\sqrt2/4\), integer \(N\geq32\), \(d_j=d_0(N+j)\), \(u_j=(N+j)^{-1}\) and \(w_j=j+1\), the entire momentum branch telescopes to \(2\sum_{m\geq1}\delta_{d_0Nm^2}\). Its dual light energies are \(\epsilon_j=\sqrt2/[2(N+j)]\), so the terms of \(S\) are asymptotic to a positive constant times \(j^{-1/2}\). Its winding contribution diverges even on a fixed compact low-energy test. This is not a convergent full modular correction. Further variants of this family are paused after the global reassessment.
 
 ## Integer constraint and its scale
 

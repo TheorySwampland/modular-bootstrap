@@ -191,6 +191,8 @@ The [small-root transform note](small-root-transform-route.md) received complete
 
 The [radial-edge note](radial-edge-route.md) received complete independent review, with separate checks of the concrete parameter algebra and the repeated-root limitation. They accepted the Bessel density bounds, all regions of the growing-degree Laplace estimate, both saddle comparisons, tail first moment, full null subtraction, entire primary ray, and coefficient \(181/1200\). The lead read the full proof and checked the exact parameter choice and the distinction between the prescribed root threshold and earlier functional positivity. The \(5/7\) limitation retains fixed positive finite parameters and \(R_A=O(A)\); no universal radial barrier is inferred. No numerical optimization was used.
 
+The [varying-radius note](varying-radius-route.md) received two complete independent reviews and additional checks of its thermal bound, quadratic-form classification and support argument. They accepted exact duality, all low-band harmonics, the uniform radius factor, compact and thermal necessity for nonnegative escaping weights, the absence of origin-supported derivatives, the cutoff Laplace estimate, the uniform background's empty interval and the winding divergence of the arithmetic telescoper. Corrections explicitly require integer \(N\geq32\), designate one light branch at the tied radius, and preserve a common central-charge normalization. The lead read the complete artifact and verified the background interval from its existing source. Signed necessity and infinite chiral projection are explicitly left open.
+
 ## Numerical experiment
 
 The reproducible [script](elliptic-witness.py) and [saved JSON](elliptic-witness.json) use the Python standard-library decimal module at 90-digit precision. The [experiment note](elliptic-witness.md) gives the invocation, derivative normalization, and scope.
@@ -316,6 +318,8 @@ Before the fifteenth continuation's final growing-radial batch, the complete art
 Before the sixteenth continuation's small-root batch, all 11 fixed input hashes, six batch Markdown files, 305 relative links, seven Python syntax checks and thirteen JSON parses passed. Independent synthesis review accepted the exact coefficient theorem, parameter-only vacuum obstruction and necessary scales without correction; a narrow check included divergent squeezes. The six-path batch includes the earlier root-floor cross-reference, excludes concurrent investigations and changes no retained executable, numerical output, fixed input or instruction.
 
 Before the sixteenth continuation's radial-edge batch, all 11 fixed input hashes, five batch Markdown files, 306 relative links, seven Python syntax checks and thirteen JSON parses passed. Independent synthesis review accepted the complete proof and shared record without correction, including the exact physical coefficient and prescribed-threshold scope. The five-path batch excludes the concurrent radius, extreme-spin and global-primal notes.
+
+Before the sixteenth continuation's varying-radius batch, all 11 fixed input hashes, five batch Markdown files, 310 relative links, seven Python syntax checks and thirteen JSON parses passed. Independent synthesis review accepted the full note and shared record without correction, including the signed/nonnegative distinction, escape quantifier, background interval and exact telescoper. The five-path batch excludes the concurrent extreme-spin and global-primal notes.
 
 ## Limit
 
