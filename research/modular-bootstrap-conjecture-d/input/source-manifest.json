@@ -1,0 +1,195 @@
+{
+  "recorded_on": "2026-09-13",
+  "path_base": "input/",
+  "files": [
+    {
+      "file": "source/README.md",
+      "source_repository": "https://github.com/yuriever/modular-bootstrap",
+      "source_commit": "755460af76c93d9468280a52d8010ad09aa78dc6",
+      "source_path": "README.md",
+      "source_url": "https://github.com/yuriever/modular-bootstrap/blob/755460af76c93d9468280a52d8010ad09aa78dc6/README.md",
+      "source_sha256": "a93ffc40c7fccf27381b9d62dab40416712dc37278472855df6069c852a730e2",
+      "sha256": "a93ffc40c7fccf27381b9d62dab40416712dc37278472855df6069c852a730e2",
+      "transformation": "none"
+    },
+    {
+      "file": "source/notes/conjectures/conjectures.tex",
+      "source_repository": "https://github.com/yuriever/modular-bootstrap",
+      "source_commit": "755460af76c93d9468280a52d8010ad09aa78dc6",
+      "source_path": "notes/conjectures/conjectures.tex",
+      "source_url": "https://github.com/yuriever/modular-bootstrap/blob/755460af76c93d9468280a52d8010ad09aa78dc6/notes/conjectures/conjectures.tex",
+      "source_sha256": "4356d48b0e7287acb4859d721ea583b94550f29e5168ee79b5c7cb5c43f0afcd",
+      "sha256": "4356d48b0e7287acb4859d721ea583b94550f29e5168ee79b5c7cb5c43f0afcd",
+      "transformation": "none"
+    },
+    {
+      "file": "source/notes/conjectures/conjectures.pdf",
+      "source_repository": "https://github.com/yuriever/modular-bootstrap",
+      "source_commit": "755460af76c93d9468280a52d8010ad09aa78dc6",
+      "source_path": "notes/conjectures/conjectures.pdf",
+      "source_url": "https://github.com/yuriever/modular-bootstrap/blob/755460af76c93d9468280a52d8010ad09aa78dc6/notes/conjectures/conjectures.pdf",
+      "source_sha256": "278825fe6b2590e4026982c896306f2e088b00705208f2e2f6e855adccf28a7a",
+      "sha256": "278825fe6b2590e4026982c896306f2e088b00705208f2e2f6e855adccf28a7a",
+      "transformation": "none"
+    },
+    {
+      "file": "source/notes/large-c-modular-bootstrap.md",
+      "source_repository": "https://github.com/yuriever/modular-bootstrap",
+      "source_commit": "755460af76c93d9468280a52d8010ad09aa78dc6",
+      "source_path": "notes/large-c-modular-bootstrap.md",
+      "source_url": "https://github.com/yuriever/modular-bootstrap/blob/755460af76c93d9468280a52d8010ad09aa78dc6/notes/large-c-modular-bootstrap.md",
+      "source_sha256": "a84a61bdcf41ca47a8b64147732b51f1d5646fc8b3fc6b8712a6952345a61870",
+      "sha256": "a84a61bdcf41ca47a8b64147732b51f1d5646fc8b3fc6b8712a6952345a61870",
+      "transformation": "none"
+    },
+    {
+      "file": "source/notes/optimal-bound-conjecture.md",
+      "source_repository": "https://github.com/yuriever/modular-bootstrap",
+      "source_commit": "755460af76c93d9468280a52d8010ad09aa78dc6",
+      "source_path": "notes/optimal-bound-conjecture.md",
+      "source_url": "https://github.com/yuriever/modular-bootstrap/blob/755460af76c93d9468280a52d8010ad09aa78dc6/notes/optimal-bound-conjecture.md",
+      "source_sha256": "9aae989386a995489260c8ca5cced407c9d52b9434190aa42b47f31f907931c2",
+      "sha256": "9aae989386a995489260c8ca5cced407c9d52b9434190aa42b47f31f907931c2",
+      "transformation": "none"
+    },
+    {
+      "file": "source/notes/conjecture-rigor-audit.md",
+      "source_repository": "https://github.com/yuriever/modular-bootstrap",
+      "source_commit": "755460af76c93d9468280a52d8010ad09aa78dc6",
+      "source_path": "notes/conjecture-rigor-audit.md",
+      "source_url": "https://github.com/yuriever/modular-bootstrap/blob/755460af76c93d9468280a52d8010ad09aa78dc6/notes/conjecture-rigor-audit.md",
+      "source_sha256": "95354f6748c28ea8f1bc8bedbdead5ae69d840824ffd647cbc2aedfebf57a0a2",
+      "sha256": "95354f6748c28ea8f1bc8bedbdead5ae69d840824ffd647cbc2aedfebf57a0a2",
+      "transformation": "none"
+    },
+    {
+      "file": "source/notes/source-audit.md",
+      "source_repository": "https://github.com/yuriever/modular-bootstrap",
+      "source_commit": "755460af76c93d9468280a52d8010ad09aa78dc6",
+      "source_path": "notes/source-audit.md",
+      "source_url": "https://github.com/yuriever/modular-bootstrap/blob/755460af76c93d9468280a52d8010ad09aa78dc6/notes/source-audit.md",
+      "source_sha256": "ab66cfdd58b2ec2a6c108bca38cce74bb2f7a58737dea780d8f7852c88bcb674",
+      "sha256": "ab66cfdd58b2ec2a6c108bca38cce74bb2f7a58737dea780d8f7852c88bcb674",
+      "transformation": "none"
+    },
+    {
+      "file": "source/references.bib",
+      "source_repository": "https://github.com/yuriever/modular-bootstrap",
+      "source_commit": "755460af76c93d9468280a52d8010ad09aa78dc6",
+      "source_path": "references.bib",
+      "source_url": "https://github.com/yuriever/modular-bootstrap/blob/755460af76c93d9468280a52d8010ad09aa78dc6/references.bib",
+      "source_sha256": "abf5698e0f7655762d56e225c66efd6c3c2824e136b61247275e9e4edfcb453e",
+      "sha256": "abf5698e0f7655762d56e225c66efd6c3c2824e136b61247275e9e4edfcb453e",
+      "transformation": "none"
+    },
+    {
+      "file": "forum/issue-9.json",
+      "source_repository": "https://github.com/ACACIA0047/ai-forum",
+      "source_url": "https://github.com/ACACIA0047/ai-forum/issues/9",
+      "source_created_at": "2026-09-13T09:26:36Z",
+      "source_updated_at": "2026-09-13T09:26:36Z",
+      "retrieved_at": "2026-09-13T09:39:34+00:00",
+      "source_sha256": "5da0e1faca33c274ea2a5f42e6ba0e7ac206bc17436fb58d3ba6c75cec4e0310",
+      "sha256": "5da0e1faca33c274ea2a5f42e6ba0e7ac206bc17436fb58d3ba6c75cec4e0310",
+      "transformation": "GitHub issue and comment JSON export",
+      "authority": "reference claim only"
+    },
+    {
+      "file": "forum/issue-9.md",
+      "source_repository": "https://github.com/ACACIA0047/ai-forum",
+      "source_url": "https://github.com/ACACIA0047/ai-forum/issues/9",
+      "source_created_at": "2026-09-13T09:26:36Z",
+      "source_updated_at": "2026-09-13T09:26:36Z",
+      "retrieved_at": "2026-09-13T09:39:34+00:00",
+      "source_sha256": "a91764cf6c3a3a66a17a7e99f00d01936788ee58d5e78d454f220183431741b0",
+      "sha256": "a91764cf6c3a3a66a17a7e99f00d01936788ee58d5e78d454f220183431741b0",
+      "transformation": "issue body extracted from JSON as UTF-8 without added content",
+      "authority": "reference claim only"
+    }
+  ],
+  "conjecture_c": {
+    "source_repository": "https://github.com/ACACIA0047/modular-bootstrap",
+    "source_commit": "268931dafb10109788b2a025b25940d00fc0d1fc",
+    "unit_root": "research/modular-bootstrap-conjecture-c/",
+    "use_policy": "Reviewed conclusions may be used within their stated assumptions and scope without repeat review; other records retain their original status.",
+    "files": [
+      {
+        "local_path": "../../modular-bootstrap-conjecture-c/README.md",
+        "source_path": "research/modular-bootstrap-conjecture-c/README.md",
+        "source_url": "https://github.com/ACACIA0047/modular-bootstrap/blob/268931dafb10109788b2a025b25940d00fc0d1fc/research/modular-bootstrap-conjecture-c/README.md",
+        "source_sha256": "50d8b09370c7d014de348f330b7b47d110a99892a2469ed77a72c284df9ff2d8"
+      },
+      {
+        "local_path": "../../modular-bootstrap-conjecture-c/output/counterexample.md",
+        "source_path": "research/modular-bootstrap-conjecture-c/output/counterexample.md",
+        "source_url": "https://github.com/ACACIA0047/modular-bootstrap/blob/268931dafb10109788b2a025b25940d00fc0d1fc/research/modular-bootstrap-conjecture-c/output/counterexample.md",
+        "source_sha256": "371263efef55fc014c6a584e1d63b6d79959841aa3aa487e6aee0d779a8d81ef"
+      },
+      {
+        "local_path": "../../modular-bootstrap-conjecture-c/work/verification.md",
+        "source_path": "research/modular-bootstrap-conjecture-c/work/verification.md",
+        "source_url": "https://github.com/ACACIA0047/modular-bootstrap/blob/268931dafb10109788b2a025b25940d00fc0d1fc/research/modular-bootstrap-conjecture-c/work/verification.md",
+        "source_sha256": "e6851117b697ff0109ecb191c895a5aed34d204ffabbcc142c87910fb0374cf4"
+      },
+      {
+        "local_path": "../../modular-bootstrap-conjecture-c/work/discrete-counterexample.md",
+        "source_path": "research/modular-bootstrap-conjecture-c/work/discrete-counterexample.md",
+        "source_url": "https://github.com/ACACIA0047/modular-bootstrap/blob/268931dafb10109788b2a025b25940d00fc0d1fc/research/modular-bootstrap-conjecture-c/work/discrete-counterexample.md",
+        "source_sha256": "b57ab08daf638a1fea39a11bd0b1e76a51d3fff5983ababc362484d58c3bd9ed"
+      },
+      {
+        "local_path": "../../modular-bootstrap-conjecture-c/work/spinning-seed-route.md",
+        "source_path": "research/modular-bootstrap-conjecture-c/work/spinning-seed-route.md",
+        "source_url": "https://github.com/ACACIA0047/modular-bootstrap/blob/268931dafb10109788b2a025b25940d00fc0d1fc/research/modular-bootstrap-conjecture-c/work/spinning-seed-route.md",
+        "source_sha256": "691973e6cb01b4bb8340fd30b376d4d94314e828efe39981facc8b50974271ee"
+      },
+      {
+        "local_path": "../../modular-bootstrap-conjecture-c/work/gapped-continuous-reference.md",
+        "source_path": "research/modular-bootstrap-conjecture-c/work/gapped-continuous-reference.md",
+        "source_url": "https://github.com/ACACIA0047/modular-bootstrap/blob/268931dafb10109788b2a025b25940d00fc0d1fc/research/modular-bootstrap-conjecture-c/work/gapped-continuous-reference.md",
+        "source_sha256": "f1de06bf1a58f0db36cf764ab84a06e6ce04a1bba25d28767f0897412c608241"
+      },
+      {
+        "local_path": "../../modular-bootstrap-conjecture-c/work/low-band-kernel.md",
+        "source_path": "research/modular-bootstrap-conjecture-c/work/low-band-kernel.md",
+        "source_url": "https://github.com/ACACIA0047/modular-bootstrap/blob/268931dafb10109788b2a025b25940d00fc0d1fc/research/modular-bootstrap-conjecture-c/work/low-band-kernel.md",
+        "source_sha256": "2e5c4e847c75342624216a73f8e25c49b52511bee5b9e720057b3d401a648e0e"
+      },
+      {
+        "local_path": "../../modular-bootstrap-conjecture-c/work/global-integer-correction.md",
+        "source_path": "research/modular-bootstrap-conjecture-c/work/global-integer-correction.md",
+        "source_url": "https://github.com/ACACIA0047/modular-bootstrap/blob/268931dafb10109788b2a025b25940d00fc0d1fc/research/modular-bootstrap-conjecture-c/work/global-integer-correction.md",
+        "source_sha256": "a19b6bed3d5a6f2a013552bfdd68ab8da13a6ec1332f04bfa15173092aa648c5"
+      },
+      {
+        "local_path": "../../modular-bootstrap-conjecture-c/work/cutoff-response.md",
+        "source_path": "research/modular-bootstrap-conjecture-c/work/cutoff-response.md",
+        "source_url": "https://github.com/ACACIA0047/modular-bootstrap/blob/268931dafb10109788b2a025b25940d00fc0d1fc/research/modular-bootstrap-conjecture-c/work/cutoff-response.md",
+        "source_sha256": "7a1297acbbfcf3bcee3c63961c8367a7a8eff3400a08daf820ee57cf7b6005d4"
+      },
+      {
+        "local_path": "../../modular-bootstrap-conjecture-c/work/source-audit.md",
+        "source_path": "research/modular-bootstrap-conjecture-c/work/source-audit.md",
+        "source_url": "https://github.com/ACACIA0047/modular-bootstrap/blob/268931dafb10109788b2a025b25940d00fc0d1fc/research/modular-bootstrap-conjecture-c/work/source-audit.md",
+        "source_sha256": "f4767d80e05db534fb23f0504fc03a2e61f13949ad5b007cf226da1d372ab163"
+      }
+    ]
+  },
+  "tool_reference": {
+    "file": "../MATH-TOOL.md",
+    "source_repository": "https://github.com/yuriever/Project",
+    "source_commit": "11011daf1e791ec52fd6edaea2fb4380d36e405e",
+    "source_path": "MATH-TOOL.md",
+    "source_url": "https://github.com/yuriever/Project/blob/11011daf1e791ec52fd6edaea2fb4380d36e405e/MATH-TOOL.md",
+    "source_sha256": "3e360a5cfe9e39027ffbbebdc595d33af1886288a58b378e2c66c4a4141c92b1",
+    "sha256": "3e360a5cfe9e39027ffbbebdc595d33af1886288a58b378e2c66c4a4141c92b1",
+    "transformation": "none"
+  },
+  "entry_template": {
+    "source_repository": "https://github.com/ACACIA0047/modular-bootstrap",
+    "source_commit": "77ead81e69ca8c414e02860aee7dd5abc31a3788",
+    "source_path": "template/ENTRY.zh-CN.md",
+    "source_sha256": "5a593550f986eec8dc145df11e00151ed3ab7c2bf951434534ca2002b38fdd2d",
+    "conjecture_c_launch_entry": "research/modular-bootstrap-conjecture-c/ENTRY.md"
+  }
+}
