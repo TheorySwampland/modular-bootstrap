@@ -15,5 +15,10 @@
 
 ### modular-bootstrap-conjecture-c
 
-* `Program`: Modular Bootstrap 当前研究单元，仅研究 conjecture C。
-* `Status`: 已初始化，尚未启动。见[研究入口](research/modular-bootstrap-conjecture-c/ENTRY.md)。
+* `Program`: Modular Bootstrap 的 conjecture C 研究。
+* `Status`: 已完成（2026-09-13 完成；2026-09-19 Owner 确认）。已交付离散正整数 torus 谱反例，成果提交 `268931dafb10109788b2a025b25940d00fc0d1fc`。见[研究记录](research/modular-bootstrap-conjecture-c/README.md)。
+
+### modular-bootstrap-conjecture-d
+
+* `Program`: Modular Bootstrap 的 conjecture D 研究。
+* `Status`: 已由 Astra Pro 完成（2026-09-19 Owner 确认）；本仓库的重复初始化单元未启动，现已[归档](archive/modular-bootstrap-conjecture-d/README.md)，不再待启动。
