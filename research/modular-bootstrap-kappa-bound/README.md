@@ -27,6 +27,8 @@
 | [output/physical-window-moment.md](output/physical-window-moment.md) | 真实窗口在线性增长阶数下的一致正性、精确独立性及物理矩对偶 |
 | [output/physical-moment-cost.md](output/physical-moment-cost.md) | 真实全自旋源的线性增长矩匹配：约 a/16 阶的精确解及指数衰减成本 |
 | [output/growing-compact-window.md](output/growing-compact-window.md) | 增长阶紧窗的源与尾部精确指数，以及基准能量和远尾预算的不同要求 |
+| [output/moment-threshold.md](output/moment-threshold.md) | 保持物理矩的精确阈值修补、实际成本判据及自旋抵消方案 |
+| [output/protection-geometry.md](output/protection-geometry.md) | 任意有界保护形状在原全局能量证书中的精确优化与黄金阈值 |
 | [output/shell-optimizer.md](output/shell-optimizer.md) | 含阈值和能量的完整壳层优化、投影刻画与原始／对偶差证书 |
 | [output/operator-compression.md](output/operator-compression.md) | 完整算子的有限秩压缩、阈值误差及可行／排除证书 |
 | [output/concentration-transfer.md](output/concentration-transfer.md) | 完整壳层的危险谱方向数界与 Hankel 集中理论的适用范围 |
