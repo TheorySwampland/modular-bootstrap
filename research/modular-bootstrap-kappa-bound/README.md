@@ -6,7 +6,7 @@
 
 继续研究已得到完整 S/T 相对修补的精确对偶、可与临界权重配对的热核见证，以及包含阈值和远尾的空间壳层判据。壳层必要条件已扩展到位置和形状可随尺度变化的有限个正负区段：在列明的几何及能量预算下，成功输出的净能量密度必须具有趋于无穷的变号复杂度。允许越来越多次振荡的完整构造仍未解决。这些结果没有改变目前的 κ 可行区间。
 
-最新的 Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数衰减成本。经过验证积分与独立数据重放，在 a = 200 时，32–44 阶的 13 个真实全自旋源矩可精确匹配，剖面的相对幅度小于 0.000330。完整 Schur 能量与真实阈值是当前推进的缺口。
+Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数衰减成本。经过验证积分与独立数据重放，在 a = 200 时，32–44 阶的 13 个真实全自旋源矩可精确匹配，剖面的相对幅度小于 0.000330。最新的角向见证进一步证明：任何仅有标量壳层输出的修补都无法达到当前远尾估计所需的能量指数；这一障碍与匹配多少热矩无关。研究正在转向含自旋输出及更精细的空间估计。
 
 | 文档 | 职责 |
 | --- | --- |
@@ -30,6 +30,10 @@
 | [output/physical-moment-cost.md](output/physical-moment-cost.md) | 真实全自旋源的线性增长矩匹配：约 a/16 阶的精确解及指数衰减成本 |
 | [output/physical-cost-gram.md](output/physical-cost-gram.md) | 真实成本与正 Gram 范数的多项式等价、实际源余项及显式 Riesz 剖面 |
 | [output/physical-cost-certificate.md](output/physical-cost-certificate.md) | a = 200 时五矩与十三矩的验证积分、实际剖面幅度证书及重放入口 |
+| [output/scalar-shell-energy.md](output/scalar-shell-energy.md) | 标量输出自由度的精确能量指数、恒零标量行的角向模见证及预算限制 |
+| [output/spinning-moment-correction.md](output/spinning-moment-correction.md) | 保持全部热矩的三自旋修正：精确抵消单个角向见证并保持指数衰减成本 |
+| [output/riesz-residual.md](output/riesz-residual.md) | 实际 Riesz 剖面的遗漏矩、有限全自旋尾界及验证能量下界 |
+| [output/riesz-threshold.md](output/riesz-threshold.md) | 值为一的热窗口、真实阈值能量恒等式与自旋平衡修正限制 |
 | [output/growing-compact-window.md](output/growing-compact-window.md) | 增长阶紧窗的源与尾部精确指数，以及基准能量和远尾预算的不同要求 |
 | [output/moment-threshold.md](output/moment-threshold.md) | 保持物理矩的精确阈值修补、实际成本判据及自旋抵消方案 |
 | [output/protection-geometry.md](output/protection-geometry.md) | 任意有界保护形状在原全局能量证书中的精确优化与黄金阈值 |

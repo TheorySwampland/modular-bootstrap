@@ -1,0 +1,32 @@
+{
+  "scope": "Exact Weyl-algebra identity and finite benchmark inequalities; analytic closure, source asymptotic and tail energy are separate premises",
+  "checks_passed": 5,
+  "operator": [
+    {
+      "E_power": 0,
+      "J_power": 2,
+      "derivative_order": 2,
+      "coefficient": "9"
+    },
+    {
+      "E_power": 0,
+      "J_power": 4,
+      "derivative_order": 4,
+      "coefficient": "1"
+    },
+    {
+      "E_power": 1,
+      "J_power": 2,
+      "derivative_order": 3,
+      "coefficient": "6"
+    }
+  ],
+  "kappa": "1/10",
+  "gamma": "1/4",
+  "endpoint_regime_ceiling": "1/5",
+  "M_interval": [
+    "1019753866654417554917705248864783667827/2000000000000000000000000000000000000000",
+    "5098769333272087774588526244323918339137/10000000000000000000000000000000000000000"
+  ],
+  "root_energy_rate_gap_lower_using_pi_gt_3": "59261599963252664753115746594351003481/500000000000000000000000000000000000000"
+}
