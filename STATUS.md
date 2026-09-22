@@ -33,6 +33,11 @@
 * `Program`: 接续旧单元，完成实际反例族与 Conjecture D 否定的形式化。
 * `Status`: 已完成（2026-09-22，goal 为 complete；单元最新提交 `11f69ee`）。三个公开定理均已闭合；CAS 假设已形式化消除，仅依赖 `propext`、`Classical.choice`、`Quot.sound`。隔离源码全量重建通过（5611 jobs），独立复核记录的 `leanchecker --fresh ConjectureD` 完整重放亦通过。见[验证记录](research/modular-bootstrap-conjecture-d-lean-2/work/STATE.md)、[人工核验指南](research/modular-bootstrap-conjecture-d-lean-2/output/HUMAN-REVIEW.md)及[复核报告](sidecar/modular-bootstrap-conjecture-d-lean-2-review.md)。
 
+### modular-bootstrap-conjecture-d-lean-3
+
+* `Program`: 从 lean-2 的完整工程副本出发，形式化参考论文 Theorem 2.2 的正比例与任意固定非负 shifted gap 两族，包含首能级唯一的单位标量 primary 和所述极限；Proposition 2.3 不在范围内。
+* `Status`: 待启动（2026-09-23 已初始化并登记，初始化提交 `ed638b4`）。源码、依赖和既有反例定理已完整继承，新目标尚未新增 Lean 证明。使用 `.codex4`，初始提示词及启动配置已保存到 [research-task 控制记录](https://github.com/ACACIA0047/research-task/blob/main/log/modular-bootstrap-conjecture-d-lean-3.md)。见[研究入口](research/modular-bootstrap-conjecture-d-lean-3/ENTRY.md)、[目标陈述](research/modular-bootstrap-conjecture-d-lean-3/input/theorem.md)及[当前状态](research/modular-bootstrap-conjecture-d-lean-3/work/STATE.md)。
+
 ### modular-bootstrap-kappa-bound
 
 * `Program`: 基于已完成的反例族，研究固定 κ 的可达范围与最优上界；不开展 Lean 形式化。
