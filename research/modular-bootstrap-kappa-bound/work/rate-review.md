@@ -188,7 +188,7 @@ For the upper bound, \(\Omega_{\beta a}^c\) implies \(E>\beta a\). On \([\beta a
 The normalized-polynomial family is larger than the set of actual modular null tests, so (R3) applies to every linear combination of a fixed finite number of self-dual thermal derivatives, with arbitrary \(a\)-dependent coefficients, whenever it belongs to that set. For \(d\ge3\), the cubic test in [round 18, section 6](../input/source/round-18/analysis.md) supplies the matching exponential lower rate. Its coefficient normalization merely rescales numerator and denominator together. Hence, for the genuine null-test family containing this cubic, the optimal quotient's exact exponential rate is
 
 \[
-\lim_{a\to\infty}\frac1a\log\sup_{p\ {m allowed}}
+\lim_{a\to\infty}\frac1a\log\sup_{p\ {\mathrm{allowed}}}
 \frac{|\langle v_{a,p},\nu_{\kappa a}\rangle|}{D_a(p)}
 =-2\pi(1-\sqrt\kappa)^2.
 \]

@@ -38,6 +38,8 @@ The [historical replay](replay/README.md) passes 228 comparisons. The new ration
 
 The resumed parallel investigation studies noncompact heat-regularized thermal windows, a weighted minimax formulation of complete repair, spin-sensitive pure-spectrum functionals, and spatially resolved construction variants. The immediate objective is to turn the sharp global cost into useful information about the actual positivity budget, or obtain a construction that benefits from where that cost is located.
 
+The next-stage record is [progress-02.md](progress-02.md). The exact full-S/T weighted minimax duality and its finite-constraint hierarchy have passed independent review; a Gaussian-ring family and fixed-degree spin-sensitive tests have been delimited. A compact-shell construction criterion and a heat-window relative dual are undergoing separate review. The ongoing calculations investigate the signed shell profile and Bessel order growing with a; neither route has yet established κ = 0.1 feasibility or a matching upper bound.
+
 1. Study the complete correction's energy/spin profile relative to the actual vacuum numerator; decreasing its already-sharp global polynomial norm or inverse energy cannot supply the desired improvement.
 2. Construct a modular dual with sufficiently rapid noncompact tails to pair with the critical relative majorant, or show that a large repair response is forced into a region where the vacuum budget is small.
 3. Reassess these obstructions for a genuinely changed protection region, initialization, or repair operator. Their current proof does not give a universal golden upper bound.
