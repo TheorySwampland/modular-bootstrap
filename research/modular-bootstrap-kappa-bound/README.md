@@ -14,6 +14,8 @@ Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数
 
 另一个显式构造在每个源自旋行独立匹配约 a/4 个普通能量矩，成本指数小于 −3/4；平方根变体同时保留约 a/8 阶能量矩与标量平方根矩，成本指数小于 −23/40。这两族不自动保留此前的热矩族。它们的远场 E ≥ 2a 已有负指数界，剩余近场仍待控制。实际响应矩是 P_C⁻¹g_C 而非 g_C；新增容量定理证明可保留旧约束补齐它，但尚无充分的渐近成本界。
 
+联合估计源的指数与外推因子后，同一壳层上可承担的普通逐行次数提高到 floor(a/2)；非零自旋使用该次数、标量使用相同次数的半幂矩时，总相对成本率仍小于 −0.047。直接场现已保留源与 Legendre 投影的相关抵消，并给出有限求值公式。在 a = 400 时，两种原次数构造的完整近似误差分别小于 2×10⁻²⁵e^(πa) 与 2×10⁻¹⁵e^(πa)。这只是误差证书，尚未求出主项。标量输出的全部算术分母可精确求和，为实际求值提供较短路径。
+
 | 文档 | 职责 |
 | --- | --- |
 | [ENTRY.md](ENTRY.md) | 唯一研究入口：任务目标、交付、权限和工作方式 |
@@ -59,6 +61,12 @@ Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数
 | [output/scalar-response-row.md](output/scalar-response-row.md) | 真正平方根响应矩的独立性、符号及有限修正容量 |
 | [output/row-polynomial-cost.md](output/row-polynomial-cost.md) | 各自旋行的显式多项式匹配、平方根变体与远场界 |
 | [output/row-response-capacity.md](output/row-response-capacity.md) | 保留逐行矩和标量质量的真实响应修正 |
+| [output/scalar-response-growth.md](output/scalar-response-growth.md) | 标量响应至少线性增长、Schur 分解与热矩耦合的精确尾公式 |
+| [output/row-cost-refinement.md](output/row-cost-refinement.md) | 联合源权重估计将同壳层可承担的次数提高到 a/2 |
+| [output/row-kernel-residual.md](output/row-kernel-residual.md) | 直接场的改进上界、均匀核逼近限制及其适用范围 |
+| [output/row-field-evaluation.md](output/row-field-evaluation.md) | 源相关的分母尾、有限多项式求值与真实源误差 |
+| [output/row-field-error.md](output/row-field-error.md) | a = 400 的零新增积分误差证书与重放入口 |
+| [output/scalar-row-field.md](output/scalar-row-field.md) | 标量输出的精确算术求和及带统一余项的有限求值 |
 | [output/riesz-residual.md](output/riesz-residual.md) | 实际 Riesz 剖面的遗漏矩、有限全自旋尾界及验证能量下界 |
 | [output/riesz-threshold.md](output/riesz-threshold.md) | 值为一的热窗口、真实阈值能量恒等式与自旋平衡修正限制 |
 | [output/growing-compact-window.md](output/growing-compact-window.md) | 增长阶紧窗的源与尾部精确指数，以及基准能量和远尾预算的不同要求 |

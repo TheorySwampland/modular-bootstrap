@@ -1,0 +1,266 @@
+{
+  "description": "Exact rational arithmetic for row-cost-refinement.md",
+  "verifier_sha256": "e61becca855dde605e8d0c88b4ab2ee16aa4773e2869ef35f039a40026f38679",
+  "arithmetic": "Python standard-library Fraction; no floating-point check",
+  "scope": "Finite constants only; analytic source, interpolation, and phase proofs remain separate.",
+  "new_source_integral_count": 0,
+  "exp_positive_sum_degree": 12,
+  "strict_row_margin": "47/1000",
+  "strict_scalar_margin": "69/625",
+  "check_count": 36,
+  "checks": [
+    {
+      "name": "Machin lower bound for pi",
+      "lhs": "1032153801479908028/328544769287109375",
+      "relation": ">",
+      "rhs": "314159/100000",
+      "passed": true
+    },
+    {
+      "name": "pi lower exceeds three",
+      "lhs": "314159/100000",
+      "relation": ">",
+      "rhs": "3",
+      "passed": true
+    },
+    {
+      "name": "sqrt kappa below one third",
+      "lhs": "1/10",
+      "relation": "<",
+      "rhs": "1/9",
+      "passed": true
+    },
+    {
+      "name": "source-to-shell product",
+      "lhs": "7/400",
+      "relation": "=",
+      "rhs": "7/400",
+      "passed": true
+    },
+    {
+      "name": "product square root exceeds one eighth",
+      "lhs": "7/400",
+      "relation": ">",
+      "rhs": "1/64",
+      "passed": true
+    },
+    {
+      "name": "row derivative lower margin",
+      "lhs": "14",
+      "relation": "=",
+      "rhs": "14",
+      "passed": true
+    },
+    {
+      "name": "sqrt alpha exceeds 47/100",
+      "lhs": "9/40",
+      "relation": ">",
+      "rhs": "2209/10000",
+      "passed": true
+    },
+    {
+      "name": "sqrt upper exceeds 48/100",
+      "lhs": "6/25",
+      "relation": ">",
+      "rhs": "144/625",
+      "passed": true
+    },
+    {
+      "name": "sqrt kappa below 8/25",
+      "lhs": "1/10",
+      "relation": "<",
+      "rhs": "64/625",
+      "passed": true
+    },
+    {
+      "name": "scalar product lower value",
+      "lhs": "3/125",
+      "relation": "=",
+      "rhs": "3/125",
+      "passed": true
+    },
+    {
+      "name": "scalar product exceeds one forty-ninth",
+      "lhs": "3/125",
+      "relation": ">",
+      "rhs": "1/49",
+      "passed": true
+    },
+    {
+      "name": "scalar derivative lower margin",
+      "lhs": "17/2",
+      "relation": "=",
+      "rhs": "17/2",
+      "passed": true
+    },
+    {
+      "name": "sqrt(alpha+kappa) lower",
+      "lhs": "324999187569/1000000000000",
+      "relation": "<",
+      "rhs": "13/40",
+      "passed": true
+    },
+    {
+      "name": "sqrt(alpha-kappa) lower",
+      "lhs": "124999723809/1000000000000",
+      "relation": "<",
+      "rhs": "1/8",
+      "passed": true
+    },
+    {
+      "name": "sqrt(kappa) upper for row gap",
+      "lhs": "6250009249/62500000000",
+      "relation": ">",
+      "rhs": "1/10",
+      "passed": true
+    },
+    {
+      "name": "row reserve gap lower",
+      "lhs": "5717379641/3125000000",
+      "relation": ">",
+      "rhs": "3659/2000",
+      "passed": true
+    },
+    {
+      "name": "sqrt seven upper",
+      "lhs": "7",
+      "relation": "<",
+      "rhs": "2809/400",
+      "passed": true
+    },
+    {
+      "name": "row extrapolation upper algebra",
+      "lhs": "106/3",
+      "relation": "=",
+      "rhs": "106/3",
+      "passed": true
+    },
+    {
+      "name": "row exponential positive sum",
+      "lhs": "6302669803284075608327800497977238371/178362777600000000000000000000000000",
+      "relation": ">",
+      "rhs": "106/3",
+      "passed": true
+    },
+    {
+      "name": "row half-degree margin",
+      "lhs": "47/1000",
+      "relation": "=",
+      "rhs": "47/1000",
+      "passed": true
+    },
+    {
+      "name": "sqrt alpha lower for scalar gap",
+      "lhs": "351562427329/1562500000000",
+      "relation": "<",
+      "rhs": "9/40",
+      "passed": true
+    },
+    {
+      "name": "sqrt kappa upper for scalar gap",
+      "lhs": "2500000537321/25000000000000",
+      "relation": ">",
+      "rhs": "1/10",
+      "passed": true
+    },
+    {
+      "name": "scalar reserve gap lower",
+      "lhs": "248364366471/125000000000",
+      "relation": ">",
+      "rhs": "19869/10000",
+      "passed": true
+    },
+    {
+      "name": "sqrt alpha upper for extrapolation",
+      "lhs": "56250083241/250000000000",
+      "relation": ">",
+      "rhs": "9/40",
+      "passed": true
+    },
+    {
+      "name": "sqrt upper lower for extrapolation",
+      "lhs": "239999070609/1000000000000",
+      "relation": "<",
+      "rhs": "6/25",
+      "passed": true
+    },
+    {
+      "name": "sqrt kappa lower for extrapolation",
+      "lhs": "99999515529/1000000000000",
+      "relation": "<",
+      "rhs": "1/10",
+      "passed": true
+    },
+    {
+      "name": "rational scalar interval positive",
+      "lhs": "489897/1000000",
+      "relation": ">",
+      "rhs": "237171/500000",
+      "passed": true
+    },
+    {
+      "name": "rational w upper value",
+      "lhs": "22119/1037",
+      "relation": "=",
+      "rhs": "22119/1037",
+      "passed": true
+    },
+    {
+      "name": "scalar extrapolation comparison",
+      "lhs": "22119/1037",
+      "relation": "<",
+      "rhs": "1136981/53300",
+      "passed": true
+    },
+    {
+      "name": "scalar exponential positive sum",
+      "lhs": "84056815464382558452418182815618837780680187/1971200000000000000000000000000000000000000",
+      "relation": ">",
+      "rhs": "1066/25",
+      "passed": true
+    },
+    {
+      "name": "scalar half-degree margin",
+      "lhs": "69/625",
+      "relation": "=",
+      "rhs": "69/625",
+      "passed": true
+    },
+    {
+      "name": "scalar margin exceeds 11/100",
+      "lhs": "69/625",
+      "relation": ">",
+      "rhs": "11/100",
+      "passed": true
+    },
+    {
+      "name": "scalar margin exceeds row margin",
+      "lhs": "69/625",
+      "relation": ">",
+      "rhs": "47/1000",
+      "passed": true
+    },
+    {
+      "name": "ordinary row conversion factor",
+      "lhs": "16",
+      "relation": "=",
+      "rhs": "16",
+      "passed": true
+    },
+    {
+      "name": "scalar conversion rational comparison",
+      "lhs": "1",
+      "relation": "=",
+      "rhs": "1",
+      "passed": true
+    },
+    {
+      "name": "scalar conversion factor below sixteen",
+      "lhs": "63/4",
+      "relation": "<",
+      "rhs": "16",
+      "passed": true
+    }
+  ],
+  "all_passed": true
+}

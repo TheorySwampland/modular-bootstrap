@@ -1,0 +1,265 @@
+{
+  "format_version": 1,
+  "scope": "Finite upper bound on the actual-source direct-field error relative to the exact unevaluated finite-denominator denominator-one center; not a computed field, inverse response, finite energy, threshold, or spectrum certificate",
+  "dependency": {
+    "python": "3.14.6",
+    "python_flint": "0.9.0",
+    "flint": "3.6.0",
+    "precision_bits": 512,
+    "threads": 1
+  },
+  "input": {
+    "field_error_theorem": {
+      "path": "output/row-field-evaluation.md",
+      "sha256": "71b59234beb81f2a3e77fbc724851d2c73c8f4d047e2327b22fc8aa7746f6f5c"
+    },
+    "row_profile": {
+      "path": "output/row-polynomial-cost.md",
+      "sha256": "371e2ab1f389dc1e3d9b86ab842ff6deb9f9e3ae8e15b2c50250a57367f68ea9"
+    },
+    "regular_kernel": {
+      "path": "output/row-kernel-residual.md",
+      "sha256": "95220a4f3ba02f1378c8e543ff0963c6336d921807062906504660a99582643f"
+    },
+    "canonical_kernel": {
+      "path": "output/concentration-transfer.md",
+      "sha256": "e4a6e356b124d0d5a48946a10468802ca2fdd9d66476d2ee499e596d1f621b83"
+    },
+    "denominator_one_source": {
+      "path": "output/physical-cost-gram.md",
+      "sha256": "700d796dd8d3e34daea8ef38504dc46e5fccdefed87a875edf8fcd81dda80adf"
+    },
+    "actual_vacuum_bound": {
+      "path": "input/source/reference/research/conjecture-d/exact-levels/2026-09-14-first-three/parameters/frozen/vacuum-global-constants.md",
+      "sha256": "693164d0e913ceb18945d403587c750851ce240f2785e285b18798c5f3f95da4"
+    }
+  },
+  "verifier_sha256": "d8763f02b153b3379f4cc68988c00f4e2fccb391b94525f231063c193e0868a8",
+  "serialization": "Arb outward decimal balls at ctx.dps+20 digits. Bound fields enclose analytical bound expressions, not unknown exact error norms; comparisons use the complete balls.",
+  "formula": {
+    "tail": "sqrt(6C) * 33 a^3 exp(4 pi sqrt(kappa) a) [16 pi^2 (2C)(U-b)]^p / ((2p)! (2p-1) D^(2p-1))",
+    "source": "(8 pi^4/3) U sqrt(24) C^(3/2) * [1536 a b^2 exp(2 pi sqrt(a b))] * (1+B_a)",
+    "total": "tail + source",
+    "reference": "exp(pi a), used only as a reference scale"
+  },
+  "analytic_premises": [
+    "Exact correlated source-minus-Legendre-projection identity and real Rolle denominator-tail theorem",
+    "V5 actual vacuum bound and V2/V6 actual-minus-denominator-one source bound, including nonzero-spin continued central uncertainty",
+    "Physical endpoint monotonicity and complete shaped-band Hilbert conversion, retaining the scalar origin",
+    "The scalar sqrt variant annihilates the rank term; the ordinary variant certifies Q only",
+    "The finite-denominator center V_(1,D) is not evaluated; additional numerical evaluation errors would have to be included separately"
+  ],
+  "source_continued_central_uncertainty_included": true,
+  "arbitrary_accuracy_actual_source_evaluation_claimed": false,
+  "center_evaluated": false,
+  "finite_energy_certified": false,
+  "inverse_estimate_used": false,
+  "new_integral_count": 0,
+  "matrix_operation_count": 0,
+  "finite_kloosterman_evaluation_count": 0,
+  "case": {
+    "ordinary": {
+      "variant": "ordinary",
+      "parameters": {
+        "a": 400,
+        "L": 100,
+        "p": 101,
+        "denominator_cutoff": 256,
+        "scalar_coordinate": "E",
+        "scalar_degree": 100,
+        "kappa": "1/10",
+        "beta": "1/5",
+        "gamma": "1/4",
+        "shell": [
+          "9/40",
+          "6/25"
+        ]
+      },
+      "certified_error_object": "Q_C F - V_(1,D)",
+      "full_R_direct_field_error_certified": false,
+      "scalar_rank_term_status": "not covered",
+      "center_evaluated": false,
+      "source_and_interpolant_both_use_actual_source": true,
+      "endpoint_checks": {
+        "tail_monotonicity_margin": {
+          "enclosure": "[2.5291847144229083456413941876896983149359202423680885712631159583058023035787942180670562562256493853245557408625551716673962978413214002844756789704023453853867976325740895 +/- 2.02e-153]",
+          "internal_relative_accuracy_bits": 508
+        },
+        "energy_monotonicity_margin": {
+          "enclosure": "[8.0447659007499650983609679891494508206923871633985661971051752373771019247597767589820631390383595114340815185530559966008842566556998475985364316400940132345925355246284727 +/- 5.31e-153]",
+          "internal_relative_accuracy_bits": 508
+        },
+        "scalar_monotonicity_margin": null,
+        "physical_shell_check": true
+      },
+      "rho_energy_at_kappa": {
+        "enclosure": "[35.305008740430603936677438357595069504735061220549667869122229728007125488201890851735952576496957404100430522256649753971623532590848098562849270372534036101120972988719257 +/- 1.03e-151]",
+        "internal_relative_accuracy_bits": 506
+      },
+      "rho_scalar_at_sqrt_kappa": {
+        "enclosure": "[42.632454871591435552999095334534356809391868896263738169552571173103993746089575260293157019059578964702744426525938723678754993733485467617536798561698494685725192457563466 +/- 3.57e-151]",
+        "internal_relative_accuracy_bits": 504
+      },
+      "energy_projection_bound": {
+        "enclosure": "[619833553784736038973251119916700654832506744991549462077353888701547126883522565272052402198326009649633008615586335385422443104861457787822172072641304985600.00000000000000 +/- 1.81e+8]",
+        "internal_relative_accuracy_bits": 499
+      },
+      "scalar_projection_bound": null,
+      "chosen_projection_bound": "energy",
+      "source_remainder_mass_upper": {
+        "enclosure": "[1.4306068327725762666141991180170345879989997374900094860342833838179100394049419498057795022624340626729173834272757271541163859775025843859600784438280486021492128888676482e+354 +/- 4.15e+203]",
+        "internal_relative_accuracy_bits": 499
+      },
+      "tail_pointwise_bound_at_2C": {
+        "enclosure": "[6.2681559718268780906776093711169612378174204075315352299241070969001753441592155244446753865092363482988896437695144220052299933185724648891504242568421948667169502739080570e+464 +/- 4.36e+314]",
+        "internal_relative_accuracy_bits": 498
+      },
+      "tail_hilbert_bound": {
+        "enclosure": "[1.5353783759155061356218673302982902349146513048203136603289688160262601827851218471462501750738736545881072180040018174192956270307159850834397195148736678508717892069930083e+466 +/- 1.07e+316]",
+        "internal_relative_accuracy_bits": 498
+      },
+      "source_hilbert_bound": {
+        "enclosure": "[1.0832793246889573834582034328811691264494774035119423540650745928824912720486291489851573119530309426412758939097206234182089178824966606041646107823344046543169182688284456e+521 +/- 6.30e+370]",
+        "internal_relative_accuracy_bits": 498
+      },
+      "total_hilbert_error_bound": {
+        "enclosure": "[1.0832793246889573834582034328811691264494774035119423542186124304740418856108158820149863354444960731233072599426175050208349361610088453187896282897217700500236473678644705e+521 +/- 6.31e+370]",
+        "internal_relative_accuracy_bits": 498
+      },
+      "reference_scale_exp_pi_a": {
+        "enclosure": "[5.6304296530144302432178911741679127497146795900958190750308263865609243126643277933535194983979368600678816201488248099713119611112121987005503593904768675757351363575504249e+545 +/- 1.20e+395]",
+        "internal_relative_accuracy_bits": 499
+      },
+      "normalized_tail_bound": {
+        "enclosure": "[2.7269293296178424170348633438944470325333909048019944094802353650288433090757675756762337552271246013102629201005842459884956488267991452066264124132118782741100798637834038e-80 +/- 2.48e-230]",
+        "internal_relative_accuracy_bits": 497
+      },
+      "normalized_source_bound": {
+        "enclosure": "[1.9239727542088892234303178677998239461230438471718129422914302762436925725930813487228852316144677872042697872885707773825114854545611356111140479750935244986825860849412014e-25 +/- 1.53e-175]",
+        "internal_relative_accuracy_bits": 497
+      },
+      "normalized_total_bound": {
+        "enclosure": "[1.9239727542088892234303178677998239461230438471718129425641232092054768142965676831123299348678068776844692282365943138853958163621378931787374234978059844260396880375843831e-25 +/- 1.53e-175]",
+        "internal_relative_accuracy_bits": 497
+      },
+      "requested_fraction": "1/100",
+      "fraction_margin": {
+        "enclosure": "[0.0099999999999999999999998076027245791110776569682132200176053876956152828187057435876790794523185703432316887670065132193122315530771763405686114604183637848656414061147580553 +/- 2.34e-156]",
+        "internal_relative_accuracy_bits": 509
+      },
+      "below_reference_scale": true,
+      "below_requested_fraction": true,
+      "simple_normalized_ceiling": "2e-25",
+      "below_simple_ceiling": true,
+      "log_error_bound_minus_pi_a": {
+        "enclosure": "[-56.910235133721986300100964479880004523912572239573429533321699249303074788784889746443951057808593592881350222830925371102863221121209334874153308405210301306342060553786223 +/- 9.47e-151]",
+        "internal_relative_accuracy_bits": 503
+      }
+    },
+    "sqrt": {
+      "variant": "sqrt",
+      "parameters": {
+        "a": 400,
+        "L": 50,
+        "p": 51,
+        "denominator_cutoff": 2048,
+        "scalar_coordinate": "sqrt(E)",
+        "scalar_degree": 101,
+        "kappa": "1/10",
+        "beta": "1/5",
+        "gamma": "1/4",
+        "shell": [
+          "9/40",
+          "6/25"
+        ]
+      },
+      "certified_error_object": "R_C F - V_(1,D)",
+      "full_R_direct_field_error_certified": true,
+      "scalar_rank_term_status": "identically zero by the matched scalar sqrt moment",
+      "center_evaluated": false,
+      "source_and_interpolant_both_use_actual_source": true,
+      "endpoint_checks": {
+        "tail_monotonicity_margin": {
+          "enclosure": "[2.6541847144229083456413941876896983149359202423680885712631159583058023035787942180670562562256493853245557408625551716673962978413214002844756789704023453853867976325740895 +/- 2.00e-153]",
+          "internal_relative_accuracy_bits": 508
+        },
+        "energy_monotonicity_margin": {
+          "enclosure": "[8.9896770832730331663972593297349009727317654430708698329510089728060550759134494831822034556364108009394617251025193762779355173302095671644033568386226230785819200010454122 +/- 4.91e-153]",
+          "internal_relative_accuracy_bits": 508
+        },
+        "scalar_monotonicity_margin": {
+          "enclosure": "[4.7594351974331722919258522732891387704268808450576704770481375292664196458634267528299416866724623877755823973454401495930220373149564774698351838220413159415986733148797107 +/- 2.51e-153]",
+          "internal_relative_accuracy_bits": 508
+        },
+        "physical_shell_check": true
+      },
+      "rho_energy_at_kappa": {
+        "enclosure": "[35.305008740430603936677438357595069504735061220549667869122229728007125488201890851735952576496957404100430522256649753971623532590848098562849270372534036101120972988719257 +/- 1.03e-151]",
+        "internal_relative_accuracy_bits": 506
+      },
+      "rho_scalar_at_sqrt_kappa": {
+        "enclosure": "[42.632454871591435552999095334534356809391868896263738169552571173103993746089575260293157019059578964702744426525938723678754993733485467617536798561698494685725192457563466 +/- 3.57e-151]",
+        "internal_relative_accuracy_bits": 504
+      },
+      "energy_projection_bound": {
+        "enclosure": "[641145383660922724771692990777621400921254244401404701578959023075331487331930427.57601450807491319207184907646155068996525350802929716670010028331700848698579215999588441858 +/- 9.32e-71]",
+        "internal_relative_accuracy_bits": 500
+      },
+      "scalar_projection_bound": {
+        "enclosure": "[4178061087224720779380643894219471657158387018484654299151004906380231578868418020995319448694226099590345839310852253634628238568445148283174472633134391577458165940224.0000 +/- 3.53e+18]",
+        "internal_relative_accuracy_bits": 498
+      },
+      "chosen_projection_bound": "scalar_sqrt",
+      "source_remainder_mass_upper": {
+        "enclosure": "[1.4306068327725762666141991180170345879989997374900094860342833838179100394049419498057795022624340626729173834272757271541163859775025843859600784438280486021492128888676482e+354 +/- 4.15e+203]",
+        "internal_relative_accuracy_bits": 499
+      },
+      "tail_pointwise_bound_at_2C": {
+        "enclosure": "[7.0557901240457505479269008090379048426129723467363293155439804609702109227116451803308491771907748969945037043318702238133650529126089218812646679010618846210957548980348985e+519 +/- 4.61e+369]",
+        "internal_relative_accuracy_bits": 498
+      },
+      "tail_hilbert_bound": {
+        "enclosure": "[1.7283085536080913796467152902639029362374559106083155689418080094356211730119018714072769861011957932742910617910483877592057038260793512342626315530367696518487594506037148e+521 +/- 1.13e+371]",
+        "internal_relative_accuracy_bits": 498
+      },
+      "source_hilbert_bound": {
+        "enclosure": "[7.3019719010724256326561620940467938320527581130912289498925587792100592405998490630018421951434128021947771383600202486095549036594325634100408046278445029496375584837924710e+530 +/- 8.29e+380]",
+        "internal_relative_accuracy_bits": 497
+      },
+      "total_hilbert_error_bound": {
+        "enclosure": "[7.3019719028007341862642534736935091223166610493286848605008743481518672500354702360137440665506897882959729316343113104006032914186382672361201558621071344120124818367520860e+530 +/- 8.29e+380]",
+        "internal_relative_accuracy_bits": 497
+      },
+      "reference_scale_exp_pi_a": {
+        "enclosure": "[5.6304296530144302432178911741679127497146795900958190750308263865609243126643277933535194983979368600678816201488248099713119611112121987005503593904768675757351363575504249e+545 +/- 1.20e+395]",
+        "internal_relative_accuracy_bits": 499
+      },
+      "normalized_tail_bound": {
+        "enclosure": "[3.0695855558425922722949645252282993608373326735529585523501532534857029839047443102340521671108595556080371157694290730166392428004042249524679396522195797688336524414215532e-25 +/- 2.66e-175]",
+        "internal_relative_accuracy_bits": 497
+      },
+      "normalized_source_bound": {
+        "enclosure": "[1.2968764998534493526225589825687174094117480412160751275354024746671104257179184777910911826331499823331352821739645718563516410087629051199427346388404103236730599642603997e-15 +/- 1.75e-165]",
+        "internal_relative_accuracy_bits": 497
+      },
+      "normalized_total_bound": {
+        "enclosure": "[1.2968765001604079082068182097982138619345779772998083948906983299021257510664887761815656136565551990442212377347682834332945483104268293999831571340872043113998867475965400e-15 +/- 1.75e-165]",
+        "internal_relative_accuracy_bits": 497
+      },
+      "requested_fraction": "1/100",
+      "fraction_margin": {
+        "enclosure": "[0.0099999999999987031234998395920917931817902017861380654220227001916051093016700978742489335112238184343863434448009557787622652317165667054516895731706000156563498022823455690 +/- 2.34e-156]",
+        "internal_relative_accuracy_bits": 509
+      },
+      "below_reference_scale": true,
+      "below_requested_fraction": true,
+      "simple_normalized_ceiling": "2e-15",
+      "below_simple_ceiling": true,
+      "log_error_bound_minus_pi_a": {
+        "enclosure": "[-34.278817713724234178585928860205344646110697651869071770602878458896378803023369287012154108476281416830963142607167029825600757501095675397733964401480261012528041487262875 +/- 1.51e-150]",
+        "internal_relative_accuracy_bits": 502
+      }
+    }
+  },
+  "elapsed_seconds": 0.0008379998616874218
+}
