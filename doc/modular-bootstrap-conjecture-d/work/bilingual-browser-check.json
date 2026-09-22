@@ -1,0 +1,210 @@
+{
+  "browser": "installed Google Chrome, headless via Playwright",
+  "checks": {
+    "theorem_language_switch": {
+      "english_to_chinese": true,
+      "target_exists": true,
+      "chinese_to_english": true
+    },
+    "equation_language_switch": {
+      "url": "/zh/sec-repair.html#eq:repair-completion",
+      "preserved": true,
+      "target_exists": true
+    },
+    "chinese_proof": {
+      "caption": "证明 ▼",
+      "initial": "none",
+      "expanded": "block",
+      "keyboard_closed": "none",
+      "keyboard_reopened": true,
+      "aria_expanded": "true"
+    },
+    "shared_lean_source": {
+      "declaration": "ConjectureD.Analytic.PoincareEnergyContinuation.correctedSeedSuperposition_eq_add_scalarMoment",
+      "href_from_chinese": "../source/find/#doc/ConjectureD.Analytic.PoincareEnergyContinuation.correctedSeedSuperposition_eq_add_scalarMoment",
+      "module_path": "/source/module/ConjectureD/Analytic/Poincare/Fourier/PoincareCorrectedSignedFourier.lean.html",
+      "line": "L105",
+      "target_exists": true
+    },
+    "chinese_dependency_graph": {
+      "nodes": 36,
+      "edges": 46,
+      "popup_visible": true,
+      "popup_text": "定理\n5.1\n指定个数的单位原子\n\n设 \n𝐿\n(\n1\n)\n=\n𝑁\n 是正整数，并且存在 \n𝛽\n>\n1\n/\n2\n，使得\n\n只要且在上成立\n𝐿\n(\n𝑝\n)\n≥\n𝛽\nVar\n𝐼\n(\n𝑝\n)\n只要 \ndeg\n⁡\n𝑝\n≤\n𝑘\n 且 \n𝑝\n≥\n0\n 在 \n𝐼\n 上成立\n.\n5.2\n\n则存在 \n𝑥\n1\n,\n…\n,\n𝑥\n𝑁\n∈\n𝐼\n，使得\n\n\n\n∑\n𝑖\n=\n1\n𝑁\n𝑝\n(\n𝑥\n𝑖\n)\n=\n𝐿\n(\n𝑝\n)\n(\nde"
+    },
+    "dependency_graph_language_switch": {
+      "url": "/dep_graph_document.html",
+      "nodes": 36
+    },
+    "mobile_language_navigation": {
+      "viewport": 390,
+      "link_boxes": [
+        {
+          "text": "English",
+          "x": 278.515625,
+          "y": 8,
+          "width": 60.703125,
+          "height": 40,
+          "right": 339.21875
+        },
+        {
+          "text": "中文",
+          "x": 339.21875,
+          "y": 8,
+          "width": 42.78125,
+          "height": 40,
+          "right": 382
+        }
+      ],
+      "within_viewport": true,
+      "touch_target_height_at_least_40": true,
+      "switch_works": true,
+      "document_width": 390
+    },
+    "nested_hosting_prefix": {
+      "prefix": "/publication/conjecture-d/",
+      "language_url": "/publication/conjecture-d/zh/sec-repair.html#eq:repair-completion",
+      "source_url": "/publication/conjecture-d/source/module/ConjectureD/Analytic/Poincare/Fourier/PoincareCorrectedSignedFourier.lean.html#L105",
+      "graph_nodes": 36,
+      "language_keeps_prefix": true,
+      "source_keeps_prefix": true
+    },
+    "mathematics": [
+      {
+        "page": "/index.html",
+        "math_containers": 6,
+        "errors": 0
+      },
+      {
+        "page": "/sec-analysis.html",
+        "math_containers": 222,
+        "errors": 0
+      },
+      {
+        "page": "/sec-initial.html",
+        "math_containers": 195,
+        "errors": 0
+      },
+      {
+        "page": "/sec-iteration.html",
+        "math_containers": 58,
+        "errors": 0
+      },
+      {
+        "page": "/sec-limit.html",
+        "math_containers": 85,
+        "errors": 0
+      },
+      {
+        "page": "/sec-overview.html",
+        "math_containers": 49,
+        "errors": 0
+      },
+      {
+        "page": "/sec-parameter.html",
+        "math_containers": 98,
+        "errors": 0
+      },
+      {
+        "page": "/sec-quadrature.html",
+        "math_containers": 179,
+        "errors": 0
+      },
+      {
+        "page": "/sec-repair.html",
+        "math_containers": 152,
+        "errors": 0
+      },
+      {
+        "page": "/sec-statement.html",
+        "math_containers": 49,
+        "errors": 0
+      },
+      {
+        "page": "/sec-traceability.html",
+        "math_containers": 3,
+        "errors": 0
+      },
+      {
+        "page": "/zh/index.html",
+        "math_containers": 6,
+        "errors": 0
+      },
+      {
+        "page": "/zh/sec-analysis.html",
+        "math_containers": 222,
+        "errors": 0
+      },
+      {
+        "page": "/zh/sec-initial.html",
+        "math_containers": 195,
+        "errors": 0
+      },
+      {
+        "page": "/zh/sec-iteration.html",
+        "math_containers": 58,
+        "errors": 0
+      },
+      {
+        "page": "/zh/sec-limit.html",
+        "math_containers": 85,
+        "errors": 0
+      },
+      {
+        "page": "/zh/sec-overview.html",
+        "math_containers": 49,
+        "errors": 0
+      },
+      {
+        "page": "/zh/sec-parameter.html",
+        "math_containers": 98,
+        "errors": 0
+      },
+      {
+        "page": "/zh/sec-quadrature.html",
+        "math_containers": 179,
+        "errors": 0
+      },
+      {
+        "page": "/zh/sec-repair.html",
+        "math_containers": 152,
+        "errors": 0
+      },
+      {
+        "page": "/zh/sec-statement.html",
+        "math_containers": 49,
+        "errors": 0
+      },
+      {
+        "page": "/zh/sec-traceability.html",
+        "math_containers": 3,
+        "errors": 0
+      }
+    ]
+  },
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ],
+  "page_errors": [],
+  "failed_requests": [],
+  "console_error_detail": [
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 (File not found)",
+      "location": {
+        "url": "http://127.0.0.1:8777/favicon.ico",
+        "line": 0,
+        "column": 0,
+        "lineNumber": 0,
+        "columnNumber": 0
+      }
+    }
+  ],
+  "result": "pass",
+  "note": "The single browser console 404 is the optional /favicon.ico request; all document assets, mathematical rendering and tested navigation passed.",
+  "screenshots": [
+    "work/render/bilingual-chinese-reading.png",
+    "work/render/bilingual-chinese-graph-popup.png",
+    "work/render/bilingual-chinese-mobile.png"
+  ],
+  "temporary_server_stopped": true
+}

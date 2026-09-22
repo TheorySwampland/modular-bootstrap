@@ -12,8 +12,16 @@ Checked on 2026-09-22 against the source baseline recorded in [baseline.json](..
 ## PDF
 
 * pdfLaTeX/latexmk compilation passed. The final log contains no warnings, overfull or underfull boxes, undefined references, or repeated labels.
-* The final PDF has 47 pages, including its title page and two-page table of contents. All pages were rendered with Poppler and visually inspected for clipping, formula overflow, spacing and pagination.
+* The English PDF has 47 pages, including its title page and two-page table of contents. All pages were rendered with Poppler and visually inspected for clipping, formula overflow, spacing and pagination.
 * 137 extractable theorem and equation numbers were compared between the PDF and HTML editions, with no differences.
+
+## Bilingual edition
+
+* The Chinese edition translates the complete abstract, eight main sections and two appendices. A separate bilingual review checked terminology, quantifiers, constants and proof mechanisms; its corrections are incorporated.
+* `make source-check` passes for both languages: 107 Lean declarations and 1,096 mathematical fragments agree, along with labels, references and environment counts. The comparison allows translated text inside formulas and differences in terminal punctuation. Focused checks confirmed that formula changes are detected in inline dollar math, parenthesized math, bracketed displays and equation environments.
+* Both PDF builds pass without final LaTeX warnings. English remains 47 pages; Chinese has 43 pages. All Chinese pages were rendered and visually checked, with detailed inspection of mathematical and Chinese typography. Its Fandol fonts are embedded and supplied by TeX Live. The LaTeX recorder shows the four bundled Yurie packages and no personal TeX input outside the document directory.
+* All 151 labelled section, theorem and equation numbers match between the PDFs. The 137 extractable theorem/equation numbers also match both web editions. [bilingual-check.json](bilingual-check.json) records these results and the PDF hashes.
+* Browser checks exercised bidirectional language switching with theorem and equation anchors, Chinese proof expansion by mouse and keyboard, source navigation, dependency-graph popups, a 390-pixel mobile viewport, and deployment under a nested URL prefix. Across 22 reading pages, all 2,192 mathematical expressions rendered without MathJax or JavaScript errors. The only console 404 was the optional favicon. Detailed results are in [bilingual-browser-check.json](bilingual-browser-check.json).
 
 ## Package portability
 
