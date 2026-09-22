@@ -1,0 +1,278 @@
+#!/usr/bin/env python3
+"""Check blueprint references and build a local browser of their Lean source.
+
+This checks source names and file identity, not Lean elaboration or equivalence
+between the informal statements and their formal counterparts.
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import html
+import json
+from pathlib import Path
+import re
+import subprocess
+import sys
+
+
+DOCUMENT = Path(__file__).resolve().parents[1]
+REPOSITORY = DOCUMENT.parents[1]
+PROJECT = REPOSITORY / "research/modular-bootstrap-conjecture-d-lean-2/output"
+SOURCE = DOCUMENT / "blueprint/src"
+WEB = DOCUMENT / "blueprint/web/source"
+BASELINE = DOCUMENT / "baseline.json"
+
+
+def git(*arguments: str) -> str:
+    return subprocess.check_output(
+        ["git", "-C", str(REPOSITORY), *arguments], text=True
+    ).strip()
+
+
+def source_digest() -> str:
+    """Hash the accepted project's source/configuration, including vendored Lean."""
+    digest = hashlib.sha256()
+    for path in sorted(PROJECT.rglob("*")):
+        relative = path.relative_to(PROJECT)
+        if ".lake" in relative.parts or not path.is_file():
+            continue
+        if path.suffix not in {".lean", ".json", ".toml"} and path.name != "lean-toolchain":
+            continue
+        digest.update(str(relative).encode())
+        digest.update(b"\0")
+        digest.update(path.read_bytes())
+        digest.update(b"\0")
+    return digest.hexdigest()
+
+
+def record_baseline() -> None:
+    relative = PROJECT.relative_to(REPOSITORY).as_posix()
+    baseline = {
+        "project": relative,
+        "repository_commit": git("rev-parse", "HEAD"),
+        "project_tree": git("rev-parse", f"HEAD:{relative}"),
+        "last_project_commit": git("log", "-1", "--format=%H", "--", relative),
+        "lean_toolchain": (PROJECT / "lean-toolchain").read_text().strip(),
+        "source_sha256": source_digest(),
+        "scope": "Source and configuration of the accepted lean-2 output; proof validation is recorded by that research unit.",
+    }
+    if BASELINE.exists():
+        raise RuntimeError("baseline.json already exists; review source changes before replacing it")
+    BASELINE.write_text(json.dumps(baseline, indent=2) + "\n")
+    print(f"Recorded baseline {baseline['last_project_commit'][:12]}")
+
+
+def mask_comments(text: str) -> str:
+    """Preserve line positions while masking Lean's nested block/line comments."""
+    out: list[str] = []
+    position = 0
+    depth = 0
+    string = False
+    while position < len(text):
+        pair = text[position : position + 2]
+        char = text[position]
+        if depth:
+            if pair == "/-":
+                depth += 1
+                out.extend("  ")
+                position += 2
+            elif pair == "-/":
+                depth -= 1
+                out.extend("  ")
+                position += 2
+            else:
+                out.append("\n" if char == "\n" else " ")
+                position += 1
+        elif string:
+            out.append("\n" if char == "\n" else " ")
+            if char == "\\" and position + 1 < len(text):
+                out.append(" ")
+                position += 2
+            else:
+                if char == '"':
+                    string = False
+                position += 1
+        elif pair == "/-":
+            depth = 1
+            out.extend("  ")
+            position += 2
+        elif pair == "--":
+            end = text.find("\n", position)
+            end = len(text) if end < 0 else end
+            out.extend(" " * (end - position))
+            position = end
+        elif char == '"':
+            string = True
+            out.append(" ")
+            position += 1
+        else:
+            out.append(char)
+            position += 1
+    return "".join(out)
+
+
+def declaration_index() -> dict[str, dict[str, object]]:
+    index: dict[str, dict[str, object]] = {}
+    command = re.compile(
+        r"^\s*(?:(?:noncomputable|private|protected|public|unsafe|partial)\s+)*"
+        r"(namespace|section|end|theorem|lemma|def|abbrev|structure|class|opaque|axiom|inductive)"
+        r"(?:[ \t]+([^\s(:=]+))?"
+    )
+    for path in sorted((PROJECT / "ConjectureD").rglob("*.lean")):
+        stack: list[tuple[str, str]] = []
+        for number, line in enumerate(mask_comments(path.read_text()).splitlines(), 1):
+            line = re.sub(r"^\s*(?:@\[[^\]]*\]\s*)+", "", line)
+            match = command.match(line)
+            if not match:
+                continue
+            kind, name = match.groups()
+            if kind in {"namespace", "section"}:
+                stack.append((kind, name or ""))
+                continue
+            if kind == "end":
+                if stack:
+                    stack.pop()
+                continue
+            if not name:
+                continue
+            name = name.split(".{", 1)[0]
+            namespace = ".".join(value for key, value in stack if key == "namespace")
+            full = name.removeprefix("_root_.") if name.startswith("_root_.") else ".".join(filter(None, [namespace, name]))
+            entry = {"file": path.relative_to(PROJECT).as_posix(), "line": number, "kind": kind}
+            if full in index and index[full] != entry:
+                # Private helpers can legitimately repeat across modules; only
+                # public declarations actually requested by the blueprint matter.
+                index[full]["ambiguous"] = True
+            else:
+                index[full] = entry
+    return index
+
+
+def tex_document(path: Path, seen: set[Path] | None = None) -> str:
+    seen = set() if seen is None else seen
+    path = path.resolve()
+    if path in seen:
+        raise RuntimeError(f"Repeated or cyclic TeX input: {path}")
+    seen.add(path)
+    text = path.read_text()
+    text = re.sub(r"(?<!\\)%[^\n]*", "", text)
+    def expand(match: re.Match[str]) -> str:
+        target = SOURCE / match.group(1)
+        if target.suffix != ".tex":
+            target = target.with_suffix(".tex")
+        return tex_document(target, seen)
+    return re.sub(r"\\input\{([^}]+)\}", expand, text)
+
+
+def references() -> tuple[list[str], list[str]]:
+    text = tex_document(SOURCE / "content.tex")
+    names = sorted({
+        name.strip()
+        for group in re.findall(r"\\lean\{([^}]+)\}", text)
+        for name in group.split(",") if name.strip()
+    })
+    labels = re.findall(r"\\label\{([^}]+)\}", text)
+    problems = []
+    for label in sorted(set(labels)):
+        if labels.count(label) > 1:
+            problems.append(f"Duplicate label: {label}")
+    for group in re.findall(r"\\(?:eqref|ref|uses|proves)\{([^}]+)\}", text):
+        for label in group.split(","):
+            if label.strip() not in labels:
+                problems.append(f"Undefined reference: {label.strip()}")
+    return names, sorted(set(problems))
+
+
+STYLE = """
+body{max-width:76rem;margin:2rem auto;padding:0 1.5rem;font:16px/1.55 system-ui;color:#263238;background:#fafafa}
+a{color:#175b91}code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{font-size:13px;overflow-x:auto;background:white;border:1px solid #ddd;padding:1rem}
+.line{display:block;min-height:1.55em}.line:target{background:#fff3b8}.number{display:inline-block;color:#888;min-width:4em;text-align:right;margin-right:1.5em;text-decoration:none;user-select:none}
+.meta{font-size:.9rem;color:#53636c}li{margin:.3rem 0}
+"""
+
+
+def page(title: str, body: str) -> str:
+    return f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{html.escape(title)}</title><style>{STYLE}</style></head><body>{body}</body></html>'
+
+
+def build_browser(selected: dict[str, dict[str, object]], baseline: dict[str, object]) -> None:
+    WEB.mkdir(parents=True, exist_ok=True)
+    for relative in sorted({str(entry["file"]) for entry in selected.values()}):
+        path = PROJECT / relative
+        target = WEB / "module" / (relative + ".html")
+        target.parent.mkdir(parents=True, exist_ok=True)
+        depth = len(Path(relative).parts)
+        back = "../" * depth + "find/"
+        code = "".join(
+            f'<span class="line" id="L{i}"><a class="number" href="#L{i}">{i}</a>{html.escape(line)}</span>'
+            for i, line in enumerate(path.read_text().splitlines(), 1)
+        )
+        target.write_text(page(relative,
+            f'<p><a href="{back}">Declaration index</a></p><h1>{html.escape(relative)}</h1>'
+            f'<p class="meta">Lean {html.escape(str(baseline["lean_toolchain"]))}; source snapshot {str(baseline["source_sha256"])[:16]}.</p>'
+            f'<pre>{code}</pre>'))
+    data = {}
+    for name, entry in selected.items():
+        data[name] = {**entry, "url": f'../module/{entry["file"]}.html#L{entry["line"]}'}
+    (WEB / "decl-data.json").write_text(json.dumps(data, indent=2) + "\n")
+    find = WEB / "find"
+    find.mkdir(exist_ok=True)
+    links = "".join(f'<li><a href="{html.escape(str(entry["url"]))}">{html.escape(name)}</a></li>' for name, entry in data.items())
+    # Embedded data makes both fragment navigation and the index work offline,
+    # without a fetch blocked by a browser's file:// security policy.
+    embedded = json.dumps(data).replace("<", "\\u003c")
+    script = f"""<script>
+const declarationData={embedded};
+function locate(){{
+  const fragment=decodeURIComponent(location.hash.replace(/^#doc\//,''));
+  if(fragment && declarationData[fragment]) location.replace(declarationData[fragment].url);
+  else if(fragment) document.getElementById('status').textContent='Declaration not found: '+fragment;
+}}
+addEventListener('hashchange',locate);locate();
+</script>"""
+    (find / "index.html").write_text(page("Lean declaration index",
+        '<p><a href="../../index.html">Back to the mathematical exposition</a></p>'
+        '<h1>Formal source</h1><p id="status">These links locate the declarations referenced in the exposition. They display the accepted source snapshot; this browser does not run Lean.</p>'
+        f'<ul>{links}</ul>{script}'))
+    (DOCUMENT / "work/decl-map.json").write_text(json.dumps(selected, indent=2) + "\n")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check-only", action="store_true")
+    parser.add_argument("--record-baseline", action="store_true")
+    args = parser.parse_args()
+    if args.record_baseline:
+        record_baseline()
+        return 0
+    baseline = json.loads(BASELINE.read_text())
+    if source_digest() != baseline["source_sha256"]:
+        raise RuntimeError("The Lean source baseline changed. Review and update the exposition before recording a new baseline.")
+    names, problems = references()
+    index = declaration_index()
+    selected = {}
+    for name in names:
+        if name not in index:
+            problems.append(f"Lean declaration not located: {name}")
+        elif index[name].get("ambiguous"):
+            problems.append(f"Lean declaration has ambiguous source locations: {name}")
+        else:
+            selected[name] = index[name]
+    if problems:
+        print("\n".join(problems), file=sys.stderr)
+        return 1
+    if not args.check_only:
+        build_browser(selected, baseline)
+    print(f"Checked {len(names)} Lean declarations, all TeX references, and the unchanged source baseline.")
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        raise SystemExit(main())
+    except (OSError, RuntimeError, subprocess.CalledProcessError) as error:
+        print(error, file=sys.stderr)
+        raise SystemExit(1)

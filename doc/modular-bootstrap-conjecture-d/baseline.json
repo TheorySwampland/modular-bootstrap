@@ -1,0 +1,9 @@
+{
+  "project": "research/modular-bootstrap-conjecture-d-lean-2/output",
+  "repository_commit": "10108e19dab77bfbbe183521474445e665acbdaf",
+  "project_tree": "858df9cafa60a43a5740cb17098335d88c921cba",
+  "last_project_commit": "11f69ee28ab8dc928ab56b9d81ab806f02850e3e",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "source_sha256": "3dd04301bae02824d910987dc62608f8ff28ad7ea26dd62c78072ebcb30db443",
+  "scope": "Source and configuration of the accepted lean-2 output; proof validation is recorded by that research unit."
+}

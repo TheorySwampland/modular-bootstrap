@@ -1,0 +1,15 @@
+body {
+    line-height: 1.6;
+}
+
+.main-text {
+    max-width: 58rem;
+}
+
+.equation, .displaymath {
+    overflow-x: auto;
+}
+
+.lean_decl {
+    overflow-wrap: anywhere;
+}
