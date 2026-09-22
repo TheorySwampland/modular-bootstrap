@@ -1,0 +1,3 @@
+Passed 44 comparisons at 128 bits.
+No new kappa. Conditional all-spin inverse bounds have linear log scale.
+Rates: 12.566370614359172 25.132741228718345
