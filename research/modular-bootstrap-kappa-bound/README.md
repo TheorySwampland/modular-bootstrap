@@ -38,6 +38,10 @@ Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数
 
 热矩可进一步同时修补两个：既可令 v32、v33 均为零，也可把在零点取值为一的 w32、w33 的配对设为同一指定值，补上与真实阈值相关的公共矩。两种选择均与上述增长角向族兼容，总成本率仍低于 −0.05。真实阈值还剩涉及逆算子的外部余项。新的能量分析给出角向修正保持的精确径向下界；新的全带直接场上界也已证明，但仍不足以完成逆能量步骤。
 
+共同值一热窗的修补现已扩展到任意固定数量 p，归一响应矩阵逆只增加 O(a^(p−1)) 成本，仍与增长角向族兼容并保持总成本率低于 −0.05。由此可选取一个趋于无穷的热窗数 p(a)，但尚无明确增长速度。相应的固定尺度限制也已证明：非零普通径向源与固定紧壳层之间有位于 (0,C) 的开能隙时，不可能匹配全部窗口，有限列表的最小成本随数量趋于无穷。两个结论的极限次序不同。
+
+普通矩与平方根矩还使整个直接场在 e = o(a) 的输出区超指数衰减。对真实算子，任意固定有限伴随系数子空间也获得超指数逼近；增长子空间的 Gram 条件及线性自旋区尚未受控。新的商空间谱框架公式保留了尖点谱贡献，明确给出剩余逆能量目标。完整环带余量和真实阈值仍未解决，κ 区间不变。
+
 | 文档 | 职责 |
 | --- | --- |
 | [ENTRY.md](ENTRY.md) | 唯一研究入口：任务目标、交付、权限和工作方式 |
@@ -117,6 +121,10 @@ Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数
 | [output/two-thermal-correction.md](output/two-thermal-correction.md) | 两个热窗的带符号协方差矩阵、公共值一热矩及与增长角向族的联合构造 |
 | [output/weighted-angular-energy.md](output/weighted-angular-energy.md) | 角向修正保持的径向能量下界、实际热残差公式及尚缺的逆算子压缩估计 |
 | [output/weighted-direct-field.md](output/weighted-direct-field.md) | 新加权剖面的完整直接场上界，以及当前逐项绝对值估计的精确局限 |
+| [output/three-thermal-correction.md](output/three-thermal-correction.md) | 任意固定热窗数的精确修补、矩阵退化控制及非定量增长族 |
+| [output/thermal-completeness.md](output/thermal-completeness.md) | 有能隙紧测度的全部热窗分类，以及固定尺度匹配成本发散 |
+| [output/sublinear-output-field.md](output/sublinear-output-field.md) | 线性普通矩匹配使全部次线性输出能区的实际直接场超指数衰减 |
+| [output/constrained-frame-transfer.md](output/constrained-frame-transfer.md) | 真实伴随系数的固定子空间逼近，以及保留尖点谱的商空间逆能量判据 |
 | [output/riesz-residual.md](output/riesz-residual.md) | 实际 Riesz 剖面的遗漏矩、有限全自旋尾界及验证能量下界 |
 | [output/riesz-threshold.md](output/riesz-threshold.md) | 值为一的热窗口、真实阈值能量恒等式与自旋平衡修正限制 |
 | [output/growing-compact-window.md](output/growing-compact-window.md) | 增长阶紧窗的源与尾部精确指数，以及基准能量和远尾预算的不同要求 |
