@@ -31,12 +31,12 @@
 ### modular-bootstrap-conjecture-d-lean-2
 
 * `Program`: 接续旧单元，完成实际反例族与 Conjecture D 否定的形式化。
-* `Status`: 已完成（2026-09-22，goal 为 complete；单元最新提交 `11f69ee`）。三个公开定理均已闭合；CAS 假设已形式化消除，仅依赖 `propext`、`Classical.choice`、`Quot.sound`。隔离源码全量重建通过（5611 jobs），独立复核记录的 `leanchecker --fresh ConjectureD` 完整重放亦通过。见[验证记录](research/modular-bootstrap-conjecture-d-lean-2/work/STATE.md)、[人工核验指南](research/modular-bootstrap-conjecture-d-lean-2/output/HUMAN-REVIEW.md)及[复核报告](sidecar/modular-bootstrap-conjecture-d-lean-2-review.md)。
+* `Status`: 已完成（2026-09-22，goal 为 complete；单元最新提交 `11f69ee`）。三个公开定理均已闭合，仅依赖 `propext`、`Classical.choice`、`Quot.sound`。隔离源码全量重建通过（5611 jobs），独立复核记录的 `leanchecker --fresh ConjectureD` 完整重放亦通过。见[验证记录](research/modular-bootstrap-conjecture-d-lean-2/work/STATE.md)、[人工核验指南](research/modular-bootstrap-conjecture-d-lean-2/output/HUMAN-REVIEW.md)及[复核报告](sidecar/modular-bootstrap-conjecture-d-lean-2-review.md)。
 
 ### modular-bootstrap-conjecture-d-lean-3
 
-* `Program`: 接续 lean-2，形式化 Theorem 2.2 的两类 gap 谱族。
-* `Status`: 进行中（2026-09-23 启动）。见[研究状态](research/modular-bootstrap-conjecture-d-lean-3/work/STATE.md)。
+* `Program`: 接续 lean-2，完成 Theorem 2.2 两类 gap 谱族及 Proposition 2.3 平滑 BTZ 熵的形式化。
+* `Status`: 已完成（2026-09-23；单元最新提交 `c8cc5e4`），独立复核通过。固定 cutoff 下的实际非空谱族及指定 BTZ 系数的全阶一致熵展开已闭合，最终定理仅依赖 `propext`、`Classical.choice`、`Quot.sound`。两库默认增量构建通过（5866 jobs），六个闭包外辅助模块已补查，三个审计入口与 `BTZEntropy` 空环境内核重放通过；原有 `ConjectureD` 的源码和受检产物未变，既有空环境重放证据继续适用。本轮未做洁净全量重建。见[研究状态](research/modular-bootstrap-conjecture-d-lean-3/work/STATE.md)、[Gap 核验指南](research/modular-bootstrap-conjecture-d-lean-3/output/HUMAN-REVIEW.md)、[熵核验指南](research/modular-bootstrap-conjecture-d-lean-3/output/ENTROPY-REVIEW.md)及[复核报告](sidecar/modular-bootstrap-conjecture-d-lean-3-review.md)。
 
 ### modular-bootstrap-kappa-bound
 
