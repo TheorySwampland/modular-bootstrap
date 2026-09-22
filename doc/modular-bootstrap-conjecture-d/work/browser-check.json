@@ -1,0 +1,23 @@
+{
+  "mathematics": {
+    "typeset": 152,
+    "errors": 0
+  },
+  "proof": {
+    "collapsed": "none",
+    "expanded": "block"
+  },
+  "sourceLink": "http://127.0.0.1:8765/source/find/#doc/ConjectureD.Analytic.PoincareEnergyContinuation.correctedSeedSuperposition_eq_add_scalarMoment",
+  "source": {
+    "path": "/source/module/ConjectureD/Analytic/Poincare/Fourier/PoincareCorrectedSignedFourier.lean.html",
+    "line": "#L105",
+    "target": true
+  },
+  "graph": {
+    "nodes": 36,
+    "edges": 46
+  },
+  "graphModal": [
+    "lem:quad-unit-nodes_modal"
+  ]
+}
