@@ -1,0 +1,242 @@
+\section{The two gap families at the prescribed charges}
+\label{sec:gap-family}
+
+The integer model has established the analytic mechanism: prepare a modular reference, replace its continuum by unit nodes, and let the unprocessed tail escape to infinity. Theorem~\ref{thm:gap-families} requires three additional controls. The charge must run through the exact prescribed sequence; the first primary must be unique and have multiplicity one; and its shifted energy must be independently movable all the way to zero. We now supply these controls while retaining the same local repair and convergence arguments.
+
+Throughout this section, $E=\Delta-a$ remains the shifted energy used in the preceding sections. Thus the cylinder energy is $E_{\mathrm{cyl}}=E-1/12$. A marker at $E=0$ is allowed by the pure condition $E\geq|J|$ and is not the vacuum.
+
+\subsection{Real charge and integer bookkeeping}
+
+Take the charge parameter exactly as prescribed:
+\begin{equation}
+  a=a_K=\frac{100K}{31},\qquad c=c_K=12a_K+1.
+  \label{eq:family-exact-charge}
+\end{equation}
+Neither quantity is rounded. For a chosen positive real ratio $\kappa$, put $b=\kappa a$. The reference continuum is cleared below $b$; initially its marker is also at $b$. The initial processing endpoint and moment degree are now
+\begin{equation}
+  U=\frac{a}{s^2},\qquad
+  k_{\mathrm{init}}=\left\lfloor\frac{a}{s}\right\rfloor,
+  \qquad B_0=2U+4,
+  \label{eq:family-initial-scale}
+\end{equation}
+where the integer $s$ is fixed before $\kappa$ and $K$. The floor only counts how many moments are imposed. It does not quantize any physical energy.
+
+For $a/s\geq2$, the elementary floor bounds give
+\begin{equation}
+  \frac{a}{2s}\leq k_{\mathrm{init}}\leq\frac{a}{s}
+  =\sqrt{aU},\qquad
+  U\leq\frac{2k_{\mathrm{init}}}{s},\qquad
+  B_0\leq\frac{12k_{\mathrm{init}}}{s}\quad(U\geq1).
+  \label{eq:family-floor-bound}
+\end{equation}
+The exact exponent identity of the integer model is therefore replaced by bounds differing only by fixed factors. Both the positive moment reserve and the exponentially small repair estimate tolerate these factors.
+
+Let $R_0>3$ be the fixed radius entering the reference estimate. We process every integer spin with $|J|\leq R_0b$ and start the subsequent integer layers at
+\begin{equation}
+  T=\lfloor R_0b\rfloor.
+  \label{eq:family-first-layer}
+\end{equation}
+The spin window and the layer index are bookkeeping choices; the endpoint $R_0b$ can be any real number. When $b\geq1$, the inequalities $\lfloor R_0b\rfloor>R_0b-1>b$ ensure that the first tail layer lies strictly above the marker. For $R_0b\geq2$ we also have
+\begin{equation}
+  T\geq\frac{R_0b}{2}=\frac{R_0\kappa}{2}a.
+  \label{eq:family-tail-ray}
+\end{equation}
+This is the positive-ray lower bound needed to control all unbounded tail energies at once.
+
+The fixed tail multiplier from Lemma~\ref{lem:tail-cell-budget} is denoted by $K_{\mathrm{tail}}$, independently of the family index $K$. At layer $m$, its real-charge version uses
+\begin{equation}
+  k_m=K_{\mathrm{tail}}\bigl(\lceil a\rceil+m+1\bigr).
+  \label{eq:family-tail-degree}
+\end{equation}
+For a cell with $m\leq L<m+1$ and $a\geq1$,
+\begin{equation}
+  K_{\mathrm{tail}}(a+L)\leq k_m,\qquad
+  k_m+1\leq3(K_{\mathrm{tail}}+1)(a+L).
+  \label{eq:family-tail-degree-bound}
+\end{equation}
+Rounding upward preserves the lower bound needed for exponential cancellation, while the linear upper bound preserves the polynomial moment cost. The short-cell reserve of Lemma~\ref{lem:quad-tail} consequently applies to real $a$, uniformly for $L\geq ta$, for each fixed $t>0$. Its large-$a$ threshold can depend on $t$. Equation~\eqref{eq:family-tail-ray} supplies $t=R_0\kappa/2$ for the entire tail of a fixed proportional family. This explains why arbitrarily small positive $\kappa$ is permitted, although the charge threshold can grow as $\kappa$ decreases.
+
+\subsection{Keeping exactly one state at the first level}
+
+Allow the marker energy to be any $\delta$ with $0\leq\delta\leq b$. In the proportional case it will equal $b$; in the fixed-gap case it will remain fixed as $b$ grows.
+
+\begin{lemma}[An isolated unit marker]
+  \label{lem:family-unit-marker}
+  \lean{ConjectureD.Construction.realInitialRepairState_node_position_strict,ConjectureD.Construction.RealTailLocalData.scheduledAbsoluteLayerBlock_strict,ConjectureD.Construction.PermanentSpectrumData.hasUnitScalarGap,ConjectureD.nodeSpectrum_hasUnitScalarGap}
+  \uses{lem:quad-unit-nodes,lem:permanent-spectrum}
+  \leanok
+  Suppose the initial cells have left endpoints $\max(b,|J|)$, their nodes lie strictly inside the cells, and the tail starts at an integer $T>b$. Retain one marker at $(E,J)=(\delta,0)$, where $0\leq\delta\leq b$. Then the permanent spectrum has the unique first primary
+  \begin{equation}
+    (h,\bar h)=\left(\frac{a+\delta}{2},\frac{a+\delta}{2}\right),
+    \qquad d_{h,\bar h}=1,
+    \qquad \Delta_1=a+\delta.
+    \label{eq:family-unit-first-state}
+  \end{equation}
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  Lemma~\ref{lem:quad-unit-nodes} gives strict interior nodes in the square-root coordinate. Since $E=|J|+x^2$ is strictly increasing for $x\geq0$, every initial node has $E>\max(b,|J|)\geq\delta$. Every tail node satisfies $E\geq m\geq T>b\geq\delta$. Thus the marker is the only node occurrence at shifted energy $\delta$.
+
+  Local finiteness gives a finite number of occurrences at each pair of conformal weights. Their number is the actual multiplicity used in the character sum. If an occurrence has the marker's conformal weights, it also has its energy and spin, so it must be the marker itself. This fiber therefore has exactly one element. The same strict inequalities exclude every other pair of weights from the first dimension. This establishes uniqueness and multiplicity one without imposing either property after regrouping the nodes.
+\end{proof}
+
+Strict interior placement is the extra point needed beyond a merely attained lower bound. Midpoint quantiles in the quadrature proof have parameters strictly between zero and one, so the required strictness is already available in the actual node construction; no perturbation of the moment-matched nodes is needed.
+
+\subsection{A fixed interval of proportional gaps}
+
+The order of choosing constants matters. A separate construction for each reciprocal integer ratio would not give every real $\kappa$ in one interval. We need to fix the analytic constants first and leave only the sufficiently large charge threshold dependent on $\kappa$.
+
+\begin{lemma}[Proportional initialization and completion]
+  \label{lem:family-proportional}
+  \lean{ConjectureD.Construction.exists_proportional_initial_data,ConjectureD.Construction.proportionalParameter_negative_exponent_le,ConjectureD.Construction.exists_proportionalInitialRepair_budget_ratio,ConjectureD.Construction.proportionalDegree,ConjectureD.Construction.realTailMomentDegree,ConjectureD.Construction.ray_le_floor_layerStart,ConjectureD.Construction.realTailLocalData,ConjectureD.Construction.exists_spectrum_of_marker_initial_cells}
+  \uses{lem:initial-reference-bound,lem:initial-cell,lem:repair-exterior,lem:tail-cell-budget,lem:family-unit-marker,lem:modular-limit}
+  \leanok
+  There exist fixed positive integers $R,s$ and
+  \begin{equation}
+    \kappa_0=\frac{1}{4Rs^2}>0
+    \label{eq:family-kappa-interval}
+  \end{equation}
+  such that, for every real $0<\kappa<\kappa_0$ and every sufficiently large integer $K$, the exact charge $c_K$ admits a pure admissible spectrum whose unique first primary is a unit scalar at $E=\kappa a_K$.
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  Denote by $C_-$ the fixed constant in the exponential bound for the negative part of the initial reference. Choose $R$ so that $R\geq16R_0$ and $C_-\leq\sqrt R$. Independently fix $K_{\mathrm{tail}}$ by Lemma~\ref{lem:tail-cell-budget}. We will then fix $s\geq11$ large enough for the initial repair budget, before choosing $\kappa$.
+
+  For any $0<\kappa<1/(4Rs^2)$, the scales in~\eqref{eq:family-initial-scale} satisfy
+  \begin{equation}
+    b\leq\frac{U}{4R},\qquad
+    R_0b\leq\frac{U}{16},\qquad
+    C_-\sqrt{ab}\leq\frac{a}{2s}\leq k_{\mathrm{init}}\leq\sqrt{aU}.
+    \label{eq:family-initial-reserve}
+  \end{equation}
+  These are precisely the geometric and exponential comparisons behind the initial signed quadrature. The negative variation has a polynomial prefactor times $e^{C_-\sqrt{ab}}$; the polynomial test can add the factor $6^{k_{\mathrm{init}}}$. Their combined exponential rate is at most $1+\log6$ per moment. The positive interval near $U$ contributes on the scale $e^{4\sqrt{aU}}$, at least $e^{4k_{\mathrm{init}}}$. Since $1+\log6<4$, sufficiently large degree gives strict positivity and the reserve required by Lemma~\ref{lem:quad-signed}. Increasing $K$ also supplies $b\geq1$, the reference threshold, and a large processing interval. Each spin $|J|\leq R_0b$ therefore has an actual unit-node cell from $\max(b,|J|)$ to some $V_J\in[U,U+1]$.
+
+  To see that one $s$ works for all these ratios, set $Q=U/b=1/(\kappa s^2)$ only for this estimate. The total initial exterior error, divided by $H_a(e)$, is bounded by
+  \begin{equation}
+    A_Q(1+a+B_0)^{11}
+    \exp\bigl(C_1k_{\mathrm{init}}+C_2B_0\bigr)
+    \rho^{-k_{\mathrm{init}}},
+    \qquad \rho=\frac{s}{100\sqrt2}.
+    \label{eq:family-initial-budget}
+  \end{equation}
+  The compact-mass estimate is organized so that $C_1,C_2$ are independent of $Q$; only the coefficient $A_Q$ depends on it. The power eleven includes the number of initial spin rows, bounded by $10(1+a)$. In obtaining this bound one uses $\sqrt{aU}\leq2k_{\mathrm{init}}$, rather than equality as in the integer model.
+
+  Fix $s$ sufficiently large that $\rho\geq2$ and $\log\rho\geq C_1+12C_2/s+1$. Equation~\eqref{eq:family-floor-bound} then bounds~\eqref{eq:family-initial-budget} by $A_Q(1+a+B_0)^{11}e^{-k_{\mathrm{init}}}$. For each fixed $\kappa$, this tends to zero as $K\to\infty$, so the total cost is at most $1/8$. This step explains the quantifiers: the coefficient may require a larger $K_0(\kappa)$, but it does not require changing $s$ or shrinking the already chosen interval.
+
+  All initial repairs use $B_0=2U+4$, above every initial cell. Their exact low-energy action gives one finite state whose continuum vanishes below its row fronts. For processed spins the front is $V_J\geq U\geq R_0b$; for unprocessed spins it is $|J|>R_0b$. Hence the same state meets the lower front bound $\max(T,|J|)$. The reference error $H_a/2$ and the initial cost $H_a/8$ give the initial $5H_a/8$ estimate on every remaining row. The complete modular function still has exactly the reference output plus these actual finite corrections.
+
+  Use~\eqref{eq:family-tail-ray} and increase $K_0(\kappa)$ once more to reach the real-charge tail threshold for $t=R_0\kappa/2$. The degrees~\eqref{eq:family-tail-degree} now provide actual cells and the same slot budgets at every later layer. The finite-state induction of Section~\ref{sec:iteration} preserves the envelope and advances every front. The permanent prefixes are the marker plus the very same initial and emitted node lists. Their thermal sums obey Lemma~\ref{lem:thermal-node-sum}; the continuum remainder is bounded by the vanishing tail in~\eqref{eq:vanishing-continuum-tail}. Thus the complete modular functions converge to the character numerator of this spectrum. Passing the $S$ and $T$ identities to this limit proves its full admissibility. Finally, $T>b$ and Lemma~\ref{lem:family-unit-marker} give the asserted first primary with $\delta=b$.
+\end{proof}
+
+No step selects a divisibility subsequence of~\eqref{eq:family-exact-charge}. For fixed $s$ and $\kappa>0$, the quantities $a_K$, $b_K$, and $k_{\mathrm{init}}$ all tend to infinity. Taking the maximum of the finitely many required lower bounds gives one threshold valid for every later integer $K$.
+
+\subsection{Moving the marker while keeping a large clearing band}
+
+For a fixed gap $\delta$, using $b=\delta$ would remove the growing energy scale that supplies the initial and tail reserves. The useful separation is to keep a growing clearing cutoff $b$ and to place the distinguished scalar at $0\leq\delta\leq b$. We implement this separation by an exact modular transfer of the old marker.
+
+Let $F^{\mathrm{ref}}_{a,b}$ be the marker reference of Section~\ref{sec:initial}. Introduce the signed input in the scalar row
+\begin{equation}
+  \nu_0=
+  \begin{cases}
+    \delta_{\delta}-\delta_b,&\delta>0,\\
+    -\delta_b,&\delta=0,
+  \end{cases}
+  \qquad \nu_J=0\quad(J\ne0).
+  \label{eq:family-marker-transfer}
+\end{equation}
+Here $\delta_u$ denotes a Dirac measure at energy $u$, while the un-subscripted $\delta$ is the prescribed gap. Only positive-energy atoms enter the ordinary input. Its variation is at most two, uniformly over $0\leq\delta\leq b$.
+
+\begin{lemma}[Exact transfer, including the zero endpoint]
+  \label{lem:family-marker-transfer}
+  \lean{ConjectureD.Construction.fixedCutoffMarkerTransfer_threshold,ConjectureD.Construction.fixedCutoffMarkerRepairInput_threshold,ConjectureD.Construction.fixedCutoffMarkerRepairThermalMeasure_restrict_below,ConjectureD.Construction.fixedCutoffReferenceThermalMeasure_zero_gap,ConjectureD.Construction.fixedCutoffReferenceThermalMeasure_eq_marker_add_density,ConjectureD.Construction.hasSum_fixedCutoffReferenceSeed_thermalMeasure}
+  \uses{lem:repair-completion,lem:repair-local,lem:initial-reference}
+  \leanok
+  For $a\geq2$, $b\geq1$, and $0\leq\delta\leq b$, there is a modular reference with the same single vacuum, exactly one scalar atom of coefficient one at $E=\delta$, and a signed continuum vanishing below $\max(b,|J|)$ in every spin row. Its complete Fourier--Laplace output is
+  \begin{equation}
+    \begin{aligned}
+      F^{\mathrm{ref}}_{a,b,\delta}(x+iy)
+      ={}&\sqrt y\left(
+        e^{2\pi ay}|1-e^{2\pi i(x+iy)}|^2+e^{-2\pi y\delta}
+      \right)\\
+      &+\sqrt y\sum_{J\in\mathbb Z}e^{2\pi iJx}
+        \int e^{-2\pi yE}q_{a,b,\delta,J}(E)\,\mathrm{d}\omega_J(E).
+    \end{aligned}
+    \label{eq:family-independent-reference}
+  \end{equation}
+  The integral and spin sum are absolutely convergent at every $y>0$.
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  Repair the input~\eqref{eq:family-marker-transfer} at cutoff $2b$. Both positive-energy atoms lie strictly below this cutoff, including the atom removed at $b$. The inverse removes the unwanted low-band continuum. The input inside the completion is still $\nu-\mu+\mathfrak a(\mu)\theta_{2b}$, whose threshold functional is $\mathfrak a(\nu)$ because $\mathfrak a(\theta_{2b})=1$. This calculation does not require zero input mass: that hypothesis in Lemma~\ref{lem:repair-local} was used only to make the preserved threshold vanish. Here the repaired input instead has threshold coefficient
+  \begin{equation}
+    \mathfrak a(\nu)=-\nu_0(\mathbb R)
+    =\begin{cases}0,&\delta>0,\\1,&\delta=0.\end{cases}
+    \label{eq:family-transfer-threshold}
+  \end{equation}
+  For $\delta>0$, the ordinary output below $2b$ is the requested difference $\delta_{(\delta,0)}-\delta_{(b,0)}$, with no threshold atom. For $\delta=0$, the ordinary input removes the old marker and the preserved threshold coefficient supplies a unit atom at the origin. In both cases the complete low-energy output is exactly the same marker difference, now including its zero endpoint.
+
+  Add this complete modular correction to $F^{\mathrm{ref}}_{a,b}$. The atom at $b$ cancels and the atom at $\delta$ remains. The original continuum was zero below $b$, and the transfer's continuum is zero below $2b$, so the new continuum is still zero below $b$. There is no atom at the gluing boundary $2b$. Above it, use the actual exterior density of the repair, including its anchor band $[4b,6b]$, and add it to the original density. This gives the full measure identity, rather than only an identity of atomic coefficients.
+
+  The Fourier--Laplace formula for this sum gives~\eqref{eq:family-independent-reference}. In particular, at $\delta=0$ its scalar thermal measure assigns mass one to $\{0\}$ for every positive temperature. The endpoint has been constructed directly; no limit of spectra as $\delta\downarrow0$ is used.
+\end{proof}
+
+The threshold coefficient is essential here. The zero-mass repairs used later to discretize the continuum have vanishing threshold contribution, but the transfer input at $\delta=0$ deliberately has mass $-1$. Its threshold output is the desired first primary. Its weights are $h=\bar h=a/2>0$, whereas the separately retained vacuum has weights $(0,0)$. Its cylinder energy is $-1/12$.
+
+\subsection{The fixed-gap construction}
+
+\begin{lemma}[A prescribed nonnegative gap]
+  \label{lem:family-fixed}
+  \lean{ConjectureD.Construction.fixedCutoffReferenceDensity_uniform_error,ConjectureD.Construction.exists_fixedCutoff_initial_data,ConjectureD.Construction.exists_spectrum_of_fixedCutoff_initial_cells,ConjectureD.Construction.RealTailLocalData.permanentSpectrumData_pureAdmissible_and_hasUnitScalarGap}
+  \uses{lem:family-marker-transfer,lem:family-proportional,lem:family-unit-marker,lem:modular-limit}
+  \leanok
+  For every fixed real $\delta\geq0$, every sufficiently large integer $K$ admits a pure admissible spectrum at $c_K$ whose unique first primary is a unit scalar at $E=\delta$.
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  First control the new reference before selecting $\delta$. The transfer input has variation at most two and support in $[0,b]$. Its inverse and anchor estimates are therefore uniform in the prescribed marker position. They add fixed exponential constants to the original compact-mass and negative-variation bounds. Above an enlarged reference radius $R_0b$, with $R_0>6$ fixed, the new density satisfies
+  \begin{equation}
+    |q_{a,b,\delta,J}(E)-q^{(1)}_{a,J}(E)|
+      \leq\frac12 H_a(E),
+    \qquad E\geq\max(R_0b,|J|),
+    \label{eq:family-fixed-reference-bound}
+  \end{equation}
+  for sufficiently large $b\leq a$, uniformly over $0\leq\delta\leq b$. The enlargement places the comparison beyond the transfer's entire anchor band. Thus the reference still supplies exactly the positive vacuum growth and compact negative-mass control needed for initial signed quadrature.
+
+  Choose fixed $R,s$ using these enlarged constants. The initial budget again has the form~\eqref{eq:family-initial-budget}: the exponential rates are independent of $Q=U/b$, while its coefficient may depend on $Q$. Fix $s$ for the logarithmic gain and obtain an interval $0<\kappa<\kappa_0=1/(4Rs^2)$. These auxiliary constants need not equal those in the proportional construction. Select once and for all $\kappa=\kappa_0/2$, and put $b_K=\kappa a_K$. For the given $\delta$, increase the charge threshold until $\delta\leq b_K$ and all reference, moment, and budget thresholds hold. This is possible even at $\delta=0$, because the growing scale is $b_K$, independently of the marker.
+
+  Use the actual density from~\eqref{eq:family-independent-reference} in every initial cell. The comparisons~\eqref{eq:family-initial-reserve} give its moment reserve; strict unit-node quadrature replaces each cell; and the summed initial exterior cost is at most $H_a/8$. The resulting finite state retains the marker at $\delta$, has initial nodes strictly above $b_K$, and has the same $5H_a/8$ error and lower-front invariant as before. The exact output identity is inherited from the new modular reference, so the chosen atom list and the modular function remain parts of the same construction.
+
+  Take $T=\lfloor R_0b_K\rfloor>b_K\geq\delta$ and use the positive ray $t=R_0\kappa/2$. The real-charge tail construction with~\eqref{eq:family-tail-degree} gives every later cell and the summable slot budgets. Initial and tail discretization residuals match their zeroth moments, so none changes the threshold atom constructed above. The thermal envelope, disjoint-cell estimate, and escaping remainder identify the limit with the permanent spectrum's character numerator, exactly as in Section~\ref{sec:limit}. This proves local finiteness, positive integer multiplicity, thermal convergence, the physical cone, and full modular invariance for the same spectrum. Lemma~\ref{lem:family-unit-marker} gives the unique unit scalar at its first level.
+\end{proof}
+
+The fixed quantity in this construction is the final gap $\delta$; the cleared band $b_K$ grows linearly with $a_K$. The theorem requires a threshold for each fixed $\delta$. We do not need a common threshold for every marker in a separately prescribed finite interval, or a continuous choice of spectra as the marker moves.
+
+\subsection{Forming the families and taking the limits}
+
+\begin{proof}[Proof of Theorem~\ref{thm:gap-families}]
+  \proves{thm:gap-families}
+  \lean{ConjectureD.proportionalGapFamilyExists,ConjectureD.fixedGapFamilyExists,ConjectureD.exists_gapFamily_of_eventually_realizesGap,ConjectureD.tendsto_proportionalGap_dimension_ratio,ConjectureD.tendsto_fixedGap_ratio_zero}
+  \uses{lem:family-proportional,lem:family-fixed}
+  \leanok
+  For each $0<\kappa<\kappa_0$, Lemma~\ref{lem:family-proportional} gives a spectrum at every $K\geq K_0(\kappa)$. Choose one such spectrum for each index. Any finite prefix can be filled arbitrarily, since neither eventual admissibility nor a limit depends on that prefix. Its attained first dimension satisfies the exact identity
+  \begin{equation}
+    \frac{\Delta_1}{c_K}
+      =\frac{(1+\kappa)a_K}{12a_K+1}
+      =\frac{1+\kappa}{12+1/a_K}
+      \longrightarrow\frac{1+\kappa}{12}>\frac1{12}.
+    \label{eq:family-proportional-limit}
+  \end{equation}
+  Here $a_K=100K/31\to\infty$, and the attained minimum agrees with the infimum defining $\Delta_1$.
+
+  For each fixed $\delta\geq0$, Lemma~\ref{lem:family-fixed} supplies the second total family by the same selection after its threshold. Its first shifted energy is eventually exactly $\delta$, so
+  \begin{equation}
+    E_1=\Delta_1-a_K=\delta\longrightarrow\delta,
+    \qquad \frac{E_1}{a_K}=\frac{\delta}{a_K}\longrightarrow0.
+    \label{eq:family-fixed-limit}
+  \end{equation}
+  The first-state properties and complete admissibility hold at every index beyond the relevant threshold, including the zero-gap endpoint. These are both parts of the theorem.
+\end{proof}

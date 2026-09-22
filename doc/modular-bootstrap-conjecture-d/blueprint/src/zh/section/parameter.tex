@@ -1,6 +1,8 @@
 \section{统一选择整族参数}
 \label{sec:parameter}
 
+我们先为定理~\ref{thm:counterexample-family}~的整数模型安排各项估计。第~\ref{sec:gap-family}~节再将中心荷与谱隙保留为精确实参数，只对辅助矩次数和第一个整数层作取整。
+
 构造中有两个相互制约的要求。匹配的矩越多，修正误差就越小，且随匹配矩的个数呈指数衰减；但要求匹配更多矩，也会增加用正的单位原子测度表示符号密度的难度。真空密度足够大，使我们能够同时满足这两个要求。本节按适当顺序选取常数，使上述结论在整个无穷构造中统一成立。
 
 参考构造先固定一个整数 $R_0>3$，并从 $T=R_0b$ 开始与真空密度作统一比较。记其负质量上界中的固定常数为 $C_N$。选取整数 $R$，使得
@@ -9,7 +11,7 @@
   \qquad C_N\leq\sqrt{R}.
   \label{eq:radius-choice}
 \end{equation}
-尾部矩次数的倍数 $K$ 由下文固定的修正估计决定；特别地，它不依赖随后选取的比值 $s$。取充分大的整数 $s$ 后，令
+尾部矩次数的倍数 $K_{\mathrm{tail}}$ 由下文固定的修正估计决定；特别地，它不依赖随后选取的比值 $s$。取充分大的整数 $s$ 后，令
 \begin{equation}
   M=Rs^2>100,
   \qquad a=Mn,
@@ -65,7 +67,7 @@
 
 在尾部的第 $m\geq T$ 层，取矩次数
 \begin{equation}
-  k_m=K(a+m+1).
+  k_m=K_{\mathrm{tail}}(a+m+1).
   \label{eq:tail-degree}
 \end{equation}
 只要当前连续部分满足 $|q_J-q^{(1)}_{a,J}|\leq H_a$，引理~\ref{lem:quad-tail} 就给出短区间单元上的构造。关键在于，该引理对整条半直线统一成立：在参数族~\eqref{eq:integer-parameter} 中，比值 $T/a=R_0/M$ 是固定的正数。因此，引理给出一个关于 $n$ 的共同阈值，能同时适用于所有层 $m\geq T$、所有端点 $L\in[m,m+1)$ 以及所有自旋 $|J|\leq L$。这一结论所涵盖的能量没有上界。
@@ -75,7 +77,7 @@
   8\sqrt{aL}-7\sqrt{a(L+1)}\geq\frac12\sqrt{aL}
   \qquad(L\geq10).
 \end{equation}
-如引理~\ref{lem:quad-tail} 所证，这一差距能对所有 $L\geq T$ 统一吸收矩次数 $k_m$ 所带来的多项式损失。因此，在 $s$ 之前固定 $K$ 并无障碍：两者固定后，只需增大 $n$，即可在此后的每个区间单元上获得所需的矩余量。
+如引理~\ref{lem:quad-tail} 所证，这一差距能对所有 $L\geq T$ 统一吸收矩次数 $k_m$ 所带来的多项式损失。因此，在 $s$ 之前固定 $K_{\mathrm{tail}}$ 并无障碍：两者固定后，只需增大 $n$，即可在此后的每个区间单元上获得所需的矩余量。
 
 \subsection{控制每次尾部修正的代价}
 
@@ -96,7 +98,7 @@
   \lean{ConjectureD.Construction.TailCell.exteriorNumerator_le_slotBudget,ConjectureD.Construction.canonicalTailMomentMultiplier_budget,ConjectureD.Construction.exists_canonical_scheduled_tail_cell}
   \uses{lem:repair-exterior,lem:quad-tail}
   \leanok
-  存在一个固定正整数 $K$，使每个选定的尾部区间单元，其完整外部修正的分子均满足
+  存在一个固定正整数 $K_{\mathrm{tail}}$，使每个选定的尾部区间单元，其完整外部修正的分子均满足
   \begin{equation}
     |q_{\mathcal D_{B_m}[\nu],j}(e)|
     \leq\epsilon_m H_a(e),
@@ -105,7 +107,7 @@
     \epsilon_m=\frac{1}{512(2m+1)(m+1)(m+2)}.
     \label{eq:slot-budget}
   \end{equation}
-  $K$ 的这一选取与 $R,s,n$ 无关。
+  $K_{\mathrm{tail}}$ 的这一选取与 $R,s,n$ 无关。
 \end{lemma}
 
 \begin{proof}
@@ -119,9 +121,9 @@
   由于 $U\leq a$，有 $B_m\leq4(a+m+1)$。此外，对 $e\geq1$，关于 $e$ 的多项式因子可以吸收到 $\exp(4\sqrt e)$ 中，代价仅为一个关于 $B_m$ 的指数因子。当 $a\geq100$ 时，不等式 $4\pi+4\leq7\sqrt a$ 成立，因而输出能量所带来的其余增长均可吸收到 $H_a(e)$ 中。结合式~\eqref{eq:tail-residual-variation}，可得某个固定常数 $C_*>0$，使
   \begin{equation}
     \frac{|q_{\mathcal D_{B_m}[\nu],j}(e)|}{H_a(e)}
-    \leq\exp\bigl((C_*-K\log2)(a+m+1)\bigr).
+    \leq\exp\bigl((C_*-K_{\mathrm{tail}}\log2)(a+m+1)\bigr).
   \end{equation}
-  选取 $K$ 使 $K\log2\geq C_*+16$。最后，由
+  选取 $K_{\mathrm{tail}}$ 使 $K_{\mathrm{tail}}\log2\geq C_*+16$。最后，由
   \begin{equation}
     512(2m+1)(m+1)(m+2)\leq\exp(16(m+1))
   \end{equation}
@@ -138,5 +140,5 @@
 
 \begin{proof}
   \leanok
-  按式~\eqref{eq:radius-choice} 固定 $R$，再按引理~\ref{lem:tail-cell-budget} 固定 $K$。选取充分大的 $s$，使初始误差估计获得所需的对数增益，并满足 $M>100$。这些常数固定后，初始矩余量、初始误差估计、参考密度比较以及引理~\ref{lem:quad-tail} 都只要求 $n$ 大于各自的某个下界。取这有限多个下界的最大值，并在必要时增大它，以确保 $n\geq1$、$a\geq100$ 和 $T\geq10$。如此选取后，结论对所有更大的 $n$ 和之后的每一层 $m$ 都成立。
+  按式~\eqref{eq:radius-choice} 固定 $R$，再按引理~\ref{lem:tail-cell-budget} 固定 $K_{\mathrm{tail}}$。选取充分大的 $s$，使初始误差估计获得所需的对数增益，并满足 $M>100$。这些常数固定后，初始矩余量、初始误差估计、参考密度比较以及引理~\ref{lem:quad-tail} 都只要求 $n$ 大于各自的某个下界。取这有限多个下界的最大值，并在必要时增大它，以确保 $n\geq1$、$a\geq100$ 和 $T\geq10$。如此选取后，结论对所有更大的 $n$ 和之后的每一层 $m$ 都成立。
 \end{proof}

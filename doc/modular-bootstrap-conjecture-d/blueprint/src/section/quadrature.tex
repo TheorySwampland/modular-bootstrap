@@ -25,7 +25,7 @@ Thus variation measures how much a test polynomial changes along the interval, i
 
 \begin{theorem}[Prescribed number of unit atoms]
 \label{lem:quad-unit-nodes}
-\lean{ConjectureD.Quadrature.exists_unit_nodes_of_variation_reserve}
+\lean{ConjectureD.Quadrature.exists_interior_unit_nodes_of_variation_reserve}
 \leanok
 Suppose $\mathcal{L}(1)=N$ is a positive integer and, for some $\beta>1/2$,
 \begin{equation}
@@ -33,7 +33,7 @@ Suppose $\mathcal{L}(1)=N$ is a positive integer and, for some $\beta>1/2$,
   \qquad\text{whenever }\deg p\leq k\text{ and }p\geq0\text{ on }I.
   \label{eq:quad-reserve}
 \end{equation}
-Then there exist $x_1,\ldots,x_N\in I$ such that
+Then there exist $x_1,\ldots,x_N\in(u,v)$ such that
 \begin{equation}
   \sum_{i=1}^{N}p(x_i)=\mathcal{L}(p)
   \qquad(\deg p\leq k).
@@ -160,7 +160,7 @@ Choose the midpoint of each of the $N$ equal probability bins:
   \qquad 1\leq i\leq N.
   \label{eq:quad-quantile}
 \end{equation}
-Joint continuity and positivity on the compact set $D\times I$ make these nodes continuous in $z$.
+Joint continuity and positivity on the compact set $D\times I$ make these nodes continuous in $z$. Since $0<(i-1/2)/N<1$, each quantile lies strictly inside $(u,v)$. This strictness keeps replacement states away from the prescribed first level.
 
 \begin{lemma}[Midpoint quantile error]
 \label{lem:quad-midpoint}
@@ -190,7 +190,7 @@ Adding the bins yields \eqref{eq:quad-midpoint-error}, since a monotone change o
   \leanok
 \proves{lem:quad-unit-nodes}
 \uses{lem:quad-interior,lem:quad-density,lem:quad-midpoint}
-For $k=0$, place all $N$ nodes anywhere in $I$.
+For $k=0$, place all $N$ nodes anywhere in $(u,v)$.
 For $k\geq1$, form the compact convex domain $D$ in \eqref{eq:quad-domain}, its density family, and the continuous moment map
 \begin{equation}
   Q(z)=\frac{1}{N}\sum_{i=1}^{N}v(x_i(z)).
@@ -301,10 +301,10 @@ Suppose $q_J$ is integrable against $d\omega_J$ on the unprocessed interval $[L,
   \qquad H_a(E)=e^{7\sqrt{aE}}.
   \label{eq:quad-tail-error}
 \end{equation}
-Fix a positive ratio $T/a$ and a positive integer $K$.
+Fix a positive ratio $T/a$ and a positive integer $K_{\mathrm{tail}}$.
 For all sufficiently large $a$, uniformly for $L\geq T$, $|J|\leq L$, and $m\leq L<m+1$, the degree
 \begin{equation}
-  k_m=K(a+m+1)
+  k_m=K_{\mathrm{tail}}(a+m+1)
 \end{equation}
 on the integer schedule has a variation margin exceeding $1/2$ on every interval with $1/2\leq V-L\leq1$.
 One can select such a $V$ with positive integer continuum mass, and replace its continuum by exactly that number of unit atoms while matching all $x$-moments through degree $k_m$.
@@ -331,12 +331,12 @@ For $L\geq10$,
 \begin{equation}
   8\sqrt{aL}-7\sqrt{a(L+1)}\geq\tfrac12\sqrt{aL}.
 \end{equation}
-Also $k_m+1\leq2(K+1)(a+L)$.
+Also $k_m+1\leq2(K_{\mathrm{tail}}+1)(a+L)$.
 The logarithm of the positive-to-negative ratio in \eqref{eq:quad-tail-bracket} is consequently bounded below by
 \begin{equation}
-  \tfrac12\sqrt{aL}-6\log(a+L)-C_K.
+  \tfrac12\sqrt{aL}-6\log(a+L)-C_{\mathrm{tail}}.
 \end{equation}
-For $a\geq12$, the expression before $C_K$ is increasing in $L>0$.
+For $a\geq12$, the expression before $C_{\mathrm{tail}}$ is increasing in $L>0$.
 At $L=T$, with $T/a$ fixed and positive, it tends to infinity as $a\to\infty$.
 This proves domination simultaneously at all larger energies, including unbounded $L$.
 Using the variation bound once more gives

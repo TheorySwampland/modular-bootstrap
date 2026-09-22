@@ -1,6 +1,8 @@
 \section{Choosing one family of parameters}
 \label{sec:parameter}
 
+We first organize the estimates for the integer model of Theorem~\ref{thm:counterexample-family}. Section~\ref{sec:gap-family} then keeps the charge and gap as exact real parameters, with rounding confined to the auxiliary moment degrees and the first integer layer.
+
 There are two competing requirements in the construction.
 Moment matching improves a repair exponentially in the number of matched moments, but asking for more moments makes it harder to represent a signed density by positive unit atoms.
 The large vacuum density supplies enough room for both requirements.
@@ -14,7 +16,7 @@ Choose an integer $R$ such that
   \qquad C_N\leq\sqrt{R}.
   \label{eq:radius-choice}
 \end{equation}
-The multiplier $K$ for the tail moment degree is chosen from the fixed repair estimates below; in particular, it is independent of the later ratio $s$.
+The multiplier $K_{\mathrm{tail}}$ for the tail moment degree is chosen from the fixed repair estimates below; in particular, it is independent of the later ratio $s$.
 After choosing a sufficiently large integer $s$, set
 \begin{equation}
   M=Rs^2>100,
@@ -84,7 +86,7 @@ The remaining $3/8$ of the envelope is more than enough for the entire tail cons
 
 For a tail layer $m\geq T$, use the degree
 \begin{equation}
-  k_m=K(a+m+1).
+  k_m=K_{\mathrm{tail}}(a+m+1).
   \label{eq:tail-degree}
 \end{equation}
 Lemma~\ref{lem:quad-tail} supplies the short-cell construction whenever the current continuum satisfies $|q_J-q^{(1)}_{a,J}|\leq H_a$.
@@ -98,7 +100,7 @@ The mechanism is the strict exponential gap
   \qquad(L\geq10).
 \end{equation}
 It absorbs the polynomial losses in the degree $k_m$ uniformly for $L\geq T$, as proved in Lemma~\ref{lem:quad-tail}.
-Thus fixing $K$ before $s$ presents no obstruction: after both are fixed, increasing $n$ gives the required moment reserve at every later cell.
+Thus fixing $K_{\mathrm{tail}}$ before $s$ presents no obstruction: after both are fixed, increasing $n$ gives the required moment reserve at every later cell.
 
 \subsection{Paying for every tail repair}
 
@@ -120,7 +122,7 @@ This bound concerns the signed residual; it does not presume that the original d
   \lean{ConjectureD.Construction.TailCell.exteriorNumerator_le_slotBudget,ConjectureD.Construction.canonicalTailMomentMultiplier_budget,ConjectureD.Construction.exists_canonical_scheduled_tail_cell}
   \uses{lem:repair-exterior,lem:quad-tail}
   \leanok
-  There is a fixed positive integer $K$ such that every selected tail cell has complete exterior repair numerator bounded by
+  There is a fixed positive integer $K_{\mathrm{tail}}$ such that every selected tail cell has complete exterior repair numerator bounded by
   \begin{equation}
     |q_{\mathcal D_{B_m}[\nu],j}(e)|
     \leq\epsilon_m H_a(e),
@@ -129,7 +131,7 @@ This bound concerns the signed residual; it does not presume that the original d
     \epsilon_m=\frac{1}{512(2m+1)(m+1)(m+2)}.
     \label{eq:slot-budget}
   \end{equation}
-  This choice of $K$ is independent of $R,s,n$.
+  This choice of $K_{\mathrm{tail}}$ is independent of $R,s,n$.
 \end{lemma}
 
 \begin{proof}
@@ -146,9 +148,9 @@ This bound concerns the signed residual; it does not presume that the original d
   Combining this with~\eqref{eq:tail-residual-variation} gives a fixed $C_*>0$ such that
   \begin{equation}
     \frac{|q_{\mathcal D_{B_m}[\nu],j}(e)|}{H_a(e)}
-    \leq\exp\bigl((C_*-K\log2)(a+m+1)\bigr).
+    \leq\exp\bigl((C_*-K_{\mathrm{tail}}\log2)(a+m+1)\bigr).
   \end{equation}
-  Choose $K$ with $K\log2\geq C_*+16$.
+  Choose $K_{\mathrm{tail}}$ with $K_{\mathrm{tail}}\log2\geq C_*+16$.
   Finally,
   \begin{equation}
     512(2m+1)(m+1)(m+2)\leq\exp(16(m+1))
@@ -167,7 +169,7 @@ This bound concerns the signed residual; it does not presume that the original d
 
 \begin{proof}
   \leanok
-  Fix $R$ by~\eqref{eq:radius-choice} and fix $K$ by Lemma~\ref{lem:tail-cell-budget}.
+  Fix $R$ by~\eqref{eq:radius-choice} and fix $K_{\mathrm{tail}}$ by Lemma~\ref{lem:tail-cell-budget}.
   Choose $s$ large enough for the initial logarithmic gain and for $M>100$.
   With these constants fixed, the initial moment reserve, the initial error estimate, the reference comparison, and Lemma~\ref{lem:quad-tail} each require only a lower bound on $n$.
   Take the maximum of these finitely many bounds, increasing it to ensure $n\geq1$, $a\geq100$, and $T\geq10$.

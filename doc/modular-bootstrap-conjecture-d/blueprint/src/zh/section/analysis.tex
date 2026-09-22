@@ -87,16 +87,18 @@
 \]
 当 $jJ\ne0$ 时，记 $\mathcal{Z}_{j,J}(1/2)$ 为 $\sum_{\ell\geq1}S(j,J;\ell)\ell^{-2\sigma}$ 到 $\sigma=1/2$ 的典范延拓值。
 则
-\begin{align}
+\begin{equation}
+  \begin{aligned}
   Q_{jJ}^{\mathrm{hol}}(e,E)
-    ={}&2\mathbf{1}_{jJ\ne0}\mathcal{Z}_{j,J}(1/2)\notag\\
+    ={}&2\mathbf{1}_{jJ\ne0}\mathcal{Z}_{j,J}(1/2)\\
       &+2\sum_{\ell\geq1}\frac{S(j,J;\ell)}{\ell}
       \left[
         \cos\!\left(\frac{2\pi}{\ell}\sqrt{(E+J)(e+j)}\right)
         \cos\!\left(\frac{2\pi}{\ell}\sqrt{(E-J)(e-j)}\right)-1
       \right].
+  \end{aligned}
   \label{eq:analysis-entire-kernel}
-\end{align}
+\end{equation}
 物理核 $Q$ 就是这个公式在实变量上的限制。
 对于物理输入，两个整函数因子就是取非负平方根后的通常余弦函数。
 求和时必须将方括号保留为整体：它在紧的复能量集上是 $O(\ell^{-2})$，而分开后的两部分分别不具备所需的可求和性。

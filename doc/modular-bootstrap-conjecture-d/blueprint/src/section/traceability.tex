@@ -1,47 +1,35 @@
 \section{Correspondence with the formal proof}
 \label{sec:traceability}
 
-The exposition uses the current formal construction in the \texttt{lean-2/output} research unit.
-The source snapshot has project commit \texttt{11f69ee28ab8}, dated 22 September 2026, and uses Lean 4.34.0.
-The accompanying \texttt{baseline.json} identifies the source and configuration by a content hash.
-The mathematical argument can be read without knowing Lean; the web edition supplies links from statements to the corresponding formal declarations.
+The exposition follows the accepted Theorem 2.2 development in \texttt{lean-3/output}, at project commit \texttt{ca7e442dbfe14} dated 23 September 2026, with Lean 4.34.0. The target is Theorem 2.2 of the paper snapshot \texttt{c4e141e2159d}. The accompanying \texttt{baseline.json} records the complete source revision, tree and content hash. Source links are generated from that committed snapshot, so later research in the working directory does not change the meaning of this document.
+
+The mathematical argument can be read without knowing Lean. The web edition links each stated interface to its formal declaration, and the dependency graph records the logical organization chosen for this exposition.
 
 \subsection{The public result}
 
-The formal entry point is \texttt{ConjectureD/Counterexample.lean}.
-It exports three conclusions: existence of the family in Theorem~\ref{thm:counterexample-family}, a violation with one fixed positive margin above every charge cutoff, and the negation of the uniform conjecture.
-The definitions of admissibility, the actual character partition function and the gap are in \texttt{Contract.lean}.
-The final numerical comparison is in \texttt{Arithmetic.lean}.
+The formal entry point \texttt{Gap\allowbreak{}Family\allowbreak{}.lean} exports \texttt{gap\_families}, the conjunction of the two conclusions in Theorem~\ref{thm:gap-families}. Its components are \texttt{proportional\allowbreak{}Gap\allowbreak{}Family\allowbreak{}Exists} and \texttt{fixed\allowbreak{}Gap\allowbreak{}Family\allowbreak{}Exists}. They have no construction, convergence or admissibility assumptions left for a caller to supply.
 
-The construction is assembled in \texttt{Construction/CanonicalCounterexample.lean}.
-In particular, the spectrum used for the gap is the same spectrum whose character expansion is proved modular invariant and thermally convergent.
-The common parameter theorem first fixes the integers controlling the construction and then supplies every sufficiently large family index.
-The formal definition of the gap uses an infimum and proves its equality to the attained minimum appearing in Theorem~\ref{thm:counterexample-family}.
+\texttt{Gap\allowbreak{}Family\allowbreak{}Contract\allowbreak{}.lean} defines the exact charge sequence and all quantifiers. Its \texttt{Has\allowbreak{}Unit\allowbreak{}Scalar\allowbreak{}Gap} combines an attained minimum with a scalar support point of multiplicity one and uniqueness at that dimension. \texttt{Realizes\allowbreak{}Gap} attaches these conditions to the same spectrum's full character admissibility. \texttt{Gap\allowbreak{}Family\allowbreak{}Limit\allowbreak{}.lean} selects families from eventual pointwise witnesses and proves their limits. The formal definition of the first dimension is an infimum, identified with the attained minimum by the gap proof.
+
+Admissibility and the character sum are defined in \texttt{Contract\allowbreak{}.lean}. \texttt{Spectral\allowbreak{}Class\allowbreak{}.lean} and \texttt{Gap\allowbreak{}Spectrum\allowbreak{}Convention\allowbreak{}.lean} identify the weighted support formulation with counting individual primary copies: local finiteness and the thermal sum have the same meaning in both presentations.
+
+The earlier integer model of Theorem~\ref{thm:counterexample-family} and the Conjecture D refutation remain exported by \texttt{Counterexample\allowbreak{}.lean}. Sections~\ref{sec:initial}--\ref{sec:limit} use that model to display the common analytic mechanism before Section~\ref{sec:gap-family} proves the full two-family statement.
 
 \subsection{The proof correspondence}
 
-The following list gives a reading order through the mathematical interfaces.
-The web links attached to individual definitions and lemmas locate the more detailed source statements.
 \begin{enumerate}
   \item \emph{Analytic completion and exact correction.}
-    The Poincare, kernel and spatial-analysis modules establish the actual completed seed, its spectral output, positivity and the inverse used in Section~\ref{sec:repair} and Appendix~\ref{sec:analysis}.
-  \item \emph{The prescribed lowest primary.}
-    The initial reference construction keeps the scalar atom at $E=b$ and clears the open band $0<E<b$, as in Section~\ref{sec:initial}.
-    The scalar threshold correction includes the completed primary's own contribution.
-  \item \emph{Positive integer replacement.}
-    The \texttt{Quadrature} modules construct positive density representatives, use midpoint quantiles, and apply a finite-dimensional fixed-point argument to obtain exactly the prescribed number of unit-weight nodes.
-    Section~\ref{sec:quadrature} follows this proof.
-  \item \emph{Parameters and finite iteration.}
-    The \texttt{Construction} modules supply one common parameter choice, the fixed spin schedule, the exact finite-state updates, and their estimates, as in Sections~\ref{sec:parameter} and~\ref{sec:iteration}.
-  \item \emph{The limiting spectrum.}
-    The permanent-spectrum and remainder-state results identify each complete finite modular function with its atomic prefix plus its remaining continuous tail.
-    Thermal domination makes that tail vanish and yields the same admissible spectrum with the attained gap, as in Section~\ref{sec:limit}.
+    The Poincare, kernel and spatial-analysis modules establish the completed seed, its actual spectral output, positivity and the inverse used in Section~\ref{sec:repair} and Appendix~\ref{sec:analysis}.
+  \item \emph{A reference spectrum with a prescribed first atom.}
+    The marker reference first keeps the scalar at $E=b$ and clears $0<E<b$, as in Section~\ref{sec:initial}. The \texttt{Fixed\allowbreak{}Cutoff\allowbreak{}Marker\allowbreak{}Repair\allowbreak{}.lean} and \texttt{Fixed\allowbreak{}Cutoff\allowbreak{}Reference\allowbreak{}.lean} modules then move that atom to $E=\delta$ while retaining the clearing cutoff. At $\delta=0$, the unit atom is the actual threshold coefficient of this repair.
+  \item \emph{Strictly interior integer replacement.}
+    The \texttt{Quadrature} modules construct positive densities, midpoint quantiles and a finite-dimensional fixed point. Their unit nodes are strictly inside each cell, as in Section~\ref{sec:quadrature}. Initial node geometry therefore places every replacement above the clearing cutoff.
+  \item \emph{Real parameters and the same finite recurrence.}
+    \texttt{Proportional\allowbreak{}Initial\allowbreak{}Data\allowbreak{}.lean} and \texttt{Fixed\allowbreak{}Cutoff\allowbreak{}Initial\allowbreak{}Data\allowbreak{}.lean} select constants in the required order. The real-parameter initial and tail modules then construct actual finite states. \texttt{Real\allowbreak{}Tail\allowbreak{}Recurrence\allowbreak{}.lean} retains the summable budgets and advancing fronts explained in Sections~\ref{sec:parameter} and~\ref{sec:iteration}.
+  \item \emph{The same limiting spectrum and its unique first state.}
+    \texttt{Real\allowbreak{}Permanent\allowbreak{}Spectrum\allowbreak{}Data\allowbreak{}.lean} identifies each permanent prefix with the marker and the nodes of the same recurrence. \texttt{Node\allowbreak{}First\allowbreak{}Primary\allowbreak{}.lean} proves that the marker's coordinate fibre is a singleton, so its multiplicity is exactly one. \texttt{Real\allowbreak{}Construction\allowbreak{}Endpoint\allowbreak{}.lean} combines this geometry with the thermal limit and complete character modularity. The two final spectrum modules then prove Theorem~\ref{thm:gap-families}.
 \end{enumerate}
 
-The earlier explanatory manuscripts in the reference repository supplied models for the layered presentation.
-Their initial spectra and some analytic proof routes differ from the present formal construction.
-Here the scalar primary at $E=b$ fixes the gap, the unit-node argument uses positive density representatives and a fixed point, and the limiting argument uses the continuous remainder of the actual finite recursion.
+To prove a fixed gap, the \texttt{Fixed\allowbreak{}Cutoff} modules let the cleared band grow while fixing the marker independently. Neither a common threshold for all markers below one fixed external cutoff nor the paper's subsequent entropy result is included. Both require separate updates.
 
-The research unit's validation record reports that the three public conclusions depend only on Lean's usual foundational axioms: propositional extensionality, classical choice and quotient soundness.
-This document takes that accepted formal development as its baseline.
-Its build checks source correspondence and document references; it does not repeat the research unit's formal verification.
+The accepted audit records only propositional extensionality, classical choice and quotient soundness for both families, their conjunction and the inherited counterexample. This document checks source identity, bilingual formulas and references; it does not repeat the Lean audit.

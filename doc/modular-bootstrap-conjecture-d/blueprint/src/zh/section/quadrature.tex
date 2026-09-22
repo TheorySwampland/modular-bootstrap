@@ -15,7 +15,7 @@
 
 \begin{theorem}[指定个数的单位原子]
 \label{lem:quad-unit-nodes}
-\lean{ConjectureD.Quadrature.exists_unit_nodes_of_variation_reserve}
+\lean{ConjectureD.Quadrature.exists_interior_unit_nodes_of_variation_reserve}
 \leanok
 设 $\mathcal{L}(1)=N$ 是正整数，并且存在 $\beta>1/2$，使得
 \begin{equation}
@@ -23,7 +23,7 @@
   \qquad\text{只要 }\deg p\leq k\text{ 且 }p\geq0\text{ 在 }I\text{ 上成立}.
   \label{eq:quad-reserve}
 \end{equation}
-则存在 $x_1,\ldots,x_N\in I$，使得
+则存在 $x_1,\ldots,x_N\in(u,v)$，使得
 \begin{equation}
   \sum_{i=1}^{N}p(x_i)=\mathcal{L}(p)
   \qquad(\deg p\leq k).
@@ -120,7 +120,7 @@
   \qquad 1\leq i\leq N.
   \label{eq:quad-quantile}
 \end{equation}
-紧集 $D\times I$ 上的联合连续性和正性保证这些节点关于 $z$ 连续。
+紧集 $D\times I$ 上的联合连续性和正性保证这些节点关于 $z$ 连续。由于 $0<(i-1/2)/N<1$，每个分位数都严格位于 $(u,v)$ 内部。这一严格性使替代态与预设的首能级分开。
 
 \begin{lemma}[中点分位数误差]
 \label{lem:quad-midpoint}
@@ -145,7 +145,7 @@
   \leanok
 \proves{lem:quad-unit-nodes}
 \uses{lem:quad-interior,lem:quad-density,lem:quad-midpoint}
-当 $k=0$ 时，将全部 $N$ 个节点任意放在 $I$ 中即可。当 $k\geq1$ 时，取式~\eqref{eq:quad-domain} 中的紧凸域 $D$、相应的密度族，以及连续的矩映射
+当 $k=0$ 时，将全部 $N$ 个节点任意放在 $(u,v)$ 中即可。当 $k\geq1$ 时，取式~\eqref{eq:quad-domain} 中的紧凸域 $D$、相应的密度族，以及连续的矩映射
 \begin{equation}
   Q(z)=\frac{1}{N}\sum_{i=1}^{N}v(x_i(z)).
 \end{equation}
@@ -236,9 +236,9 @@
   \qquad H_a(E)=e^{7\sqrt{aE}}.
   \label{eq:quad-tail-error}
 \end{equation}
-固定一个正的比值 $T/a$ 和一个正整数 $K$。当 $a$ 足够大时，以整数编号的迭代安排中采用的次数
+固定一个正的比值 $T/a$ 和一个正整数 $K_{\mathrm{tail}}$。当 $a$ 足够大时，以整数编号的迭代安排中采用的次数
 \begin{equation}
-  k_m=K(a+m+1)
+  k_m=K_{\mathrm{tail}}(a+m+1)
 \end{equation}
 在每个满足 $1/2\leq V-L\leq1$ 的区间上都具有超过 $1/2$ 的全变差余量，且这一结论对所有 $L\geq T$、$|J|\leq L$ 以及 $m\leq L<m+1$ 一致成立。可以选取这样的 $V$，使连续谱的质量为正整数，并用恰好同样个数的单位原子替换这段连续谱，同时匹配所有次数不超过 $k_m$ 的 $x$-矩。
 \end{lemma}
@@ -259,11 +259,11 @@
 \begin{equation}
   8\sqrt{aL}-7\sqrt{a(L+1)}\geq\tfrac12\sqrt{aL}.
 \end{equation}
-此外，$k_m+1\leq2(K+1)(a+L)$。因此，式~\eqref{eq:quad-tail-bracket} 中正项与负项之比的对数具有下界
+此外，$k_m+1\leq2(K_{\mathrm{tail}}+1)(a+L)$。因此，式~\eqref{eq:quad-tail-bracket} 中正项与负项之比的对数具有下界
 \begin{equation}
-  \tfrac12\sqrt{aL}-6\log(a+L)-C_K.
+  \tfrac12\sqrt{aL}-6\log(a+L)-C_{\mathrm{tail}}.
 \end{equation}
-当 $a\geq12$ 时，减去 $C_K$ 之前的表达式在 $L>0$ 上递增。在 $L=T$ 处，若 $T/a$ 固定且为正，则它随 $a\to\infty$ 趋于无穷。因此，正项同时支配所有更高能量处的负项，其中包括无界的 $L$。再次使用全变差界，得到
+当 $a\geq12$ 时，减去 $C_{\mathrm{tail}}$ 之前的表达式在 $L>0$ 上递增。在 $L=T$ 处，若 $T/a$ 固定且为正，则它随 $a\to\infty$ 趋于无穷。因此，正项同时支配所有更高能量处的负项，其中包括无界的 $L$。再次使用全变差界，得到
 \begin{equation}
   \beta_{a,L}\geq
   \frac{c_3e^{8\sqrt{aL}}}{(L+1)(k_m+1)^{12}},

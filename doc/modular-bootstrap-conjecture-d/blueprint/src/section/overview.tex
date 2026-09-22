@@ -5,6 +5,7 @@ Three requirements must hold simultaneously: modular invariance, a gap, and posi
 A modular completion supplies the first, but generally introduces a continuous spectrum with both signs.
 Replacing that continuum by discrete states can destroy modular invariance.
 The proof resolves this tension by doing one finite piece at a time and sending the unwanted response to higher energies.
+Both gap regimes use this mechanism; they differ in where the one protected scalar primary is placed.
 
 \subsection{The reduced partition function}
 
@@ -42,9 +43,14 @@ At a fixed positive inverse temperature, the corresponding useful norm is
 \end{equation}
 The factor $e^{-tE}$ makes this norm sensitive to low-energy errors and suppresses sufficiently controlled high-energy tails.
 
-\subsection{Fixing the gap with one primary}
+\subsection{Fixing the gap with one protected primary}
 
-For the family in Theorem~\ref{thm:counterexample-family}, set $a=Mn$ and $b=n$.
+The basic idea is to install one scalar primary, then keep every other primary strictly above it.
+In the proportional family this scalar is placed at $E=\kappa a$.
+In the fixed-gap family it is placed at $E=\delta$, including the endpoint $\delta=0$.
+Modular invariance is a condition on the entire spectrum, so prescribing this one state also requires a controlled change at higher energies.
+
+To see the common mechanism with simple energy scales, consider the integer model in Theorem~\ref{thm:counterexample-family}, with $a=Mn$ and $b=n$.
 We prescribe a scalar primary at $(E,J)=(b,0)$ and arrange that there is no nonvacuum spectral weight at $0\leq E<b$.
 This primary will remain untouched throughout the construction.
 By \eqref{eq:recover-weights}, it has
@@ -52,12 +58,14 @@ By \eqref{eq:recover-weights}, it has
   h=\bar h=\frac{a+b}{2},\qquad \Delta=a+b=(M+1)n.
   \label{eq:prescribed-primary}
 \end{equation}
-The final gap follows as soon as the rest of the spectrum is shown to lie at $E\geq b$.
+The attained gap follows as soon as the rest of the spectrum is shown to lie at $E\geq b$.
+For the stronger first-level conclusion of Theorem~\ref{thm:gap-families}, one also proves that every other node lies strictly above the prescribed scalar, so no later state can increase its multiplicity.
 
-The starting modular function is the Poincare completion of the Virasoro vacuum, supplemented by the completed scalar primary.
+For this positive-cutoff reference, the starting modular function is the Poincare completion of the Virasoro vacuum, supplemented by the completed scalar primary.
 Its unwanted low-energy continuum is cancelled by solving a linear integral equation.
 A separate continuous correction removes the atom at the scalar threshold $E=J=0$.
 The resulting modular function already has the desired gap, but above the gap its spectrum still contains a signed continuum.
+The fixed-gap construction subsequently moves the scalar while retaining an independently chosen positive clearing cutoff; the zero endpoint is handled directly, as explained below.
 
 \subsection{An exact change below an energy cutoff}
 
@@ -110,8 +118,32 @@ First, the states in any bounded energy region eventually stop changing; this de
 Second, its Boltzmann-weighted sum converges at every positive temperature and agrees with the limit of the complete modular functions.
 For each finite stage the modular function is exactly its permanent atomic prefix plus its remaining continuous tail; a common thermal bound makes the latter disappear as the cleared region grows.
 This transfers modular invariance to the actual character partition function of the discrete spectrum.
-Section~\ref{sec:limit} proves these statements and then uses the preserved scalar primary to obtain the attained gap.
+Section~\ref{sec:limit} proves these statements for the integer model and then uses the preserved scalar primary to obtain its attained gap.
 
 The parameter $M$ is fixed before the family index $n$ is allowed to grow.
 The same choice makes all initial intervals and all later spin sectors work for every sufficiently large $n$.
 This uniformity is what turns the construction into the fixed-fraction violation in \eqref{eq:fixed-margin}.
+
+\subsection{The exact charge sequence and the two gap regimes}
+
+To prove Theorem~\ref{thm:gap-families}, one must go beyond the fixed integer ratio of the model.
+The charge sequence is now prescribed in advance by $a=a_K=100K/31$ and $c=c_K=12a_K+1$.
+Neither scale is rounded to fit the model.
+Only finite moment orders and the integer energy layer at which the tail iteration starts need to be integers.
+The same repair, moment-matching and convergence mechanisms must therefore be connected to initialization with real parameters.
+
+For the proportional family, choose the auxiliary constants once, obtain a fixed $\kappa_0>0$, and then allow any real $0<\kappa<\kappa_0$.
+Put the scalar at $b=\kappa a_K$.
+Taking $K$ sufficiently large, with a threshold that may depend on $\kappa$, gives the reserve needed to discretize the remaining spectrum.
+Every replacement node is strictly above $b$, and the complete limiting partition function therefore has a unique scalar first primary with shifted energy exactly $\kappa a_K$.
+
+For the fixed-gap family, the scalar location and the clearing cutoff play different roles.
+Fix $\delta\geq0$ and choose one allowed positive $\kappa$.
+Use the growing cutoff $b=\kappa a_K$, so that $b>\delta$ for all sufficiently large $K$.
+An exact modular correction removes the reference scalar at $b$ and puts a unit scalar at $\delta$.
+The rest of the spectrum is then discretized strictly above the cutoff, protecting the scalar below it.
+At $\delta=0$, the initialization supplies the scalar threshold atom directly; no limit of positive-gap spectra is needed.
+This separates the prescribed shifted gap from the energy scale needed to control the analytic construction.
+
+Section~\ref{sec:gap-family} makes these extensions precise and proves the scalar's uniqueness and multiplicity within the same spectrum whose full modular invariance is established.
+The resulting thresholds are allowed to depend on the chosen real gap parameter, exactly as in Theorem~\ref{thm:gap-families}.

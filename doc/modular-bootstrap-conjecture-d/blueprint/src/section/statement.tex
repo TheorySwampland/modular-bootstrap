@@ -1,10 +1,11 @@
-\section{The spectral problem and the counterexample}
+\section{The spectral problem and the gap theorem}
 \label{sec:statement}
 
 The question concerns the information contained in a torus partition function.
 Modular invariance relates its low- and high-temperature expansions, while the state interpretation requires nonnegative integer multiplicities.
-Conjecture D proposes an asymptotic upper bound on the first nonvacuum primary dimension when every nonvacuum left and right conformal weight lies above the character threshold.
-The construction below satisfies all of these genus-one requirements and exceeds the proposed bound by a fixed positive fraction of the central charge.
+We ask how freely one can prescribe the first nonvacuum primary while satisfying these requirements and keeping both conformal weights above the character threshold.
+Theorem 2.2 of the source paper gives two regimes: the first shifted energy can grow in proportion to the central charge, or remain at any prescribed nonnegative value.
+The proportional regime also disproves the asymptotic upper bound proposed by Conjecture D.
 
 Throughout, the two chiral central charges are equal: $c_L=c_R=c>1$.
 Thus the total central charge is $2c$.
@@ -15,6 +16,13 @@ We use the standard dimension and spin, together with the energy shift naturally
   \label{eq:coordinates}
 \end{equation}
 Here $\bar h$ denotes a real right conformal weight; it is not a complex conjugate.
+Our $E$ is the shifted energy denoted by $\widehat E$ in the source paper.
+On a spatial circle of circumference $2\pi$, the cylinder energy is
+\begin{equation}
+  E_{\mathrm{cyl}}=\Delta-\frac{c}{12}=E-\frac1{12}.
+  \label{eq:cylinder-energy}
+\end{equation}
+Keeping this shift explicit is essential at the zero-gap endpoint: $E=0$ means $E_{\mathrm{cyl}}=-1/12$.
 
 \subsection{What counts as an admissible spectrum}
 
@@ -57,6 +65,7 @@ The factor $1-q$ removes the null level-one descendant of the vacuum.
 \end{definition}
 
 Local finiteness excludes an accumulation of states at finite energy.
+Since every multiplicity is a finite positive integer, it also gives finitely many primaries below each dimension when counted with multiplicity.
 The thermal condition says that the Boltzmann factor makes the state sum finite at every positive inverse temperature, including after descendants are restored through the characters.
 The vacuum term is kept separate and has multiplicity one.
 Only the spin is required to be integral; conformal dimensions can be real.
@@ -87,6 +96,76 @@ Solving \eqref{eq:coordinates} for the weights gives
   \label{eq:recover-weights}
 \end{equation}
 Consequently, the pure condition is exactly the cone condition $E\geq|J|$, including its boundary.
+This is the \emph{uncensored} condition in the source paper.
+The shifted gap is $E_1=\Delta_1-a$; it is distinct from the dimension gap $\Delta_1$ and from the first cylinder energy.
+
+\subsection{The two gap families}
+
+Both parts of the main theorem use the exact central-charge sequence
+\begin{equation}
+  a_K=\frac{100K}{31},\qquad c_K=12a_K+1,
+  \qquad K\in\mathbb Z_{>0}.
+  \label{eq:gap-family-charge}
+\end{equation}
+There is no rounding of $a_K$ or $c_K$.
+The following statement is Theorem 2.2 of the source paper, with its two gap parameters and their quantifiers made explicit.
+
+\begin{theorem}[Gap families]
+  \label{thm:gap-families}
+  \lean{ConjectureD.gap_families,ConjectureD.ProportionalGapFamilyExists,ConjectureD.FixedGapFamilyExists,ConjectureD.proportionalGapFamilyExists,ConjectureD.fixedGapFamilyExists,ConjectureD.HasUnitScalarGap,ConjectureD.RealizesGap}
+  \leanok
+  \uses{def:pure-spectrum}
+  The following pure admissible torus spectra exist along \eqref{eq:gap-family-charge}.
+  \begin{enumerate}
+    \item \emph{Proportional gap.}
+    There is a fixed $\kappa_0>0$ such that, for every real $\kappa$ with $0<\kappa<\kappa_0$, there is an integer $K_0(\kappa)\geq1$ and a family $Z_{K,\kappa}$ for every integer $K\geq K_0(\kappa)$ satisfying
+    \begin{equation}
+      E_1(Z_{K,\kappa})=\kappa a_K,\qquad
+      \Delta_1(Z_{K,\kappa})=(1+\kappa)a_K.
+      \label{eq:proportional-gap}
+    \end{equation}
+    Consequently,
+    \begin{equation}
+      \lim_{K\to\infty}\frac{\Delta_1(Z_{K,\kappa})}{c_K}
+        =\frac{1+\kappa}{12}>\frac1{12}.
+      \label{eq:proportional-gap-limit}
+    \end{equation}
+    \item \emph{Fixed gap.}
+    For every real $\delta\geq0$, there is an integer $K_0(\delta)\geq1$ and a family $\widetilde Z_{K,\delta}$ for every integer $K\geq K_0(\delta)$ satisfying
+    \begin{equation}
+      E_1(\widetilde Z_{K,\delta})=\delta,\qquad
+      \Delta_1(\widetilde Z_{K,\delta})=a_K+\delta.
+      \label{eq:fixed-gap}
+    \end{equation}
+    In particular,
+    \begin{equation}
+      \lim_{K\to\infty}E_1(\widetilde Z_{K,\delta})=\delta,
+      \qquad
+      \lim_{K\to\infty}\frac{E_1(\widetilde Z_{K,\delta})}{a_K}=0.
+      \label{eq:fixed-gap-limit}
+    \end{equation}
+  \end{enumerate}
+  In both families the first level consists of exactly one scalar primary, with
+  \begin{equation}
+    h=\bar h=\frac{\Delta_1}{2},\qquad d_{h,\bar h}=1.
+    \label{eq:unit-scalar-gap}
+  \end{equation}
+  All other nonvacuum primaries have strictly larger dimension.
+  The same spectrum has positive integer multiplicities, local finiteness, thermal convergence, the pure support condition, and the full modular invariance of \eqref{eq:partition-function} on the upper half-plane.
+\end{theorem}
+
+The first part covers every real ratio in one fixed interval, not just a single ratio or a sequence of rational ratios.
+The second part includes $\delta=0$: the first primary then has $h=\bar h=a_K/2>0$ and is distinct from the vacuum, which remains the separate term in \eqref{eq:partition-function}.
+Each threshold may depend on the chosen gap parameter.
+No common threshold over a whole interval of $\delta$, or continuity of the spectra in that parameter, is asserted here.
+
+The proof in Section~\ref{sec:gap-family} uses the common analytic machinery developed below, and supplies the real-parameter construction and the separate treatment of the zero endpoint.
+Its proportional family already gives a fixed-fraction violation of Conjecture D: choose any one allowed $\kappa$, then any $0<\varepsilon<\kappa/12$, and use \eqref{eq:proportional-gap-limit}.
+
+\subsection{The integer model and Conjecture D}
+
+We develop the main construction first in an integer model, where the energy scales are simpler to compare.
+This inherited result also gives a direct arithmetic proof of the original counterexample.
 
 \begin{definition}[Uniform Conjecture D]
   \label{def:conjecture-d}
@@ -103,9 +182,7 @@ Consequently, the pure condition is exactly the cone condition $E\geq|J|$, inclu
 The word ``uniform'' matters: a single charge threshold must work for all spectra above that threshold.
 To disprove this assertion it suffices to find one fixed positive $\varepsilon$ and spectra violating the bound at arbitrarily large central charges.
 
-\subsection{The main theorem}
-
-\begin{theorem}[A family with an attained gap]
+\begin{theorem}[The pedagogical integer model]
   \label{thm:counterexample-family}
   \lean{ConjectureD.markerFamilyExists}
   \leanok
@@ -118,8 +195,9 @@ To disprove this assertion it suffices to find one fixed positive $\varepsilon$ 
   In particular, the gap is attained by a nonvacuum primary.
 \end{theorem}
 
-The existence and admissibility of these spectra are the substantive content of the proof developed in Sections~\ref{sec:repair}--\ref{sec:limit}.
-The final deduction from the theorem is elementary and is useful to see first.
+Sections~\ref{sec:repair}--\ref{sec:limit} prove this model and develop the repair, quadrature and convergence arguments shared by the two new families.
+Its fixed ratio $b/a=1/M$ alone does not prove Theorem~\ref{thm:gap-families}; the passage to arbitrary allowed real ratios and to fixed gaps is made in Section~\ref{sec:gap-family}.
+For the integer model, the final deduction is elementary.
 
 \begin{theorem}[Violation at arbitrarily large central charge]
   \label{thm:refutation}
@@ -155,15 +233,16 @@ Equivalently,
 The improvement can be small, but it persists as $n$ tends to infinity.
 The proof establishes the existence of suitable $M$ and $n_0$ without assigning them numerical values.
 
-The object constructed is precisely the torus spectrum and partition function in Definition~\ref{def:spectral-class}.
+In all these results, the object constructed is precisely the torus spectrum and partition function in Definition~\ref{def:spectral-class}.
 This genus-one statement does not provide operator-product coefficients or establish that the spectrum extends to a complete conformal field theory.
 
 \subsection{How to read the proof}
 
-Section~\ref{sec:overview} explains the construction before introducing its analytic machinery.
+For a first reading, start with Theorem~\ref{thm:gap-families} and Section~\ref{sec:overview}, which explains the shared construction before introducing its analytic machinery.
 Section~\ref{sec:repair} constructs a modular correction with a prescribed low-energy spectrum.
 Sections~\ref{sec:initial} and~\ref{sec:quadrature} produce the initial gap and the finite collections of states that replace the continuum.
-Sections~\ref{sec:parameter}--\ref{sec:limit} choose parameters once and for all, carry out the iteration, and identify the limiting character expansion.
+Sections~\ref{sec:parameter}--\ref{sec:limit} choose parameters for the integer model, carry out the iteration, and identify the limiting character expansion.
+Section~\ref{sec:gap-family} then completes the proof of Theorem 2.2: it keeps the prescribed central-charge sequence exact, allows every real ratio in the fixed interval, and places the first scalar at any fixed nonnegative shifted energy.
 Appendix~\ref{sec:analysis} develops the analytic mechanisms behind the local correction.
 Appendix~\ref{sec:traceability} records how to locate the corresponding statements in the formal development.
 

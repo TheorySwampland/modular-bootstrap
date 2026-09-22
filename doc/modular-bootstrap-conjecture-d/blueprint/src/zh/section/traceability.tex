@@ -1,47 +1,35 @@
 \section{与形式化证明的对应}
 \label{sec:traceability}
 
-本文依据 \texttt{lean-2/output} 研究单元中当前的形式化构造撰写。
-所采用的源码快照对应项目提交 \texttt{11f69ee28ab8}，日期为 2026 年 9 月 22 日，使用 Lean 4.34.0。
-随文提供的 \texttt{baseline.json} 以内容哈希标识所用源码与配置。
-读者无需了解 Lean 即可阅读数学论证；网页版则为各项陈述提供通往相应形式化声明的链接。
+本文依据 \texttt{lean-3/output} 中已验收的定理 2.2 形式化结果撰写，采用 2026 年 9 月 23 日的项目提交 \texttt{ca7e442dbfe14}，工具链为 Lean 4.34.0。目标是论文快照 \texttt{c4e141e2159d} 中的定理 2.2。随文提供的 \texttt{baseline.json} 记录完整源码版本、目录树与内容散列。源码链接从这一已提交快照生成，因此工作目录中后续研究的推进不会改变本文的含义。
+
+读者无需了解 Lean 即可阅读数学论证。网页版将各项数学接口链接到相应形式化声明，依赖图则记录本文采用的论证组织方式。
 
 \subsection{最终结论}
 
-形式化证明的入口是 \texttt{ConjectureD/Counterexample.lean}。
-它导出三个结论：定理~\ref{thm:counterexample-family} 中的反例族存在；存在一个固定的正偏差，使得无论中心荷阈值取多大，都有超出该阈值的反例以至少这一偏差违反猜想；一致形式的猜想不成立。
-容许性、实际的特征标配分函数以及谱隙的定义位于 \texttt{Contract.lean}。
-最后的数值比较位于 \texttt{Arithmetic.lean}。
+形式化入口 \texttt{Gap\allowbreak{}Family\allowbreak{}.lean} 导出 \texttt{gap\_families}，即定理~\ref{thm:gap-families}~两个结论的合取。两个组成定理分别是 \texttt{proportional\allowbreak{}Gap\allowbreak{}Family\allowbreak{}Exists} 与 \texttt{fixed\allowbreak{}Gap\allowbreak{}Family\allowbreak{}Exists}。它们没有将构造、收敛或容许性假设留给调用者提供。
 
-整个构造在 \texttt{Construction/CanonicalCounterexample.lean} 中组装完成。
-特别地，用来确定谱隙的能谱，正是其特征标展开被证明具有模不变性并满足热收敛的同一个能谱。
-共同参数定理先固定控制构造的整数，再对每个足够大的族指标给出相应构造。
-形式化定义以一个下确界定义谱隙，并证明它等于定理~\ref{thm:counterexample-family} 中实际取到的最小值。
+\texttt{Gap\allowbreak{}Family\allowbreak{}Contract\allowbreak{}.lean} 定义精确中心荷序列和全部量词。其中，\texttt{Has\allowbreak{}Unit\allowbreak{}Scalar\allowbreak{}Gap} 同时要求最小值实际取到、标量支撑点的重数为一，以及该维数处的唯一性。\texttt{Realizes\allowbreak{}Gap} 将这些条件与同一个谱的完整特征标容许性结合。\texttt{Gap\allowbreak{}Family\allowbreak{}Limit\allowbreak{}.lean} 将逐个充分大指标处的谱选成完整谱族，并证明极限。形式化定义以一个下确界表示首维数，再由谱隙证明将它与实际取到的最小值连接起来。
+
+容许性与特征标和定义于 \texttt{Contract\allowbreak{}.lean}。\texttt{Spectral\allowbreak{}Class\allowbreak{}.lean} 和 \texttt{Gap\allowbreak{}Spectrum\allowbreak{}Convention\allowbreak{}.lean} 将重数加权的支撑表示，与逐个计算初级态副本的表示相对应：两种表示的局部有限性与热和条件含义相同。
+
+定理~\ref{thm:counterexample-family}~中的原整数模型与猜想 D 的反证仍由 \texttt{Counterexample\allowbreak{}.lean} 导出。第~\ref{sec:initial}--\ref{sec:limit}~节用这一模型展示共同的分析机制，再由第~\ref{sec:gap-family}~节证明完整的两类谱族结论。
 
 \subsection{证明步骤的对应}
 
-下面按数学论证的顺序列出各部分的形式化接口。
-网页版中附于各个定义和引理的链接，可进一步定位详细的源码陈述。
 \begin{enumerate}
   \item \emph{解析补全与精确修正。}
-    Poincare、核与空间分析模块给出实际使用的补全种子及其能谱输出，证明正性，并构造第~\ref{sec:repair} 节和附录~\ref{sec:analysis} 所用的逆算子。
-  \item \emph{预设的最低初级态。}
-    初始参考构造保留 $E=b$ 处的标量原子，同时清空开带 $0<E<b$，对应第~\ref{sec:initial} 节。
-    标量阈值处的修正计入了该初级态补全后自身产生的贡献。
-  \item \emph{正整数重数的替换。}
-    \texttt{Quadrature} 模块构造正密度代表，选取分位数中点，并应用有限维不动点论证，得到数目恰好等于预定值的单位权重节点。
-    第~\ref{sec:quadrature} 节遵循这一证明。
-  \item \emph{参数与有限步迭代。}
-    \texttt{Construction} 模块给出一组共同参数、固定的自旋处理次序、有限步状态的精确更新以及相应估计，对应第~\ref{sec:parameter} 节和第~\ref{sec:iteration} 节。
-  \item \emph{极限能谱。}
-    关于永久能谱与余项状态的结果表明，每个有限阶段的完整模不变函数都等于已固定的原子部分与剩余连续尾部之和。
-    热权重下的控制使该尾部趋于零，从而得到同一个容许能谱，并证明其谱隙实际取到，对应第~\ref{sec:limit} 节。
+    Poincare、核与空间分析模块给出补全种子、实际谱输出、正性以及第~\ref{sec:repair}~节和附录~\ref{sec:analysis}~所用的逆算子。
+  \item \emph{预设首原子的参考谱。}
+    标记态参考构造先保留 $E=b$ 处的标量，并清空 $0<E<b$，如第~\ref{sec:initial}~节所述。\texttt{Fixed\allowbreak{}Cutoff\allowbreak{}Marker\allowbreak{}Repair\allowbreak{}.lean} 与 \texttt{Fixed\allowbreak{}Cutoff\allowbreak{}Reference\allowbreak{}.lean} 随后将这个原子移到 $E=\delta$，同时保留清空截断值。在 $\delta=0$ 时，单位原子就是这次修正实际产生的阈值系数。
+  \item \emph{严格位于内部的整数替换。}
+    \texttt{Quadrature} 模块构造正密度、分位数中点和有限维不动点。单位节点严格位于各单元内部，如第~\ref{sec:quadrature}~节所述。因此，初始节点的几何性质保证每个替代态都严格高于清空截断值。
+  \item \emph{实参数与同一有限步递归。}
+    \texttt{Proportional\allowbreak{}Initial\allowbreak{}Data\allowbreak{}.lean} 和 \texttt{Fixed\allowbreak{}Cutoff\allowbreak{}Initial\allowbreak{}Data\allowbreak{}.lean} 按所需次序选择常数，随后由实参数初始模块与尾部模块构造实际有限状态。\texttt{Real\allowbreak{}Tail\allowbreak{}Recurrence\allowbreak{}.lean} 保留第~\ref{sec:parameter}~节和第~\ref{sec:iteration}~节解释的可求和预算及不断推进的前沿。
+  \item \emph{同一个极限谱及其唯一首态。}
+    \texttt{Real\allowbreak{}Permanent\allowbreak{}Spectrum\allowbreak{}Data\allowbreak{}.lean} 证明，每个永久前缀就是标记态加同一递归产生的节点。\texttt{Node\allowbreak{}First\allowbreak{}Primary\allowbreak{}.lean} 证明标记态的坐标纤维只有一个元素，所以其重数恰好为一。\texttt{Real\allowbreak{}Construction\allowbreak{}Endpoint\allowbreak{}.lean} 将这一几何性质与热极限、完整特征标模不变性结合。最后，两个谱族模块据此证明定理~\ref{thm:gap-families}。
 \end{enumerate}
 
-参考仓库中较早的说明文稿为本文的逐层展开方式提供了范例。
-但那些文稿的初始能谱及部分分析证明路线，与当前的形式化构造有所不同。
-在本文采用的构造中，$E=b$ 处的标量初级态确定谱隙；单位权重节点的论证使用正密度代表与不动点；取极限的论证则使用实际有限步递归所产生的连续余项。
+固定谱隙的实现采用随中心荷增长的清空截断值，以及独立固定的标记态位置。模块名前缀 \texttt{Fixed\allowbreak{}Cutoff} 表示这两个参数相互分离。当前公开定理并未包含更强的结论：在一个固定外部截断值之下，对所有标记态位置共用同一中心荷门槛；也未包含源论文中紧随定理 2.2 的熵结果。这些结果留待单独更新。
 
-研究单元的验证记录表明，上述三个最终结论只依赖 Lean 通常使用的基础公理：命题外延性（propositional extensionality）、经典选择公理（classical choice）以及商类型的健全性（quotient soundness）。
-本文以这套已获认可的形式化证明为基线。
-文档构建过程检查源码对应关系与文档交叉引用，不重复研究单元中的形式化验证。
+研究单元的验证记录表明，两个新结论、它们的合取以及继承的反例，只依赖 Lean 通常使用的基础公理：命题外延性（propositional extensionality）、经典选择公理（classical choice）与商类型的健全性（quotient soundness）。本文采用这套已验收的验证结果；文档自身的构建检查固定源码、双语公式与引用，不重复形式化证明审计。
