@@ -8,7 +8,9 @@
 
 Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数衰减成本。在 a = 200 时，13 个真实源矩的剖面相对幅度小于 0.000330；补上共同热矩后，14 矩剖面幅度小于 0.03，两项证书都通过独立重放。新的有限自旋定理证明：任意固定有限自旋集，以及行数有界且最大自旋为 o(√a) 的输出，均无法达到当前充分能量预算。
 
-构造方面，约 a²/65536 个真正模零行的联合矩已能与原来的约 a/16 个热矩同时匹配，总相对成本指数仍小于 −3/80。完整能量已约化为一个带逆算子权重的交叉 Gram 谱界，所需数值／渐近上界尚未得到。要求整个 Taylor 压缩空间被现有矩族指数精确逼近，则有明确的标量平方根障碍。共同热矩加入后，真实阈值仍可精确补齐，但容量的充分成本界尚未证明。
+构造方面，原热矩与二次增长角向矩可同时匹配；新的完整 Markov 空间扩展将可匹配维数渐近扩大约 14 倍，总相对成本指数仍小于 −3/80。这些新增测试不必是模零行，但保留了全部原矩。二项式自旋修正还能精确消掉标量平方根矩，并保持该成本率；在 a = 200 时，13 矩加平方根矩的总幅度严格小于原定 0.001 预算。
+
+完整能量仍需要带逆算子权重的交叉 Gram 谱界。新增矩消除了已识别的平方根逼近障碍，但没有给出剩余谱界；直接删去正秩一项后假设算子仍正，也已有精确反例。空间路线则保留实际源与壳层的抵消，把相对误差约化为有限观察场及显式远尾。有限观察场和真实阈值的充分成本尚未控制，κ 区间不变。
 
 | 文档 | 职责 |
 | --- | --- |
@@ -44,6 +46,13 @@ Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数
 | [output/growing-spin-obstruction.md](output/growing-spin-obstruction.md) | 自旋行数缓慢增长时的统一带符号源与能量障碍 |
 | [output/augmented-threshold-capacity.md](output/augmented-threshold-capacity.md) | 共同热矩加入后的真实阈值独立性、最优修正与尚待控制的容量 |
 | [output/laplacian-tower.md](output/laplacian-tower.md) | 无限解析 Laplacian 塔的完备性与有限阶的显式不可见方向 |
+| [output/ambient-moment-cost.md](output/ambient-moment-cost.md) | 完整 Markov 空间的同预算匹配、十四倍渐近维数与原矩保留 |
+| [output/scalar-rank-correction.md](output/scalar-rank-correction.md) | 保持全部选定矩的平方根矩修正及一致储备成本 |
+| [output/scalar-rank-cost.md](output/scalar-rank-cost.md) | a = 200 时加平方根矩后的 0.001 与 0.09 有限幅度证书 |
+| [output/scalar-rank-gram.md](output/scalar-rank-gram.md) | 新增平方根矩的 Hilbert 独立性及交叉 Gram 秩一更新 |
+| [output/scalar-rank-positivity.md](output/scalar-rank-positivity.md) | 删去标量正秩一项后正性失效的精确反例 |
+| [output/spin-opening-module.md](output/spin-opening-module.md) | 自旋开口的解析分子、参考权重及真正 Taylor 伴随空间 |
+| [output/spatial-shell-transfer.md](output/spatial-shell-transfer.md) | 保留有符号抵消的实际空间观察证书、远尾及同时阈值对偶 |
 | [output/riesz-residual.md](output/riesz-residual.md) | 实际 Riesz 剖面的遗漏矩、有限全自旋尾界及验证能量下界 |
 | [output/riesz-threshold.md](output/riesz-threshold.md) | 值为一的热窗口、真实阈值能量恒等式与自旋平衡修正限制 |
 | [output/growing-compact-window.md](output/growing-compact-window.md) | 增长阶紧窗的源与尾部精确指数，以及基准能量和远尾预算的不同要求 |
