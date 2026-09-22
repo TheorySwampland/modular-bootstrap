@@ -8,6 +8,7 @@ between the informal statements and their formal counterparts.
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 import hashlib
 import html
 import json
@@ -47,8 +48,20 @@ def source_digest() -> str:
     return digest.hexdigest()
 
 
-def record_baseline() -> None:
+def record_baseline(replace: bool = False) -> None:
     relative = PROJECT.relative_to(REPOSITORY).as_posix()
+    if BASELINE.exists() and not replace:
+        raise RuntimeError("baseline.json already exists; use --refresh-baseline only after reviewing source changes")
+    if git("status", "--porcelain", "--", relative):
+        raise RuntimeError("Commit the accepted Lean project changes before recording its source baseline")
+    if replace:
+        names, problems = references()
+        index = declaration_index()
+        for name in names:
+            if name not in index or index[name].get("ambiguous"):
+                problems.append(f"Lean declaration missing or ambiguous: {name}")
+        if problems:
+            raise RuntimeError("Cannot refresh the baseline:\n" + "\n".join(problems))
     baseline = {
         "project": relative,
         "repository_commit": git("rev-parse", "HEAD"),
@@ -58,8 +71,6 @@ def record_baseline() -> None:
         "source_sha256": source_digest(),
         "scope": "Source and configuration of the accepted lean-2 output; proof validation is recorded by that research unit.",
     }
-    if BASELINE.exists():
-        raise RuntimeError("baseline.json already exists; review source changes before replacing it")
     BASELINE.write_text(json.dumps(baseline, indent=2) + "\n")
     print(f"Recorded baseline {baseline['last_project_commit'][:12]}")
 
@@ -166,8 +177,7 @@ def tex_document(path: Path, seen: set[Path] | None = None) -> str:
     return re.sub(r"\\input\{([^}]+)\}", expand, text)
 
 
-def references() -> tuple[list[str], list[str]]:
-    text = tex_document(SOURCE / "content.tex")
+def document_references(text: str) -> tuple[list[str], list[str]]:
     names = sorted({
         name.strip()
         for group in re.findall(r"\\lean\{([^}]+)\}", text)
@@ -183,6 +193,53 @@ def references() -> tuple[list[str], list[str]]:
             if label.strip() not in labels:
                 problems.append(f"Undefined reference: {label.strip()}")
     return names, sorted(set(problems))
+
+
+def mathematical_fragments(text: str) -> Counter[str]:
+    """Compare notation while allowing translated prose inside math text nodes."""
+    fragments = re.findall(r"(?<!\\)\$([^$]+)(?<!\\)\$", text)
+    fragments.extend(re.findall(r"\\\[(.*?)\\\]", text, re.DOTALL))
+    fragments.extend(re.findall(r"\\\((.*?)\\\)", text, re.DOTALL))
+    display = re.compile(
+        r"\\begin\{(equation\*?|align\*?|gather\*?|multline\*?|displaymath)\}"
+        r"(.*?)\\end\{\1\}", re.DOTALL
+    )
+    fragments.extend(body for _, body in display.findall(text))
+    normalized = []
+    for fragment in fragments:
+        fragment = re.sub(r"\\text\{[^{}]*\}", "", fragment)
+        fragment = re.sub(r"\\label\{[^{}]*\}", "", fragment)
+        fragment = re.sub(r"[.,;，。；]\s*$", "", fragment.strip())
+        normalized.append(re.sub(r"\s+", "", fragment))
+    return Counter(normalized)
+
+
+def references() -> tuple[list[str], list[str]]:
+    texts = {
+        "en": tex_document(SOURCE / "content.tex") + "\n" + tex_document(SOURCE / "abstract.tex"),
+        "zh": tex_document(SOURCE / "zh/content.tex") + "\n" + tex_document(SOURCE / "zh/abstract.tex"),
+    }
+    problems = []
+    names = set()
+    for language, text in texts.items():
+        selected, issues = document_references(text)
+        names.update(selected)
+        problems.extend(f"{language}: {issue}" for issue in issues)
+    # Translation may change prose and its word order, but not the mathematical
+    # notation, statement structure or links to the accepted formal baseline.
+    for command in ("label", "lean", "uses", "proves", "ref", "eqref", "begin", "end"):
+        pattern = rf"\\{command}\{{([^}}]+)\}}"
+        entries = {language: Counter(re.findall(pattern, text)) for language, text in texts.items()}
+        if entries["en"] != entries["zh"]:
+            missing = list((entries["en"] - entries["zh"]).elements())
+            extra = list((entries["zh"] - entries["en"]).elements())
+            problems.append(f"Translation mismatch in {command}: missing={missing}, extra={extra}")
+    mathematics = {language: mathematical_fragments(text) for language, text in texts.items()}
+    if mathematics["en"] != mathematics["zh"]:
+        missing = list((mathematics["en"] - mathematics["zh"]).elements())
+        extra = list((mathematics["zh"] - mathematics["en"]).elements())
+        problems.append(f"Translation mismatch in mathematics: missing={missing}, extra={extra}")
+    return sorted(names), sorted(set(problems))
 
 
 STYLE = """
@@ -234,7 +291,8 @@ function locate(){{
 addEventListener('hashchange',locate);locate();
 </script>"""
     (find / "index.html").write_text(page("Lean declaration index",
-        '<p><a href="../../index.html">Back to the mathematical exposition</a></p>'
+        '<nav aria-label="Exposition language"><a href="../../index.html" lang="en">English exposition</a> · '
+        '<a href="../../zh/index.html" lang="zh-Hans">中文正文</a></nav>'
         '<h1>Formal source</h1><p id="status">These links locate the declarations referenced in the exposition. They display the accepted source snapshot; this browser does not run Lean.</p>'
         f'<ul>{links}</ul>{script}'))
     (DOCUMENT / "work/decl-map.json").write_text(json.dumps(selected, indent=2) + "\n")
@@ -242,11 +300,14 @@ addEventListener('hashchange',locate);locate();
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--check-only", action="store_true")
-    parser.add_argument("--record-baseline", action="store_true")
+    actions = parser.add_mutually_exclusive_group()
+    actions.add_argument("--check-only", action="store_true")
+    actions.add_argument("--record-baseline", action="store_true")
+    actions.add_argument("--refresh-baseline", action="store_true",
+                         help="Replace the baseline after reviewing accepted source changes and both translations")
     args = parser.parse_args()
-    if args.record_baseline:
-        record_baseline()
+    if args.record_baseline or args.refresh_baseline:
+        record_baseline(replace=args.refresh_baseline)
         return 0
     baseline = json.loads(BASELINE.read_text())
     if source_digest() != baseline["source_sha256"]:
@@ -266,7 +327,7 @@ def main() -> int:
         return 1
     if not args.check_only:
         build_browser(selected, baseline)
-    print(f"Checked {len(names)} Lean declarations, all TeX references, and the unchanged source baseline.")
+    print(f"Checked {len(names)} Lean declarations, bilingual TeX references and mathematics, and the unchanged source baseline.")
     return 0
 
 

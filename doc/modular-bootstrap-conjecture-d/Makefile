@@ -1,9 +1,15 @@
-.PHONY: all pdf web source-check checkdecls serve
+.PHONY: all pdf pdf-en pdf-zh web source-check checkdecls serve
 
 all: pdf web
 
 pdf:
 	uv run python script/build.py pdf
+
+pdf-en:
+	uv run python script/build.py pdf-en
+
+pdf-zh:
+	uv run python script/build.py pdf-zh
 
 web:
 	uv run python script/build.py web

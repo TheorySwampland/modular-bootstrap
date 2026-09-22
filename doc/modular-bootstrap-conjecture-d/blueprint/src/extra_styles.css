@@ -13,3 +13,74 @@ body {
 .lean_decl {
     overflow-wrap: anywhere;
 }
+
+body > header {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+body > header #doc_title {
+    flex: 1;
+    min-width: 0;
+}
+
+.language-switch {
+    order: 3;
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 0.25rem;
+    margin-left: auto;
+    font-family: sans-serif;
+    font-size: 0.875rem;
+}
+
+.language-switch a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.5rem;
+    padding: 0.25rem 0.6rem;
+    border: 1px solid transparent;
+    border-radius: 0.25rem;
+    color: #194f7b;
+    text-decoration: none;
+}
+
+.language-switch a[aria-current="page"] {
+    border-color: #9cabb8;
+    background: white;
+    color: #24292e;
+    font-weight: bold;
+}
+
+.language-switch a:hover {
+    background: #e2eaf0;
+}
+
+a:focus-visible, button:focus-visible, [role="button"]:focus-visible {
+    outline: 3px solid #1865a1;
+    outline-offset: 3px;
+}
+
+html[lang="zh-CN"] .main-text {
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    body > header #doc_title {
+        font-size: 1.05rem;
+        line-height: 1.4;
+    }
+
+    .language-switch {
+        gap: 0;
+    }
+
+    .language-switch a {
+        padding: 0.25rem 0.4rem;
+    }
+
+    div[class$="_thmheading"] {
+        flex-wrap: wrap;
+    }
+}

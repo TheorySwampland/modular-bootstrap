@@ -19,6 +19,7 @@ output/pdf/*.pdf
 output/pdf/*.synctex.gz
 work/render/
 work/build-smoke/
+work/build-smoke-zh/
 work/browser-*/
 work/*-dom.html
 work/*.log
