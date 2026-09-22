@@ -1,5 +1,7 @@
 # Source correspondence
 
+Historical mapping for the inherited lean-2 construction, retained as the integer model in Sections 3–8. Current declaration locations are regenerated against the pinned lean-3 baseline in [decl-map.json](decl-map.json); the new Theorem 2.2 construction is mapped in [lean3-gap-family-map.md](lean3-gap-family-map.md).
+
 The mathematical baseline is the current `research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD` tree. The input handoff was used for navigation; the theorem statements and principal proof constructions below were checked against the actual Lean source. No Lean build or completeness audit was performed in this writing task.
 
 ## Initial reference

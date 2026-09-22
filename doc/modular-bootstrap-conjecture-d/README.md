@@ -1,6 +1,6 @@
 # Conjecture D exposition
 
-A bilingual mathematical exposition of the Conjecture D counterexample for readers with a mathematical-physics background. The English and Chinese editions develop the main theorem, the construction, and the analytic proof in successive layers, with Lean declaration links and a dependency graph in the web edition. See [更新指南 / update guide](UPDATE.md) for maintaining the source, translations and generated output.
+A bilingual mathematical exposition of the Conjecture D counterexample and the two gap families of Theorem 2.2 for readers with a mathematical-physics background. The English and Chinese editions develop the theorem, the construction, and the analytic proof in successive layers, with Lean declaration links and a dependency graph in the web edition. See [更新指南 / update guide](UPDATE.md) for maintaining the source, translations and generated output.
 
 ## Quick start
 
@@ -21,7 +21,7 @@ uv run python -m http.server 8000 --bind 0.0.0.0 --directory blueprint/web
 
 Choose either the [English PDF](output/pdf/conjecture-d.pdf) or the [中文 PDF](output/pdf/conjecture-d-zh.pdf); they contain the same mathematics. Run `make pdf` to generate both, or `make pdf-en` / `make pdf-zh` for one language. This requires `latexmk`, pdfLaTeX and XeLaTeX, with CTeX, Fandol fonts and the standard packages/fonts from a recent full TeX Live or MacTeX installation (tested with TeX Live 2025). The four Yurie packages are [bundled in this repository](vendor/yurie/README.md) and selected automatically. Generated PDF and HTML files are not committed, so a fresh clone must build them or obtain the built artifacts from a collaborator.
 
-Read Sections 1–2 first for the theorem and construction idea, Sections 3–8 for the proof, Appendix A for analytic detail, and Appendix B for correspondence with Lean. The PDF and website contain the same mathematical text; the website also provides expandable proofs, a dependency graph and source links. No prior Lean knowledge is required.
+Read Sections 1–2 first for the theorem and construction idea, then Section 9 for the two gap families of Theorem 2.2. Sections 3–8 develop the inherited integer-parameter construction as a teaching model for the proof; Appendix A explains the analysis, and Appendix B gives the correspondence with Lean. The PDF and website contain the same mathematical text; the website also provides expandable proofs, a dependency graph and source links. No prior Lean knowledge is required.
 
 ## Entry
 
@@ -35,11 +35,20 @@ Read Sections 1–2 first for the theorem and construction idea, Sections 3–8 
 
 ## Baseline
 
-The mathematical baseline is [the latest accepted lean-2 output](../../research/modular-bootstrap-conjecture-d-lean-2/output/README.md), specifically the project source tree recorded in `baseline.json`. The current source commit is `11f69ee28ab8dc928ab56b9d81ab806f02850e3e`; Lean is pinned to 4.34.0. Source and configuration are hashed, including vendored Lean dependencies. The build stops if this baseline changes, so a source update must be reviewed before the document is rebased.
+The mathematical baseline is the accepted Theorem 2.2 result in [lean-3](../../research/modular-bootstrap-conjecture-d-lean-3/output/README.md), pinned in `baseline.json` to the following committed snapshot. Lean is pinned to 4.34.0.
 
-The original statement and formal meaning are described in [HUMAN-REVIEW.md](../../research/modular-bootstrap-conjecture-d-lean-2/output/HUMAN-REVIEW.md). The research unit's [validation record](../../research/modular-bootstrap-conjecture-d-lean-2/work/STATE.md) is the source for formal verification status. This document does not rerun that proof audit.
+| Record | Value |
+| --- | --- |
+| Project | `research/modular-bootstrap-conjecture-d-lean-3/output` |
+| Source revision | `ca7e442dbfe14e4ce05233aa9f8fc8476f105e54` |
+| Project tree | `ca64ae98dae24983d7b461b47748fba4287ee535` |
+| Source SHA-256 | `655c3b924246417f8aeda0845cd50be623cd1c7b33942a983d57b638b3f321dd` |
 
-The reference repository's expanded counterexample, proof review and paper draft inform the exposition. The mathematical construction follows lean-2: one prescribed scalar primary, an open low-energy band, positive density and quantile quadrature, and the continuous-tail proof of the modular limit. It does not import the older theta-based initialization.
+The build reads this revision with `git archive` in memory and hashes its source and configuration, including vendored Lean dependencies. Later commits and uncommitted changes to the research unit do not change the document's baseline or source links. A full clone retains the required Git objects; a shallow clone may need additional history fetched before building. To move to a newly reviewed revision, follow [UPDATE.md](UPDATE.md).
+
+The formal meaning is described in [HUMAN-REVIEW.md](../../research/modular-bootstrap-conjecture-d-lean-3/output/HUMAN-REVIEW.md). The research unit's [validation record](../../research/modular-bootstrap-conjecture-d-lean-3/work/STATE.md) supplies its formal verification status; this documentation task does not rerun that proof audit. These repository links open the current files, while the document and generated source browser use the pinned revision above.
+
+Theorem 2.2 gives two families along the exact sequence $a_K=100K/31$: a shifted gap $\kappa a_K$ for every sufficiently small positive real $\kappa$, and an arbitrary fixed shifted gap $\delta\ge0$, including zero. Each sufficiently large index has a pure admissible spectrum with a unique scalar first primary of multiplicity one. The threshold may depend on the chosen $\kappa$ or $\delta$. The exposition preserves the inherited integer-parameter construction in Sections 3–8 and explains the extension to these two families in Section 9. It covers neither the entropy claim in Proposition 2.3 nor the stronger fixed-cutoff interface in which one common threshold $K_0(B)$ works for every gap in $[0,B)$.
 
 ## Build
 
@@ -61,7 +70,7 @@ The source browser is local: declaration links open a line-numbered copy of the 
 
 ## Correspondence check
 
-`make source-check` checks the source hash, locates the fully qualified Lean declarations referenced by `\lean`, detects repeated labels, and verifies ordinary and blueprint cross-references in both languages. It also compares mathematical expressions, references and environment counts between the translations, allowing translated prose within mathematical `\text{...}` nodes. It is a source-level check, not Lean elaboration or an automatic assessment of translation accuracy or equivalence with formal statements. After reviewing changes to the accepted Lean source and updating both editions, use the baseline-refresh workflow in [UPDATE.md](UPDATE.md).
+`make source-check` checks the pinned Git snapshot's source hash, locates the fully qualified Lean declarations referenced by `\lean`, detects repeated labels, and verifies ordinary and blueprint cross-references in both languages. It also compares mathematical expressions, references and environment counts between the translations, allowing translated prose within mathematical `\text{...}` nodes. It is a source-level check, not Lean elaboration or an automatic assessment of translation accuracy or equivalence with formal statements. After reviewing changes to the accepted Lean source and updating both editions, use the baseline-refresh workflow in [UPDATE.md](UPDATE.md).
 
 The blueprint graph records the mathematical dependencies chosen for the exposition. Its completion annotations are editorial mappings to the accepted formal results; they do not replace the unit's build and axiom audit. Mathematical symbols and proof explanations remain independent of the source's implementation names.
 

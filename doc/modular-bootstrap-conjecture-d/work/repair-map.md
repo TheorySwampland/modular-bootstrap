@@ -1,5 +1,7 @@
 # Repair source map
 
+Historical mapping for the inherited lean-2 construction, retained as the integer model in Sections 3–8. Current declaration locations are regenerated against the pinned lean-3 baseline in [decl-map.json](decl-map.json); the new Theorem 2.2 construction is mapped in [lean3-gap-family-map.md](lean3-gap-family-map.md).
+
 The mathematical baseline is `research/modular-bootstrap-conjecture-d-lean-2/output`, source tree `858df9cafa60a43a5740cb17098335d88c921cba` supplied by the parent session, with relevant commit `11f69ee`.
 This map records source reading and declaration correspondence, not an independent Lean build or axiom audit.
 Every declaration in the two section files was statically located in the baseline, including its namespace.

@@ -1,38 +1,40 @@
 # Validation record
 
-Checked on 2026-09-22 against the source baseline recorded in [baseline.json](../baseline.json).
+Checked on 2026-09-23 against the accepted lean-3 Theorem 2.2 snapshot `ca7e442dbfe14e4ce05233aa9f8fc8476f105e54`, recorded in [baseline.json](../baseline.json).
+
+## Mathematical scope
+
+* The main statement covers every sufficiently small positive real proportional gap and every fixed nonnegative gap, including zero, along the exact charge sequence `a_K = 100 K / 31`. The sufficiently large index threshold may depend on the chosen parameter.
+* The first primary is a unique scalar with actual multiplicity one, and the same spectrum satisfies full character admissibility. The text distinguishes shifted energy from cylinder energy.
+* Sections 3–8 retain the inherited integer construction as a teaching model. Section 9 supplies the real-parameter construction, strict first-state separation, direct zero-endpoint transfer, complete limiting spectrum and family limits.
+* An independent mathematical review checked the new statement and proof against the accepted contract and construction. It checked floor and ceiling bounds, constants fixed before the real ratio, the transfer sign and threshold coefficient, reference and initialization budgets, and the singleton occurrence fiber. No substantive issue remained.
+* The new construction is mapped in [lean3-gap-family-map.md](lean3-gap-family-map.md). The older repair, initial-quadrature and iteration maps are marked as historical accounts of the inherited machinery. Neither the subsequent entropy claim nor the stronger common-threshold fixed-cutoff interface is included.
+* Formal proof validation remains the research unit's responsibility. This task read its accepted review and audit record; it did not rerun Lean elaboration or kernel replay.
 
 ## Source correspondence
 
-* `make source-check` passed: 107 fully qualified Lean declarations were located, TeX references resolved, and the source/configuration digest matched the recorded baseline.
-* All 107 generated source links have an existing module page and line anchor.
-* An independent exposition review checked the theorem's quantifiers, central-charge convention, initial atom, repair mechanism, quadrature, parameter order, iteration and limiting argument against the accepted lean-2 construction. The resulting terminology and notation corrections are incorporated.
-* This is an exposition and source-correspondence check. Formal proof validation remains the responsibility of the research unit's [recorded audit](../../../research/modular-bootstrap-conjecture-d-lean-2/work/STATE.md); this document task did not rerun Lean elaboration.
+* `make source-check` passed: all 139 referenced Lean declarations were located without ambiguity, and both editions' labels, references and environments agree.
+* All 1,356 mathematical fragments agree between the editions, allowing translated text within formulas and terminal punctuation. A separate translation review checked the new proof's wording and mathematical meaning.
+* The source browser reads the committed Git tree in memory, excluding later worktree changes. Its tree and source/configuration hash match the recorded baseline, including vendored Lean dependencies.
+* All 139 declaration links resolve to an existing module page and line anchor. Browser checks also compared the public family theorem and zero-gap source pages line by line with the pinned Git revision.
 
 ## PDF
 
-* pdfLaTeX/latexmk compilation passed. The final log contains no warnings, overfull or underfull boxes, undefined references, or repeated labels.
-* The English PDF has 47 pages, including its title page and two-page table of contents. All pages were rendered with Poppler and visually inspected for clipping, formula overflow, spacing and pagination.
-* 137 extractable theorem and equation numbers were compared between the PDF and HTML editions, with no differences.
-
-## Bilingual edition
-
-* The Chinese edition translates the complete abstract, eight main sections and two appendices. A separate bilingual review checked terminology, quantifiers, constants and proof mechanisms; its corrections are incorporated.
-* `make source-check` passes for both languages: 107 Lean declarations and 1,096 mathematical fragments agree, along with labels, references and environment counts. The comparison allows translated text inside formulas and differences in terminal punctuation. Focused checks confirmed that formula changes are detected in inline dollar math, parenthesized math, bracketed displays and equation environments.
-* Both PDF builds pass without final LaTeX warnings. English remains 47 pages; Chinese has 43 pages. All Chinese pages were rendered and visually checked, with detailed inspection of mathematical and Chinese typography. Its Fandol fonts are embedded and supplied by TeX Live. The LaTeX recorder shows the four bundled Yurie packages and no personal TeX input outside the document directory.
-* All 151 labelled section, theorem and equation numbers match between the PDFs. The 137 extractable theorem/equation numbers also match both web editions. [bilingual-check.json](bilingual-check.json) records these results and the PDF hashes.
-* Browser checks exercised bidirectional language switching with theorem and equation anchors, Chinese proof expansion by mouse and keyboard, source navigation, dependency-graph popups, a 390-pixel mobile viewport, and deployment under a nested URL prefix. Across 22 reading pages, all 2,192 mathematical expressions rendered without MathJax or JavaScript errors. The only console 404 was the optional favicon. Detailed results are in [bilingual-browser-check.json](bilingual-browser-check.json).
-
-## Package portability
-
-* The four packages in `vendor/yurie/` and their MIT license match the upstream snapshot and manifest hashes. The LaTeX recorder identified no other personal TeX dependencies.
-* A complete PDF rebuild with a fresh auxiliary directory and empty `TEXMFHOME`, `TEXMFLOCAL`, `TEXMFCONFIG` and `TEXMFVAR` trees passed under TeX Live 2025. The recorder confirms that all four Yurie packages came from this repository, with no inputs from personal directories outside this document.
-* Extracted PDF text is unchanged. All 47 pages rendered identically before and after vendoring at a comparison resolution of 700 pixels on the longer side. The final LaTeX log has no warnings.
-* The structured result is in [vendor-check.json](vendor-check.json). Standard TeX distribution packages and fonts are still required.
+* Both builds passed using pdfLaTeX for English and XeLaTeX for Chinese. Final logs contain no warnings, overfull or underfull boxes, missing characters, undefined references or repeated labels.
+* The final English PDF has 56 pages; the Chinese PDF has 51. All pages were rendered with Poppler and visually reviewed. Detailed checks covered the main theorem, Section 9, the zero endpoint and the source correspondence appendix. The final pagination adjustment keeps the Chinese fixed-gap subsection heading with its lemma.
+* All 181 labelled section, theorem and equation numbers match between the PDFs. The 167 extractable labelled theorem/equation numbers match both web editions; visible equation references also match the PDF numbers. Multiline identities use `aligned` inside `equation` to keep their rows together and their numbering consistent across renderers.
+* [bilingual-check.json](bilingual-check.json) records the counts and final PDF hashes.
 
 ## Web
 
-* The web edition rebuilt successfully after the dependency changes. Removing `kpsewhich` from the executable search path produces an explicit prerequisite error before rendering, preventing plasTeX from silently skipping nested inputs.
-* The plasTeX/leanblueprint build passed. A browser check found 152 typeset mathematical expressions and no rendering errors on the repair page.
-* Proof expansion, a declaration-to-source jump including its target line, and a dependency-graph popup were exercised in a browser. The graph contains 36 nodes and 46 edges.
-* The browser's structured results are recorded in [browser-check.json](browser-check.json). Its port 8765 belonged to the temporary test server; use `make serve` for the reading server on port 8000.
+* The plasTeX/leanblueprint build generated both editions and 13 pairs of language-switchable pages, including the index and dependency graph.
+* Browser checks exercised bidirectional language switching with the new theorem, chapter and equation anchors, zero-endpoint proof expansion by mouse and keyboard, pinned source navigation, a dependency-graph popup, 390-pixel mobile layouts and deployment under a nested URL prefix.
+* Across all 24 reading pages, 2,712 mathematical expressions rendered without MathJax or JavaScript errors. The graph contains 41 nodes and 55 edges. The only console 404 was the optional favicon.
+* Detailed results are in [bilingual-browser-check.json](bilingual-browser-check.json). Its temporary server was stopped; use `make serve` for the reading server on port 8000.
+
+## Package portability
+
+* Manifest hashes for all four bundled Yurie packages and their MIT license were rechecked. Both current LaTeX recorder files show these packages loaded from this document's `vendor/yurie/` directory and no personal TeX inputs outside the document directory.
+* The Chinese PDF embeds the distribution's Fandol fonts. Standard TeX distribution packages and fonts remain required.
+* [vendor-check.json](vendor-check.json) preserves the earlier 2026-09-22 isolated-build test for the unchanged package bundle: empty personal TeX trees, a clean auxiliary directory and identical rendering of the then-current 47-page English PDF. That page count and raster comparison are historical, not a comparison of the new manuscript.
+* [browser-check.json](browser-check.json) likewise preserves the earlier single-language browser test. The current bilingual browser record above supersedes it for this edition.

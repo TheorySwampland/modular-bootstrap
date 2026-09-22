@@ -16,6 +16,8 @@
 
 两种语言共用 `baseline.json` 指定的 Lean 源码版本、章节标签和公式编号。网页共用 `blueprint/web/source/` 中的源码浏览器。编辑 TeX 源文件即可同时更新对应语言的 PDF 和网页；生成目录中的文件会在下次构建时重写。
 
+当前范围是已验收的 lean-3 Theorem 2.2：正比例平移谱隙（shifted gap）族及任意固定非负平移谱隙族，包含零端点。先读第 1–2 节，再读第 9 节的两类谱族；第 3–8 节保留整数参数构造，用来逐层解释证明技术。附录 A 解释分析工具，附录 B 对应 Lean 源码。本文不涵盖 Proposition 2.3 的熵结论，也不声称固定 $B$ 后对全部 $\delta\in[0,B)$ 采用同一门槛 $K_0(B)$ 的更强接口。
+
 ## 只更新文字或版式
 
 修改对应的正文、摘要或模板。内容有变化时，同步修改另一语言的相应位置；标点、语序和本地化版式可以不同。使用标准术语，首次出现且有辨识价值时附英文，避免反复加括号。
@@ -34,12 +36,14 @@ make serve
 
 ## Lean 基线有变化
 
-先由研究单元确认并提交新的正式结果。基线位于 `../../research/modular-bootstrap-conjecture-d-lean-2/output/`；其证明验证状态见该单元的 `work/STATE.md`，数学含义见 `output/HUMAN-REVIEW.md`。文档构建不会代替 Lean 的编译或公理审计。
+当前项目为 `research/modular-bootstrap-conjecture-d-lean-3/output`，固定源码提交为 `ca7e442dbfe14e4ce05233aa9f8fc8476f105e54`，项目树为 `ca64ae98dae24983d7b461b47748fba4287ee535`，源码指纹为 `655c3b924246417f8aeda0845cd50be623cd1c7b33942a983d57b638b3f321dd`。证明验证状态见该单元的 [work/STATE.md](../../research/modular-bootstrap-conjecture-d-lean-3/work/STATE.md)，数学含义见 [output/HUMAN-REVIEW.md](../../research/modular-bootstrap-conjecture-d-lean-3/output/HUMAN-REVIEW.md)。这些链接打开工作区的当前文件；文稿和源码浏览器以固定提交为准。本次文档工作沿用研究单元已有的验收记录，没有重跑 Lean 编译或公理审计。
 
-1. 查看 `baseline.json` 中的 `last_project_commit`，比较旧基线与已提交的新源码：
+构建通过 `git archive` 在内存中读取固定提交，不依赖研究单元工作区的当前内容。后续提交或未提交改动不会自动改变文档基线。完整 clone 应保留所需 Git 对象；浅 clone 若缺少该提交，须先补取相应历史。
+
+1. 先由研究单元确认并提交新结果，再选定已经审阅的完整提交号。查看 `baseline.json` 中的 `source_revision`，比较旧基线与选定版本；不要仅因工作区或 `HEAD` 更新就移动基线：
 
     ```sh
-    git diff <old-source-commit> HEAD -- ../../research/modular-bootstrap-conjecture-d-lean-2/output
+    git diff <old-source-revision> <reviewed-source-revision> -- ../../research/modular-bootstrap-conjecture-d-lean-3/output
     ```
 
 2. 核对公开定理的假设和结论，以及正文使用的证明步骤。同步更新两种语言的文字、公式、声明名和依赖关系，以及 `traceability.tex` 中的基线提交号、日期和 Lean 版本；需要时更新 `work/` 下的对应关系说明。仅移动文件或重命名声明也可能影响源码链接。
@@ -47,17 +51,17 @@ make serve
 3. 完成上述审阅后，显式记录新基线：
 
     ```sh
-    uv run python script/source_browser.py --refresh-baseline
+    uv run python script/source_browser.py --refresh-baseline --project research/modular-bootstrap-conjecture-d-lean-3/output --source-revision <reviewed-full-commit>
     make source-check
     ```
 
-    此命令要求 Lean 输出目录已提交且没有未提交改动，并先检查两种语言的对应关系和声明位置，再重写 `baseline.json`。它记录的是维护者已经审阅的版本，不会证明新定理与文稿在语义上等价。
+    将 `<reviewed-full-commit>` 替换为上一步选定的完整提交号。命令从该提交读取项目，先检查两种语言的对应关系和声明位置，再重写 `baseline.json` 中的提交、项目树和源码指纹；不要求当前工作区没有改动。它记录的是维护者已经审阅的版本，不会证明新定理与文稿在语义上等价。若迁移到另一研究单元，还须同步修改 `--project`、本文及 README 中的路径和范围说明。
 
 4. 重新构建两份 PDF 和完整网页，完成下面的检查，并更新 `work/validation.md`。若撤销本次文档更新，应同时恢复与旧文稿对应的基线记录。
 
 ## 检查结果
 
-* `make source-check` 必须通过。它核对 Lean 源码指纹、引用的声明、两版交叉引用、定理环境和数学表达式；允许翻译公式内部的普通文字。它不能判断译文是否准确，也不运行 Lean。
+* `make source-check` 必须通过。它从固定 Git 提交核对 Lean 源码指纹、引用的声明、两版交叉引用、定理环境和数学表达式；允许翻译公式内部的普通文字。它不能判断译文是否准确，也不运行 Lean。
 * 查看 `blueprint/src/.aux/print.log` 和 `print-zh.log`，处理未定义引用、缺字和公式溢出。中文采用 XeLaTeX、CTeX 和 TeX 自带的 Fandol 字体；英文采用 pdfLaTeX。
 * 打开两份 PDF，检查目录、定理编号、公式、分页和中文标点。改动涉及版式或字体时，将相关页面渲染为图片检查，不能只依赖文字提取。
 * 在浏览器检查首页、修改过的章节、证明展开、依赖图和 Lean 源码链接。切换中英文后应停留在对应章节；检查有标签的定理链接，并至少检查一次窄屏布局。

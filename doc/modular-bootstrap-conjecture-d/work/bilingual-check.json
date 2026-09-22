@@ -1,20 +1,24 @@
 {
-  "date": "2026-09-22",
-  "source_sha256": "3dd04301bae02824d910987dc62608f8ff28ad7ea26dd62c78072ebcb30db443",
-  "lean_declarations": 107,
-  "bilingual_mathematical_fragments": 1096,
-  "pdf_label_numbers_matched": 151,
-  "pdf_html_theorem_equation_numbers_matched": 137,
+  "date": "2026-09-23",
+  "source_revision": "ca7e442dbfe14e4ce05233aa9f8fc8476f105e54",
+  "source_sha256": "655c3b924246417f8aeda0845cd50be623cd1c7b33942a983d57b638b3f321dd",
+  "lean_declarations": 139,
+  "bilingual_mathematical_fragments": 1356,
+  "pdf_label_numbers_matched": 181,
+  "pdf_html_theorem_equation_numbers_matched": 167,
   "pdf_pages": {
-    "en": 47,
-    "zh": 43
+    "en": 56,
+    "zh": 51
   },
+  "pdf_sha256": {
+    "en": "3b84f4a5dcfd300d6f48545b391ef5eab56579334a290373d0f5173d61959493",
+    "zh": "49ff39e365fab09e747faf70495bee0ac1fe1e3395af9d966ef0365f8a1d4c64"
+  },
+  "browser_record": "bilingual-browser-check.json",
+  "english_pdf_all_pages_visually_checked": true,
   "chinese_pdf_all_pages_visually_checked": true,
   "chinese_fonts": "Embedded Fandol from TeX Live; no operating-system font dependency",
   "final_latex_warnings": [],
-  "pdf_sha256": {
-    "en": "db78273dcd95b9d80a9101e44ea240b89275fbcf4e2ece5bc502f656d0d44519",
-    "zh": "72d3451f3a80461333a9e9cd641e3fcf28a415d8664f03bc359922f2cc1981f1"
-  },
-  "browser_record": "bilingual-browser-check.json"
+  "vendor_manifest_hashes_verified": true,
+  "personal_tex_inputs_outside_document": []
 }

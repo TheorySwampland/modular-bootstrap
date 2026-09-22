@@ -1,5 +1,7 @@
 # Iteration and limit source map
 
+Historical mapping for the inherited lean-2 construction, retained as the integer model in Sections 3–8. Current declaration locations are regenerated against the pinned lean-3 baseline in [decl-map.json](decl-map.json); the new Theorem 2.2 construction is mapped in [lean3-gap-family-map.md](lean3-gap-family-map.md).
+
 The source baseline is the current `research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD` tree inspected for this document. This note records the source-to-exposition mapping for `parameter.tex`, `iteration.tex`, and `limit.tex`. It is not a new Lean audit or a replacement for the baseline's audit result. No Lean source was changed and no Lean build was run by this drafting task.
 
 ## Parameter
