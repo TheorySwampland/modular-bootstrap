@@ -381,15 +381,14 @@ The scalar row alone now gives a lower bound on the actual denominator. Integrat
 
 For \(\kappa\le1/4\), this is strictly negative whenever \(u\ge1/5\), by the first leg of the previous proof. It is also strictly negative whenever \(\eta\ge\beta^{3/2}\); that second conclusion needs only \(0<\kappa<\beta<1\). Thus these regions limit the actual single-window dual test, not merely its estimated denominator.
 
-## Remaining contour question
+## Subsequent completion of the actual-ratio argument
 
-The open region for the actual-ratio limitation is \(u<1/5\), \(\eta<\beta^{3/2}\). Equation (23) does not settle it. For fixed order, (16)–(21) identify a natural complex pair for the shifted-line integral and its action, but the following points remain necessary for a lower asymptotic:
+The shifted envelope alone leaves the actual-ratio region \(u<1/5\), \(\eta<\beta^{3/2}\) unresolved. The separate [closed-cycle proof](heat-cycle-lemma.md) and [actual exterior lower bound](heat-tail-lower.md) now supply the missing steps: an exact contour through both complex saddles, nonzero coefficients after adjacent-order subtraction, and an integrated lower rate through oscillatory zeros.
 
-* Deform the exact shifted line, within its homology class in \(\mathbb C\setminus\{0,-u\}\), to the relevant steepest-descent cycles and prove that the conjugate pair has nonzero coefficients.
-* Control any Stokes change as \(x\) varies through the macroscopic interval used in the denominator. The root collision and the equality of real actions are distinct conditions and do not by themselves determine a Stokes multiplier.
-* Retain the adjacent-order threshold subtraction. A nonzero leading term for one transform does not alone imply a nonzero leading term for the normalized difference.
-* Establish an \(L^1\) lower rate on an energy interval, allowing isolated oscillatory zeros. A pointwise cosine asymptotic without this step does not give the required weighted denominator lower bound.
+Together with (27), that argument proves
 
-For growing order, the stationary polynomial additionally contains \(-\eta z(z+u)^2\), and its own saddle-cycle analysis is needed. The exact integer-order deformation and upper envelope above already apply, but fixed-order complex-root accessibility would not automatically prove the growing-order assertion.
+\[
+\limsup_{a\to\infty}a^{-1}\log\mathcal T_a<0
+\]
 
-The present result therefore gives a strictly stronger valid exterior estimate, a proof that this estimate still falls short in the stated κ range, and a true single-window limitation in two parameter regions. It does not establish feasibility of a repair or exclude a different thermal witness family.
+for every fixed \(0<\kappa\le1/4\), \(\kappa<\beta<1\), \(0<u<1\), and \(\eta\ge0\), for the specified fixed-order or growing-order witness. This limits the actual single-window family, without replacing its denominator by an upper envelope. It does not establish feasibility of a repair, cover scale-dependent parameters or arbitrary linear combinations, or supply a new universal spectral upper bound.

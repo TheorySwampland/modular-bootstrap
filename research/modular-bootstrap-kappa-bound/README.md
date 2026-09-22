@@ -20,7 +20,10 @@
 | [output/relative-duality.md](output/relative-duality.md) | 完整 S/T 相对修补的精确 minimax、达到性与条件性必要界 |
 | [output/relative-control.md](output/relative-control.md) | 收敛热核对偶、完整壳层判据及非负输出障碍 |
 | [output/heat-family-limit.md](output/heat-family-limit.md) | 现有热核轮廓估计在 κ ≤ 1/4 的完整参数限制 |
-| [output/heat-saddle.md](output/heat-saddle.md) | 整数阶精确轮廓变形、更强外部估计及两个参数区域的实际见证限制 |
+| [output/heat-saddle.md](output/heat-saddle.md) | 整数阶精确轮廓变形、更强外部估计与实际见证的边界比较 |
+| [output/heat-tail-lower.md](output/heat-tail-lower.md) | 贡献复鞍点与实际外部绝对积分，完成 κ ≤ 1/4 的固定参数单窗口限制 |
+| [output/constraint-complexity.md](output/constraint-complexity.md) | 受控增长模取值网格至少需要 a/log a 量级约束的定量必要条件 |
+| [output/shell-extrapolation-model.md](output/shell-extrapolation-model.md) | 极限壳层模型的精确外推成本、线性增长矩匹配及交替饱和最优输出 |
 | [output/moving-shell-moment.md](output/moving-shell-moment.md) | 移动与合并壳层形状的统一障碍，以及变号复杂度的必要增长 |
 | [output/finite-crossing-limit.md](output/finite-crossing-limit.md) | 固定有限模取值约束的大尺度限制与极限次序 |
 | [output/finite-shell-moment.md](output/finite-shell-moment.md) | 显式有符号壳层插值、精确矩匹配及下一见证障碍 |

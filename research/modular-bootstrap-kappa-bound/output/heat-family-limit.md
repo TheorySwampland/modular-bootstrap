@@ -334,3 +334,5 @@ The theorem is **not** a no-go result for the actual heat witness itself. The de
 A constructive signed-shell repair is also not ruled out: the source and shell may cancel under a larger family of functionals. Conversely, this result does not prove such a cancellation can be made exponentially accurate. The next useful target must therefore change the exterior estimate or the functional family, or directly control the constructed relative error; it need not spend further effort optimizing (2) below κ = 1/4.
 
 All inequalities in this note are analytic or exact rational comparisons. No new numerical scan, finite matrix, or asymptotic extrapolation is used.
+
+The subsequent [actual-ratio theorem](heat-tail-lower.md), using an exact contributing contour and an exterior absolute-value lower bound, strengthens this envelope limitation to the prescribed single heat-window family itself throughout κ ≤ 1/4 at fixed parameters. The distinction between an envelope argument and an actual denominator argument remains essential to the proof.

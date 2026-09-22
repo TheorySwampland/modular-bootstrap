@@ -225,3 +225,5 @@ K_{\rm HMR}<\kappa<\beta<1
 完整证明通过了独立[复核](../work/finite-crossing-review.md)。
 
 证明是有限维范数等价、模轨道几何和已有源界的解析推导，不依赖浮点采样。`finite_crossing_audit` 及其独立分母审查复核了节点合并、轨道平衡、全外部分母和任意尺度依赖系数的处理，未发现推导缺口。它没有改变 full-S/T 的定义，也没有把固定有限取值解宣称为模不变谱。HMR 只用于式 (12) 的条件性比较，不参与式 (2)–(3) 的证明。原始源界与固定-anchor 假设可从 [relative-repair.md](../work/relative-repair.md) 和其输入链接追溯。
+
+The [quantitative growing-grid extension](constraint-complexity.md) replaces fixed-dimensional norm equivalence by explicit Vandermonde bounds. For its compact height and polynomial-separation hypotheses, a persistent positive obstruction requires N = Ω(a/log a) when N = o(a). It does not extend the theorem to arbitrary moving nodes or confluent derivative functionals.

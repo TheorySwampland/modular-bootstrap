@@ -1,0 +1,351 @@
+{
+  "scope": "Finite exact arithmetic and elementary Taylor bounds for heat-cycle-lemma and heat-tail-lower. This does not verify contour homology, saddle expansions, source hypotheses, L1 averaging, or a spectrum construction.",
+  "arithmetic": "fractions.Fraction; all decimal inputs exact; displays are non-certifying floats",
+  "elementary_method": "Positive exponential Taylor sum through degree 18 with geometric remainder; reciprocals bound exp(-x); hyperbolic functions use these bounds; angular exclusion uses alternating Taylor bounds.",
+  "passed": true,
+  "check_count": 38,
+  "checks": [
+    {
+      "name": "p_coarse_bound",
+      "left": "1/24",
+      "relation": "<",
+      "right": "21/500",
+      "passed": true,
+      "left_display": 0.041666666666666664,
+      "right_display": 0.042
+    },
+    {
+      "name": "v_coarse_bound_squared",
+      "left": "1/600",
+      "relation": "<",
+      "right": "1681/1000000",
+      "passed": true,
+      "left_display": 0.0016666666666666668,
+      "right_display": 0.001681
+    },
+    {
+      "name": "q_coarse_bound_squared",
+      "left": "1/24",
+      "relation": "<",
+      "right": "1681/40000",
+      "passed": true,
+      "left_display": 0.041666666666666664,
+      "right_display": 0.042025
+    },
+    {
+      "name": "c_lower_bound_squared",
+      "left": "23/24",
+      "relation": ">",
+      "right": "239121/250000",
+      "passed": true,
+      "left_display": 0.9583333333333334,
+      "right_display": 0.956484
+    },
+    {
+      "name": "alpha_coarse_bound_squared",
+      "left": "1/92",
+      "relation": "<",
+      "right": "441/40000",
+      "passed": true,
+      "left_display": 0.010869565217391304,
+      "right_display": 0.011025
+    },
+    {
+      "name": "sine_at_base_saddle_squared",
+      "left": "39559/40000",
+      "relation": ">",
+      "right": "1545049/1562500",
+      "passed": true,
+      "left_display": 0.988975,
+      "right_display": 0.98883136
+    },
+    {
+      "name": "conjugate_saddle_separation",
+      "left": "607827/312500",
+      "relation": ">",
+      "right": "243/125",
+      "passed": true,
+      "left_display": 1.9450464,
+      "right_display": 1.944
+    },
+    {
+      "name": "exp_minus_half",
+      "left": "1243652794861341376512000/2050436816253556554775829",
+      "relation": ">",
+      "right": "1213/2000",
+      "passed": true,
+      "left_display": 0.6065306597126334,
+      "right_display": 0.6065
+    },
+    {
+      "name": "base_contour_minimum_radius",
+      "left": "593157/1000000",
+      "relation": ">",
+      "right": "593/1000",
+      "passed": true,
+      "left_display": 0.593157,
+      "right_display": 0.593
+    },
+    {
+      "name": "exp_minus_tenth",
+      "left": "620701922598912000000000000000000000/685981713649959147001884206276168179",
+      "relation": ">",
+      "right": "1131/1250",
+      "passed": true,
+      "left_display": 0.9048374180359596,
+      "right_display": 0.9048
+    },
+    {
+      "name": "exp_tenth",
+      "left": "685981713649959147001884206276168179/620701922598912000000000000000000000",
+      "relation": "<",
+      "right": "2763/2500",
+      "passed": true,
+      "left_display": 1.1051709180756477,
+      "right_display": 1.1052
+    },
+    {
+      "name": "sinh_tenth",
+      "left": "85300034744148804126765993125359320221085436336057777556030611092176041/851580337060451915702148794212509050499624948842496000000000000000000000",
+      "relation": "<",
+      "right": "101/1000",
+      "passed": true,
+      "left_display": 0.10016675001984403,
+      "right_display": 0.101
+    },
+    {
+      "name": "cosh_tenth",
+      "left": "8827778296488942434357289940206562675192461714918558684117299578701799/8783822572165465409252526573469413632546230124544000000000000000000000",
+      "relation": "<",
+      "right": "503/500",
+      "passed": true,
+      "left_display": 1.0050041680558035,
+      "right_display": 1.006
+    },
+    {
+      "name": "cosh_global_delta_half",
+      "left": "2354381383636874225569051036706273978520434250113053138814503317846649201114117001942405887443637821615847264052857763358260101/2035692845566283114880456747608349899297138062140668069061204893067915852985043502759936000000000000000000000000000000000000000",
+      "relation": "<",
+      "right": "29/25",
+      "passed": true,
+      "left_display": 1.1565504043327024,
+      "right_display": 1.16
+    },
+    {
+      "name": "base_phase_relative_correction",
+      "left": "44863/8000000",
+      "relation": "<",
+      "right": "1/100",
+      "passed": true,
+      "left_display": 0.005607875,
+      "right_display": 0.01
+    },
+    {
+      "name": "local_contour_minimum_radius",
+      "left": "553059/625000",
+      "relation": ">",
+      "right": "553/625",
+      "passed": true,
+      "left_display": 0.8848944,
+      "right_display": 0.8848
+    },
+    {
+      "name": "first_path_derivative_squared",
+      "left": "7634169/5000000",
+      "relation": "<",
+      "right": "95481/62500",
+      "passed": true,
+      "left_display": 1.5268338,
+      "right_display": 1.527696
+    },
+    {
+      "name": "second_path_derivative",
+      "left": "1550043/1000000",
+      "relation": "<",
+      "right": "1551/1000",
+      "passed": true,
+      "left_display": 1.550043,
+      "right_display": 1.551
+    },
+    {
+      "name": "angular_exclusion",
+      "left": "732953/3750000",
+      "relation": ">",
+      "right": "39/200",
+      "passed": true,
+      "left_display": 0.19545413333333334,
+      "right_display": 0.195
+    },
+    {
+      "name": "global_perturbation",
+      "left": "1341233/65467200",
+      "relation": "<",
+      "right": "21/1000",
+      "passed": true,
+      "left_display": 0.02048709888310482,
+      "right_display": 0.021
+    },
+    {
+      "name": "rouche_base_derivative",
+      "left": "967/51005",
+      "relation": ">",
+      "right": "189/10000",
+      "passed": true,
+      "left_display": 0.01895892559552985,
+      "right_display": 0.0189
+    },
+    {
+      "name": "rouche_perturbation",
+      "left": "3518817415/257035615848",
+      "relation": "<",
+      "right": "7/500",
+      "passed": true,
+      "left_display": 0.013689999354334148,
+      "right_display": 0.014
+    },
+    {
+      "name": "rouche_strict_separation",
+      "left": "7/500",
+      "relation": "<",
+      "right": "189/10000",
+      "passed": true,
+      "left_display": 0.014,
+      "right_display": 0.0189
+    },
+    {
+      "name": "critical_value_loss",
+      "left": "22944165473/2102063420160",
+      "relation": "<",
+      "right": "2729/250000",
+      "passed": true,
+      "left_display": 0.010915068143497587,
+      "right_display": 0.010916
+    },
+    {
+      "name": "critical_value_coarse_loss",
+      "left": "2729/250000",
+      "relation": "<",
+      "right": "11/1000",
+      "passed": true,
+      "left_display": 0.010916,
+      "right_display": 0.011
+    },
+    {
+      "name": "curvature_perturbation",
+      "left": "82008631746244121636113916/255952248137801685551990403",
+      "relation": "<",
+      "right": "160203/500000",
+      "passed": true,
+      "left_display": 0.32040598331487063,
+      "right_display": 0.320406
+    },
+    {
+      "name": "base_curvature",
+      "left": "-12585300804609/8000000000000",
+      "relation": "<",
+      "right": "-7865813/5000000",
+      "passed": true,
+      "left_display": -1.573162600576125,
+      "right_display": -1.5731626
+    },
+    {
+      "name": "combined_curvature_display_bound",
+      "left": "-2565166980460205001997029901177346167427/2047617985102413484415923224000000000000",
+      "relation": "<",
+      "right": "-5011/4000",
+      "passed": true,
+      "left_display": -1.2527566172612543,
+      "right_display": -1.25275
+    },
+    {
+      "name": "combined_curvature_required_bound",
+      "left": "-2565166980460205001997029901177346167427/2047617985102413484415923224000000000000",
+      "relation": "<",
+      "right": "-5/4",
+      "passed": true,
+      "left_display": -1.2527566172612543,
+      "right_display": -1.25
+    },
+    {
+      "name": "taper_loss",
+      "left": "67965210637007911474061596759/8203466376426113560973066533056",
+      "relation": "<",
+      "right": "1657/200000",
+      "passed": true,
+      "left_display": 0.00828493803940199,
+      "right_display": 0.008285
+    },
+    {
+      "name": "taper_phase_gap",
+      "left": "473960352814843104771221513621/82034663764261135609730665330560",
+      "relation": ">",
+      "right": "57/10000",
+      "passed": true,
+      "left_display": 0.0057775619605980105,
+      "right_display": 0.0057
+    },
+    {
+      "name": "global_phase_gap",
+      "left": "9633131/2000000000",
+      "relation": ">",
+      "right": "1/250",
+      "passed": true,
+      "left_display": 0.0048165655,
+      "right_display": 0.004
+    },
+    {
+      "name": "homotopy_minimum_radius",
+      "left": "583/1000",
+      "relation": ">",
+      "right": "29/50",
+      "passed": true,
+      "left_display": 0.583,
+      "right_display": 0.58
+    },
+    {
+      "name": "homotopy_excludes_second_pole",
+      "left": "29/50",
+      "relation": ">",
+      "right": "41/1000",
+      "passed": true,
+      "left_display": 0.58,
+      "right_display": 0.041
+    },
+    {
+      "name": "critical_action_derivative",
+      "left": "77345/286443",
+      "relation": "<",
+      "right": "1/2",
+      "passed": true,
+      "left_display": 0.2700188170072231,
+      "right_display": 0.5
+    },
+    {
+      "name": "log_two_less_than_one",
+      "left": "5/2",
+      "relation": ">",
+      "right": "2",
+      "passed": true,
+      "left_display": 2.5,
+      "right_display": 2.0
+    },
+    {
+      "name": "plus_weighted_rate_at_boundary",
+      "left": "-13",
+      "relation": "==",
+      "right": "-13",
+      "passed": true,
+      "left_display": -13.0,
+      "right_display": -13.0
+    },
+    {
+      "name": "log_five_less_than_17_over_10",
+      "left": "424947/80000",
+      "relation": ">",
+      "right": "5",
+      "passed": true,
+      "left_display": 5.3118375,
+      "right_display": 5.0
+    }
+  ]
+}

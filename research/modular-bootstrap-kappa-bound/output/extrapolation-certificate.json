@@ -1,0 +1,31 @@
+{
+  "scope": "Exact benchmark arithmetic for limiting moments only; the physical uniform-order transfer, Schur energy and threshold remain unverified.",
+  "parameters": {
+    "kappa": "1/10",
+    "beta": "1/5",
+    "gamma": "1/4",
+    "shell_upper": "21/100",
+    "starting_order": 32,
+    "order_slope": "23/100"
+  },
+  "passed": true,
+  "checks": {
+    "upper_shell_coordinate": true,
+    "lower_source_coordinate": true,
+    "positive_coordinate_gap": true,
+    "extrapolation_argument_upper": true,
+    "cosh_taylor_lower": true,
+    "shell_sqrt_lower": true,
+    "source_first_sqrt_upper": true,
+    "source_second_sqrt_upper": true,
+    "pi_lower": true,
+    "reserve_lower": true,
+    "linear_order_within_model_budget": true
+  },
+  "extrapolation_argument_upper": "2421/361",
+  "eta_upper": "13/5",
+  "cosh_taylor_lower": "11838590369/1750000000",
+  "reserve_lower": "759409/1250000",
+  "slope_cost_upper": "299/500",
+  "strict_budget_margin_lower": "11909/1250000"
+}
