@@ -4,7 +4,7 @@
 
 2026-09-22 的阶段结果见 [结果报告](output/RESULT.md)。在列明的 canonical 分析前提下，新证明给出完整／偶对称逆与 spinning Schur 逆的精确指数率 8π、统一多项式外部范数修补的必要系数 q ≥ 4π，以及实际删隙源逆能量的精确指数率。真正最优 κ 和端点可达性仍未确定；研究正在继续处理空间相对误差，状态见 [工作记录](work/STATUS.md)。
 
-继续研究已得到完整 S/T 相对修补的精确对偶、可与临界权重配对的热核见证，以及包含阈值和远尾的空间壳层判据。在 κ = 1/10 的候选几何下，非负壳层输出被排除；允许有符号输出的完整构造仍未解决。这些结果没有改变目前的 κ 可行区间。
+继续研究已得到完整 S/T 相对修补的精确对偶、可与临界权重配对的热核见证，以及包含阈值和远尾的空间壳层判据。壳层必要条件已扩展到位置和形状可随尺度变化的有限个正负区段：在列明的几何及能量预算下，成功输出的净能量密度必须具有趋于无穷的变号复杂度。允许越来越多次振荡的完整构造仍未解决。这些结果没有改变目前的 κ 可行区间。
 
 | 文档 | 职责 |
 | --- | --- |
@@ -20,6 +20,8 @@
 | [output/relative-duality.md](output/relative-duality.md) | 完整 S/T 相对修补的精确 minimax、达到性与条件性必要界 |
 | [output/relative-control.md](output/relative-control.md) | 收敛热核对偶、完整壳层判据及非负输出障碍 |
 | [output/heat-family-limit.md](output/heat-family-limit.md) | 现有热核轮廓估计在 κ ≤ 1/4 的完整参数限制 |
+| [output/heat-saddle.md](output/heat-saddle.md) | 整数阶精确轮廓变形、更强外部估计及两个参数区域的实际见证限制 |
+| [output/moving-shell-moment.md](output/moving-shell-moment.md) | 移动与合并壳层形状的统一障碍，以及变号复杂度的必要增长 |
 | [output/finite-crossing-limit.md](output/finite-crossing-limit.md) | 固定有限模取值约束的大尺度限制与极限次序 |
 | [output/finite-shell-moment.md](output/finite-shell-moment.md) | 显式有符号壳层插值、精确矩匹配及下一见证障碍 |
 | [work/STATUS.md](work/STATUS.md) | 持久状态、复核及后续研究入口 |
