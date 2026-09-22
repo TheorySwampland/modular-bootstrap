@@ -1,0 +1,48 @@
+{
+  "scope": "Six groups of exact rational comparisons only. The positive exponential series, pi > 157/50, modular closure, Bessel module, cardinal interpolation, actual-source bounds, and Hahn-Banach existence are supplied by the analytic proof or its stated inputs. This certificate makes no full-energy or threshold claim.",
+  "checks_passed": 6,
+  "checks": [
+    {
+      "name": "shell_square_root_lower_bounds",
+      "positive_root_lower": "237/500",
+      "negative_root_lower": "43/100",
+      "sum": "113/125"
+    },
+    {
+      "name": "strict_shaped_shell_containment",
+      "lower_thermal_square": "12769/15625",
+      "inner_cutoff_square": "4/5",
+      "upper_thermal_square": "21/25",
+      "outer_cutoff_square": "1"
+    },
+    {
+      "name": "source_action_upper_bound",
+      "first_root_upper": "31623/100000",
+      "second_root_upper": "3873/20000",
+      "M_upper": "12747/25000"
+    },
+    {
+      "name": "joint_phase_margin",
+      "inherited_pi_lower": "157/50",
+      "shell_F_lower": "69/125",
+      "strict_margin_lower": "165321/312500",
+      "comparison": "1/2"
+    },
+    {
+      "name": "exponential_series_for_logarithms",
+      "exp6_partial_sum": "899/5",
+      "exp3_partial_sum": "13",
+      "conclusions": [
+        "log(166) < 6",
+        "log(12e) < 4"
+      ]
+    },
+    {
+      "name": "growing_slope_and_rate",
+      "N_and_K_slope": "1/256",
+      "spin_admissibility_slope": "1/50",
+      "D_slope": "7/128",
+      "strict_rate_upper": "-9/64"
+    }
+  ]
+}

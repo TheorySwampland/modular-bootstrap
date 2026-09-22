@@ -11,6 +11,8 @@ At \((\kappa,\beta,\gamma)=(1/10,1/5,1/4)\), a signed shell output on spins \(0,
 
 The construction applies for every sufficiently large a. It cancels this one specified angular functional, not the full family of angular constraints. It supplies no full compact-energy upper bound, threshold guarantee, modular repair, or improved feasible \(\kappa\).
 
+Subsequent analysis proves that this particular correction leaves an expensive [successor residual](spinning-successor.md). More generally, the [finite-spin theorem](finite-spin-energy.md) excludes every output on these three rows from the stated sufficient energy budget. The exact moment and reserve conclusions here remain valid.
+
 ## Definition and statement
 
 Set \(b=\kappa a\), \(B=\beta a\), \(C=\gamma a\), and let \(v_C=v_{64,C}\) be exactly the adjacent-subtracted compact Bessel window in [scalar-shell-energy.md, equation (12)](scalar-shell-energy.md). Its fixed order 64 does not grow with a. The angular null row is

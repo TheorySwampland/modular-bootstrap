@@ -2,11 +2,13 @@
 
 本单元的文档导航如下。
 
-2026-09-22 的阶段结果见 [结果报告](output/RESULT.md)。在列明的 canonical 分析前提下，新证明给出完整／偶对称逆与 spinning Schur 逆的精确指数率 8π、统一多项式外部范数修补的必要系数 q ≥ 4π，以及实际删隙源逆能量的精确指数率。真正最优 κ 和端点可达性仍未确定；研究正在继续处理空间相对误差，状态见 [工作记录](work/STATUS.md)。
+2026-09-23 的阶段结果见 [结果报告](output/RESULT.md)。在列明的 canonical 分析前提下，新证明给出完整／偶对称逆与 spinning Schur 逆的精确指数率 8π、统一多项式外部范数修补的必要系数 q ≥ 4π，以及实际删隙源逆能量的精确指数率。真正最优 κ 和端点可达性仍未确定；研究正在继续处理空间相对误差，状态见 [工作记录](work/STATUS.md)。
 
 继续研究已得到完整 S/T 相对修补的精确对偶、可与临界权重配对的热核见证，以及包含阈值和远尾的空间壳层判据。壳层必要条件已扩展到位置和形状可随尺度变化的有限个正负区段：在列明的几何及能量预算下，成功输出的净能量密度必须具有趋于无穷的变号复杂度。允许越来越多次振荡的完整构造仍未解决。这些结果没有改变目前的 κ 可行区间。
 
-Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数衰减成本。经过验证积分与独立数据重放，在 a = 200 时，32–44 阶的 13 个真实全自旋源矩可精确匹配，剖面的相对幅度小于 0.000330。最新的角向见证进一步证明：任何仅有标量壳层输出的修补都无法达到当前远尾估计所需的能量指数；这一障碍与匹配多少热矩无关。研究正在转向含自旋输出及更精细的空间估计。
+Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数衰减成本。在 a = 200 时，13 个真实源矩的剖面相对幅度小于 0.000330；补上共同热矩后，14 矩剖面幅度小于 0.03，两项证书都通过独立重放。新的有限自旋定理证明：任意固定有限自旋集，以及行数有界且最大自旋为 o(√a) 的输出，均无法达到当前充分能量预算。
+
+构造方面，允许自旋支撑增长后，约 a²/65536 个真正模零行的联合矩可精确匹配，相对成本指数小于 −9/64。该矩族需要随 a 增长的起始窗口阶数，尚未并入原来的低阶热矩。完整能量、真实阈值及更精细的空间估计是当前缺口；矩的数量本身不证明控制了所有危险方向。
 
 | 文档 | 职责 |
 | --- | --- |
@@ -32,6 +34,11 @@ Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数
 | [output/physical-cost-certificate.md](output/physical-cost-certificate.md) | a = 200 时五矩与十三矩的验证积分、实际剖面幅度证书及重放入口 |
 | [output/scalar-shell-energy.md](output/scalar-shell-energy.md) | 标量输出自由度的精确能量指数、恒零标量行的角向模见证及预算限制 |
 | [output/spinning-moment-correction.md](output/spinning-moment-correction.md) | 保持全部热矩的三自旋修正：精确抵消单个角向见证并保持指数衰减成本 |
+| [output/spinning-successor.md](output/spinning-successor.md) | 显式三自旋修正留下的后继角向残差及能量下界 |
+| [output/finite-spin-energy.md](output/finite-spin-energy.md) | 固定有限自旋及有界行数、o(√a) 移动支撑的统一能量障碍 |
+| [output/spinning-window-cost.md](output/spinning-window-cost.md) | 保持全部能量矩、匹配线性增长角向窗族的三行修正 |
+| [output/two-variable-moment.md](output/two-variable-moment.md) | 具有二次增长维数的真实模零行矩族、整数自旋插值与一致储备成本 |
+| [output/common-moment-cost.md](output/common-moment-cost.md) | 共同热矩增广、显式 Gram 更新与十四矩有限幅度证书 |
 | [output/riesz-residual.md](output/riesz-residual.md) | 实际 Riesz 剖面的遗漏矩、有限全自旋尾界及验证能量下界 |
 | [output/riesz-threshold.md](output/riesz-threshold.md) | 值为一的热窗口、真实阈值能量恒等式与自旋平衡修正限制 |
 | [output/growing-compact-window.md](output/growing-compact-window.md) | 增长阶紧窗的源与尾部精确指数，以及基准能量和远尾预算的不同要求 |

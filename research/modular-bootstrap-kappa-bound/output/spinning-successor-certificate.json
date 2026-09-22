@@ -1,0 +1,59 @@
+{
+  "scope": "Exact differential algebra, scalar parity, coefficient signs and Laguerre summability margin only; closure, source asymptotics and energy bounds need the analytic proof",
+  "checks_passed": 6,
+  "window_order": 64,
+  "operator": [
+    {
+      "E_power": 0,
+      "J_power": 2,
+      "derivative_order": 2,
+      "coefficient": "9/4"
+    },
+    {
+      "E_power": 0,
+      "J_power": 4,
+      "derivative_order": 4,
+      "coefficient": "85/4"
+    },
+    {
+      "E_power": 0,
+      "J_power": 6,
+      "derivative_order": 6,
+      "coefficient": "1"
+    },
+    {
+      "E_power": 1,
+      "J_power": 2,
+      "derivative_order": 3,
+      "coefficient": "-27/2"
+    },
+    {
+      "E_power": 1,
+      "J_power": 4,
+      "derivative_order": 5,
+      "coefficient": "5"
+    },
+    {
+      "E_power": 2,
+      "J_power": 2,
+      "derivative_order": 4,
+      "coefficient": "-27"
+    },
+    {
+      "E_power": 2,
+      "J_power": 4,
+      "derivative_order": 6,
+      "coefficient": "-1"
+    },
+    {
+      "E_power": 3,
+      "J_power": 2,
+      "derivative_order": 5,
+      "coefficient": "-6"
+    }
+  ],
+  "source_factor_over_pi_squared": "-1/15",
+  "shell_factor_over_pi_squared": "-4/5",
+  "residual_factor_over_pi_squared": "11/15",
+  "laguerre_cauchy_series_exponent": -4
+}
