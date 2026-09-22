@@ -1,0 +1,47 @@
+\section{Correspondence with the formal proof}
+\label{sec:traceability}
+
+The exposition uses the current formal construction in the \texttt{lean-2/output} research unit.
+The source snapshot has project commit \texttt{11f69ee28ab8}, dated 22 September 2026, and uses Lean 4.34.0.
+The accompanying \texttt{baseline.json} identifies the source and configuration by a content hash.
+The mathematical argument can be read without knowing Lean; the web edition supplies links from statements to the corresponding formal declarations.
+
+\subsection{The public result}
+
+The formal entry point is \texttt{ConjectureD/Counterexample.lean}.
+It exports three conclusions: existence of the family in Theorem~\ref{thm:counterexample-family}, a violation with one fixed positive margin above every charge cutoff, and the negation of the uniform conjecture.
+The definitions of admissibility, the actual character partition function and the gap are in \texttt{Contract.lean}.
+The final numerical comparison is in \texttt{Arithmetic.lean}.
+
+The construction is assembled in \texttt{Construction/CanonicalCounterexample.lean}.
+In particular, the spectrum used for the gap is the same spectrum whose character expansion is proved modular invariant and thermally convergent.
+The common parameter theorem first fixes the integers controlling the construction and then supplies every sufficiently large family index.
+The formal definition of the gap uses an infimum and proves its equality to the attained minimum appearing in Theorem~\ref{thm:counterexample-family}.
+
+\subsection{The proof correspondence}
+
+The following list gives a reading order through the mathematical interfaces.
+The web links attached to individual definitions and lemmas locate the more detailed source statements.
+\begin{enumerate}
+  \item \emph{Analytic completion and exact correction.}
+    The Poincare, kernel and spatial-analysis modules establish the actual completed seed, its spectral output, positivity and the inverse used in Section~\ref{sec:repair} and Appendix~\ref{sec:analysis}.
+  \item \emph{The prescribed lowest primary.}
+    The initial reference construction keeps the scalar atom at $E=b$ and clears the open band $0<E<b$, as in Section~\ref{sec:initial}.
+    The scalar threshold correction includes the completed primary's own contribution.
+  \item \emph{Positive integer replacement.}
+    The \texttt{Quadrature} modules construct positive density representatives, use midpoint quantiles, and apply a finite-dimensional fixed-point argument to obtain exactly the prescribed number of unit-weight nodes.
+    Section~\ref{sec:quadrature} follows this proof.
+  \item \emph{Parameters and finite iteration.}
+    The \texttt{Construction} modules supply one common parameter choice, the fixed spin schedule, the exact finite-state updates, and their estimates, as in Sections~\ref{sec:parameter} and~\ref{sec:iteration}.
+  \item \emph{The limiting spectrum.}
+    The permanent-spectrum and remainder-state results identify each complete finite modular function with its atomic prefix plus its remaining continuous tail.
+    Thermal domination makes that tail vanish and yields the same admissible spectrum with the attained gap, as in Section~\ref{sec:limit}.
+\end{enumerate}
+
+The earlier explanatory manuscripts in the reference repository supplied models for the layered presentation.
+Their initial spectra and some analytic proof routes differ from the present formal construction.
+Here the scalar primary at $E=b$ fixes the gap, the unit-node argument uses positive density representatives and a fixed point, and the limiting argument uses the continuous remainder of the actual finite recursion.
+
+The research unit's validation record reports that the three public conclusions depend only on Lean's usual foundational axioms: propositional extensionality, classical choice and quotient soundness.
+This document takes that accepted formal development as its baseline.
+Its build checks source correspondence and document references; it does not repeat the research unit's formal verification.

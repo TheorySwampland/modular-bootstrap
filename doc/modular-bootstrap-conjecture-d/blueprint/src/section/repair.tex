@@ -1,0 +1,405 @@
+\section{Exact local modular repair}
+\label{sec:repair}
+
+The construction repeatedly changes the spectrum in a bounded energy interval.
+A change made by hand generally breaks modular invariance: a state at one energy has a modular image spread over infinitely many energies and spins.
+The purpose of this section is to perform the desired change exactly below a cutoff, while sending the compensating change above that cutoff.
+The compensating change will be a signed density.
+Its eventual absorption into a positive spectrum is a separate step of the construction.
+
+\subsection{The completion of a finite signed input}
+
+For each spin $J$, use the reference measure
+\begin{equation}
+  \mathrm{d}\omega_J(E)
+  =\mathbf{1}_{E>|J|}\frac{\mathrm{d}E}{\sqrt{E^2-J^2}}.
+  \label{eq:repair-reference-measure}
+\end{equation}
+Thus $\mathrm{d}\omega_0(E)=\mathrm{d}E/E$ on $E>0$.
+A function $f_J$ is a \emph{density numerator}: the corresponding ordinary measure is $f_J\,\mathrm{d}\omega_J$, rather than $f_J\,\mathrm{d}E$.
+The square-root singularity at a nonzero-spin edge is integrable and carries no atom.
+The scalar origin is excluded from this reference measure; a possible atom at $(E,J)=(0,0)$ will be written separately.
+
+Let $\nu=(\nu_J)$ be a real signed measure with finitely many spins and bounded physical support $E\geq |J|$.
+Its size is its total variation,
+\[
+  \|\nu\|_{\mathrm{TV}}
+  =\sum_J\int\mathrm{d}|\nu_J|.
+\]
+For example, $\delta_{E_1}-\delta_{E_2}$ has zero mass and total variation two when $E_1\ne E_2$.
+Moment matching will make the mass and several higher moments vanish; it does not make the total variation small.
+
+The canonical modular completion starts with the Poincar\'e series
+\begin{equation}
+  P_{E,J}(\tau;\sigma)
+  =\sum_{\gamma\in\Gamma_\infty\backslash\mathrm{PSL}(2,\mathbb{Z})}
+    (\operatorname{Im}\gamma\tau)^\sigma
+    e^{-2\pi E\operatorname{Im}\gamma\tau+2\pi iJ\operatorname{Re}\gamma\tau},
+  \qquad \operatorname{Re}\sigma>1.
+  \label{eq:repair-poincare-series}
+\end{equation}
+Its continuation to $\sigma=1/2$ gives the modular completion of the reduced single-state contribution $\sqrt{y}\,e^{-2\pi yE+2\pi iJx}$.
+The continuation is fixed by agreement with the convergent series; one is not free to add an arbitrary modular function.
+
+The following two pieces of the completion must be distinguished.
+The kernel $Q_{jJ}(e,E)$ describes the ordinary continuous output, whereas the scalar atom has the coefficient
+\begin{equation}
+  \mathfrak{a}(\nu)
+  =-\nu_0(\mathbb{R})
+   +\sum_{J\ne0}2d(|J|)\nu_J(\mathbb{R}),
+  \label{eq:repair-threshold-functional}
+\end{equation}
+where $d(m)$ is the number of positive divisors of $m$.
+In particular, zero total mass at every input spin implies $\mathfrak{a}(\nu)=0$.
+
+It is useful to add a modular constant to the completion.
+Define
+\begin{equation}
+  \mathcal{R}_{jJ}(e,E)
+  =Q_{jJ}(e,E)
+   +12\mathbf{1}_{j=0}\mathbf{1}_{J=0}\sqrt{e}\sqrt{E}.
+  \label{eq:repair-corrected-kernel}
+\end{equation}
+The added term is an ordinary density contribution.
+Indeed,
+\begin{equation}
+  \sqrt{y}\int_0^\infty e^{-2\pi ye}\sqrt{e}\,
+    \frac{\mathrm{d}e}{e}=\frac{1}{\sqrt{2}},
+  \label{eq:repair-rank-constant}
+\end{equation}
+whereas an atom at zero contributes $\sqrt{y}$.
+This explains both the factor $12/\sqrt{2}$ in the next formula and why a modular constant cannot be treated as a threshold state.
+
+\begin{lemma}[Canonical completion and its output]
+  \leanok
+  \label{lem:repair-completion}
+  \lean{ConjectureD.Analytic.PoincareEnergyContinuation.correctedSeedSuperposition_eq_add_scalarMoment,ConjectureD.Analytic.PoincareEnergyContinuation.correctedSeedSuperposition_smul,ConjectureD.Analytic.PoincareEnergyFourier.hasSum_correctedSeedSuperposition_thermalOutputMeasure}
+  \uses{lem:analysis-continuation,lem:analysis-kernel-bound}
+  For a finite signed physical input of bounded energy, the corrected completion
+  \begin{equation}
+    \mathcal{C}[\nu](\tau)
+    =\sum_J\int P_{E,J}(\tau;1/2)\,\mathrm{d}\nu_J(E)
+     +\frac{12}{\sqrt{2}}\int\sqrt{E}\,\mathrm{d}\nu_0(E)
+    \label{eq:repair-completion}
+  \end{equation}
+  is modular invariant.
+  Its complete ordinary output is
+  \begin{equation}
+    \nu+(\mathcal{R}\nu)\,\mathrm{d}\omega
+       +\mathfrak{a}(\nu)\delta_{(0,0)},
+    \qquad
+    (\mathcal{R}\nu)_j(e)
+      =\sum_J\int\mathcal{R}_{jJ}(e,E)\,\mathrm{d}\nu_J(E).
+    \label{eq:repair-completion-output}
+  \end{equation}
+  At every positive temperature, this formula gives an absolutely convergent Fourier--Laplace expansion.
+\end{lemma}
+
+The output need not have finite total variation before thermal damping.
+Its measure identity is interpreted on bounded energy sets, or after multiplication by $e^{-te}$ for any $t>0$, when every output spin has a finite signed measure and the spin sum converges absolutely.
+
+\begin{proof}
+  \leanok
+  The point-seed Fourier expansion separates the identity coset, the nonidentity continuous output, and the scalar threshold term.
+  They give respectively the direct measure, $Q\nu\,\mathrm{d}\omega$, and \eqref{eq:repair-threshold-functional}.
+  The added constant gives the rank-one term by \eqref{eq:repair-rank-constant}.
+  Compact-input bounds justify ordinary signed integration of the point-seed formulas and interchange with the thermally damped output integrals and sums.
+  These bounds use the total variation of the input, so they also apply to negative weights and atoms.
+  Modular invariance follows by integrating the point-seed modular identity.
+  Appendix~\ref{sec:analysis} explains the continuation, kernel bounds, and the normalization relevant to positivity.
+\end{proof}
+
+\subsection{Solving away the unwanted low-energy response}
+
+Fix $B\geq1$.
+The relevant Hilbert space is
+\begin{equation}
+  H_B=\bigoplus_{|J|<B}
+    L^2\bigl((|J|,B),\mathrm{d}\omega_J\bigr),
+  \qquad
+  \|f\|_{H_B}^2
+   =\sum_{|J|<B}\int_{|J|}^{B}|f_J(E)|^2\,\mathrm{d}\omega_J(E).
+  \label{eq:repair-hilbert-space}
+\end{equation}
+This norm measures the size of a continuous numerator, with the same phase-space weight that appears in the Fourier--Laplace formula.
+Atoms are still ordinary input measures; they are not inserted as elements of $H_B$.
+Both endpoints of each Hilbert-space interval are excluded.
+
+Restricting both variables of $\mathcal{R}$ to this band gives an operator $\mathcal{R}_B$.
+The equation we need to solve is
+\begin{equation}
+  (I+\mathcal{R}_B)u=(\mathcal{R}\nu)|_{0<E<B}.
+  \label{eq:repair-inverse-equation}
+\end{equation}
+The right side is the unwanted continuous low-energy output produced when we complete $\nu$.
+Subtracting the completion of $u\,\mathrm{d}\omega$ will remove it, provided the inverse exists and $u\,\mathrm{d}\omega$ has finite ordinary mass.
+
+\begin{lemma}[Positive operator and quantitative inverse]
+  \leanok
+  \label{lem:repair-inverse}
+  \lean{ConjectureD.Analytic.isPositive_correctedLowBandIdentityPlus,ConjectureD.Analytic.correctedLowBandIdentityPlus_exp_coercive,ConjectureD.Analytic.correctedLowBandIdentityPlus_inverse,ConjectureD.Analytic.norm_correctedLowBandInverse_le_exp}
+  \uses{lem:analysis-energy-positive,lem:analysis-propagation}
+  There is a universal constant $C>0$ such that, for every $B\geq1$,
+  \begin{equation}
+    \langle f,(I+\mathcal{R}_B)f\rangle
+      \geq e^{-CB}\|f\|_{H_B}^2,
+    \qquad
+    \|(I+\mathcal{R}_B)^{-1}\|\leq e^{CB}.
+    \label{eq:repair-coercivity}
+  \end{equation}
+  The operator and its inverse preserve real numerators.
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  There are two logically distinct steps.
+  First, the same normalized Poincar\'e kernel appears in a positive kernel on the modular surface.
+  Fourier projection in the two horizontal variables, followed by differences of two heights, gives positivity of $I+\mathcal{R}_B$ on a dense family of energy tests.
+  Boundedness extends this positivity to $H_B$.
+  The identity term is the direct output of the Poincar\'e completion; the scalar correction in \eqref{eq:repair-corrected-kernel} is fixed by the constant mode of the spatial kernel.
+  The precise argument is given in Appendix~\ref{sec:analysis}.
+
+  Positivity alone permits an arbitrarily small eigenvalue, so a second argument is needed.
+  Normalize $\|f\|_{H_B}=1$ and write $q=\langle f,(I+\mathcal{R}_B)f\rangle$.
+  Extend $f$ by zero to the band with cutoff $4B$.
+  The Cauchy--Schwarz inequality for a positive quadratic form gives
+  \[
+    \|(I+\mathcal{R}_{4B})f\|
+      \leq\|I+\mathcal{R}_{4B}\|^{1/2}\sqrt{q}.
+  \]
+  At output energies above $B$, the direct term vanishes, so this bounds the exterior response $\mathcal{R}f$.
+
+  For each output spin, this response has an entire continuation in the coordinate $e=|j|+Bz^2$.
+  The scalar response vanishes at $z=0$; dividing by $z$ removes that zero before estimating it.
+  A fixed-disk analytic-continuation estimate propagates the small response on $z\in[\sqrt{2},\sqrt{3}]$ to $z\in[0,1]$ and yields
+  \[
+    \|\mathcal{R}_Bf\|\leq e^{CB}q^{1/4}.
+  \]
+  Consequently, $f=(I+\mathcal{R}_B)f-\mathcal{R}_Bf$ cannot have unit norm when $q$ is smaller than $e^{-CB}$, after increasing the universal constant.
+  This proves the first inequality in \eqref{eq:repair-coercivity} without using an inverse.
+  A bounded self-adjoint operator with this lower bound has a bounded inverse with the stated norm; the closed-range argument is recalled in Appendix~\ref{sec:analysis}.
+  Reality follows from the real kernel and uniqueness of the inverse solution.
+\end{proof}
+
+The finite mass requirement deserves a separate argument.
+On the scalar interval, $\int_0^B\mathrm{d}E/E=\infty$.
+Thus the familiar implication ``$L^2$ on a finite interval implies $L^1$'' does not apply to this weighted space.
+
+\begin{lemma}[The inverse correction is a finite measure]
+  \leanok
+  \label{lem:repair-finite-inverse}
+  \lean{ConjectureD.Analytic.correctedLowBandInverse_signedSeed_integrable,ConjectureD.Analytic.correctedSignedInverseMeasure_apply_add_response,ConjectureD.Analytic.sum_totalVariation_correctedSignedInverseMeasure_le_physical,ConjectureD.Analytic.correctedSignedInverseMeasure_singleton}
+  \uses{lem:repair-inverse}
+  Let $\nu$ be a finite signed physical input supported at energies at most $3B$.
+  If $u$ solves \eqref{eq:repair-inverse-equation}, then
+  \[
+    \mu_J=\mathbf{1}_{|J|<E<B}u_J(E)\,\mathrm{d}\omega_J(E)
+  \]
+  is an ordinary finite signed measure, has no atoms, and satisfies
+  \begin{equation}
+    \|\mu\|_{\mathrm{TV}}+|\mathfrak{a}(\mu)|
+      \leq e^{CB}\|\nu\|_{\mathrm{TV}}.
+    \label{eq:repair-inverse-mass}
+  \end{equation}
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  The kernel estimate
+  \[
+    |\mathcal{R}_{jJ}(e,E)|
+      \leq C\bigl(|jJ|+\sqrt{eE}\bigr)
+  \]
+  gives, after integration with the reference weights,
+  \begin{align*}
+    \|\mathcal{R}\nu\|_{H_B}&\leq CB^{5/2}\|\nu\|_{\mathrm{TV}},\\
+    \sum_{|j|<B}\int_{|j|}^B| (\mathcal{R}\nu)_j(e)|\,\mathrm{d}\omega_j(e)
+      &\leq CB^3\|\nu\|_{\mathrm{TV}},\\
+    \sum_{|j|<B}\int_{|j|}^B| (\mathcal{R}_Bf)_j(e)|\,\mathrm{d}\omega_j(e)
+      &\leq CB^{7/2}\|f\|_{H_B}.
+  \end{align*}
+  In the scalar row, the right side is proportional to $\sqrt{e}$, which is integrable against $\mathrm{d}e/e$ near zero.
+  The inverse equation now gives the useful identity
+  \[
+    u=(\mathcal{R}\nu)|_{0<E<B}-\mathcal{R}_Bu.
+  \]
+  Both terms on the right are in ordinary $L^1(\mathrm{d}\omega)$.
+  Their bounds, together with Lemma~\ref{lem:repair-inverse}, prove the mass estimate.
+  Since $d(|J|)\leq|J|<B$ on the nonzero input spins, the threshold functional costs only one additional polynomial factor in $B$, absorbed into $e^{CB}$.
+  Absolute continuity with respect to the atomless reference measure proves that $\mu$ has no atoms.
+\end{proof}
+
+\subsection{A continuous correction of the scalar threshold}
+
+Subtracting $\mathcal{C}[\mu]$ removes the unwanted low-energy density, but it also changes the scalar atom by $-\mathfrak{a}(\mu)$.
+We need a modular correction that changes this atom without changing the open low-energy band.
+The following construction obtains it from an ordinary continuous scalar input above $B$.
+
+For a point input at $(E,0)$, let $\mu^{(E,0)}$ be its inverse correction from Lemma~\ref{lem:repair-finite-inverse}, and define
+\begin{equation}
+  \zeta_B(E)=-1-\mathfrak{a}\bigl(\mu^{(E,0)}\bigr),
+  \qquad
+  I_B=\int_{2B}^{3B}\zeta_B(E)^2\frac{\mathrm{d}E}{E}.
+  \label{eq:repair-threshold-response}
+\end{equation}
+The interpretation is direct: $\zeta_B(E)$ is the scalar atom left after completing this high-energy point and cancelling its low-energy continuous response.
+
+\begin{lemma}[Continuous threshold correction]
+  \leanok
+  \label{lem:repair-anchor}
+  \lean{ConjectureD.Analytic.exp_neg_le_scalarAnchorResponseSquareMass,ConjectureD.Analytic.canonicalLocalAnchorInput_threshold,ConjectureD.Analytic.canonicalLocalAnchorInput_lowBandOutput,ConjectureD.Analytic.canonicalLocalAnchorInput_singleton}
+  \uses{lem:repair-finite-inverse}
+  The number $I_B$ is positive and satisfies $I_B\geq e^{-CB}$.
+  Define the scalar measure
+  \begin{equation}
+    \mathrm{d}\Psi_{B,0}(E)
+      =\mathbf{1}_{[2B,3B]}(E)\frac{\zeta_B(E)}{I_B}
+           \frac{\mathrm{d}E}{E},
+    \qquad \Psi_{B,J}=0\quad(J\ne0).
+    \label{eq:repair-anchor-high}
+  \end{equation}
+  Subtract its inverse correction $\mu^{\Psi_B}$ and put $\theta_B=\Psi_B-\mu^{\Psi_B}$.
+  Then $\theta_B$ has no atoms, is supported at energies at most $3B$, and obeys
+  \begin{equation}
+    \mathfrak{a}(\theta_B)=1,
+    \qquad
+    [\theta_B+(\mathcal{R}\theta_B)\,\mathrm{d}\omega]_{0<E<B}=0.
+    \label{eq:repair-anchor-identities}
+  \end{equation}
+  Its ordinary total variation and its direct high-band numerator are bounded by $e^{CB}$.
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  The function $t\mapsto\zeta_B(Bt^2)$ extends to an entire function of $t$.
+  Its value at zero is $-1$, because the scalar kernel column and its rank correction vanish there.
+  The low-band inverse and the smoothing estimate give a bound $e^{CB}$ on a fixed complex disk.
+  The same propagation estimate used in Lemma~\ref{lem:repair-inverse} shows that its squared integral over $[\sqrt{2},\sqrt{3}]$ is at least $e^{-CB}$.
+  Changing variables $E=Bt^2$ gives the lower bound for $I_B$.
+  Ordinary mass is evaluated only after the $L^1$ argument of Lemma~\ref{lem:repair-finite-inverse}; it is not asserted to be a continuous functional on all of $H_B$.
+
+  The high-band measure has no direct low-energy part.
+  Its inverse correction therefore gives the second identity in \eqref{eq:repair-anchor-identities}.
+  Linearity and ordinary Fubini give
+  \[
+    \mathfrak{a}(\Psi_B-\mu^{\Psi_B})
+      =\int_{2B}^{3B}\zeta_B(E)\,\mathrm{d}\Psi_{B,0}(E)
+      =I_B^{-1}\int_{2B}^{3B}\zeta_B(E)^2\frac{\mathrm{d}E}{E}=1.
+  \]
+  The mass bounds follow from $I_B^{-1}\leq e^{CB}$, the disk bound for $\zeta_B$, and Lemma~\ref{lem:repair-finite-inverse}.
+\end{proof}
+
+This correction is a signed measure.
+It supplies a controlled way to adjust one linear constraint; positivity of a final spectrum will come from the positive background.
+Its direct density on $[2B,3B]$ must remain part of every exterior estimate.
+
+\subsection{The repair identity}
+
+\begin{theorem}[Exact local modular repair]
+  \leanok
+  \label{lem:repair-local}
+  \lean{ConjectureD.Analytic.canonicalLocalRepairSeed_smul,ConjectureD.Analytic.canonicalLocalRepairOutput_eq_input_below_cutoff,ConjectureD.Analytic.canonicalLocalRepairOutput_singleton,ConjectureD.Analytic.canonicalLocalRepairOutput_preserves_vacuum}
+  \uses{lem:repair-completion,lem:repair-finite-inverse,lem:repair-anchor}
+  Suppose $\nu$ has finitely many spins, is supported in $0<E<B$ and $E\geq|J|$, and has zero mass at each spin.
+  Let $\mu$ be its inverse correction.
+  Then
+  \begin{equation}
+    \mathcal{D}_B[\nu]
+      =\mathcal{C}\bigl[\nu-\mu+\mathfrak{a}(\mu)\theta_B\bigr]
+    \label{eq:repair-local}
+  \end{equation}
+  is modular invariant and has output exactly $\nu$ below $B$.
+  It creates no scalar-threshold atom and no other atom beyond the original atoms of $\nu$.
+  Its output vanishes at negative energy, so adding it preserves the complete vacuum measure.
+\end{theorem}
+
+\begin{proof}
+  \leanok
+  On each open interval $|j|<e<B$, equation \eqref{eq:repair-inverse-equation} says
+  \[
+    \mu+(\mathcal{R}\mu)\,\mathrm{d}\omega
+      =(\mathcal{R}\nu)\,\mathrm{d}\omega.
+  \]
+  Hence the first two terms in \eqref{eq:repair-local} have combined low-energy output exactly $\nu$.
+  The last term has zero such output by \eqref{eq:repair-anchor-identities}.
+  Their combined threshold coefficient is
+  \[
+    \mathfrak{a}(\nu)-\mathfrak{a}(\mu)
+      +\mathfrak{a}(\mu)\mathfrak{a}(\theta_B)=0.
+  \]
+  All induced continuous measures, the inverse correction, and the high-band correction are atomless.
+  Thus any original atom at a nonzero-spin edge is retained as well.
+  There is no output below the physical edge, so the equality extends to the complete ordinary measure on $e<B$, including its edge atoms.
+  Spins with $|j|\geq B$ cannot contribute there.
+  Finally, modularity and physical support follow from Lemma~\ref{lem:repair-completion} applied to the literal signed input in \eqref{eq:repair-local}.
+\end{proof}
+
+The theorem is exact, but its elementary total-variation bound can be large: it costs $e^{CB}$.
+The next estimate explains how matching enough moments overcomes this loss.
+
+\subsection{Why moment matching makes the exterior small}
+
+Consider an input at a fixed spin $J$, supported in an interval $[L,V]\subset[|J|,B)$.
+The useful coordinate is
+\[
+  x=\sqrt{E-|J|}.
+\]
+Write $x_-$ and $x_+$ for the endpoints in this coordinate, $x_*=(x_-+x_+)/2$, and $d=x_+-x_-$.
+Assume that the first $k+1$ moments cancel:
+\begin{equation}
+  \int (\sqrt{E-|J|})^m\,\mathrm{d}\nu_J(E)=0,
+  \qquad 0\leq m\leq k.
+  \label{eq:repair-moment-cancellation}
+\end{equation}
+In particular, the zeroth moment is the hypothesis needed to remove the scalar atom.
+The higher moments control the exterior density.
+
+\begin{lemma}[Exterior moment estimate]
+  \leanok
+  \label{lem:repair-exterior}
+  \lean{ConjectureD.Analytic.canonicalRepairExteriorNumerator_eq,ConjectureD.Analytic.norm_signedIntegral_canonicalRepairKernelEnergy_le_exp}
+  \uses{lem:repair-local}
+  Let $q_j(e)$ be the exterior density numerator of $\mathcal{D}_B[\nu]$ for the single input spin above.
+  For $e\geq\max(B,|j|)$ and every $r>d/2$,
+  \begin{equation}
+    |q_j(e)|
+      \leq C\|\nu_J\|_{\mathrm{TV}}\,e
+       \bigl(1+|J|+(|x_*|+r)^2\bigr)
+       e^{CB+4\pi r\sqrt{e}}
+       \frac{(d/(2r))^{k+1}}{1-d/(2r)}.
+    \label{eq:repair-exterior-estimate}
+  \end{equation}
+  The constants are independent of the input interval, moment order, output spin, and exterior energy.
+  For finitely many input spins, sum the corresponding bounds.
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  The exterior output is an ordinary signed integral of a kernel that is entire in $x$.
+  This kernel includes three terms: the direct continuous response of the completed point, the response of its low-band inverse correction, and the complete output of the normalized threshold correction multiplied by the inverse's threshold mass.
+  In particular, its third term includes the direct density on $[2B,3B]$.
+
+  On the complex disk $|z-x_*|\leq r$, the kernel is bounded by
+  \[
+    C e\bigl(1+|J|+(|x_*|+r)^2\bigr)
+       e^{CB+4\pi r\sqrt{e}}.
+  \]
+  The input's real location enters polynomially; only its imaginary displacement enters the factor $e^{4\pi r\sqrt{e}}$.
+  The inverse and threshold correction contribute the factor $e^{CB}$.
+  Appendix~\ref{sec:analysis} derives this estimate with the exact coefficient $4\pi$.
+
+  Subtract the degree-$k$ Taylor polynomial at $x_*$.
+  Every one of its terms integrates to zero by \eqref{eq:repair-moment-cancellation}, since centered powers are linear combinations of the powers in that equation.
+  Cauchy's coefficient estimate bounds the remaining geometric tail by
+  \[
+    \sup_{|z-x_*|=r}|\text{kernel}(z)|
+      \frac{(d/(2r))^{k+1}}{1-d/(2r)}.
+  \]
+  Integration against the total variation gives \eqref{eq:repair-exterior-estimate}.
+  Passing from $E$ to $x$ preserves total variation, because this coordinate is injective on the physical input interval.
+\end{proof}
+
+This estimate identifies the two resources used later.
+A narrow interval in the square-root coordinate makes $d$ small; matching many moments makes the geometric factor small.
+The cost $e^{4\pi r\sqrt{e}}$ can then be compared with the available positive background at exterior energy $e$.
+Matching finitely many moments therefore gives an exact low-energy replacement and a quantitatively small exterior change, while modularity remains exact throughout.

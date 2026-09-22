@@ -1,0 +1,12 @@
+% Match yurie-thm's shared, section-based counter using standard amsthm syntax.
+\newcommand{\definitionname}{Definition}
+\theoremstyle{plain}
+\newtheorem{definition}{Definition}[section]
+\newtheorem{lemma}[definition]{Lemma}
+\newtheorem{theorem}[definition]{Theorem}
+\newtheorem{statement}[definition]{Statement}
+
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newtheorem*{fact}{Fact}
+\newenvironment{derivation}{\begin{proof}[Derivation]}{\end{proof}}

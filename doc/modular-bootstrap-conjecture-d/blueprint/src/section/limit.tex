@@ -1,0 +1,240 @@
+\section{The discrete limit and its partition function}
+\label{sec:limit}
+
+The finite construction produces two related objects: a growing list of permanent atoms and a sequence of complete modular functions.
+We must prove that their limits describe the same partition function.
+Local finiteness alone does not establish convergence of a partition sum, and modularity of an auxiliary limit would not suffice unless that limit were identified with the character sum of the constructed atoms.
+The thermal envelope supplies both missing links.
+
+\subsection{A locally finite unit-node spectrum}
+
+Retain every occurrence of every node produced by the construction.
+The resulting list consists of the marker $(b,0)$, a finite initial block, and a finite block for each layer $m\geq T$.
+Each node in the block emitted by layer $m$ satisfies
+\begin{equation}
+  m\leq E<m+2,
+  \qquad E\geq b,
+  \qquad |J|\leq E.
+  \label{eq:permanent-node-geometry}
+\end{equation}
+Repeated coordinates are retained as separate unit contributions until the final regrouping.
+
+\begin{lemma}[Permanent spectrum]
+  \label{lem:permanent-spectrum}
+  \lean{ConjectureD.Construction.PermanentSpectrumData.energy_sublevel_finite,ConjectureD.Construction.PermanentSpectrumData.multiplicity_pos,ConjectureD.Construction.PermanentSpectrumData.hasGap,ConjectureD.Construction.canonicalPermanentSpectrumData_permanentAtomList}
+  \uses{lem:finite-stage-invariant}
+  \leanok
+  The permanent unit nodes form a countable locally finite spectrum.
+  Regrouping equal conformal weights gives positive integer multiplicities.
+  Every nonvacuum dimension is at least $a+b$, and this value is attained by the marker.
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  For a fixed energy bound $W$, a layer contributing a node below $W$ must satisfy $m\leq W$ by~\eqref{eq:permanent-node-geometry}.
+  There are finitely many such layers, each with finitely many nodes, in addition to the finite initial block and the marker.
+  Thus there are only finitely many node occurrences below $W$.
+
+  Associate to each node the conformal weights
+  \begin{equation}
+    h=\frac{a+E+J}{2},
+    \qquad \bar h=\frac{a+E-J}{2}.
+    \label{eq:node-conformal-weight}
+  \end{equation}
+  The spin is $h-\bar h=J\in\mathbb Z$, while the physical-cone condition gives $h,\bar h\geq a/2>0$.
+  At any fixed pair $(h,\bar h)$, local finiteness makes the number of node occurrences finite; this number is its positive integer multiplicity.
+  Since $h+\bar h=a+E$ and all $E\geq b$, every nonvacuum dimension is at least $a+b$.
+  The retained node $(b,0)$ attains this lower bound.
+\end{proof}
+
+\subsection{Thermal control of the atoms}
+
+For each row, introduce the positive measure
+\begin{equation}
+  d\Lambda_{a,J}(E)
+  =\bigl(q^{(1)}_{a,J}(E)+H_a(E)\bigr)
+    \mathbf{1}_{E\geq\max(T,|J|)}\,d\omega_J(E).
+  \label{eq:thermal-envelope-measure}
+\end{equation}
+It dominates the absolute value of every unprocessed continuum.
+Its role is analogous to a density-of-states bound: it is independent of the stage of the construction, and its growth is only exponential in $\sqrt E$, which every positive Boltzmann weight can overcome.
+
+\begin{lemma}[Finite thermal envelope]
+  \label{lem:thermal-envelope}
+  \lean{ConjectureD.Construction.summable_integral_thermal_tailEnvelopeMeasure,ConjectureD.Construction.tailEnvelopeNumerator_le_exp}
+  \uses{lem:initial-vacuum}
+  \leanok
+  For fixed $a\geq100$, $T\geq1$, and every $t>0$,
+  \begin{equation}
+    \sum_{J\in\mathbb Z}\int e^{-tE}\,d\Lambda_{a,J}(E)<\infty.
+    \label{eq:thermal-envelope-finite}
+  \end{equation}
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  The leading vacuum bound gives
+  \begin{equation}
+    0\leq q^{(1)}_{a,J}(E)+H_a(E)
+    \leq3\exp(4\pi\sqrt{aE})
+    \qquad(E\geq|J|).
+  \end{equation}
+  Completing the square yields
+  \begin{equation}
+    4\pi\sqrt{aE}-tE
+    \leq\frac{8\pi^2a}{t}-\frac{tE}{2}.
+  \end{equation}
+  Since the envelope is supported on $E\geq T\geq1$, its thermal integral is therefore at most a constant depending on $a,t$ times
+  \begin{equation}
+    \int_{|J|}^{\infty}\frac{E e^{-tE/2}}{\sqrt{E^2-J^2}}\,dE.
+  \end{equation}
+  Set $u=\sqrt{E^2-J^2}$.
+  The factor $E/\sqrt{E^2-J^2}$ is precisely the Jacobian, so the integral becomes
+  \begin{equation}
+    \int_0^{\infty}\exp\left(-\frac{t}{2}\sqrt{u^2+J^2}\right)\,du
+    \leq\frac{2\sqrt2}{t}\exp\left(-\frac{t|J|}{2\sqrt2}\right),
+  \end{equation}
+  where $\sqrt{u^2+J^2}\geq(u+|J|)/\sqrt2$ was used.
+  The resulting sum over integer spins is geometric.
+  This also explains directly why the integrable spin-edge singularity causes no thermal divergence.
+\end{proof}
+
+\begin{lemma}[Thermal summability of the permanent nodes]
+  \label{lem:thermal-node-sum}
+  \lean{ConjectureD.Construction.TailCell.thermal_node_sum_le_of_envelope,ConjectureD.Construction.canonicalPermanentSpectrumData_thermal_summable}
+  \uses{lem:finite-stage-invariant,lem:thermal-envelope}
+  \leanok
+  For every $t>0$, the permanent node occurrences satisfy
+  \begin{equation}
+    \sum_i e^{-tE_i}<\infty.
+    \label{eq:node-thermal-sum}
+  \end{equation}
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  Consider a tail cell $(L,V)$, its current signed continuum $\mu$, and its $N$ unit atoms $E_i\in[L,V]$.
+  The mass identity and the envelope give
+  \begin{equation}
+    N=\mu((L,V))\leq\Lambda_{a,J}((L,V)).
+  \end{equation}
+  Since $V-L\leq1$,
+  \begin{align}
+    \sum_{i=1}^{N}e^{-tE_i}
+    &\leq N e^{-tL}\\
+    &\leq e^t\int_{(L,V)}e^{-tE}\,d\Lambda_{a,J}(E).
+    \label{eq:thermal-cell-nodes}
+  \end{align}
+  The last step uses $e^{-tL}\leq e^t e^{-tE}$ throughout the cell.
+  This argument uses the positive integer value of the total mass, not pointwise positivity of $\mu$.
+
+  In each spin row, successive cells have disjoint interiors because the left endpoint of the next cell is the current right endpoint.
+  The envelope gives no mass to shared endpoints.
+  Summing~\eqref{eq:thermal-cell-nodes} over all cells and all spins is therefore bounded by $e^t$ times~\eqref{eq:thermal-envelope-finite}.
+  The marker and the finite initial block contribute a finite additional amount.
+\end{proof}
+
+The same comparison controls the signed residual of a cell:
+\begin{equation}
+  \int e^{-tE}\,d|Q-\mu|(E)
+  \leq(1+e^t)\int_{(L,V)}e^{-tE}\,d\Lambda_{a,J}(E).
+  \label{eq:thermal-cell-residual}
+\end{equation}
+Thus the direct replacements are thermally summable as well.
+For modularity, however, we keep each complete correction together and use the exact finite-stage output identity.
+
+\subsection{Identifying the modular limit}
+
+Write $\tau=x+iy$ with $y>0$.
+Let $F_m$ be the complete reduced modular function at the beginning of layer $m$, and let $P_m$ contain the vacuum and all permanent atoms already present at that stage.
+The finite-stage output identity gives the exact decomposition
+\begin{equation}
+  F_m(\tau)
+  =P_m(\tau)
+   +\sqrt y\sum_{J\in\mathbb Z}e^{2\pi iJx}
+       \int e^{-2\pi yE}q_{m,J}(E)\,d\omega_J(E).
+  \label{eq:finite-output-decomposition}
+\end{equation}
+Here the vacuum contribution in $P_m$ is $\sqrt y\,e^{2\pi ay}|1-e^{2\pi i\tau}|^2$, and every retained nonvacuum unit node contributes $\sqrt y\,e^{-2\pi yE_i+2\pi iJ_i x}$.
+This formula refers to the actual atom list of the same finite construction; there is no independently chosen spectral approximation.
+
+\begin{lemma}[The complete modular functions converge to the character numerator]
+  \label{lem:modular-limit}
+  \lean{ConjectureD.Construction.PermanentSpectrumData.repairState_seed_eq_prefix_add_tail,ConjectureD.Construction.PermanentSpectrumData.repairState_remainder_norm_le,ConjectureD.Construction.PermanentSpectrumData.tendsto_reducedNumerator_of_repairState,ConjectureD.reducedNumerator_nodeSpectrum_eq_pointSeed_tsum}
+  \uses{lem:finite-stage-invariant,lem:permanent-spectrum,lem:thermal-node-sum,lem:thermal-envelope}
+  \leanok
+  At every $\tau\in\mathbb H$, the complete finite-stage functions converge to
+  \begin{equation}
+    F(\tau)
+    =\sqrt y\left(
+       e^{2\pi ay}|1-e^{2\pi i\tau}|^2
+       +\sum_i e^{-2\pi yE_i+2\pi iJ_i x}
+      \right).
+    \label{eq:limiting-reduced-numerator}
+  \end{equation}
+  This is the reduced character numerator of the permanent spectrum, with coincident nodes counted by their integer multiplicity.
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  Thermal summability gives absolute convergence of the unit-node series in~\eqref{eq:limiting-reduced-numerator}, and hence convergence of its finite permanent prefixes $P_m$.
+  Meanwhile, the endpoint invariant makes $q_{m,J}$ vanish below energy $m$.
+  The envelope therefore bounds the remainder in~\eqref{eq:finite-output-decomposition} by
+  \begin{equation}
+    |F_m(\tau)-P_m(\tau)|
+    \leq\sqrt y\sum_{J\in\mathbb Z}
+      \int_{E\geq m}e^{-2\pi yE}\,d\Lambda_{a,J}(E).
+    \label{eq:vanishing-continuum-tail}
+  \end{equation}
+  The right-hand side tends to zero: it is the tail of the finite positive thermal integral from Lemma~\ref{lem:thermal-envelope}.
+  Thus $F_m$ converges to the stated node sum.
+  Local finiteness makes each repeated-coordinate multiplicity finite, and absolute convergence permits regrouping the sum by these coordinates.
+  Substitution of~\eqref{eq:node-conformal-weight} identifies each term with its Virasoro character numerator.
+\end{proof}
+
+This proof uses the finite output identity and the escaping continuum directly.
+It never requires an independent infinite sum of the bare Poincar\'e seeds or of their separated threshold and anchor terms.
+Those pieces can have cancellations essential to the complete modular correction.
+
+\subsection{Modular invariance and the attained gap}
+
+\begin{theorem}[The constructed spectrum]
+  \label{thm:constructed-spectrum}
+  \lean{ConjectureD.Construction.canonicalPermanentSpectrumData_pureAdmissible_and_hasGap,ConjectureD.partitionFunction_modular_of_pointwise_limit}
+  \uses{lem:parameter-choice,lem:permanent-spectrum,lem:thermal-node-sum,lem:modular-limit}
+  \leanok
+  For every $n\geq n_0$, the permanent spectrum defines an admissible torus character partition function at $c=1+12Mn$.
+  Its nonvacuum multiplicities are positive integers, its spectrum is locally finite, and its first nonvacuum dimension is exactly
+  \begin{equation}
+    \Delta_1=a+b=(M+1)n.
+    \label{eq:attained-marker-gap}
+  \end{equation}
+  Every nonvacuum primary satisfies $h,\bar h\geq a/2>0$.
+\end{theorem}
+
+\begin{proof}
+  \leanok
+  Every $F_m$ is a finite sum of complete modular functions, so it is invariant under $S:\tau\mapsto-1/\tau$ and $T:\tau\mapsto\tau+1$.
+  Lemma~\ref{lem:modular-limit} applies both at $\tau$ and at either transformed point.
+  Passing to the limit in $F_m(S\tau)=F_m(\tau)$ and $F_m(T\tau)=F_m(\tau)$ therefore proves the same identities for $F$.
+
+  The actual character partition function of the permanent spectrum is
+  \begin{equation}
+    Z(\tau)=\frac{F(\tau)}{\sqrt y\,|\eta(\tau)|^2}.
+    \label{eq:final-partition-function}
+  \end{equation}
+  The Dedekind eta function is nonzero in the upper half-plane.
+  Its transformation laws imply that $\sqrt y\,|\eta(\tau)|^2$ is invariant under both $S$ and $T$, so $Z$ is modular invariant.
+  Thermal summability proves convergence of its nonvacuum character sum at every $y>0$.
+  The finite-stage construction retained the vacuum with coefficient one and introduced no additional vacuum or threshold contribution.
+  Local finiteness, integer multiplicity, the lower bounds on $h,\bar h$, and the attained gap follow from Lemma~\ref{lem:permanent-spectrum}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:counterexample-family}]
+  \leanok
+  \proves{thm:counterexample-family}
+  \uses{thm:constructed-spectrum}
+  The constants $M>100$ and $n_0$ supplied by Lemma~\ref{lem:parameter-choice} are fixed once and for all.
+  Theorem~\ref{thm:constructed-spectrum} gives the required admissible partition function and exact gap $(M+1)n$ for every $n\geq n_0$, with charge $c=1+12Mn$.
+  Thus the same strictly positive relative gap $b/a=1/M$ persists along the entire unbounded-charge family.
+\end{proof}

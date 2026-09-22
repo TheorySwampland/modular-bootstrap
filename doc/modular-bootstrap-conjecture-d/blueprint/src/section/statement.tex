@@ -1,0 +1,171 @@
+\section{The spectral problem and the counterexample}
+\label{sec:statement}
+
+The question concerns the information contained in a torus partition function.
+Modular invariance relates its low- and high-temperature expansions, while the state interpretation requires nonnegative integer multiplicities.
+Conjecture D proposes an asymptotic upper bound on the first nonvacuum primary dimension when every nonvacuum left and right conformal weight lies above the character threshold.
+The construction below satisfies all of these genus-one requirements and exceeds the proposed bound by a fixed positive fraction of the central charge.
+
+Throughout, the two chiral central charges are equal: $c_L=c_R=c>1$.
+Thus the total central charge is $2c$.
+We use the standard dimension and spin, together with the energy shift naturally selected by Virasoro characters:
+\begin{equation}
+  a=\frac{c-1}{12},\qquad
+  \Delta=h+\bar h,\qquad J=h-\bar h,\qquad E=\Delta-a.
+  \label{eq:coordinates}
+\end{equation}
+Here $\bar h$ denotes a real right conformal weight; it is not a complex conjugate.
+
+\subsection{What counts as an admissible spectrum}
+
+For $\tau=x+iy$ in the upper half-plane, let $q=\exp(2\pi i\tau)$ and use $q^r=\exp(2\pi ir\tau)$ for a real exponent $r$.
+The prescribed characters are
+\begin{equation}
+  \chi_0^{(c)}(\tau)=\frac{q^{-a/2}(1-q)}{\eta(\tau)},
+  \qquad
+  \chi_h^{(c)}(\tau)=\frac{q^{h-a/2}}{\eta(\tau)}\quad(h>0),
+  \label{eq:characters}
+\end{equation}
+where $\eta$ is the Dedekind eta function.
+The factor $1-q$ removes the null level-one descendant of the vacuum.
+
+\begin{definition}[Admissible torus spectrum]
+  \label{def:spectral-class}
+  \lean{ConjectureD.Spectrum,ConjectureD.TorusAdmissible,ConjectureD.partitionFunction}
+  \leanok
+  A spectrum consists of a set $\mathcal S$ of distinct nonvacuum weight pairs $(h,\bar h)$ and a positive integer multiplicity $d_{h,\bar h}$ at each pair.
+  Its partition function is
+  \begin{equation}
+    Z(\tau)=|\chi_0^{(c)}(\tau)|^2+
+    \sum_{(h,\bar h)\in\mathcal S}
+      d_{h,\bar h}\chi_h^{(c)}(\tau)
+      \overline{\chi_{\bar h}^{(c)}(\tau)}.
+    \label{eq:partition-function}
+  \end{equation}
+  It is admissible if $h,\bar h>0$, every spin $J$ is an integer, only finitely many weight pairs have $\Delta\leq D$ for any finite $D$, and
+  \begin{equation}
+    \sum_{(h,\bar h)\in\mathcal S}d_{h,\bar h}
+      e^{-2\pi y(h+\bar h)}<\infty\quad\text{for every }y>0.
+    \label{eq:thermal-condition}
+  \end{equation}
+  Finally, the same partition function obeys
+  \begin{equation}
+    Z(-1/\tau)=Z(\tau),\qquad Z(\tau+1)=Z(\tau)
+    \quad\text{for every }\tau\in\mathbb H.
+    \label{eq:modular-condition}
+  \end{equation}
+\end{definition}
+
+Local finiteness excludes an accumulation of states at finite energy.
+The thermal condition says that the Boltzmann factor makes the state sum finite at every positive inverse temperature, including after descendants are restored through the characters.
+The vacuum term is kept separate and has multiplicity one.
+Only the spin is required to be integral; conformal dimensions can be real.
+
+\begin{definition}[Pure spectrum and dimension gap]
+  \label{def:pure-spectrum}
+  \lean{ConjectureD.PureAdmissible,ConjectureD.HasGap,ConjectureD.firstDimension}
+  \leanok
+  \uses{def:spectral-class}
+  An admissible spectrum is called pure if every nonvacuum primary satisfies
+  \begin{equation}
+    h,\bar h\geq\frac{c-1}{24}=\frac a2.
+    \label{eq:pure-bound}
+  \end{equation}
+  For a nonempty spectrum, its dimension gap is the least nonvacuum primary dimension,
+  \begin{equation}
+    \Delta_1=\min_{(h,\bar h)\in\mathcal S}(h+\bar h).
+    \label{eq:dimension-gap}
+  \end{equation}
+\end{definition}
+
+The minimum exists by local finiteness: choose any primary and minimize over the finite, nonempty set of primaries of no greater dimension.
+An empty nonvacuum support is assigned gap zero; every spectrum constructed below contains a specified primary, so this convention will not enter the proof.
+Solving \eqref{eq:coordinates} for the weights gives
+\begin{equation}
+  h=\frac{a+E+J}{2},\qquad
+  \bar h=\frac{a+E-J}{2}.
+  \label{eq:recover-weights}
+\end{equation}
+Consequently, the pure condition is exactly the cone condition $E\geq|J|$, including its boundary.
+
+\begin{definition}[Uniform Conjecture D]
+  \label{def:conjecture-d}
+  \lean{ConjectureD.UniformConjectureD}
+  \leanok
+  \uses{def:pure-spectrum}
+  For every $\varepsilon>0$, there exists $C_\varepsilon>1$ such that every pure admissible spectrum at every real $c\geq C_\varepsilon$ satisfies
+  \begin{equation}
+    \Delta_1\leq\left(\frac1{12}+\varepsilon\right)c.
+    \label{eq:conjecture-d}
+  \end{equation}
+\end{definition}
+
+The word ``uniform'' matters: a single charge threshold must work for all spectra above that threshold.
+To disprove this assertion it suffices to find one fixed positive $\varepsilon$ and spectra violating the bound at arbitrarily large central charges.
+
+\subsection{The main theorem}
+
+\begin{theorem}[A family with an attained gap]
+  \label{thm:counterexample-family}
+  \lean{ConjectureD.markerFamilyExists}
+  \leanok
+  \uses{def:pure-spectrum}
+  There are integers $M>100$ and $n_0\geq1$ such that, for every integer $n\geq n_0$, there is a pure admissible torus spectrum with
+  \begin{equation}
+    c_n=12Mn+1,\qquad \Delta_1=(M+1)n.
+    \label{eq:family}
+  \end{equation}
+  In particular, the gap is attained by a nonvacuum primary.
+\end{theorem}
+
+The existence and admissibility of these spectra are the substantive content of the proof developed in Sections~\ref{sec:repair}--\ref{sec:limit}.
+The final deduction from the theorem is elementary and is useful to see first.
+
+\begin{theorem}[Violation at arbitrarily large central charge]
+  \label{thm:refutation}
+  \lean{ConjectureD.counterexample_above_every_charge,ConjectureD.not_uniformConjectureD}
+  \leanok
+  \uses{def:conjecture-d}
+  There is $\varepsilon>0$ such that, for every real $C$, a pure admissible spectrum exists at some $c\geq C$ with
+  \begin{equation}
+    \Delta_1>\left(\frac1{12}+\varepsilon\right)c.
+  \end{equation}
+  Therefore Uniform Conjecture D is false.
+\end{theorem}
+
+\begin{proof}
+  \leanok
+  \uses{thm:counterexample-family}
+  Fix the integer $M$ from Theorem~\ref{thm:counterexample-family} and take $\varepsilon=1/(24M)$.
+  For $n\geq1$,
+  \begin{equation}
+    (M+1)n-\left(\frac1{12}+\frac1{24M}\right)(12Mn+1)
+      =\frac n2-\frac1{12}-\frac1{24M}>0.
+    \label{eq:fixed-margin}
+  \end{equation}
+  Since $12Mn+1$ is unbounded, $n$ can be chosen to exceed both the construction threshold and any proposed central-charge threshold.
+  This contradicts \eqref{eq:conjecture-d} for the one fixed value of $\varepsilon$.
+\end{proof}
+
+Equivalently,
+\begin{equation}
+  \frac{\Delta_1}{c_n}\longrightarrow
+  \frac{M+1}{12M}=\frac1{12}+\frac1{12M}.
+\end{equation}
+The improvement can be small, but it persists as $n$ tends to infinity.
+The proof establishes the existence of suitable $M$ and $n_0$ without assigning them numerical values.
+
+The object constructed is precisely the torus spectrum and partition function in Definition~\ref{def:spectral-class}.
+This genus-one statement does not provide operator-product coefficients or establish that the spectrum extends to a complete conformal field theory.
+
+\subsection{How to read the proof}
+
+Section~\ref{sec:overview} explains the construction before introducing its analytic machinery.
+Section~\ref{sec:repair} constructs a modular correction with a prescribed low-energy spectrum.
+Sections~\ref{sec:initial} and~\ref{sec:quadrature} produce the initial gap and the finite collections of states that replace the continuum.
+Sections~\ref{sec:parameter}--\ref{sec:limit} choose parameters once and for all, carry out the iteration, and identify the limiting character expansion.
+Appendix~\ref{sec:analysis} develops the analytic mechanisms behind the local correction.
+Appendix~\ref{sec:traceability} records how to locate the corresponding statements in the formal development.
+
+The intended background is that of a mathematical physicist familiar with torus partition functions, Fourier transforms and elementary linear algebra and analysis.
+When a less familiar analytic construction enters, we explain what it accomplishes before using its quantitative estimate.

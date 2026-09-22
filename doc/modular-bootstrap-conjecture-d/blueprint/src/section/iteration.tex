@@ -1,0 +1,141 @@
+\section{Replacing the continuum layer by layer}
+\label{sec:iteration}
+
+Fix one $n\geq n_0$ from Lemma~\ref{lem:parameter-choice}.
+The initial construction leaves finitely many permanent atoms and a continuum which is controlled wherever it remains unprocessed.
+We now remove that continuum through a sequence of finite operations.
+The schedule is arranged so that every bounded energy region is eventually finished, while the cumulative exterior error stays within the reserve established above.
+
+\subsection{The data retained at a finite stage}
+
+In each spin row, let $\ell_J$ denote the energy up to which the continuum has been removed.
+At the start of the tail construction,
+\begin{equation}
+  \ell_J=
+  \begin{cases}
+    V_J,& |J|\leq T,\\
+    |J|,& |J|>T.
+  \end{cases}
+  \label{eq:initial-front}
+\end{equation}
+Since $V_J\geq U\geq16T$, every row satisfies $\ell_J\geq\max(T,|J|)$.
+The atom at $(b,0)$ is retained separately from all continuum densities.
+The other atoms are kept as a finite list of unit contributions, with repetitions allowed.
+
+The finite-stage modular function is the reference function plus the complete repairs already performed.
+Its nonvacuum spectral output consists exactly of the retained atoms and the current ordinary continuum $q_J(E)\,d\omega_J(E)$.
+There is no threshold atom, and the vacuum term is unchanged.
+The continuum vanishes for $|J|\leq E<\ell_J$.
+For the estimates, its values at individual endpoints can be chosen consistently with this statement, since $d\omega_J$ has no atoms.
+
+The useful error bound is imposed only for $E\geq\ell_J$:
+\begin{equation}
+  |q_J(E)-q^{(1)}_{a,J}(E)|\leq H_a(E).
+  \label{eq:unprocessed-envelope}
+\end{equation}
+Below $\ell_J$, the desired answer is zero continuum, so comparison with the large vacuum density would be inappropriate.
+Keeping this distinction is essential to the induction.
+
+\subsection{One operation and one finite layer}
+
+Layer $m$, for each integer $m\geq T$, visits the rows
+\begin{equation}
+  -m,-m,\; -m+1,-m+1,\;\ldots,\;m,m.
+  \label{eq:layer-schedule}
+\end{equation}
+Thus each row has two consecutive opportunities to advance, and the layer has exactly $4m+2$ slots.
+At a slot for row $J$, leave the state unchanged if $\ell_J\geq m+1$.
+Otherwise set $L=\ell_J$.
+The induction gives $m\leq L<m+1$, so the tail-cell construction supplies $V\in[L+1/2,L+1]$ and a unit-node measure
+\begin{equation}
+  Q=\sum_{i=1}^{N}\delta_{(E_i,J)},
+  \qquad E_i\in[L,V],
+\end{equation}
+with the same moments as the current continuum on the open cell $(L,V)$.
+Its residual and update are
+\begin{equation}
+  \nu=Q-q_J(E)\mathbf{1}_{(L,V)}(E)\,d\omega_J(E),
+  \qquad
+  F_{\mathrm{new}}=F_{\mathrm{old}}+\mathcal D_{B_m}[\nu],
+  \qquad \ell_J\leftarrow V.
+  \label{eq:actual-tail-update}
+\end{equation}
+The symbol $\nu$ includes its fixed spin row in this formula.
+All other row endpoints remain unchanged.
+
+Lemma~\ref{lem:repair-local} identifies the complete output below $B_m$ with $\nu$ itself.
+Consequently~\eqref{eq:actual-tail-update} already replaces the cell continuum by $Q$.
+No additional copy of $\nu$ is added.
+Above $B_m$, the only change is the continuous exterior response bounded by~\eqref{eq:slot-budget}.
+This accounts for both parts of the operation in one modular function.
+
+Every existing atom is protected.
+Initial atoms lie at energies at most $U+1$; atoms from earlier tail layers lie below $m+2$; and a new atom in the present layer also has energy below $m+2$.
+All are below $B_m=U+m+4$.
+Furthermore, the subtraction in~\eqref{eq:actual-tail-update} acts only on the continuum, so even an old atom at a shared cell endpoint remains untouched.
+The same cutoff protects every region already cleared of continuum: throughout a layer,
+\begin{equation}
+  \ell_j\leq\max\bigl(U+1,m+2,|j|\bigr).
+  \label{eq:front-upper}
+\end{equation}
+If $|j|<B_m$, the whole cleared physical region lies below $B_m$.
+If $|j|\geq B_m$, that row has no nonempty cleared interval above its physical threshold requiring protection.
+
+\subsection{Closing the induction}
+
+\begin{lemma}[Finite-stage invariant]
+  \label{lem:finite-stage-invariant}
+  \lean{ConjectureD.Construction.canonicalScheduledRepairState_spec,ConjectureD.Construction.canonicalTailPartialState_error_le,ConjectureD.Construction.executeLayer_invariant}
+  \uses{lem:parameter-choice,lem:tail-cell-budget,lem:repair-local}
+  \leanok
+  Every prescribed finite layer is well defined.
+  At the beginning of layer $m$, the current endpoints satisfy $\ell_J\geq\max(m,|J|)$.
+  The current modular function has exactly the retained unit atoms and the current continuum as its nonvacuum output; the vacuum and the marker remain unchanged, and no threshold term is present.
+  The continuum vanishes below the endpoints and obeys~\eqref{eq:unprocessed-envelope} above them.
+  After completing the layer, $\ell_J\geq\max(m+1,|J|)$ for every $J$.
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  The initial construction supplies these statements at $m=T$, with the stronger error bound~\eqref{eq:initial-prepared-error}.
+  Assume they hold at the beginning of a layer and argue successively through its finite list of slots.
+  An active slot has $L\in[m,m+1)$ and $|J|\leq L$.
+  The current envelope and local integrability supply the hypotheses of the tail-cell theorem, so the required moment-matched cell exists.
+  Local integrability persists because each update is a finite signed cell replacement plus a thermally integrable exterior response.
+  Exact low-band repair proves the output identity, clearance, and atom permanence at the next slot.
+
+  It remains to justify the envelope used to select that next cell.
+  At an energy still unprocessed after an update, the direct cell subtraction is absent.
+  The numerator is either unchanged or differs by the exterior response, so its change in absolute value is at most $\epsilon_mH_a(E)$.
+  Endpoints only move upward; therefore, an energy unprocessed now was unprocessed at every earlier stage.
+  We may sum these error bounds along the finite history at that same energy.
+  Counting even skipped slots against the allowance gives
+  \begin{equation}
+    (4m+2)\epsilon_m
+    =\frac{1}{256(m+1)(m+2)}
+    =\frac{1}{256}\left(\frac{1}{m+1}-\frac{1}{m+2}\right).
+    \label{eq:layer-telescoping}
+  \end{equation}
+  Every finite prefix of the entire schedule thus spends at most $1/256$.
+  Together with the initial $5/8$ bound, the error at an unprocessed point is at most
+  \begin{equation}
+    \left(\frac{5}{8}+\frac{1}{256}\right)H_a(E)
+    =\frac{161}{256}H_a(E)<H_a(E).
+    \label{eq:closed-error-budget}
+  \end{equation}
+  This closes the induction on slots without requiring information from the infinite limit.
+
+  Finally, each active slot advances its row by at least $1/2$.
+  Starting from $\ell_J\geq m$, two slots either reach $m+1$ or find that the first slot has already done so.
+  Rows with $|J|>m$ are not visited, but their integer spins imply $|J|\geq m+1$.
+  Hence every row satisfies the endpoint invariant for layer $m+1$.
+\end{proof}
+
+The telescoping estimate also identifies the remaining error allowance after layer $m-1$:
+\begin{equation}
+  \sum_{r=m}^{\infty}(4r+2)\epsilon_r
+  =\frac{1}{256(m+1)}.
+  \label{eq:remaining-tail-budget}
+\end{equation}
+More importantly, the endpoint invariant says that after finitely many layers any fixed bounded energy interval contains only permanent atoms.
+That geometric fact will identify the limiting spectrum, while a separate thermal estimate will justify taking its partition function.
