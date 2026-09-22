@@ -143,7 +143,7 @@ At its endpoint the rate-optimal geometry is
 \beta=\left(\frac{4\pi}{q}\right)^2\beta_g.
 \]
 
-This statement optimizes only the rate test. It supplies a construction theorem only after checking all analytic estimates, source-monotonicity conditions, polynomial prefactors, reserves, and complete thermal limits for that q. In particular, a lower bound \(q\ge2\pi\) for a uniform repair theorem does not prove existence at \(q=2\pi\), and a generic inverse-norm exponent is not automatically the exponent of the actual gap-opening source response.
+This statement optimizes only the rate test. It supplies a construction theorem only after checking all analytic estimates, source-monotonicity conditions, polynomial prefactors, reserves, and complete thermal limits for that q. In particular, the inherited round-18 lower bound \(q\ge2\pi\) does not prove existence at \(q=2\pi\), and a generic inverse-norm exponent is not automatically the exponent of the actual gap-opening source response. The subsequent [inverse audit](inverse-audit.md) and its [independent review](inverse-review.md) strengthen the necessary coefficient to \(q\ge4\pi\) in the specified uniform polynomial exterior norm, under their explicit canonical premises. They still do not exclude improvement of a spatially varying relative-error estimate.
 
 ## Remaining gap
 

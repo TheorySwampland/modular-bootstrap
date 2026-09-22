@@ -20,7 +20,25 @@ Each route has a separate working note. Important new claims will receive an ind
 
 The accepted existence input is the current lean-2 public theorem: one fixed integer M > 100 gives exact gap (M + 1)n at c = 12Mn + 1 for every sufficiently large n. Its existence is an input, not a new theorem of this unit. The golden sufficient interval is a separate quantitative construction whose changed estimates must be audited; the imported verifier does not certify its analytic premises.
 
-No new feasible parameter, optimal supremum, or endpoint attainment has yet been established in this unit. The initial task state has no `output/` artifact. Route notes and computations will be promoted only with their scope and proof dependencies stated.
+The canonical [result](../output/RESULT.md) now supplies new effective necessary conditions and sharp exponential rates, satisfying the entry's fallback research deliverable while explicitly leaving the unrestricted optimum and endpoints open. The principal new proof is [inverse-rate.md](../output/inverse-rate.md). Under the enumerated canonical premises, the full/even/Schur inverse rate is 8π; a uniform degree-two exterior repair bound requires q ≥ 4π; the actual gap-source inverse energy has exact rate 4πM(κ,β). Its complete exterior correction has the corresponding lower rate.
+
+The [rate analysis](../output/rate.md) computes the full source extremum and golden certificate ceiling. The [universal bound](../output/universal-bound.md), using the explicitly identified published HMR theorem, gives κ ≤ 0.411209376108679245… for every admissible construction class. The golden lower bound remains an inherited quantitative construction under its stated premises. The accepted lean-2 fixed-M existence input is separate.
+
+No new feasible κ above the golden range, actual spectral optimum, or endpoint attainment is claimed. No spectrum or node list was computed. The decisive remaining gap is a spatially resolved estimate of the complete signed correction relative to the critical vacuum comparison; the polynomial-tail witnesses cannot be paired absolutely with that exponential comparison.
+
+## Review and reproduction
+
+Independent reviews are retained in [inverse-review.md](inverse-review.md), [rate-review.md](rate-review.md), and [universal-review.md](universal-review.md). Review of the elementary thermal proof checked its character normalization, derivative domination, polynomial positivity, and uniform quantifiers. Review of the rational checker confirmed directed square roots and AGM enclosures. The Bessel-window review found a potentially misleading fixed-energy cancellation and avoided it by holding E/B fixed before taking its subsequent small-fraction limit. It also restricted functional closure to the degree-two exterior class actually used.
+
+The [historical replay](replay/README.md) passes 228 comparisons. The new rational [checker](../output/verify-rate.py) passes ten checks; the pinned mpmath [window check](../output/verify-window.py) passes 24 finite normalization comparisons. These computations have narrower evidence scopes than the analytic theorems, recorded in each artifact.
+
+## Next question
+
+1. Study the complete correction's energy/spin profile relative to the actual vacuum numerator; decreasing its already-sharp global polynomial norm or inverse energy cannot supply the desired improvement.
+2. Construct a modular dual with sufficiently rapid noncompact tails to pair with the critical relative majorant, or show that a large repair response is forced into a region where the vacuum budget is small.
+3. Reassess these obstructions for a genuinely changed protection region, initialization, or repair operator. Their current proof does not give a universal golden upper bound.
+
+The original route notes remain historical working records. In particular the hypothetical q near 2π benefit in `weighted-route.md` is now excluded for the same uniform polynomial-norm repair class by the new q ≥ 4π theorem. Its weaker cubic source-energy lower bound is superseded by the exact rate in `output/inverse-rate.md`.
 
 ## Commit policy
 
