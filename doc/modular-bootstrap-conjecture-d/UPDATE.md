@@ -1,82 +1,85 @@
 # 更新指南
 
-本文说明如何更新 Conjecture D 的中英文文稿、PDF 和网页。工作目录为 `doc/modular-bootstrap-conjecture-d/`，下文的构建命令均在该目录运行。
+工作目录是 `doc/modular-bootstrap-conjecture-d/`。项目维护两篇独立编号的双语文稿：谱隙族与猜想 D 的反例（Theorem 2.2），以及平滑 BTZ 熵（Proposition 2.3）。正文按数学论证组织，历史版本由 Git 保存。
 
 ## 文件入口
 
-| 内容 | 英文 | 中文 |
+| 内容 | 谱隙文稿 | 熵文稿 |
 | --- | --- | --- |
-| PDF 的 TeX 入口 | `blueprint/src/print.tex` | `blueprint/src/print-zh.tex` |
-| 网页的 TeX 入口 | `blueprint/src/web.tex` | `blueprint/src/web-zh.tex` |
-| 共享于 PDF、网页的正文 | `blueprint/src/section/` | `blueprint/src/zh/section/` |
-| 摘要 | `blueprint/src/abstract.tex` | `blueprint/src/zh/abstract.tex` |
-| 正文章节清单 | `blueprint/src/content.tex` | `blueprint/src/zh/content.tex` |
-| 生成的 PDF | `output/pdf/conjecture-d.pdf` | `output/pdf/conjecture-d-zh.pdf` |
-| 生成的网页入口 | `blueprint/web/index.html` | `blueprint/web/zh/index.html` |
+| 英文 PDF 入口 | `blueprint/src/gap.tex` | `blueprint/src/entropy.tex` |
+| 中文 PDF 入口 | `blueprint/src/gap-zh.tex` | `blueprint/src/entropy-zh.tex` |
+| 英文正文与摘要 | `blueprint/src/gap/` | `blueprint/src/entropy/` |
+| 中文正文与摘要 | `blueprint/src/gap/zh/` | `blueprint/src/entropy/zh/` |
+| 英文 PDF | `output/pdf/gap.pdf` | `output/pdf/entropy.pdf` |
+| 中文 PDF | `output/pdf/gap-zh.pdf` | `output/pdf/entropy-zh.pdf` |
+| 英文网页 | `blueprint/web/en/gap/` | `blueprint/web/en/entropy/` |
+| 中文网页 | `blueprint/web/zh/gap/` | `blueprint/web/zh/entropy/` |
 
-两种语言共用 `baseline.json` 指定的 Lean 源码版本、章节标签和公式编号。网页共用 `blueprint/web/source/` 中的源码浏览器。编辑 TeX 源文件即可同时更新对应语言的 PDF 和网页；生成目录中的文件会在下次构建时重写。
+每篇的 `content.tex` 列出其章节输入。输入路径相对 `blueprint/src/`，例如 `\input{entropy/section/statement}`。PDF 与网页读取同一正文；网站通过共同首页和配套文稿导航连接两篇文章。Lean 源码浏览器位于网站的 `source/`，下载文件位于 `pdf/`。
 
-当前范围是已验收的 lean-3 Theorem 2.2：正比例平移谱隙（shifted gap）族及任意固定非负平移谱隙族，包含零端点。先读第 1–2 节，再读第 9 节的两类谱族；第 3–8 节保留整数参数构造，用来逐层解释证明技术。附录 A 解释分析工具，附录 B 对应 Lean 源码。本文不涵盖 Proposition 2.3 的熵结论，也不声称固定 $B$ 后对全部 $\delta\in[0,B)$ 采用同一门槛 $K_0(B)$ 的更强接口。
+## 修改正文
 
-## 只更新文字或版式
+先确定变化属于哪篇文章。谱隙文稿完整解释 Thm 2.2 的实参数构造；熵文稿从固定截断值的一致构造出发，解释平滑计数及渐近展开。共同技术在谱隙文稿中详细给出，熵文稿重述足够使用的条件并指出来源。
 
-修改对应的正文、摘要或模板。内容有变化时，同步修改另一语言的相应位置；标点、语序和本地化版式可以不同。使用标准术语，首次出现且有辨识价值时附英文，避免反复加括号。
+同步修改同一篇文章的中英文文本，保留相同的数学表达式、量词、标签、定理环境、`\lean` 声明及 `\uses`、`\proves` 关系。两篇文章之间不要求标签或公式相同。术语尽量标准，必要时首次出现附英文；允许翻译公式内 `\text{...}` 的普通文字。
 
-两版应保持相同的数学表达式、定理结构、`\label`、`\lean`、`\uses` 和 `\proves`。公式内部 `\text{...}` 的文字可以翻译。命题条件、量词、端点约定和参数选取顺序也必须一致，这些语义需要人工核对。
+多行但只有一个编号的恒等式使用 `equation` 内嵌 `aligned`。这使整条公式保持在同一页，也避免 plasTeX 对嵌套计数环境或特殊换行命令的编号差异。正文的普通分页命令只影响 PDF；修改后仍要检查网页。
 
 ```sh
 uv sync
 make source-check
-make pdf
-make web
+make all
+uv run python script/validate_output.py
 make serve
 ```
 
-`make pdf` 生成两份 PDF；只调整单一语言版式时可用 `make pdf-en` 或 `make pdf-zh`。`make web` 始终生成两个语言版本和语言切换入口。打开 <http://127.0.0.1:8000/> 或 <http://127.0.0.1:8000/zh/> 检查结果。
+只重建一份 PDF 时可使用：
 
-## Lean 基线有变化
+```sh
+uv run python script/build.py pdf --article entropy --language zh
+```
 
-当前项目为 `research/modular-bootstrap-conjecture-d-lean-3/output`，固定源码提交为 `ca7e442dbfe14e4ce05233aa9f8fc8476f105e54`，项目树为 `ca64ae98dae24983d7b461b47748fba4287ee535`，源码指纹为 `655c3b924246417f8aeda0845cd50be623cd1c7b33942a983d57b638b3f321dd`。证明验证状态见该单元的 [work/STATE.md](../../research/modular-bootstrap-conjecture-d-lean-3/work/STATE.md)，数学含义见 [output/HUMAN-REVIEW.md](../../research/modular-bootstrap-conjecture-d-lean-3/output/HUMAN-REVIEW.md)。这些链接打开工作区的当前文件；文稿和源码浏览器以固定提交为准。本次文档工作沿用研究单元已有的验收记录，没有重跑 Lean 编译或公理审计。
+`make all` 是交付与发布入口，生成四份 PDF 和完整网站。打开 <http://127.0.0.1:8000/> 检查各阅读入口、语言切换及 PDF 下载。
 
-构建通过 `git archive` 在内存中读取固定提交，不依赖研究单元工作区的当前内容。后续提交或未提交改动不会自动改变文档基线。完整 clone 应保留所需 Git 对象；浅 clone 若缺少该提交，须先补取相应历史。
+## 更新正式基线
 
-1. 先由研究单元确认并提交新结果，再选定已经审阅的完整提交号。查看 `baseline.json` 中的 `source_revision`，比较旧基线与选定版本；不要仅因工作区或 `HEAD` 更新就移动基线：
+当前固定提交是 `c8cc5e417794faaaaf953dc744f0c3e021a18955`，项目为 `research/modular-bootstrap-conjecture-d-lean-3/output`。精确目录树与源码指纹以 `baseline.json` 为准。文档构建从已提交的 Git 对象读取源码，后续工作区改动不会自动进入文稿。
+
+1. 由研究单元完成正式结果的审阅和提交，再选定完整版本号。比较旧、新版本的定理陈述与正文引用的证明接口：
 
     ```sh
     git diff <old-source-revision> <reviewed-source-revision> -- ../../research/modular-bootstrap-conjecture-d-lean-3/output
     ```
 
-2. 核对公开定理的假设和结论，以及正文使用的证明步骤。同步更新两种语言的文字、公式、声明名和依赖关系，以及 `traceability.tex` 中的基线提交号、日期和 Lean 版本；需要时更新 `work/` 下的对应关系说明。仅移动文件或重命名声明也可能影响源码链接。
+2. 更新受影响的两种语言、声明映射、证明依赖与对应关系附录。谱隙和熵可在不同模块变化，但同一次发布使用一个明确的项目快照。特别检查固定参数与一致量词、能量约定、后裔和真空计数以及渐近余项阶数。
 
-3. 完成上述审阅后，显式记录新基线：
+3. 审阅完毕后更新记录：
 
     ```sh
     uv run python script/source_browser.py --refresh-baseline --project research/modular-bootstrap-conjecture-d-lean-3/output --source-revision <reviewed-full-commit>
     make source-check
+    make all
     ```
 
-    将 `<reviewed-full-commit>` 替换为上一步选定的完整提交号。命令从该提交读取项目，先检查两种语言的对应关系和声明位置，再重写 `baseline.json` 中的提交、项目树和源码指纹；不要求当前工作区没有改动。它记录的是维护者已经审阅的版本，不会证明新定理与文稿在语义上等价。若迁移到另一研究单元，还须同步修改 `--project`、本文及 README 中的路径和范围说明。
+4. 更新本文、README、两篇对应关系附录中的版本说明，以及 `work/validation.md` 和机器可读验证结果。验证记录应描述实际执行的检查，不沿用旧版本的页数、散列或浏览器结果。
 
-4. 重新构建两份 PDF 和完整网页，完成下面的检查，并更新 `work/validation.md`。若撤销本次文档更新，应同时恢复与旧文稿对应的基线记录。
+源码定位检查涵盖 `ConjectureD` 与 `BTZEntropy`。它检查声明位置与固定快照，并比较每篇文章自身的中英文公式和引用；它不自动证明文字与形式化命题等价，也不替代研究单元的 Lean 构建与公理审计。完整 clone 保留所需 Git 对象；浅 clone 若缺少指定提交，先补取对应历史。
 
-## 检查结果
+## 验证
 
-* `make source-check` 必须通过。它从固定 Git 提交核对 Lean 源码指纹、引用的声明、两版交叉引用、定理环境和数学表达式；允许翻译公式内部的普通文字。它不能判断译文是否准确，也不运行 Lean。
-* 查看 `blueprint/src/.aux/print.log` 和 `print-zh.log`，处理未定义引用、缺字和公式溢出。中文采用 XeLaTeX、CTeX 和 TeX 自带的 Fandol 字体；英文采用 pdfLaTeX。
-* 打开两份 PDF，检查目录、定理编号、公式、分页和中文标点。改动涉及版式或字体时，将相关页面渲染为图片检查，不能只依赖文字提取。
-* 在浏览器检查首页、修改过的章节、证明展开、依赖图和 Lean 源码链接。切换中英文后应停留在对应章节；检查有标签的定理链接，并至少检查一次窄屏布局。
-* 更新验证记录时写明实际执行的检查、结果及基线。旧的浏览器测试记录和对应关系表需要按本次变化重新检查，不能直接当作新结果。
+运行 `uv run python script/validate_output.py` 检查四份产物的编号、双语结构、源码链接、下载文件与宏包散列，并重写 `work/output-check.json`。这个命令读取已有构建；修改正文后应先运行 `make all`。它不代替逐页版式检查和浏览器检查。
 
-## 依赖有变化
+* 源码检查通过，各篇两种语言的标签、数学表达式及证明结构一致。
+* 四个 PDF 的最终日志没有未定义引用、缺字、溢出或重复标签。检查所有页面的目录、标题、定理与公式分页；改动页面渲染为图片后复查。
+* 分别比较两篇文章的中英文 PDF 编号，以及 PDF 与网页中的定理、公式和引用编号。
+* 检查首页、四个文章入口、配套文稿导航、双向语言切换、证明展开、依赖图、Lean 源码行链接和四个 PDF 下载。
+* 检查窄屏及带 URL 前缀的部署。公式允许在局部区域横向滚动，导航与正文不应被裁切。
+* 验证源码页来自固定提交；正式检查状态继续引用研究单元已有记录。
 
-Python 依赖在 `pyproject.toml` 和 `uv.lock` 中。修改依赖后运行 `uv lock`、`uv sync`，再构建两种输出。系统还需要 Graphviz 和 TeX；安装精简 TeX 时，须补齐 CTeX、Fandol 以及 [宏包说明](vendor/yurie/README.md) 列出的标准包和字体。
+## 依赖与发布
 
-四个 Yurie 宏包固定在 `vendor/yurie/`，构建会优先使用这些版本。更新它们时保留上游许可证，更新 `manifest.json` 中的提交号和散列，并重新验证脱离个人 TeX 目录的构建。模板来源路径只是出处记录，不是运行时依赖。
+Python 依赖由 `pyproject.toml` 和 `uv.lock` 管理；系统提供 Graphviz 和 TeX。英文采用 pdfLaTeX，中文采用 XeLaTeX、CTeX 和 Fandol。共享的四个 Yurie 宏包保存在 `vendor/yurie/`；更新时同时维护上游版本、散列与许可证，并检查脱离个人 TeX 目录的构建。
 
-若添加章节，在两版正文清单中同步添加对应文件，并使用相同的章节标签。网页语言切换依靠相应页面和标签定位；构建后检查新章节的双向切换和图中的链接。
+发布前运行 `make all`，将整个 `blueprint/web/` 目录上传至静态服务器，保留 `en/`、`zh/`、`source/`、`pdf/` 和所有资源。MathJax 从 CDN 加载，需要网络连接。
 
-## 发布与提交
-
-网页是静态文件。将整个 `blueprint/web/` 目录部署到静态服务器，保留 `zh/`、`source/`、样式和脚本的相对目录关系。公式渲染目前从 CDN 加载 MathJax，读者需要网络连接。两份 PDF 可另行上传为下载附件。
-
-Git 中提交 TeX 源码、构建脚本、依赖及锁文件、基线和必要的验证记录。PDF、HTML、`.aux`、虚拟环境和渲染截图已经忽略。按可审阅的主题分批提交，例如构建功能、中英文内容、维护说明与验证记录。部署时使用同一次构建生成的两种语言版本和源码浏览器。
+Git 提交正文、入口、构建脚本、依赖锁文件、基线及当前验证记录。生成的 PDF、HTML、辅助文件、虚拟环境与检查截图不提交。按基础构建、数学内容和交付说明等可审阅主题分批提交。

@@ -1,23 +1,1812 @@
 {
-  "mathematics": {
-    "typeset": 152,
-    "errors": 0
+  "date": "2026-09-23",
+  "site": "two companion articles, four reading editions, shared source browser",
+  "baseline": {
+    "project": "research/modular-bootstrap-conjecture-d-lean-3/output",
+    "source_mode": "git-commit",
+    "source_revision": "c8cc5e417794faaaaf953dc744f0c3e021a18955",
+    "repository_commit": "cb5a892be9a7faaa5fddaeceeee3c78b6ddd156f",
+    "project_tree": "629af3433fface3241cf0a09eb36ad68053edf44",
+    "last_project_commit": "c8cc5e417794faaaaf953dc744f0c3e021a18955",
+    "lean_toolchain": "leanprover/lean4:v4.34.0",
+    "source_sha256": "689d6f27a09d38d0b2bbaaf2e37702b1a39d9d6316c75b6178fa9056883e68fe",
+    "scope": "Committed source and configuration of the accepted Lean output; proof validation is recorded by that research unit. Subsequent worktree changes are excluded."
   },
-  "proof": {
-    "collapsed": "none",
-    "expanded": "block"
+  "browser": "Installed Google Chrome via temporary uv Playwright dependency",
+  "checks": {
+    "landing": {
+      "english_title": "The spectral gap and BTZ entropy",
+      "chinese_title": "谱隙与 BTZ 熵",
+      "language_persists_on_reload": true,
+      "article_cards": 2,
+      "links": [
+        {
+          "text": "Read in English",
+          "href": "en/gap/index.html"
+        },
+        {
+          "text": "阅读中文版",
+          "href": "zh/gap/index.html"
+        },
+        {
+          "text": "English PDF",
+          "href": "pdf/gap.pdf"
+        },
+        {
+          "text": "中文 PDF",
+          "href": "pdf/gap-zh.pdf"
+        },
+        {
+          "text": "Read in English",
+          "href": "en/entropy/index.html"
+        },
+        {
+          "text": "阅读中文版",
+          "href": "zh/entropy/index.html"
+        },
+        {
+          "text": "English PDF",
+          "href": "pdf/entropy.pdf"
+        },
+        {
+          "text": "中文 PDF",
+          "href": "pdf/entropy-zh.pdf"
+        },
+        {
+          "text": "Proof source证明源码",
+          "href": "source/find/index.html"
+        }
+      ]
+    },
+    "pdf_downloads": [
+      {
+        "url": "/pdf/gap.pdf",
+        "status": 200,
+        "content_type": "application/pdf",
+        "bytes": 481741,
+        "sha256": "5c7d93bcc363b58e3518034684520537a65b04c4045a73b0cf3f8e288abf6cf3",
+        "pdf_signature": true,
+        "matches_published_file": true,
+        "matches_final_output_check": true
+      },
+      {
+        "url": "/pdf/gap-zh.pdf",
+        "status": 200,
+        "content_type": "application/pdf",
+        "bytes": 808690,
+        "sha256": "4205b9cb0377d8c072c6d7ecf4471fbf2696c39b6ef86720b3cff3fe054fdb26",
+        "pdf_signature": true,
+        "matches_published_file": true,
+        "matches_final_output_check": true
+      },
+      {
+        "url": "/pdf/entropy.pdf",
+        "status": 200,
+        "content_type": "application/pdf",
+        "bytes": 312385,
+        "sha256": "1ef3324ae25ca7b5eb0e11a2eff280e30d968dbf4f8931f8162c086d9099a934",
+        "pdf_signature": true,
+        "matches_published_file": true,
+        "matches_final_output_check": true
+      },
+      {
+        "url": "/pdf/entropy-zh.pdf",
+        "status": 200,
+        "content_type": "application/pdf",
+        "bytes": 538199,
+        "sha256": "0536771790bc593688881843ad62170ce643c3109b1937bdee8ed3ab6d4e3dbe",
+        "pdf_signature": true,
+        "matches_published_file": true,
+        "matches_final_output_check": true
+      }
+    ],
+    "editions": {
+      "gap": {
+        "en": {
+          "theorem_page": "sec-statement.html",
+          "theorem_language_anchor": true,
+          "equation": "eq:coordinates",
+          "equation_language_anchor": true,
+          "navigation": [
+            {
+              "text": "Both articles",
+              "href": "../../index.html"
+            },
+            {
+              "text": "Smoothed BTZ entropy",
+              "href": "../entropy/index.html"
+            },
+            {
+              "text": "Download PDF",
+              "href": "../../pdf/gap.pdf"
+            }
+          ],
+          "companion_works": true,
+          "proof": {
+            "page": "sec-analysis.html",
+            "mouse_opened": true,
+            "keyboard_closed": true,
+            "keyboard_opened": true
+          },
+          "graph": {
+            "nodes": 38,
+            "edges": 50,
+            "main_theorem_popup_visible": true,
+            "language_switch_preserves_graph": true
+          },
+          "source": {
+            "declaration": "ConjectureD.gap_families",
+            "href": "../../source/find/#doc/ConjectureD.gap_families",
+            "module": "/source/module/ConjectureD/GapFamily.lean.html#L19",
+            "line_target_exists": true,
+            "source_matches_pinned_git": true,
+            "pinned_revision_visible": true,
+            "metadata": "Lean leanprover/lean4:v4.34.0; source commit c8cc5e417794; source snapshot 689d6f27a09d38d0."
+          }
+        },
+        "zh": {
+          "theorem_page": "sec-statement.html",
+          "theorem_language_anchor": true,
+          "equation": "eq:coordinates",
+          "equation_language_anchor": true,
+          "navigation": [
+            {
+              "text": "两篇文稿",
+              "href": "../../index.html"
+            },
+            {
+              "text": "平滑 BTZ 熵",
+              "href": "../entropy/index.html"
+            },
+            {
+              "text": "下载 PDF",
+              "href": "../../pdf/gap-zh.pdf"
+            }
+          ],
+          "companion_works": true,
+          "proof": {
+            "page": "sec-analysis.html",
+            "mouse_opened": true,
+            "keyboard_closed": true,
+            "keyboard_opened": true
+          },
+          "graph": {
+            "nodes": 38,
+            "edges": 50,
+            "main_theorem_popup_visible": true,
+            "language_switch_preserves_graph": true
+          },
+          "source": {
+            "declaration": "ConjectureD.gap_families",
+            "href": "../../source/find/#doc/ConjectureD.gap_families",
+            "module": "/source/module/ConjectureD/GapFamily.lean.html#L19",
+            "line_target_exists": true,
+            "source_matches_pinned_git": true,
+            "pinned_revision_visible": true,
+            "metadata": "Lean leanprover/lean4:v4.34.0; source commit c8cc5e417794; source snapshot 689d6f27a09d38d0."
+          }
+        }
+      },
+      "entropy": {
+        "en": {
+          "theorem_page": "sec-entropy-statement.html",
+          "theorem_language_anchor": true,
+          "equation": "eq:entropy-charge",
+          "equation_language_anchor": true,
+          "navigation": [
+            {
+              "text": "Both articles",
+              "href": "../../index.html"
+            },
+            {
+              "text": "The gap theorem",
+              "href": "../gap/index.html"
+            },
+            {
+              "text": "Download PDF",
+              "href": "../../pdf/entropy.pdf"
+            }
+          ],
+          "companion_works": true,
+          "proof": {
+            "page": "sec-entropy-comparison.html",
+            "mouse_opened": true,
+            "keyboard_closed": true,
+            "keyboard_opened": true
+          },
+          "graph": {
+            "nodes": 10,
+            "edges": 9,
+            "main_theorem_popup_visible": true,
+            "language_switch_preserves_graph": true
+          },
+          "source": {
+            "declaration": "BTZEntropy.smoothBTZFamily_fixedCutoff",
+            "href": "../../source/find/#doc/BTZEntropy.smoothBTZFamily_fixedCutoff",
+            "module": "/source/module/BTZEntropy/SmoothEntropy.lean.html#L60",
+            "line_target_exists": true,
+            "source_matches_pinned_git": true,
+            "pinned_revision_visible": true,
+            "metadata": "Lean leanprover/lean4:v4.34.0; source commit c8cc5e417794; source snapshot 689d6f27a09d38d0."
+          }
+        },
+        "zh": {
+          "theorem_page": "sec-entropy-statement.html",
+          "theorem_language_anchor": true,
+          "equation": "eq:entropy-charge",
+          "equation_language_anchor": true,
+          "navigation": [
+            {
+              "text": "两篇文稿",
+              "href": "../../index.html"
+            },
+            {
+              "text": "谱隙定理",
+              "href": "../gap/index.html"
+            },
+            {
+              "text": "下载 PDF",
+              "href": "../../pdf/entropy-zh.pdf"
+            }
+          ],
+          "companion_works": true,
+          "proof": {
+            "page": "sec-entropy-comparison.html",
+            "mouse_opened": true,
+            "keyboard_closed": true,
+            "keyboard_opened": true
+          },
+          "graph": {
+            "nodes": 10,
+            "edges": 9,
+            "main_theorem_popup_visible": true,
+            "language_switch_preserves_graph": true
+          },
+          "source": {
+            "declaration": "BTZEntropy.smoothBTZFamily_fixedCutoff",
+            "href": "../../source/find/#doc/BTZEntropy.smoothBTZFamily_fixedCutoff",
+            "module": "/source/module/BTZEntropy/SmoothEntropy.lean.html#L60",
+            "line_target_exists": true,
+            "source_matches_pinned_git": true,
+            "pinned_revision_visible": true,
+            "metadata": "Lean leanprover/lean4:v4.34.0; source commit c8cc5e417794; source snapshot 689d6f27a09d38d0."
+          }
+        }
+      }
+    },
+    "shared_source_back_navigation": [
+      {
+        "text": "Reading guide / 阅读入口",
+        "href": "../../index.html"
+      },
+      {
+        "text": "Gap families",
+        "href": "../../en/gap/index.html"
+      },
+      {
+        "text": "谱隙族",
+        "href": "../../zh/gap/index.html"
+      },
+      {
+        "text": "Smooth BTZ entropy",
+        "href": "../../en/entropy/index.html"
+      },
+      {
+        "text": "平滑 BTZ 熵",
+        "href": "../../zh/entropy/index.html"
+      }
+    ],
+    "mobile": [
+      {
+        "article": "gap",
+        "language": "en",
+        "document_width": 390,
+        "navigation_boxes": [
+          {
+            "text": "English",
+            "x": 273.875,
+            "y": 23.265625,
+            "right": 339.21875,
+            "height": 40
+          },
+          {
+            "text": "中文",
+            "x": 339.21875,
+            "y": 23.265625,
+            "right": 382,
+            "height": 40
+          },
+          {
+            "text": "Both articles",
+            "x": 8,
+            "y": 82.546875,
+            "right": 85.046875,
+            "height": 40
+          },
+          {
+            "text": "Smoothed BTZ entropy",
+            "x": 98.640625,
+            "y": 82.546875,
+            "right": 243.390625,
+            "height": 40
+          },
+          {
+            "text": "Download PDF",
+            "x": 256.984375,
+            "y": 82.546875,
+            "right": 351.140625,
+            "height": 40
+          }
+        ],
+        "wide_formulas": [
+          {
+            "id": "eq:coordinates",
+            "client_width": 342,
+            "scroll_width": 463,
+            "scroll_left": 121,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:characters",
+            "client_width": 342,
+            "scroll_width": 427,
+            "scroll_left": 85,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:partition-function",
+            "client_width": 330,
+            "scroll_width": 350,
+            "scroll_left": 20,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:modular-condition",
+            "client_width": 330,
+            "scroll_width": 446,
+            "scroll_left": 116,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:gap-family-charge",
+            "client_width": 342,
+            "scroll_width": 392,
+            "scroll_left": 50,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:proportional-gap",
+            "client_width": 297,
+            "scroll_width": 326,
+            "scroll_left": 29,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:fixed-gap-limit",
+            "client_width": 297,
+            "scroll_width": 318,
+            "scroll_left": 21,
+            "label_reachable": true
+          }
+        ],
+        "language_switch_works": true
+      },
+      {
+        "article": "gap",
+        "language": "zh",
+        "document_width": 390,
+        "navigation_boxes": [
+          {
+            "text": "English",
+            "x": 278.515625,
+            "y": 8,
+            "right": 339.21875,
+            "height": 40
+          },
+          {
+            "text": "中文",
+            "x": 339.21875,
+            "y": 8,
+            "right": 382,
+            "height": 40
+          },
+          {
+            "text": "两篇文稿",
+            "x": 8,
+            "y": 52,
+            "right": 64,
+            "height": 40
+          },
+          {
+            "text": "平滑 BTZ 熵",
+            "x": 77.59375,
+            "y": 52,
+            "right": 155.8125,
+            "height": 40
+          },
+          {
+            "text": "下载 PDF",
+            "x": 169.40625,
+            "y": 52,
+            "right": 229.03125,
+            "height": 40
+          }
+        ],
+        "wide_formulas": [
+          {
+            "id": "eq:coordinates",
+            "client_width": 342,
+            "scroll_width": 523,
+            "scroll_left": 181,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:characters",
+            "client_width": 342,
+            "scroll_width": 485,
+            "scroll_left": 143,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:partition-function",
+            "client_width": 330,
+            "scroll_width": 396,
+            "scroll_left": 66,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:thermal-condition",
+            "client_width": 330,
+            "scroll_width": 370,
+            "scroll_left": 40,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:modular-condition",
+            "client_width": 330,
+            "scroll_width": 506,
+            "scroll_left": 176,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:recover-weights",
+            "client_width": 342,
+            "scroll_width": 349,
+            "scroll_left": 7,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:gap-family-charge",
+            "client_width": 342,
+            "scroll_width": 442,
+            "scroll_left": 100,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:proportional-gap",
+            "client_width": 297,
+            "scroll_width": 365,
+            "scroll_left": 68,
+            "label_reachable": true
+          }
+        ],
+        "language_switch_works": true
+      },
+      {
+        "article": "entropy",
+        "language": "en",
+        "document_width": 390,
+        "navigation_boxes": [
+          {
+            "text": "English",
+            "x": 273.875,
+            "y": 11.515625,
+            "right": 339.21875,
+            "height": 40
+          },
+          {
+            "text": "中文",
+            "x": 339.21875,
+            "y": 11.515625,
+            "right": 382,
+            "height": 40
+          },
+          {
+            "text": "Both articles",
+            "x": 8,
+            "y": 59.03125,
+            "right": 85.046875,
+            "height": 40
+          },
+          {
+            "text": "The gap theorem",
+            "x": 98.640625,
+            "y": 59.03125,
+            "right": 205.265625,
+            "height": 40
+          },
+          {
+            "text": "Download PDF",
+            "x": 218.859375,
+            "y": 59.03125,
+            "right": 313.015625,
+            "height": 40
+          }
+        ],
+        "wide_formulas": [
+          {
+            "id": "eq:entropy-charge",
+            "client_width": 342,
+            "scroll_width": 385,
+            "scroll_left": 43,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:entropy-energy",
+            "client_width": 342,
+            "scroll_width": 597,
+            "scroll_left": 255,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:entropy-descendant-energy",
+            "client_width": 342,
+            "scroll_width": 353,
+            "scroll_left": 11,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:entropy-vacuum-partition",
+            "client_width": 342,
+            "scroll_width": 416,
+            "scroll_left": 74,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:entropy-generating-function",
+            "client_width": 342,
+            "scroll_width": 501,
+            "scroll_left": 159,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:entropy-count",
+            "client_width": 330,
+            "scroll_width": 532,
+            "scroll_left": 202,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:entropy-main",
+            "client_width": 330,
+            "scroll_width": 507,
+            "scroll_left": 177,
+            "label_reachable": true
+          }
+        ],
+        "language_switch_works": true
+      },
+      {
+        "article": "entropy",
+        "language": "zh",
+        "document_width": 390,
+        "navigation_boxes": [
+          {
+            "text": "English",
+            "x": 278.515625,
+            "y": 8,
+            "right": 339.21875,
+            "height": 40
+          },
+          {
+            "text": "中文",
+            "x": 339.21875,
+            "y": 8,
+            "right": 382,
+            "height": 40
+          },
+          {
+            "text": "两篇文稿",
+            "x": 8,
+            "y": 52,
+            "right": 64,
+            "height": 40
+          },
+          {
+            "text": "谱隙定理",
+            "x": 77.59375,
+            "y": 52,
+            "right": 133.59375,
+            "height": 40
+          },
+          {
+            "text": "下载 PDF",
+            "x": 147.1875,
+            "y": 52,
+            "right": 206.8125,
+            "height": 40
+          }
+        ],
+        "wide_formulas": [
+          {
+            "id": "eq:entropy-charge",
+            "client_width": 342,
+            "scroll_width": 433,
+            "scroll_left": 91,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:entropy-energy",
+            "client_width": 342,
+            "scroll_width": 680,
+            "scroll_left": 338,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:entropy-descendant-energy",
+            "client_width": 342,
+            "scroll_width": 399,
+            "scroll_left": 57,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:entropy-vacuum-partition",
+            "client_width": 342,
+            "scroll_width": 471,
+            "scroll_left": 129,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:entropy-generating-function",
+            "client_width": 342,
+            "scroll_width": 570,
+            "scroll_left": 228,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:entropy-count",
+            "client_width": 330,
+            "scroll_width": 578,
+            "scroll_left": 248,
+            "label_reachable": true
+          },
+          {
+            "id": "eq:entropy-main",
+            "client_width": 330,
+            "scroll_width": 577,
+            "scroll_left": 247,
+            "label_reachable": true
+          }
+        ],
+        "language_switch_works": true
+      }
+    ],
+    "nested_hosting": {
+      "prefix": "/publication/modular-bootstrap/",
+      "articles": [
+        {
+          "article": "gap",
+          "language_url": "/publication/modular-bootstrap/zh/gap/sec-statement.html#thm:gap-families",
+          "source_module": "/publication/modular-bootstrap/source/module/ConjectureD/GapFamily.lean.html#L19",
+          "pdf": {
+            "url": "/publication/modular-bootstrap/pdf/gap-zh.pdf",
+            "status": 200,
+            "content_type": "application/pdf",
+            "bytes": 808690,
+            "sha256": "4205b9cb0377d8c072c6d7ecf4471fbf2696c39b6ef86720b3cff3fe054fdb26",
+            "pdf_signature": true,
+            "matches_published_file": true,
+            "matches_final_output_check": true
+          },
+          "graph_nodes": 38
+        },
+        {
+          "article": "entropy",
+          "language_url": "/publication/modular-bootstrap/zh/entropy/sec-entropy-statement.html#thm:entropy-main",
+          "source_module": "/publication/modular-bootstrap/source/module/BTZEntropy/SmoothEntropy.lean.html#L60",
+          "pdf": {
+            "url": "/publication/modular-bootstrap/pdf/entropy-zh.pdf",
+            "status": 200,
+            "content_type": "application/pdf",
+            "bytes": 538199,
+            "sha256": "0536771790bc593688881843ad62170ce643c3109b1937bdee8ed3ab6d4e3dbe",
+            "pdf_signature": true,
+            "matches_published_file": true,
+            "matches_final_output_check": true
+          },
+          "graph_nodes": 10
+        }
+      ]
+    },
+    "mathematics": [
+      {
+        "page": "/en/gap/index.html",
+        "math_containers": 10,
+        "errors": 0
+      },
+      {
+        "page": "/en/gap/sec-analysis.html",
+        "math_containers": 222,
+        "errors": 0
+      },
+      {
+        "page": "/en/gap/sec-initial.html",
+        "math_containers": 247,
+        "errors": 0
+      },
+      {
+        "page": "/en/gap/sec-iteration.html",
+        "math_containers": 70,
+        "errors": 0
+      },
+      {
+        "page": "/en/gap/sec-limit.html",
+        "math_containers": 112,
+        "errors": 0
+      },
+      {
+        "page": "/en/gap/sec-overview.html",
+        "math_containers": 70,
+        "errors": 0
+      },
+      {
+        "page": "/en/gap/sec-parameter.html",
+        "math_containers": 134,
+        "errors": 0
+      },
+      {
+        "page": "/en/gap/sec-quadrature.html",
+        "math_containers": 181,
+        "errors": 0
+      },
+      {
+        "page": "/en/gap/sec-repair.html",
+        "math_containers": 152,
+        "errors": 0
+      },
+      {
+        "page": "/en/gap/sec-statement.html",
+        "math_containers": 69,
+        "errors": 0
+      },
+      {
+        "page": "/en/gap/sec-traceability.html",
+        "math_containers": 4,
+        "errors": 0
+      },
+      {
+        "page": "/zh/gap/index.html",
+        "math_containers": 10,
+        "errors": 0
+      },
+      {
+        "page": "/zh/gap/sec-analysis.html",
+        "math_containers": 222,
+        "errors": 0
+      },
+      {
+        "page": "/zh/gap/sec-initial.html",
+        "math_containers": 247,
+        "errors": 0
+      },
+      {
+        "page": "/zh/gap/sec-iteration.html",
+        "math_containers": 70,
+        "errors": 0
+      },
+      {
+        "page": "/zh/gap/sec-limit.html",
+        "math_containers": 112,
+        "errors": 0
+      },
+      {
+        "page": "/zh/gap/sec-overview.html",
+        "math_containers": 70,
+        "errors": 0
+      },
+      {
+        "page": "/zh/gap/sec-parameter.html",
+        "math_containers": 134,
+        "errors": 0
+      },
+      {
+        "page": "/zh/gap/sec-quadrature.html",
+        "math_containers": 181,
+        "errors": 0
+      },
+      {
+        "page": "/zh/gap/sec-repair.html",
+        "math_containers": 152,
+        "errors": 0
+      },
+      {
+        "page": "/zh/gap/sec-statement.html",
+        "math_containers": 69,
+        "errors": 0
+      },
+      {
+        "page": "/zh/gap/sec-traceability.html",
+        "math_containers": 4,
+        "errors": 0
+      },
+      {
+        "page": "/en/entropy/index.html",
+        "math_containers": 0,
+        "errors": 0
+      },
+      {
+        "page": "/en/entropy/sec-entropy-comparison.html",
+        "math_containers": 78,
+        "errors": 0
+      },
+      {
+        "page": "/en/entropy/sec-entropy-construction.html",
+        "math_containers": 70,
+        "errors": 0
+      },
+      {
+        "page": "/en/entropy/sec-entropy-reference.html",
+        "math_containers": 70,
+        "errors": 0
+      },
+      {
+        "page": "/en/entropy/sec-entropy-saddle.html",
+        "math_containers": 89,
+        "errors": 0
+      },
+      {
+        "page": "/en/entropy/sec-entropy-statement.html",
+        "math_containers": 68,
+        "errors": 0
+      },
+      {
+        "page": "/en/entropy/sec-entropy-traceability.html",
+        "math_containers": 0,
+        "errors": 0
+      },
+      {
+        "page": "/zh/entropy/index.html",
+        "math_containers": 0,
+        "errors": 0
+      },
+      {
+        "page": "/zh/entropy/sec-entropy-comparison.html",
+        "math_containers": 78,
+        "errors": 0
+      },
+      {
+        "page": "/zh/entropy/sec-entropy-construction.html",
+        "math_containers": 70,
+        "errors": 0
+      },
+      {
+        "page": "/zh/entropy/sec-entropy-reference.html",
+        "math_containers": 70,
+        "errors": 0
+      },
+      {
+        "page": "/zh/entropy/sec-entropy-saddle.html",
+        "math_containers": 89,
+        "errors": 0
+      },
+      {
+        "page": "/zh/entropy/sec-entropy-statement.html",
+        "math_containers": 68,
+        "errors": 0
+      },
+      {
+        "page": "/zh/entropy/sec-entropy-traceability.html",
+        "math_containers": 0,
+        "errors": 0
+      }
+    ],
+    "removed_legacy_routes": [
+      {
+        "route": "/sec-statement.html",
+        "status": 404
+      },
+      {
+        "route": "/zh/sec-statement.html",
+        "status": 404
+      },
+      {
+        "route": "/dep_graph_document.html",
+        "status": 404
+      }
+    ]
   },
-  "sourceLink": "http://127.0.0.1:8765/source/find/#doc/ConjectureD.Analytic.PoincareEnergyContinuation.correctedSeedSuperposition_eq_add_scalarMoment",
-  "source": {
-    "path": "/source/module/ConjectureD/Analytic/Poincare/Fourier/PoincareCorrectedSignedFourier.lean.html",
-    "line": "#L105",
-    "target": true
-  },
-  "graph": {
-    "nodes": 36,
-    "edges": 46
-  },
-  "graphModal": [
-    "lem:quad-unit-nodes_modal"
-  ]
+  "page_errors": [],
+  "failed_requests": [],
+  "http_errors": [],
+  "screenshots": [
+    "work/browser-two-article/screenshot/landing-desktop.png",
+    "work/browser-two-article/screenshot/en-gap-proof.png",
+    "work/browser-two-article/screenshot/en-gap-graph.png",
+    "work/browser-two-article/screenshot/zh-gap-proof.png",
+    "work/browser-two-article/screenshot/zh-gap-graph.png",
+    "work/browser-two-article/screenshot/en-entropy-proof.png",
+    "work/browser-two-article/screenshot/en-entropy-graph.png",
+    "work/browser-two-article/screenshot/zh-entropy-proof.png",
+    "work/browser-two-article/screenshot/zh-entropy-graph.png",
+    "work/browser-two-article/screenshot/landing-mobile.png",
+    "work/browser-two-article/screenshot/en-gap-mobile.png",
+    "work/browser-two-article/screenshot/zh-gap-mobile.png",
+    "work/browser-two-article/screenshot/en-entropy-mobile.png",
+    "work/browser-two-article/screenshot/zh-entropy-mobile.png",
+    "work/browser-two-article/screenshot/final-en-gap-graph-legend-1440.png",
+    "work/browser-two-article/screenshot/final-zh-gap-graph-legend-1440.png",
+    "work/browser-two-article/screenshot/final-en-entropy-graph-legend-1440.png",
+    "work/browser-two-article/screenshot/final-zh-entropy-graph-legend-1440.png",
+    "work/browser-two-article/screenshot/final-en-gap-graph-legend-390.png",
+    "work/browser-two-article/screenshot/final-zh-gap-graph-legend-390.png",
+    "work/browser-two-article/screenshot/final-en-entropy-graph-legend-390.png",
+    "work/browser-two-article/screenshot/final-zh-entropy-graph-legend-390.png"
+  ],
+  "result": "pass",
+  "reading_page_count": 36,
+  "math_container_count": 3292,
+  "temporary_server_stopped": true,
+  "optional_console_errors": [
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 (File not found)",
+      "url": "/favicon.ico"
+    }
+  ],
+  "unexpected_console_errors": [],
+  "screenshots_visually_reviewed": true,
+  "note": "Wide formulas use horizontal scrolling on narrow screens; tested equation numbers remain reachable. The favicon, if requested and absent, is recorded separately from document failures.",
+  "final_focused_regression": {
+    "date": "2026-09-23",
+    "scope": "Final gap PDF bytes and Appendix A mathematics; graph headers, article navigation and legend dropdowns at desktop and mobile widths. Prior complete matrix retained.",
+    "graph": [
+      {
+        "article": "gap",
+        "language": "en",
+        "viewport": 1440,
+        "geometry": {
+          "header": {
+            "x": 0,
+            "y": 0,
+            "right": 1440,
+            "bottom": 101,
+            "width": 1440,
+            "height": 101
+          },
+          "article_nav": {
+            "x": 8,
+            "y": 52,
+            "right": 1432,
+            "bottom": 92,
+            "width": 1424,
+            "height": 40
+          },
+          "language_nav": {
+            "x": 1307.0625,
+            "y": 8,
+            "right": 1432,
+            "bottom": 48,
+            "width": 124.9375,
+            "height": 40
+          },
+          "title": {
+            "x": 59.109375,
+            "y": 14.5625,
+            "right": 1295.0625,
+            "bottom": 41.4375,
+            "width": 1235.953125,
+            "height": 26.875
+          },
+          "legend": {
+            "x": 16,
+            "y": 117,
+            "right": 1392,
+            "bottom": 156.59375,
+            "width": 1376,
+            "height": 39.59375
+          },
+          "links": [
+            {
+              "text": "English",
+              "x": 1307.0625,
+              "y": 8,
+              "right": 1378.8125,
+              "bottom": 48,
+              "width": 71.75,
+              "height": 40
+            },
+            {
+              "text": "中文",
+              "x": 1382.8125,
+              "y": 8,
+              "right": 1432,
+              "bottom": 48,
+              "width": 49.1875,
+              "height": 40
+            },
+            {
+              "text": "Both articles",
+              "x": 33.59375,
+              "y": 52,
+              "right": 110.640625,
+              "bottom": 92,
+              "width": 77.046875,
+              "height": 40
+            },
+            {
+              "text": "Smoothed BTZ entropy",
+              "x": 476.796875,
+              "y": 52,
+              "right": 621.546875,
+              "bottom": 92,
+              "width": 144.75,
+              "height": 40
+            },
+            {
+              "text": "Download PDF",
+              "x": 987.6875,
+              "y": 52,
+              "right": 1081.84375,
+              "bottom": 92,
+              "width": 94.15625,
+              "height": 40
+            }
+          ],
+          "document_width": 1440
+        },
+        "legend_dropdown": {
+          "x": 16,
+          "y": 156.59375,
+          "width": 576,
+          "height": 630
+        },
+        "nodes": 38,
+        "edges": 50,
+        "math_errors": 0
+      },
+      {
+        "article": "gap",
+        "language": "zh",
+        "viewport": 1440,
+        "geometry": {
+          "header": {
+            "x": 0,
+            "y": 0,
+            "right": 1440,
+            "bottom": 101,
+            "width": 1440,
+            "height": 101
+          },
+          "article_nav": {
+            "x": 8,
+            "y": 52,
+            "right": 1432,
+            "bottom": 92,
+            "width": 1424,
+            "height": 40
+          },
+          "language_nav": {
+            "x": 1311.703125,
+            "y": 8,
+            "right": 1432,
+            "bottom": 48,
+            "width": 120.296875,
+            "height": 40
+          },
+          "title": {
+            "x": 52,
+            "y": 14.5625,
+            "right": 1299.703125,
+            "bottom": 41.4375,
+            "width": 1247.703125,
+            "height": 26.875
+          },
+          "legend": {
+            "x": 16,
+            "y": 117,
+            "right": 1392,
+            "bottom": 160.1875,
+            "width": 1376,
+            "height": 43.1875
+          },
+          "links": [
+            {
+              "text": "English",
+              "x": 1311.703125,
+              "y": 8,
+              "right": 1378.8125,
+              "bottom": 48,
+              "width": 67.109375,
+              "height": 40
+            },
+            {
+              "text": "中文",
+              "x": 1382.8125,
+              "y": 8,
+              "right": 1432,
+              "bottom": 48,
+              "width": 49.1875,
+              "height": 40
+            },
+            {
+              "text": "两篇文稿",
+              "x": 33.59375,
+              "y": 52,
+              "right": 89.59375,
+              "bottom": 92,
+              "width": 56,
+              "height": 40
+            },
+            {
+              "text": "平滑 BTZ 熵",
+              "x": 496.453125,
+              "y": 52,
+              "right": 574.671875,
+              "bottom": 92,
+              "width": 78.21875,
+              "height": 40
+            },
+            {
+              "text": "下载 PDF",
+              "x": 981.515625,
+              "y": 52,
+              "right": 1041.140625,
+              "bottom": 92,
+              "width": 59.625,
+              "height": 40
+            }
+          ],
+          "document_width": 1440
+        },
+        "legend_dropdown": {
+          "x": 16,
+          "y": 160.1875,
+          "width": 576,
+          "height": 630
+        },
+        "nodes": 38,
+        "edges": 50,
+        "math_errors": 0
+      },
+      {
+        "article": "entropy",
+        "language": "en",
+        "viewport": 1440,
+        "geometry": {
+          "header": {
+            "x": 0,
+            "y": 0,
+            "right": 1440,
+            "bottom": 101,
+            "width": 1440,
+            "height": 101
+          },
+          "article_nav": {
+            "x": 8,
+            "y": 52,
+            "right": 1432,
+            "bottom": 92,
+            "width": 1424,
+            "height": 40
+          },
+          "language_nav": {
+            "x": 1307.0625,
+            "y": 8,
+            "right": 1432,
+            "bottom": 48,
+            "width": 124.9375,
+            "height": 40
+          },
+          "title": {
+            "x": 59.109375,
+            "y": 14.5625,
+            "right": 1295.0625,
+            "bottom": 41.4375,
+            "width": 1235.953125,
+            "height": 26.875
+          },
+          "legend": {
+            "x": 16,
+            "y": 117,
+            "right": 1392,
+            "bottom": 156.59375,
+            "width": 1376,
+            "height": 39.59375
+          },
+          "links": [
+            {
+              "text": "English",
+              "x": 1307.0625,
+              "y": 8,
+              "right": 1378.8125,
+              "bottom": 48,
+              "width": 71.75,
+              "height": 40
+            },
+            {
+              "text": "中文",
+              "x": 1382.8125,
+              "y": 8,
+              "right": 1432,
+              "bottom": 48,
+              "width": 49.1875,
+              "height": 40
+            },
+            {
+              "text": "Both articles",
+              "x": 33.59375,
+              "y": 52,
+              "right": 110.640625,
+              "bottom": 92,
+              "width": 77.046875,
+              "height": 40
+            },
+            {
+              "text": "The gap theorem",
+              "x": 489.5,
+              "y": 52,
+              "right": 596.125,
+              "bottom": 92,
+              "width": 106.625,
+              "height": 40
+            },
+            {
+              "text": "Download PDF",
+              "x": 974.984375,
+              "y": 52,
+              "right": 1069.140625,
+              "bottom": 92,
+              "width": 94.15625,
+              "height": 40
+            }
+          ],
+          "document_width": 1440
+        },
+        "legend_dropdown": {
+          "x": 16,
+          "y": 156.59375,
+          "width": 576,
+          "height": 630
+        },
+        "nodes": 10,
+        "edges": 9,
+        "math_errors": 0
+      },
+      {
+        "article": "entropy",
+        "language": "zh",
+        "viewport": 1440,
+        "geometry": {
+          "header": {
+            "x": 0,
+            "y": 0,
+            "right": 1440,
+            "bottom": 101,
+            "width": 1440,
+            "height": 101
+          },
+          "article_nav": {
+            "x": 8,
+            "y": 52,
+            "right": 1432,
+            "bottom": 92,
+            "width": 1424,
+            "height": 40
+          },
+          "language_nav": {
+            "x": 1311.703125,
+            "y": 8,
+            "right": 1432,
+            "bottom": 48,
+            "width": 120.296875,
+            "height": 40
+          },
+          "title": {
+            "x": 52,
+            "y": 14.5625,
+            "right": 1299.703125,
+            "bottom": 41.4375,
+            "width": 1247.703125,
+            "height": 26.875
+          },
+          "legend": {
+            "x": 16,
+            "y": 117,
+            "right": 1392,
+            "bottom": 160.1875,
+            "width": 1376,
+            "height": 43.1875
+          },
+          "links": [
+            {
+              "text": "English",
+              "x": 1311.703125,
+              "y": 8,
+              "right": 1378.8125,
+              "bottom": 48,
+              "width": 67.109375,
+              "height": 40
+            },
+            {
+              "text": "中文",
+              "x": 1382.8125,
+              "y": 8,
+              "right": 1432,
+              "bottom": 48,
+              "width": 49.1875,
+              "height": 40
+            },
+            {
+              "text": "两篇文稿",
+              "x": 33.59375,
+              "y": 52,
+              "right": 89.59375,
+              "bottom": 92,
+              "width": 56,
+              "height": 40
+            },
+            {
+              "text": "谱隙定理",
+              "x": 503.859375,
+              "y": 52,
+              "right": 559.859375,
+              "bottom": 92,
+              "width": 56,
+              "height": 40
+            },
+            {
+              "text": "下载 PDF",
+              "x": 974.109375,
+              "y": 52,
+              "right": 1033.734375,
+              "bottom": 92,
+              "width": 59.625,
+              "height": 40
+            }
+          ],
+          "document_width": 1440
+        },
+        "legend_dropdown": {
+          "x": 16,
+          "y": 160.1875,
+          "width": 576,
+          "height": 630
+        },
+        "nodes": 10,
+        "edges": 9,
+        "math_errors": 0
+      },
+      {
+        "article": "gap",
+        "language": "en",
+        "viewport": 390,
+        "geometry": {
+          "header": {
+            "x": 0,
+            "y": 0,
+            "right": 390,
+            "bottom": 101,
+            "width": 390,
+            "height": 101
+          },
+          "article_nav": {
+            "x": 8,
+            "y": 52,
+            "right": 382,
+            "bottom": 92,
+            "width": 374,
+            "height": 40
+          },
+          "language_nav": {
+            "x": 273.875,
+            "y": 8,
+            "right": 382,
+            "bottom": 48,
+            "width": 108.125,
+            "height": 40
+          },
+          "title": {
+            "x": 59.109375,
+            "y": 16.234375,
+            "right": 261.875,
+            "bottom": 39.75,
+            "width": 202.765625,
+            "height": 23.515625
+          },
+          "legend": {
+            "x": 8,
+            "y": 109,
+            "right": 350,
+            "bottom": 148.59375,
+            "width": 342,
+            "height": 39.59375
+          },
+          "links": [
+            {
+              "text": "English",
+              "x": 273.875,
+              "y": 8,
+              "right": 339.21875,
+              "bottom": 48,
+              "width": 65.34375,
+              "height": 40
+            },
+            {
+              "text": "中文",
+              "x": 339.21875,
+              "y": 8,
+              "right": 382,
+              "bottom": 48,
+              "width": 42.78125,
+              "height": 40
+            },
+            {
+              "text": "Both articles",
+              "x": 8,
+              "y": 52,
+              "right": 85.046875,
+              "bottom": 92,
+              "width": 77.046875,
+              "height": 40
+            },
+            {
+              "text": "Smoothed BTZ entropy",
+              "x": 108.921875,
+              "y": 52,
+              "right": 253.671875,
+              "bottom": 92,
+              "width": 144.75,
+              "height": 40
+            },
+            {
+              "text": "Download PDF",
+              "x": 277.5625,
+              "y": 52,
+              "right": 371.71875,
+              "bottom": 92,
+              "width": 94.15625,
+              "height": 40
+            }
+          ],
+          "document_width": 390
+        },
+        "legend_dropdown": {
+          "x": 8,
+          "y": 148.59375,
+          "width": 374,
+          "height": 506.390625
+        },
+        "nodes": 38,
+        "edges": 50,
+        "math_errors": 0
+      },
+      {
+        "article": "gap",
+        "language": "zh",
+        "viewport": 390,
+        "geometry": {
+          "header": {
+            "x": 0,
+            "y": 0,
+            "right": 390,
+            "bottom": 101,
+            "width": 390,
+            "height": 101
+          },
+          "article_nav": {
+            "x": 8,
+            "y": 52,
+            "right": 382,
+            "bottom": 92,
+            "width": 374,
+            "height": 40
+          },
+          "language_nav": {
+            "x": 278.515625,
+            "y": 8,
+            "right": 382,
+            "bottom": 48,
+            "width": 103.484375,
+            "height": 40
+          },
+          "title": {
+            "x": 52,
+            "y": 16.234375,
+            "right": 266.515625,
+            "bottom": 39.75,
+            "width": 214.515625,
+            "height": 23.515625
+          },
+          "legend": {
+            "x": 8,
+            "y": 109,
+            "right": 350,
+            "bottom": 152.1875,
+            "width": 342,
+            "height": 43.1875
+          },
+          "links": [
+            {
+              "text": "English",
+              "x": 278.515625,
+              "y": 8,
+              "right": 339.21875,
+              "bottom": 48,
+              "width": 60.703125,
+              "height": 40
+            },
+            {
+              "text": "中文",
+              "x": 339.21875,
+              "y": 8,
+              "right": 382,
+              "bottom": 48,
+              "width": 42.78125,
+              "height": 40
+            },
+            {
+              "text": "两篇文稿",
+              "x": 8,
+              "y": 52,
+              "right": 64,
+              "bottom": 92,
+              "width": 56,
+              "height": 40
+            },
+            {
+              "text": "平滑 BTZ 熵",
+              "x": 128.578125,
+              "y": 52,
+              "right": 206.796875,
+              "bottom": 92,
+              "width": 78.21875,
+              "height": 40
+            },
+            {
+              "text": "下载 PDF",
+              "x": 271.390625,
+              "y": 52,
+              "right": 331.015625,
+              "bottom": 92,
+              "width": 59.625,
+              "height": 40
+            }
+          ],
+          "document_width": 390
+        },
+        "legend_dropdown": {
+          "x": 8,
+          "y": 152.1875,
+          "width": 374,
+          "height": 506.390625
+        },
+        "nodes": 38,
+        "edges": 50,
+        "math_errors": 0
+      },
+      {
+        "article": "entropy",
+        "language": "en",
+        "viewport": 390,
+        "geometry": {
+          "header": {
+            "x": 0,
+            "y": 0,
+            "right": 390,
+            "bottom": 101,
+            "width": 390,
+            "height": 101
+          },
+          "article_nav": {
+            "x": 8,
+            "y": 52,
+            "right": 382,
+            "bottom": 92,
+            "width": 374,
+            "height": 40
+          },
+          "language_nav": {
+            "x": 273.875,
+            "y": 8,
+            "right": 382,
+            "bottom": 48,
+            "width": 108.125,
+            "height": 40
+          },
+          "title": {
+            "x": 59.109375,
+            "y": 16.234375,
+            "right": 261.875,
+            "bottom": 39.75,
+            "width": 202.765625,
+            "height": 23.515625
+          },
+          "legend": {
+            "x": 8,
+            "y": 109,
+            "right": 350,
+            "bottom": 148.59375,
+            "width": 342,
+            "height": 39.59375
+          },
+          "links": [
+            {
+              "text": "English",
+              "x": 273.875,
+              "y": 8,
+              "right": 339.21875,
+              "bottom": 48,
+              "width": 65.34375,
+              "height": 40
+            },
+            {
+              "text": "中文",
+              "x": 339.21875,
+              "y": 8,
+              "right": 382,
+              "bottom": 48,
+              "width": 42.78125,
+              "height": 40
+            },
+            {
+              "text": "Both articles",
+              "x": 8,
+              "y": 52,
+              "right": 85.046875,
+              "bottom": 92,
+              "width": 77.046875,
+              "height": 40
+            },
+            {
+              "text": "The gap theorem",
+              "x": 121.640625,
+              "y": 52,
+              "right": 228.265625,
+              "bottom": 92,
+              "width": 106.625,
+              "height": 40
+            },
+            {
+              "text": "Download PDF",
+              "x": 264.84375,
+              "y": 52,
+              "right": 359,
+              "bottom": 92,
+              "width": 94.15625,
+              "height": 40
+            }
+          ],
+          "document_width": 390
+        },
+        "legend_dropdown": {
+          "x": 8,
+          "y": 148.59375,
+          "width": 374,
+          "height": 506.390625
+        },
+        "nodes": 10,
+        "edges": 9,
+        "math_errors": 0
+      },
+      {
+        "article": "entropy",
+        "language": "zh",
+        "viewport": 390,
+        "geometry": {
+          "header": {
+            "x": 0,
+            "y": 0,
+            "right": 390,
+            "bottom": 101,
+            "width": 390,
+            "height": 101
+          },
+          "article_nav": {
+            "x": 8,
+            "y": 52,
+            "right": 382,
+            "bottom": 92,
+            "width": 374,
+            "height": 40
+          },
+          "language_nav": {
+            "x": 278.515625,
+            "y": 8,
+            "right": 382,
+            "bottom": 48,
+            "width": 103.484375,
+            "height": 40
+          },
+          "title": {
+            "x": 52,
+            "y": 16.234375,
+            "right": 266.515625,
+            "bottom": 39.75,
+            "width": 214.515625,
+            "height": 23.515625
+          },
+          "legend": {
+            "x": 8,
+            "y": 109,
+            "right": 350,
+            "bottom": 152.1875,
+            "width": 342,
+            "height": 43.1875
+          },
+          "links": [
+            {
+              "text": "English",
+              "x": 278.515625,
+              "y": 8,
+              "right": 339.21875,
+              "bottom": 48,
+              "width": 60.703125,
+              "height": 40
+            },
+            {
+              "text": "中文",
+              "x": 339.21875,
+              "y": 8,
+              "right": 382,
+              "bottom": 48,
+              "width": 42.78125,
+              "height": 40
+            },
+            {
+              "text": "两篇文稿",
+              "x": 8,
+              "y": 52,
+              "right": 64,
+              "bottom": 92,
+              "width": 56,
+              "height": 40
+            },
+            {
+              "text": "谱隙定理",
+              "x": 135.984375,
+              "y": 52,
+              "right": 191.984375,
+              "bottom": 92,
+              "width": 56,
+              "height": 40
+            },
+            {
+              "text": "下载 PDF",
+              "x": 263.984375,
+              "y": 52,
+              "right": 323.609375,
+              "bottom": 92,
+              "width": 59.625,
+              "height": 40
+            }
+          ],
+          "document_width": 390
+        },
+        "legend_dropdown": {
+          "x": 8,
+          "y": 152.1875,
+          "width": 374,
+          "height": 506.390625
+        },
+        "nodes": 10,
+        "edges": 9,
+        "math_errors": 0
+      }
+    ],
+    "analysis": [
+      {
+        "page": "/en/gap/sec-analysis.html",
+        "math_containers": 222,
+        "errors": 0
+      },
+      {
+        "page": "/zh/gap/sec-analysis.html",
+        "math_containers": 222,
+        "errors": 0
+      }
+    ],
+    "page_errors": [],
+    "result": "pass",
+    "temporary_server_stopped": true,
+    "screenshots_visually_reviewed": true
+  }
 }

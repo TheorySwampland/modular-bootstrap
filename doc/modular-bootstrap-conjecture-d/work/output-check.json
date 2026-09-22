@@ -1,0 +1,53 @@
+{
+  "date": "2026-09-23",
+  "source_revision": "c8cc5e417794faaaaf953dc744f0c3e021a18955",
+  "source_sha256": "689d6f27a09d38d0b2bbaaf2e37702b1a39d9d6316c75b6178fa9056883e68fe",
+  "articles": {
+    "gap": {
+      "lean_declarations": 131,
+      "mathematical_fragments": 1271,
+      "pdf_label_numbers_matched": 170,
+      "pdf_html_numbers_matched": 158,
+      "editions": {
+        "en": {
+          "pdf_pages": 54,
+          "pdf_sha256": "5c7d93bcc363b58e3518034684520537a65b04c4045a73b0cf3f8e288abf6cf3",
+          "html_reading_pages": 10,
+          "equation_references_checked": 86
+        },
+        "zh": {
+          "pdf_pages": 48,
+          "pdf_sha256": "4205b9cb0377d8c072c6d7ecf4471fbf2696c39b6ef86720b3cff3fe054fdb26",
+          "html_reading_pages": 10,
+          "equation_references_checked": 86
+        }
+      }
+    },
+    "entropy": {
+      "lean_declarations": 41,
+      "mathematical_fragments": 375,
+      "pdf_label_numbers_matched": 80,
+      "pdf_html_numbers_matched": 74,
+      "editions": {
+        "en": {
+          "pdf_pages": 21,
+          "pdf_sha256": "1ef3324ae25ca7b5eb0e11a2eff280e30d968dbf4f8931f8162c086d9099a934",
+          "html_reading_pages": 6,
+          "equation_references_checked": 32
+        },
+        "zh": {
+          "pdf_pages": 18,
+          "pdf_sha256": "0536771790bc593688881843ad62170ce643c3109b1937bdee8ed3ab6d4e3dbe",
+          "html_reading_pages": 6,
+          "equation_references_checked": 32
+        }
+      }
+    }
+  },
+  "source_links_checked": 172,
+  "vendor_hashes_verified": true,
+  "personal_tex_inputs_outside_document": [],
+  "final_latex_warnings": [],
+  "visual_review": "Recorded separately in work/validation.md",
+  "browser_record": "work/browser-check.json"
+}
