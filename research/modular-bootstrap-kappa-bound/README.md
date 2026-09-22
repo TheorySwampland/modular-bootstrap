@@ -19,6 +19,9 @@
 | [output/universal-bound.md](output/universal-bound.md) | HMR 普适谱上界的适用性与严格常数区间 |
 | [output/relative-duality.md](output/relative-duality.md) | 完整 S/T 相对修补的精确 minimax、达到性与条件性必要界 |
 | [output/relative-control.md](output/relative-control.md) | 收敛热核对偶、完整壳层判据及非负输出障碍 |
+| [output/heat-family-limit.md](output/heat-family-limit.md) | 现有热核轮廓估计在 κ ≤ 1/4 的完整参数限制 |
+| [output/finite-crossing-limit.md](output/finite-crossing-limit.md) | 固定有限模取值约束的大尺度限制与极限次序 |
+| [output/finite-shell-moment.md](output/finite-shell-moment.md) | 显式有符号壳层插值、精确矩匹配及下一见证障碍 |
 | [work/STATUS.md](work/STATUS.md) | 持久状态、复核及后续研究入口 |
 
 任务登记、启动提示词和运行记录由 [research-task 控制平面](https://github.com/ACACIA0047/research-task/blob/main/log/modular-bootstrap-kappa-bound.md)管理。
