@@ -24,7 +24,9 @@ Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数
 
 热零模的实际有符号配对现已给出两类普通矩加平方根修正剖面的逆能量下界：窄壳 floor(a/2) 与新壳 floor(7a/10) 都至少具有 4π/√10 + π√(3/5) 的能量平方根指数率，严格超过 2π。这限制了这些明确剖面的能量路线，不是 κ = 0.1 的不可行性证明。后续正在检验额外热矩修正及非零自旋行需要如何改变。
 
-角向检验进一步表明：固定这些非零自旋行时，任意标量壳修正都不能消除当前的能量障碍；结论覆盖允许的全部次数，也包括原平方根剖面。若要达到当前能量目标，非零自旋行必须一并调整。单独添加热矩的无权投影方案，其相对成本率还严格大于 0.03。后续正在研究按实际真空余量加权的修正，这些结论均未改变 κ 的已知区间。
+角向检验进一步表明：固定这些非零自旋行时，任意标量壳修正都不能消除当前的能量障碍；结论覆盖允许的全部次数，也包括原平方根剖面。若要达到当前能量目标，非零自旋行必须一并调整。单独添加热矩的无权投影方案，其相对成本率还严格大于 0.03。
+
+按实际真空余量加权后，已有一个显式修正能保留全部 floor(7a/10) 阶普通矩及平方根矩，精确消除实际全自旋剖面的一个固定热矩，且新增相对成本指数严格小于 −0.1。证明使用倾斜 Rodrigues 密度和一致复轮廓界；合计成本仍保留原来的负指数率。该修正只作用于标量行，因此角向能量障碍仍在。下一步正在处理非零自旋修正，κ 的已知区间不变。
 
 | 文档 | 职责 |
 | --- | --- |
@@ -92,6 +94,7 @@ Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数
 | [output/row-response-quantitative.md](output/row-response-quantitative.md) | 实际逆响应的有符号频率测度与可检验容量下界 |
 | [output/spin-shell-angular.md](output/spin-shell-angular.md) | 固定非零自旋行时，对任意标量壳修正统一成立的能量下界 |
 | [output/spin-shell-thermal-lift.md](output/spin-shell-thermal-lift.md) | 指定热矩投影修正的精确成本率及加权最优问题 |
+| [output/weighted-thermal-correction.md](output/weighted-thermal-correction.md) | 保留全部普通矩及平方根矩、以指数衰减成本消除实际热矩的显式加权修正 |
 | [output/riesz-residual.md](output/riesz-residual.md) | 实际 Riesz 剖面的遗漏矩、有限全自旋尾界及验证能量下界 |
 | [output/riesz-threshold.md](output/riesz-threshold.md) | 值为一的热窗口、真实阈值能量恒等式与自旋平衡修正限制 |
 | [output/growing-compact-window.md](output/growing-compact-window.md) | 增长阶紧窗的源与尾部精确指数，以及基准能量和远尾预算的不同要求 |
