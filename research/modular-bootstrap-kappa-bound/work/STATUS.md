@@ -1,5 +1,7 @@
 # Research status
 
+Research is continuing. Owner challenged the earlier stop on 2026-09-22. The previous interpretation of the fallback deliverable as sufficient grounds to terminate was premature: the optimal κ remains open, no explicit resource limit was reached, and the spatial relative-error routes had not been investigated. The prior completion audit is retained as a record of that decision, not as the current completion status.
+
 ## Scope
 
 The root [entry](../ENTRY.md), [problem](../input/statement.md), [background](../input/research.md), [source guide](../input/README.md), and [tool guide](../MATH-TOOL.md) were read in full on 2026-09-22. The task concerns a fixed positive κ before an unbounded central-charge family is chosen. Every claimed feasible family must satisfy the complete pure torus spectrum contract. This unit does not undertake Lean formalization.
@@ -20,7 +22,7 @@ Each route has a separate working note. Important new claims will receive an ind
 
 The accepted existence input is the current lean-2 public theorem: one fixed integer M > 100 gives exact gap (M + 1)n at c = 12Mn + 1 for every sufficiently large n. Its existence is an input, not a new theorem of this unit. The golden sufficient interval is a separate quantitative construction whose changed estimates must be audited; the imported verifier does not certify its analytic premises.
 
-The canonical [result](../output/RESULT.md) now supplies new effective necessary conditions and sharp exponential rates, satisfying the entry's fallback research deliverable while explicitly leaving the unrestricted optimum and endpoints open. The principal new proof is [inverse-rate.md](../output/inverse-rate.md). Under the enumerated canonical premises, the full/even/Schur inverse rate is 8π; a uniform degree-two exterior repair bound requires q ≥ 4π; the actual gap-source inverse energy has exact rate 4πM(κ,β). Its complete exterior correction has the corresponding lower rate.
+The canonical [interim result](../output/RESULT.md) supplies new effective necessary conditions and sharp exponential rates while leaving the unrestricted optimum and endpoints open. The principal new proof is [inverse-rate.md](../output/inverse-rate.md). Under the enumerated canonical premises, the full/even/Schur inverse rate is 8π; a uniform degree-two exterior repair bound requires q ≥ 4π; the actual gap-source inverse energy has exact rate 4πM(κ,β). Its complete exterior correction has the corresponding lower rate. These are progress toward the exploration objective, not grounds by themselves to stop it.
 
 The [rate analysis](../output/rate.md) computes the full source extremum and golden certificate ceiling. The [universal bound](../output/universal-bound.md), using the explicitly identified published HMR theorem, gives κ ≤ 0.411209376108679245… for every admissible construction class. The golden lower bound remains an inherited quantitative construction under its stated premises. The accepted lean-2 fixed-M existence input is separate.
 
@@ -33,6 +35,8 @@ Independent reviews are retained in [inverse-review.md](inverse-review.md), [rat
 The [historical replay](replay/README.md) passes 228 comparisons. The new rational [checker](../output/verify-rate.py) passes ten checks; the pinned mpmath [window check](../output/verify-window.py) passes 24 finite normalization comparisons. These computations have narrower evidence scopes than the analytic theorems, recorded in each artifact.
 
 ## Next question
+
+The resumed parallel investigation studies noncompact heat-regularized thermal windows, a weighted minimax formulation of complete repair, spin-sensitive pure-spectrum functionals, and spatially resolved construction variants. The immediate objective is to turn the sharp global cost into useful information about the actual positivity budget, or obtain a construction that benefits from where that cost is located.
 
 1. Study the complete correction's energy/spin profile relative to the actual vacuum numerator; decreasing its already-sharp global polynomial norm or inverse energy cannot supply the desired improvement.
 2. Construct a modular dual with sufficiently rapid noncompact tails to pair with the critical relative majorant, or show that a large repair response is forced into a region where the vacuum budget is small.

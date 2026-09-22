@@ -1,5 +1,7 @@
 # Exploration delivery audit
 
+**Historical status, superseded on 2026-09-22:** Owner challenged the decision to stop. This audit records the earlier delivery check but does not establish completion of the continuing exploration. The unrestricted optimum is unresolved, no explicit resource limit was reached, and the promising relative-error routes require further work. Current state is in [STATUS.md](STATUS.md).
+
 Date: 2026-09-22. This audit checks the original [entry](../ENTRY.md), not a replacement objective. The research optimum itself remains open. The entry explicitly permits delivery of proved effective necessary conditions or bounds together with the remaining gap when an optimal value cannot be determined.
 
 ## Requirement
