@@ -4,7 +4,7 @@ An English mathematical exposition of the Conjecture D counterexample for reader
 
 ## Quick start
 
-From the repository root, with `uv`, `make` and Graphviz installed (`dot` plus its development headers/libraries for `pygraphviz`; a C build toolchain may be needed):
+From the repository root, with `uv`, `make`, a TeX installation providing `kpsewhich`, and Graphviz installed (`dot` plus its development headers/libraries for `pygraphviz`; a C build toolchain may be needed):
 
 ```sh
 cd doc/modular-bootstrap-conjecture-d
@@ -19,7 +19,7 @@ Open <http://127.0.0.1:8000/>. No Lean installation or Lean build is needed. To 
 uv run python -m http.server 8000 --bind 0.0.0.0 --directory blueprint/web
 ```
 
-There is one reading PDF: [A counterexample to Conjecture D](output/pdf/conjecture-d.pdf). Run `make pdf` to generate it; this additionally requires `latexmk`, pdfLaTeX and the `yurie`, `yurie-math`, `yurie-phy`, and `yurie-thm` packages. These Yurie packages are not bundled in this repository. Generated PDF and HTML files are not committed, so a fresh clone must build them or obtain the built artifacts from a collaborator.
+There is one reading PDF: [A counterexample to Conjecture D](output/pdf/conjecture-d.pdf). Run `make pdf` to generate it; this additionally requires `latexmk` and pdfLaTeX with the standard packages/fonts from a recent full TeX Live or MacTeX installation (tested with TeX Live 2025). The four Yurie packages are [bundled in this repository](vendor/yurie/README.md) and selected automatically. Generated PDF and HTML files are not committed, so a fresh clone must build them or obtain the built artifacts from a collaborator.
 
 Read Sections 1–2 first for the theorem and construction idea, Sections 3–8 for the proof, Appendix A for analytic detail, and Appendix B for correspondence with Lean. The PDF and website contain the same mathematical text; the website also provides expandable proofs, a dependency graph and source links. No prior Lean knowledge is required.
 
@@ -52,9 +52,9 @@ make web
 make serve
 ```
 
-The PDF uses pdfLaTeX with SyncTeX and an `.aux` output directory, then copies the reading artifact into `output/pdf/`. The template is adapted from `/Users/Reiko/Project/yuriever-dev/template/article.tex`, using the installed `yurie` package family and `yurie-thm`. Its shared theorem numbering, title page, table of contents and equation numbering are retained; the development-mode page crop is not enabled.
+The PDF uses pdfLaTeX with SyncTeX and an `.aux` output directory, then copies the reading artifact into `output/pdf/`. The template is adapted from `/Users/Reiko/Project/yuriever-dev/template/article.tex`, using the bundled `yurie` package family and `yurie-thm`. The template path records provenance and is not a build dependency. Its shared theorem numbering, title page, table of contents and equation numbering are retained; the development-mode page crop is not enabled. The build prepends `vendor/yurie/` to `TEXINPUTS`, so the reviewed package snapshot takes precedence over any personal installation.
 
-The web edition uses the `leanblueprint` plasTeX plugin, Graphviz and the same mathematical text, with a separate minimal preamble. This documentation directory is outside the Lake project, so the build invokes plasTeX directly rather than the `leanblueprint` CLI's project-initialization assumptions. Python dependencies are managed by `uv` and pinned in `uv.lock`. The machine also needs a TeX installation with the Yurie packages and Graphviz; Poppler is used for PDF inspection.
+The web edition uses the `leanblueprint` plasTeX plugin, Graphviz and the same mathematical text, with a separate minimal preamble. This documentation directory is outside the Lake project, so the build invokes plasTeX directly rather than the `leanblueprint` CLI's project-initialization assumptions. Python dependencies are managed by `uv` and pinned in `uv.lock`. The web build needs `kpsewhich` from a TeX installation to locate nested inputs; it does not run pdfLaTeX or load the Yurie packages. Poppler is used for PDF inspection.
 
 The source browser is local: declaration links open a line-numbered copy of the referenced Lean module from the recorded baseline. It does not depend on a published doc-gen website. Serve the web directory with `make serve` for the complete blueprint interface.
 
