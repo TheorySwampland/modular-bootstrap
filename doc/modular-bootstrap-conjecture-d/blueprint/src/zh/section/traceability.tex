@@ -1,0 +1,47 @@
+\section{与形式化证明的对应}
+\label{sec:traceability}
+
+本文依据 \texttt{lean-2/output} 研究单元中当前的形式化构造撰写。
+所采用的源码快照对应项目提交 \texttt{11f69ee28ab8}，日期为 2026 年 9 月 22 日，使用 Lean 4.34.0。
+随文提供的 \texttt{baseline.json} 以内容哈希标识所用源码与配置。
+读者无需了解 Lean 即可阅读数学论证；网页版则为各项陈述提供通往相应形式化声明的链接。
+
+\subsection{最终结论}
+
+形式化证明的入口是 \texttt{ConjectureD/Counterexample.lean}。
+它导出三个结论：定理~\ref{thm:counterexample-family} 中的反例族存在；存在一个固定的正偏差，使得无论中心荷阈值取多大，都有超出该阈值的反例以至少这一偏差违反猜想；一致形式的猜想不成立。
+容许性、实际的特征标配分函数以及谱隙的定义位于 \texttt{Contract.lean}。
+最后的数值比较位于 \texttt{Arithmetic.lean}。
+
+整个构造在 \texttt{Construction/CanonicalCounterexample.lean} 中组装完成。
+特别地，用来确定谱隙的能谱，正是其特征标展开被证明具有模不变性并满足热收敛的同一个能谱。
+共同参数定理先固定控制构造的整数，再对每个足够大的族指标给出相应构造。
+形式化定义以一个下确界定义谱隙，并证明它等于定理~\ref{thm:counterexample-family} 中实际取到的最小值。
+
+\subsection{证明步骤的对应}
+
+下面按数学论证的顺序列出各部分的形式化接口。
+网页版中附于各个定义和引理的链接，可进一步定位详细的源码陈述。
+\begin{enumerate}
+  \item \emph{解析补全与精确修正。}
+    Poincare、核与空间分析模块给出实际使用的补全种子及其能谱输出，证明正性，并构造第~\ref{sec:repair} 节和附录~\ref{sec:analysis} 所用的逆算子。
+  \item \emph{预设的最低初级态。}
+    初始参考构造保留 $E=b$ 处的标量原子，同时清空开带 $0<E<b$，对应第~\ref{sec:initial} 节。
+    标量阈值处的修正计入了该初级态补全后自身产生的贡献。
+  \item \emph{正整数重数的替换。}
+    \texttt{Quadrature} 模块构造正密度代表，选取分位数中点，并应用有限维不动点论证，得到数目恰好等于预定值的单位权重节点。
+    第~\ref{sec:quadrature} 节遵循这一证明。
+  \item \emph{参数与有限步迭代。}
+    \texttt{Construction} 模块给出一组共同参数、固定的自旋处理次序、有限步状态的精确更新以及相应估计，对应第~\ref{sec:parameter} 节和第~\ref{sec:iteration} 节。
+  \item \emph{极限能谱。}
+    关于永久能谱与余项状态的结果表明，每个有限阶段的完整模不变函数都等于已固定的原子部分与剩余连续尾部之和。
+    热权重下的控制使该尾部趋于零，从而得到同一个容许能谱，并证明其谱隙实际取到，对应第~\ref{sec:limit} 节。
+\end{enumerate}
+
+参考仓库中较早的说明文稿为本文的逐层展开方式提供了范例。
+但那些文稿的初始能谱及部分分析证明路线，与当前的形式化构造有所不同。
+在本文采用的构造中，$E=b$ 处的标量初级态确定谱隙；单位权重节点的论证使用正密度代表与不动点；取极限的论证则使用实际有限步递归所产生的连续余项。
+
+研究单元的验证记录表明，上述三个最终结论只依赖 Lean 通常使用的基础公理：命题外延性（propositional extensionality）、经典选择公理（classical choice）以及商类型的健全性（quotient soundness）。
+本文以这套已获认可的形式化证明为基线。
+文档构建过程检查源码对应关系与文档交叉引用，不重复研究单元中的形式化验证。

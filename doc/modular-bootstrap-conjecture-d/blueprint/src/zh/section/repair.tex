@@ -1,0 +1,405 @@
+\section{精确的局部模修正}
+\label{sec:repair}
+
+构造中需要反复改变某个有界能量区间内的能谱。
+直接修改通常会破坏模不变性：一个能量上的态，经模变换后会影响无穷多个能量和自旋。
+本节的目的是在截断能量以下精确实现所需的改变，同时把补偿性的改变移到截断能量以上。
+这种补偿由可取正负值的密度给出。
+最终如何将它吸收到谱权重非负的能谱中，是构造的另一个步骤。
+
+\subsection{有限符号输入的模补全}
+
+对每个自旋 $J$，采用参考测度
+\begin{equation}
+  \mathrm{d}\omega_J(E)
+  =\mathbf{1}_{E>|J|}\frac{\mathrm{d}E}{\sqrt{E^2-J^2}}.
+  \label{eq:repair-reference-measure}
+\end{equation}
+因此，在 $E>0$ 上有 $\mathrm{d}\omega_0(E)=\mathrm{d}E/E$。
+函数 $f_J$ 是\emph{密度分子}（density numerator）：它对应的通常意义下的测度是 $f_J\,\mathrm{d}\omega_J$，而非 $f_J\,\mathrm{d}E$。
+非零自旋边缘处的平方根奇性可积，不带有原子。
+这一参考测度不包含标量原点；$(E,J)=(0,0)$ 处可能存在的原子将单独写出。
+
+设 $\nu=(\nu_J)$ 为实符号测度（signed measure），只有有限多个自旋，且支集有界并位于物理区域 $E\geq |J|$。
+用它的全变差（total variation）衡量其大小：
+\[
+  \|\nu\|_{\mathrm{TV}}
+  =\sum_J\int\mathrm{d}|\nu_J|.
+\]
+例如，当 $E_1\ne E_2$ 时，$\delta_{E_1}-\delta_{E_2}$ 的总质量为零，全变差为二。
+矩匹配会使总质量和若干高阶矩消失，却不意味着全变差很小。
+
+典范模补全从 Poincar\'e 级数出发：
+\begin{equation}
+  P_{E,J}(\tau;\sigma)
+  =\sum_{\gamma\in\Gamma_\infty\backslash\mathrm{PSL}(2,\mathbb{Z})}
+    (\operatorname{Im}\gamma\tau)^\sigma
+    e^{-2\pi E\operatorname{Im}\gamma\tau+2\pi iJ\operatorname{Re}\gamma\tau},
+  \qquad \operatorname{Re}\sigma>1.
+  \label{eq:repair-poincare-series}
+\end{equation}
+将它延拓到 $\sigma=1/2$，便得到约化的单态贡献 $\sqrt{y}\,e^{-2\pi yE+2\pi iJx}$ 的模补全。
+延拓由它与收敛级数的一致性固定，不能任意添加模函数。
+
+必须区分补全后的以下两部分。
+核 $Q_{jJ}(e,E)$ 描述通常意义下的连续输出，而标量原子的系数为
+\begin{equation}
+  \mathfrak{a}(\nu)
+  =-\nu_0(\mathbb{R})
+   +\sum_{J\ne0}2d(|J|)\nu_J(\mathbb{R}),
+  \label{eq:repair-threshold-functional}
+\end{equation}
+其中 $d(m)$ 是 $m$ 的正因子个数。
+特别地，如果每个输入自旋上的总质量都为零，则 $\mathfrak{a}(\nu)=0$。
+
+在模补全中加入一个模不变的常数项会更方便。
+定义
+\begin{equation}
+  \mathcal{R}_{jJ}(e,E)
+  =Q_{jJ}(e,E)
+   +12\mathbf{1}_{j=0}\mathbf{1}_{J=0}\sqrt{e}\sqrt{E}.
+  \label{eq:repair-corrected-kernel}
+\end{equation}
+新增项是一个通常意义下的密度贡献。
+事实上，
+\begin{equation}
+  \sqrt{y}\int_0^\infty e^{-2\pi ye}\sqrt{e}\,
+    \frac{\mathrm{d}e}{e}=\frac{1}{\sqrt{2}},
+  \label{eq:repair-rank-constant}
+\end{equation}
+而零点处的原子贡献的是 $\sqrt{y}$。
+这既解释了下式中的因子 $12/\sqrt{2}$，也说明模不变的常数项不能视为阈值处的一个态。
+
+\begin{lemma}[典范模补全及其输出]
+  \leanok
+  \label{lem:repair-completion}
+  \lean{ConjectureD.Analytic.PoincareEnergyContinuation.correctedSeedSuperposition_eq_add_scalarMoment,ConjectureD.Analytic.PoincareEnergyContinuation.correctedSeedSuperposition_smul,ConjectureD.Analytic.PoincareEnergyFourier.hasSum_correctedSeedSuperposition_thermalOutputMeasure}
+  \uses{lem:analysis-continuation,lem:analysis-kernel-bound}
+  对于能量有界、位于物理区域的有限符号输入，修正后的模补全
+  \begin{equation}
+    \mathcal{C}[\nu](\tau)
+    =\sum_J\int P_{E,J}(\tau;1/2)\,\mathrm{d}\nu_J(E)
+     +\frac{12}{\sqrt{2}}\int\sqrt{E}\,\mathrm{d}\nu_0(E)
+    \label{eq:repair-completion}
+  \end{equation}
+  具有模不变性。
+  它在通常测度意义下的完整输出为
+  \begin{equation}
+    \nu+(\mathcal{R}\nu)\,\mathrm{d}\omega
+       +\mathfrak{a}(\nu)\delta_{(0,0)},
+    \qquad
+    (\mathcal{R}\nu)_j(e)
+      =\sum_J\int\mathcal{R}_{jJ}(e,E)\,\mathrm{d}\nu_J(E).
+    \label{eq:repair-completion-output}
+  \end{equation}
+  在每个正温度下，此式给出绝对收敛的 Fourier--Laplace 展开。
+\end{lemma}
+
+在乘上热阻尼因子之前，输出的全变差未必有限。
+这一测度恒等式应理解为有界能量集上的等式，或对任意 $t>0$ 先乘上 $e^{-te}$ 后的等式；后一种情形中，每个输出自旋上都是有限符号测度，自旋求和也绝对收敛。
+
+\begin{proof}
+  \leanok
+  点种子的 Fourier 展开分离出恒等陪集、非恒等陪集产生的连续输出，以及标量阈值项。
+  三者分别给出直接输入的测度、$Q\nu\,\mathrm{d}\omega$ 和 \eqref{eq:repair-threshold-functional}。
+  由 \eqref{eq:repair-rank-constant}，新增常数给出秩一项。
+  针对紧支集输入的估计保证，可以对点种子公式作通常的符号测度积分，并与加入热阻尼后的输出积分及求和交换次序。
+  这些估计使用输入的全变差，因此同样适用于负权重和原子。
+  对点种子的模恒等式积分，即得模不变性。
+  附录~\ref{sec:analysis} 解释延拓、核的估计，以及与正性有关的归一化。
+\end{proof}
+
+\subsection{通过求解方程消去多余的低能响应}
+
+固定 $B\geq1$。
+所需的 Hilbert 空间是
+\begin{equation}
+  H_B=\bigoplus_{|J|<B}
+    L^2\bigl((|J|,B),\mathrm{d}\omega_J\bigr),
+  \qquad
+  \|f\|_{H_B}^2
+   =\sum_{|J|<B}\int_{|J|}^{B}|f_J(E)|^2\,\mathrm{d}\omega_J(E).
+  \label{eq:repair-hilbert-space}
+\end{equation}
+这个范数衡量连续部分密度分子的大小，采用的相空间权重与 Fourier--Laplace 公式中相同。
+原子仍作为通常的输入测度处理，不将它们当作 $H_B$ 的元素。
+Hilbert 空间中的每个区间都不包含两端点。
+
+将 $\mathcal{R}$ 的两个变量都限制在这一能带内，得到算子 $\mathcal{R}_B$。
+我们需要求解的方程是
+\begin{equation}
+  (I+\mathcal{R}_B)u=(\mathcal{R}\nu)|_{0<E<B}.
+  \label{eq:repair-inverse-equation}
+\end{equation}
+右端是对 $\nu$ 作模补全时产生的、多余的低能连续输出。
+只要逆算子存在，且 $u\,\mathrm{d}\omega$ 在通常意义下的总质量有限，减去 $u\,\mathrm{d}\omega$ 的模补全就能将它消去。
+
+\begin{lemma}[正算子及其逆的定量估计]
+  \leanok
+  \label{lem:repair-inverse}
+  \lean{ConjectureD.Analytic.isPositive_correctedLowBandIdentityPlus,ConjectureD.Analytic.correctedLowBandIdentityPlus_exp_coercive,ConjectureD.Analytic.correctedLowBandIdentityPlus_inverse,ConjectureD.Analytic.norm_correctedLowBandInverse_le_exp}
+  \uses{lem:analysis-energy-positive,lem:analysis-propagation}
+  存在普适常数 $C>0$，使每个 $B\geq1$ 都满足
+  \begin{equation}
+    \langle f,(I+\mathcal{R}_B)f\rangle
+      \geq e^{-CB}\|f\|_{H_B}^2,
+    \qquad
+    \|(I+\mathcal{R}_B)^{-1}\|\leq e^{CB}.
+    \label{eq:repair-coercivity}
+  \end{equation}
+  该算子及其逆都保持密度分子的实值性。
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  论证分为逻辑上不同的两步。
+  首先，相同归一化的 Poincar\'e 核出现在模曲面上的一个正核中。
+  对两个水平方向变量作 Fourier 投影，再对两个高度的取值作差，就能在一族稠密的能量测试函数上得到 $I+\mathcal{R}_B$ 的正性。
+  有界性将这一正性推广到整个 $H_B$。
+  恒等算子项来自 Poincar\'e 模补全的直接输出；\eqref{eq:repair-corrected-kernel} 中的标量修正由空间核的常数模固定。
+  详细论证见附录~\ref{sec:analysis}。
+
+  单有正性仍容许任意小的本征值，因此需要第二步论证。
+  归一化 $\|f\|_{H_B}=1$，并记 $q=\langle f,(I+\mathcal{R}_B)f\rangle$。
+  将 $f$ 以零延拓到截断能量为 $4B$ 的能带。
+  正二次型的 Cauchy--Schwarz 不等式给出
+  \[
+    \|(I+\mathcal{R}_{4B})f\|
+      \leq\|I+\mathcal{R}_{4B}\|^{1/2}\sqrt{q}.
+  \]
+  当输出能量高于 $B$ 时，直接项为零，因此这就控制了外部响应 $\mathcal{R}f$。
+
+  对每个输出自旋，响应在坐标 $e=|j|+Bz^2$ 下都可延拓成整函数。
+  标量响应在 $z=0$ 处为零；先除以 $z$ 消去这一零点，再作估计。
+  固定圆盘上的解析延拓估计把 $z\in[\sqrt{2},\sqrt{3}]$ 上的小响应传递到 $z\in[0,1]$，得到
+  \[
+    \|\mathcal{R}_Bf\|\leq e^{CB}q^{1/4}.
+  \]
+  因此，适当增大普适常数后，当 $q$ 小于 $e^{-CB}$ 时，$f=(I+\mathcal{R}_B)f-\mathcal{R}_Bf$ 不可能具有单位范数。
+  这样就无须预先使用逆算子，证明了 \eqref{eq:repair-coercivity} 的第一个不等式。
+  具有这一下界的有界自伴算子必有有界逆，且逆的范数满足所述估计；附录~\ref{sec:analysis} 回顾了相应的闭值域论证。
+  实值性由核的实值性和逆方程解的唯一性得到。
+\end{proof}
+
+总质量有限这一要求需要单独论证。
+在标量区间上，$\int_0^B\mathrm{d}E/E=\infty$。
+因此，熟悉的“有限区间上的 $L^2$ 函数必属于 $L^1$”在这一加权空间中并不适用。
+
+\begin{lemma}[逆算子给出的修正是有限测度]
+  \leanok
+  \label{lem:repair-finite-inverse}
+  \lean{ConjectureD.Analytic.correctedLowBandInverse_signedSeed_integrable,ConjectureD.Analytic.correctedSignedInverseMeasure_apply_add_response,ConjectureD.Analytic.sum_totalVariation_correctedSignedInverseMeasure_le_physical,ConjectureD.Analytic.correctedSignedInverseMeasure_singleton}
+  \uses{lem:repair-inverse}
+  设 $\nu$ 是位于物理区域的有限符号输入，支集中的能量不超过 $3B$。
+  若 $u$ 解方程 \eqref{eq:repair-inverse-equation}，则
+  \[
+    \mu_J=\mathbf{1}_{|J|<E<B}u_J(E)\,\mathrm{d}\omega_J(E)
+  \]
+  是通常意义下的有限符号测度，没有原子，并满足
+  \begin{equation}
+    \|\mu\|_{\mathrm{TV}}+|\mathfrak{a}(\mu)|
+      \leq e^{CB}\|\nu\|_{\mathrm{TV}}.
+    \label{eq:repair-inverse-mass}
+  \end{equation}
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  利用核的估计
+  \[
+    |\mathcal{R}_{jJ}(e,E)|
+      \leq C\bigl(|jJ|+\sqrt{eE}\bigr)
+  \]
+  并按参考权重积分，得到
+  \begin{align*}
+    \|\mathcal{R}\nu\|_{H_B}&\leq CB^{5/2}\|\nu\|_{\mathrm{TV}},\\
+    \sum_{|j|<B}\int_{|j|}^B| (\mathcal{R}\nu)_j(e)|\,\mathrm{d}\omega_j(e)
+      &\leq CB^3\|\nu\|_{\mathrm{TV}},\\
+    \sum_{|j|<B}\int_{|j|}^B| (\mathcal{R}_Bf)_j(e)|\,\mathrm{d}\omega_j(e)
+      &\leq CB^{7/2}\|f\|_{H_B}.
+  \end{align*}
+  在标量行中，右端正比于 $\sqrt{e}$，在零点附近对 $\mathrm{d}e/e$ 可积。
+  逆方程现在给出有用的恒等式
+  \[
+    u=(\mathcal{R}\nu)|_{0<E<B}-\mathcal{R}_Bu.
+  \]
+  右端两项都属于通常意义下的 $L^1(\mathrm{d}\omega)$。
+  将它们的估计与引理~\ref{lem:repair-inverse} 结合，便得到总质量估计。
+  对非零输入自旋有 $d(|J|)\leq|J|<B$，因此阈值泛函只额外付出一个关于 $B$ 的多项式因子，可吸收到 $e^{CB}$ 中。
+  $\mu$ 关于无原子的参考测度绝对连续，故本身也没有原子。
+\end{proof}
+
+\subsection{标量阈值的连续修正}
+
+减去 $\mathcal{C}[\mu]$ 会消去多余的低能密度，但也会使标量原子改变 $-\mathfrak{a}(\mu)$。
+我们需要一个模不变的修正，只改变这个原子而不改变低能开区间上的测度。
+下面的构造从 $B$ 以上的通常连续标量输入得到这种修正。
+
+对于 $(E,0)$ 处的点输入，记引理~\ref{lem:repair-finite-inverse} 给出的逆算子修正为 $\mu^{(E,0)}$，并定义
+\begin{equation}
+  \zeta_B(E)=-1-\mathfrak{a}\bigl(\mu^{(E,0)}\bigr),
+  \qquad
+  I_B=\int_{2B}^{3B}\zeta_B(E)^2\frac{\mathrm{d}E}{E}.
+  \label{eq:repair-threshold-response}
+\end{equation}
+它的含义很直接：对这个高能点作模补全并消去其低能连续响应后，剩余标量原子的系数就是 $\zeta_B(E)$。
+
+\begin{lemma}[连续的阈值修正]
+  \leanok
+  \label{lem:repair-anchor}
+  \lean{ConjectureD.Analytic.exp_neg_le_scalarAnchorResponseSquareMass,ConjectureD.Analytic.canonicalLocalAnchorInput_threshold,ConjectureD.Analytic.canonicalLocalAnchorInput_lowBandOutput,ConjectureD.Analytic.canonicalLocalAnchorInput_singleton}
+  \uses{lem:repair-finite-inverse}
+  数 $I_B$ 为正，并满足 $I_B\geq e^{-CB}$。
+  定义标量测度
+  \begin{equation}
+    \mathrm{d}\Psi_{B,0}(E)
+      =\mathbf{1}_{[2B,3B]}(E)\frac{\zeta_B(E)}{I_B}
+           \frac{\mathrm{d}E}{E},
+    \qquad \Psi_{B,J}=0\quad(J\ne0).
+    \label{eq:repair-anchor-high}
+  \end{equation}
+  减去它的逆算子修正 $\mu^{\Psi_B}$，记 $\theta_B=\Psi_B-\mu^{\Psi_B}$。
+  则 $\theta_B$ 没有原子，支集中的能量不超过 $3B$，并满足
+  \begin{equation}
+    \mathfrak{a}(\theta_B)=1,
+    \qquad
+    [\theta_B+(\mathcal{R}\theta_B)\,\mathrm{d}\omega]_{0<E<B}=0.
+    \label{eq:repair-anchor-identities}
+  \end{equation}
+  它在通常意义下的全变差，以及直接高能带输入的密度分子，都以 $e^{CB}$ 为上界。
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  函数 $t\mapsto\zeta_B(Bt^2)$ 可延拓成关于 $t$ 的整函数。
+  它在零点的值是 $-1$，因为标量核的列及其秩一修正都在该处为零。
+  低能带逆算子和光滑化估计给出固定复圆盘上的界 $e^{CB}$。
+  与引理~\ref{lem:repair-inverse} 中相同的传播估计表明，它在 $[\sqrt{2},\sqrt{3}]$ 上的平方积分至少为 $e^{-CB}$。
+  作变量代换 $E=Bt^2$，便得到 $I_B$ 的下界。
+  只有完成引理~\ref{lem:repair-finite-inverse} 中的 $L^1$ 论证后，才取通常意义下的总质量；这里并未声称总质量是整个 $H_B$ 上的连续泛函。
+
+  高能带测度没有直接的低能部分。
+  因此，它的逆算子修正给出 \eqref{eq:repair-anchor-identities} 的第二个恒等式。
+  由线性性和通常的 Fubini 定理，
+  \[
+    \mathfrak{a}(\Psi_B-\mu^{\Psi_B})
+      =\int_{2B}^{3B}\zeta_B(E)\,\mathrm{d}\Psi_{B,0}(E)
+      =I_B^{-1}\int_{2B}^{3B}\zeta_B(E)^2\frac{\mathrm{d}E}{E}=1.
+  \]
+  总质量的界由 $I_B^{-1}\leq e^{CB}$、$\zeta_B$ 在圆盘上的界以及引理~\ref{lem:repair-finite-inverse} 得到。
+\end{proof}
+
+这一修正是符号测度。
+它提供了一种有定量控制的方法来调整一个线性约束；最终能谱的正性则由正背景保证。
+在每一次外部估计中，都必须保留它在 $[2B,3B]$ 上的直接密度。
+
+\subsection{局部修正恒等式}
+
+\begin{theorem}[精确的局部模修正]
+  \leanok
+  \label{lem:repair-local}
+  \lean{ConjectureD.Analytic.canonicalLocalRepairSeed_smul,ConjectureD.Analytic.canonicalLocalRepairOutput_eq_input_below_cutoff,ConjectureD.Analytic.canonicalLocalRepairOutput_singleton,ConjectureD.Analytic.canonicalLocalRepairOutput_preserves_vacuum}
+  \uses{lem:repair-completion,lem:repair-finite-inverse,lem:repair-anchor}
+  设 $\nu$ 只有有限多个自旋，支集位于 $0<E<B$ 且 $E\geq|J|$，每个自旋上的总质量都为零。
+  记它的逆算子修正为 $\mu$。
+  则
+  \begin{equation}
+    \mathcal{D}_B[\nu]
+      =\mathcal{C}\bigl[\nu-\mu+\mathfrak{a}(\mu)\theta_B\bigr]
+    \label{eq:repair-local}
+  \end{equation}
+  具有模不变性，且在 $B$ 以下的输出恰为 $\nu$。
+  它不会产生标量阈值原子，也不会在 $\nu$ 原有的原子之外产生任何新原子。
+  它在负能量处的输出为零，因此加上它后，完整的真空测度保持不变。
+\end{theorem}
+
+\begin{proof}
+  \leanok
+  在每个开区间 $|j|<e<B$ 上，方程 \eqref{eq:repair-inverse-equation} 表明
+  \[
+    \mu+(\mathcal{R}\mu)\,\mathrm{d}\omega
+      =(\mathcal{R}\nu)\,\mathrm{d}\omega.
+  \]
+  因此，\eqref{eq:repair-local} 中前两项合起来的低能输出恰为 $\nu$。
+  由 \eqref{eq:repair-anchor-identities}，最后一项的低能输出为零。
+  合并后的阈值系数是
+  \[
+    \mathfrak{a}(\nu)-\mathfrak{a}(\mu)
+      +\mathfrak{a}(\mu)\mathfrak{a}(\theta_B)=0.
+  \]
+  所有诱导出的连续测度、逆算子修正，以及高能带修正都没有原子。
+  因此，非零自旋边缘上原有的任何原子也都保留下来。
+  物理边缘以下没有输出，所以等式推广到 $e<B$ 上完整的通常测度，包括边缘原子。
+  $|j|\geq B$ 的自旋不可能在这一能区有贡献。
+  最后，将引理~\ref{lem:repair-completion} 用于 \eqref{eq:repair-local} 中实际写出的符号输入，即得模不变性以及支集位于物理区域的性质。
+\end{proof}
+
+这个定理是精确的，但直接得到的全变差界可能很大：代价是 $e^{CB}$。
+下面的估计解释了为何匹配足够多的矩，就能克服这一损失。
+
+\subsection{矩匹配为何能使外部响应变小}
+
+考虑固定自旋 $J$ 上的输入，其支集位于区间 $[L,V]\subset[|J|,B)$。
+适合使用的坐标是
+\[
+  x=\sqrt{E-|J|}.
+\]
+记此坐标下的两个端点为 $x_-$ 和 $x_+$，并记 $x_*=(x_-+x_+)/2$、$d=x_+-x_-$。
+假设前 $k+1$ 个矩相消：
+\begin{equation}
+  \int (\sqrt{E-|J|})^m\,\mathrm{d}\nu_J(E)=0,
+  \qquad 0\leq m\leq k.
+  \label{eq:repair-moment-cancellation}
+\end{equation}
+其中，零阶矩条件正是消去标量原子所需的假设。
+更高阶的矩则控制外部密度。
+
+\begin{lemma}[外部响应的矩估计]
+  \leanok
+  \label{lem:repair-exterior}
+  \lean{ConjectureD.Analytic.canonicalRepairExteriorNumerator_eq,ConjectureD.Analytic.norm_signedIntegral_canonicalRepairKernelEnergy_le_exp}
+  \uses{lem:repair-local}
+  对上述只有单一输入自旋的情形，设 $q_j(e)$ 为 $\mathcal{D}_B[\nu]$ 的外部密度分子。
+  对 $e\geq\max(B,|j|)$ 及每个 $r>d/2$，都有
+  \begin{equation}
+    |q_j(e)|
+      \leq C\|\nu_J\|_{\mathrm{TV}}\,e
+       \bigl(1+|J|+(|x_*|+r)^2\bigr)
+       e^{CB+4\pi r\sqrt{e}}
+       \frac{(d/(2r))^{k+1}}{1-d/(2r)}.
+    \label{eq:repair-exterior-estimate}
+  \end{equation}
+  其中常数与输入区间、矩的阶数、输出自旋及外部能量无关。
+  对有限多个输入自旋，将各自的界相加即可。
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  外部输出是对一个关于 $x$ 为整函数的核所作的通常符号测度积分。
+  这个核包含三项：点输入作模补全后的直接连续响应、其低能带逆算子修正的响应，以及归一化阈值修正的完整输出乘以逆算子修正的阈值总质量。
+  特别地，第三项包含 $[2B,3B]$ 上的直接密度。
+
+  在复圆盘 $|z-x_*|\leq r$ 上，核的界为
+  \[
+    C e\bigl(1+|J|+(|x_*|+r)^2\bigr)
+       e^{CB+4\pi r\sqrt{e}}.
+  \]
+  输入在实轴上的位置只以多项式方式进入估计；只有虚部方向的偏移进入因子 $e^{4\pi r\sqrt{e}}$。
+  逆算子和阈值修正贡献因子 $e^{CB}$。
+  附录~\ref{sec:analysis} 推导这一估计，并保留精确系数 $4\pi$。
+
+  减去在 $x_*$ 处的 $k$ 次 Taylor 多项式。
+  由 \eqref{eq:repair-moment-cancellation}，每一项积分后都为零，因为以展开点为中心的幂都是该式中各次幂的线性组合。
+  Cauchy 系数估计给出剩余几何级数尾部的界
+  \[
+    \sup_{|z-x_*|=r}|\text{kernel}(z)|
+      \frac{(d/(2r))^{k+1}}{1-d/(2r)}.
+  \]
+  对全变差测度积分，即得 \eqref{eq:repair-exterior-estimate}。
+  从 $E$ 换到 $x$ 保持全变差，因为这一坐标在物理输入区间上是单射。
+\end{proof}
+
+这一估计明确了后续可用的两种手段。
+平方根坐标下的区间越窄，$d$ 就越小；匹配的矩越多，几何因子就越小。
+随后便可把代价 $e^{4\pi r\sqrt{e}}$ 与外部能量 $e$ 处可用的正背景作比较。
+因此，匹配有限多个矩就能实现精确的低能替换，并定量控制外部改变的大小，同时在全过程中保持精确的模不变性。

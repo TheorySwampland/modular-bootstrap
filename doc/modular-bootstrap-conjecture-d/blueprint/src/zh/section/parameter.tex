@@ -1,0 +1,142 @@
+\section{统一选择整族参数}
+\label{sec:parameter}
+
+构造中有两个相互制约的要求。匹配的矩越多，修正误差就越小，且随匹配矩的个数呈指数衰减；但要求匹配更多矩，也会增加用正的单位原子测度表示符号密度的难度。真空密度足够大，使我们能够同时满足这两个要求。本节按适当顺序选取常数，使上述结论在整个无穷构造中统一成立。
+
+参考构造先固定一个整数 $R_0>3$，并从 $T=R_0b$ 开始与真空密度作统一比较。记其负质量上界中的固定常数为 $C_N$。选取整数 $R$，使得
+\begin{equation}
+  R\geq 16R_0,
+  \qquad C_N\leq\sqrt{R}.
+  \label{eq:radius-choice}
+\end{equation}
+尾部矩次数的倍数 $K$ 由下文固定的修正估计决定；特别地，它不依赖随后选取的比值 $s$。取充分大的整数 $s$ 后，令
+\begin{equation}
+  M=Rs^2>100,
+  \qquad a=Mn,
+  \qquad b=n,
+  \qquad U=Rn,
+  \qquad T=R_0n,
+  \qquad k_{\mathrm{init}}=Rsn.
+  \label{eq:integer-parameter}
+\end{equation}
+只有 $n$ 将趋于无穷。因此，相对谱隙 $b/a=1/M$ 始终严格为正，而 $U/a=1/s^2$ 则可以小到满足初始修正的需要。这里有两个有用的精确关系：
+\begin{equation}
+  k_{\mathrm{init}}=\sqrt{aU},
+  \qquad C_N\sqrt{ab}\leq k_{\mathrm{init}}.
+  \label{eq:initial-exponent-scale}
+\end{equation}
+选用整数参数消除了矩次数中的取整问题，而不改变分析论证。
+
+\subsection{控制有限次初始修正的代价}
+
+由引理~\ref{lem:initial-cell}，对每个 $|J|\leq T$，初始构造将从 $\max(b,|J|)$ 到某个端点 $V_J\in[U,U+1]$ 的连续部分替换成有限个单位原子，并匹配变量 $x=\sqrt{E-|J|}$ 中从零次到 $k_{\mathrm{init}}$ 次的所有矩。所有这些修正使用同一个截断值
+\begin{equation}
+  B_0=2U+4.
+  \label{eq:initial-band}
+\end{equation}
+它将各个区间单元与修正在外部产生的响应分开。特别地，一个初始修正不会改变另一个初始区间单元中、位于 $B_0$ 以下的连续部分或原子。
+
+初始矩泛函的正性论证需要比较正、负两部分的贡献：略去多项式因子，正贡献的指数尺度是 $\exp(4\sqrt{aU})$，而负贡献不超过 $N_-6^{k_{\mathrm{init}}}$。这里 $N_-$ 是参考测度在相关有限区域上的负变差。由式~\eqref{eq:initial-exponent-scale}，负贡献以初始矩次数为尺度的指数增长率至多为 $1+\log 6$，而正贡献的增长率为 $4$。由于 $1+\log 6<4$，增大 $n$ 即可获得严格正性，以及任意大的变差余量。这说明，即使初始密度带符号，仍然可以构造正的单位权重节点求积。
+
+修正误差提出了另一个要求。初始全纯圆盘估计给出比值
+\begin{equation}
+  \rho=\frac{s}{100\sqrt{2}},
+  \qquad \rho\geq2.
+\end{equation}
+计入每个残差的全变差、核的前置因子以及初始自旋扇区的数目 $2T+1$ 后，实际总外部误差除以 $H_a(e)=\exp(7\sqrt{ae})$，其上界为
+\begin{equation}
+  A_R(1+a+B_0)^{11}
+  \exp(C_R k_{\mathrm{init}}+C B_0)
+  \rho^{-k_{\mathrm{init}}}.
+  \label{eq:initial-budget-majorant}
+\end{equation}
+正数 $A_R,C_R$ 在 $R$ 固定后即为常数，$C$ 则是固定的核常数。这里的十一次多项式已计入对自旋的有限求和，并未省略任何额外依赖 $n$ 的因子。由于
+\begin{equation}
+  \frac{B_0}{k_{\mathrm{init}}}\leq\frac{6}{s},
+\end{equation}
+可以选取 $s$，使 $\log\rho>C_R+6C/s+1$。此时式~\eqref{eq:initial-budget-majorant} 至多为 $A_R(1+a+B_0)^{11}\exp(-k_{\mathrm{init}})$，因而对所有充分大的 $n$ 均不超过 $1/8$。参考密度的误差原本不超过 $H_a/2$，所以初始修正后尚未处理的连续部分满足
+\begin{equation}
+  |q_J(E)-q^{(1)}_{a,J}(E)|\leq\frac{5}{8}H_a(E).
+  \label{eq:initial-prepared-error}
+\end{equation}
+误差包络中剩余的 $3/8$ 足以容纳整个尾部构造。
+
+\subsection{对无界能量区间统一有效的余量}
+
+在尾部的第 $m\geq T$ 层，取矩次数
+\begin{equation}
+  k_m=K(a+m+1).
+  \label{eq:tail-degree}
+\end{equation}
+只要当前连续部分满足 $|q_J-q^{(1)}_{a,J}|\leq H_a$，引理~\ref{lem:quad-tail} 就给出短区间单元上的构造。关键在于，该引理对整条半直线统一成立：在参数族~\eqref{eq:integer-parameter} 中，比值 $T/a=R_0/M$ 是固定的正数。因此，引理给出一个关于 $n$ 的共同阈值，能同时适用于所有层 $m\geq T$、所有端点 $L\in[m,m+1)$ 以及所有自旋 $|J|\leq L$。这一结论所涵盖的能量没有上界。
+
+其机制在于指数之间存在严格差距：
+\begin{equation}
+  8\sqrt{aL}-7\sqrt{a(L+1)}\geq\frac12\sqrt{aL}
+  \qquad(L\geq10).
+\end{equation}
+如引理~\ref{lem:quad-tail} 所证，这一差距能对所有 $L\geq T$ 统一吸收矩次数 $k_m$ 所带来的多项式损失。因此，在 $s$ 之前固定 $K$ 并无障碍：两者固定后，只需增大 $n$，即可在此后的每个区间单元上获得所需的矩余量。
+
+\subsection{控制每次尾部修正的代价}
+
+尾部修正的截断值为
+\begin{equation}
+  B_m=U+m+4.
+  \label{eq:tail-band}
+\end{equation}
+对一个选定的区间单元，记 $\nu$ 为其单位权重节点测度减去当前连续测度在该单元上的限制。区间单元的实际估计给出
+\begin{equation}
+  \|\nu\|_{\mathrm{TV}}\leq12\exp\bigl(4\pi(a+L)\bigr).
+  \label{eq:tail-residual-variation}
+\end{equation}
+该上界针对的是带符号的残差，并不预设原密度处处非负。
+
+\begin{lemma}[尾部区间单元的统一代价]
+  \label{lem:tail-cell-budget}
+  \lean{ConjectureD.Construction.TailCell.exteriorNumerator_le_slotBudget,ConjectureD.Construction.canonicalTailMomentMultiplier_budget,ConjectureD.Construction.exists_canonical_scheduled_tail_cell}
+  \uses{lem:repair-exterior,lem:quad-tail}
+  \leanok
+  存在一个固定正整数 $K$，使每个选定的尾部区间单元，其完整外部修正的分子均满足
+  \begin{equation}
+    |q_{\mathcal D_{B_m}[\nu],j}(e)|
+    \leq\epsilon_m H_a(e),
+    \qquad e>B_m,\quad |j|\leq e,
+    \qquad
+    \epsilon_m=\frac{1}{512(2m+1)(m+1)(m+2)}.
+    \label{eq:slot-budget}
+  \end{equation}
+  $K$ 的这一选取与 $R,s,n$ 无关。
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  由矩抵消和引理~\ref{lem:repair-exterior}，存在固定常数 $A,C>0$，使得
+  \begin{equation}
+    |q_{\mathcal D_{B_m}[\nu],j}(e)|
+    \leq A\|\nu\|_{\mathrm{TV}}(1+B_m+e)^2
+    \exp\bigl(CB_m+4\pi\sqrt e-k_m\log2\bigr).
+  \end{equation}
+  由于 $U\leq a$，有 $B_m\leq4(a+m+1)$。此外，对 $e\geq1$，关于 $e$ 的多项式因子可以吸收到 $\exp(4\sqrt e)$ 中，代价仅为一个关于 $B_m$ 的指数因子。当 $a\geq100$ 时，不等式 $4\pi+4\leq7\sqrt a$ 成立，因而输出能量所带来的其余增长均可吸收到 $H_a(e)$ 中。结合式~\eqref{eq:tail-residual-variation}，可得某个固定常数 $C_*>0$，使
+  \begin{equation}
+    \frac{|q_{\mathcal D_{B_m}[\nu],j}(e)|}{H_a(e)}
+    \leq\exp\bigl((C_*-K\log2)(a+m+1)\bigr).
+  \end{equation}
+  选取 $K$ 使 $K\log2\geq C_*+16$。最后，由
+  \begin{equation}
+    512(2m+1)(m+1)(m+2)\leq\exp(16(m+1))
+  \end{equation}
+  可知，剩余的指数衰减足以使上界不超过 $\epsilon_m$。此处所用的所有常数都先于 $s$ 选定。
+\end{proof}
+
+\begin{lemma}[统一的参数选择]
+  \label{lem:parameter-choice}
+  \lean{ConjectureD.Construction.exists_canonical_common_parameter}
+  \uses{lem:quad-tail,lem:tail-cell-budget,lem:initial-cell,lem:initial-reference-bound}
+  \leanok
+  存在固定整数 $R,s$，满足 $M=Rs^2>100$，以及一个整数 $n_0$，使得对每个 $n\geq n_0$，所有初始区间单元均可构造，其总外部误差至多为 $H_a/8$，且每个符合条件的尾部区间单元都具有上述矩余量与修正误差预算。
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  按式~\eqref{eq:radius-choice} 固定 $R$，再按引理~\ref{lem:tail-cell-budget} 固定 $K$。选取充分大的 $s$，使初始误差估计获得所需的对数增益，并满足 $M>100$。这些常数固定后，初始矩余量、初始误差估计、参考密度比较以及引理~\ref{lem:quad-tail} 都只要求 $n$ 大于各自的某个下界。取这有限多个下界的最大值，并在必要时增大它，以确保 $n\geq1$、$a\geq100$ 和 $T\geq10$。如此选取后，结论对所有更大的 $n$ 和之后的每一层 $m$ 都成立。
+\end{proof}

@@ -1,0 +1,13 @@
+% Match yurie-thm's shared, section-based counter.
+\newcommand{\definitionname}{定义}
+\theoremstyle{plain}
+\newtheorem{definition}{定义}[section]
+\newtheorem{lemma}[definition]{引理}
+\newtheorem{theorem}[definition]{定理}
+\newtheorem{statement}[definition]{陈述}
+
+\theoremstyle{remark}
+\newtheorem*{remark}{注}
+\newtheorem*{fact}{事实}
+\renewcommand{\proofname}{证明}
+\newenvironment{derivation}{\begin{proof}[推导]}{\end{proof}}

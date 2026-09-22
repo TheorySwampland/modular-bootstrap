@@ -1,0 +1,16 @@
+\input{macros/print}
+
+% Translate the existing yurie-thm environments without changing their counters
+% or modifying the vendored package. Fail explicitly if its definitions change.
+\usepackage{etoolbox}
+\newcommand{\TranslateTheoremName}[3]{%
+    \patchcmd{#1}{{#2}}{{#3}}{}{\PackageError{document-zh}{Cannot translate #2}{Check the yurie-thm environment definition.}}%
+}
+\TranslateTheoremName{\definition}{Definition}{定义}
+\TranslateTheoremName{\lemma}{Lemma}{引理}
+\TranslateTheoremName{\theorem}{Theorem}{定理}
+\TranslateTheoremName{\statement}{Statement}{陈述}
+\TranslateTheoremName{\remark}{Remark}{注}
+\TranslateTheoremName{\fact}{Fact}{事实}
+\renewcommand{\proofname}{证明}
+\renewenvironment{derivation}[1][推导]{\begin{proof}[#1]}{\end{proof}}

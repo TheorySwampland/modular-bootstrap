@@ -1,0 +1,173 @@
+\section{能谱问题与反例}
+\label{sec:statement}
+
+这里研究的问题，是环面配分函数本身能够提供哪些信息。
+模不变性联系着它的低温与高温展开，而将其解释为态的求和，则要求各态具有非负整数重数。
+猜想 D 提出：当每个非真空初级态（primary）的左右共形权都不低于特征标阈值时，第一个非真空初级态的标度维数满足某个渐近上界。
+下面的构造满足这些亏格一要求，同时以正比于中心荷的固定幅度超出猜想所给的上界。
+
+全文假设左右手征中心荷相等：$c_L=c_R=c>1$。
+因此，总中心荷为 $2c$。
+我们采用通常的标度维数与自旋，并引入由 Virasoro 特征标自然选定的能量平移：
+\begin{equation}
+  a=\frac{c-1}{12},\qquad
+  \Delta=h+\bar h,\qquad J=h-\bar h,\qquad E=\Delta-a.
+  \label{eq:coordinates}
+\end{equation}
+这里 $\bar h$ 表示实数值的右共形权，并不表示复共轭。
+
+\subsection{何谓容许能谱}
+
+对上半平面中的 $\tau=x+iy$，令 $q=\exp(2\pi i\tau)$；对实指数 $r$，约定 $q^r=\exp(2\pi ir\tau)$。
+所采用的特征标为
+\begin{equation}
+  \chi_0^{(c)}(\tau)=\frac{q^{-a/2}(1-q)}{\eta(\tau)},
+  \qquad
+  \chi_h^{(c)}(\tau)=\frac{q^{h-a/2}}{\eta(\tau)}\quad(h>0),
+  \label{eq:characters}
+\end{equation}
+其中 $\eta$ 为 Dedekind eta 函数。
+因子 $1-q$ 去掉了真空的一级零范数后裔态（null descendant）。
+
+\begin{definition}[容许的环面能谱]
+  \label{def:spectral-class}
+  \lean{ConjectureD.Spectrum,ConjectureD.TorusAdmissible,ConjectureD.partitionFunction}
+  \leanok
+  一个能谱由互异的非真空共形权对 $(h,\bar h)$ 构成的集合 $\mathcal S$，以及每一对共形权处的正整数重数 $d_{h,\bar h}$ 组成。
+  其配分函数为
+  \begin{equation}
+    Z(\tau)=|\chi_0^{(c)}(\tau)|^2+
+    \sum_{(h,\bar h)\in\mathcal S}
+      d_{h,\bar h}\chi_h^{(c)}(\tau)
+      \overline{\chi_{\bar h}^{(c)}(\tau)}.
+    \label{eq:partition-function}
+  \end{equation}
+  若 $h,\bar h>0$，每个自旋 $J$ 都是整数，对任意有限的 $D$ 都只有有限多个共形权对满足 $\Delta\leq D$，且
+  \begin{equation}
+    \sum_{(h,\bar h)\in\mathcal S}d_{h,\bar h}
+      e^{-2\pi y(h+\bar h)}<\infty\quad\text{对每个 }y>0,
+    \label{eq:thermal-condition}
+  \end{equation}
+  并且同一个配分函数满足
+  \begin{equation}
+    Z(-1/\tau)=Z(\tau),\qquad Z(\tau+1)=Z(\tau)
+    \quad\text{对每个 }\tau\in\mathbb H,
+    \label{eq:modular-condition}
+  \end{equation}
+  就称该能谱为容许的。
+\end{definition}
+
+局部有限性排除了态在有限能量处的聚集。
+热收敛条件表示，在每个正逆温度下，Boltzmann 因子都使态的求和收敛；通过特征标恢复后裔态后也是如此。
+真空项单独列出，其重数为一。
+只有自旋必须取整数，标度维数可以取实数。
+
+\begin{definition}[纯能谱与标度维数谱隙]
+  \label{def:pure-spectrum}
+  \lean{ConjectureD.PureAdmissible,ConjectureD.HasGap,ConjectureD.firstDimension}
+  \leanok
+  \uses{def:spectral-class}
+  若一个容许能谱的每个非真空初级态都满足
+  \begin{equation}
+    h,\bar h\geq\frac{c-1}{24}=\frac a2,
+    \label{eq:pure-bound}
+  \end{equation}
+  就称它为纯能谱（pure spectrum）。
+  对非空能谱，其标度维数谱隙为最小的非真空初级态标度维数，
+  \begin{equation}
+    \Delta_1=\min_{(h,\bar h)\in\mathcal S}(h+\bar h).
+    \label{eq:dimension-gap}
+  \end{equation}
+\end{definition}
+
+这个最小值的存在性来自局部有限性：任取一个初级态，在所有标度维数不超过它的初级态中取最小值即可，因为这是一个非空有限集。
+若非真空部分为空，约定谱隙为零；下面构造的每个能谱都包含一个指定的初级态，因此证明不会用到这个约定。
+由 \eqref{eq:coordinates} 解出共形权，得到
+\begin{equation}
+  h=\frac{a+E+J}{2},\qquad
+  \bar h=\frac{a+E-J}{2}.
+  \label{eq:recover-weights}
+\end{equation}
+因此，纯能谱条件恰好等价于锥内条件 $E\geq|J|$，其中包括边界。
+
+\begin{definition}[一致形式的猜想 D]
+  \label{def:conjecture-d}
+  \lean{ConjectureD.UniformConjectureD}
+  \leanok
+  \uses{def:pure-spectrum}
+  对每个 $\varepsilon>0$，存在 $C_\varepsilon>1$，使得在每个实数 $c\geq C_\varepsilon$ 处，所有纯容许能谱都满足
+  \begin{equation}
+    \Delta_1\leq\left(\frac1{12}+\varepsilon\right)c.
+    \label{eq:conjecture-d}
+  \end{equation}
+\end{definition}
+
+这里的“一致”很关键：同一个中心荷阈值必须适用于该阈值以上的所有能谱。
+要推翻这个命题，只需找到一个固定的正数 $\varepsilon$，以及中心荷可以任意大、却仍违反该上界的能谱。
+
+\subsection{主定理}
+
+\begin{theorem}[谱隙可达到的反例族]
+  \label{thm:counterexample-family}
+  \lean{ConjectureD.markerFamilyExists}
+  \leanok
+  \uses{def:pure-spectrum}
+  存在整数 $M>100$ 和 $n_0\geq1$，使得对每个整数 $n\geq n_0$，都存在一个纯容许环面能谱，满足
+  \begin{equation}
+    c_n=12Mn+1,\qquad \Delta_1=(M+1)n.
+    \label{eq:family}
+  \end{equation}
+  特别地，某个非真空初级态的标度维数恰好等于该谱隙。
+\end{theorem}
+
+这些能谱的存在性与容许性，是第 \ref{sec:repair}--\ref{sec:limit} 节所展开证明的实质内容。
+由主定理推出对猜想的否定只需初等计算，先看这一步有助于理解整个构造的目标。
+
+\begin{theorem}[任意大中心荷处都存在违反猜想的能谱]
+  \label{thm:refutation}
+  \lean{ConjectureD.counterexample_above_every_charge,ConjectureD.not_uniformConjectureD}
+  \leanok
+  \uses{def:conjecture-d}
+  存在 $\varepsilon>0$，使得对每个实数 $C$，都能在某个 $c\geq C$ 处找到纯容许能谱，满足
+  \begin{equation}
+    \Delta_1>\left(\frac1{12}+\varepsilon\right)c.
+  \end{equation}
+  因此，一致形式的猜想 D 不成立。
+\end{theorem}
+
+\begin{proof}
+  \leanok
+  \uses{thm:counterexample-family}
+  固定定理 \ref{thm:counterexample-family} 中的整数 $M$，取 $\varepsilon=1/(24M)$。
+  对 $n\geq1$，
+  \begin{equation}
+    (M+1)n-\left(\frac1{12}+\frac1{24M}\right)(12Mn+1)
+      =\frac n2-\frac1{12}-\frac1{24M}>0.
+    \label{eq:fixed-margin}
+  \end{equation}
+  由于 $12Mn+1$ 无界，可以选取 $n$，使它既达到构造所需的阈值，又使中心荷超过任意给定阈值。
+  对这个固定的 $\varepsilon$，这与 \eqref{eq:conjecture-d} 矛盾。
+\end{proof}
+
+等价地，
+\begin{equation}
+  \frac{\Delta_1}{c_n}\longrightarrow
+  \frac{M+1}{12M}=\frac1{12}+\frac1{12M}.
+\end{equation}
+超出的幅度可以很小，但在 $n$ 趋于无穷时仍然保留下来。
+证明给出了合适的 $M$ 和 $n_0$ 的存在性，并未给出它们的具体数值。
+
+这里构造的对象，严格说来就是定义 \ref{def:spectral-class} 中的环面能谱与配分函数。
+这个亏格一结论没有给出算符乘积展开系数，也没有证明该能谱能够扩展为一个完整的共形场论。
+
+\subsection{阅读路径}
+
+第 \ref{sec:overview} 节先介绍构造思路，再引入所需的分析工具。
+第 \ref{sec:repair} 节构造一个具有指定低能谱的模修正。
+第 \ref{sec:initial} 和 \ref{sec:quadrature} 节建立初始谱隙，并构造用来替代连续谱的有限个离散态。
+第 \ref{sec:parameter}--\ref{sec:limit} 节一次性选定参数、实施迭代，并确定极限的特征标展开。
+附录 \ref{sec:analysis} 展开局部修正背后的分析机制。
+附录 \ref{sec:traceability} 说明如何在形式化项目中找到相应命题。
+
+本文面向熟悉环面配分函数、Fourier 变换以及初等线性代数与分析的数学物理学家。
+每当引入较不熟悉的分析构造时，我们都会先解释它的作用，再使用相应的定量估计。
