@@ -24,6 +24,8 @@
 | [output/heat-tail-lower.md](output/heat-tail-lower.md) | 贡献复鞍点与实际外部绝对积分，完成 κ ≤ 1/4 的固定参数单窗口限制 |
 | [output/constraint-complexity.md](output/constraint-complexity.md) | 受控增长模取值网格至少需要 a/log a 量级约束的定量必要条件 |
 | [output/shell-extrapolation-model.md](output/shell-extrapolation-model.md) | 极限壳层模型的精确外推成本、线性增长矩匹配及交替饱和最优输出 |
+| [output/physical-window-moment.md](output/physical-window-moment.md) | 真实窗口在线性增长阶数下的一致正性、精确独立性及物理矩对偶 |
+| [output/shell-optimizer.md](output/shell-optimizer.md) | 含阈值和能量的完整壳层优化、投影刻画与原始／对偶差证书 |
 | [output/moving-shell-moment.md](output/moving-shell-moment.md) | 移动与合并壳层形状的统一障碍，以及变号复杂度的必要增长 |
 | [output/finite-crossing-limit.md](output/finite-crossing-limit.md) | 固定有限模取值约束的大尺度限制与极限次序 |
 | [output/finite-shell-moment.md](output/finite-shell-moment.md) | 显式有符号壳层插值、精确矩匹配及下一见证障碍 |

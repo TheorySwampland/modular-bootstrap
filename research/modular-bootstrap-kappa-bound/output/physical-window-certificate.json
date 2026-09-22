@@ -1,0 +1,311 @@
+{
+  "format_version": 1,
+  "arithmetic": "Python standard-library fractions.Fraction; exact rational arithmetic",
+  "analytic_premises_not_computed": [
+    "pi > 3",
+    "Bessel series, recurrence and Riccati comparisons proved in physical-window-moment.md",
+    "Scalar comparison applies for a >= 200 and 32 <= n <= 32 + 23a/100",
+    "Hypergeometric remainder and exact normalized-window expansion proved in the note",
+    "No determinant sign, Chebyshev property, or growing-dimension conditioning is certified"
+  ],
+  "parameters": {
+    "a_minimum": 200,
+    "order_minimum": 32,
+    "order_slope": {
+      "numerator": "23",
+      "denominator": "100"
+    },
+    "x_interval": [
+      {
+        "numerator": "4",
+        "denominator": "25"
+      },
+      {
+        "numerator": "1",
+        "denominator": "5"
+      }
+    ],
+    "counterexample_lambda": {
+      "numerator": "4",
+      "denominator": "23283064365386962890625"
+    },
+    "counterexample_a": "counterexample_lambda / pi"
+  },
+  "check_count": 21,
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "sqrt_shell_upper_squared",
+      "lhs": {
+        "numerator": "1",
+        "denominator": "5"
+      },
+      "relation": "<",
+      "rhs": {
+        "numerator": "81",
+        "denominator": "400"
+      },
+      "passed": true
+    },
+    {
+      "name": "gap_ratio_at_minimum_order",
+      "lhs": {
+        "numerator": "67",
+        "denominator": "65"
+      },
+      "relation": "==",
+      "rhs": {
+        "numerator": "67",
+        "denominator": "65"
+      },
+      "passed": true
+    },
+    {
+      "name": "uniform_b_bound",
+      "lhs": {
+        "numerator": "43",
+        "denominator": "60"
+      },
+      "relation": "==",
+      "rhs": {
+        "numerator": "43",
+        "denominator": "60"
+      },
+      "passed": true
+    },
+    {
+      "name": "uniform_b_below_three_quarters",
+      "lhs": {
+        "numerator": "43",
+        "denominator": "60"
+      },
+      "relation": "<",
+      "rhs": {
+        "numerator": "3",
+        "denominator": "4"
+      },
+      "passed": true
+    },
+    {
+      "name": "power_bound_for_lower_sandwich",
+      "lhs": {
+        "numerator": "1",
+        "denominator": "116415321826934814453125"
+      },
+      "relation": "<",
+      "rhs": {
+        "numerator": "1",
+        "denominator": "125"
+      },
+      "passed": true
+    },
+    {
+      "name": "positive_sandwich_margin",
+      "lhs": {
+        "numerator": "359",
+        "denominator": "1625"
+      },
+      "relation": ">",
+      "rhs": {
+        "numerator": "1",
+        "denominator": "5"
+      },
+      "passed": true
+    },
+    {
+      "name": "compact_term_below_hankel_term",
+      "lhs": {
+        "numerator": "3",
+        "denominator": "93132257461547851562500"
+      },
+      "relation": "<",
+      "rhs": {
+        "numerator": "1",
+        "denominator": "1"
+      },
+      "passed": true
+    },
+    {
+      "name": "hypergeometric_exponential_remainder",
+      "lhs": {
+        "numerator": "16",
+        "denominator": "15"
+      },
+      "relation": "<",
+      "rhs": {
+        "numerator": "2",
+        "denominator": "1"
+      },
+      "passed": true
+    },
+    {
+      "name": "normalizer_denominator_lower",
+      "lhs": {
+        "numerator": "19",
+        "denominator": "32"
+      },
+      "relation": "==",
+      "rhs": {
+        "numerator": "19",
+        "denominator": "32"
+      },
+      "passed": true
+    },
+    {
+      "name": "normalizer_above_one_half",
+      "lhs": {
+        "numerator": "19",
+        "denominator": "32"
+      },
+      "relation": ">",
+      "rhs": {
+        "numerator": "1",
+        "denominator": "2"
+      },
+      "passed": true
+    },
+    {
+      "name": "single_ratio_remainder_constant",
+      "lhs": {
+        "numerator": "12",
+        "denominator": "1"
+      },
+      "relation": "<=",
+      "rhs": {
+        "numerator": "14",
+        "denominator": "1"
+      },
+      "passed": true
+    },
+    {
+      "name": "adjacent_remainder_constant",
+      "lhs": {
+        "numerator": "28",
+        "denominator": "1"
+      },
+      "relation": "==",
+      "rhs": {
+        "numerator": "28",
+        "denominator": "1"
+      },
+      "passed": true
+    },
+    {
+      "name": "counterexample_small_parameter",
+      "lhs": {
+        "numerator": "2",
+        "denominator": "23283064365386962890625"
+      },
+      "relation": "<",
+      "rhs": {
+        "numerator": "1",
+        "denominator": "4"
+      },
+      "passed": true
+    },
+    {
+      "name": "lower_endpoint_power_ratio",
+      "lhs": {
+        "numerator": "18446744073709551616",
+        "denominator": "23283064365386962890625"
+      },
+      "relation": "<",
+      "rhs": {
+        "numerator": "1",
+        "denominator": "625"
+      },
+      "passed": true
+    },
+    {
+      "name": "counterexample_h_bound",
+      "lhs": {
+        "numerator": "1",
+        "denominator": "23283064365386962890625"
+      },
+      "relation": "<",
+      "rhs": {
+        "numerator": "1",
+        "denominator": "100000000"
+      },
+      "passed": true
+    },
+    {
+      "name": "counterexample_negative_linear_margin",
+      "lhs": {
+        "numerator": "-64",
+        "denominator": "350625"
+      },
+      "relation": "<",
+      "rhs": {
+        "numerator": "-1",
+        "denominator": "10000"
+      },
+      "passed": true
+    },
+    {
+      "name": "counterexample_positive_correction",
+      "lhs": {
+        "numerator": "13244762244923458060288",
+        "denominator": "326544977724552154541015625"
+      },
+      "relation": "<",
+      "rhs": {
+        "numerator": "1",
+        "denominator": "1"
+      },
+      "passed": true
+    },
+    {
+      "name": "counterexample_quadratic_margin",
+      "lhs": {
+        "numerator": "113",
+        "denominator": "23283064365386962890625"
+      },
+      "relation": "<",
+      "rhs": {
+        "numerator": "1",
+        "denominator": "10000"
+      },
+      "passed": true
+    },
+    {
+      "name": "counterexample_left_value_upper_negative",
+      "lhs": {
+        "numerator": "-2384185791015624936607",
+        "denominator": "304118709382183993739090510644018650054931640625"
+      },
+      "relation": "<",
+      "rhs": {
+        "numerator": "0",
+        "denominator": "1"
+      },
+      "passed": true
+    },
+    {
+      "name": "counterexample_right_value_lower_positive",
+      "lhs": {
+        "numerator": "10426156222820281982359043",
+        "denominator": "304118709382183993739090510644018650054931640625"
+      },
+      "relation": ">",
+      "rhs": {
+        "numerator": "0",
+        "denominator": "1"
+      },
+      "passed": true
+    },
+    {
+      "name": "counterexample_singleton_order_band",
+      "lhs": {
+        "numerator": "23",
+        "denominator": "1746229827404022216796875"
+      },
+      "relation": "<",
+      "rhs": {
+        "numerator": "1",
+        "denominator": "1"
+      },
+      "passed": true
+    }
+  ]
+}
