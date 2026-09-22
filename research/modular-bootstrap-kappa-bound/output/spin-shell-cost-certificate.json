@@ -1,0 +1,351 @@
+{
+  "description": "Exact constants for the spin dependent degree-7a/10 ordinary moment construction",
+  "verifier_sha256": "a3db7cec4fe37d18adada49ffdd9ee641bd690b183dd4f66f35b44cf5d2ec06f",
+  "theorem_sha256": "d5fc80fd60269fe1156af5d96d2c45d949eef2e2f0d0e9d0874558afaa5ee751",
+  "arithmetic": "Python standard-library Fraction; no floating-point check",
+  "parameters": {
+    "kappa": "1/10",
+    "beta": "1/5",
+    "gamma": "1/4",
+    "epsilon": "1/10000",
+    "degree_slope": "7/10",
+    "minimum_a": 100
+  },
+  "scope": "Finite arithmetic only; actual-source identity, continuum phase monotonicity, and reproduction remain analytic.",
+  "new_source_integral_count": 0,
+  "exp_positive_sum_degree": 12,
+  "strict_rate_margin": "391/10000",
+  "check_count": 47,
+  "checks": [
+    {
+      "name": "Machin pi lower bound",
+      "lhs": "1032153801479908028/328544769287109375",
+      "relation": ">",
+      "rhs": "314159/100000",
+      "passed": true
+    },
+    {
+      "name": "pi lower exceeds three",
+      "lhs": "314159/100000",
+      "relation": ">",
+      "rhs": "3",
+      "passed": true
+    },
+    {
+      "name": "denominator one and remainder constant",
+      "lhs": "832",
+      "relation": "=",
+      "rhs": "832",
+      "passed": true
+    },
+    {
+      "name": "actual source coefficient below 1100",
+      "lhs": "832",
+      "relation": "<",
+      "rhs": "1100",
+      "passed": true
+    },
+    {
+      "name": "scalar remainder below common constant",
+      "lhs": "1280/3",
+      "relation": "<",
+      "rhs": "512",
+      "passed": true
+    },
+    {
+      "name": "zero spin lower endpoint",
+      "lhs": "2001/10000",
+      "relation": "=",
+      "rhs": "2001/10000",
+      "passed": true
+    },
+    {
+      "name": "zero spin upper endpoint",
+      "lhs": "2499/10000",
+      "relation": "=",
+      "rhs": "2499/10000",
+      "passed": true
+    },
+    {
+      "name": "lower endpoint slope",
+      "lhs": "5/4",
+      "relation": "=",
+      "rhs": "5/4",
+      "passed": true
+    },
+    {
+      "name": "upper endpoint slope",
+      "lhs": "1",
+      "relation": "=",
+      "rhs": "1",
+      "passed": true
+    },
+    {
+      "name": "zero spin width",
+      "lhs": "249/5000",
+      "relation": "=",
+      "rhs": "249/5000",
+      "passed": true
+    },
+    {
+      "name": "minimum width",
+      "lhs": "473/10000",
+      "relation": "=",
+      "rhs": "473/10000",
+      "passed": true
+    },
+    {
+      "name": "minimum width positive",
+      "lhs": "473/10000",
+      "relation": ">",
+      "rhs": "0",
+      "passed": true
+    },
+    {
+      "name": "maximum upper endpoint",
+      "lhs": "2599/10000",
+      "relation": "=",
+      "rhs": "2599/10000",
+      "passed": true
+    },
+    {
+      "name": "density factor below six",
+      "lhs": "2599/473",
+      "relation": "<",
+      "rhs": "6",
+      "passed": true
+    },
+    {
+      "name": "reserve denominator below 1.27",
+      "lhs": "12699/10000",
+      "relation": "<",
+      "rhs": "127/100",
+      "passed": true
+    },
+    {
+      "name": "source rows below inner shaped turning point",
+      "lhs": "1/10",
+      "relation": "<",
+      "rhs": "2/5",
+      "passed": true
+    },
+    {
+      "name": "source rows below refined action turning point",
+      "lhs": "1/10",
+      "relation": "<",
+      "rhs": "2001/5000",
+      "passed": true
+    },
+    {
+      "name": "shell stays above source spin openings",
+      "lhs": "1001/10000",
+      "relation": ">",
+      "rhs": "0",
+      "passed": true
+    },
+    {
+      "name": "refined constant action slope",
+      "lhs": "5/4",
+      "relation": ">",
+      "rhs": "2500/2001",
+      "passed": true
+    },
+    {
+      "name": "common numerator factor",
+      "lhs": "660",
+      "relation": "=",
+      "rhs": "660",
+      "passed": true
+    },
+    {
+      "name": "source phase endpoint product",
+      "lhs": "1500499/100000000",
+      "relation": "=",
+      "rhs": "1500499/100000000",
+      "passed": true
+    },
+    {
+      "name": "source phase square root exceeds .12",
+      "lhs": "1500499/100000000",
+      "relation": ">",
+      "rhs": "9/625",
+      "passed": true
+    },
+    {
+      "name": "sqrt kappa below one third",
+      "lhs": "1/10",
+      "relation": "<",
+      "rhs": "1/9",
+      "passed": true
+    },
+    {
+      "name": "energy phase derivative lower",
+      "lhs": "73/6",
+      "relation": "=",
+      "rhs": "73/6",
+      "passed": true
+    },
+    {
+      "name": "energy phase derivative positive",
+      "lhs": "73/6",
+      "relation": ">",
+      "rhs": "0",
+      "passed": true
+    },
+    {
+      "name": "extrapolation numerator constant",
+      "lhs": "1/4",
+      "relation": "=",
+      "rhs": "1/4",
+      "passed": true
+    },
+    {
+      "name": "extrapolation numerator slope",
+      "lhs": "9/4",
+      "relation": "=",
+      "rhs": "9/4",
+      "passed": true
+    },
+    {
+      "name": "width derivative",
+      "lhs": "-1/4",
+      "relation": "=",
+      "rhs": "-1/4",
+      "passed": true
+    },
+    {
+      "name": "w derivative numerator",
+      "lhs": "3491/20000",
+      "relation": "=",
+      "rhs": "3491/20000",
+      "passed": true
+    },
+    {
+      "name": "w derivative below eighty",
+      "lhs": "17455000/223729",
+      "relation": "<",
+      "rhs": "80",
+      "passed": true
+    },
+    {
+      "name": "zero spin extrapolation coordinate",
+      "lhs": "1250/249",
+      "relation": "=",
+      "rhs": "1250/249",
+      "passed": true
+    },
+    {
+      "name": "w exceeds five",
+      "lhs": "1250/249",
+      "relation": ">",
+      "rhs": "5",
+      "passed": true
+    },
+    {
+      "name": "sqrt w squared minus one exceeds four",
+      "lhs": "24",
+      "relation": ">",
+      "rhs": "16",
+      "passed": true
+    },
+    {
+      "name": "log rho derivative bound",
+      "lhs": "20",
+      "relation": "=",
+      "rhs": "20",
+      "passed": true
+    },
+    {
+      "name": "source spin decay constant",
+      "lhs": "45",
+      "relation": "=",
+      "rhs": "45",
+      "passed": true
+    },
+    {
+      "name": "joint spin derivative upper",
+      "lhs": "-31",
+      "relation": "=",
+      "rhs": "-31",
+      "passed": true
+    },
+    {
+      "name": "joint spin derivative negative",
+      "lhs": "-31",
+      "relation": "<",
+      "rhs": "0",
+      "passed": true
+    },
+    {
+      "name": "sqrt alpha lower for gap",
+      "lhs": "20007729/100000000",
+      "relation": "<",
+      "rhs": "2001/10000",
+      "passed": true
+    },
+    {
+      "name": "sqrt kappa upper for gap",
+      "lhs": "1000014129/10000000000",
+      "relation": ">",
+      "rhs": "1/10",
+      "passed": true
+    },
+    {
+      "name": "reserve gap lower",
+      "lhs": "4117682013/2500000000",
+      "relation": ">",
+      "rhs": "1647/1000",
+      "passed": true
+    },
+    {
+      "name": "extrapolation radical numerator",
+      "lhs": "1500499",
+      "relation": "=",
+      "rhs": "1500499",
+      "passed": true
+    },
+    {
+      "name": "rho upper exceeds one",
+      "lhs": "825/83",
+      "relation": ">",
+      "rhs": "1",
+      "passed": true
+    },
+    {
+      "name": "rho upper via hyperbolic coordinate",
+      "lhs": "1250/249",
+      "relation": "<",
+      "rhs": "343757/68475",
+      "passed": true
+    },
+    {
+      "name": "positive exponential partial sum",
+      "lhs": "4763333335364832855247819956642739472977770241/479001600000000000000000000000000000000000000",
+      "relation": ">",
+      "rhs": "825/83",
+      "passed": true
+    },
+    {
+      "name": "strict rate margin",
+      "lhs": "391/10000",
+      "relation": "=",
+      "rhs": "391/10000",
+      "passed": true
+    },
+    {
+      "name": "strict rate margin positive",
+      "lhs": "391/10000",
+      "relation": ">",
+      "rhs": "0",
+      "passed": true
+    },
+    {
+      "name": "ordinary moment count leading coefficient",
+      "lhs": "7/50",
+      "relation": "=",
+      "rhs": "7/50",
+      "passed": true
+    }
+  ],
+  "all_passed": true
+}
