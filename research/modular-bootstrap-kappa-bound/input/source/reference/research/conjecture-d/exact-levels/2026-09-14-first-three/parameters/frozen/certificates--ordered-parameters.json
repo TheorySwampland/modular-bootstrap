@@ -1,0 +1,192 @@
+{
+  "schema": "ordered-conjecture-d-parameters-v1",
+  "status": "numerical parameter inequalities certified, conditional on linked analytical bounds; no computed spectrum",
+  "numerical_parameters_certified": true,
+  "counterexample_certified": false,
+  "ordered_choices": [
+    {
+      "stage": "kernel_inverse_anchor",
+      "C_Z": 172947960,
+      "C_H": 51000,
+      "C_M": 51100,
+      "C_anchor": 321000
+    },
+    {
+      "stage": "analytic_scales",
+      "eta": "1/8",
+      "tau0": "1/64",
+      "C_completion": 373000,
+      "C_tail_sqrt": 5,
+      "R0": 36000000,
+      "R_initial": 10000000000,
+      "C_negative_mass": 78013,
+      "budget_coefficient": "1/64",
+      "K_star": 1500000,
+      "degree_majorant_A": 3000002,
+      "C0_initial": 13,
+      "C1_initial": 746001
+    },
+    {
+      "stage": "fixed_kappa",
+      "kappa": "1/184467440737095516160000000000",
+      "tau": "1/18446744073709551616",
+      "lambda_lower": "29/2",
+      "lambda_upper": "29",
+      "decisive_margin_lower": "6441704943/4294967296"
+    },
+    {
+      "stage": "large_a_threshold",
+      "a0": "1267650600228229401496703205376",
+      "a0_power_of_two": 100,
+      "K0": 392971686070751114463977993667
+    }
+  ],
+  "family": {
+    "a_K": "100*K/31",
+    "c_K": "12*a_K+1",
+    "K_min": 392971686070751114463977993667,
+    "kappa": "1/184467440737095516160000000000",
+    "epsilon": "1/4427218577690292387840000000000",
+    "support_target": "E >= max(kappa*a_K, abs(J))"
+  },
+  "a0_data": {
+    "b": "67108864/9765625",
+    "T": "154618822656/625",
+    "U": "68719476736",
+    "x": "295147905179352825856",
+    "W": "68719476737",
+    "B0": "137438953476"
+  },
+  "initial_error": {
+    "finite_remainder_formula": "1492000+7/sqrt(tau)+lambda+log(6608*a*(tau*a+1)^2*sqrt(a*(2*tau*a+4)))",
+    "prefactor_log_upper_at_a0": 285,
+    "finite_remainder_upper_at_a0": "30066263386",
+    "margin_after_log8_upper": "295147905149286562467",
+    "relative_error_upper": "1/8 (strict)",
+    "all_a_extension": "negative x term linear in a; remaining prefactor grows by at most 4 log(a/a0)"
+  },
+  "finite_reference_and_reserve_checks": {
+    "reference_vacuum": {
+      "log_argument": "401413413573551216547642928907670507107647488/625",
+      "natural_log_upper_integer": 139,
+      "sufficient_lhs": "442721857769029238784/35",
+      "finite_margin_lower": "442721857769029233919/35",
+      "log_growth_coefficient_under_a_ratio": "2"
+    },
+    "reference_repair": {
+      "log_argument": "1993841993677373809355710590420516864/25",
+      "natural_log_upper_integer": 116,
+      "sufficient_lhs": "44152281940423811792896/3125",
+      "finite_margin_lower": "44152281940423811430396/3125",
+      "log_growth_coefficient_under_a_ratio": "3/2"
+    },
+    "initial_selector": {
+      "log_argument": "27521983391880858139796091277759218266582610096407074738046191959203793405830927483318234304541348098748416",
+      "natural_log_upper_integer": 354,
+      "sufficient_lhs": "590295810358705651712",
+      "finite_margin_lower": "590295810358705651358",
+      "log_growth_coefficient_under_a_ratio": "5"
+    },
+    "initial_negative_mass": {
+      "log_argument": "31634767774659659500387495324153753393382938421025128040520941848942002949337338275305013411347441085600177773632129335296/390625",
+      "natural_log_upper_integer": 386,
+      "sufficient_lhs": "295147905179352825856",
+      "finite_margin_lower": "295147905179352825470",
+      "log_growth_coefficient_under_a_ratio": "6"
+    },
+    "tail_positivity": {
+      "log_argument": "34618480106984818122771060563158589033409050810723867452690882871241377527894785539725114198261318844234275603421418370467976272596456475350910229629893755062290709911340369170135668317283761887078136610837130364689506234722928621548208128/19073486328125",
+      "natural_log_upper_integer": 749,
+      "sufficient_lhs": "221360928884514619392/25",
+      "finite_margin_lower": "221360928884514600667/25",
+      "log_growth_coefficient_under_a_ratio": "6"
+    },
+    "tail_selector": {
+      "log_argument": "4331164950715766866481552028391616723293487944013630893982852469108669639018578803289710314230739119303460935797647326706644281404716293247949299203521440320408926512862891447114409826429740171990117111537998201029563855605442546366217542170526159974503929928495492757605185154436906343374612207807186491268126277755662434614916824796152202668457612629304060793981627278144159983255825306639248003747267442717803201621033141413463810782456755257344/1136868377216160297393798828125",
+      "natural_log_upper_integer": 1388,
+      "sufficient_lhs": "3541774862152233910272/25",
+      "finite_margin_lower": "3541774862152233875572/25",
+      "log_growth_coefficient_under_a_ratio": "12"
+    }
+  },
+  "all_L_tail_extension": "positive derivatives of sqrt(aL)/2-6log(a+L) and 8sqrt(aL)-log(L+1)-11log(a+L)",
+  "cost_lower_bounds_first_sequence_member": {
+    "initial_degree": 295147905179352825856,
+    "distinct_locations_per_initial_cell_at_least": 147573952589676412929,
+    "direct_binary_mass_storage_more_than_bits": 1180591620717411303204,
+    "direct_binary_mass_storage_more_than_bytes": 147573952589676412900,
+    "warning": "No spectrum or unit-node list was allocated. Lazy access requires additional algorithms."
+  },
+  "source_sha256": {
+    "central-route-b.md": "84070956832832c0b972b4d814204c4f321585bdd6acc4f35b9287abe579793e",
+    "global-inverse-constants.md": "93698e1ea2cd4d7892935628a08f47996c98882448dd70a4c300699871a03ea6",
+    "global-anchor-constants.md": "acf09695c19f5ce12fa84b75b71f36afdfb94ed0af9b37b27f4c1bd0ae5de607",
+    "vacuum-global-constants.md": "693164d0e913ceb18945d403587c750851ce240f2785e285b18798c5f3f95da4",
+    "completion-global-constants.md": "ea23522990977611c866adfb4f6c69e82cd78bcb646019b933cb64ad8a9c400e",
+    "scheduling-and-tails.md": "50d45c574b482fbc0b25ca9bdab8a0172c95993d89d18e6acc43a908fb3e7bfc",
+    "integer-selector.md": "2cd89881f7dcb90e9c115b3b52e958783e9c851aeaebab53c40e9297077e770f"
+  },
+  "arithmetic_check_count": 54,
+  "arithmetic_checks": {
+    "eta_and_tau0": true,
+    "twice_gamma_below_seven_using_pi_lt_four": true,
+    "R0_square": true,
+    "reference_margin": true,
+    "R_initial_scales": true,
+    "R_initial_gap_absorption": true,
+    "tail_degree_A": true,
+    "tail_completion_decay": true,
+    "tail_decay_exceeds_budget_log": true,
+    "kappa_positive_and_fixed": true,
+    "elementary_kappa_1": true,
+    "elementary_kappa_2": true,
+    "elementary_kappa_3": true,
+    "sqrt_tau_exact": true,
+    "lambda_identity": true,
+    "decisive_margin_exceeds_one": true,
+    "C1_absorbs_gap_linear_term": true,
+    "a0_domain": true,
+    "tail_domain": true,
+    "initial_scale_geometry": true,
+    "U_at_most_a": true,
+    "initial_energy_regime": true,
+    "initial_B_regime": true,
+    "initial_rho_ge_two_squared": true,
+    "initial_degree_exact": true,
+    "exact_root_ab": true,
+    "exact_root_at": true,
+    "exact_root_t": true,
+    "sequence_start": true,
+    "first_sequence_degree": true,
+    "D_violation_finite_threshold": true,
+    "invariant_total_budget": true,
+    "reference_vacuum_finite": true,
+    "reference_vacuum_all_a_derivative": true,
+    "reference_repair_finite": true,
+    "reference_repair_all_a_derivative": true,
+    "initial_selector_finite": true,
+    "initial_selector_all_a_derivative": true,
+    "initial_negative_mass_finite": true,
+    "initial_negative_mass_all_a_derivative": true,
+    "tail_positivity_finite": true,
+    "tail_positivity_all_a_derivative": true,
+    "tail_selector_finite": true,
+    "tail_selector_all_a_derivative": true,
+    "initial_negative_lhs_reduction": true,
+    "tail_L_monotonicity_first": true,
+    "tail_L_monotonicity_second": true,
+    "tail_degree_front_slack": true,
+    "schedule_B_bound_U_case": true,
+    "schedule_B_bound_front_case": true,
+    "initial_error_budget": true,
+    "initial_error_all_a_derivative": true,
+    "first_mass_lower_logs": true,
+    "first_mass_binary_lower_bytes": true
+  },
+  "remaining_nonparameter_obligations": [
+    "complete computable all-spin canonical central-value oracle",
+    "actual inverse, anchor, gap and signed cell moment computations",
+    "actual exact quadrature certificates and full stabilized spectral window",
+    "resource-feasible lazy representation/access if materializing these enormous cells is avoided"
+  ]
+}

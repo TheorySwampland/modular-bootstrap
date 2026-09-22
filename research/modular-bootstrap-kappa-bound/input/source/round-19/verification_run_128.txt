@@ -1,0 +1,9 @@
+{
+  "status": "conditional_numerical_inequalities_passed",
+  "checks": 60,
+  "failed": [],
+  "new_first_degree": 18016986359999298,
+  "old_first_degree": 697708763999360000,
+  "ratio": 38.72505368313922,
+  "first_cell_log_error_upper": -1436187869510255.8
+}

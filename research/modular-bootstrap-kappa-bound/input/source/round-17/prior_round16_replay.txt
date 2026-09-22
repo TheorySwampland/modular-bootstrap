@@ -1,0 +1,3 @@
+Passed 44 exact constant comparisons at 128 bits.
+New scalar inverse UPPER bound; no new kappa or all-spin coercivity claimed.
+sqrt(B) coefficient before rounding: 284.34450804213543

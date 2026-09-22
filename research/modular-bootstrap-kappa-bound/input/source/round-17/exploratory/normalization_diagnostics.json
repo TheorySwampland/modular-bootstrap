@@ -1,0 +1,31 @@
+{
+  "status": "exploratory_only_NOT_interval_certificate",
+  "precision_digits": 90,
+  "samples": [
+    {
+      "t": "0.125",
+      "relative_spectral_normalization_difference": "0.0",
+      "four_spin_scalar_amplitude": "6.53323053981e-96"
+    },
+    {
+      "t": "0.5",
+      "relative_spectral_normalization_difference": "4.9090934653e-91",
+      "four_spin_scalar_amplitude": "1.40693756512e-94"
+    },
+    {
+      "t": "1.0",
+      "relative_spectral_normalization_difference": "2.45454673265e-91",
+      "four_spin_scalar_amplitude": "3.52259795939e-96"
+    },
+    {
+      "t": "3.0",
+      "relative_spectral_normalization_difference": "2.45454673265e-91",
+      "four_spin_scalar_amplitude": "3.10279443669e-92"
+    },
+    {
+      "t": "10.0",
+      "relative_spectral_normalization_difference": "9.8181869306e-91",
+      "four_spin_scalar_amplitude": "6.1461325763e-92"
+    }
+  ]
+}

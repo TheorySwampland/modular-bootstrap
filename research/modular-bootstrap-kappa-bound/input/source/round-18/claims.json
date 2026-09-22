@@ -1,0 +1,28 @@
+{
+  "round": 18,
+  "date": "2026-09-19",
+  "kappa_improved": false,
+  "kappa_explicit_inherited": "0.090169943749",
+  "kappa_open_endpoint_inherited": "(5*sqrt(5)-11)/2",
+  "new_results": [
+    "The even all-spin vector V_J(E)=(2(2piE)^3-9(2piE)^2+6(2piE))*exp(-2piE) is an exact positive-energy null vector, under complete canonical modularity.",
+    "Full and even shaped/Schur inverse norms are at least exp(4piB)/(2^61 B^10), B>=2.",
+    "The inherited shaped energy-evaluation estimate implies the full inverse upper bound 10^162 B^14 exp(25.134B), B>=10^6.",
+    "For full/even operators and their spinning Schur complements, the liminf linear-B inverse rate is >=4pi and the limsup is <=8pi; in particular their inverse logarithms are Theta(B).",
+    "Every exact local modular repair with polynomial continuous exterior output has amplification at least (2piE)^3 exp(2pi(B-E))/(2^13 B^6) for a unit scalar atom, 2<=E<B.",
+    "For the actual low-gap source and fixed 0<kappa<1, the thermal null functional's overlap has rate 4pi sqrt(kappa)-2pi kappa."
+  ],
+  "not_claimed": [
+    "a new positive integer modular spectrum or a larger feasible kappa",
+    "a sharp inverse coefficient between 4pi and 8pi",
+    "attainability of weighted repair coefficient 2pi",
+    "sharpness of the golden-ratio spectral gap endpoint",
+    "independent proof of the canonical modular completion or Gram theorem",
+    "a computed inverse matrix, cell moment, mass ceiling, or node"
+  ],
+  "arithmetic": {
+    "new_comparisons_each_precision": 44,
+    "precisions_bits": [128, 256],
+    "prior_replayed": "round16 scalar constant checker only, 44 comparisons"
+  }
+}

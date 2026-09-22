@@ -1,0 +1,38 @@
+{
+  "round": 4,
+  "date": "2026-09-17",
+  "files": {
+    "README.md": {
+      "bytes": 1434,
+      "sha256": "1b227e63aee1a7c989673fc92a574713b08d6737876e87223ad6aabc3c5f69eb"
+    },
+    "analysis.md": {
+      "bytes": 29744,
+      "sha256": "8ef320114daec1b96dea350beae8c4636c610939c895c529c488389d11528e19"
+    },
+    "higher-precision-replay.json": {
+      "bytes": 264,
+      "sha256": "cf452388583b49c4f6a7edbb7802c06a8dd84e7c7fc91e79bc51af6aae0af545"
+    },
+    "rational_intervals.py": {
+      "bytes": 3570,
+      "sha256": "4cad25ca92948361f967f733ed48e9de12e7c2a90323bb810c8273dc1cc9e2b1"
+    },
+    "replay-summary.json": {
+      "bytes": 1328,
+      "sha256": "8cc69139689a9c39cbc3e5b0241a8b5b3b59cc008361e0d4ce202db45d824234"
+    },
+    "verification.json": {
+      "bytes": 39486,
+      "sha256": "ecfee99cc4a52a9e71fcee0d3e65a80bc6b3a04a3e0005315cc2e3a218c0b4ae"
+    },
+    "verify_round4.py": {
+      "bytes": 11091,
+      "sha256": "ffff15e14509cab4932f039d51dedc5923783b6358294be87bc39568b9d432ee"
+    }
+  },
+  "previous_round_analysis_sha256": "f498b86d9c18c15c99ee48c34ad572111733ab33211876151db6671df7d6d2c3",
+  "previous_round_102_check_replay": "passed",
+  "repository_modified": false,
+  "spectrum_computed": false
+}

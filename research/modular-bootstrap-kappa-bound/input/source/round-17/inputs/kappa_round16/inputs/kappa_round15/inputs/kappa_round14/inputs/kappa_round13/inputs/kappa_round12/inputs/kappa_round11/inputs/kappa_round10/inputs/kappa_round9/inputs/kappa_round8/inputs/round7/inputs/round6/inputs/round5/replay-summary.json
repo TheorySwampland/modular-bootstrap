@@ -1,0 +1,8 @@
+{
+  "default_checks": 146,
+  "higher_precision_checks": 146,
+  "same_check_names_and_results": true,
+  "passed": true,
+  "prior_checks_replayed": 121,
+  "scope": "Arithmetic consistency and parameter inequalities only; analytic premises are documented dependencies."
+}

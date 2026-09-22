@@ -1,0 +1,25 @@
+{
+  "round": 14,
+  "kappa_improved": false,
+  "retained_explicit_kappa": "0.090169943749",
+  "retained_asymptotic_endpoint": "(5*sqrt(5)-11)/2",
+  "new_analytic_claims": [
+    "scalar canonical kernel Mellin factorization",
+    "scalar unitary involution",
+    "mixed-spin positive scalar range identity"
+  ],
+  "new_numerical_claim": {
+    "scope": "full scalar Hilbert space at B=2 only",
+    "lambda_min_lower": "0.0000000000168353181739",
+    "lambda_min_upper": "0.0000000000168353181744",
+    "inverse_norm_lower": "59398936785",
+    "inverse_norm_upper": "59398936787"
+  },
+  "not_claimed": [
+    "improved all-spin coercivity",
+    "improved weighted repair exponent",
+    "new spectrum",
+    "primitive all-spin Gram proof",
+    "sharp spectral upper bound"
+  ]
+}

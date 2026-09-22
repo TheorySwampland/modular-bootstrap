@@ -1,0 +1,46 @@
+{
+  "status": "conditional_parameter_inequalities_passed",
+  "precision_bits": 128,
+  "check_count": 146,
+  "failed": []
+}
+{
+  "examples": {
+    "original_cutoff": {
+      "kappa": "97/5000000",
+      "K0": 3100000000,
+      "b0": "194000",
+      "U": "611100",
+      "B_initial": "1222204",
+      "rho": "35",
+      "k_initial": 78172885,
+      "total_initial_error_bound": "exp(-550000)"
+    },
+    "delayed_cutoff": {
+      "kappa": "207/5000000",
+      "K0": 3100000000,
+      "b0": "414000",
+      "U": "1304100",
+      "B_initial": "7290004",
+      "rho": "14",
+      "k_initial": 114197197,
+      "total_initial_error_bound": "exp(-900000)"
+    }
+  },
+  "endpoints": {
+    "original_cutoff": {
+      "lower": "3314703543270624810107265361016127/170141183460469231731687303715884105728",
+      "upper": "6629407086541249620214530722032255/340282366920938463463374607431768211456",
+      "lower_decimal": 1.9482076448826196e-05,
+      "upper_decimal": 1.9482076448826196e-05
+    },
+    "delayed_cutoff": {
+      "lower": "14108365397593736242287746491676685/340282366920938463463374607431768211456",
+      "upper": "7054182698796868121143873245838343/170141183460469231731687303715884105728",
+      "lower_decimal": 4.1460759560520186e-05,
+      "upper_decimal": 4.1460759560520186e-05
+    }
+  }
+}
+
+Prior round: 121 checks replayed.

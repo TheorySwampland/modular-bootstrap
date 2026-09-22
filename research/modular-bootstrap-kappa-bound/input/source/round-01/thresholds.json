@@ -1,0 +1,61 @@
+{
+  "scope": "Endpoints of the explicitly stated sufficient exponential estimates, with fixed k=floor(sqrt(aU)), eta=1/8, H=exp(7sqrt(aE)), R0=5, CN=31. Not a necessary bound on the construction.",
+  "conditional_on_repository_analytic_lemmas": true,
+  "root_method": "Exact rational interval bisection, with pi/sqrt/log interval enclosures.",
+  "R_min_from_moment_inequality": {
+    "lower": "197.07459106680063440418",
+    "upper": "197.07459106680063440419"
+  },
+  "old_coarse_bracket_root_R1024": {
+    "lower": "0.000000000000000054747861767326544",
+    "upper": "0.000000000000000054747861767326545"
+  },
+  "new_roots": {
+    "R1024": {
+      "R": {
+        "lower": "1024.00000000000000000000",
+        "upper": "1024.00000000000000000000"
+      },
+      "induced_anchor_root": {
+        "lower": "0.00000000000013821156473109926",
+        "upper": "0.00000000000013821156473109927"
+      },
+      "direct_anchor_root": {
+        "lower": "0.00000000000016013140488220259",
+        "upper": "0.00000000000016013140488220260"
+      },
+      "active_constraint": "induced_anchor"
+    },
+    "R200": {
+      "R": {
+        "lower": "200.00000000000000000000",
+        "upper": "200.00000000000000000000"
+      },
+      "induced_anchor_root": {
+        "lower": "0.00000000000070377237563528257",
+        "upper": "0.00000000000070377237563528258"
+      },
+      "direct_anchor_root": {
+        "lower": "0.00000000000081689074848382633",
+        "upper": "0.00000000000081689074848382634"
+      },
+      "active_constraint": "induced_anchor"
+    },
+    "R_limit": {
+      "R": {
+        "lower": "197.07459106680063440418",
+        "upper": "197.07459106680063440419"
+      },
+      "induced_anchor_root": {
+        "lower": "0.00000000000071414714595038797",
+        "upper": "0.00000000000071414714595038798"
+      },
+      "direct_anchor_root": {
+        "lower": "0.00000000000082896114782790546",
+        "upper": "0.00000000000082896114782790547"
+      },
+      "active_constraint": "induced_anchor"
+    }
+  },
+  "supremum_not_endpoint_admissibility": "R must be strictly greater than R_min; the limiting value is not certified as attainable."
+}

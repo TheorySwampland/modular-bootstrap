@@ -1,0 +1,292 @@
+{
+  "input_archive": "conjecture_D_kappa_round8.zip",
+  "file_count": 57,
+  "all_byte_identical": true,
+  "files": [
+    {
+      "path": "inputs/kappa_round8/README.md",
+      "sha256": "542c0418e3fc7bc2b12205ddbd9f9709d84f65ef43e2d3ef5b338c3644fffd52",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/SELF_REVIEW.md",
+      "sha256": "4d0c1d9c570cf657012f4175afdc882a59b437005aeaa6000e585d25d8a9c0a7",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/analysis.md",
+      "sha256": "ca05971e63cbf2d174990398180c5292446d34949dcee92e983f5f093dd18a4b",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/dependency-preservation.json",
+      "sha256": "86b0e93429c6fbb444c235314872dc4bdea1a62bdfb2c6b94ca85febf243f06d",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/README.md",
+      "sha256": "41976484838a367309e70a5156b2510c9d8724b99a4422d4d21146477a0ba896",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/SELF_REVIEW.md",
+      "sha256": "74ed6c71965792d0a3771234d645f6d655235abdabcdaba7cb0daeba5d06053c",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/analysis.md",
+      "sha256": "6d6299542f44fee641031fc68bfe68f7692b80d8917a94f7d335c8f0c5442671",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/dependency-preservation.json",
+      "sha256": "cf39e0d91ea03cce322a923706e739dcd5c1a6e1241d6b54bdd5928ca5331cd4",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/final_verify_128.txt",
+      "sha256": "bb88f5f230bd9459fa7c01c15b397339ff573b932f0c7b85ee048d1e41deb1f4",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/final_verify_256.txt",
+      "sha256": "dd878be67ebb10fa163de30eb541bd6459dc99ad5ed2c285d90d51bba0a409fa",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/README.md",
+      "sha256": "9ee4a2fab92259241c294ca6171a3a8261e8e37654e2254ac899b8b97e7ce86a",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/SELF_REVIEW.md",
+      "sha256": "c391dc3b03a4622e8ee93f26bfe5ca80860b925e65cf3fbc737cb7b4b740bbc6",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/analysis.md",
+      "sha256": "f3a2ad0eb1c9f78770b93f4444a2278184b24d121a3fa55a4eb4494a2acd8a50",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/dependency-preservation.json",
+      "sha256": "65642d031b28bc2107174274ab1f5f99598e46cc4157b6f5bcddb2b272d55a1a",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/README.md",
+      "sha256": "7159296282644a6d4a7930d3dafa0bd29b5ff8e2ab96119526c2bd11e5b76e13",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/REVIEW.md",
+      "sha256": "0fe5d0c3a19c31540781b8d1db828e956613da60b99bfa9b3dc55dd30e071299",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/analysis.md",
+      "sha256": "e4e91bd8331d22f26e46bf1c7e5543b87da28a38bcfb0e842e77881e679d86dc",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/inputs/round4/analysis.md",
+      "sha256": "8ef320114daec1b96dea350beae8c4636c610939c895c529c488389d11528e19",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/inputs/round4/rational_intervals.py",
+      "sha256": "4cad25ca92948361f967f733ed48e9de12e7c2a90323bb810c8273dc1cc9e2b1",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/inputs/round4/verification.json",
+      "sha256": "ecfee99cc4a52a9e71fcee0d3e65a80bc6b3a04a3e0005315cc2e3a218c0b4ae",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/inputs/round4/verify_round4.py",
+      "sha256": "ffff15e14509cab4932f039d51dedc5923783b6358294be87bc39568b9d432ee",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/manifest.json",
+      "sha256": "cb8d5303961ac62d28375ee8d94869c3167fe6c081ee7ce53c98480c721f5424",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/prior-replay.json",
+      "sha256": "8cc69139689a9c39cbc3e5b0241a8b5b3b59cc008361e0d4ce202db45d824234",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/rational_intervals.py",
+      "sha256": "4cad25ca92948361f967f733ed48e9de12e7c2a90323bb810c8273dc1cc9e2b1",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/replay-summary.json",
+      "sha256": "bacac6b46b9f64a7f6e21c5c1490af21dcf3eb3ab867b67666ddc45e6ea3e62f",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/verification.json",
+      "sha256": "47502427664380b0c127bd02fa003089dacc9525783dd17a6798b9fdfb858d14",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/verification_256.json",
+      "sha256": "5ab5feb25c36871b378724b95601beb6d475af3ede7026f4e00182f97f1d0f5c",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/verify_round5.py",
+      "sha256": "dc792bbeddaa8f8ce67ea206b87ee17298c5495ab3bbbb8cde098fdd519b8095",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/manifest.json",
+      "sha256": "ea54926189b2b85b53068ac5de0a57c55f313200656e1f8bdf7d09147b3be9ca",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/prior-replay.txt",
+      "sha256": "bb8a982ea200fa0b286969214a4d262303c28bcbc53aa86941ae47253f1e3ad1",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/rational_intervals.py",
+      "sha256": "4cad25ca92948361f967f733ed48e9de12e7c2a90323bb810c8273dc1cc9e2b1",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/recheck_128.txt",
+      "sha256": "9f16944b722fa81237a9b2cfa36b9a6019ad352167646069ea2fd85d0bd060b9",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/recheck_256.txt",
+      "sha256": "313f92492ce46f9c8ac8546341fce261b6e157b2ca99b2421080113c8492fdcb",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/run_128.txt",
+      "sha256": "9f16944b722fa81237a9b2cfa36b9a6019ad352167646069ea2fd85d0bd060b9",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/run_256.txt",
+      "sha256": "313f92492ce46f9c8ac8546341fce261b6e157b2ca99b2421080113c8492fdcb",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/verification.json",
+      "sha256": "65163497e5dd2670ebcb39816d6d50d566439d19bffc04f0a4944d72748791a7",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/verification_256.json",
+      "sha256": "2a96531fa8c8955d328ec1eda36bd63cce2edf04c81e5c87d0252a8b1336d89b",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/verify_round6.py",
+      "sha256": "9486dd26cc7bcc02abcab5f081bb013346f891c566ba9e0ec6d7c417191c7125",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/manifest.json",
+      "sha256": "25c3d35b6a0732eaf51fc1b0148362debd79344667aff26022144d99490a7eb6",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/prior-replay.txt",
+      "sha256": "9f16944b722fa81237a9b2cfa36b9a6019ad352167646069ea2fd85d0bd060b9",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/rational_intervals.py",
+      "sha256": "4cad25ca92948361f967f733ed48e9de12e7c2a90323bb810c8273dc1cc9e2b1",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/replay_128.txt",
+      "sha256": "bb88f5f230bd9459fa7c01c15b397339ff573b932f0c7b85ee048d1e41deb1f4",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/replay_256.txt",
+      "sha256": "dd878be67ebb10fa163de30eb541bd6459dc99ad5ed2c285d90d51bba0a409fa",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/run_256.txt",
+      "sha256": "dd878be67ebb10fa163de30eb541bd6459dc99ad5ed2c285d90d51bba0a409fa",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/verification.json",
+      "sha256": "c5610be2554b442c0e682350f6675e16ce30964f12f1f39c128279c4c90ee70c",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/verification_256.json",
+      "sha256": "f10685d7d9fb3a8d435f4e9d53e7e67f612940c244070938fa58f883bba610e2",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/verify_round7.py",
+      "sha256": "8ee53588bd7daf417a0d8151afb5ec12281fb3f722ac3b77995a393af5949284",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/manifest.json",
+      "sha256": "13a8b464d4c869338dc7b15ecf6c20a07e1fda29da72ac7d7828f9f663ed6d9a",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/prior-replay.json",
+      "sha256": "a3f1ecab61f67478e7579612e4b8377fc3163cab6a8321f713635bc35e4d6735",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/rational_intervals.py",
+      "sha256": "4cad25ca92948361f967f733ed48e9de12e7c2a90323bb810c8273dc1cc9e2b1",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/recheck_128.txt",
+      "sha256": "467e05689d9defa01e72b154f175b428fe8f5d162d744f6578179964a9c8e993",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/recheck_256.txt",
+      "sha256": "fe68194cae32f9524cbc49731ec06d812b6d06ca0c820afbc649b3b1835afd0b",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/run_128.txt",
+      "sha256": "467e05689d9defa01e72b154f175b428fe8f5d162d744f6578179964a9c8e993",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/run_256.txt",
+      "sha256": "fe68194cae32f9524cbc49731ec06d812b6d06ca0c820afbc649b3b1835afd0b",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/verification.json",
+      "sha256": "64d1e60668a7f0c5a56955a6356d8b61c266e9e5bbd768ad0681f7fa06e5e1a8",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/verification_256.json",
+      "sha256": "49b65539eb21456786dabd997709778d5d216a887263a7168b8d3267c9680dbd",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/kappa_round8/verify_round8.py",
+      "sha256": "1414721b6d144da74b18e032c4bebf108b9eafaa64fb061a4f697143f1d04edc",
+      "byte_identical": true
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "status": "all_parameter_inequalities_verified",
+  "scope": "Numerical inequalities under the cited analytic premises; not a spectrum or a formal proof of the underlying analytic theorems.",
+  "parameters": {
+    "kappa": "1/500000000000",
+    "K": "620000000000",
+    "a": "2000000000000",
+    "b": "4",
+    "R0": "4",
+    "R": "64",
+    "C_N": "14",
+    "eta": "1/8",
+    "tau0": "1/64",
+    "K_star": "1500000",
+    "c_budget": "1/64",
+    "T": "16",
+    "U": "256",
+    "W": "257",
+    "B0": "516",
+    "k_initial": "22627416",
+    "preselected_kappa_envelope": "9/4000000000000",
+    "certified_rational_range_inner_endpoint": "27/12500000000000"
+  },
+  "check_count": 47,
+  "checks": {
+    "a_identity": true,
+    "b_identity": true,
+    "kappa_in_preselected_envelope": true,
+    "a_at_least_100": true,
+    "b_at_least_2": true,
+    "T_at_least_10": true,
+    "R0_greater_than_3": true,
+    "R_at_least_16_R0": true,
+    "b_less_than_a_over_100": true,
+    "ellipse_small_energy": true,
+    "rho_at_least_two": true,
+    "U_less_than_a": true,
+    "uniform_reference_margin_above_one_half": true,
+    "negative_mass_exponent_vacuum": true,
+    "negative_mass_exponent_repair": true,
+    "moment_exponent_margin": true,
+    "reference_vacuum_finite": true,
+    "reference_repair_finite": true,
+    "initial_selector_reserve": true,
+    "initial_negative_mass_reserve": true,
+    "uniform_tail_positivity": true,
+    "uniform_tail_selector_reserve": true,
+    "raw_asymptotic_margin": true,
+    "raw_finite_budget_direct": true,
+    "raw_finite_budget_uniform": true,
+    "raw_scaling_coefficient": true,
+    "inverse_asymptotic_margin": true,
+    "inverse_finite_budget_direct": true,
+    "inverse_finite_budget_uniform": true,
+    "inverse_scaling_coefficient": true,
+    "induced_anchor_asymptotic_margin": true,
+    "induced_anchor_finite_budget_direct": true,
+    "induced_anchor_finite_budget_uniform": true,
+    "induced_anchor_scaling_coefficient": true,
+    "direct_anchor_asymptotic_margin": true,
+    "direct_anchor_finite_budget_direct": true,
+    "direct_anchor_finite_budget_uniform": true,
+    "direct_anchor_scaling_coefficient": true,
+    "reference_vacuum_scaling_coefficient": true,
+    "reference_repair_scaling_coefficient": true,
+    "initial_reserve_scaling_coefficient": true,
+    "negative_reserve_scaling_coefficient": true,
+    "tail_positivity_scaling_coefficient": true,
+    "tail_reserve_scaling_coefficient": true,
+    "direct_anchor_dominance_on_envelope": true,
+    "certified_rational_range_endpoint_2_16e_minus_12": true,
+    "rational_range_endpoint_inside_envelope": true
+  },
+  "interval_results": {
+    "uniform_reference_margin_above_one_half": {
+      "lower_decimal": 0.875629385640827,
+      "upper_decimal": 0.875629385640827,
+      "strict_lower_comparison": "1/2",
+      "passed_exact_rational_comparison": true
+    },
+    "negative_mass_exponent_vacuum": {
+      "lower_decimal": 0.6713511855249013,
+      "upper_decimal": 0.6713511855249013,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "negative_mass_exponent_repair": {
+      "lower_decimal": 0.875629385640827,
+      "upper_decimal": 0.875629385640827,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "moment_exponent_margin": {
+      "lower_decimal": 0.458240530771945,
+      "upper_decimal": 0.458240530771945,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "reference_vacuum_finite": {
+      "lower_decimal": 4040571.4568328382,
+      "upper_decimal": 4040571.4568328382,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "reference_repair_finite": {
+      "lower_decimal": 1414182.4656160763,
+      "upper_decimal": 1414182.4656160763,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "initial_selector_reserve": {
+      "lower_decimal": 49966685.23185132,
+      "upper_decimal": 49966685.23185132,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "initial_negative_mass_reserve": {
+      "lower_decimal": 10368697.261266366,
+      "upper_decimal": 10368697.261266366,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "uniform_tail_positivity": {
+      "lower_decimal": 2828154.390310397,
+      "upper_decimal": 2828154.390310397,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "uniform_tail_selector_reserve": {
+      "lower_decimal": 45254339.86970724,
+      "upper_decimal": 45254339.86970724,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "raw_asymptotic_margin": {
+      "lower_decimal": 5.466696541387181,
+      "upper_decimal": 5.466696541387181,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "raw_finite_budget_direct": {
+      "lower_decimal": 123873525.86253065,
+      "upper_decimal": 123873525.86253065,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "raw_finite_budget_uniform": {
+      "lower_decimal": 123078420.6784729,
+      "upper_decimal": 123078420.6784729,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "raw_scaling_coefficient": {
+      "lower_decimal": 123697222.2433255,
+      "upper_decimal": 123697222.2433255,
+      "strict_lower_comparison": "4",
+      "passed_exact_rational_comparison": true
+    },
+    "inverse_asymptotic_margin": {
+      "lower_decimal": 4.310028239284976,
+      "upper_decimal": 4.310028239284976,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "inverse_finite_budget_direct": {
+      "lower_decimal": 97496642.71456091,
+      "upper_decimal": 97496642.71456091,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "inverse_finite_budget_uniform": {
+      "lower_decimal": 96701537.53050317,
+      "upper_decimal": 96701537.53050317,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "inverse_scaling_coefficient": {
+      "lower_decimal": 97524806.2433255,
+      "upper_decimal": 97524806.2433255,
+      "strict_lower_comparison": "4",
+      "passed_exact_rational_comparison": true
+    },
+    "induced_anchor_asymptotic_margin": {
+      "lower_decimal": 0.25718632594465873,
+      "upper_decimal": 0.25718632594465873,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "induced_anchor_finite_budget_direct": {
+      "lower_decimal": 5074850.714560909,
+      "upper_decimal": 5074850.714560909,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "induced_anchor_finite_budget_uniform": {
+      "lower_decimal": 4279745.5305031715,
+      "upper_decimal": 4279745.5305031715,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "induced_anchor_scaling_coefficient": {
+      "lower_decimal": 5819462.243325501,
+      "upper_decimal": 5819462.243325501,
+      "strict_lower_comparison": "4",
+      "passed_exact_rational_comparison": true
+    },
+    "direct_anchor_asymptotic_margin": {
+      "lower_decimal": 1.1698051181570595,
+      "upper_decimal": 1.1698051181570595,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "direct_anchor_finite_budget_direct": {
+      "lower_decimal": 25523244.073876493,
+      "upper_decimal": 25523244.073876493,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "direct_anchor_finite_budget_uniform": {
+      "lower_decimal": 24366407.15550287,
+      "upper_decimal": 24366407.15550287,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "direct_anchor_scaling_coefficient": {
+      "lower_decimal": 26469668.21489879,
+      "upper_decimal": 26469668.21489879,
+      "strict_lower_comparison": "4",
+      "passed_exact_rational_comparison": true
+    },
+    "reference_vacuum_scaling_coefficient": {
+      "lower_decimal": 4040610.178208843,
+      "upper_decimal": 4040610.178208843,
+      "strict_lower_comparison": "2",
+      "passed_exact_rational_comparison": true
+    },
+    "reference_repair_scaling_coefficient": {
+      "lower_decimal": 1414213.562373095,
+      "upper_decimal": 1414213.562373095,
+      "strict_lower_comparison": "3/2",
+      "passed_exact_rational_comparison": true
+    },
+    "initial_reserve_scaling_coefficient": {
+      "lower_decimal": 49966779.32159434,
+      "upper_decimal": 49966779.32159434,
+      "strict_lower_comparison": "5",
+      "passed_exact_rational_comparison": true
+    },
+    "negative_reserve_scaling_coefficient": {
+      "lower_decimal": 10368799.575147683,
+      "upper_decimal": 10368799.575147683,
+      "strict_lower_comparison": "6",
+      "passed_exact_rational_comparison": true
+    },
+    "tail_positivity_scaling_coefficient": {
+      "lower_decimal": 2828427.12474619,
+      "upper_decimal": 2828427.12474619,
+      "strict_lower_comparison": "6",
+      "passed_exact_rational_comparison": true
+    },
+    "tail_reserve_scaling_coefficient": {
+      "lower_decimal": 45254833.99593904,
+      "upper_decimal": 45254833.99593904,
+      "strict_lower_comparison": "12",
+      "passed_exact_rational_comparison": true
+    },
+    "direct_anchor_dominance_on_envelope": {
+      "lower_decimal": 0.7192410633883347,
+      "upper_decimal": 0.7192410633883347,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    },
+    "certified_rational_range_endpoint_2_16e_minus_12": {
+      "lower_decimal": 0.01175436222849309,
+      "upper_decimal": 0.01175436222849309,
+      "strict_lower_comparison": "0",
+      "passed_exact_rational_comparison": true
+    }
+  },
+  "log_error_bounds": {
+    "raw": {
+      "direct_upper_decimal": -123873529.32826655,
+      "uniform_upper_decimal": -123078424.1442088
+    },
+    "inverse": {
+      "direct_upper_decimal": -97496646.18029681,
+      "uniform_upper_decimal": -96701540.99623908
+    },
+    "induced_anchor": {
+      "direct_upper_decimal": -5074854.180296812,
+      "uniform_upper_decimal": -4279748.9962390745
+    },
+    "direct_anchor": {
+      "direct_upper_decimal": -25523247.539612398,
+      "uniform_upper_decimal": -24366410.621238776
+    }
+  },
+  "underlying_analytic_theorems_formally_verified": false,
+  "spectrum_computed": false
+}

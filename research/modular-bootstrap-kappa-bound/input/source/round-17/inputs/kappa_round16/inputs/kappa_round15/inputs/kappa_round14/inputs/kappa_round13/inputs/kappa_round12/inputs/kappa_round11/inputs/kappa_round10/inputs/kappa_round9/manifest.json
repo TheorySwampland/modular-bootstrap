@@ -1,0 +1,340 @@
+{
+  "description": "Round-9 source and evidence hashes; hashes do not certify analytical theorems.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2049,
+      "sha256": "5d386af7d1fbd397e30a6f513b85467cf2bf08d8aca2554869bfee5610b1a4ca"
+    },
+    {
+      "path": "REVIEW.md",
+      "bytes": 3341,
+      "sha256": "b2f34dfdc3c4d895a6cccca4ae5e78d118b36ed076831e67c827dc4a4a592c42"
+    },
+    {
+      "path": "analysis.md",
+      "bytes": 24777,
+      "sha256": "ee1fad910a7ed7f53364c147306ed22d9a4ce383a01326e3da80aa5dad9b6a76"
+    },
+    {
+      "path": "dependency-preservation.json",
+      "bytes": 11616,
+      "sha256": "78b81f4e9960097316bc4b57710fd8ea528b79dcf928f5a89362742cf4e587bb"
+    },
+    {
+      "path": "final-verify-128.txt",
+      "bytes": 3610,
+      "sha256": "c54b3c69ef71dfe55ee5942f2663c202771b58b9ba46c57bd95a8247f3f442fb"
+    },
+    {
+      "path": "final-verify-256.txt",
+      "bytes": 4693,
+      "sha256": "e64ae233592da9afc695e3b55b1b7806d1529f90ed28a0437dca83ac3e37b591"
+    },
+    {
+      "path": "inputs/kappa_round8/README.md",
+      "bytes": 1366,
+      "sha256": "542c0418e3fc7bc2b12205ddbd9f9709d84f65ef43e2d3ef5b338c3644fffd52"
+    },
+    {
+      "path": "inputs/kappa_round8/SELF_REVIEW.md",
+      "bytes": 3811,
+      "sha256": "4d0c1d9c570cf657012f4175afdc882a59b437005aeaa6000e585d25d8a9c0a7"
+    },
+    {
+      "path": "inputs/kappa_round8/analysis.md",
+      "bytes": 28524,
+      "sha256": "ca05971e63cbf2d174990398180c5292446d34949dcee92e983f5f093dd18a4b"
+    },
+    {
+      "path": "inputs/kappa_round8/dependency-preservation.json",
+      "bytes": 12244,
+      "sha256": "86b0e93429c6fbb444c235314872dc4bdea1a62bdfb2c6b94ca85febf243f06d"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/README.md",
+      "bytes": 1146,
+      "sha256": "41976484838a367309e70a5156b2510c9d8724b99a4422d4d21146477a0ba896"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/SELF_REVIEW.md",
+      "bytes": 3208,
+      "sha256": "74ed6c71965792d0a3771234d645f6d655235abdabcdaba7cb0daeba5d06053c"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/analysis.md",
+      "bytes": 33000,
+      "sha256": "6d6299542f44fee641031fc68bfe68f7692b80d8917a94f7d335c8f0c5442671"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/dependency-preservation.json",
+      "bytes": 4678,
+      "sha256": "cf39e0d91ea03cce322a923706e739dcd5c1a6e1241d6b54bdd5928ca5331cd4"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/final_verify_128.txt",
+      "bytes": 1046,
+      "sha256": "bb88f5f230bd9459fa7c01c15b397339ff573b932f0c7b85ee048d1e41deb1f4"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/final_verify_256.txt",
+      "bytes": 1354,
+      "sha256": "dd878be67ebb10fa163de30eb541bd6459dc99ad5ed2c285d90d51bba0a409fa"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/README.md",
+      "bytes": 1993,
+      "sha256": "9ee4a2fab92259241c294ca6171a3a8261e8e37654e2254ac899b8b97e7ce86a"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/SELF_REVIEW.md",
+      "bytes": 2879,
+      "sha256": "c391dc3b03a4622e8ee93f26bfe5ca80860b925e65cf3fbc737cb7b4b740bbc6"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/analysis.md",
+      "bytes": 28672,
+      "sha256": "f3a2ad0eb1c9f78770b93f4444a2278184b24d121a3fa55a4eb4494a2acd8a50"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/dependency-preservation.json",
+      "bytes": 141,
+      "sha256": "65642d031b28bc2107174274ab1f5f99598e46cc4157b6f5bcddb2b272d55a1a"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/README.md",
+      "bytes": 1222,
+      "sha256": "7159296282644a6d4a7930d3dafa0bd29b5ff8e2ab96119526c2bd11e5b76e13"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/REVIEW.md",
+      "bytes": 2905,
+      "sha256": "0fe5d0c3a19c31540781b8d1db828e956613da60b99bfa9b3dc55dd30e071299"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/analysis.md",
+      "bytes": 26692,
+      "sha256": "e4e91bd8331d22f26e46bf1c7e5543b87da28a38bcfb0e842e77881e679d86dc"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/inputs/round4/analysis.md",
+      "bytes": 29744,
+      "sha256": "8ef320114daec1b96dea350beae8c4636c610939c895c529c488389d11528e19"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/inputs/round4/rational_intervals.py",
+      "bytes": 3570,
+      "sha256": "4cad25ca92948361f967f733ed48e9de12e7c2a90323bb810c8273dc1cc9e2b1"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/inputs/round4/verification.json",
+      "bytes": 39486,
+      "sha256": "ecfee99cc4a52a9e71fcee0d3e65a80bc6b3a04a3e0005315cc2e3a218c0b4ae"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/inputs/round4/verify_round4.py",
+      "bytes": 11091,
+      "sha256": "ffff15e14509cab4932f039d51dedc5923783b6358294be87bc39568b9d432ee"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/prior-replay.json",
+      "bytes": 1328,
+      "sha256": "8cc69139689a9c39cbc3e5b0241a8b5b3b59cc008361e0d4ce202db45d824234"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/rational_intervals.py",
+      "bytes": 3570,
+      "sha256": "4cad25ca92948361f967f733ed48e9de12e7c2a90323bb810c8273dc1cc9e2b1"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/replay-summary.json",
+      "bytes": 269,
+      "sha256": "bacac6b46b9f64a7f6e21c5c1490af21dcf3eb3ab867b67666ddc45e6ea3e62f"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/verification.json",
+      "bytes": 61348,
+      "sha256": "47502427664380b0c127bd02fa003089dacc9525783dd17a6798b9fdfb858d14"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/verification_256.json",
+      "bytes": 84183,
+      "sha256": "5ab5feb25c36871b378724b95601beb6d475af3ede7026f4e00182f97f1d0f5c"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/verify_round5.py",
+      "bytes": 12466,
+      "sha256": "dc792bbeddaa8f8ce67ea206b87ee17298c5495ab3bbbb8cde098fdd519b8095"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/prior-replay.txt",
+      "bytes": 1338,
+      "sha256": "bb8a982ea200fa0b286969214a4d262303c28bcbc53aa86941ae47253f1e3ad1"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/rational_intervals.py",
+      "bytes": 3570,
+      "sha256": "4cad25ca92948361f967f733ed48e9de12e7c2a90323bb810c8273dc1cc9e2b1"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/recheck_128.txt",
+      "bytes": 2120,
+      "sha256": "9f16944b722fa81237a9b2cfa36b9a6019ad352167646069ea2fd85d0bd060b9"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/recheck_256.txt",
+      "bytes": 2738,
+      "sha256": "313f92492ce46f9c8ac8546341fce261b6e157b2ca99b2421080113c8492fdcb"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/run_128.txt",
+      "bytes": 2120,
+      "sha256": "9f16944b722fa81237a9b2cfa36b9a6019ad352167646069ea2fd85d0bd060b9"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/run_256.txt",
+      "bytes": 2738,
+      "sha256": "313f92492ce46f9c8ac8546341fce261b6e157b2ca99b2421080113c8492fdcb"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/verification.json",
+      "bytes": 76109,
+      "sha256": "65163497e5dd2670ebcb39816d6d50d566439d19bffc04f0a4944d72748791a7"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/verification_256.json",
+      "bytes": 104988,
+      "sha256": "2a96531fa8c8955d328ec1eda36bd63cce2edf04c81e5c87d0252a8b1336d89b"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/inputs/round6/verify_round6.py",
+      "bytes": 13420,
+      "sha256": "9486dd26cc7bcc02abcab5f081bb013346f891c566ba9e0ec6d7c417191c7125"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/prior-replay.txt",
+      "bytes": 2120,
+      "sha256": "9f16944b722fa81237a9b2cfa36b9a6019ad352167646069ea2fd85d0bd060b9"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/rational_intervals.py",
+      "bytes": 3570,
+      "sha256": "4cad25ca92948361f967f733ed48e9de12e7c2a90323bb810c8273dc1cc9e2b1"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/replay_128.txt",
+      "bytes": 1046,
+      "sha256": "bb88f5f230bd9459fa7c01c15b397339ff573b932f0c7b85ee048d1e41deb1f4"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/replay_256.txt",
+      "bytes": 1354,
+      "sha256": "dd878be67ebb10fa163de30eb541bd6459dc99ad5ed2c285d90d51bba0a409fa"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/run_256.txt",
+      "bytes": 1354,
+      "sha256": "dd878be67ebb10fa163de30eb541bd6459dc99ad5ed2c285d90d51bba0a409fa"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/verification.json",
+      "bytes": 71231,
+      "sha256": "c5610be2554b442c0e682350f6675e16ce30964f12f1f39c128279c4c90ee70c"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/verification_256.json",
+      "bytes": 97850,
+      "sha256": "f10685d7d9fb3a8d435f4e9d53e7e67f612940c244070938fa58f883bba610e2"
+    },
+    {
+      "path": "inputs/kappa_round8/inputs/round7/verify_round7.py",
+      "bytes": 14432,
+      "sha256": "8ee53588bd7daf417a0d8151afb5ec12281fb3f722ac3b77995a393af5949284"
+    },
+    {
+      "path": "inputs/kappa_round8/prior-replay.json",
+      "bytes": 7086,
+      "sha256": "a3f1ecab61f67478e7579612e4b8377fc3163cab6a8321f713635bc35e4d6735"
+    },
+    {
+      "path": "inputs/kappa_round8/rational_intervals.py",
+      "bytes": 3570,
+      "sha256": "4cad25ca92948361f967f733ed48e9de12e7c2a90323bb810c8273dc1cc9e2b1"
+    },
+    {
+      "path": "inputs/kappa_round8/recheck_128.txt",
+      "bytes": 2920,
+      "sha256": "467e05689d9defa01e72b154f175b428fe8f5d162d744f6578179964a9c8e993"
+    },
+    {
+      "path": "inputs/kappa_round8/recheck_256.txt",
+      "bytes": 3842,
+      "sha256": "fe68194cae32f9524cbc49731ec06d812b6d06ca0c820afbc649b3b1835afd0b"
+    },
+    {
+      "path": "inputs/kappa_round8/run_128.txt",
+      "bytes": 2920,
+      "sha256": "467e05689d9defa01e72b154f175b428fe8f5d162d744f6578179964a9c8e993"
+    },
+    {
+      "path": "inputs/kappa_round8/run_256.txt",
+      "bytes": 3842,
+      "sha256": "fe68194cae32f9524cbc49731ec06d812b6d06ca0c820afbc649b3b1835afd0b"
+    },
+    {
+      "path": "inputs/kappa_round8/verification.json",
+      "bytes": 41484,
+      "sha256": "64d1e60668a7f0c5a56955a6356d8b61c266e9e5bbd768ad0681f7fa06e5e1a8"
+    },
+    {
+      "path": "inputs/kappa_round8/verification_256.json",
+      "bytes": 56778,
+      "sha256": "49b65539eb21456786dabd997709778d5d216a887263a7168b8d3267c9680dbd"
+    },
+    {
+      "path": "inputs/kappa_round8/verify_round8.py",
+      "bytes": 15350,
+      "sha256": "1414721b6d144da74b18e032c4bebf108b9eafaa64fb061a4f697143f1d04edc"
+    },
+    {
+      "path": "prior-replay.json",
+      "bytes": 3266,
+      "sha256": "fafe2b3e2037dcb7f8955717cc077152c4f593e9aeea955ba9afece358132371"
+    },
+    {
+      "path": "prior-replay.txt",
+      "bytes": 2920,
+      "sha256": "467e05689d9defa01e72b154f175b428fe8f5d162d744f6578179964a9c8e993"
+    },
+    {
+      "path": "rational_intervals.py",
+      "bytes": 3570,
+      "sha256": "4cad25ca92948361f967f733ed48e9de12e7c2a90323bb810c8273dc1cc9e2b1"
+    },
+    {
+      "path": "run128.txt",
+      "bytes": 3610,
+      "sha256": "c54b3c69ef71dfe55ee5942f2663c202771b58b9ba46c57bd95a8247f3f442fb"
+    },
+    {
+      "path": "run256.txt",
+      "bytes": 4693,
+      "sha256": "e64ae233592da9afc695e3b55b1b7806d1529f90ed28a0437dca83ac3e37b591"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 24497,
+      "sha256": "36621791780b425e8ed0d160b855c3740ab0959efd96101fe3fc8cea6dd22752"
+    },
+    {
+      "path": "verification_256.json",
+      "bytes": 33598,
+      "sha256": "df2c1c03411a3927d1e22580cba04e904f0eb6af66a4e46214e235a2add5e435"
+    },
+    {
+      "path": "verify_round9.py",
+      "bytes": 11810,
+      "sha256": "60b91cea5d98c977e54c4936ccab9ce8aaed2ce390e2e7d03515503c4d3b72df"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "status": "conditional_numerical_inequalities_passed",
+  "checks": 124,
+  "failed": [],
+  "gap_log_upper_display": -21080.34584574257,
+  "fixed_endpoint_display": 0.09016994374917535
+}

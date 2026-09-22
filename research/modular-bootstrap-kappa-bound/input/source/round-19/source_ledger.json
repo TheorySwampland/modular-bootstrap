@@ -1,0 +1,33 @@
+{
+  "date": "2026-09-19",
+  "repository": "chimingchang/modular-bootstrap",
+  "head_checked": "67b6f5bd1149bdbed1b7e11facae7907c9073142",
+  "live_reads": [
+    "commits/main",
+    "research/conjecture-d/kappa-zero-2026-09-16/half-open-cells.md"
+  ],
+  "analytical_inputs": [
+    {
+      "source": "inputs/round10/analysis.md",
+      "sections": "3--6",
+      "use": "Rectangular common-strip inverse/normalization, analytic growth and full exterior estimates."
+    },
+    {
+      "source": "inputs/round13/analysis.md",
+      "sections": "2--3, 7",
+      "use": "Critical positive-background bound, weighted positive moments, reserve, old finite gap fixture."
+    },
+    {
+      "source": "inputs/no_theta_half_open_kappa_comparison.zip",
+      "sections": "comparison.md \u00a7\u00a72--6",
+      "use": "Lattice-free initialization, six-anchor bound, half-open selector portability, exact first scalar."
+    },
+    {
+      "source": "inputs/round18/analysis.md",
+      "sections": "0, 3--5",
+      "use": "Scope of the full-inverse lower obstruction; not a new theorem or replay here."
+    }
+  ],
+  "external_primary_reference": "https://dlmf.nist.gov/18.5#E1",
+  "write_actions": "None. No repository or adopted spectrum modified."
+}

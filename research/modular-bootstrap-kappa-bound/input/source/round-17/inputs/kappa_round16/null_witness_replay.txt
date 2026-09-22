@@ -1,0 +1,2 @@
+Passed 11 exact elementary comparisons.
+upper bound on lambda_min, hence lower bound on inverse norm; NOT lower coercivity

@@ -1,0 +1,3 @@
+Passed 120 exact comparisons.
+Rayleigh interval: 1.6835318174384635e-11 1.6835318174384635e-11
+No new kappa or all-spin inverse upper bound claimed.

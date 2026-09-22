@@ -1,0 +1,11 @@
+{
+  "repository": "chimingchang/modular-bootstrap",
+  "commit": "67b6f5bd1149bdbed1b7e11facae7907c9073142",
+  "read_sources": {
+    "paper/README.md": "3ec6a4ce075487f01801639c7502d167b6bde713",
+    "research/conjecture-d/kappa-zero-2026-09-16/anchor-only-initialization.md": "d30473150704bc155eba497577ed6d5d619093c8",
+    "research/conjecture-d/kappa-zero-2026-09-16/half-open-cells.md": "28958ebd7a9ac3ac4bcc8f04a03a310abced6353"
+  },
+  "prior_archive_sha256": "9324c05e666d0cc47046fac2b3004114875fcd36d4de1e52257ef9577c1d88df",
+  "scope": "Conditional parameter-portability comparison; no new optimality, spectrum, or repository write."
+}

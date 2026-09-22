@@ -1,0 +1,23 @@
+{
+  "selected_replays": [
+    {
+      "round": 10,
+      "command": "python -B verify_round10.py --verify",
+      "exit_code": 0,
+      "elapsed_seconds": 0.663,
+      "files_unchanged": true,
+      "full_recursive_replay": false,
+      "log_file": "round10_replay.txt"
+    },
+    {
+      "round": 13,
+      "command": "python -B verify_round13.py --verify",
+      "exit_code": 0,
+      "elapsed_seconds": 0.729,
+      "files_unchanged": true,
+      "full_recursive_replay": false,
+      "log_file": "round13_replay.txt"
+    }
+  ],
+  "statement": "Only these selected numerical certificates were replayed; no full-history replay or analytic validation is claimed."
+}

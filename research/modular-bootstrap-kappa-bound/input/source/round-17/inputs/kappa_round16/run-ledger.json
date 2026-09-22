@@ -1,0 +1,20 @@
+{
+  "round16": {
+    "128_bits": {
+      "regenerated": true,
+      "verified": true,
+      "passed": 44
+    },
+    "256_bits": {
+      "regenerated": true,
+      "verified": true,
+      "passed": 44
+    }
+  },
+  "prior_replays": [
+    "null_witness_replay.txt",
+    "scalar_B2_replay.txt"
+  ],
+  "inheritance_identical_files": 187,
+  "all_older_verifiers_replayed": false
+}

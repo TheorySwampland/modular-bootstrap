@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "check_count": 121,
+  "constants": {
+    "B_min": 10000,
+    "CH": 28,
+    "CM": 29,
+    "CI": 184,
+    "psi": 92,
+    "theta": 123,
+    "theta_halfmoment": 124,
+    "anchor_induced": 125,
+    "anchor_direct": 93,
+    "inverse_term": 32,
+    "induced_term": 155,
+    "direct_term": 123,
+    "reference": 157
+  },
+  "parameters": {
+    "kappa": "57/25000000",
+    "envelope": "23/10000000",
+    "K0": "3100000000",
+    "a0": "10000000000",
+    "b0": "22800",
+    "R0": "17/5",
+    "R": "7/2",
+    "t": "2/3",
+    "T": "77520",
+    "U": "79800",
+    "W": "79801",
+    "B0": "159604",
+    "k_initial": "28248893",
+    "K_star": "1500000",
+    "c_budget": "1/64"
+  },
+  "error_bounds": {
+    "raw": {
+      "direct_log_upper": -24841066.11232143,
+      "uniform_log_upper": -24837908.799948018
+    },
+    "inverse": {
+      "direct_log_upper": -19733742.96435169,
+      "uniform_log_upper": -19730585.651978284
+    },
+    "induced_anchor": {
+      "direct_log_upper": -102450.96435169256,
+      "uniform_log_upper": -99293.65197828287
+    },
+    "direct_anchor": {
+      "direct_log_upper": -121045962.16672125,
+      "uniform_log_upper": -121041353.30038515
+    }
+  },
+  "endpoint_bracket": {
+    "lower": "1144415690724949/500000000000000000000",
+    "upper": "22888313814499/10000000000000000000"
+  }
+}

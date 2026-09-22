@@ -1,0 +1,80 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1072,
+      "sha256": "a599490cece73e6ffb4faf087b3b6d410c513dd866c1cd5676e548669aecdc40"
+    },
+    {
+      "path": "REVIEW.md",
+      "bytes": 2007,
+      "sha256": "fd2fd9af9327671197fcbffb72c661c819c4e6da41c59c9d868ca76cd6c09840"
+    },
+    {
+      "path": "analysis.md",
+      "bytes": 22002,
+      "sha256": "cda3e75a333134940dfb3a2c2fc6a478cc753121e86ee7b8a4a4781b790d7f39"
+    },
+    {
+      "path": "claims.json",
+      "bytes": 1657,
+      "sha256": "f0662141350dac76097f612f391c4e1e51ee8b828463a756140dba3ff460144f"
+    },
+    {
+      "path": "inputs/round16_replay/rational_intervals.py",
+      "bytes": 3570,
+      "sha256": "4cad25ca92948361f967f733ed48e9de12e7c2a90323bb810c8273dc1cc9e2b1"
+    },
+    {
+      "path": "inputs/round16_replay/verification.json",
+      "bytes": 9285,
+      "sha256": "4ab1818bbb5816c23e038ee7e1f09e162ea5edce3e1838cc99ebe3f8823a378d"
+    },
+    {
+      "path": "inputs/round16_replay/verify_round16.py",
+      "bytes": 8811,
+      "sha256": "e046239e0606ea1dbf3de25e4795fbab2c31508dec968c6e81e0d4ab93f1936f"
+    },
+    {
+      "path": "inputs/round17.zip",
+      "bytes": 938610,
+      "sha256": "40c8d55ac2bef3ced9eefd698118d449b0cb3343b25d1966f9c07dce633af7c7"
+    },
+    {
+      "path": "inputs/round17_analysis.md",
+      "bytes": 22015,
+      "sha256": "46d49c7ed50807719e509d424953d094bc97b1b55782469c6d857a780360a8ed"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 1530,
+      "sha256": "acdce027c709cfc791c386009be724f35a2b1b9c07708091ee69c40051b71b7a"
+    },
+    {
+      "path": "rational_intervals.py",
+      "bytes": 3570,
+      "sha256": "4cad25ca92948361f967f733ed48e9de12e7c2a90323bb810c8273dc1cc9e2b1"
+    },
+    {
+      "path": "replay_round16.txt",
+      "bytes": 183,
+      "sha256": "59a0d386d39a0839b09192c063ce54d9f492671fe2210830ddb1b1a1f5fb48cd"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 9216,
+      "sha256": "7cc75b7d1f765d4d8edb3b63ebb06f660ad2c460651a770f12bdb2cdcd394a53"
+    },
+    {
+      "path": "verification_256.json",
+      "bytes": 10917,
+      "sha256": "7c03914c28fbd676aebe52502212941b422560809674ead97ea3113cb481e0af"
+    },
+    {
+      "path": "verify_round18.py",
+      "bytes": 9316,
+      "sha256": "b9e589db5a0d08ef2891fe6ca12d03569c75ad0c52a50b691cffaa58dff14624"
+    }
+  ],
+  "note": "Hashes bind bytes; they do not verify analytic premises."
+}

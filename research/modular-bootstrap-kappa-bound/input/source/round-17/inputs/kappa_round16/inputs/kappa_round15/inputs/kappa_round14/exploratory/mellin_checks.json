@@ -1,0 +1,50 @@
+{
+  "status": "floating_diagnostic_of_written_exact_identities",
+  "dps": 90,
+  "checks": [
+    {
+      "t": "0.1",
+      "reflection_error": "0.0",
+      "unitarity_error": "0.0",
+      "gamma_zeta_formula_error": "1.735626639e-91"
+    },
+    {
+      "t": "0.73",
+      "reflection_error": "1.227273366e-91",
+      "unitarity_error": "0.0",
+      "gamma_zeta_formula_error": "1.735626639e-91"
+    },
+    {
+      "t": "3.0",
+      "reflection_error": "0.0",
+      "unitarity_error": "0.0",
+      "gamma_zeta_formula_error": "3.068183416e-91"
+    },
+    {
+      "t": "12.5",
+      "reflection_error": "2.454546733e-91",
+      "unitarity_error": "1.227273366e-91",
+      "gamma_zeta_formula_error": "1.304609484e-90"
+    },
+    {
+      "spin": 1,
+      "mixed_intertwining_error": "5.789036891e-91"
+    },
+    {
+      "spin": 2,
+      "mixed_intertwining_error": "1.012035544e-90"
+    },
+    {
+      "spin": 5,
+      "mixed_intertwining_error": "1.012035544e-90"
+    },
+    {
+      "s": "-0.7",
+      "gamma_zeta_formula_error": "3.141819818e-89"
+    },
+    {
+      "s": "-0.4",
+      "gamma_zeta_formula_error": "1.570909909e-89"
+    }
+  ]
+}

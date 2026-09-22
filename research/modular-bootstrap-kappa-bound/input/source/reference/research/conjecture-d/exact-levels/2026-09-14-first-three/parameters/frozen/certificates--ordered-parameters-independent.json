@@ -1,0 +1,132 @@
+{
+  "schema": "ordered-parameters-independent-v1",
+  "status": "sufficient numerical inequalities verified; effective construction remains uncertified",
+  "inequalities_verified_for_all_real_a_ge_a0": true,
+  "effective_counterexample_certified": false,
+  "candidate_family_choices": {
+    "kappa": "1/184467440737095516160000000000",
+    "a0": "1267650600228229401496703205376",
+    "K0": 392971686070751114463977993667
+  },
+  "decisive_margin_lower": "6441704943/4294967296",
+  "initial_error_margin_after_log8": "295147905149286562467",
+  "finite_checks": {
+    "reference_vacuum": {
+      "log_upper": 139,
+      "lhs": "442721857769029238784/35",
+      "margin_lower": "442721857769029233919/35",
+      "all_a_log_growth_coefficient": "2"
+    },
+    "reference_repair": {
+      "log_upper": 116,
+      "lhs": "44152281940423811792896/3125",
+      "margin_lower": "44152281940423811430396/3125",
+      "all_a_log_growth_coefficient": "3/2"
+    },
+    "initial_selector": {
+      "log_upper": 354,
+      "lhs": "590295810358705651712",
+      "margin_lower": "590295810358705651358",
+      "all_a_log_growth_coefficient": "5"
+    },
+    "initial_negative_mass": {
+      "log_upper": 386,
+      "lhs": "295147905179352825856",
+      "margin_lower": "295147905179352825470",
+      "all_a_log_growth_coefficient": "6"
+    },
+    "tail_positivity": {
+      "log_upper": 749,
+      "lhs": "221360928884514619392/25",
+      "margin_lower": "221360928884514600667/25",
+      "all_a_log_growth_coefficient": "6"
+    },
+    "tail_selector": {
+      "log_upper": 1388,
+      "lhs": "3541774862152233910272/25",
+      "margin_lower": "3541774862152233875572/25",
+      "all_a_log_growth_coefficient": "12"
+    }
+  },
+  "checks": {
+    "ordered analytic parameter conditions": true,
+    "reference and initial scale conditions": true,
+    "tail degree constants": true,
+    "fixed rational kappa identity": true,
+    "elementary strict kappa conditions": true,
+    "square-root and lambda identities": true,
+    "decisive inequality margin greater than one": true,
+    "finite geometry domains": true,
+    "initial geometry and tail scale": true,
+    "initial energy and inverse bands": true,
+    "rho-star at least two": true,
+    "initial degree positive integer": true,
+    "three exact radical data": true,
+    "sequence K0 exact and minimal": true,
+    "first sequence degree exactly 2^68": true,
+    "finite Conjecture-D comparison threshold": true,
+    "whole invariant budget": true,
+    "log6 below two from Taylor bound": true,
+    "initial negative-mass lhs reduction": true,
+    "reference_vacuum independent logarithmic enclosure": true,
+    "reference_vacuum finite positive margin": true,
+    "reference_vacuum all-a positive derivative": true,
+    "reference_repair independent logarithmic enclosure": true,
+    "reference_repair finite positive margin": true,
+    "reference_repair all-a positive derivative": true,
+    "initial_selector independent logarithmic enclosure": true,
+    "initial_selector finite positive margin": true,
+    "initial_selector all-a positive derivative": true,
+    "initial_negative_mass independent logarithmic enclosure": true,
+    "initial_negative_mass finite positive margin": true,
+    "initial_negative_mass all-a positive derivative": true,
+    "tail_positivity independent logarithmic enclosure": true,
+    "tail_positivity finite positive margin": true,
+    "tail_positivity all-a positive derivative": true,
+    "tail_selector independent logarithmic enclosure": true,
+    "tail_selector finite positive margin": true,
+    "tail_selector all-a positive derivative": true,
+    "initial prefactor independently enclosed": true,
+    "full finite initial remainder": true,
+    "initial one-eighth budget strict": true,
+    "initial all-a derivative": true,
+    "all-L first derivative domain": true,
+    "all-L second derivative domain": true,
+    "front degree slack covered": true,
+    "front cutoff slack covered": true,
+    "tail budget decay dominates polynomial": true,
+    "moment-strictness distinct-location lower bound": true,
+    "mass lower bound logarithmic costs": true,
+    "binary mass lower storage": true,
+    "author source hash central-route-b.md": true,
+    "author source hash global-inverse-constants.md": true,
+    "author source hash global-anchor-constants.md": true,
+    "author source hash vacuum-global-constants.md": true,
+    "author source hash completion-global-constants.md": true,
+    "author source hash scheduling-and-tails.md": true,
+    "author source hash integer-selector.md": true
+  },
+  "number_of_checks": 56,
+  "reviewed_sha256": {
+    "notes/research/conjecture-d/construction/ordered-parameter-certificate.md": "078f503a47e822d2e7aaea0af1b120f3c8b948fb3a6293ae694662e863d90baf",
+    "notes/research/conjecture-d/construction/src/ordered_parameter_certificate.py": "2fd581cc695eb06a5e048151918d02682c769e0e5ee56335f5791b4787ea613c",
+    "notes/research/conjecture-d/construction/certificates/ordered-parameters.json": "0637930ddae07c4ad509b74bece80260b366a69d7d54346870b6d5d66c786791",
+    "notes/research/conjecture-d/construction/completion-global-constants.md": "ea23522990977611c866adfb4f6c69e82cd78bcb646019b933cb64ad8a9c400e",
+    "notes/research/conjecture-d/construction/completion-global-independent-review.md": "ce8fd890f19844b6e29eddaea85eb50916a437c037875b38a73f5495a1faac8b",
+    "notes/research/conjecture-d/construction/vacuum-global-constants.md": "693164d0e913ceb18945d403587c750851ce240f2785e285b18798c5f3f95da4",
+    "notes/research/conjecture-d/construction/scheduling-and-tails.md": "50d45c574b482fbc0b25ca9bdab8a0172c95993d89d18e6acc43a908fb3e7bfc",
+    "notes/research/conjecture-d/construction/integer-selector.md": "2cd89881f7dcb90e9c115b3b52e958783e9c851aeaebab53c40e9297077e770f",
+    "notes/research/conjecture-d/construction/src/ordered-parameters-independent.py": "01c7a3b6ea453bd56a8c8e59b993a785abdd55522db60c1f115300a7710ad2c8"
+  },
+  "cost_lower_bounds": {
+    "first_initial_degree": 295147905179352825856,
+    "distinct_locations_per_initial_cell": 147573952589676412929,
+    "direct_binary_mass_more_than_bits": 1180591620717411303204
+  },
+  "remaining": [
+    "all-spin canonical central point oracle",
+    "actual inverse, anchor and moment computations",
+    "exact quadrature certificates and stabilized atom window",
+    "feasible certified lazy access for the immense parameter instance"
+  ]
+}

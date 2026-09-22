@@ -1,0 +1,403 @@
+{
+  "status": "passed",
+  "scope": {
+    "conditional_on_repository_analytic_lemmas": true,
+    "arithmetic": "exact rational interval arithmetic; no floating-point checks",
+    "spectrum_computed": false,
+    "foundational_analytic_proofs_formally_verified": false,
+    "sharp_optimality_proved": false,
+    "repository_modified": false,
+    "statement": "For this fixed kappa and every K>=K0, the cited sufficient inequalities hold with R=200. This is an extension of a sufficient parameter domain, not the existing adopted fixed spectrum."
+  },
+  "parameters": {
+    "kappa": "1/2000000000000",
+    "a0": "4000000000000",
+    "K0": 1240000000000,
+    "c0": "48000000000001",
+    "b_at_a0": "2",
+    "R0": "5",
+    "R_initial": "200",
+    "C_N": "31",
+    "eta": "1/8",
+    "tau0": "1/64",
+    "T_at_a0": "10",
+    "U_at_a0": "400",
+    "W_at_a0": "401",
+    "B0_at_a0": "804",
+    "k_initial_at_a0": 40000000,
+    "K_star": 1500000,
+    "tail_budget": "1/64",
+    "unused_conservative_constraint": "R>=C_N^2 is replaced by the actual signed-moment inequalities A11."
+  },
+  "source_provenance": {
+    "repository": "chimingchang/modular-bootstrap",
+    "read_commit": "38226da2eb69d3c3b0037e48f0e45699ab3107cf",
+    "source_hashes_are_retrieved_metadata_not_recomputed_in_this_script": true,
+    "inputs": [
+      {
+        "path": "research/conjecture-d/exact-levels/2026-09-15-parameter-selection/theory/auxiliary-bounds.md",
+        "git_blob_sha": "6f07eb4a753545e5fac1e134ccacc08a42bc7117",
+        "equations": "A1-A7, A11-A13"
+      },
+      {
+        "path": "research/conjecture-d/exact-levels/2026-09-14-first-three/parameters/frozen/completion-global-constants.md",
+        "git_blob_sha": "111577955fcf268a7d854c50058894b93e9a5ee7",
+        "equations": "CG15-CG19, CG23-CG29"
+      },
+      {
+        "path": "research/conjecture-d/exact-levels/2026-09-14-first-three/parameters/frozen/vacuum-global-constants.md",
+        "git_blob_sha": "9e9a032f643b18b2c855ce2e6b0264484a99ee10",
+        "equations": "I1-I6, T1-T7"
+      }
+    ]
+  },
+  "interval_method": {
+    "sqrt_decimal_digits": 24,
+    "log_atanh_terms": 32,
+    "pi_method": "Machin identity and alternating arctangent enclosures",
+    "display_intervals": "rounded outwards to integers"
+  },
+  "checks_passed": 42,
+  "checks": [
+    {
+      "name": "parameter relation a=100K/31",
+      "passed": true
+    },
+    {
+      "name": "gap energy b=2",
+      "passed": true
+    },
+    {
+      "name": "fixed auxiliary envelope 0<kappa<=2^-40",
+      "passed": true
+    },
+    {
+      "name": "a>=100 and b>=2",
+      "passed": true
+    },
+    {
+      "name": "R>=16R0, the geometric condition",
+      "passed": true
+    },
+    {
+      "name": "R0>3 and T>=10",
+      "passed": true
+    },
+    {
+      "name": "initial low-energy ellipse regime W<=tau0*a",
+      "passed": true
+    },
+    {
+      "name": "rho_star>=2",
+      "passed": true
+    },
+    {
+      "name": "U<=a",
+      "passed": true
+    },
+    {
+      "name": "initial degree is exactly 40000000",
+      "passed": true
+    },
+    {
+      "name": "pointwise majorants gamma<1 and 2gamma<7",
+      "passed": true
+    },
+    {
+      "name": "4pi<13",
+      "passed": true
+    },
+    {
+      "name": "reference exponent margin uniformly on envelope exceeds 1/2",
+      "passed": true,
+      "detail": {
+        "margin": {
+          "lower_integer": 2,
+          "upper_integer": 3
+        },
+        "required_lower_bound": "1/2"
+      }
+    },
+    {
+      "name": "CN dominates upper reference exponent throughout envelope",
+      "passed": true
+    },
+    {
+      "name": "CN^2>169*(R0+1/2)",
+      "passed": true
+    },
+    {
+      "name": "A5 reference vacuum remainder",
+      "passed": true,
+      "detail": {
+        "margin": {
+          "lower_integer": 4517500,
+          "upper_integer": 4517501
+        },
+        "required_lower_bound": "0"
+      }
+    },
+    {
+      "name": "A5 reference vacuum remainder persists for every a>=a0",
+      "passed": true,
+      "detail": {
+        "margin": {
+          "lower_integer": 4517500,
+          "upper_integer": 4517501
+        },
+        "required_lower_bound": "2"
+      }
+    },
+    {
+      "name": "A5 reference repair",
+      "passed": true,
+      "detail": {
+        "margin": {
+          "lower_integer": 1414182,
+          "upper_integer": 1414183
+        },
+        "required_lower_bound": "0"
+      }
+    },
+    {
+      "name": "A5 reference repair persists for every a>=a0",
+      "passed": true,
+      "detail": {
+        "margin": {
+          "lower_integer": 1414182,
+          "upper_integer": 1414183
+        },
+        "required_lower_bound": "3/2"
+      }
+    },
+    {
+      "name": "A11 initial design reserve",
+      "passed": true,
+      "detail": {
+        "margin": {
+          "lower_integer": 88329524,
+          "upper_integer": 88329525
+        },
+        "required_lower_bound": "0"
+      }
+    },
+    {
+      "name": "A11 initial design reserve persists for every a>=a0",
+      "passed": true,
+      "detail": {
+        "margin": {
+          "lower_integer": 88329524,
+          "upper_integer": 88329525
+        },
+        "required_lower_bound": "5"
+      }
+    },
+    {
+      "name": "A11 initial signed-moment positivity",
+      "passed": true,
+      "detail": {
+        "margin": {
+          "lower_integer": 648276,
+          "upper_integer": 648277
+        },
+        "required_lower_bound": "0"
+      }
+    },
+    {
+      "name": "A11 initial signed-moment positivity persists for every a>=a0",
+      "passed": true,
+      "detail": {
+        "margin": {
+          "lower_integer": 648276,
+          "upper_integer": 648277
+        },
+        "required_lower_bound": "6"
+      }
+    },
+    {
+      "name": "A12 all-tail moment positivity",
+      "passed": true,
+      "detail": {
+        "margin": {
+          "lower_integer": 3162000,
+          "upper_integer": 3162001
+        },
+        "required_lower_bound": "0"
+      }
+    },
+    {
+      "name": "A12 all-tail moment positivity persists for every a>=a0",
+      "passed": true,
+      "detail": {
+        "margin": {
+          "lower_integer": 3162000,
+          "upper_integer": 3162001
+        },
+        "required_lower_bound": "6"
+      }
+    },
+    {
+      "name": "A13 all-tail design reserve",
+      "passed": true,
+      "detail": {
+        "margin": {
+          "lower_integer": 50595941,
+          "upper_integer": 50595942
+        },
+        "required_lower_bound": "0"
+      }
+    },
+    {
+      "name": "A13 all-tail design reserve persists for every a>=a0",
+      "passed": true,
+      "detail": {
+        "margin": {
+          "lower_integer": 50595941,
+          "upper_integer": 50595942
+        },
+        "required_lower_bound": "12"
+      }
+    },
+    {
+      "name": "asymptotic signed moment margin (4-log6)*sqrt(R)-CN",
+      "passed": true,
+      "detail": {
+        "margin": {
+          "lower_integer": 0,
+          "upper_integer": 1
+        },
+        "required_lower_bound": "0"
+      }
+    },
+    {
+      "name": "strict Conjecture-D gap violation at a0",
+      "passed": true,
+      "detail": {
+        "margin": {
+          "lower_integer": 3666666666666,
+          "upper_integer": 3666666666667
+        },
+        "required_lower_bound": "0"
+      }
+    },
+    {
+      "name": "tail degree lower bound K_star=1500000 and upper A",
+      "passed": true
+    },
+    {
+      "name": "tail error exponential reserve using log2>1/2",
+      "passed": true,
+      "detail": {
+        "margin": {
+          "lower_integer": 0,
+          "upper_integer": 1
+        },
+        "required_lower_bound": "0"
+      }
+    },
+    {
+      "name": "tail completion exponent reserve",
+      "passed": true
+    },
+    {
+      "name": "combined invariant budget is below one",
+      "passed": true
+    },
+    {
+      "name": "raw contributes less than 1/32 at a0",
+      "passed": true
+    },
+    {
+      "name": "raw contributes less than 1/32 for every a>=a0",
+      "passed": true,
+      "detail": {
+        "negative_rate_certificate": {
+          "lower_integer": -224813548,
+          "upper_integer": -224813547
+        }
+      }
+    },
+    {
+      "name": "low_solve contributes less than 1/32 at a0",
+      "passed": true
+    },
+    {
+      "name": "low_solve contributes less than 1/32 for every a>=a0",
+      "passed": true,
+      "detail": {
+        "negative_rate_certificate": {
+          "lower_integer": -183714680,
+          "upper_integer": -183714679
+        }
+      }
+    },
+    {
+      "name": "induced_anchor contributes less than 1/32 at a0",
+      "passed": true
+    },
+    {
+      "name": "induced_anchor contributes less than 1/32 for every a>=a0",
+      "passed": true,
+      "detail": {
+        "negative_rate_certificate": {
+          "lower_integer": -39708632,
+          "upper_integer": -39708631
+        }
+      }
+    },
+    {
+      "name": "direct_anchor contributes less than 1/32 at a0",
+      "passed": true
+    },
+    {
+      "name": "direct_anchor contributes less than 1/32 for every a>=a0",
+      "passed": true,
+      "detail": {
+        "negative_rate_certificate": {
+          "lower_integer": -90456491,
+          "upper_integer": -90456490
+        }
+      }
+    },
+    {
+      "name": "complete initial error < exp(-40000000)",
+      "passed": true,
+      "detail": {
+        "log_total_upper_bound": {
+          "lower_integer": -40586429,
+          "upper_integer": -40586428
+        }
+      }
+    }
+  ],
+  "initial_error_terms": [
+    {
+      "term": "raw",
+      "log_upper_bound_interval": {
+        "lower_integer": -225691346,
+        "upper_integer": -225691345
+      }
+    },
+    {
+      "term": "low_solve",
+      "log_upper_bound_interval": {
+        "lower_integer": -184592479,
+        "upper_integer": -184592478
+      }
+    },
+    {
+      "term": "induced_anchor",
+      "log_upper_bound_interval": {
+        "lower_integer": -40586431,
+        "upper_integer": -40586430
+      }
+    },
+    {
+      "term": "direct_anchor",
+      "log_upper_bound_interval": {
+        "lower_integer": -91743828,
+        "upper_integer": -91743827
+      }
+    }
+  ]
+}

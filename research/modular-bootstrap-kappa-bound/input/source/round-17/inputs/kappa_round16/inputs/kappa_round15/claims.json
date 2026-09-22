@@ -1,0 +1,14 @@
+{
+  "kappa_improved": false,
+  "explicit_kappa": "0.090169943749",
+  "inherited_open_endpoint": "(5 sqrt(5)-11)/2",
+  "new_all_spin_inverse_upper_bound": false,
+  "new_results": [
+    "explicit arithmetic unitary equivalence to order-three Hankel transform",
+    "closed-form scalar negative eigenfunction, with mixed output zero",
+    "uniform all-B Rayleigh upper/inverse lower bound from its truncation",
+    "positive-residual Schur decomposition with full scalar range",
+    "actual mixed-spin norm certificate at scalar cutoff two"
+  ],
+  "spectrum_computed": false
+}

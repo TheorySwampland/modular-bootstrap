@@ -1,0 +1,33 @@
+{
+  "round": 5,
+  "date": "2026-09-17",
+  "algorithm_modified_only_in_delayed_cutoff_branch": true,
+  "new_spectrum_computed": false,
+  "sources_checked": [
+    {
+      "repository": "chimingchang/modular-bootstrap",
+      "path": "notes/conjecture-d-counterexample/conjecture-d-counterexample.tex",
+      "blob_sha": "5604c7c0aa916a4d6fbd91502ec3a73fb5736b9d"
+    },
+    {
+      "repository": "chimingchang/modular-bootstrap",
+      "path": "research/conjecture-d/exact-levels/2026-09-14-first-three/parameters/frozen/global-anchor-constants.md",
+      "blob_sha": "545c5c5ba49aa144f0eb9aaffffaace2f7556026"
+    }
+  ],
+  "sha256": {
+    "README.md": "7159296282644a6d4a7930d3dafa0bd29b5ff8e2ab96119526c2bd11e5b76e13",
+    "REVIEW.md": "0fe5d0c3a19c31540781b8d1db828e956613da60b99bfa9b3dc55dd30e071299",
+    "analysis.md": "e4e91bd8331d22f26e46bf1c7e5543b87da28a38bcfb0e842e77881e679d86dc",
+    "inputs/round4/analysis.md": "8ef320114daec1b96dea350beae8c4636c610939c895c529c488389d11528e19",
+    "inputs/round4/rational_intervals.py": "4cad25ca92948361f967f733ed48e9de12e7c2a90323bb810c8273dc1cc9e2b1",
+    "inputs/round4/verification.json": "ecfee99cc4a52a9e71fcee0d3e65a80bc6b3a04a3e0005315cc2e3a218c0b4ae",
+    "inputs/round4/verify_round4.py": "ffff15e14509cab4932f039d51dedc5923783b6358294be87bc39568b9d432ee",
+    "prior-replay.json": "8cc69139689a9c39cbc3e5b0241a8b5b3b59cc008361e0d4ce202db45d824234",
+    "rational_intervals.py": "4cad25ca92948361f967f733ed48e9de12e7c2a90323bb810c8273dc1cc9e2b1",
+    "replay-summary.json": "bacac6b46b9f64a7f6e21c5c1490af21dcf3eb3ab867b67666ddc45e6ea3e62f",
+    "verification.json": "47502427664380b0c127bd02fa003089dacc9525783dd17a6798b9fdfb858d14",
+    "verification_256.json": "5ab5feb25c36871b378724b95601beb6d475af3ede7026f4e00182f97f1d0f5c",
+    "verify_round5.py": "dc792bbeddaa8f8ce67ea206b87ee17298c5495ab3bbbb8cde098fdd519b8095"
+  }
+}

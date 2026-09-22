@@ -1,0 +1,294 @@
+{
+  "status": "passed_constants_for_analytic_conditional_theorems",
+  "bits": 256,
+  "number_passed": 44,
+  "checks": [
+    {
+      "name": "thermal differential polynomial is 2x^3-9x^2+6x",
+      "passed": true
+    },
+    {
+      "name": "functional kills scalar threshold y^(1/2)",
+      "passed": true
+    },
+    {
+      "name": "scalar value at E=0 is zero",
+      "passed": true
+    },
+    {
+      "name": "scalar rank pairing vanishes exactly",
+      "passed": true
+    },
+    {
+      "name": "scalar ordinary mass equals one",
+      "passed": true
+    },
+    {
+      "name": "Laguerre representation (3/2)(L1(2x)-L3(2x))",
+      "passed": true
+    },
+    {
+      "name": "pi bounds",
+      "passed": true
+    },
+    {
+      "name": "all-spin witness pointwise envelope 512 E^3",
+      "passed": true
+    },
+    {
+      "name": "polynomial nonnegative on x>=12",
+      "passed": true
+    },
+    {
+      "name": "p(x)<=2x^3 for x>=12",
+      "passed": true
+    },
+    {
+      "name": "p(x)>=x^3 for x>=12",
+      "passed": true
+    },
+    {
+      "name": "x=2piE is in [6,7] on norm-witness interval",
+      "passed": true
+    },
+    {
+      "name": "p(6)=144",
+      "passed": true
+    },
+    {
+      "name": "p prime positive on x>=6 by computed shifted coefficients",
+      "passed": true
+    },
+    {
+      "name": "exp(7)<1100, with positive-series remainder",
+      "passed": true
+    },
+    {
+      "name": "witness is >1/8 on norm interval",
+      "passed": true
+    },
+    {
+      "name": "sqrt(E^2-1)<1/7 on norm interval",
+      "passed": true
+    },
+    {
+      "name": "two spinning rows have norm squared >1/500",
+      "passed": true
+    },
+    {
+      "name": "first weighted L1 tail domain B>=2",
+      "passed": true
+    },
+    {
+      "name": "dual repair tail domain B>=2",
+      "passed": true
+    },
+    {
+      "name": "Hilbert tail domain B>=2",
+      "passed": true
+    },
+    {
+      "name": "canonical arithmetic constant <2^29",
+      "passed": true
+    },
+    {
+      "name": "Hilbert-tail coefficient is 2^20",
+      "passed": true
+    },
+    {
+      "name": "weighted L1-tail coefficient is 2^11",
+      "passed": true
+    },
+    {
+      "name": "full tail form bounded by 2^52 B^10 exp(-4piB)",
+      "passed": true
+    },
+    {
+      "name": "inverse lower coefficient after spinning norm",
+      "passed": true
+    },
+    {
+      "name": "dual output denominator coefficient is 2^13",
+      "passed": true
+    },
+    {
+      "name": "scalar small-energy kernel coefficient",
+      "passed": true
+    },
+    {
+      "name": "scalar endpoint logarithmic loss <=52 B",
+      "passed": true
+    },
+    {
+      "name": "scalar logarithmic-loss bound persists in B",
+      "passed": true
+    },
+    {
+      "name": "nonzero-row logarithmic mass <=4 B^2",
+      "passed": true
+    },
+    {
+      "name": "nonzero-row mass bound persists",
+      "passed": true
+    },
+    {
+      "name": "all scalar and spinning integrated prefactors <=5 B^2",
+      "passed": true
+    },
+    {
+      "name": "sqrt(5)<3",
+      "passed": true
+    },
+    {
+      "name": "positive operator signal coefficient <200000",
+      "passed": true
+    },
+    {
+      "name": "combined signal constant <=4*10^80",
+      "passed": true
+    },
+    {
+      "name": "squared signal constant <=10^162",
+      "passed": true
+    },
+    {
+      "name": "fixed norm exponent 2q=25.134",
+      "passed": true
+    },
+    {
+      "name": "fixed q is above 4pi",
+      "passed": true
+    },
+    {
+      "name": "at B=10^6 all-spin lower exceeds scalar upper",
+      "passed": true
+    },
+    {
+      "name": "0.1 benchmark remains outside old sufficient rate",
+      "passed": true
+    },
+    {
+      "name": "one thermal dual test does not rule out 0.1",
+      "passed": true
+    },
+    {
+      "name": "source-dual exponent identity by polynomial arithmetic",
+      "passed": true
+    },
+    {
+      "name": "kappa construction record remains unchanged",
+      "passed": true
+    }
+  ],
+  "witness_polynomial_coefficients": [
+    "0",
+    "6",
+    "-9",
+    "2"
+  ],
+  "lower_inverse_bound": "exp(4*pi*B)/(2^61 * B^10), B>=2",
+  "upper_inverse_bound": "10^162 * B^14 * exp(25.134*B), B>=10^6",
+  "operator_scope": "full and even shaped operators; full and even spinning Schur complements",
+  "liminf_linear_rate_lower": {
+    "lower": "363771576891766324280234942777729862653393377328392429958772151117938894466185/28948022309329048855892746252171976963317496166410141009864396001978282409984",
+    "upper": "181885788445883162140117471388864931326696688664196214979386075558969447233093/14474011154664524427946373126085988481658748083205070504932198000989141204992",
+    "lower_decimal_display": 12.566370614359172,
+    "upper_decimal_display": 12.566370614359172
+  },
+  "limsup_linear_rate_upper": {
+    "lower": "363771576891766324280234942777729862653393377328392429958772151117938894466185/14474011154664524427946373126085988481658748083205070504932198000989141204992",
+    "upper": "181885788445883162140117471388864931326696688664196214979386075558969447233093/7237005577332262213973186563042994240829374041602535252466099000494570602496",
+    "lower_decimal_display": 25.132741228718345,
+    "upper_decimal_display": 25.132741228718345
+  },
+  "scalar_comparison": "log scalar inverse = Theta(sqrt(B)) is an inherited statement",
+  "examples": [
+    {
+      "B": 1000,
+      "log_inverse_lower": {
+        "lower": "1442191754838785410833675899171879058688102651826047148931035057251215596390773363/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "upper": "360547938709696352708418974792969764672025662956511787232758764312803899097694341/28948022309329048855892746252171976963317496166410141009864396001978282409984",
+        "lower_decimal_display": 12455.011083555195,
+        "upper_decimal_display": 12455.011083555195
+      },
+      "log_inverse_upper_fixed_q": null,
+      "scalar_log_inverse_upper": {
+        "lower": "34328131595567666041939531403773803334654769790418504835053068774576713607672075/3618502788666131106986593281521497120414687020801267626233049500247285301248",
+        "upper": "274625052764541328335516251230190426677238158323348038680424550196613708861376675/28948022309329048855892746252171976963317496166410141009864396001978282409984",
+        "lower_decimal_display": 9486.832980505138,
+        "upper_decimal_display": 9486.832980505138
+      }
+    },
+    {
+      "B": 1000000,
+      "log_inverse_lower": {
+        "lower": "363766353595045020704551459908799488686006285257329745420005867718058082129791903303/28948022309329048855892746252171976963317496166410141009864396001978282409984",
+        "upper": "1455065414380180082818205839635197954744025141029318981680023470872232328519171613213/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "lower_decimal_display": 12566190.17727558,
+        "upper_decimal_display": 12566190.17727558
+      },
+      "log_inverse_upper_fixed_q": {
+        "lower": "2910383959690792117990895811559378010900595553485668304357847772883770817155758469233/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "upper": "1455191979845396058995447905779689005450297776742834152178923886441885408577879234617/57896044618658097711785492504343953926634992332820282019728792003956564819968",
+        "lower_decimal_display": 25134566.435932875,
+        "upper_decimal_display": 25134566.435932875
+      },
+      "scalar_log_inverse_upper": {
+        "lower": "300000",
+        "upper": "300000",
+        "lower_decimal_display": 300000.0,
+        "upper_decimal_display": 300000.0
+      }
+    },
+    {
+      "B": 10000000000,
+      "log_inverse_lower": {
+        "lower": "14550863044112620543415873048287580408032562047570843929991952098143886518452235629719679/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "upper": "113678617532129847995436508189746721937754390996647218203062125766749113425408403357185/904625697166532776746648320380374280103671755200316906558262375061821325312",
+        "lower_decimal_display": 125663705871.05124,
+        "upper_decimal_display": 125663705871.05124
+      },
+      "log_inverse_upper_fixed_q": {
+        "lower": "7275795947356659101058364233801040875806504837424048862178537429855353129410611541024045/28948022309329048855892746252171976963317496166410141009864396001978282409984",
+        "upper": "29103183789426636404233456935204163503226019349696195448714149719421412517642446164096181/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "lower_decimal_display": 251340000695.3807,
+        "upper_decimal_display": 251340000695.3807
+      },
+      "scalar_log_inverse_upper": {
+        "lower": "30000000",
+        "upper": "30000000",
+        "lower_decimal_display": 30000000.0,
+        "upper_decimal_display": 30000000.0
+      }
+    }
+  ],
+  "benchmark_kappa_point": "1/10 (not certified feasible)",
+  "benchmark_beta": "59/250",
+  "benchmark_source_overlap_rate": {
+    "lower": "193692188512634667637760964120891849297265522016753597444402656073721084602647/57896044618658097711785492504343953926634992332820282019728792003956564819968",
+    "upper": "387384377025269335275521928241783698594531044033507194888805312147442169205309/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+    "lower_decimal_display": 3.345516775600482,
+    "upper_decimal_display": 3.345516775600482
+  },
+  "benchmark_necessary_relative_error_lower_rate": {
+    "lower": "-170079388379131656642473978656838013356127855311638832514369495044217809863539/57896044618658097711785492504343953926634992332820282019728792003956564819968",
+    "upper": "-340158776758263313284947957313676026712255710623277665028738990088435619727061/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+    "lower_decimal_display": -2.9376685315791047,
+    "upper_decimal_display": -2.9376685315791047
+  },
+  "benchmark_old_sufficient_rate": {
+    "lower": "6972060134973080471349060801224615059180578038602822205326049748855323329071/57896044618658097711785492504343953926634992332820282019728792003956564819968",
+    "upper": "13944120269946160942698121602449230118361156077205644410652099497710646658185/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+    "lower_decimal_display": 0.1204237730037641,
+    "upper_decimal_display": 0.1204237730037641
+  },
+  "construction_kappa_improved": false,
+  "kappa_explicit_record": "0.090169943749",
+  "kappa_open_endpoint_record": "(5*sqrt(5)-11)/2",
+  "not_proved_by_arithmetic": [
+    "modularity or completeness of the canonical spectral formula",
+    "Gram positivity",
+    "the inherited all-q shaped energy-evaluation estimate",
+    "new asymptotic source or operator statements without their written proofs"
+  ]
+}

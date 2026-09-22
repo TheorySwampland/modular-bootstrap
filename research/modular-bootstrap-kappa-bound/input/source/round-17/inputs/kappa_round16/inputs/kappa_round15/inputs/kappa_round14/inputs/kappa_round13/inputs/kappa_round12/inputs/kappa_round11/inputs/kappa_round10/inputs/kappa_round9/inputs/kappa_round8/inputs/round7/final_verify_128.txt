@@ -1,0 +1,31 @@
+{
+  "status": "conditional_inequalities_passed",
+  "checks": 189,
+  "failed": [],
+  "examples": {
+    "retained_initial_degree": {
+      "kappa": "107/200000",
+      "initial_degree": 410517965,
+      "full_initial_error_upper_bound": "exp(-1000000)"
+    },
+    "one_node_initial_rows": {
+      "kappa": "13/20000",
+      "initial_degree": 1,
+      "full_initial_error_upper_bound": "exp(-10000000)"
+    }
+  },
+  "endpoints": {
+    "retained_initial_degree": {
+      "lo": "182185265606203132871580898275829741/340282366920938463463374607431768211456",
+      "hi": "91092632803101566435790449137914871/170141183460469231731687303715884105728",
+      "lo_display": 0.0005353943763078744,
+      "hi_display": 0.0005353943763078744
+    },
+    "one_node_initial_rows": {
+      "lo": "27800518283212249215977440109370079/42535295865117307932921825928971026432",
+      "hi": "222404146265697993727819520874960633/340282366920938463463374607431768211456",
+      "lo_display": 0.0006535870438369543,
+      "hi_display": 0.0006535870438369543
+    }
+  }
+}

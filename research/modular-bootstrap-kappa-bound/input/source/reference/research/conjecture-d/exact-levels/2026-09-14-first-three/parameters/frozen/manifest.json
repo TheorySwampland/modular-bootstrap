@@ -1,0 +1,76 @@
+{
+  "purpose": "Verified original frozen analytic inputs, copied to this new round without modifying old files. Proof assumptions remain explicit.",
+  "files": [
+    {
+      "source_path": "/Users/chang/.codex/worktrees/dec8/modular-bootstrap/notes/research/conjecture-d/construction/vacuum-global-constants.md",
+      "local_name": "vacuum-global-constants.md",
+      "bytes": 18171,
+      "sha256": "693164d0e913ceb18945d403587c750851ce240f2785e285b18798c5f3f95da4",
+      "read_source": "/Users/chang/.codex/worktrees/dec8/modular-bootstrap/notes/research/conjecture-d/construction/vacuum-global-constants.md"
+    },
+    {
+      "source_path": "/Users/chang/.codex/worktrees/dec8/modular-bootstrap/notes/research/conjecture-d/construction/ordered-parameter-certificate.md",
+      "local_name": "ordered-parameter-certificate.md",
+      "bytes": 15177,
+      "sha256": "078f503a47e822d2e7aaea0af1b120f3c8b948fb3a6293ae694662e863d90baf",
+      "read_source": "/Users/chang/.codex/worktrees/dec8/modular-bootstrap/notes/research/conjecture-d/construction/ordered-parameter-certificate.md"
+    },
+    {
+      "source_path": "/Users/chang/.codex/worktrees/dec8/modular-bootstrap/notes/research/conjecture-d/construction/ordered-parameters-independent-review.md",
+      "local_name": "ordered-parameters-independent-review.md",
+      "bytes": 11101,
+      "sha256": "7f4b92969b53c7c7fc31421368cfc80e639212dbbe28a9000a5dc9ab37b2b88a",
+      "read_source": "/Users/chang/.codex/worktrees/dec8/modular-bootstrap/notes/research/conjecture-d/construction/ordered-parameters-independent-review.md"
+    },
+    {
+      "source_path": "/Users/chang/.codex/worktrees/dec8/modular-bootstrap/notes/research/conjecture-d/construction/certificates/ordered-parameters.json",
+      "local_name": "certificates--ordered-parameters.json",
+      "bytes": 8374,
+      "sha256": "0637930ddae07c4ad509b74bece80260b366a69d7d54346870b6d5d66c786791",
+      "read_source": "/Users/chang/.codex/worktrees/dec8/modular-bootstrap/notes/research/conjecture-d/construction/certificates/ordered-parameters.json"
+    },
+    {
+      "source_path": "/Users/chang/.codex/worktrees/dec8/modular-bootstrap/notes/research/conjecture-d/construction/certificates/ordered-parameters-independent.json",
+      "local_name": "certificates--ordered-parameters-independent.json",
+      "bytes": 6425,
+      "sha256": "44e2a3c23b5718c713a0c7f3aae486ba4e5f523850ea016ebdc16d99d8766d97",
+      "read_source": "/Users/chang/.codex/worktrees/dec8/modular-bootstrap/notes/research/conjecture-d/construction/certificates/ordered-parameters-independent.json"
+    },
+    {
+      "local_name": "central-route-b.md",
+      "bytes": 14555,
+      "sha256": "84070956832832c0b972b4d814204c4f321585bdd6acc4f35b9287abe579793e",
+      "read_source": "/Users/chang/.codex/worktrees/dec8/modular-bootstrap/notes/research/conjecture-d/construction/central-route-b.md"
+    },
+    {
+      "local_name": "global-inverse-constants.md",
+      "bytes": 10379,
+      "sha256": "93698e1ea2cd4d7892935628a08f47996c98882448dd70a4c300699871a03ea6",
+      "read_source": "/Users/chang/.codex/worktrees/dec8/modular-bootstrap/notes/research/conjecture-d/construction/global-inverse-constants.md"
+    },
+    {
+      "local_name": "global-anchor-constants.md",
+      "bytes": 10046,
+      "sha256": "acf09695c19f5ce12fa84b75b71f36afdfb94ed0af9b37b27f4c1bd0ae5de607",
+      "read_source": "/Users/chang/.codex/worktrees/dec8/modular-bootstrap/notes/research/conjecture-d/construction/global-anchor-constants.md"
+    },
+    {
+      "local_name": "completion-global-constants.md",
+      "bytes": 14021,
+      "sha256": "ea23522990977611c866adfb4f6c69e82cd78bcb646019b933cb64ad8a9c400e",
+      "read_source": "/Users/chang/.codex/worktrees/dec8/modular-bootstrap/notes/research/conjecture-d/construction/completion-global-constants.md"
+    },
+    {
+      "local_name": "scheduling-and-tails.md",
+      "bytes": 14459,
+      "sha256": "50d45c574b482fbc0b25ca9bdab8a0172c95993d89d18e6acc43a908fb3e7bfc",
+      "read_source": "/Users/chang/.codex/worktrees/dec8/modular-bootstrap/notes/research/conjecture-d/construction/scheduling-and-tails.md"
+    },
+    {
+      "local_name": "integer-selector.md",
+      "bytes": 18283,
+      "sha256": "2cd89881f7dcb90e9c115b3b52e958783e9c851aeaebab53c40e9297077e770f",
+      "read_source": "/Users/chang/.codex/worktrees/dec8/modular-bootstrap/notes/research/conjecture-d/construction/integer-selector.md"
+    }
+  ]
+}

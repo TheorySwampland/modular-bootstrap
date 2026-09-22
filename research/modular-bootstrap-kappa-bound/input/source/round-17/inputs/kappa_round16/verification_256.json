@@ -1,0 +1,287 @@
+{
+  "status": "passed_constants_for_analytic_scalar_upper_bound",
+  "bits": 256,
+  "number_passed": 44,
+  "checks": [
+    {
+      "name": "EM product bound for |Im z|<=2",
+      "passed": true
+    },
+    {
+      "name": "EM fourth remainder equals 17/480 majorant",
+      "passed": true
+    },
+    {
+      "name": "real part of d(it) exceeds one half on |t|<=1",
+      "passed": true
+    },
+    {
+      "name": "cubic numerator upper bound",
+      "passed": true
+    },
+    {
+      "name": "small-frequency d modulus is below 5/4",
+      "passed": true
+    },
+    {
+      "name": "inverse d on small frequencies below two",
+      "passed": true
+    },
+    {
+      "name": "rational factor bound sqrt(5)/2 <9/8",
+      "passed": true
+    },
+    {
+      "name": "Leong reciprocal constant rounds to 34",
+      "passed": true
+    },
+    {
+      "name": "elementary zeta upper bound log(tau)+4 suffices",
+      "passed": true
+    },
+    {
+      "name": "Euler-summation additive bound below four",
+      "passed": true
+    },
+    {
+      "name": "elementary lower bound e>8/3",
+      "passed": true
+    },
+    {
+      "name": "2^(1/64)<17/16 by binomial lower bound",
+      "passed": true
+    },
+    {
+      "name": "global Sobolev multiplier constant 1000",
+      "passed": true
+    },
+    {
+      "name": "interpolation fraction is 1/16",
+      "passed": true
+    },
+    {
+      "name": "pi bounds used in kernel derivative",
+      "passed": true
+    },
+    {
+      "name": "raw plus rank scalar kernel bound below 63 sqrt(x)",
+      "passed": true
+    },
+    {
+      "name": "quadratic derivative coefficient below 134",
+      "passed": true
+    },
+    {
+      "name": "boundary plus derivative variation <=700 B^2",
+      "passed": true
+    },
+    {
+      "name": "quarter root of two below 6/5",
+      "passed": true
+    },
+    {
+      "name": "Mellin Sobolev norm bounded by 2000 B^2",
+      "passed": true
+    },
+    {
+      "name": "target Chebyshev factor below six",
+      "passed": true
+    },
+    {
+      "name": "ellipse height below four",
+      "passed": true
+    },
+    {
+      "name": "observation Chebyshev tail coefficient below one",
+      "passed": true
+    },
+    {
+      "name": "target Chebyshev tail coefficient below two",
+      "passed": true
+    },
+    {
+      "name": "combined reconstruction tail coefficient valid",
+      "passed": true
+    },
+    {
+      "name": "degree ceiling bound n<=5 omega on omega>=500",
+      "passed": true
+    },
+    {
+      "name": "Hankel tail rate exceeds 7/50",
+      "passed": true
+    },
+    {
+      "name": "entire Hankel remainder below 1/2 at omega=500",
+      "passed": true
+    },
+    {
+      "name": "Hankel remainder decreases for every omega>=500",
+      "passed": true
+    },
+    {
+      "name": "Hankel signal absorbs prefactor into exp(15 omega)",
+      "passed": true
+    },
+    {
+      "name": "Hankel signal absorption persists",
+      "passed": true
+    },
+    {
+      "name": "B>=1000 implies omega>=500",
+      "passed": true
+    },
+    {
+      "name": "Hankel exponent becomes 16 omega",
+      "passed": true
+    },
+    {
+      "name": "arithmetic multiplier exponent",
+      "passed": true
+    },
+    {
+      "name": "Sobolev bound exponent",
+      "passed": true
+    },
+    {
+      "name": "factor of two exponent",
+      "passed": true
+    },
+    {
+      "name": "power of B in full inverse bound",
+      "passed": true
+    },
+    {
+      "name": "explicit full scalar inverse upper bound exp(300 sqrt B)",
+      "passed": true
+    },
+    {
+      "name": "absorption derivative positive for every B>=1000",
+      "passed": true
+    },
+    {
+      "name": "large minimum eigenvalue case is harmless",
+      "passed": true
+    },
+    {
+      "name": "Mobius Dirichlet inverse coefficients through 128",
+      "passed": true
+    },
+    {
+      "name": "Mellin integral inverse rational factors",
+      "passed": true
+    },
+    {
+      "name": "shaped spinning norm gives coefficient 16 L0 B^3",
+      "passed": true
+    },
+    {
+      "name": "golden kappa endpoint is unchanged",
+      "passed": true
+    }
+  ],
+  "analytic_conclusion": "||(P_B^00)^-1|| <= exp(300 sqrt(B)) for B>=1000, under the scalar Mellin realization and the listed unconditional zeta bound",
+  "not_a_machine_proof_of": "Mellin realization, support theorem, Hankel transform, functional interpolation, or full-spin coercivity",
+  "kappa_improved": false,
+  "all_spin_inverse_bound_improved": false,
+  "hankel_remainder_rate": {
+    "lower": "507858124263544598010666886314180039893870993867332362378562961058598425209/3618502788666131106986593281521497120414687020801267626233049500247285301248",
+    "upper": "16251459976433427136341340362053761276603871803754635596114014753875149606691/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+    "lower_decimal_display": 0.14035034762285026,
+    "upper_decimal_display": 0.14035034762285026
+  },
+  "hankel_remainder_log_upper_at_500": {
+    "lower": "-2120406415255200726202541560498391251760112328802238831608308661651345670259483/57896044618658097711785492504343953926634992332820282019728792003956564819968",
+    "upper": "-4240812830510401452405083120996782503520224657604477663216617323302691340518965/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+    "lower_decimal_display": -36.624374414894994,
+    "upper_decimal_display": -36.624374414894994
+  },
+  "scalar_log_prefactor_constant": {
+    "lower": "5413049889631131799168046914352302211538963709727891527319920861949431110578899/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+    "upper": "1353262472407782949792011728588075552884740927431972881829980215487357777644725/28948022309329048855892746252171976963317496166410141009864396001978282409984",
+    "lower_decimal_display": 46.748011243989836,
+    "upper_decimal_display": 46.748011243989836
+  },
+  "scalar_sqrt_B_coefficient_before_final_rounding": {
+    "lower": "8231211162338929858641583417068601217513846629050249130874346630870800443332693/28948022309329048855892746252171976963317496166410141009864396001978282409984",
+    "upper": "32924844649355719434566333668274404870055386516200996523497386523483201773331065/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+    "lower_decimal_display": 284.34450804213543,
+    "upper_decimal_display": 284.34450804213543
+  },
+  "final_absorption_margin_at_B1000": {
+    "lower": "12071526673084340748311554893596877300003807559185160114605583380614398356971323/28948022309329048855892746252171976963317496166410141009864396001978282409984",
+    "upper": "48286106692337362993246219574387509200015230236740640458422333522457593427894529/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+    "lower_decimal_display": 417.00695626429933,
+    "upper_decimal_display": 417.00695626429933
+  },
+  "examples": [
+    {
+      "B": 1000,
+      "log_inverse_lower_bound": {
+        "lower": "30064540539653298266371248921042240090390676814710422433985790284227085995031021/57896044618658097711785492504343953926634992332820282019728792003956564819968",
+        "upper": "15032270269826649133185624460521120045195338407355211216992895142113542997515559/28948022309329048855892746252171976963317496166410141009864396001978282409984",
+        "lower_decimal_display": 519.284879263832,
+        "upper_decimal_display": 519.284879263832
+      },
+      "log_inverse_upper_bound": {
+        "lower": "1050214104365827950348818785346374197508937403056651514263275867263997242017615729/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "upper": "1050214104365827950348818785346374197508937403056651514263275867263997242017618793/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "lower_decimal_display": 9069.826024240838,
+        "upper_decimal_display": 9069.826024240838
+      },
+      "simplified_log_upper": {
+        "lower": "34328131595567666041939531403773803334654769790418504835053068774576713607672075/3618502788666131106986593281521497120414687020801267626233049500247285301248",
+        "upper": "274625052764541328335516251230190426677238158323348038680424550196613708861376675/28948022309329048855892746252171976963317496166410141009864396001978282409984",
+        "lower_decimal_display": 9486.832980505138,
+        "upper_decimal_display": 9486.832980505138
+      }
+    },
+    {
+      "B": 1000000,
+      "log_inverse_lower_bound": {
+        "lower": "256357346898477870548513399431515306487093334854202618334565197505282381533300387/14474011154664524427946373126085988481658748083205070504932198000989141204992",
+        "upper": "32044668362309733818564174928939413310886666856775327291820649688160297691662637/1809251394333065553493296640760748560207343510400633813116524750123642650624",
+        "lower_decimal_display": 17711.56206521658,
+        "upper_decimal_display": 17711.56206521658
+      },
+      "log_inverse_upper_bound": {
+        "lower": "32937509794214304437277147009284850138645019146842706544664085691766274361224036997/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "upper": "32937509794214304437277147009284850138645019146842706544664085691766274361224127709/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "lower_decimal_display": 284453.88636790885,
+        "upper_decimal_display": 284453.88636790885
+      },
+      "simplified_log_upper": {
+        "lower": "300000",
+        "upper": "300000",
+        "lower_decimal_display": 300000.0,
+        "upper_decimal_display": 300000.0
+      }
+    },
+    {
+      "B": 10000000000,
+      "log_inverse_lower_bound": {
+        "lower": "205770668831690692160285074233305850759490151605572881741096240676660333570051815693/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "upper": "205770668831690692160285074233305850759490151605572881741096240676660333570052381393/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "lower_decimal_display": 1777070.1797249997,
+        "upper_decimal_display": 1777070.1797249997
+      },
+      "log_inverse_upper_bound": {
+        "lower": "823125491202602457759987985924462081896261753340507337614332901087054333006375981103/28948022309329048855892746252171976963317496166410141009864396001978282409984",
+        "upper": "3292501964810409831039951943697848327585047013362029350457331604348217332025512975581/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "lower_decimal_display": 28434601.936082337,
+        "upper_decimal_display": 28434601.936082337
+      },
+      "simplified_log_upper": {
+        "lower": "30000000",
+        "upper": "30000000",
+        "lower_decimal_display": 30000000.0,
+        "upper_decimal_display": 30000000.0
+      }
+    }
+  ],
+  "external_input": {
+    "source": "Nicol Leong, arXiv:2405.04869v5, Corollary 4",
+    "bound": "|1/zeta(1+it)|<=29.388 log(t), t>=2",
+    "conditional_on_RH": false
+  }
+}

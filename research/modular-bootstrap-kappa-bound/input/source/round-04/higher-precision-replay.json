@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "check_count": 121,
+  "sqrt_bits": 256,
+  "log_series_terms": 80,
+  "pi_atan_terms": [
+    80,
+    28
+  ],
+  "failed": [],
+  "note": "Higher-precision replay of the same arithmetic proof obligations, not an independent analytic proof."
+}

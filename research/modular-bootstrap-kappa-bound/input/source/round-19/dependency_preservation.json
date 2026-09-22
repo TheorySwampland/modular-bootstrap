@@ -1,0 +1,80 @@
+{
+  "copied_items": [
+    {
+      "source_archive": "conjecture_D_kappa_round10.zip",
+      "archive_member": "kappa_round10/analysis.md",
+      "copied_path": "inputs/round10/analysis.md",
+      "sha256": "32351e4300c83a58f4c165dea34ff8fa0869384e426b429caf3e4523e7b9f28d",
+      "byte_identical": true
+    },
+    {
+      "source_archive": "conjecture_D_kappa_round10.zip",
+      "archive_member": "kappa_round10/verify_round10.py",
+      "copied_path": "inputs/round10/verify_round10.py",
+      "sha256": "9ccad0d1cecb3aab3fbf43e7dbff4418a740e9773190db7928ac89e9de33def0",
+      "byte_identical": true
+    },
+    {
+      "source_archive": "conjecture_D_kappa_round10.zip",
+      "archive_member": "kappa_round10/rational_intervals.py",
+      "copied_path": "inputs/round10/rational_intervals.py",
+      "sha256": "4cad25ca92948361f967f733ed48e9de12e7c2a90323bb810c8273dc1cc9e2b1",
+      "byte_identical": true
+    },
+    {
+      "source_archive": "conjecture_D_kappa_round10.zip",
+      "archive_member": "kappa_round10/verification.json",
+      "copied_path": "inputs/round10/verification.json",
+      "sha256": "144c6752a76226ad925abbcb448f4de2013742a91f20f83d20f6416d4b66e375",
+      "byte_identical": true
+    },
+    {
+      "source_archive": "conjecture_D_kappa_round13.zip",
+      "archive_member": "kappa_round13/analysis.md",
+      "copied_path": "inputs/round13/analysis.md",
+      "sha256": "cb248b73c0e9344baa5037b6e685bad9a4fd01827d30980aa019dd525eecfa6f",
+      "byte_identical": true
+    },
+    {
+      "source_archive": "conjecture_D_kappa_round13.zip",
+      "archive_member": "kappa_round13/verify_round13.py",
+      "copied_path": "inputs/round13/verify_round13.py",
+      "sha256": "f704e93e2a5c363e76c7770985635515cc763df9533b70d6dd7918a82b6be17b",
+      "byte_identical": true
+    },
+    {
+      "source_archive": "conjecture_D_kappa_round13.zip",
+      "archive_member": "kappa_round13/rational_intervals.py",
+      "copied_path": "inputs/round13/rational_intervals.py",
+      "sha256": "4cad25ca92948361f967f733ed48e9de12e7c2a90323bb810c8273dc1cc9e2b1",
+      "byte_identical": true
+    },
+    {
+      "source_archive": "conjecture_D_kappa_round13.zip",
+      "archive_member": "kappa_round13/verification.json",
+      "copied_path": "inputs/round13/verification.json",
+      "sha256": "734d946e6d1923d985c3dff1314b3b11cd21de7eb64d66a614cf8b2dc8206b19",
+      "byte_identical": true
+    },
+    {
+      "source_archive": "no_theta_half_open_kappa_comparison.zip",
+      "copied_path": "inputs/no_theta_half_open_kappa_comparison.zip",
+      "sha256": "4313d7918fb9c64b60d61f3566c3ad9bd6298d55bd2fa125dc4af5dcb5cab654",
+      "byte_identical": true
+    },
+    {
+      "source_archive": "conjecture_D_kappa_round18.zip",
+      "archive_member": "kappa_round18/rational_intervals.py",
+      "copied_path": "rational_intervals.py",
+      "sha256": "4cad25ca92948361f967f733ed48e9de12e7c2a90323bb810c8273dc1cc9e2b1",
+      "byte_identical": true
+    },
+    {
+      "source_archive": "conjecture_D_kappa_round18.zip",
+      "archive_member": "kappa_round18/analysis.md",
+      "copied_path": "inputs/round18/analysis.md",
+      "sha256": "cda3e75a333134940dfb3a2c2fc6a478cc753121e86ee7b8a4a4781b790d7f39",
+      "byte_identical": true
+    }
+  ]
+}

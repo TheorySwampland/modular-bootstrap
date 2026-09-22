@@ -1,0 +1,32 @@
+{
+  "round": 16,
+  "date": "2026-09-17",
+  "kappa_improved": false,
+  "unchanged_explicit_kappa": "0.090169943749",
+  "unchanged_open_family_endpoint": "(5*sqrt(5)-11)/2",
+  "new_scalar_upper_bound": {
+    "statement": "||(P_B^00)^(-1)|| <= exp(300*sqrt(B))",
+    "domain": "B >= 1000",
+    "space": "L^2((0,B],dE/E), full infinite-dimensional scalar compression",
+    "sharp_constant": false
+  },
+  "new_scalar_scale": "log ||(P_B^00)^(-1)|| = Theta(sqrt(B)), by combining this upper bound with the inherited round-15 lower bound",
+  "new_coupled_reduction": "The full inverse and nonzero-spin Schur residual inverse have the same limsup B^(-1) log norm; no new quantitative residual bound.",
+  "new_all_spin_inverse_bound": false,
+  "new_full_spin_repair_exponent": false,
+  "new_spectrum_computed": false,
+  "repository_modified": false,
+  "numeric_comparisons": 44,
+  "completed_precisions_bits": [
+    128,
+    256
+  ],
+  "external_numeric_theorem": "Nicol Leong, arXiv:2405.04869v5, Corollary 4; unconditional reciprocal-zeta bound on Re(s)=1",
+  "requires_RH": false,
+  "prior_replays": [
+    "round15 verify_null_witness.py --verify",
+    "round14 scalar_operator_certificate.py --verify"
+  ],
+  "full_recursive_replay_claimed": false,
+  "independent_review_or_formalization_claimed": false
+}

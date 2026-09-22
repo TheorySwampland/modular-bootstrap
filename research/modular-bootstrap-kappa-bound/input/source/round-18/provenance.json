@@ -1,0 +1,48 @@
+{
+  "previous_archive": "inputs/round17.zip",
+  "previous_archive_sha256": "40c8d55ac2bef3ced9eefd698118d449b0cb3343b25d1966f9c07dce633af7c7",
+  "archive_preserved_byte_for_byte": true,
+  "archive_file_count": 214,
+  "replayed_only": "round16 scalar constants, 44 checks",
+  "replay_return_code": 0,
+  "replay_files": [
+    {
+      "path": "inputs/round16_replay/rational_intervals.py",
+      "archive_member": "kappa_round17/inputs/kappa_round16/rational_intervals.py",
+      "sha256": "4cad25ca92948361f967f733ed48e9de12e7c2a90323bb810c8273dc1cc9e2b1",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/round16_replay/verify_round16.py",
+      "archive_member": "kappa_round17/inputs/kappa_round16/verify_round16.py",
+      "sha256": "e046239e0606ea1dbf3de25e4795fbab2c31508dec968c6e81e0d4ab93f1936f",
+      "byte_identical": true
+    },
+    {
+      "path": "inputs/round16_replay/verification.json",
+      "archive_member": "kappa_round17/inputs/kappa_round16/verification.json",
+      "sha256": "4ab1818bbb5816c23e038ee7e1f09e162ea5edce3e1838cc99ebe3f8823a378d",
+      "byte_identical": true
+    }
+  ],
+  "current_source": {
+    "repository": "chimingchang/modular-bootstrap",
+    "path": "notes/conjecture-d-counterexample/conjecture-d-counterexample.tex",
+    "blob_sha": "5604c7c0aa916a4d6fbd91502ec3a73fb5736b9d",
+    "read_ranges": [
+      [
+        1310,
+        1465
+      ],
+      [
+        1550,
+        1660
+      ],
+      [
+        3650,
+        3830
+      ]
+    ]
+  },
+  "new_kappa_claimed": false
+}

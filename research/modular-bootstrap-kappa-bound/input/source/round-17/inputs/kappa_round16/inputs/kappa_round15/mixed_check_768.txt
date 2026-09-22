@@ -1,0 +1,3 @@
+Passed 17 exact comparisons.
+Pair-to-scalar-energy ratio: 0.39154868130247533 0.39154868130247533
+No improved kappa or full-spin inverse upper bound.
