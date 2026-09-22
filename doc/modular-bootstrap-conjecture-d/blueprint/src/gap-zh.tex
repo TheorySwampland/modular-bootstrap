@@ -1,0 +1,57 @@
+\documentclass[12pt,fontset=fandol,scheme=plain]{ctexart}
+
+\usepackage[biblatex=false]{yurie}
+\usepackage{yurie-math}
+\usepackage{yurie-phy}
+\usepackage{yurie-thm}
+\usepackage{needspace}
+
+\input{macros/common-zh}
+\input{macros/print-zh}
+\renewcommand{\contentsname}{目录}
+\renewcommand{\abstractname}{摘要}
+
+\allowdisplaybreaks
+\AddToHook{cmd/subsection/before}{\Needspace{11\baselineskip}}
+\AddToHook{env/theorem/before}{\Needspace{7\baselineskip}}
+\AddToHook{env/lemma/before}{\Needspace{7\baselineskip}}
+\AddToHook{env/definition/before}{\Needspace{7\baselineskip}}
+\AddToHook{env/proposition/before}{\Needspace{7\baselineskip}}
+\title{谱隙族与猜想 D 的反例}
+\author{}
+\date{2026 年 9 月 23 日}
+\hypersetup{
+    pdftitle={谱隙族与猜想 D 的反例},
+    pdfsubject={定理 2.2 及其形式化证明的分层讲解},
+    pdflang={zh-CN}
+}
+
+\begin{document}
+
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+    \maketitle\thispagestyle{empty}
+    \begin{center}
+        \large 定理 2.2 及其形式化证明的分层讲解
+    \end{center}
+    \vfill
+    \begin{abstract}
+        \input{gap/zh/abstract}
+    \end{abstract}
+    \vfill
+\end{titlepage}
+
+\pagenumbering{roman}
+\hypersetup{pageanchor=true}
+\begingroup
+\small
+\setlength{\parskip}{0pt}
+\hypersetup{linkcolor=black}
+\tableofcontents
+\endgroup
+\clearpage
+\pagenumbering{arabic}
+
+\input{gap/zh/content}
+
+\end{document}

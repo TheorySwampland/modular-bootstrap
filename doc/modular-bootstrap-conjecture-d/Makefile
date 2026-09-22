@@ -1,25 +1,16 @@
-.PHONY: all pdf pdf-en pdf-zh web source-check checkdecls serve
+.PHONY: all pdf web source-check serve
 
-all: pdf web
+all:
+	uv run python script/build.py all
 
 pdf:
 	uv run python script/build.py pdf
-
-pdf-en:
-	uv run python script/build.py pdf-en
-
-pdf-zh:
-	uv run python script/build.py pdf-zh
 
 web:
 	uv run python script/build.py web
 
 source-check:
-	uv run python script/source_browser.py --check-only
-
-# Optional: requires the external Lean project and checkdecls to be built.
-checkdecls:
-	uv run python script/build.py checkdecls --lean-project "$(LEAN_PROJECT)"
+	uv run python script/build.py source-check
 
 serve:
 	uv run python script/build.py serve

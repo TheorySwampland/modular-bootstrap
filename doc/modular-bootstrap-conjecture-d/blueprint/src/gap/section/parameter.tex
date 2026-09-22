@@ -1,0 +1,218 @@
+\section{Choosing the parameters for both gap families}
+\label{sec:parameter}
+
+Moment matching improves a modular repair exponentially in the number of matched moments, but asking for more moments makes a positive unit-node representation harder to obtain.
+The vacuum density grows fast enough to meet both requirements.
+The remaining point is the order of choices: the analytic constants must be fixed before the gap ratio, while the sufficiently large charge threshold may depend on that ratio.
+This gives every real ratio in an interval, rather than a discrete sequence of special ratios.
+
+\subsection{Real charges and integer moment counts}
+
+Use the exact charges in Theorem~\ref{thm:gap-families}:
+\begin{equation}
+  a=a_K=\frac{100K}{31},\qquad c=c_K=12a_K+1.
+  \label{eq:family-exact-charge}
+\end{equation}
+Choose the enlarged reference constants from Lemma~\ref{lem:initial-reference-bound}, which apply uniformly to the marker position $0\leq\delta\leq b$.
+In particular, fix $R_0>6$ and the negative-mass exponent $C_N$.
+Choose an integer $R$ such that
+\begin{equation}
+  R\geq16R_0,\qquad C_N\leq\sqrt R.
+  \label{eq:radius-choice}
+\end{equation}
+Fix the tail multiplier $K_{\mathrm{tail}}$ by Lemma~\ref{lem:tail-cell-budget} below.
+We will next choose one sufficiently large integer $s\geq11$ and set
+\begin{equation}
+  \kappa_0=\frac{1}{4Rs^2}>0.
+  \label{eq:family-kappa-interval}
+\end{equation}
+For any fixed $0<\kappa<\kappa_0$, put $b=\kappa a$ and use
+\begin{equation}
+  U=\frac{a}{s^2},\qquad
+  k_{\mathrm{init}}=\left\lfloor\frac{a}{s}\right\rfloor,
+  \qquad B_0=2U+4.
+  \label{eq:family-initial-scale}
+\end{equation}
+Neither $a$ nor the physical gap is rounded.
+The integer $k_{\mathrm{init}}$ only counts how many moments are matched, while $B_0$ is the common repair cutoff above all initial cells.
+
+For $a/s\geq2$ and $U\geq1$, the floor bounds give
+\begin{equation}
+  \frac{a}{2s}\leq k_{\mathrm{init}}\leq\frac{a}{s}
+    =\sqrt{aU},\qquad
+  U\leq\frac{2k_{\mathrm{init}}}{s},\qquad
+  B_0\leq\frac{12k_{\mathrm{init}}}{s}.
+  \label{eq:family-floor-bound}
+\end{equation}
+The choice $\kappa<\kappa_0$ also gives $b\leq U/(4R)$ and the comparisons~\eqref{eq:family-initial-reserve}.
+They place the initial intervals well beyond the region of negative mass and make the negative exponent at most one per matched moment.
+The positive moment contribution has exponent at least four per moment.
+Thus $1+\log6<4$ supplies the signed quadrature reserve of Lemma~\ref{lem:initial-cell} once $K$ is large.
+
+Process every integer spin with $|J|\leq R_0b$, equivalently $|J|\leq T$, and start the tail layers at
+\begin{equation}
+  T=\lfloor R_0b\rfloor.
+  \label{eq:family-first-layer}
+\end{equation}
+The initial reserve also gives $U\geq16R_0b\geq16T$, so the processed fronts begin well beyond the first tail layer.
+For $b\geq1$, we have $T>R_0b-1>b$.
+For $R_0b\geq2$, we also have the lower bound
+\begin{equation}
+  T\geq\frac{R_0b}{2}=\frac{R_0\kappa}{2}a.
+  \label{eq:family-tail-ray}
+\end{equation}
+This is the positive-ray condition needed to control the entire unbounded tail with one charge threshold.
+
+\subsection{Paying for the finite initial repair}
+
+The initial holomorphic disk estimate gives the approximation ratio
+\begin{equation}
+  \rho=\frac{s}{100\sqrt2},\qquad \rho\geq2.
+\end{equation}
+For this estimate only, write $Q=U/b=1/(\kappa s^2)$.
+After including the total variation of each residual, the inverse bound, and the number of initial spin rows, the total exterior error divided by $H_a(e)$ is at most
+\begin{equation}
+  A_Q(1+a+B_0)^{11}
+  \exp\bigl(C_1k_{\mathrm{init}}+C_2B_0\bigr)
+  \rho^{-k_{\mathrm{init}}}.
+  \label{eq:family-initial-budget}
+\end{equation}
+The constants $C_1,C_2$ are independent of $Q$ and of $\delta\in[0,b]$; the coefficient $A_Q$ may depend on $Q$.
+The power eleven already includes the finite spin sum, whose row count is at most $10(1+a)$.
+To obtain this form, the compact-mass estimate writes its exponential rate in terms of $\sqrt{aU}$, independent of how large $U/b$ is, and then uses $\sqrt{aU}\leq2k_{\mathrm{init}}$.
+The bounded variation of the marker transfer is absorbed in the same constants.
+
+Choose $s$ large enough that $\rho\geq2$ and
+\begin{equation}
+  \log\rho\geq C_1+\frac{12C_2}{s}+1.
+\end{equation}
+This choice precedes $\kappa$.
+Equation~\eqref{eq:family-floor-bound} then bounds~\eqref{eq:family-initial-budget} by
+\begin{equation}
+  A_Q(1+a+B_0)^{11}e^{-k_{\mathrm{init}}}\longrightarrow0
+  \qquad(K\longrightarrow\infty).
+\end{equation}
+For each fixed $\kappa$, a sufficiently large charge therefore makes the cost at most $1/8$.
+A small $\kappa$ can enlarge $A_Q$ and hence the required threshold; it cannot change the already fixed $s$ or $\kappa_0$.
+This separation is what makes the interval of allowed real gap ratios nonempty.
+
+The reference error was at most $H_a/2$.
+Lemma~\ref{lem:initial-state} consequently gives a finite-stage modular construction with the same marker, all initial nodes strictly above $b$, and
+\begin{equation}
+  |q_J(E)-q^{(1)}_{a,J}(E)|\leq\frac58H_a(E)
+  \label{eq:initial-prepared-error}
+\end{equation}
+on the unprocessed region.
+There is ample room within the envelope for the summable costs of all tail repairs.
+
+\subsection{A moment reserve at every tail energy}
+
+At an integer layer $m\geq T$, use
+\begin{equation}
+  k_m=K_{\mathrm{tail}}\bigl(\lceil a\rceil+m+1\bigr).
+  \label{eq:family-tail-degree}
+\end{equation}
+For any cell beginning at $m\leq L<m+1$ and $a\geq1$,
+\begin{equation}
+  K_{\mathrm{tail}}(a+L)\leq k_m,\qquad
+  k_m+1\leq3(K_{\mathrm{tail}}+1)(a+L).
+  \label{eq:family-tail-degree-bound}
+\end{equation}
+Rounding upward preserves the lower bound that pays for exponential cancellation.
+The linear upper bound preserves the polynomial cost of requiring these moments.
+Lemma~\ref{lem:quad-tail} therefore applies to the real charge $a$, uniformly for all $L\geq ta$ at each fixed $t>0$.
+Equation~\eqref{eq:family-tail-ray} supplies $t=R_0\kappa/2$ for all layers of a chosen family.
+The corresponding sufficiently large charge threshold may depend on $\kappa$, but it works simultaneously for every tail energy and spin.
+
+The mechanism remains the strict exponential gap
+\begin{equation}
+  8\sqrt{aL}-7\sqrt{a(L+1)}\geq\frac12\sqrt{aL}
+  \qquad(L\geq10).
+\end{equation}
+It absorbs the polynomial losses in $k_m$ on the entire ray.
+This is why fixing $K_{\mathrm{tail}}$ before $s$ creates no conflict between the initial and tail moment requirements.
+
+\subsection{Paying for every tail repair}
+
+The tail repair cutoff is
+\begin{equation}
+  B_m=U+m+4.
+  \label{eq:tail-band}
+\end{equation}
+For a selected cell, write $\nu$ for its unit-node measure minus its current continuum restriction.
+The actual cell estimate gives
+\begin{equation}
+  \|\nu\|_{\mathrm{TV}}\leq12\exp\bigl(4\pi(a+L)\bigr).
+  \label{eq:tail-residual-variation}
+\end{equation}
+This bound concerns the signed residual; it does not presume that the original density was nonnegative everywhere.
+
+\begin{lemma}[Uniform cost of a tail cell]
+  \label{lem:tail-cell-budget}
+  \lean{ConjectureD.Construction.TailCell.real_exteriorNumerator_le_slotBudget,ConjectureD.Construction.canonicalTailMomentMultiplier_budget,ConjectureD.Construction.eventually_realTailCell_with_budget}
+  \uses{lem:repair-exterior,lem:quad-tail}
+  \leanok
+  There is a fixed positive integer $K_{\mathrm{tail}}$ such that every selected tail cell has complete exterior repair numerator bounded by
+  \begin{equation}
+    |q_{\mathcal D_{B_m}[\nu],j}(e)|
+    \leq\epsilon_m H_a(e),
+    \qquad e>B_m,\quad |j|\leq e,
+    \qquad
+    \epsilon_m=\frac{1}{512(2m+1)(m+1)(m+2)}.
+    \label{eq:slot-budget}
+  \end{equation}
+  This choice of $K_{\mathrm{tail}}$ is independent of $R,s,\kappa,K$, and the marker position $\delta$.
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  Moment cancellation and Lemma~\ref{lem:repair-exterior} give, with fixed constants $A,C>0$,
+  \begin{equation}
+    |q_{\mathcal D_{B_m}[\nu],j}(e)|
+    \leq A\|\nu\|_{\mathrm{TV}}(1+B_m+e)^2
+    \exp\bigl(CB_m+4\pi\sqrt e-k_m\log2\bigr).
+  \end{equation}
+  Since $U\leq a$, we have $B_m\leq4(a+m+1)$.
+  Also, for $e\geq1$, the polynomial in $e$ can be absorbed into $\exp(4\sqrt e)$, up to a factor exponential in $B_m$.
+  The inequality $4\pi+4\leq7\sqrt a$, valid for $a\geq100$, then absorbs all remaining output-energy growth into $H_a(e)$.
+  Combining this with~\eqref{eq:tail-residual-variation} gives a fixed $C_*>0$ such that
+  \begin{equation}
+    \frac{|q_{\mathcal D_{B_m}[\nu],j}(e)|}{H_a(e)}
+    \leq\exp\bigl((C_*-K_{\mathrm{tail}}\log2)(a+m+1)\bigr).
+  \end{equation}
+  Choose $K_{\mathrm{tail}}$ with $K_{\mathrm{tail}}\log2\geq C_*+16$.
+  Finally,
+  \begin{equation}
+    512(2m+1)(m+1)(m+2)\leq\exp(16(m+1))
+  \end{equation}
+  shows that the remaining exponential decay is at most $\epsilon_m$.
+  All constants used here preceded the choice of $s$.
+\end{proof}
+
+\begin{lemma}[One common parameter choice]
+  \label{lem:parameter-choice}
+  \lean{ConjectureD.Construction.exists_proportional_initial_data,ConjectureD.Construction.exists_fixedCutoff_initial_data,ConjectureD.Construction.exists_realFixedCutoffInitialCell_threshold,ConjectureD.Construction.exists_fixedCutoffInitialRepair_budget_ratio,ConjectureD.Construction.realTailMomentDegree,ConjectureD.Construction.ray_le_floor_layerStart,ConjectureD.Construction.eventually_realTailCell_with_budget}
+  \uses{lem:family-marker-transfer,lem:initial-cell,lem:initial-reference-bound,lem:quad-tail,lem:tail-cell-budget}
+  \leanok
+  There are fixed integers $R,s$ and a fixed $\kappa_0>0$ with the following properties.
+  For each real $0<\kappa<\kappa_0$, every sufficiently large exact charge $a_K$ admits all initial cells and the complete tail schedule above, with the marker at $\delta=b_K=\kappa a_K$.
+  For each fixed $\delta\geq0$, the same conclusion holds with the marker at $\delta$ after also requiring $b_K\geq\delta$.
+  In both cases the summed initial exterior error is at most $H_a/8$, every tail cell has the required moment reserve and slot budget, and the first tail layer satisfies $T>b_K\geq\delta$.
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  Choose $R_0,C_N,R$ from the reference estimates, then $K_{\mathrm{tail}}$ from the tail budget, and finally $s$ from the initial logarithmic gain.
+  Set $\kappa_0$ by~\eqref{eq:family-kappa-interval}.
+  These constants do not depend on the later $\kappa$ or $\delta$.
+  Once $\kappa$ is fixed, the reference threshold, the initial moment reserve, the initial repair budget, and the real-charge tail reserve each impose only a lower bound on $K$.
+  Take their maximum and enlarge it to ensure $b\geq1$, $a\geq100$, $U\geq16$, $a/s\geq2$, and $T\geq10$.
+  This gives the proportional marker choice $\delta=b$.
+  The reference estimates used throughout already allow the entire interval $0\leq\delta\leq b$, so for a prescribed fixed $\delta$ one only enlarges the threshold until $b_K\geq\delta$.
+  Zeroth-moment matching makes every later repair preserve the marker, including the threshold atom when $\delta=0$.
+\end{proof}
+
+For the proportional family, retain the chosen $\kappa$ and put $\delta_K=b_K$.
+For the fixed-gap family, choose once and for all $\kappa=\kappa_0/2$, keep the desired $\delta\geq0$ fixed, and let only the clearing cutoff $b_K=\kappa a_K$ grow.
+No divisibility subsequence is selected: $a_K$, $b_K$, and $k_{\mathrm{init}}$ tend to infinity for every later integer $K$.
+The next two sections apply these same parameter choices to the finite recurrence and its modular limit.

@@ -1,0 +1,140 @@
+\section{The observable and the entropy statement}
+\label{sec:entropy-statement}
+
+The gap theorem constructs discrete spectra with a deliberately placed light primary, positive integer multiplicities, and an exactly modular invariant torus partition function.
+A natural next question is whether their numerous high-energy states have the entropy predicted by a black hole.
+For the particular spectra constructed here, a fixed smooth energy resolution makes that comparison possible to every finite order in $1/c$.
+The reason is concrete: moving quadrature nodes while preserving many moments is almost invisible to a smooth test function.
+
+There are two distinct ingredients in this result.
+A fixed-cutoff construction supplies the necessary spectra and quantitative estimates uniformly in the prescribed gap.
+An analytic comparison then identifies their state count with the inverse Laplace transform of one perturbative BTZ contribution.
+Modular invariance and the gap alone do not supply the second ingredient.
+
+\subsection{Primary energy and cylinder energy}
+
+We use equal left and right central charges $c_L=c_R=c$, so the sum of the two central charges is $2c$.
+The sequence relevant to the construction is exact:
+\begin{equation}
+  a_K=\frac{100K}{31},\qquad c_K=12a_K+1,\qquad K\in\mathbb N_{>0}.
+  \label{eq:entropy-charge}
+\end{equation}
+For a primary of weights $(h,\bar h)$, write
+\begin{equation}
+  \Delta=h+\bar h,\qquad J=h-\bar h,\qquad
+  \widehat E=\Delta-a_K,\qquad
+  E_{\mathrm{prim}}=\Delta-\frac{c_K}{12}=\widehat E-\frac1{12}.
+  \label{eq:entropy-energy}
+\end{equation}
+The construction arranges the shifted primary energy $\widehat E$.
+The entropy is a function of the physical cylinder energy $E$.
+The companion gap article denotes the shifted primary energy $\widehat E$ simply by $E$; here the hat keeps it distinct from the entropy variable.
+Keeping the difference $1/12$ is essential for the finite-order coefficients.
+
+Fix $B>0$, independently of $K$.
+For every sufficiently large $K$ and every $\delta\in[0,B)$, we use a spectrum with one scalar primary at
+\begin{equation}
+  h=\bar h=\frac{a_K+\delta}{2},
+  \label{eq:entropy-marker}
+\end{equation}
+with multiplicity one; every other nonvacuum primary has $\widehat E>B$.
+At $\delta=0$ this is a nonvacuum primary with cylinder energy $-1/12$.
+The vacuum remains a separate state of dimension zero and cylinder energy $-c_K/12$.
+All nonvacuum primaries also satisfy $\widehat E\ge |J|$, equivalently $h,\bar h\ge a_K/2$, as in the gap theorem.
+The common lower bound on $K$ is independent of $\delta$.
+Section~\ref{sec:entropy-construction} explains the additional construction behind this uniform assertion.
+
+\subsection{What is counted}
+
+Let $p(n)$ denote the number of partitions of the nonnegative integer $n$.
+For a nonvacuum primary of multiplicity $d$, the descendants at levels $(n,\bar n)$ have multiplicity $d\,p(n)p(\bar n)$, energy and spin
+\begin{equation}
+  E_s=\widehat E-\frac1{12}+n+\bar n,
+  \qquad J_s=J+n-\bar n.
+  \label{eq:entropy-descendant-energy}
+\end{equation}
+For the vacuum, replace $p(n)$ by the number $p_{\mathrm{vac}}(n)$ of partitions with no part equal to one:
+\begin{equation}
+  p_{\mathrm{vac}}(0)=1,\qquad
+  p_{\mathrm{vac}}(n)=p(n)-p(n-1)\quad(n\ge1).
+  \label{eq:entropy-vacuum-partition}
+\end{equation}
+Its energy is $n+\bar n-c_K/12$.
+The subtraction removes the level-one null state and its descendants.
+Thus the two generating functions start at different levels:
+\begin{equation}
+  \sum_{n\ge0}p(n)q^n=\prod_{m\ge1}(1-q^m)^{-1},
+  \qquad
+  \sum_{n\ge0}p_{\mathrm{vac}}(n)q^n=\prod_{m\ge2}(1-q^m)^{-1}.
+  \label{eq:entropy-generating-function}
+\end{equation}
+
+\begin{definition}[Smooth full-state count]
+\label{def:entropy-count}
+\lean{BTZEntropy.SmoothKernel,BTZEntropy.stateMultiplicity,BTZEntropy.stateEnergy,BTZEntropy.smoothCount,BTZEntropy.smoothEntropy}
+\leanok
+Choose a fixed nonnegative function $\phi\in C_c^\infty(\mathbb R)$ with $\int_{\mathbb R}\phi(u)\,\dd u=1$.
+Its shape and width are independent of $K$.
+For the complete state spectrum described above, define
+\begin{equation}
+  N_\phi(E)=\sum_s d_s\phi(E_s-E),
+  \qquad S_\phi(E)=\log N_\phi(E)\quad\text{when }N_\phi(E)>0.
+  \label{eq:entropy-count}
+\end{equation}
+The sum includes every spin, every descendant level, and the vacuum module.
+All logarithms are natural.
+\end{definition}
+
+This is a smoothed density of states, not generally an integer.
+One may combine labels with equal energy and spin or retain the individual primary and descendant labels: the multiplicities add to the same answer.
+At any fixed $E$ the effective sum is finite.
+Indeed, compact support of $\phi$ bounds the dimension of the contributing primaries and the descendant levels, and the primary spectrum is locally finite.
+This observation also allows a finite stage of the spectral construction to determine the final observable exactly.
+
+\subsection{The uniform assertion}
+
+A selector $\sigma$ is a simultaneous choice of actual quadrature data in the construction for all admitted $(K,\delta)$.
+The allowed class is nonempty and fixes common moment degrees, the same reference measure, and common quantitative bounds.
+We display $\sigma$ only where its role in a uniform statement matters.
+In intermediate calculations $N_\phi$ always means the count of the same chosen spectrum.
+
+\begin{theorem}[Smooth BTZ entropy: Proposition 2.3]
+\label{thm:entropy-main}
+\lean{BTZEntropy.smoothBTZFamily_fixedCutoff,BTZEntropy.smoothBTZFamily_exists,BTZEntropy.SmoothBTZFamily,BTZEntropy.UniformRemainder}
+\leanok
+Fix $B>0$.
+There is a nonempty class of constructed spectral families $s_{\sigma,K,\delta}$ with the fixed-cutoff property above, exact torus modular invariance, positive integer primary multiplicities, and one vacuum.
+For every fixed kernel $\phi$ from Definition~\ref{def:entropy-count}, every integer $P\ge0$, and every $0<L\le U$, there are constants $C>0$ and $K_*$ such that, simultaneously for all allowed $\sigma$, all $K\ge K_*$, all $\delta\in[0,B)$, and all $\lambda\in[L,U]$, the count is positive and
+\begin{equation}
+  \left|S_{\phi,\sigma,K,\delta}(\lambda c_K)
+  -\left[2\pi c_K\sqrt{\frac\lambda3}-\frac12\log c_K
+       +\sum_{m=0}^{P}\frac{C_{m,\phi}(\lambda)}{c_K^m}\right]\right|
+  \le\frac{C}{c_K^{P+1}}.
+  \label{eq:entropy-main}
+\end{equation}
+The coefficients $C_{m,\phi}(\lambda)$ are the prescribed BTZ saddle coefficients defined in Section~\ref{sec:entropy-saddle}.
+They depend only on $\phi$ and $\lambda$, and are independent of $B$, $\delta$, and $\sigma$.
+\end{theorem}
+
+The constants and the threshold may depend on the fixed cutoff, kernel, order, energy interval, and the common construction bounds; they are chosen before the individual selector, gap, or energy ratio.
+In particular, $P=0$ gives the leading, logarithmic, and constant terms with an $O(c_K^{-1})$ remainder.
+The assertion holds at every finite order; it does not assert convergence of the resulting infinite formal series.
+The construction need not vary continuously with $\delta$.
+
+Dividing by $c_K$ gives the physical leading rate
+\begin{equation}
+  \lim_{K\to\infty}\frac{S_{\phi,\sigma,K,\delta}(\lambda c_K)}{c_K}
+     =2\pi\sqrt{\frac\lambda3}.
+  \label{eq:entropy-leading-rate}
+\end{equation}
+The finite-order result contains substantially more information: every permitted choice of atoms has the same smooth entropy coefficients.
+The theorem concerns all spins and a fixed compactly supported smooth kernel.
+Sharp windows, Gaussian kernels without compact support, and fixed-spin counting require additional comparison arguments and are not part of this statement.
+
+\subsection{The proof route}
+
+Section~\ref{sec:entropy-construction} supplies a fixed-cutoff spectrum together with its moment and density bounds.
+Section~\ref{sec:entropy-comparison} uses those bounds to replace the discrete full-state count by an integer-spin reference count to arbitrary inverse-power precision.
+Section~\ref{sec:entropy-reference} replaces integer spin by continuous spin and computes the reference transform exactly, including descendants and the cylinder shift.
+Section~\ref{sec:entropy-saddle} performs the uniform saddle expansion and takes its logarithm.
+The main issue at each comparison is that its error is small relative to the exponentially large count, uniformly over the same family of actual spectra.

@@ -1,0 +1,168 @@
+\section{A fixed-cutoff family of actual spectra}
+\label{sec:entropy-construction}
+
+The common construction in the gap article starts with a continuous modular reference, clears a low-energy region, and replaces the remaining continuum by atoms of unit weight.
+Each replacement preserves many moments.
+A modular repair compensates its effect outside the processed cell, while the atoms already placed remain fixed.
+Increasing the processed region then gives a permanent discrete spectrum.
+For entropy, we need the same construction with its low-energy geometry held fixed as the central charge grows.
+
+\subsection{What is fixed before the charge grows}
+
+Choose an enlarged clearing cutoff $b\ge B$, a finite initial spin radius and first tail layer $T>b$, and an initial processing endpoint $U_B$ much larger than $T$.
+All three depend on $B$ alone.
+The requested marker may lie anywhere in $0\le\delta<B$.
+The construction leaves one unit scalar atom there and clears the rest of the region below $b$.
+The remaining initial quadrature nodes lie strictly above $b$, and all tail nodes lie at or above $T$.
+These strict support properties give the claimed uniqueness of the first primary even when several later quadrature nodes coincide.
+
+The shifted threshold $\delta=0$ is included directly.
+At positive $\delta$, a local marker transfer moves one scalar atom from the clearing boundary to $\delta$ and applies its modular repair.
+At zero, the threshold contribution is supplied by the corresponding threshold functional in the same repair identity.
+It is not obtained by a continuity assumption on the selected spectra.
+The reference has the exact form ``one unit marker plus a density vanishing below the clearing cutoff'' in both cases.
+
+\begin{lemma}[Uniform fixed-cutoff construction]
+\label{lem:entropy-fixed-family}
+\lean{BTZEntropy.Construction.eventually_actualFixedFamilyDatum,BTZEntropy.Construction.exists_actualFixedFamilyThreshold,BTZEntropy.Construction.actual_uniformFixedCutoffFamily,BTZEntropy.Construction.eventually_fixedTail_hasTailCell,BTZEntropy.Construction.exists_fixedBand_initialRepair_bound}
+\leanok
+For the geometry just described, one threshold $K_0(B)$ supplies a genuine spectrum for every $K\ge K_0(B)$ and $\delta\in[0,B)$.
+Its primary multiplicities are positive integers, its shifted gap is exactly $\delta$ with one unit scalar first primary, and all other primaries have shifted energy strictly greater than $B$.
+The full character partition function converges and is modular invariant.
+The data of the construction retain the actual quadrature cells and the finite repair history producing this same spectrum.
+\end{lemma}
+
+\begin{proof}
+\leanok
+\uses{eq:entropy-charge}
+The main point is to choose one charge threshold before choosing the marker or the nodes.
+In an initial spin row, the negative part of the cleared reference has mass at most
+\begin{equation}
+  C_B(1+a)^9\exp\!\left(D_B\sqrt{ab}\right),
+  \qquad a=a_K,
+  \label{eq:entropy-initial-negative}
+\end{equation}
+whereas a terminal subinterval near $U_B$ has a positive reserve at the scale $\exp(4\sqrt{aU_B})$.
+Choose $U_B$ sufficiently large relative to $b$ so that this latter exponential dominates the former.
+The initial polynomial degree is
+\begin{equation}
+  k_{\mathrm{init}}=\left\lfloor\sqrt{aU_B}\right\rfloor.
+  \label{eq:entropy-initial-degree}
+\end{equation}
+Then the negative mass is bounded by a polynomial in $k_{\mathrm{init}}$ times $e^{k_{\mathrm{init}}}$, while the positive reserve grows at least as $e^{4k_{\mathrm{init}}}$.
+This gap between exponential rates gives the variation reserve required for equal-weight quadrature.
+The endpoint of each initial cell is allowed to vary in $[U_B,U_B+1]$; the mass gained over that terminal interval exceeds one, so continuity of the mass selects an integer total mass.
+The quadrature theorem replaces it by that many unit nodes, with exact moments through degree $k_{\mathrm{init}}$.
+
+Moment cancellation also makes the modular repair small outside the initial cells.
+Taylor expansion of the analytic repair kernel on a larger complex neighborhood produces a geometric factor decreasing with the moment degree.
+More explicitly, the exterior error divided by $e^{7\sqrt{ae}}$ is bounded by
+\begin{equation}
+  C_B(1+a)^{10}
+     \frac{\exp(C\sqrt{aU_B})}{\rho^{\lfloor\sqrt{aU_B}\rfloor}},
+  \qquad \log\rho\ge2C+1,
+  \label{eq:entropy-initial-repair-budget}
+\end{equation}
+where the Cauchy ratio $\rho$ is fixed before the charge.
+The geometric condition on that ratio holds once $a\ge10^4\rho^2(U_B+1)$.
+Since $\lfloor\sqrt{aU_B}\rfloor\ge\frac12\sqrt{aU_B}$ eventually, the quotient in \eqref{eq:entropy-initial-repair-budget} decays exponentially in the moment degree and dominates the polynomial factor.
+The resulting normalized exterior budget tends to zero as $a\to\infty$, uniformly for $0\le\delta\le b$ and for all initial nodes satisfying the cell conditions.
+There are only finitely many initial rows, fixed by $B$, so their total budget also tends to zero.
+One sufficiently large $a$ therefore works for every marker and every admitted initial quadrature.
+
+For the tail, choose the degree at layer $m$ to be
+\begin{equation}
+  k_m=K_{\mathrm{tail}}\bigl(\lceil a\rceil+m+1\bigr),
+  \qquad K_{\mathrm{tail}}\ge1,
+  \label{eq:entropy-tail-degree}
+\end{equation}
+with a fixed sufficiently large integer multiplier.
+The cell reserve remains available even though $T/a$ tends to zero.
+To see why, take $T\ge10$ and observe that
+\begin{equation}
+  \frac12\sqrt{aT}-6\log(a+T)\longrightarrow+\infty.
+  \label{eq:entropy-fixed-tail-margin}
+\end{equation}
+For sufficiently large $a$ the same expression with $T$ replaced by $L$ is increasing for $L\ge T$.
+Also $8\sqrt{aL}-7\sqrt{a(L+1)}\ge\frac12\sqrt{aL}$ there.
+Consequently, for any fixed $C>0$, one common charge threshold gives
+\begin{equation}
+  C(a+L)^6e^{7\sqrt{a(L+1)}}\le e^{8\sqrt{aL}}
+  \quad\text{for every }L\ge T,
+  \label{eq:entropy-fixed-tail-domination}
+\end{equation}
+and $e^{8\sqrt{aL}}/((L+1)(a+L)^{12})$ becomes arbitrarily large uniformly over these $L$.
+The positive part of the cell density therefore dominates its possible signed error and the polynomial cost of degree $k_m=O(a+L)$ quadrature.
+This gives an integer-mass cell of width at most one with a positive variation reserve, uniformly at every future layer.
+The analytic repair estimate, with $K_{\mathrm{tail}}$ sufficiently large, then makes the successive exterior errors summable and preserves the tail invariant.
+The cells advance every row to arbitrarily large energy and never alter earlier atoms.
+Thus the permanent spectrum is locally finite, with integer multiplicities.
+The remaining continuum tends to zero in the thermally weighted norm, and the finite-stage character identities pass to the limit.
+This proves modular invariance for the same permanent atoms.
+The support restrictions prove the gap and first-state assertions.
+All required lower bounds on $a$ concern the fixed geometry and common bounds, so they yield one threshold on $K$.
+\end{proof}
+
+The initial degree grows as $\sqrt c$, and the tail degrees grow at least as $c$.
+This distinction is useful: the entire initial packet is already negligible for the entropy comparison, whereas the tail carries the exponentially large high-energy count and needs arbitrarily accurate smooth quadrature.
+
+\subsection{What an allowed choice of nodes means}
+
+The proof does not select a unique arrangement of atoms.
+A selector is a simultaneous choice of the initial cells and each subsequent cell of the actual recursion.
+All selectors used here have the same repaired reference and degree schedules, and satisfy the same quantitative count and total-variation bounds.
+In particular, for an actual tail cell whose left endpoint is $L$, one has the common rough bounds
+\begin{equation}
+  \text{number of unit nodes}\le6e^{4\pi(a+L)},
+  \qquad
+  \text{variation of the replacement error}\le12e^{4\pi(a+L)}.
+  \label{eq:entropy-selector-bound}
+\end{equation}
+The initial node count is bounded by $C_B(1+a)^9e^{D_B\sqrt a}$.
+The precise smooth comparison uses sharper integrated estimates below; the rough bounds ensure that all selected recursions obey the same analytic control.
+
+\begin{definition}[Allowed selector class]
+\label{def:entropy-selector}
+\lean{BTZEntropy.Construction.fixedFamilyAdmission,BTZEntropy.Construction.fixedFamilySelectors,BTZEntropy.Construction.fixedFamily_selected_hasBounds,BTZEntropy.Construction.fixedFamilySelectors_nonempty}
+\leanok
+The allowed class consists of all actual choices with the prescribed fixed reference and degree schedules that obey the common local bounds throughout the recursion.
+Each choice retains its own finite history and the permanent spectrum formed from that history.
+The class is nonempty by Lemma~\ref{lem:entropy-fixed-family}.
+\end{definition}
+
+This definition contains local construction conditions only.
+No entropy estimate is imposed on a selector as an admission condition.
+Consequently, proving the comparison uniformly for this class has content: the positions and repetitions of the nodes can vary, while the entropy expansion remains the same.
+
+\subsection{The density which the cells approximate}
+
+At integer spin $J$, the leading vacuum reference is naturally written relative to
+\begin{equation}
+  \dd\mu_J(e)=\frac{\dd e}{\sqrt{e^2-J^2}},\qquad e>|J|,
+  \label{eq:entropy-row-measure}
+\end{equation}
+where $e$ denotes shifted primary energy in an integral.
+Its numerator is
+\begin{equation}
+  \begin{aligned}
+  \rho_{a,J}(e)&=2D_a(e+J)D_a(e-J),\\
+  D_a(t)&=\cosh\!\left(2\pi\sqrt{at}\right)
+         -\cosh\!\left(2\pi\sqrt{(a-2)t}\right).
+  \end{aligned}
+  \label{eq:entropy-reference-density}
+\end{equation}
+For large $a$ it is nonnegative on the physical cone.
+Its two factors retain the vacuum level-one subtraction.
+At $J=0$ and extensive energy, its exponential growth is $e^{4\pi\sqrt{ae}}$.
+
+The actual density preceding a cell is allowed to be signed.
+The construction controls its numerator $\rho_{\mathrm{pre},J}$ by
+\begin{equation}
+  \left|\rho_{\mathrm{pre},J}(e)-\rho_{a,J}(e)\right|
+       \le e^{7\sqrt{ae}}
+  \quad\text{on that cell}.
+  \label{eq:entropy-density-invariant}
+\end{equation}
+The smaller coefficient $7<4\pi$ leaves a strict exponential gap from the leading growth.
+Each cell is compared with the density in its own immediately preceding state.
+This keeps the comparison attached to the actual repair history, rather than to a hypothetical common density shared by all stages.

@@ -1,0 +1,181 @@
+\section{Why exact moments control a smooth state count}
+\label{sec:entropy-comparison}
+
+A smooth observable cannot resolve arbitrary changes of high moments on a short interval.
+Here the first many moments do not change at all: each cell replaces a signed continuum by unit atoms with exactly the same polynomial moments.
+The quantitative statement below converts that algebraic equality into an error estimate for the complete state count.
+
+\subsection{The square-root coordinate removes the spin edge}
+
+Consider a tail cell $[L,V]$ in spin row $J$, with $V-L\le1$ and $|J|\le L$.
+Normalize the coordinate $\sqrt{e-|J|}$ to $z\in[0,1]$.
+Then
+\begin{equation}
+  \begin{aligned}
+  e(z)&=|J|+\left(\sqrt{L-|J|}
+            +\bigl(\sqrt{V-|J|}-\sqrt{L-|J|}\bigr)z\right)^2\\
+      &=L+\alpha z+\beta z^2,
+  \qquad \alpha,\beta\ge0,\quad\alpha+\beta=V-L\le1.
+  \end{aligned}
+  \label{eq:entropy-cell-coordinate}
+\end{equation}
+Although the original row measure has an inverse-square-root singularity at the opening, the tested energy is a quadratic polynomial in this coordinate.
+In particular, $|e'|,|e''|\le2$ and every higher derivative vanishes.
+For a descendant level $q=n+\bar n$ the test function is
+\begin{equation}
+  h(z)=\phi\!\left(e(z)+q-\frac1{12}-E\right).
+  \label{eq:entropy-cell-test}
+\end{equation}
+At every fixed derivative order its norm is bounded by a constant depending only on the kernel and that order.
+There is no loss as the cell approaches the spin edge, and the bound is independent of $q$, $E$, $a$, and $J$.
+
+\begin{lemma}[One-cell smooth comparison]
+\label{lem:entropy-cell}
+\lean{BTZEntropy.Comparison.exists_uniform_cellTest_polynomial_approximation,BTZEntropy.Comparison.exists_uniform_tailCell_absMass_error_le}
+\leanok
+Let $Q$ be the atomic measure of a tail cell and let $\mu$ be its current signed continuum measure.
+If their moments agree through degree $k$, then for every fixed positive integer $M$,
+\begin{equation}
+  \left|\int h\,\dd(Q-\mu)\right|
+    \le C_{\phi,M}(k+1)^{-M}\|\mu\|_{\mathrm{TV}}.
+  \label{eq:entropy-cell-error}
+\end{equation}
+The constant is uniform in the actual cell, descendant level, and allowed selector.
+\end{lemma}
+
+\begin{proof}
+\leanok
+\uses{eq:entropy-cell-coordinate,eq:entropy-tail-degree}
+A polynomial approximation estimate on $[0,1]$ gives, for every $M$, a polynomial $p$ of degree at most $k$ such that
+\begin{equation}
+  \|h-p\|_\infty\le C_{\phi,M}(k+1)^{-M}.
+  \label{eq:entropy-polynomial-error}
+\end{equation}
+The needed derivative norms are uniform by \eqref{eq:entropy-cell-coordinate}.
+One way to understand the estimate is to set $z=(1+\cos\theta)/2$ and approximate the resulting smooth even periodic function by its Fourier series: repeated differentiation makes the Fourier coefficients decrease to any chosen power, and the even trigonometric polynomial is a polynomial in $z$.
+
+Moment equality kills the polynomial contribution exactly.
+Moreover, $Q$ is positive and has the same total mass as $\mu$, so $Q([0,1])\le\|\mu\|_{\mathrm{TV}}$.
+Consequently
+\begin{equation}
+  \left|\int(h-p)\,\dd(Q-\mu)\right|
+     \le\bigl(Q([0,1])+\|\mu\|_{\mathrm{TV}}\bigr)\|h-p\|_\infty
+     \le2\|\mu\|_{\mathrm{TV}}\|h-p\|_\infty.
+  \label{eq:entropy-total-variation}
+\end{equation}
+This proves the result after changing the constant.
+By \eqref{eq:entropy-tail-degree}, $k\ge a$, so the degree factor may be bounded by $(1+a)^{-M}$.
+Only the test function has been differentiated; no smoothness or positivity of the evolving signed density was needed.
+\end{proof}
+
+\subsection{Adding cells and descendants without losing the exponent}
+
+Fix $R>0$ with $\operatorname{supp}\phi\subset[-R,R]$ and set $E=\lambda c$.
+A cell and descendant level $q$ can contribute only if the cell meets
+\begin{equation}
+  \left[E-q+\frac1{12}-R,\ E-q+\frac1{12}+R\right].
+  \label{eq:entropy-relevant-window}
+\end{equation}
+Including the possible width of a boundary cell enlarges the upper endpoint to
+\begin{equation}
+  X-q,\qquad X=E+R+\frac{13}{12}.
+  \label{eq:entropy-window-upper}
+\end{equation}
+Thus a large descendant level leaves less energy for its primary.
+It is essential to retain this coupling when summing errors.
+Bounding all primaries and all descendant levels independently would count many pairs that cannot lie in the observation window and would spoil the exponential estimate.
+
+In a fixed spin row the chronological cells have disjoint interiors.
+Their absolute masses therefore consume the row's density envelope at most once.
+After summing spin rows and descendant multiplicities, the one-cell estimate gives
+\begin{equation}
+  |\text{total quadrature error}|
+  \le C_{\phi,M,L,U}\,
+       \frac{(1+X)^2e^{4\pi\sqrt{aX}}}{(1+a)^M}
+  \quad(\lambda\in[L,U]).
+  \label{eq:entropy-summed-error}
+\end{equation}
+
+The descendant sum in this bound can be understood through its Boltzmann weights.
+Concavity of the square root gives
+\begin{equation}
+  4\pi\sqrt{a(X-q)}\le4\pi\sqrt{aX}
+                         -2\pi\sqrt{\frac aX}\,q
+  \qquad(0\le q\le X).
+  \label{eq:entropy-descendant-penalty}
+\end{equation}
+On the fixed energy-ratio interval, the coefficient of $q$ is bounded below by a positive constant.
+Hence the sum of $p(n)p(\bar n)$ against the remaining exponential penalty is bounded by a convergent descendant product, uniformly in $c$.
+This explains why adding all descendants does not change the leading exponential rate.
+
+Since $a=(c-1)/12$ and $X=\lambda c+O_\phi(1)$, uniformly for $\lambda\in[L,U]$,
+\begin{equation}
+  4\pi\sqrt{aX}\le2\pi c\sqrt{\frac\lambda3}+C_{\phi,L}.
+  \label{eq:entropy-exponent-shift}
+\end{equation}
+For a requested final order $c^{-Q}$, take $M=Q+4$ in \eqref{eq:entropy-summed-error}.
+The extra powers absorb $(1+X)^2$ and the $\sqrt c$ needed to compare with the Gaussian saddle scale
+\begin{equation}
+  \mathcal N(c,\lambda)=\frac{e^{2\pi c\sqrt{\lambda/3}}}{\sqrt c}.
+  \label{eq:entropy-saddle-scale}
+\end{equation}
+Thus the total quadrature error is $O(\mathcal N(c,\lambda)c^{-Q})$ for every fixed $Q$.
+
+\subsection{Density errors and low-energy pieces}
+
+Three other contributions must be controlled before the comparison reaches the full integer-spin reference.
+First, the current continuum in each cell differs from the leading density by \eqref{eq:entropy-density-invariant}.
+Summing this error uses the same disjointness and descendant-dependent window.
+The resulting rate is strictly below the leading one because $7<4\pi$.
+For example, any fixed intermediate coefficient between $7$ and $4\pi$ absorbs the descendant summation for sufficiently large $a$.
+After division by \eqref{eq:entropy-saddle-scale}, this error is exponentially small in $c$, uniformly on $[L,U]$.
+
+Second, the actual initial packet, the unit marker, and the vacuum module have at most
+\begin{equation}
+  C_{B,\phi,U}\exp\!\left(D_{B,\phi,U}\sqrt c\right)
+  \label{eq:entropy-initial-small}
+\end{equation}
+weight in the observation window.
+For the initial packet this follows from its $C_B(1+a)^9e^{D_B\sqrt a}$ node bound and the partition estimate $p(n)\le e^{C\sqrt n}$; polynomial factors can be absorbed in $e^{D\sqrt c}$.
+The marker has multiplicity one, and the null-subtracted vacuum has no more states than the ordinary two-sided descendant tower.
+The finite boundary band between the fixed tail starting layer and the selected initial fronts satisfies the same bound.
+Since the main count grows as $e^{\gamma c}/\sqrt c$ with $\gamma$ bounded below on $[L,U]$, all these terms are smaller than every prescribed inverse power relative to the main count.
+
+Third, extending the remaining reference down to its true spin openings requires care at the scalar origin.
+The row measure there is $\dd e/e$, whose unweighted mass is infinite.
+The actual vacuum numerator cancels this singularity.
+For fixed $T$ and $|J|\le e\le T$, one has
+\begin{equation}
+  0\le\rho_{a,J}(e)\le32\pi^2ae\,e^{4\pi\sqrt{aT}},
+  \qquad
+  \sum_{J\in\mathbb Z}\int_{|J|}^{T}\rho_{a,J}(e)\,\dd\mu_J(e)
+     \le96\pi^2a(1+T)^2e^{4\pi\sqrt{aT}}.
+  \label{eq:entropy-low-reference}
+\end{equation}
+The left integral includes only $|J|<T$.
+Keeping this numerator, rather than bounding the bare singular measure, proves that the omitted low reference band and all its descendants also obey \eqref{eq:entropy-initial-small}.
+
+\begin{lemma}[Comparison with the full integer-spin reference]
+\label{lem:entropy-integer-reference}
+\lean{BTZEntropy.Comparison.exists_uniform_relevantPacket_exp_error_le,BTZEntropy.Comparison.exists_fixedFamily_selected_quadrature_btzScale,BTZEntropy.Comparison.fixedFamily_initial_vacuum_uniform_sqrt_bound,BTZEntropy.Comparison.fixedFamilyBoundaryPacket_uniform_sqrt_bound,BTZEntropy.Comparison.fixedFamily_fullIntegerReference_uniformRemainder}
+\leanok
+Let $N_\phi^{\mathbb Z}(E)$ be the smooth count formed from \eqref{eq:entropy-reference-density}, all integer primary spins, the full physical cone $e>|J|$, and both ordinary descendant towers.
+For every fixed $Q\ge1$,
+\begin{equation}
+  N_{\phi,\sigma,K,\delta}(\lambda c_K)-N_\phi^{\mathbb Z}(\lambda c_K)
+      =O\!\left(\mathcal N(c_K,\lambda)c_K^{-Q}\right),
+  \label{eq:entropy-integer-comparison}
+\end{equation}
+uniformly for all allowed selectors, $\delta\in[0,B)$, and $\lambda\in[L,U]$.
+\end{lemma}
+
+\begin{proof}
+\leanok
+\uses{lem:entropy-cell,lem:entropy-fixed-family,eq:entropy-summed-error,eq:entropy-low-reference}
+For each finite observation window, local finiteness and permanent stabilization give a finite stage containing every contributing atom and descendant label.
+Decompose its count into the initial packet and the finitely many relevant tail cells.
+Replace each cell by its own preceding continuum using Lemma~\ref{lem:entropy-cell}, then replace that continuum by the leading reference.
+The exact decomposition leaves precisely the quadrature error, preceding-density error, initial packet and vacuum, and fixed boundary bands estimated above.
+The bounds are independent of the chosen finite stage once it contains the support of the observable.
+Their sum proves \eqref{eq:entropy-integer-comparison} for the actual permanent spectrum.
+\end{proof}

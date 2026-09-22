@@ -1,0 +1,365 @@
+\section{Replacing a signed continuum by integer multiplicity}
+\label{sec:quadrature}
+
+The local repair of Section~\ref{sec:repair} becomes small at high energy when its input has many vanishing moments.
+We therefore want to replace a piece of continuum by finitely many atoms with the same moments.
+There are two constraints: the continuum can have a negative part, and every replacement atom must have weight one.
+An ordinary quadrature formula with arbitrary positive real weights would not establish integer spectral multiplicity.
+
+The relevant positivity condition concerns only finitely many moments.
+For example, a signed density can integrate positively against every nonzero nonnegative polynomial of degree at most $k$, even though a sufficiently localized positive test function detects its negative part.
+Such a density is indistinguishable, at this finite resolution, from a positive measure.
+The argument below strengthens this observation to give exactly a prescribed number of unit atoms.
+
+\subsection{The finite moment problem}
+
+Let $I=[u,v]$ be a nondegenerate compact interval and let $\mathcal{L}$ be a real linear functional on polynomials of degree at most $k$.
+In the application,
+\begin{equation}
+  \mathcal{L}(p)=\int_I p(x)f(x)\,dx,
+\end{equation}
+where $f$ is an integrable signed density.
+Write $\operatorname{Var}_I(p)$ for the total variation of $p$ on $I$: the supremum of $\sum_i|p(x_{i+1})-p(x_i)|$ over increasing finite partitions.
+For a polynomial this equals $\int_I|p'(x)|\,dx$; the estimates below only need the upper bound by that integral.
+Thus variation measures how much a test polynomial changes along the interval, independently of an added constant.
+
+\begin{theorem}[Prescribed number of unit atoms]
+\label{lem:quad-unit-nodes}
+\lean{ConjectureD.Quadrature.exists_interior_unit_nodes_of_variation_reserve}
+\leanok
+Suppose $\mathcal{L}(1)=N$ is a positive integer and, for some $\beta>1/2$,
+\begin{equation}
+  \mathcal{L}(p)\geq \beta\operatorname{Var}_I(p)
+  \qquad\text{whenever }\deg p\leq k\text{ and }p\geq0\text{ on }I.
+  \label{eq:quad-reserve}
+\end{equation}
+Then there exist $x_1,\ldots,x_N\in(u,v)$ such that
+\begin{equation}
+  \sum_{i=1}^{N}p(x_i)=\mathcal{L}(p)
+  \qquad(\deg p\leq k).
+  \label{eq:quad-exact}
+\end{equation}
+Repeated nodes are allowed.
+\end{theorem}
+
+The parameter $\beta$ measures a quantitative margin of positivity.
+A nonconstant polynomial has positive variation, so \eqref{eq:quad-reserve} already implies strict positivity for every nonzero nonnegative polynomial; positive constants are handled by $\mathcal{L}(1)=N>0$.
+The particular threshold $1/2$ comes from the midpoint integration estimate used below.
+
+\subsection{Why a signed functional has a positive representation}
+
+For $k\geq1$, consider the moment curve
+\begin{equation}
+  v(x)=(x,x^2,\ldots,x^k),\qquad
+  C=\operatorname{conv}\{v(x):x\in I\},\qquad
+  z_* = \frac{1}{N}\bigl(\mathcal{L}(x),\ldots,\mathcal{L}(x^k)\bigr).
+\end{equation}
+Here $C$ is the compact convex set of moments of probability measures on $I$.
+Its interior is nonempty: a hyperplane containing the entire moment curve would give a nonzero polynomial that is constant on an interval, which is impossible.
+
+\begin{lemma}[Interior margin for the moment vector]
+\label{lem:quad-interior}
+\lean{ConjectureD.Quadrature.translated_variationReserveBall_subset_interior}
+\leanok
+Under \eqref{eq:quad-reserve}, the compact convex set
+\begin{equation}
+  D=\left\{z\in\mathbb{R}^{k}:
+    |w\cdot(z-z_*)|\leq\frac{1}{2N}
+    \operatorname{Var}_I\!\left(\sum_{r=1}^{k}w_r x^r\right)
+    \text{ for every }w\in\mathbb{R}^{k}\right\}
+  \label{eq:quad-domain}
+\end{equation}
+is contained in the interior of $C$.
+\end{lemma}
+
+\begin{proof}
+  \leanok
+Fix a nonzero vector $w$ and put $p(x)=w\cdot v(x)$.
+The polynomial $\max_I p-p$ is nonnegative, and subtracting $p$ from a constant preserves its variation.
+Consequently,
+\begin{equation}
+  \max_I p-w\cdot z_*
+  =\frac{\mathcal{L}(\max_I p-p)}{N}
+  \geq\frac{\beta}{N}\operatorname{Var}_I(p).
+\end{equation}
+For $z\in D$, the allowed displacement consumes at most $\operatorname{Var}_I(p)/(2N)$ of this margin.
+Because $\beta>1/2$ and $p$ is nonconstant, $w\cdot z<\max_Ip$.
+Thus every nonzero linear functional takes a strictly larger value somewhere in $C$ than at $z$.
+The separating hyperplane theorem places $z$ in the interior.
+The set $D$ is closed and convex because its definition is an intersection of closed strips; testing the coordinate directions bounds each coordinate, so it is compact.
+\end{proof}
+
+An interior moment vector admits more than an abstract positive measure: it admits a strictly positive continuous density.
+We need a continuous choice of these densities as $z$ varies in $D$, because the final step uses a fixed point theorem.
+The following construction supplies that continuity explicitly.
+
+\begin{lemma}[Continuous positive realization]
+\label{lem:quad-density}
+\lean{ConjectureD.Quadrature.exists_positiveDensity_with_all_moments,ConjectureD.Quadrature.exists_positive_density_family_of_mem_interior}
+\leanok
+Let $D$ be a compact set of interior points of $C$.
+There are densities $\rho_z(x)>0$, jointly continuous for $(z,x)\in D\times I$, such that
+\begin{equation}
+  \int_I\rho_z(x)\,dx=1,
+  \qquad
+  \int_I v(x)\rho_z(x)\,dx=z.
+  \label{eq:quad-density-moment}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+  \leanok
+First consider the set of moment vectors obtained from strictly positive continuous probability densities.
+This set is convex: take the same convex combination of the densities.
+It is also open, for the following elementary reason.
+Given a density $\rho>0$, change its first $k+1$ moments, including the mass, by a vector $\delta$.
+Seek a polynomial correction $h(x)=\sum_{j=0}^{k}c_jx^j$.
+The required coefficients solve
+\begin{equation}
+  \sum_{j=0}^{k}G_{ij}c_j=\delta_i,
+  \qquad G_{ij}=\int_I x^{i+j}\,dx,
+  \qquad 0\leq i\leq k.
+  \label{eq:quad-gram}
+\end{equation}
+The matrix $G$ is positive definite, since
+\begin{equation}
+  \sum_{i,j=0}^{k}c_iG_{ij}c_j
+  =\int_I\left(\sum_{j=0}^{k}c_jx^j\right)^2dx>0
+\end{equation}
+for every nonzero coefficient vector.
+It therefore has an inverse, and $\|h\|_{\infty}\leq C_I\|\delta\|$ for a fixed constant at this degree and interval.
+Since $\rho$ has a positive minimum on $I$, small moment changes preserve strict positivity.
+Taking $\delta_0=0$ preserves probability mass.
+
+Next, continuous narrow bumps approximate any point mass on $I$ in all these finitely many moments.
+Adding an arbitrarily small uniform density makes each approximation strictly positive.
+Hence the closure of the positive-density moment set contains the moment curve and, by convexity, all of $C$.
+An open convex set contains the interior of its closure; therefore every interior point of $C$ has a positive continuous realization.
+
+Finally choose one such density at each point of $D$.
+The polynomial correction \eqref{eq:quad-gram} extends it to a continuous positive realization of all nearby target vectors.
+Compactness gives finitely many such neighborhoods.
+A continuous partition of unity subordinate to these neighborhoods combines the local densities into a global family.
+Every local density used at a given $z$ has the same moments $(1,z)$, so their convex combination retains those moments and remains strictly positive.
+\end{proof}
+
+This is the realization argument used in the formal proof: finite-dimensional linear algebra, approximation of point masses, and a partition of unity.
+No choice of nodes has yet been made.
+
+\subsection{From approximate nodes to exact nodes}
+
+For each $z\in D$, let
+\begin{equation}
+  F_z(x)=\int_u^x\rho_z(t)\,dt.
+\end{equation}
+Strict positivity makes $F_z$ a strictly increasing continuous map from $I$ onto $[0,1]$.
+Its inverse is the quantile function: $F_z^{-1}(t)$ is the point below which a fraction $t$ of the probability mass lies.
+Choose the midpoint of each of the $N$ equal probability bins:
+\begin{equation}
+  x_i(z)=F_z^{-1}\!\left(\frac{i-1/2}{N}\right),
+  \qquad 1\leq i\leq N.
+  \label{eq:quad-quantile}
+\end{equation}
+Joint continuity and positivity on the compact set $D\times I$ make these nodes continuous in $z$. Since $0<(i-1/2)/N<1$, each quantile lies strictly inside $(u,v)$. This strictness keeps replacement states away from the prescribed first level.
+
+\begin{lemma}[Midpoint quantile error]
+\label{lem:quad-midpoint}
+\lean{ConjectureD.Quadrature.quantile_midpoint_error,ConjectureD.Quadrature.midpointQuantileNode_error,ConjectureD.Quadrature.midpointQuantileNode_continuous}
+\leanok
+For every polynomial $p$,
+\begin{equation}
+  \left|\frac{1}{N}\sum_{i=1}^{N}p(x_i(z))
+  -\int_I p(x)\rho_z(x)\,dx\right|
+  \leq\frac{\operatorname{Var}_I(p)}{2N}.
+  \label{eq:quad-midpoint-error}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+  \leanok
+\uses{lem:quad-density}
+Use the probability coordinate $t=F_z(x)$.
+The integral becomes $\int_0^1p(F_z^{-1}(t))\,dt$.
+On a bin of length $1/N$, split at its midpoint.
+On each half, the discrepancy between the midpoint value and the function is at most the variation on that half.
+Integrating gives at most $1/(2N)$ times the sum of the two variations.
+Adding the bins yields \eqref{eq:quad-midpoint-error}, since a monotone change of variable does not increase total variation.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{lem:quad-unit-nodes}]
+  \leanok
+\proves{lem:quad-unit-nodes}
+\uses{lem:quad-interior,lem:quad-density,lem:quad-midpoint}
+For $k=0$, place all $N$ nodes anywhere in $(u,v)$.
+For $k\geq1$, form the compact convex domain $D$ in \eqref{eq:quad-domain}, its density family, and the continuous moment map
+\begin{equation}
+  Q(z)=\frac{1}{N}\sum_{i=1}^{N}v(x_i(z)).
+\end{equation}
+Applied to $p(x)=w\cdot v(x)$, the midpoint estimate says that $Q(z)-z$ satisfies every displacement bound defining $D-z_*$.
+Those bounds are symmetric under a change of sign.
+Thus
+\begin{equation}
+  z\longmapsto z_*+z-Q(z)
+\end{equation}
+is a continuous map from $D$ to itself.
+Brouwer's fixed point theorem gives a point with $Q(z)=z_*$.
+At that point the $N$ nodes have the desired nonconstant moments.
+Their total mass is exactly $N$, so the constant moment also agrees.
+Linearity now gives \eqref{eq:quad-exact} for every polynomial through degree $k$.
+\end{proof}
+
+\subsection{A usable test for signed densities}
+
+The quadrature theorem is useful only if its positivity margin can be proved without already knowing the replacement nodes.
+We now give the estimates used in the construction.
+Their interpretation is simple: a polynomial of bounded degree cannot concentrate all its mass inside an arbitrarily narrow negative region.
+
+\begin{lemma}[Polynomial concentration and variation]
+\label{lem:quad-polynomial}
+\lean{ConjectureD.Quadrature.polynomial_derivative_abs_le_degree_succ_cube,ConjectureD.Quadrature.polynomial_eval_le_integral,ConjectureD.Quadrature.polynomial_sq_mul_integral_lower,ConjectureD.Quadrature.polynomial_variation_le_integral}
+\leanok
+Let $I=[u,u+d]\subset[0,\infty)$, where $d>0$, and let $p\geq0$ on $I$ have degree at most $k$.
+Then
+\begin{align}
+  \|p'\|_{\infty}&\leq\frac{4(k+1)^3}{d}\|p\|_{\infty},
+  &\|p\|_{\infty}&\leq\frac{16(k+1)^3}{d}\int_Ip(x)\,dx,\label{eq:quad-peak}\\
+  \int_Ix^2p(x)\,dx&\geq\frac{d^2}{8192(k+1)^6}\int_Ip(x)\,dx,
+  &\operatorname{Var}_I(p)&\leq\frac{64(k+1)^6}{d}\int_Ip(x)\,dx.
+  \label{eq:quad-weighted}
+\end{align}
+\end{lemma}
+
+\begin{proof}
+  \leanok
+Markov's inequality for polynomials on an interval bounds the derivative by a constant times $k^2\|p\|_\infty/d$; the displayed weaker degree factor is convenient throughout the construction.
+It follows that near a maximum the polynomial remains at least half its maximum for a one-sided interval of length comparable to $d/(k+1)^3$.
+Integrating that interval proves the second bound in \eqref{eq:quad-peak}.
+
+Remove the leftmost interval of length $d/[64(k+1)^3]$.
+The supremum bound shows that this removes at most one quarter of $\int_Ip$.
+On what remains, $x$ is at least $d/[64(k+1)^3]$, because $u\geq0$.
+Multiplying by this lower bound for $x^2$ proves the first inequality in \eqref{eq:quad-weighted}, with the stated relaxed constant.
+Finally, $\operatorname{Var}_I(p)\leq\int_I|p'|$ and the two estimates in \eqref{eq:quad-peak} give the variation bound.
+\end{proof}
+
+\begin{lemma}[Quadratic lower bound for a signed density]
+\label{lem:quad-signed}
+\lean{ConjectureD.Quadrature.signedDensityFunctional_lower,ConjectureD.Quadrature.signedDensityFunctional_variation_reserve,ConjectureD.Quadrature.exists_unit_nodes_of_signed_density_lower_bound}
+\leanok
+Suppose $f$ is integrable on $I=[u,u+d]\subset[0,\infty)$ and
+\begin{equation}
+  f(x)\geq Ax^2-B,\qquad A,B\geq0.
+\end{equation}
+For every nonnegative polynomial of degree at most $k$,
+\begin{equation}
+  \mathcal{L}(p)\geq
+  \left(\frac{Ad^2}{8192(k+1)^6}-B\right)\int_Ip(x)\,dx.
+  \label{eq:quad-signed-lower}
+\end{equation}
+If the bracket is positive, \eqref{eq:quad-reserve} holds with
+\begin{equation}
+  \beta=
+  \frac{d}{64(k+1)^6}
+  \left(\frac{Ad^2}{8192(k+1)^6}-B\right).
+  \label{eq:quad-signed-reserve}
+\end{equation}
+If also $\beta>1/2$ and $\int_I f=N\in\mathbb{N}_{>0}$, the density has an exact replacement by $N$ unit atoms through degree $k$.
+\end{lemma}
+
+\begin{proof}
+  \leanok
+\uses{lem:quad-polynomial,lem:quad-unit-nodes}
+Multiply the density lower bound by $p\geq0$, integrate, and apply the weighted estimate in Lemma~\ref{lem:quad-polynomial}.
+Its variation bound gives \eqref{eq:quad-signed-reserve}, and Theorem~\ref{lem:quad-unit-nodes} supplies the nodes.
+\end{proof}
+
+\subsection{Why the test works at every spin opening}
+
+Let a spin-$J$ continuum have numerator $q_J(E)$ relative to $d\omega_J(E)$.
+On a short energy interval $[L,V]$, with $|J|\leq L$ and $1/2\leq V-L\leq1$, use
+\begin{equation}
+  x=\sqrt{E-|J|},\qquad
+  f_J(x)=\frac{2q_J(|J|+x^2)}{\sqrt{x^2+2|J|}}.
+  \label{eq:quad-coordinate-density}
+\end{equation}
+This is the ordinary density with respect to $dx$, obtained by including the Jacobian in $q_J(E)d\omega_J(E)$.
+The new interval has length
+\begin{equation}
+  \frac{1}{4\sqrt{L+1}}\leq d\leq1.
+  \label{eq:quad-cell-width}
+\end{equation}
+At a nonzero-spin opening $L=|J|$, the transformation removes the square-root singularity of the reference measure.
+For the scalar row, the tail starts at positive $L$, so it never reaches the singular scalar origin.
+
+\begin{lemma}[Uniform positivity for tail moments]
+\label{lem:quad-tail}
+\lean{ConjectureD.Construction.cellCoordinateDensity_lower_bound_of_vacuum_error,ConjectureD.Construction.eventually_tail_exponential_dominates,ConjectureD.Construction.eventually_tail_reserve_ge_uniform,ConjectureD.Construction.eventually_realTailCell,ConjectureD.Construction.realTailMomentDegree_add_one_le}
+\leanok
+Suppose $q_J$ is integrable against $d\omega_J$ on the unprocessed interval $[L,L+1]$ and satisfies
+\begin{equation}
+  |q_J(E)-q^{(1)}_{a,J}(E)|\leq H_a(E),
+  \qquad H_a(E)=e^{7\sqrt{aE}}.
+  \label{eq:quad-tail-error}
+\end{equation}
+Fix $t>0$ and a positive integer $K_{\mathrm{tail}}$.
+For all sufficiently large real $a$, uniformly for $L\geq ta$, $|J|\leq L$, and $m\leq L<m+1$, the integer degree
+\begin{equation}
+  k_m=K_{\mathrm{tail}}\bigl(\lceil a\rceil+m+1\bigr)
+\end{equation}
+has a variation margin exceeding $1/2$ on every interval with $1/2\leq V-L\leq1$.
+One can select such a $V$ with positive integer continuum mass, and replace its continuum by exactly that number of unit atoms while matching all $x$-moments through degree $k_m$.
+\end{lemma}
+
+\begin{proof}
+  \leanok
+\uses{lem:quad-signed,lem:initial-vacuum}
+The vacuum lower bound retains $E^2-J^2=x^2(x^2+2|J|)$.
+After \eqref{eq:quad-coordinate-density}, the positive term is therefore bounded below by a constant times $\sqrt{L}\,x^2e^{8\sqrt{aL}}$.
+The allowed negative error is bounded in absolute value by a constant times $L^{-1/2}e^{7\sqrt{a(L+1)}}$.
+Here and below positive unspecified constants are independent of $a,L,J$.
+Together with \eqref{eq:quad-cell-width}, Lemma~\ref{lem:quad-signed} gives
+\begin{equation}
+  \mathcal{L}(p)\geq\frac{1}{\sqrt{L+1}}
+  \left[\frac{c_1e^{8\sqrt{aL}}}{(k_m+1)^6}
+    -c_2e^{7\sqrt{a(L+1)}}\right]\int_Ip(x)\,dx.
+  \label{eq:quad-tail-bracket}
+\end{equation}
+The edge factor has become precisely the $x^2$ weight handled by the polynomial estimate.
+Thus the proof does not require pointwise positivity at the opening itself.
+
+For $L\geq10$,
+\begin{equation}
+  8\sqrt{aL}-7\sqrt{a(L+1)}\geq\tfrac12\sqrt{aL}.
+\end{equation}
+Also $k_m+1\leq3(K_{\mathrm{tail}}+1)(a+L)$.
+The logarithm of the positive-to-negative ratio in \eqref{eq:quad-tail-bracket} is consequently bounded below by
+\begin{equation}
+  \tfrac12\sqrt{aL}-6\log(a+L)-C_{\mathrm{tail}}.
+\end{equation}
+For $a\geq12$, the expression before $C_{\mathrm{tail}}$ is increasing in $L>0$.
+At $L=ta$, with $t>0$ fixed, it tends to infinity as $a\to\infty$.
+This proves domination simultaneously at all larger energies, including unbounded $L$.
+Using the variation bound once more gives
+\begin{equation}
+  \beta_{a,L}\geq
+  \frac{c_3e^{8\sqrt{aL}}}{(L+1)(k_m+1)^{12}},
+  \qquad \inf_{L\geq ta}\beta_{a,L}\longrightarrow\infty.
+\end{equation}
+
+The mass up to $V$ is continuous in $V$.
+The positive bracket in \eqref{eq:quad-tail-bracket}, applied to $p=1$, already makes the mass at $V=L+1/2$ positive.
+On the terminal half interval $[L+1/2,L+1]$, one has $E-|J|\geq1/2$; the same vacuum estimate makes its density positive and its mass greater than one for the common large-$a$ threshold.
+The intermediate value theorem therefore selects $V\in[L+1/2,L+1]$ with positive integer mass.
+The uniform variation margin holds at this endpoint, so Theorem~\ref{lem:quad-unit-nodes} completes the replacement.
+\end{proof}
+
+The replacement is a statement about a finite signed measure on one interval.
+If $Q$ is the unit-atom measure and $\nu=Q-\mu|_{[L,V]}$, then moment matching includes zero total mass and
+\begin{equation}
+  \|\nu\|_{\mathrm{TV}}
+  \leq N+|\mu|([L,V])
+  \leq2|\mu|([L,V]).
+  \label{eq:quad-residual-variation}
+\end{equation}
+The absolute continuum mass is essential in this estimate: its signed mass $N$ need not control its total variation.
+The atoms, including any repeated nodes, all have positive integer multiplicity, and the residual is exactly the moment-canceling input needed by the local repair.

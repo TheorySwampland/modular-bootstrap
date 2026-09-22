@@ -1,0 +1,168 @@
+\section{固定截断的实际构造谱族}
+\label{sec:entropy-construction}
+
+谱隙文稿中的共同构造从连续的模不变参考对象出发，清空一个低能区域，再将剩余连续谱替换为权重为一的原子。
+每次替换都保持足够多的矩不变。
+模修正补偿替换对已处理单元之外的影响，而此前安放的原子保持不动。
+逐渐扩大已处理区域，就得到永久保留的离散谱。
+对于熵，我们需要在中心荷增大时保持低能区域的几何参数固定。
+
+\subsection{哪些参数要在中心荷增大之前固定}
+
+选择一个扩大后的清空截断 $b\ge B$、一个有限的初始自旋半径兼首个尾部层级 $T>b$，以及一个远大于 $T$ 的初始处理终点 $U_B$。
+这三个量都只依赖于 $B$。
+指定的标记态可以位于 $0\le\delta<B$ 中的任意位置。
+构造在该位置保留一个单位标量原子，并清空 $b$ 以下的其余区域。
+其余初始求积节点都严格高于 $b$，所有尾部节点都不低于 $T$。
+这些严格的支集条件保证了首个初级态的唯一性，即使后续有若干求积节点重合也不受影响。
+
+平移阈值 $\delta=0$ 直接包括在构造中。
+对于正的 $\delta$，局部的标记态转移将一个标量原子从清空边界移至 $\delta$，并施加相应的模修正。
+在零端点，所需的阈值贡献由同一个修正恒等式中的阈值泛函给出。
+它不依赖于所选谱随参数连续变化的假设。
+两种情形下，参考对象都严格具有“一个单位标记原子，加上一个在清空截断以下为零的密度”的形式。
+
+\begin{lemma}[一致的固定截断构造]
+\label{lem:entropy-fixed-family}
+\lean{BTZEntropy.Construction.eventually_actualFixedFamilyDatum,BTZEntropy.Construction.exists_actualFixedFamilyThreshold,BTZEntropy.Construction.actual_uniformFixedCutoffFamily,BTZEntropy.Construction.eventually_fixedTail_hasTailCell,BTZEntropy.Construction.exists_fixedBand_initialRepair_bound}
+\leanok
+对于上述几何参数，存在同一个门槛 $K_0(B)$，使每个 $K\ge K_0(B)$ 和 $\delta\in[0,B)$ 都对应一个实际的谱。
+其初级态重数为正整数，平移谱隙恰为 $\delta$，首态是唯一的、重数为一的标量初级态；所有其他初级态的平移能量都严格大于 $B$。
+完整的特征标配分函数收敛且具有模不变性。
+构造数据保留了产生同一个谱的实际求积单元及有限阶段修正历史。
+\end{lemma}
+
+\begin{proof}
+\leanok
+\uses{eq:entropy-charge}
+关键是先于标记态和节点的选择，选出同一个中心荷门槛。
+在一条初始自旋行上，清空后的参考对象的负部分质量至多为
+\begin{equation}
+  C_B(1+a)^9\exp\!\left(D_B\sqrt{ab}\right),
+  \qquad a=a_K,
+  \label{eq:entropy-initial-negative}
+\end{equation}
+而 $U_B$ 附近的末端子区间具有尺度为 $\exp(4\sqrt{aU_B})$ 的正质量储备。
+让 $U_B$ 相对于 $b$ 充分大，后一个指数就能支配前一个。
+初始多项式次数取为
+\begin{equation}
+  k_{\mathrm{init}}=\left\lfloor\sqrt{aU_B}\right\rfloor.
+  \label{eq:entropy-initial-degree}
+\end{equation}
+于是负质量被 $k_{\mathrm{init}}$ 的一个多项式乘以 $e^{k_{\mathrm{init}}}$ 控制，而正质量储备至少按 $e^{4k_{\mathrm{init}}}$ 增长。
+指数增长率之间的余量提供了等权求积所需的总变差储备。
+每个初始单元的终点允许在 $[U_B,U_B+1]$ 中变化；这个末端区间提供的新增质量超过一，因此由质量的连续性，可以选出整数总质量。
+求积定理将其替换为同样数目的单位节点，并精确保持直到 $k_{\mathrm{init}}$ 次的矩。
+
+矩的抵消还使初始单元之外的模修正很小。
+在较大的复邻域中对解析修正核作 Taylor 展开，会产生一个随匹配矩次数几何衰减的因子。
+更明确地说，外部误差除以 $e^{7\sqrt{ae}}$ 后，被下式控制：
+\begin{equation}
+  C_B(1+a)^{10}
+     \frac{\exp(C\sqrt{aU_B})}{\rho^{\lfloor\sqrt{aU_B}\rfloor}},
+  \qquad \log\rho\ge2C+1,
+  \label{eq:entropy-initial-repair-budget}
+\end{equation}
+其中 Cauchy 半径比 $\rho$ 先于中心荷固定。
+当 $a\ge10^4\rho^2(U_B+1)$ 时，这个比值所需的几何条件就成立。
+由于最终有 $\lfloor\sqrt{aU_B}\rfloor\ge\frac12\sqrt{aU_B}$，\eqref{eq:entropy-initial-repair-budget} 中的商随匹配矩的次数指数衰减，足以压过多项式因子。
+所得归一化外部误差预算在 $a\to\infty$ 时趋于零，而且对 $0\le\delta\le b$ 及满足单元条件的所有初始节点一致成立。
+初始自旋行只有有限条，其数目由 $B$ 固定，因此总预算也趋于零。
+于是，同一个充分大的 $a$ 就适用于每个标记态和每种允许的初始求积。
+
+尾部第 $m$ 层的次数选择为
+\begin{equation}
+  k_m=K_{\mathrm{tail}}\bigl(\lceil a\rceil+m+1\bigr),
+  \qquad K_{\mathrm{tail}}\ge1,
+  \label{eq:entropy-tail-degree}
+\end{equation}
+其中整数倍数固定且充分大。
+即使 $T/a$ 趋于零，单元中的质量储备仍然足够。
+为看清这一点，取 $T\ge10$，并注意到
+\begin{equation}
+  \frac12\sqrt{aT}-6\log(a+T)\longrightarrow+\infty.
+  \label{eq:entropy-fixed-tail-margin}
+\end{equation}
+当 $a$ 充分大时，将此式中的 $T$ 换成 $L$，所得表达式在 $L\ge T$ 上递增。
+此外，在这个范围内有 $8\sqrt{aL}-7\sqrt{a(L+1)}\ge\frac12\sqrt{aL}$。
+因此，对任意固定的 $C>0$，同一个中心荷门槛便能保证
+\begin{equation}
+  C(a+L)^6e^{7\sqrt{a(L+1)}}\le e^{8\sqrt{aL}}
+  \quad\text{对每个 }L\ge T,
+  \label{eq:entropy-fixed-tail-domination}
+\end{equation}
+且 $e^{8\sqrt{aL}}/((L+1)(a+L)^{12})$ 可以对这些 $L$ 一致地变得任意大。
+单元密度的正部分因而能支配可能出现的符号误差，以及次数为 $k_m=O(a+L)$ 的求积所需的多项式代价。
+这就对所有后续层级一致地给出宽度至多为一、质量为整数且具有正总变差储备的单元。
+再将 $K_{\mathrm{tail}}$ 取得充分大，解析修正估计便使相继产生的外部误差可求和，并保持尾部递推条件。
+各单元将每条自旋行推进至任意高能量，且始终不改变此前安放的原子。
+因此，永久谱局部有限，并具有整数重数。
+剩余连续谱在热权范数下趋于零，有限阶段的特征标恒等式便可传递到极限。
+这就为同一组永久原子证明了模不变性。
+支集限制则给出谱隙和首态结论。
+所有对 $a$ 的下界都只涉及固定几何参数和共同的界，因此可归结为同一个 $K$ 的门槛。
+\end{proof}
+
+初始次数按 $\sqrt c$ 增长，尾部次数至少按 $c$ 增长。
+这个区别很有用：整组初始原子在熵的比较中已经可以忽略，而尾部承担着指数增长的高能态计数，因此需要任意高精度的平滑求积。
+
+\subsection{怎样的节点选择是允许的}
+
+证明并不选出唯一的原子排列。
+一个选择方案同时选定初始单元和实际递推中随后的每个单元。
+本文使用的所有选择方案具有同一个经过修正的参考对象和同一套次数安排，并满足相同的计数与总变差定量界。
+特别地，对于左端点为 $L$ 的一个实际尾部单元，有共同的粗界
+\begin{equation}
+  \text{单位节点数}\le6e^{4\pi(a+L)},
+  \qquad
+  \text{替换误差的总变差}\le12e^{4\pi(a+L)}.
+  \label{eq:entropy-selector-bound}
+\end{equation}
+初始节点数被 $C_B(1+a)^9e^{D_B\sqrt a}$ 控制。
+精确的平滑比较使用下文更细的积分估计；这些粗界则保证所有选定的递推都受到同样的分析控制。
+
+\begin{definition}[允许的选择方案类]
+\label{def:entropy-selector}
+\lean{BTZEntropy.Construction.fixedFamilyAdmission,BTZEntropy.Construction.fixedFamilySelectors,BTZEntropy.Construction.fixedFamily_selected_hasBounds,BTZEntropy.Construction.fixedFamilySelectors_nonempty}
+\leanok
+允许的类由所有实际选择组成：它们使用指定的固定参考对象和次数安排，并在整个递推过程中满足共同的局部界。
+每个选择保留自己的有限阶段历史，以及由该历史形成的永久谱。
+由引理~\ref{lem:entropy-fixed-family}，这个类非空。
+\end{definition}
+
+这个定义只包含局部构造条件。
+熵的任何估计都没有被用作选择方案的准入条件。
+因此，对整个类一致地证明比较结论具有实质内容：节点的位置和重合方式可以变化，熵的展开却保持不变。
+
+\subsection{单元所逼近的密度}
+
+在整数自旋 $J$ 处，真空参考对象的主导部分自然地相对于下列测度书写：
+\begin{equation}
+  \dd\mu_J(e)=\frac{\dd e}{\sqrt{e^2-J^2}},\qquad e>|J|,
+  \label{eq:entropy-row-measure}
+\end{equation}
+其中 $e$ 表示积分中的平移初级态能量。
+其分子为
+\begin{equation}
+  \begin{aligned}
+  \rho_{a,J}(e)&=2D_a(e+J)D_a(e-J),\\
+  D_a(t)&=\cosh\!\left(2\pi\sqrt{at}\right)
+         -\cosh\!\left(2\pi\sqrt{(a-2)t}\right).
+  \end{aligned}
+  \label{eq:entropy-reference-density}
+\end{equation}
+当 $a$ 充分大时，它在物理锥内非负。
+两个因子都保留了真空的一级扣除。
+在 $J=0$ 且能量与中心荷同阶时，其指数增长为 $e^{4\pi\sqrt{ae}}$。
+
+每个单元处理前的实际密度可以带符号。
+构造对其分子 $\rho_{\mathrm{pre},J}$ 给出控制
+\begin{equation}
+  \left|\rho_{\mathrm{pre},J}(e)-\rho_{a,J}(e)\right|
+       \le e^{7\sqrt{ae}}
+  \quad\text{在该单元上}.
+  \label{eq:entropy-density-invariant}
+\end{equation}
+较小的系数 $7<4\pi$ 与主导增长率之间保留了严格的指数余量。
+每个单元都与它自身在紧邻前一步的密度比较。
+这让比较始终对应于实际的修正历史，而不必假定所有阶段共用某个相同的密度。

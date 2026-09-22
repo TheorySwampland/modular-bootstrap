@@ -1,697 +1,1378 @@
 {
+  "BTZEntropy.Comparison.exists_fixedFamily_selected_quadrature_btzScale": {
+    "file": "BTZEntropy/Comparison/DiscreteReferenceQuadrature.lean",
+    "line": 119,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.Comparison.exists_uniform_cellTest_polynomial_approximation": {
+    "file": "BTZEntropy/Comparison/CellPolynomialApproximation.lean",
+    "line": 17,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.Comparison.exists_uniform_relevantPacket_exp_error_le": {
+    "file": "BTZEntropy/Comparison/CellMassTotal.lean",
+    "line": 87,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.Comparison.exists_uniform_tailCell_absMass_error_le": {
+    "file": "BTZEntropy/Comparison/CellMomentRate.lean",
+    "line": 138,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.Comparison.fixedFamilyBoundaryPacket_uniform_sqrt_bound": {
+    "file": "BTZEntropy/Comparison/DiscreteReferenceBoundary.lean",
+    "line": 34,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.Comparison.fixedFamily_fullIntegerReference_uniformRemainder": {
+    "file": "BTZEntropy/Comparison/ReferenceLowBandActual.lean",
+    "line": 34,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.Comparison.fixedFamily_initial_vacuum_uniform_sqrt_bound": {
+    "file": "BTZEntropy/Comparison/InitialPacketFamily.lean",
+    "line": 187,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.Construction.actual_uniformFixedCutoffFamily": {
+    "file": "BTZEntropy/Construction/FixedFamilyActual.lean",
+    "line": 158,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.Construction.eventually_actualFixedFamilyDatum": {
+    "file": "BTZEntropy/Construction/FixedFamilyActual.lean",
+    "line": 38,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.Construction.eventually_fixedTail_hasTailCell": {
+    "file": "BTZEntropy/Construction/FixedBandTailCell.lean",
+    "line": 81,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.Construction.exists_actualFixedFamilyThreshold": {
+    "file": "BTZEntropy/Construction/FixedFamilyActual.lean",
+    "line": 102,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.Construction.exists_fixedBand_initialRepair_bound": {
+    "file": "BTZEntropy/Construction/FixedBandBudgetEndpoint.lean",
+    "line": 68,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.Construction.fixedFamilyAdmission": {
+    "file": "BTZEntropy/Construction/FixedFamilyActual.lean",
+    "line": 30,
+    "kind": "def",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.Construction.fixedFamilySelectors": {
+    "file": "BTZEntropy/Construction/FixedFamilyActual.lean",
+    "line": 123,
+    "kind": "def",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.Construction.fixedFamilySelectors_nonempty": {
+    "file": "BTZEntropy/Construction/FixedFamilyActual.lean",
+    "line": 129,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.Construction.fixedFamily_selected_hasBounds": {
+    "file": "BTZEntropy/Construction/FixedFamilyActual.lean",
+    "line": 139,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.SmoothBTZFamily": {
+    "file": "BTZEntropy/Contract.lean",
+    "line": 90,
+    "kind": "def",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.SmoothKernel": {
+    "file": "BTZEntropy/Observable.lean",
+    "line": 30,
+    "kind": "structure",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.UniformRemainder": {
+    "file": "BTZEntropy/Contract.lean",
+    "line": 53,
+    "kind": "def",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.actualRescaledSaddle_tail_uniform": {
+    "file": "BTZEntropy/Analytic/SaddleRescaledTail.lean",
+    "line": 58,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.complexAmplitude_contour_bound": {
+    "file": "BTZEntropy/Analytic/ContourAmplitude.lean",
+    "line": 115,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.continuousReferenceModules_eq_btzCount": {
+    "file": "BTZEntropy/Analytic/ReferenceInversion.lean",
+    "line": 60,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.entropyCoefficient": {
+    "file": "BTZEntropy/Coefficient.lean",
+    "line": 130,
+    "kind": "def",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.entropyCoefficient_one": {
+    "file": "BTZEntropy/Coefficient.lean",
+    "line": 191,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.entropyCoefficient_two_eq_count": {
+    "file": "BTZEntropy/Coefficient.lean",
+    "line": 183,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.fullSpinCorrectionContour_uniform_bound": {
+    "file": "BTZEntropy/Comparison/SpinContourBound.lean",
+    "line": 20,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.integerLeadingSmoothCount_sub_btz_exp_bound": {
+    "file": "BTZEntropy/Comparison/SpinComparison.lean",
+    "line": 63,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.integerSpinPrimaryComplexTransform_eq_images": {
+    "file": "BTZEntropy/Comparison/SpinComplexPoisson.lean",
+    "line": 64,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.physicalComplexLaplace_eq_btz": {
+    "file": "BTZEntropy/Analytic/ReferenceInversion.lean",
+    "line": 19,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.physicalSmoothCount_eq_btzCount": {
+    "file": "BTZEntropy/Analytic/ReferenceInversion.lean",
+    "line": 37,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.saddleCountCoefficient": {
+    "file": "BTZEntropy/Coefficient.lean",
+    "line": 113,
+    "kind": "def",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.smoothBTZFamily_exists": {
+    "file": "BTZEntropy/SmoothEntropy.lean",
+    "line": 68,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.smoothBTZFamily_fixedCutoff": {
+    "file": "BTZEntropy/SmoothEntropy.lean",
+    "line": 60,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.smoothCount": {
+    "file": "BTZEntropy/Observable.lean",
+    "line": 121,
+    "kind": "def",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.smoothEntropy": {
+    "file": "BTZEntropy/Observable.lean",
+    "line": 125,
+    "kind": "def",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.spinComplexPhase_re_le": {
+    "file": "BTZEntropy/Comparison/SpinComplexPhase.lean",
+    "line": 72,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.stateEnergy": {
+    "file": "BTZEntropy/Observable.lean",
+    "line": 79,
+    "kind": "def",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.stateMultiplicity": {
+    "file": "BTZEntropy/Observable.lean",
+    "line": 74,
+    "kind": "def",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.uniformSaddleCountExpansion_btzCount": {
+    "file": "BTZEntropy/Analytic/SaddleExpansionUniform.lean",
+    "line": 28,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.uniformSmoothEntropyExpansion_of_saddleCountExpansion": {
+    "file": "BTZEntropy/Analytic/SaddleEntropyUniform.lean",
+    "line": 77,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.uniform_localSaddleIntegral_taylor": {
+    "file": "BTZEntropy/Analytic/SaddleLocal.lean",
+    "line": 198,
+    "kind": "theorem",
+    "articles": [
+      "entropy"
+    ]
+  },
   "ConjectureD.Analytic.CuspSchur.continuedDenominator_threshold_ne_zero": {
     "file": "ConjectureD/Analytic/Cusp/Schur/CuspSchurThreshold.lean",
     "line": 22,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.PoincareCentralZeta.exists_centralZeta_zero_joint_bound": {
     "file": "ConjectureD/Analytic/Poincare/Arithmetic/PoincareCentralJointBound.lean",
     "line": 22,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.PoincareCompactContinuation.exists_compactPoincareContinuation": {
     "file": "ConjectureD/Analytic/Poincare/Continuation/PoincareCompactContinuation.lean",
     "line": 13,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.PoincareEnergyContinuation.continuedSeedOn_eq_series_full_convergence": {
     "file": "ConjectureD/Analytic/Poincare/Seed/PoincareEnergyIdentification.lean",
     "line": 34,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.PoincareEnergyContinuation.correctedSeedSuperposition_eq_add_scalarMoment": {
     "file": "ConjectureD/Analytic/Poincare/Fourier/PoincareCorrectedSignedFourier.lean",
     "line": 105,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.PoincareEnergyContinuation.correctedSeedSuperposition_smul": {
     "file": "ConjectureD/Analytic/Poincare/Fourier/PoincareCorrectedSignedFourier.lean",
     "line": 92,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.PoincareEnergyContinuation.exists_generalEnergyContinuation": {
     "file": "ConjectureD/Analytic/Poincare/Seed/PoincareEnergyContinuation.lean",
     "line": 74,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.PoincareEnergyFourier.hasSum_correctedSeedSuperposition_thermalOutputMeasure": {
     "file": "ConjectureD/Analytic/Poincare/Fourier/PoincareSignedOutputMeasure.lean",
     "line": 84,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.SpatialPoint.normalizedOrbitOperator_isPositive": {
     "file": "ConjectureD/Analytic/Spatial/SpatialOrbitPositive.lean",
     "line": 14,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.SpatialPoint.spatialLaplacePairing_eq_laplaceEnergyPairing": {
     "file": "ConjectureD/Analytic/Spatial/SpatialLaplaceEnergyPairing.lean",
     "line": 168,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.SpatialPoint.spatialOrbitMeanZeroContinuation_isPositive": {
     "file": "ConjectureD/Analytic/Spatial/SpatialOrbitMeanZeroContinuation.lean",
     "line": 77,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.SpatialPoint.spatialThresholdCorrectedKernel_posSemidef": {
     "file": "ConjectureD/Analytic/Spatial/SpatialOrbitPointGram.lean",
     "line": 97,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.SpatialPoint.weightedThresholdValue_sourceHeight_eq_reference_point": {
     "file": "ConjectureD/Analytic/Spatial/SpatialOrbitLaplaceContinuation.lean",
     "line": 131,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.canonicalLocalAnchorInput_lowBandOutput": {
     "file": "ConjectureD/Analytic/Poincare/Repair/PoincareCanonicalLocalRepair.lean",
     "line": 44,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.canonicalLocalAnchorInput_singleton": {
     "file": "ConjectureD/Analytic/Poincare/Repair/PoincareCanonicalLocalRepair.lean",
     "line": 39,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.canonicalLocalAnchorInput_threshold": {
     "file": "ConjectureD/Analytic/Poincare/Repair/PoincareCanonicalLocalRepair.lean",
     "line": 27,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.canonicalLocalRepairOutput_eq_input_below_cutoff": {
     "file": "ConjectureD/Analytic/Poincare/Repair/PoincareCanonicalLocalRepair.lean",
     "line": 93,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.canonicalLocalRepairOutput_preserves_vacuum": {
     "file": "ConjectureD/Analytic/Poincare/Repair/PoincareCanonicalLocalRepair.lean",
     "line": 118,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.canonicalLocalRepairOutput_singleton": {
     "file": "ConjectureD/Analytic/Poincare/Repair/PoincareCanonicalLocalRepair.lean",
     "line": 107,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.canonicalLocalRepairSeed_smul": {
     "file": "ConjectureD/Analytic/Poincare/Repair/PoincareCanonicalLocalRepair.lean",
     "line": 77,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.canonicalRepairExteriorNumerator_eq": {
     "file": "ConjectureD/Analytic/Poincare/Repair/PoincareExteriorReconstruction.lean",
     "line": 211,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.correctedLowBandIdentityPlus_exp_coercive": {
     "file": "ConjectureD/Analytic/Kernel/FullKernelInverse.lean",
     "line": 17,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.correctedLowBandIdentityPlus_inverse": {
     "file": "ConjectureD/Analytic/Kernel/FullKernelInverse.lean",
     "line": 33,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.correctedLowBandInverse_signedSeed_integrable": {
     "file": "ConjectureD/Analytic/Kernel/FullKernelInverseSmoothing.lean",
     "line": 178,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.correctedSignedInverseMeasure_apply_add_response": {
     "file": "ConjectureD/Analytic/Kernel/FullKernelInverseSignedMeasure.lean",
     "line": 245,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.correctedSignedInverseMeasure_singleton": {
     "file": "ConjectureD/Analytic/Kernel/FullKernelInverseSignedMeasure.lean",
     "line": 266,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.exists_correctedKernel_physical_bound": {
     "file": "ConjectureD/Analytic/Kernel/FullKernel.lean",
     "line": 106,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.exists_vacuumFullRemainder_bound": {
     "file": "ConjectureD/Analytic/Foundation/FullVacuumRemainder.lean",
     "line": 76,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.exp_neg_le_scalarAnchorResponseSquareMass": {
     "file": "ConjectureD/Analytic/Kernel/FullKernelScalarAnchorPhysicalBound.lean",
     "line": 37,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.form_quarter_mass_le_energy_of_constant_orthogonal": {
     "file": "ConjectureD/Analytic/Modular/ModularQuarterGap.lean",
     "line": 59,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.identityPlusCorrectedKernelQuadratic_nonneg": {
     "file": "ConjectureD/Analytic/Kernel/FullKernelPositivity.lean",
     "line": 88,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.isPositive_correctedLowBandIdentityPlus": {
     "file": "ConjectureD/Analytic/Kernel/FullKernelPositivity.lean",
     "line": 100,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.norm_correctedLowBandInverse_le_exp": {
     "file": "ConjectureD/Analytic/Kernel/FullKernelInverse.lean",
     "line": 49,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.norm_fullKernelHol_scalar_input_le": {
     "file": "ConjectureD/Analytic/Kernel/FullKernel.lean",
     "line": 137,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.norm_fullKernelHol_scalar_output_le": {
     "file": "ConjectureD/Analytic/Kernel/FullKernel.lean",
     "line": 131,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.norm_le_sqrt_l2_of_fixed_disk": {
     "file": "ConjectureD/Analytic/Foundation/Propagation.lean",
     "line": 299,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.norm_signedIntegral_canonicalRepairKernelEnergy_le_exp": {
     "file": "ConjectureD/Analytic/Poincare/Repair/PoincareExteriorEstimate.lean",
     "line": 17,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.sum_totalVariation_correctedSignedInverseMeasure_le_physical": {
     "file": "ConjectureD/Analytic/Kernel/FullKernelInverseSignedMeasure.lean",
     "line": 296,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.vacuumLeading_eq": {
     "file": "ConjectureD/Analytic/Foundation/Vacuum.lean",
     "line": 136,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.vacuumLeading_ge_exp": {
     "file": "ConjectureD/Analytic/Foundation/Vacuum.lean",
     "line": 167,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Analytic.vacuumLeading_le_exp": {
     "file": "ConjectureD/Analytic/Foundation/Vacuum.lean",
     "line": 150,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
+  },
+  "ConjectureD.Construction.InitialReferenceCell.variation_le_fixedCutoff_endpoint": {
+    "file": "ConjectureD/Construction/FixedCutoffInitialRepair.lean",
+    "line": 40,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.PermanentSpectrumData.energy_sublevel_finite": {
     "file": "ConjectureD/Construction/PermanentSpectrumData.lean",
     "line": 65,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.PermanentSpectrumData.hasGap": {
     "file": "ConjectureD/Construction/PermanentSpectrumData.lean",
     "line": 86,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.PermanentSpectrumData.hasUnitScalarGap": {
     "file": "ConjectureD/Construction/PermanentSpectrumFirstPrimary.lean",
     "line": 25,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.PermanentSpectrumData.multiplicity_pos": {
     "file": "ConjectureD/Construction/PermanentSpectrumData.lean",
     "line": 77,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
-  "ConjectureD.Construction.PermanentSpectrumData.repairState_remainder_norm_le": {
-    "file": "ConjectureD/Construction/PermanentSpectrumRemainderStateEndpoint.lean",
-    "line": 49,
-    "kind": "theorem"
+  "ConjectureD.Construction.PermanentSpectrumData.referenceState_remainder_norm_le": {
+    "file": "ConjectureD/Construction/PermanentSpectrumReferenceEndpoint.lean",
+    "line": 77,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
-  "ConjectureD.Construction.PermanentSpectrumData.repairState_seed_eq_prefix_add_tail": {
-    "file": "ConjectureD/Construction/PermanentSpectrumRemainderStateEndpoint.lean",
-    "line": 19,
-    "kind": "theorem"
+  "ConjectureD.Construction.PermanentSpectrumData.referenceState_seed_eq_prefix_add_tail": {
+    "file": "ConjectureD/Construction/PermanentSpectrumReferenceEndpoint.lean",
+    "line": 62,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
-  "ConjectureD.Construction.PermanentSpectrumData.tendsto_reducedNumerator_of_repairState": {
-    "file": "ConjectureD/Construction/PermanentSpectrumRemainderStateEndpoint.lean",
-    "line": 68,
-    "kind": "theorem"
+  "ConjectureD.Construction.PermanentSpectrumData.tendsto_reducedNumerator_of_referenceState": {
+    "file": "ConjectureD/Construction/PermanentSpectrumReferenceEndpoint.lean",
+    "line": 93,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
+  },
+  "ConjectureD.Construction.RealTailLocalData.partialState_error_le": {
+    "file": "ConjectureD/Construction/RealTailRecurrenceEnvelope.lean",
+    "line": 81,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
+  },
+  "ConjectureD.Construction.RealTailLocalData.permanentSpectrumData_permanentAtomList": {
+    "file": "ConjectureD/Construction/RealPermanentSpectrumData.lean",
+    "line": 47,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.RealTailLocalData.permanentSpectrumData_pureAdmissible_and_hasUnitScalarGap": {
     "file": "ConjectureD/Construction/RealConstructionEndpoint.lean",
     "line": 27,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
+  },
+  "ConjectureD.Construction.RealTailLocalData.permanentSpectrumData_thermal_summable": {
+    "file": "ConjectureD/Construction/RealPermanentSpectrumThermal.lean",
+    "line": 29,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.RealTailLocalData.scheduledAbsoluteLayerBlock_strict": {
     "file": "ConjectureD/Construction/RealPermanentSpectrumGeometry.lean",
     "line": 55,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
-  "ConjectureD.Construction.TailCell.exteriorNumerator_le_slotBudget": {
-    "file": "ConjectureD/Construction/CanonicalTailRepairBudget.lean",
-    "line": 50,
-    "kind": "theorem"
+  "ConjectureD.Construction.RealTailLocalData.state_frontInvariant": {
+    "file": "ConjectureD/Construction/RealTailRecurrenceEnvelope.lean",
+    "line": 128,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
+  },
+  "ConjectureD.Construction.RealTailLocalData.state_spec": {
+    "file": "ConjectureD/Construction/RealTailReferenceOutput.lean",
+    "line": 48,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
+  },
+  "ConjectureD.Construction.TailCell.real_exteriorNumerator_le_slotBudget": {
+    "file": "ConjectureD/Construction/RealTailRepairBudget.lean",
+    "line": 106,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.TailCell.thermal_node_sum_le_of_envelope": {
     "file": "ConjectureD/Construction/ThermalEnvelopeNode.lean",
     "line": 23,
-    "kind": "theorem"
-  },
-  "ConjectureD.Construction.canonicalInitialRepairState_cleared": {
-    "file": "ConjectureD/Construction/CanonicalInitialRepairState.lean",
-    "line": 29,
-    "kind": "theorem"
-  },
-  "ConjectureD.Construction.canonicalInitialRepairState_error_le_five_eighths": {
-    "file": "ConjectureD/Construction/CanonicalInitialRepairState.lean",
-    "line": 128,
-    "kind": "theorem"
-  },
-  "ConjectureD.Construction.canonicalInitialRepairState_hasThermalOutput": {
-    "file": "ConjectureD/Construction/CanonicalInitialRepairState.lean",
-    "line": 38,
-    "kind": "theorem"
-  },
-  "ConjectureD.Construction.canonicalMarkerReferenceDensity_lower": {
-    "file": "ConjectureD/Construction/MarkerReferenceDensityBound.lean",
-    "line": 32,
-    "kind": "theorem"
-  },
-  "ConjectureD.Construction.canonicalMarkerReferenceDensity_negativeMass_le": {
-    "file": "ConjectureD/Construction/MarkerReferenceDensityMass.lean",
-    "line": 66,
-    "kind": "theorem"
-  },
-  "ConjectureD.Construction.canonicalMarkerReferenceDensity_uniform_error": {
-    "file": "ConjectureD/Construction/MarkerReferenceDensityBound.lean",
-    "line": 19,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.canonicalMarkerReferenceInput_total_threshold": {
     "file": "ConjectureD/Construction/MarkerReferenceCanonical.lean",
     "line": 58,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.canonicalMarkerReferenceNonthresholdOutput_singleton": {
     "file": "ConjectureD/Construction/MarkerReferenceCanonical.lean",
     "line": 105,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.canonicalMarkerReferenceSeed_eq_character_output": {
     "file": "ConjectureD/Construction/MarkerReferenceCanonical.lean",
     "line": 155,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.canonicalMarkerReferenceSeed_smul": {
     "file": "ConjectureD/Construction/MarkerReferenceCanonical.lean",
     "line": 87,
-    "kind": "theorem"
-  },
-  "ConjectureD.Construction.canonicalPermanentSpectrumData_permanentAtomList": {
-    "file": "ConjectureD/Construction/CanonicalPermanentSpectrumData.lean",
-    "line": 63,
-    "kind": "theorem"
-  },
-  "ConjectureD.Construction.canonicalPermanentSpectrumData_pureAdmissible_and_hasGap": {
-    "file": "ConjectureD/Construction/CanonicalCounterexample.lean",
-    "line": 23,
-    "kind": "theorem"
-  },
-  "ConjectureD.Construction.canonicalPermanentSpectrumData_thermal_summable": {
-    "file": "ConjectureD/Construction/CanonicalPermanentSpectrumData.lean",
-    "line": 108,
-    "kind": "theorem"
-  },
-  "ConjectureD.Construction.canonicalScheduledRepairState_spec": {
-    "file": "ConjectureD/Construction/CanonicalScheduledRepairState.lean",
-    "line": 102,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.canonicalTailMomentMultiplier_budget": {
     "file": "ConjectureD/Construction/CanonicalTailParameterConstant.lean",
     "line": 28,
-    "kind": "theorem"
-  },
-  "ConjectureD.Construction.canonicalTailPartialState_error_le": {
-    "file": "ConjectureD/Construction/CanonicalTailRecurrenceEnvelope.lean",
-    "line": 141,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.cellCoordinateDensity_lower_bound_of_vacuum_error": {
     "file": "ConjectureD/Construction/CellCoordinateVacuum.lean",
     "line": 46,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
+  },
+  "ConjectureD.Construction.eventually_realTailCell": {
+    "file": "ConjectureD/Construction/RealTailCell.lean",
+    "line": 15,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
+  },
+  "ConjectureD.Construction.eventually_realTailCell_with_budget": {
+    "file": "ConjectureD/Construction/RealTailRepairBudget.lean",
+    "line": 130,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.eventually_tail_exponential_dominates": {
     "file": "ConjectureD/Construction/TailReserve.lean",
     "line": 139,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.eventually_tail_reserve_ge_uniform": {
     "file": "ConjectureD/Construction/TailReserve.lean",
     "line": 165,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
-  "ConjectureD.Construction.executeLayer_invariant": {
-    "file": "ConjectureD/Construction/LayerScheduleRecurrence.lean",
-    "line": 167,
-    "kind": "theorem"
-  },
-  "ConjectureD.Construction.exists_canonical_common_parameter": {
-    "file": "ConjectureD/Construction/CanonicalTailParameterChoice.lean",
-    "line": 28,
-    "kind": "theorem"
-  },
-  "ConjectureD.Construction.exists_canonical_scheduled_tail_cell": {
-    "file": "ConjectureD/Construction/CanonicalTailParameter.lean",
-    "line": 107,
-    "kind": "theorem"
+  "ConjectureD.Construction.exists_fixedCutoffInitialRepair_budget_ratio": {
+    "file": "ConjectureD/Construction/FixedCutoffInitialBudget.lean",
+    "line": 58,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.exists_fixedCutoff_initial_data": {
     "file": "ConjectureD/Construction/FixedCutoffInitialData.lean",
     "line": 36,
-    "kind": "theorem"
-  },
-  "ConjectureD.Construction.exists_initialReferenceRepair_sum_le_eighth": {
-    "file": "ConjectureD/Construction/InitialReferenceRepairBudget.lean",
-    "line": 95,
-    "kind": "theorem"
-  },
-  "ConjectureD.Construction.exists_initial_reference_cell": {
-    "file": "ConjectureD/Construction/InitialReferenceCell.lean",
-    "line": 24,
-    "kind": "theorem"
-  },
-  "ConjectureD.Construction.exists_initial_reference_cell_with_bound": {
-    "file": "ConjectureD/Construction/InitialReferenceCell.lean",
-    "line": 59,
-    "kind": "theorem"
-  },
-  "ConjectureD.Construction.exists_proportionalInitialRepair_budget_ratio": {
-    "file": "ConjectureD/Construction/ProportionalInitialBudget.lean",
-    "line": 57,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.exists_proportional_initial_data": {
     "file": "ConjectureD/Construction/ProportionalInitialData.lean",
     "line": 36,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
-  "ConjectureD.Construction.exists_spectrum_of_fixedCutoff_initial_cells": {
-    "file": "ConjectureD/Construction/FixedGapSpectrum.lean",
-    "line": 27,
-    "kind": "theorem"
+  "ConjectureD.Construction.exists_realFixedCutoffInitialCell_threshold": {
+    "file": "ConjectureD/Construction/RealFixedCutoffInitialCell.lean",
+    "line": 22,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
-  "ConjectureD.Construction.exists_spectrum_of_marker_initial_cells": {
-    "file": "ConjectureD/Construction/ProportionalSpectrum.lean",
-    "line": 26,
-    "kind": "theorem"
+  "ConjectureD.Construction.exists_realInitialCell_variation_threshold": {
+    "file": "ConjectureD/Construction/RealInitialCell.lean",
+    "line": 22,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
-  "ConjectureD.Construction.exists_threshold_scheduled_tailCell": {
-    "file": "ConjectureD/Construction/TailCellExistence.lean",
-    "line": 175,
-    "kind": "theorem"
+  "ConjectureD.Construction.exists_realInitialReferenceCell_threshold_of_bounds": {
+    "file": "ConjectureD/Construction/RealInitialCell.lean",
+    "line": 52,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.fixedCutoffMarkerRepairInput_threshold": {
     "file": "ConjectureD/Construction/FixedCutoffMarkerRepair.lean",
     "line": 57,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.fixedCutoffMarkerRepairThermalMeasure_restrict_below": {
     "file": "ConjectureD/Construction/FixedCutoffReferenceDensity.lean",
     "line": 35,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.fixedCutoffMarkerTransfer_threshold": {
     "file": "ConjectureD/Construction/FixedCutoffMarkerTransfer.lean",
     "line": 71,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
+  },
+  "ConjectureD.Construction.fixedCutoffReferenceDensity_lower": {
+    "file": "ConjectureD/Construction/FixedCutoffReferenceDensity.lean",
+    "line": 283,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
+  },
+  "ConjectureD.Construction.fixedCutoffReferenceDensity_negativeMass_le": {
+    "file": "ConjectureD/Construction/FixedCutoffReferenceDensityMass.lean",
+    "line": 197,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.fixedCutoffReferenceDensity_uniform_error": {
     "file": "ConjectureD/Construction/FixedCutoffReferenceDensity.lean",
     "line": 268,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.fixedCutoffReferenceThermalMeasure_eq_marker_add_density": {
     "file": "ConjectureD/Construction/FixedCutoffReferenceDensity.lean",
     "line": 212,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.fixedCutoffReferenceThermalMeasure_zero_gap": {
     "file": "ConjectureD/Construction/FixedCutoffReference.lean",
     "line": 52,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.hasSum_fixedCutoffReferenceSeed_thermalMeasure": {
     "file": "ConjectureD/Construction/FixedCutoffReference.lean",
     "line": 60,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
-  "ConjectureD.Construction.initialCell_signedDensityFunctional_variation_reserve": {
-    "file": "ConjectureD/Construction/InitialCellMoment.lean",
-    "line": 91,
-    "kind": "theorem"
-  },
-  "ConjectureD.Construction.log_one_add_sum_negativeMass_canonicalMarkerReferenceDensity_le": {
-    "file": "ConjectureD/Construction/MarkerReferenceDensityMass.lean",
-    "line": 132,
-    "kind": "theorem"
-  },
-  "ConjectureD.Construction.max_le_canonicalInitialRepairState_front": {
-    "file": "ConjectureD/Construction/CanonicalInitialRepairState.lean",
-    "line": 44,
-    "kind": "theorem"
-  },
-  "ConjectureD.Construction.proportionalDegree": {
-    "file": "ConjectureD/Construction/ProportionalParameter.lean",
-    "line": 17,
-    "kind": "def"
-  },
-  "ConjectureD.Construction.proportionalParameter_negative_exponent_le": {
-    "file": "ConjectureD/Construction/ProportionalParameter.lean",
-    "line": 49,
-    "kind": "theorem"
+  "ConjectureD.Construction.log_one_add_sum_negativeMass_fixedCutoffReferenceDensity_le": {
+    "file": "ConjectureD/Construction/FixedCutoffReferenceDensityMass.lean",
+    "line": 265,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.ray_le_floor_layerStart": {
     "file": "ConjectureD/Construction/RealLayerStart.lean",
     "line": 33,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
+  },
+  "ConjectureD.Construction.realInitialRepairState_cleared": {
+    "file": "ConjectureD/Construction/RealInitialState.lean",
+    "line": 121,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
+  },
+  "ConjectureD.Construction.realInitialRepairState_error_le_five_eighths": {
+    "file": "ConjectureD/Construction/RealInitialStateBudget.lean",
+    "line": 22,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
+  },
+  "ConjectureD.Construction.realInitialRepairState_hasReferenceOutput": {
+    "file": "ConjectureD/Construction/RealInitialStateOutput.lean",
+    "line": 150,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.realInitialRepairState_node_position_strict": {
     "file": "ConjectureD/Construction/RealInitialStateGeometry.lean",
     "line": 74,
-    "kind": "theorem"
-  },
-  "ConjectureD.Construction.realTailLocalData": {
-    "file": "ConjectureD/Construction/RealTailData.lean",
-    "line": 32,
-    "kind": "def"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.realTailMomentDegree": {
     "file": "ConjectureD/Construction/RealTailMomentSchedule.lean",
     "line": 10,
-    "kind": "def"
+    "kind": "def",
+    "articles": [
+      "gap"
+    ]
+  },
+  "ConjectureD.Construction.realTailMomentDegree_add_one_le": {
+    "file": "ConjectureD/Construction/RealTailMomentSchedule.lean",
+    "line": 31,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
+  },
+  "ConjectureD.Construction.sum_abs_fixedCutoffInitialRepairExterior_indicator_le_budget": {
+    "file": "ConjectureD/Construction/FixedCutoffInitialBudget.lean",
+    "line": 31,
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.summable_integral_thermal_tailEnvelopeMeasure": {
     "file": "ConjectureD/Construction/ThermalEnvelope.lean",
     "line": 161,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.tailEnvelopeNumerator_le_exp": {
     "file": "ConjectureD/Construction/ThermalEnvelopeBound.lean",
     "line": 46,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Construction.vacuumLowBandMeasure_add_canonicalMarkerReferenceInput_output": {
     "file": "ConjectureD/Construction/MarkerReferenceCanonical.lean",
     "line": 74,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.FixedGapFamilyExists": {
     "file": "ConjectureD/GapFamilyContract.lean",
     "line": 51,
-    "kind": "def"
+    "kind": "def",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.HasGap": {
     "file": "ConjectureD/Contract.lean",
     "line": 78,
-    "kind": "def"
+    "kind": "def",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.HasUnitScalarGap": {
     "file": "ConjectureD/GapFamilyContract.lean",
     "line": 29,
-    "kind": "structure"
+    "kind": "structure",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.ProportionalGapFamilyExists": {
     "file": "ConjectureD/GapFamilyContract.lean",
     "line": 43,
-    "kind": "def"
+    "kind": "def",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.PureAdmissible": {
     "file": "ConjectureD/Contract.lean",
     "line": 73,
-    "kind": "def"
+    "kind": "def",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Quadrature.exists_interior_unit_nodes_of_variation_reserve": {
     "file": "ConjectureD/Quadrature/UnitNodes.lean",
     "line": 114,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Quadrature.exists_positiveDensity_with_all_moments": {
     "file": "ConjectureD/Quadrature/PositiveDensity.lean",
     "line": 197,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Quadrature.exists_positive_density_family_of_mem_interior": {
     "file": "ConjectureD/Quadrature/DensityFamily.lean",
     "line": 141,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Quadrature.exists_unit_nodes_of_signed_density_lower_bound": {
     "file": "ConjectureD/Quadrature/PolynomialBound.lean",
     "line": 251,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Quadrature.midpointQuantileNode_continuous": {
     "file": "ConjectureD/Quadrature/UnitNodes.lean",
     "line": 73,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Quadrature.midpointQuantileNode_error": {
     "file": "ConjectureD/Quadrature/UnitNodes.lean",
     "line": 91,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Quadrature.polynomial_derivative_abs_le_degree_succ_cube": {
     "file": "ConjectureD/Quadrature/MarkovBound.lean",
     "line": 121,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Quadrature.polynomial_eval_le_integral": {
     "file": "ConjectureD/Quadrature/PolynomialBound.lean",
     "line": 111,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Quadrature.polynomial_sq_mul_integral_lower": {
     "file": "ConjectureD/Quadrature/PolynomialBound.lean",
     "line": 136,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Quadrature.polynomial_variation_le_integral": {
     "file": "ConjectureD/Quadrature/PolynomialBound.lean",
     "line": 149,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Quadrature.quantile_midpoint_error": {
     "file": "ConjectureD/Quadrature/Quantile.lean",
     "line": 322,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Quadrature.signedDensityFunctional_lower": {
     "file": "ConjectureD/Quadrature/PolynomialBound.lean",
     "line": 173,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Quadrature.signedDensityFunctional_variation_reserve": {
     "file": "ConjectureD/Quadrature/PolynomialBound.lean",
     "line": 225,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Quadrature.translated_variationReserveBall_subset_interior": {
     "file": "ConjectureD/Quadrature/MomentFunctional.lean",
     "line": 195,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.RealizesGap": {
     "file": "ConjectureD/GapFamilyContract.lean",
     "line": 36,
-    "kind": "def"
+    "kind": "def",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.Spectrum": {
     "file": "ConjectureD/Contract.lean",
     "line": 35,
-    "kind": "structure"
+    "kind": "structure",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.TorusAdmissible": {
     "file": "ConjectureD/Contract.lean",
     "line": 58,
-    "kind": "structure"
+    "kind": "structure",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.UniformConjectureD": {
     "file": "ConjectureD/Contract.lean",
     "line": 86,
-    "kind": "def"
+    "kind": "def",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.counterexample_above_every_charge": {
     "file": "ConjectureD/Counterexample.lean",
     "line": 15,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.exists_gapFamily_of_eventually_realizesGap": {
     "file": "ConjectureD/GapFamilyLimit.lean",
     "line": 73,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.firstDimension": {
     "file": "ConjectureD/Contract.lean",
     "line": 83,
-    "kind": "def"
+    "kind": "def",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.fixedGapFamilyExists": {
     "file": "ConjectureD/Construction/FixedGapSpectrum.lean",
     "line": 79,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.gap_families": {
     "file": "ConjectureD/GapFamily.lean",
     "line": 19,
-    "kind": "theorem"
-  },
-  "ConjectureD.markerFamilyExists": {
-    "file": "ConjectureD/Counterexample.lean",
-    "line": 11,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.nodeSpectrum_hasUnitScalarGap": {
     "file": "ConjectureD/NodeFirstPrimary.lean",
     "line": 37,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.not_uniformConjectureD": {
     "file": "ConjectureD/Counterexample.lean",
     "line": 29,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.partitionFunction": {
     "file": "ConjectureD/Contract.lean",
     "line": 52,
-    "kind": "def"
+    "kind": "def",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.partitionFunction_modular_of_pointwise_limit": {
     "file": "ConjectureD/Convergence.lean",
     "line": 65,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.proportionalGapFamilyExists": {
     "file": "ConjectureD/Construction/ProportionalSpectrum.lean",
     "line": 75,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.reducedNumerator_nodeSpectrum_eq_pointSeed_tsum": {
     "file": "ConjectureD/Construction/PermanentSpectrumCharacter.lean",
     "line": 69,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.tendsto_fixedGap_ratio_zero": {
     "file": "ConjectureD/GapFamilyLimit.lean",
     "line": 45,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   },
   "ConjectureD.tendsto_proportionalGap_dimension_ratio": {
     "file": "ConjectureD/GapFamilyLimit.lean",
     "line": 49,
-    "kind": "theorem"
+    "kind": "theorem",
+    "articles": [
+      "gap"
+    ]
   }
 }

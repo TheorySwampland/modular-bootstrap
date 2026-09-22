@@ -1,0 +1,55 @@
+\documentclass[12pt]{article}
+
+\usepackage[biblatex=false]{yurie}
+\usepackage{yurie-math}
+\usepackage{yurie-phy}
+\usepackage{yurie-thm}
+\usepackage{needspace}
+
+\input{macros/common}
+\input{macros/print}
+
+\allowdisplaybreaks
+\AddToHook{cmd/subsection/before}{\Needspace{11\baselineskip}}
+\AddToHook{env/theorem/before}{\Needspace{7\baselineskip}}
+\AddToHook{env/lemma/before}{\Needspace{7\baselineskip}}
+\AddToHook{env/definition/before}{\Needspace{7\baselineskip}}
+\AddToHook{env/proposition/before}{\Needspace{7\baselineskip}}
+\title{Smooth BTZ entropy of the constructed spectra}
+\author{}
+\date{September 23, 2026}
+\hypersetup{
+    pdftitle={Smooth BTZ entropy of the constructed spectra},
+    pdfsubject={Proposition 2.3 and its formalized proof},
+    pdflang={en}
+}
+
+\begin{document}
+
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+    \maketitle\thispagestyle{empty}
+    \begin{center}
+        \large Proposition 2.3 and its formalized proof
+    \end{center}
+    \vfill
+    \begin{abstract}
+        \input{entropy/abstract}
+    \end{abstract}
+    \vfill
+\end{titlepage}
+
+\pagenumbering{roman}
+\hypersetup{pageanchor=true}
+\begingroup
+\small
+\setlength{\parskip}{0pt}
+\hypersetup{linkcolor=black}
+\tableofcontents
+\endgroup
+\clearpage
+\pagenumbering{arabic}
+
+\input{entropy/content}
+
+\end{document}

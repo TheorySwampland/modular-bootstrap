@@ -1,4 +1,4 @@
-"""Add paired-language navigation and localize plasTeX's English interface.
+"""Build the two-article landing page and localize each reading edition.
 
 Only generated interface strings are translated here. Mathematical prose lives
 in the reviewed TeX sources. HTMLParser preserves script, math and source links.
@@ -7,6 +7,7 @@ All URLs are relative so the complete web directory can be hosted at any path.
 
 from __future__ import annotations
 
+import argparse
 import html
 from html.parser import HTMLParser
 import json
@@ -17,6 +18,11 @@ import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / "blueprint" / "web"
+ARTICLES = ("gap", "entropy")
+ARTICLE_TITLE = {
+    "gap": {"en": "The gap theorem", "zh": "谱隙定理"},
+    "entropy": {"en": "Smoothed BTZ entropy", "zh": "平滑 BTZ 熵"},
+}
 UI_ZH = {
     "Home": "首页",
     "Contents": "目录",
@@ -72,8 +78,9 @@ class PageInfo(HTMLParser):
 
 
 class LocalizedPage(HTMLParser):
-    def __init__(self, source: str, language: str, filename: str, anchors: list[str]) -> None:
+    def __init__(self, source: str, article: str, language: str, filename: str, anchors: list[str]) -> None:
         super().__init__(convert_charrefs=False)
+        self.article = article
         self.language = language
         self.filename = filename
         self.anchors = anchors
@@ -87,7 +94,23 @@ class LocalizedPage(HTMLParser):
     def alternate(self, language: str) -> str:
         if language == self.language:
             return self.filename
-        return ("zh/" if self.language == "en" else "../") + self.filename
+        return f"../../{language}/{self.article}/{self.filename}"
+
+    def navigation(self) -> str:
+        companion = "entropy" if self.article == "gap" else "gap"
+        title = ARTICLE_TITLE[companion][self.language]
+        chinese = self.language == "zh"
+        home = "两篇文稿" if chinese else "Both articles"
+        pdf = "下载 PDF" if chinese else "Download PDF"
+        suffix = "-zh" if chinese else ""
+        label = "文稿导航" if chinese else "Article navigation"
+        return (
+            f'<nav class="article-navigation" aria-label="{label}">'
+            f'<a href="../../index.html" data-site-home="true">{home}</a>'
+            f'<a href="../{companion}/index.html" data-companion="true">{title}</a>'
+            f'<a href="../../pdf/{self.article}{suffix}.pdf" data-pdf="true">{pdf}</a>'
+            "</nav>"
+        )
 
     def switch(self) -> str:
         links = []
@@ -109,9 +132,10 @@ class LocalizedPage(HTMLParser):
         if tag == "dl" and "legend" in (attributes.get("class") or "").split():
             self.in_legend = True
         if tag == "header" and not self.inserted_switch:
-            # Insert last in the first, site-wide header, not in modal headers.
+            # Only enhance the first site-wide header, not modal headers.
             self.inserted_switch = True
             self.result.append(self.switch())
+            self.result.append(self.navigation())
 
     def handle_startendtag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         self.result.append(self.get_starttag_text())
@@ -154,13 +178,13 @@ class LocalizedPage(HTMLParser):
         self.result.append(f"<!{decl}>")
 
 
-def main() -> None:
-    english = {path.name: path for path in WEB.glob("*.html")}
-    chinese = {path.name: path for path in (WEB / "zh").glob("*.html")}
+def localize_article(article: str) -> int:
+    english = {path.name: path for path in (WEB / "en" / article).glob("*.html")}
+    chinese = {path.name: path for path in (WEB / "zh" / article).glob("*.html")}
     if english.keys() != chinese.keys():
-        raise SystemExit(f"The language editions have different pages: {sorted(english.keys() ^ chinese.keys())}")
+        raise SystemExit(f"The {article} editions have different pages: {sorted(english.keys() ^ chinese.keys())}")
     if not english:
-        raise SystemExit("Build both HTML editions before localizing the interface.")
+        raise SystemExit(f"Build both {article} HTML editions before localizing the interface.")
     for filename, english_path in sorted(english.items()):
         sources = {"en": english_path.read_text(), "zh": chinese[filename].read_text()}
         if any('class="language-switch"' in source for source in sources.values()):
@@ -170,11 +194,106 @@ def main() -> None:
         # TeX labels; other positions safely switch to the corresponding page.
         anchors = sorted(identity for identity in common if ":" in identity)
         for language, path in (("en", english_path), ("zh", chinese[filename])):
-            page = LocalizedPage(sources[language], language, filename, anchors)
+            page = LocalizedPage(sources[language], article, language, filename, anchors)
             path.write_text("".join(page.result))
-    for directory in (WEB, WEB / "zh"):
+    for directory in (WEB / "en" / article, WEB / "zh" / article):
+        (directory / "js").mkdir(exist_ok=True)
         shutil.copy2(ROOT / "blueprint" / "src" / "reading.js", directory / "js" / "reading.js")
-    print(f"Localized {len(english)} page pairs with relative language links.")
+    return len(english)
+
+
+def bilingual(english: str, chinese: str) -> str:
+    return (
+        f'<span data-language="en" lang="en">{html.escape(english)}</span>'
+        f'<span data-language="zh" lang="zh-CN" hidden>{html.escape(chinese)}</span>'
+    )
+
+
+def landing_page() -> None:
+    title_en = "The spectral gap and BTZ entropy"
+    title_zh = "谱隙与 BTZ 熵"
+    descriptions = {
+        "gap": (
+            "Constructing modular invariant spectra with a prescribed first primary: the two gap families, the counterexample to Conjecture D, and the proof of Theorem 2.2.",
+            "如何构造首个初级态谱隙可指定的模不变谱：两类谱隙族、猜想 D 的反例，以及定理 2.2 的证明。",
+        ),
+        "entropy": (
+            "Counting all states in the constructed spectra: the uniform construction, smoothing, Virasoro descendants, and the saddle point expansion in Proposition 2.3.",
+            "如何计算构造谱中的完整态数：统一构造、平滑化、Virasoro 后裔，以及命题 2.3 的鞍点展开。",
+        ),
+    }
+    cards = []
+    for article, number_en, number_zh in (
+        ("gap", "Theorem 2.2", "定理 2.2"),
+        ("entropy", "Proposition 2.3", "命题 2.3"),
+    ):
+        title = ARTICLE_TITLE[article]
+        cards.append(
+            '<article class="article-card">'
+            f'<p class="article-number">{bilingual(number_en, number_zh)}</p>'
+            f'<h2>{bilingual(title["en"], title["zh"])}</h2>'
+            f'<p>{bilingual(*descriptions[article])}</p>'
+            '<div class="article-links">'
+            f'<a class="edition-link" href="en/{article}/index.html" lang="en" hreflang="en">Read in English</a>'
+            f'<a class="edition-link" href="zh/{article}/index.html" lang="zh-CN" hreflang="zh">阅读中文版</a>'
+            '</div><div class="article-links pdf-links">'
+            f'<a href="pdf/{article}.pdf" lang="en" hreflang="en">English PDF</a>'
+            f'<a href="pdf/{article}-zh.pdf" lang="zh-CN" hreflang="zh">中文 PDF</a>'
+            '</div></article>'
+        )
+    source_label = bilingual("Proof source", "证明源码")
+    intro = bilingual(
+        "Two companion articles for mathematical physicists. Start with the spectral construction, then follow the same spectra into their high-energy state count. Each article develops its proof from the physical picture to the analytic estimates.",
+        "两篇面向数学物理读者的配套文稿。先理解谱的构造，再研究同一谱的高能态计数；每篇均从物理图景出发，逐层展开到分析估计。",
+    )
+    footer = bilingual(
+        "Each reading edition links to its companion article, PDF, and formal proof. You can switch language within a section without losing an explicitly labeled theorem or equation.",
+        "正文提供配套文稿、PDF 与形式化证明的链接。切换语言时，会保留当前带有明确标签的定理或公式位置。",
+    )
+    source = f'''<!DOCTYPE html>
+<html lang="en" data-title-en="{title_en}" data-title-zh="{title_zh}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Two bilingual expositions of the spectral gap theorem and smoothed BTZ entropy, with complete analytic proofs and links to Lean declarations.">
+<title>{title_en}</title>
+<link rel="stylesheet" href="landing.css">
+<script src="landing.js" defer></script>
+</head>
+<body class="site-home">
+<div class="site-shell">
+<header class="site-header">
+<p class="site-kicker">{bilingual("Modular bootstrap", "模自举")}</p>
+<nav class="language-switch" aria-label="Language / 语言">
+<button type="button" data-site-language="en" aria-pressed="true" lang="en">English</button>
+<button type="button" data-site-language="zh" aria-pressed="false" lang="zh-CN">中文</button>
+</nav>
+</header>
+<main>
+<h1 class="site-title">{bilingual(title_en, title_zh)}</h1>
+<p class="site-intro">{intro}</p>
+<div class="article-grid">{"".join(cards)}</div>
+</main>
+<footer class="site-footer"><p>{footer}</p><a href="source/find/index.html">{source_label}</a></footer>
+</div>
+</body>
+</html>
+'''
+    WEB.mkdir(parents=True, exist_ok=True)
+    (WEB / "index.html").write_text(source)
+    for name in ("landing.css", "landing.js"):
+        shutil.copy2(ROOT / "blueprint" / "src" / name, WEB / name)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--article", choices=ARTICLES, action="append", help="Localize one article; repeat to select both. Defaults to both.")
+    options = parser.parse_args()
+    for article in dict.fromkeys(options.article or ARTICLES):
+        count = localize_article(article)
+        print(f"Localized {article}: {count} page pairs with relative language links.")
+    landing_page()
+    print(f"Landing page: {WEB / 'index.html'}")
 
 
 if __name__ == "__main__":

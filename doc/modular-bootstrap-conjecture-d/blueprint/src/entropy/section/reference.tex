@@ -1,0 +1,204 @@
+\section{The reference transform and integer spin}
+\label{sec:entropy-reference}
+
+The integer-spin reference still remembers the angular-momentum lattice.
+Its continuous-spin counterpart has an elementary thermal transform: it is exactly the perturbative BTZ partition function, after descendants and the cylinder shift are included.
+We first compute that transform, then control the difference between the lattice and the integral on the complex contour needed for the smooth count.
+
+\subsection{An exact transform, including the finite shifts}
+
+Extend \eqref{eq:entropy-reference-density} to real $J$ and integrate on the cone $|J|<e$.
+For $\operatorname{Re}z>0$, define
+\begin{equation}
+  Z_{\mathrm{ref,prim}}(z)=\int_0^\infty\int_{-e}^{e}
+       e^{-ze}\frac{\rho_{a,J}(e)}{\sqrt{e^2-J^2}}\,\dd J\,\dd e.
+  \label{eq:entropy-primary-transform-definition}
+\end{equation}
+Use the light-cone variables $u=e+J$, $v=e-J$.
+The Jacobian is $1/2$, which cancels the factor two in the numerator, and the cone becomes the positive quadrant.
+Thus the integral is the square of one chiral integral.
+The elementary Gaussian identity gives
+\begin{equation}
+  \int_0^\infty e^{-zu/2}\frac{D_a(u)}{\sqrt u}\,\dd u
+   =\sqrt{\frac{2\pi}{z}}\,
+      e^{2\pi^2a/z}\bigl(1-e^{-4\pi^2/z}\bigr).
+  \label{eq:entropy-chiral-transform}
+\end{equation}
+For positive real $z$, set $u=t^2$ and complete the square in each exponential making up the hyperbolic cosine.
+The complex identity follows by holomorphy on the right half-plane; thermal domination justifies differentiation there.
+Squaring yields
+\begin{equation}
+  Z_{\mathrm{ref,prim}}(z)
+    =\frac{2\pi}{z}e^{4\pi^2a/z}\bigl(1-e^{-4\pi^2/z}\bigr)^2.
+  \label{eq:entropy-primary-transform}
+\end{equation}
+
+For the ordinary descendants and the vacuum descendants, respectively, write
+\begin{equation}
+  G(z)=\prod_{m=1}^\infty(1-e^{-mz})^{-2},
+  \qquad V(z)=\prod_{m=2}^\infty(1-e^{-mz})^{-2}.
+  \label{eq:entropy-products}
+\end{equation}
+The continuous primary reference uses ordinary descendants, so multiply \eqref{eq:entropy-primary-transform} by $G(z)$.
+The shift from $e$ to cylinder energy $e-1/12$ supplies a further factor $e^{z/12}$.
+Set $z'=4\pi^2/z$.
+The modular transformation of the Dedekind eta function gives
+\begin{equation}
+  G(z)=\frac{z}{2\pi}e^{(z'-z)/12}G(z'),
+  \qquad (1-e^{-z'})^2G(z')=V(z').
+  \label{eq:entropy-eta}
+\end{equation}
+Consequently,
+\begin{equation}
+  \begin{aligned}
+  Z_{\mathrm{ref}}(z)
+     &=e^{z/12}G(z)Z_{\mathrm{ref,prim}}(z)\\
+     &=e^{\pi^2c/(3z)}V(4\pi^2/z)
+       =Z_{\mathrm{BTZ}}^{\mathrm{pert}}(z),\qquad c=12a+1.
+  \end{aligned}
+  \label{eq:entropy-reference-btz}
+\end{equation}
+This equality is exact at finite charge.
+The primary exponent contains $12a=c-1$; the eta factor and cylinder shift restore the physical $c$ before any asymptotic expansion is made.
+Dropping either finite shift would change the entropy coefficients.
+The remaining product starts at level two because the two null factors have removed the level-one modes.
+
+\subsection{Smoothing and inverse Laplace transformation}
+
+The transform of the kernel is
+\begin{equation}
+  K_\phi(z)=\int_{\mathbb R}\phi(u)e^{zu}\,\dd u.
+  \label{eq:entropy-kernel-transform}
+\end{equation}
+The sign is positive because the observable samples the state density at $E+u$.
+The function $K_\phi$ is entire.
+On a fixed vertical strip in the right half-plane it decreases faster than any inverse power of $|\operatorname{Im}z|$: integrate by parts repeatedly in the compactly supported smooth function $e^{\operatorname{Re}z\,u}\phi(u)$.
+No symmetry of $\phi$ is required.
+
+\begin{lemma}[The physical continuous reference is the BTZ count]
+\label{lem:entropy-reference-inversion}
+\lean{BTZEntropy.physicalComplexLaplace_eq_btz,BTZEntropy.physicalSmoothCount_eq_btzCount,BTZEntropy.continuousReferenceModules_eq_btzCount}
+\leanok
+The smooth count of the continuous-spin reference with both descendant towers is
+\begin{equation}
+  N_\phi^{\mathrm{BTZ}}(E)
+    =\int_{\gamma-i\infty}^{\gamma+i\infty}
+        \frac{\dd z}{2\pi i}\,
+        e^{zE}K_\phi(z)e^{\pi^2c/(3z)}V(4\pi^2/z),
+  \qquad \gamma>0.
+  \label{eq:entropy-btz-count}
+\end{equation}
+The integral converges absolutely and equals the actual smoothed reference measure.
+\end{lemma}
+
+\begin{proof}
+\leanok
+\uses{eq:entropy-reference-btz,def:entropy-count}
+For any state energy $E_s$, Fourier inversion of $e^{\gamma u}\phi(u)$ gives
+\begin{equation}
+  \phi(E_s-E)
+   =\frac1{2\pi}\int_{\mathbb R}
+       K_\phi(\gamma+it)e^{(\gamma+it)(E-E_s)}\,\dd t.
+  \label{eq:entropy-kernel-inversion}
+\end{equation}
+Integrate this equality over the primary cone and sum both descendant levels.
+Absolute Fubini applies: the integral of $|K_\phi(\gamma+it)|$ is finite, while the positive thermally weighted reference and descendant sum at $\gamma$ is finite.
+The inside transform is precisely \eqref{eq:entropy-reference-btz}.
+This proves \eqref{eq:entropy-btz-count} for the physical reference measure, including the exact cylinder energy of each descendant.
+\end{proof}
+
+\subsection{Why integer spin changes the answer only beyond all orders}
+
+A real-temperature comparison alone would not control a narrow smooth energy window.
+Equation~\eqref{eq:entropy-kernel-inversion} requires the whole line $z=\gamma+it$.
+We therefore need the integer-spin Poisson identity and its error bound at complex inverse temperature.
+
+Write $w=z/(2\pi)$.
+Poisson summation in the primary spin expresses the integer-spin primary transform as
+\begin{equation}
+  Z_{\mathbb Z,\mathrm{prim}}(z)=\sum_{n\in\mathbb Z}I_n(w),
+  \label{eq:entropy-poisson}
+\end{equation}
+where
+\begin{equation}
+  \begin{aligned}
+  I_n(w)={}&\frac{1}{\sqrt{w^2+n^2}}
+       \exp\!\left(\pi a\left[\frac1{w+in}+\frac1{w-in}\right]\right)\\
+       &\mathrel{}\times
+       \left(1-e^{-2\pi/(w+in)}\right)
+       \left(1-e^{-2\pi/(w-in)}\right).
+  \end{aligned}
+  \label{eq:entropy-spin-image}
+\end{equation}
+The square root uses its principal branch, positive for positive real $w$ and every integer $n$.
+The central term $I_0$ is exactly \eqref{eq:entropy-primary-transform}.
+For real positive temperature the identity follows by Fourier transformation in spin.
+In the light-cone variables $u=e+J$ and $v=e-J$, the Fourier factor replaces the two chiral inverse temperatures by $z+2\pi in$ and $z-2\pi in$; applying \eqref{eq:entropy-chiral-transform} to these factors gives \eqref{eq:entropy-spin-image}.
+The image series converges locally uniformly in the right half-plane, so holomorphic continuation gives the same identity for complex temperature.
+
+There is a uniform loss in the exponent of every noncentral image.
+Indeed, for $w=y+iu$, $y>0$, and $n\ne0$,
+\begin{equation}
+  \begin{aligned}
+  \operatorname{Re}\frac{w}{w^2+n^2}
+    &=\frac12\left[\frac{y}{y^2+(u+n)^2}
+                   +\frac{y}{y^2+(u-n)^2}\right]\\
+    &\le\frac1y-\frac1{2y(1+y^2)}.
+  \end{aligned}
+  \label{eq:entropy-spin-phase-loss}
+\end{equation}
+At least one of $|u+n|$ and $|u-n|$ is at least one.
+Thus the two chiral denominators cannot simultaneously have the maximal real part of their reciprocals.
+This observation works at every imaginary temperature, including near the apparent resonances of either chiral factor.
+
+The null factors also improve convergence of the image sum.
+On a strip with $y$ bounded away from zero, $|1-e^{-2\pi/v}|\le C/|v|$ for $v=w\pm in$.
+Together with $|w^2+n^2|\ge y|n|$, this gives a summable $|n|^{-3/2}$ bound for the nonexponential part of \eqref{eq:entropy-spin-image}.
+For $\gamma$ in a fixed compact positive interval, summing the images and including descendants therefore yields
+\begin{equation}
+  \left|e^{z/12}G(z)
+       \bigl(Z_{\mathbb Z,\mathrm{prim}}(z)-Z_{\mathrm{ref,prim}}(z)\bigr)\right|
+     \le C\exp\!\left(\frac{4\pi^2a}{\gamma}-d a\right),
+  \qquad z=\gamma+it,
+  \label{eq:entropy-spin-contour-bound}
+\end{equation}
+for some $d>0$ independent of $t$.
+Here $|G(\gamma+it)|\le G(\gamma)$ controls all descendant levels.
+The bound compares to the real saddle scale; it does not divide by the possibly oscillatory central image at complex temperature.
+
+\begin{lemma}[Smooth integer-spin comparison]
+\label{lem:entropy-spin-comparison}
+\lean{BTZEntropy.integerSpinPrimaryComplexTransform_eq_images,BTZEntropy.spinComplexPhase_re_le,BTZEntropy.fullSpinCorrectionContour_uniform_bound,BTZEntropy.integerLeadingSmoothCount_sub_btz_exp_bound}
+\leanok
+Uniformly for $\lambda\in[L,U]$, there are $C,d>0$ such that
+\begin{equation}
+  \left|N_\phi^{\mathbb Z}(\lambda c)
+             -N_\phi^{\mathrm{BTZ}}(\lambda c)\right|
+      \le C e^{2\pi c\sqrt{\lambda/3}-da}.
+  \label{eq:entropy-spin-count-bound}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\leanok
+\uses{lem:entropy-reference-inversion,eq:entropy-spin-contour-bound}
+Use the common inversion formula with the real part of the contour chosen at
+\begin{equation}
+  \beta_* =\frac{2\pi}{\sqrt{12\lambda}}.
+  \label{eq:entropy-saddle-beta}
+\end{equation}
+These contours remain in one fixed positive strip when $\lambda\in[L,U]$.
+The integral of $|K_\phi(\beta_*+it)|$ is bounded uniformly there.
+Insert \eqref{eq:entropy-spin-contour-bound} into the inversion integral.
+Since $c=12a+1$, the remaining exponent is bounded by $2\pi c\sqrt{\lambda/3}-da$, up to a uniform constant.
+This proves the bound.
+\end{proof}
+
+Combining Lemmas~\ref{lem:entropy-integer-reference} and~\ref{lem:entropy-spin-comparison}, for every fixed $Q\ge1$,
+\begin{equation}
+  N_{\phi,\sigma,K,\delta}(\lambda c_K)
+       -N_\phi^{\mathrm{BTZ}}(\lambda c_K)
+    =O\!\left(\mathcal N(c_K,\lambda)c_K^{-Q}\right).
+  \label{eq:entropy-count-comparison}
+\end{equation}
+The remaining task is an expansion of one explicit integral, with no unknown spectral data in its amplitude or phase.

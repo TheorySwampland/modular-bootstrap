@@ -1,0 +1,180 @@
+\section{精确矩匹配为何能控制平滑态计数}
+\label{sec:entropy-comparison}
+
+在短区间上，平滑观测量对高阶矩的变化并不敏感。
+这里的条件更强：每个单元（cell）将带符号的连续测度替换为单位原子，同时精确保留前许多阶多项式矩。
+下面的定量估计把这一代数等式转化为完整态计数的误差界。
+
+\subsection{平方根坐标消除自旋边界的奇性}
+
+考虑自旋 $J$ 对应的一行中的尾部单元 $[L,V]$，其中 $V-L\le1$ 且 $|J|\le L$。
+将坐标 $\sqrt{e-|J|}$ 归一化为 $z\in[0,1]$，便得到
+\begin{equation}
+  \begin{aligned}
+  e(z)&=|J|+\left(\sqrt{L-|J|}
+            +\bigl(\sqrt{V-|J|}-\sqrt{L-|J|}\bigr)z\right)^2\\
+      &=L+\alpha z+\beta z^2,
+  \qquad \alpha,\beta\ge0,\quad\alpha+\beta=V-L\le1.
+  \end{aligned}
+  \label{eq:entropy-cell-coordinate}
+\end{equation}
+原来的行测度在起点处有平方根倒数型奇性，但能量在新坐标中只是二次多项式。
+
+特别地，$|e'|,|e''|\le2$，而所有更高阶导数均为零。
+对后裔层级 $q=n+\bar n$，检验函数为
+\begin{equation}
+  h(z)=\phi\!\left(e(z)+q-\frac1{12}-E\right).
+  \label{eq:entropy-cell-test}
+\end{equation}
+固定任一导数阶数，其范数都由仅依赖于平滑核和该阶数的常数控制。
+单元靠近自旋边界时，估计不会恶化；这个界也不依赖于 $q$、$E$、$a$ 和 $J$。
+
+\begin{lemma}[单个单元的平滑比较]
+\label{lem:entropy-cell}
+\lean{BTZEntropy.Comparison.exists_uniform_cellTest_polynomial_approximation,BTZEntropy.Comparison.exists_uniform_tailCell_absMass_error_le}
+\leanok
+设 $Q$ 是尾部单元的原子测度，$\mu$ 是该单元当前的带符号连续测度。
+如果二者的矩直到 $k$ 阶都相同，那么对每个固定的正整数 $M$，都有
+\begin{equation}
+  \left|\int h\,\dd(Q-\mu)\right|
+    \le C_{\phi,M}(k+1)^{-M}\|\mu\|_{\mathrm{TV}}.
+  \label{eq:entropy-cell-error}
+\end{equation}
+常数对实际单元、后裔层级和允许的选择方案（selector）一致。
+\end{lemma}
+
+\begin{proof}
+\leanok
+\uses{eq:entropy-cell-coordinate,eq:entropy-tail-degree}
+$[0,1]$ 上的多项式逼近估计表明，对每个 $M$，都存在次数不超过 $k$ 的多项式 $p$，使得
+\begin{equation}
+  \|h-p\|_\infty\le C_{\phi,M}(k+1)^{-M}.
+  \label{eq:entropy-polynomial-error}
+\end{equation}
+由 \eqref{eq:entropy-cell-coordinate}，这里所需的导数范数都有一致界。
+可以用如下方式理解这个估计：令 $z=(1+\cos\theta)/2$，再用 Fourier 级数逼近所得的光滑偶周期函数；反复求导使 Fourier 系数按任意指定的幂次衰减，而偶三角多项式又是 $z$ 的多项式。
+
+矩相等使多项式部分的贡献精确抵消。
+此外，$Q$ 是正测度，且总质量与 $\mu$ 相等，因此 $Q([0,1])\le\|\mu\|_{\mathrm{TV}}$。
+于是，以总变差（total variation）控制积分可得
+\begin{equation}
+  \left|\int(h-p)\,\dd(Q-\mu)\right|
+     \le\bigl(Q([0,1])+\|\mu\|_{\mathrm{TV}}\bigr)\|h-p\|_\infty
+     \le2\|\mu\|_{\mathrm{TV}}\|h-p\|_\infty.
+  \label{eq:entropy-total-variation}
+\end{equation}
+调整常数便得到结论。
+由 \eqref{eq:entropy-tail-degree}，$k\ge a$，所以次数因子可以用 $(1+a)^{-M}$ 控制。
+整个论证只对检验函数求导，并不要求演化中的带符号密度光滑或非负。
+\end{proof}
+
+\subsection{对单元和后裔求和而不损失指数精度}
+
+固定 $R>0$ 使得 $\operatorname{supp}\phi\subset[-R,R]$，并令 $E=\lambda c$。
+一个单元与后裔层级 $q$ 只有在该单元与下列区间相交时才可能有贡献：
+\begin{equation}
+  \left[E-q+\frac1{12}-R,\ E-q+\frac1{12}+R\right].
+  \label{eq:entropy-relevant-window}
+\end{equation}
+计入边界单元可能具有的宽度后，上端点扩大为
+\begin{equation}
+  X-q,\qquad X=E+R+\frac{13}{12}.
+  \label{eq:entropy-window-upper}
+\end{equation}
+因此，后裔层级越高，留给其初级态的能量就越少。
+对误差求和时，必须保留这种关联。
+如果分别对所有初级态和所有后裔层级作独立估计，就会计入许多不可能落在观测窗口中的组合，从而破坏指数估计。
+
+在固定自旋的一行中，按构造顺序出现的各单元内部互不相交。
+因此，对各单元的绝对质量求和时，控制该行密度的包络函数至多被积分一次。
+再对自旋和后裔重数求和，单元估计给出
+\begin{equation}
+  |\text{总求积误差}|
+  \le C_{\phi,M,L,U}\,
+       \frac{(1+X)^2e^{4\pi\sqrt{aX}}}{(1+a)^M}
+  \quad(\lambda\in[L,U]).
+  \label{eq:entropy-summed-error}
+\end{equation}
+
+这个界中的后裔求和可以通过 Boltzmann 权重来理解。
+平方根的凹性给出
+\begin{equation}
+  4\pi\sqrt{a(X-q)}\le4\pi\sqrt{aX}
+                         -2\pi\sqrt{\frac aX}\,q
+  \qquad(0\le q\le X).
+  \label{eq:entropy-descendant-penalty}
+\end{equation}
+在固定的能量比区间上，$q$ 的系数有严格正的统一下界。
+因此，将 $p(n)p(\bar n)$ 与余下的指数抑制因子相乘后求和，可由收敛的后裔配分函数乘积一致控制，且这个界与 $c$ 无关。
+这解释了为什么加入所有后裔也不会改变主导指数增长率。
+
+由于 $a=(c-1)/12$ 且 $X=\lambda c+O_\phi(1)$，对 $\lambda\in[L,U]$ 一致地有
+\begin{equation}
+  4\pi\sqrt{aX}\le2\pi c\sqrt{\frac\lambda3}+C_{\phi,L}.
+  \label{eq:entropy-exponent-shift}
+\end{equation}
+若希望最终误差达到 $c^{-Q}$ 阶，就在 \eqref{eq:entropy-summed-error} 中取 $M=Q+4$。
+多出的幂次吸收了 $(1+X)^2$，以及与高斯鞍点尺度比较时所需的 $\sqrt c$ 因子；该尺度为
+\begin{equation}
+  \mathcal N(c,\lambda)=\frac{e^{2\pi c\sqrt{\lambda/3}}}{\sqrt c}.
+  \label{eq:entropy-saddle-scale}
+\end{equation}
+因此，对每个固定的 $Q$，总求积误差都是 $O(\mathcal N(c,\lambda)c^{-Q})$。
+
+\subsection{密度误差与低能部分}
+
+要完成与全部整数自旋参考谱的比较，还必须控制另外三类贡献。
+首先，各单元当前的连续密度与主导密度之差由 \eqref{eq:entropy-density-invariant} 控制。
+对这一误差求和，仍使用单元内部互不相交以及窗口依赖于后裔层级这两点。
+由于 $7<4\pi$，所得指数增长率严格低于主项。
+例如，在 $7$ 和 $4\pi$ 之间固定任意中间系数，就能在 $a$ 足够大时吸收后裔求和的贡献。
+除以 \eqref{eq:entropy-saddle-scale} 后，这一误差随 $c$ 指数衰减，且在 $[L,U]$ 上一致。
+
+其次，实际初始原子组、单位标记态和真空模在观测窗口中的权重至多为
+\begin{equation}
+  C_{B,\phi,U}\exp\!\left(D_{B,\phi,U}\sqrt c\right).
+  \label{eq:entropy-initial-small}
+\end{equation}
+对于初始原子组，这来自节点数的界 $C_B(1+a)^9e^{D_B\sqrt a}$ 以及分拆数估计 $p(n)\le e^{C\sqrt n}$；多项式因子可以吸收进 $e^{D\sqrt c}$。
+标记态的重数为一，而扣除零范数态后的真空模，其态数不超过普通的左右后裔塔。
+从固定尾部起始层到所选初始前沿之间的有限边界带也满足同样的界。
+主计数按 $e^{\gamma c}/\sqrt c$ 增长，且 $\gamma$ 在 $[L,U]$ 上有严格正的下界，因此这些项相对于主计数都比任意指定的逆幂更小。
+
+第三，将剩余参考谱向下延伸到各自旋行的真实起点时，必须注意标量原点。
+该处的行测度为 $\dd e/e$，不加权的质量是无穷大。
+实际的真空分子因子会抵消这一奇性。
+固定 $T$，对 $|J|\le e\le T$ 有
+\begin{equation}
+  0\le\rho_{a,J}(e)\le32\pi^2ae\,e^{4\pi\sqrt{aT}},
+  \qquad
+  \sum_{J\in\mathbb Z}\int_{|J|}^{T}\rho_{a,J}(e)\,\dd\mu_J(e)
+     \le96\pi^2a(1+T)^2e^{4\pi\sqrt{aT}}.
+  \label{eq:entropy-low-reference}
+\end{equation}
+左侧积分只计入 $|J|<T$ 的行。
+保留这个分子因子，而不是直接估计裸的奇异测度，就能证明被省略的低能参考带及其所有后裔也满足 \eqref{eq:entropy-initial-small}。
+
+\begin{lemma}[与全部整数自旋参考谱的比较]
+\label{lem:entropy-integer-reference}
+\lean{BTZEntropy.Comparison.exists_uniform_relevantPacket_exp_error_le,BTZEntropy.Comparison.exists_fixedFamily_selected_quadrature_btzScale,BTZEntropy.Comparison.fixedFamily_initial_vacuum_uniform_sqrt_bound,BTZEntropy.Comparison.fixedFamilyBoundaryPacket_uniform_sqrt_bound,BTZEntropy.Comparison.fixedFamily_fullIntegerReference_uniformRemainder}
+\leanok
+令 $N_\phi^{\mathbb Z}(E)$ 表示由 \eqref{eq:entropy-reference-density}、所有整数初级态自旋、完整物理锥 $e>|J|$ 以及普通的左右后裔塔组成的平滑计数。
+对每个固定的 $Q\ge1$，都有
+\begin{equation}
+  N_{\phi,\sigma,K,\delta}(\lambda c_K)-N_\phi^{\mathbb Z}(\lambda c_K)
+      =O\!\left(\mathcal N(c_K,\lambda)c_K^{-Q}\right),
+  \label{eq:entropy-integer-comparison}
+\end{equation}
+且此估计对所有允许的选择方案、$\delta\in[0,B)$ 和 $\lambda\in[L,U]$ 一致。
+\end{lemma}
+
+\begin{proof}
+\leanok
+\uses{lem:entropy-cell,lem:entropy-fixed-family,eq:entropy-summed-error,eq:entropy-low-reference}
+对每个有限观测窗口，局部有限性与永久稳定性保证：在某个有限构造阶段，所有有贡献的原子和后裔标签都已出现。
+将其计数分解为初始原子组与有限个相关尾部单元的贡献。
+先用引理~\ref{lem:entropy-cell} 将每个单元替换为该单元离散化之前的连续测度，再将这一连续测度替换为主导参考谱。
+精确分解后，余项恰好是上面估计的求积误差、离散化前的密度误差、初始原子组与真空贡献，以及固定边界带。
+只要所取有限阶段已经包含观测量的支撑，这些界就不再依赖于阶段的选择。
+将它们相加，即得到实际永久谱所满足的 \eqref{eq:entropy-integer-comparison}。
+\end{proof}

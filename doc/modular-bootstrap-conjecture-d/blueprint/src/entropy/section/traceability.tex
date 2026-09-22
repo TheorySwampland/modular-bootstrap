@@ -1,0 +1,42 @@
+\section{Relation to the formal theorem}
+\label{sec:entropy-traceability}
+
+The mathematical endpoint of this article is Proposition 2.3, the smooth entropy of the fixed-cutoff spectra.
+The companion gap article proves the existence of the two gap families in Theorem 2.2.
+This article uses the common construction mechanisms but adds the fixed-cutoff uniformity, full-state counting, and analytic estimates needed for entropy.
+A reader interested in the physical result can follow the theorem and proof without knowing Lean.
+
+\subsection{The source correspondence}
+
+The accepted formal source is the \texttt{BTZEntropy} library in the \texttt{lean-3} output at commit \texttt{c8cc5e4}.
+Its final public theorem \texttt{smoothBTZFamily\_fixedCutoff} refers to the actual allowed selector class and its actual permanent spectra.
+The existential version \texttt{smoothBTZFamily\_exists} follows from that explicit construction.
+The source links attached to the mathematical statements open the corresponding declarations in this fixed snapshot.
+
+The proof follows the same mathematical sequence in the source:
+\begin{enumerate}
+  \item The fixed-cutoff construction retains one datum containing the initial cells, tail choices, repair history, and the resulting spectrum.
+  Its local admission conditions prove nonemptiness and common bounds before any entropy property is used.
+  \item The observable expands the same spectrum into primary and descendant labels, with a separate null-subtracted vacuum module.
+  Compact support makes the effective sum finite; the descendant character identity verifies the thermal interpretation.
+  \item The discrete-reference comparison uses actual chronological cells, their exact moments, and their preceding signed densities.
+  It accounts for the low reference band, initial packet, and vacuum explicitly.
+  \item The analytic comparison proves complex Poisson summation and physical inverse Laplace identities.
+  It identifies the continuous reference with the BTZ integrand at the exact physical central charge.
+  \item A uniform saddle theorem connects that integral to the specified Taylor--Gaussian coefficient algorithm.
+  Positivity and the logarithm estimate then produce the entropy remainder in Theorem~\ref{thm:entropy-main}.
+\end{enumerate}
+
+The contract keeps the key quantifiers visible: one threshold for every allowed selector and gap, and for each fixed kernel and finite order a common error bound on each compact positive energy-ratio interval.
+No spectrum, comparison estimate, or analytic premise is supplied by a caller of the final theorem.
+
+\subsection{How to read the two articles}
+
+For the spectral existence problem, begin with the gap article's theorem and physical picture, then read its construction and modular-limit argument.
+For entropy, the definitions and theorem in Section~\ref{sec:entropy-statement} are self-contained.
+Section~\ref{sec:entropy-construction} identifies the additional fixed-cutoff construction, and Sections~\ref{sec:entropy-comparison}--\ref{sec:entropy-saddle} give the complete comparison route.
+The exact moment estimate, the complex spin phase loss, and the saddle remainder are the three analytic points on which the finite-order entropy statement rests.
+
+The stated conclusion concerns this constructed class of genus-one spectra and its smooth all-spin count.
+It does not infer a local conformal field theory or a bulk gravitational theory from a modular invariant partition function.
+The BTZ expression supplies the explicit spectral comparison and all its prescribed coefficients.

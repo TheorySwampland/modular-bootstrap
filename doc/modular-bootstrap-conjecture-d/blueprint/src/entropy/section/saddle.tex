@@ -1,0 +1,225 @@
+\section{The uniform saddle expansion and its entropy}
+\label{sec:entropy-saddle}
+
+The spectral comparison has reduced the problem to the explicit BTZ integral.
+The remaining powers of $1/c$ come from fluctuations of the inverse temperature around its saddle, together with derivatives of the smoothing kernel and the boundary-graviton determinant.
+One real inverse Laplace variable produces one Gaussian factor $c^{-1/2}$, hence the entropy correction $-\tfrac12\log c$.
+
+\subsection{The saddle and its Gaussian scale}
+
+Write
+\begin{equation}
+  f_\lambda(z)=\lambda z+\frac{\pi^2}{3z},
+  \qquad A_\phi(z)=K_\phi(z)V(4\pi^2/z).
+  \label{eq:entropy-phase-amplitude}
+\end{equation}
+At $E=\lambda c$, the integrand in \eqref{eq:entropy-btz-count} is $e^{cf_\lambda(z)}A_\phi(z)$.
+Set
+\begin{equation}
+  r=\sqrt{12\lambda},\qquad
+  \beta_* =\frac{2\pi}{r},\qquad
+  H=f_\lambda''(\beta_*)=\frac{r^3}{12\pi}.
+  \label{eq:entropy-saddle-data}
+\end{equation}
+The stationary equation is $f_\lambda'(\beta_*)=0$ and
+\begin{equation}
+  cf_\lambda(\beta_*)=\frac{\pi cr}{3}
+      =2\pi c\sqrt{\frac\lambda3}.
+  \label{eq:entropy-saddle-action}
+\end{equation}
+The vertical direction is the decaying Gaussian direction, since
+\begin{equation}
+  c\bigl[f_\lambda(\beta_*+it/\sqrt c)-f_\lambda(\beta_*)\bigr]
+       =-\frac{Ht^2}{2}+O(c^{-1/2}|t|^3)
+  \label{eq:entropy-local-phase}
+\end{equation}
+for bounded $t$.
+Thus the leading integral is
+\begin{equation}
+  N_\phi^{\mathrm{BTZ}}(\lambda c)
+     \sim\frac{A_\phi(\beta_*)}{\sqrt{2\pi cH}}e^{\pi cr/3}
+     =\frac{\sqrt6\,A_\phi(\beta_*)}{\sqrt c\,r^{3/2}}e^{\pi cr/3}.
+  \label{eq:entropy-leading-count}
+\end{equation}
+For real positive inverse temperature, both $K_\phi$ and $V$ are positive.
+On a fixed compact positive interval of $\lambda$, the leading amplitude is therefore bounded above and bounded away from zero.
+This fact will justify taking logarithms uniformly.
+
+\subsection{The coefficients are a finite algorithm}
+
+\begin{definition}[BTZ count and entropy coefficients]
+\label{def:entropy-coefficient}
+\lean{BTZEntropy.saddleCountCoefficient,BTZEntropy.entropyCoefficient,BTZEntropy.entropyCoefficient_one,BTZEntropy.entropyCoefficient_two_eq_count}
+\leanok
+Let $\varepsilon=c^{-1/2}$ and introduce a formal displacement variable $x$.
+Expand the following expression only to the finite order needed:
+\begin{equation}
+  A_\phi(\beta_*+\varepsilon x)
+  \exp\!\left(
+    \sum_{j\ge1}
+       \frac{(-1)^{j+2}\pi^2}{3\beta_*^{j+3}}
+          \varepsilon^j x^{j+2}\right).
+  \label{eq:entropy-formal-saddle}
+\end{equation}
+The sum comes from the phase after its constant and quadratic terms have been removed.
+Apply the normalized Gaussian functional along the imaginary displacement direction:
+\begin{equation}
+  \mathcal G_H(x^{2q})
+      =\frac{(-1)^q(2q)!}{2^q q!H^q},
+  \qquad \mathcal G_H(x^{2q+1})=0.
+  \label{eq:entropy-gaussian-functional}
+\end{equation}
+The coefficient of $\varepsilon^{2m}$ after this operation, divided by $A_\phi(\beta_*)$, is $u_{m,\phi}(\lambda)$.
+In particular $u_{0,\phi}=1$.
+Define
+\begin{equation}
+  \begin{aligned}
+  C_{0,\phi}(\lambda)&=\log A_\phi(\beta_*)-\frac12\log(2\pi H),\\
+  C_{m,\phi}(\lambda)&=[w^m]\log\!\left(1+\sum_{j\ge1}u_{j,\phi}(\lambda)w^j\right)
+       \quad(m\ge1).
+  \end{aligned}
+  \label{eq:entropy-coefficient-algorithm}
+\end{equation}
+The brackets mean extraction of a formal power-series coefficient.
+Only finitely many terms are used for each $m$.
+\end{definition}
+
+The factor $(-1)^q$ in \eqref{eq:entropy-gaussian-functional} records the imaginary direction of the contour: it is the Gaussian moment of $(it)^{2q}$, not of $t^{2q}$.
+The algorithm determines the coefficients from the explicit amplitude and phase before any discrete spectrum is chosen.
+Its finite nature avoids any assumption about convergence of a formal saddle series.
+
+For the first few entropy terms, the algorithm gives
+\begin{equation}
+  \begin{aligned}
+  C_{0,\phi}(\lambda)
+     &=\frac12\log6-\frac32\log r
+       +\log K_\phi(\beta_*)+\log V(2\pi r),\\
+  C_{1,\phi}(\lambda)
+     &=-\frac{3\beta_*}{16\pi^2}
+       \left(3+12\beta_*\frac{A_\phi'(\beta_*)}{A_\phi(\beta_*)}
+                +4\beta_*^2\frac{A_\phi''(\beta_*)}{A_\phi(\beta_*)}\right),\\
+  C_{2,\phi}(\lambda)
+     &=u_{2,\phi}(\lambda)-\frac12u_{1,\phi}(\lambda)^2.
+  \end{aligned}
+  \label{eq:entropy-first-coefficient}
+\end{equation}
+Here $C_{1,\phi}=u_{1,\phi}$.
+At that order the amplitude contributes its second derivative, the cubic phase couples to the first amplitude derivative, and the quartic phase and square of the cubic phase contribute the remaining terms.
+The Gaussian moments of degrees two, four, and six fix their signs and coefficients.
+
+The constant term separates three effects: the Gaussian normalization, the chosen energy resolution, and the boundary-graviton determinant.
+In particular, normalizing $\int\phi=1$ fixes $K_\phi(0)$, but does not fix $K_\phi(\beta_*)$.
+Different smooth kernels can therefore have different constant and higher entropy coefficients even though they share the same BTZ leading term.
+
+\subsection{Why the expansion has a uniform next-order remainder}
+
+A formal Taylor expansion near the saddle is not enough: the rest of the contour must be integrable and negligible, and the integrated Taylor error must have the claimed order.
+Both points can be controlled uniformly because $\beta_*$ stays in a compact positive interval.
+
+\begin{lemma}[Uniform saddle count expansion]
+\label{lem:entropy-saddle-expansion}
+\lean{BTZEntropy.complexAmplitude_contour_bound,BTZEntropy.actualRescaledSaddle_tail_uniform,BTZEntropy.uniform_localSaddleIntegral_taylor,BTZEntropy.uniformSaddleCountExpansion_btzCount}
+\leanok
+For every fixed $P\ge0$, uniformly for $\lambda\in[L,U]$,
+\begin{equation}
+  N_\phi^{\mathrm{BTZ}}(\lambda c)
+   =\frac{A_\phi(\beta_*)e^{\pi cr/3}}{\sqrt{2\pi cH}}
+      \left(\sum_{m=0}^{P}\frac{u_{m,\phi}(\lambda)}{c^m}
+                   +O(c^{-P-1})\right).
+  \label{eq:entropy-count-expansion}
+\end{equation}
+The coefficients are exactly those of Definition~\ref{def:entropy-coefficient}.
+\end{lemma}
+
+\begin{proof}
+\leanok
+\uses{lem:entropy-reference-inversion,def:entropy-coefficient,eq:entropy-eta}
+First control the full vertical contour.
+For real $t$, the loss in the real part of the phase is exact:
+\begin{equation}
+  \operatorname{Re}\bigl[f_\lambda(\beta_*+it)-f_\lambda(\beta_*)\bigr]
+     =-\frac{\pi^2t^2}{3\beta_*(\beta_*^2+t^2)}.
+  \label{eq:entropy-phase-loss}
+\end{equation}
+Near the origin this is bounded above by a negative constant times $t^2$; outside any fixed neighborhood it is bounded above by a fixed negative constant.
+The latter bound is uniform over the energy-ratio interval.
+
+To use it, we need an integrable amplitude majorant.
+Estimating the transformed product just by its value at $\operatorname{Re}(4\pi^2/z)$ would be inefficient, since that real part tends to zero far up the vertical contour.
+Instead, rearrange \eqref{eq:entropy-eta}:
+\begin{equation}
+  V(4\pi^2/z)
+     =(1-e^{-4\pi^2/z})^2\frac{2\pi}{z}
+          e^{(z-4\pi^2/z)/12}G(z).
+  \label{eq:entropy-contour-determinant}
+\end{equation}
+On $\operatorname{Re}z=\beta_*$, the ordinary product satisfies $|G(z)|\le G(\beta_*)$.
+Each null factor is $O(|z|^{-1})$ for large $|\operatorname{Im}z|$, and the exponential factor has bounded modulus on the strip.
+Together with the kernel transform this gives, for a fixed $\beta_{\min}>0$,
+\begin{equation}
+  |A_\phi(\beta_*+it)|\le\frac{C_{\phi,L,U}}{\beta_{\min}^2+t^2}.
+  \label{eq:entropy-amplitude-majorant}
+\end{equation}
+Thus the integral outside a fixed small saddle neighborhood is at most $C e^{-\eta c}$ times $e^{\pi cr/3}$ for some $\eta>0$.
+After normalization by the Gaussian scale, its possible extra factor $\sqrt c$ is still smaller than every inverse power.
+
+Now rescale the local coordinate by $z=\beta_*+i\varepsilon t$.
+Remove the leading exponential and retain the Gaussian $e^{-Ht^2/2}$ explicitly.
+The rest is a smooth function of $\varepsilon$ whose Taylor coefficients are the polynomials in \eqref{eq:entropy-formal-saddle}, evaluated at $x=it$.
+For $|\varepsilon t|\le\beta_{\min}/4$, holomorphy of $A_\phi$ on a common complex neighborhood gives uniform Cauchy bounds on its derivatives.
+The rational phase has analogous explicit derivative bounds.
+Combining these with the local part of \eqref{eq:entropy-phase-loss} bounds each required derivative of the rescaled integrand by a polynomial in $|t|$ times $e^{-h t^2}$, with $h>0$ uniform.
+Such a function is integrable.
+
+Taylor's formula with integral remainder can therefore be integrated, with a bound uniform in $\lambda$.
+Expand through order $2P+1$ in $\varepsilon$.
+The integrated remainder is $O(\varepsilon^{2P+2})$.
+Replacing the finite local integration range by the entire real line changes each polynomial Gaussian term only by an exponentially small amount.
+All odd powers vanish: at a fixed order, the parity of the polynomial in the displacement equals the parity of that order, and the centered Gaussian is even.
+The remaining even terms are precisely \eqref{eq:entropy-gaussian-functional}.
+Since $\varepsilon^2=1/c$, their coefficients and remainder are those in \eqref{eq:entropy-count-expansion}.
+\end{proof}
+
+This argument explains both the integer powers of $1/c$ and the exact next-order error.
+It does not replace the whole contour by a Gaussian: the phase has a quadratic loss near its saddle and a fixed exponential loss in the remaining region, and the two regions use different estimates.
+
+\subsection{Positivity and the logarithm}
+
+The count comparison \eqref{eq:entropy-count-comparison} holds to every fixed inverse power of $c$.
+The leading prefactor in \eqref{eq:entropy-count-expansion}, divided by $\mathcal N(c,\lambda)$, is bounded above and below on $[L,U]$.
+Hence the actual discrete count has the same relative expansion:
+\begin{equation}
+  N_{\phi,\sigma,K,\delta}(\lambda c_K)
+    =\frac{A_\phi(\beta_*)e^{\pi c_Kr/3}}{\sqrt{2\pi c_KH}}
+       \left(1+\sum_{m=1}^{P}\frac{u_{m,\phi}(\lambda)}{c_K^m}
+                    +O(c_K^{-P-1})\right).
+  \label{eq:entropy-actual-count-expansion}
+\end{equation}
+For example, taking $P=0$ shows that the parenthesis is between $1/2$ and $3/2$ once one common threshold has been reached.
+This proves positivity for every allowed selector and gap in the stated range.
+
+\begin{proof}[Proof of Theorem~\ref{thm:entropy-main}]
+\leanok
+\proves{thm:entropy-main}
+\lean{BTZEntropy.uniformSmoothEntropyExpansion_of_saddleCountExpansion,BTZEntropy.smoothBTZFamily_fixedCutoff}
+\leanok
+\uses{lem:entropy-fixed-family,lem:entropy-integer-reference,lem:entropy-spin-comparison,lem:entropy-saddle-expansion,def:entropy-coefficient}
+Lemma~\ref{lem:entropy-fixed-family} gives the nonempty actual spectral family with the required fixed cutoff.
+For a given $P$, use \eqref{eq:entropy-count-comparison} with $Q=P+1$ and the saddle expansion through order $P$.
+This gives \eqref{eq:entropy-actual-count-expansion} with one common remainder bound.
+The coefficients are bounded on the compact energy-ratio interval, so the correction in parentheses is uniformly close to one.
+
+On $|x|\le1/2$, Taylor's formula for $\log(1+x)$ has a remainder bounded by a constant times $|x|^{P+1}$ when terms through degree $P$ are retained.
+Apply this formula to the finite count correction; its error is $O(c_K^{-P-1})$.
+The existing $O(c_K^{-P-1})$ error in the count contributes at the same order, since the derivative of the logarithm is bounded when its argument lies in $[1/2,3/2]$.
+Collecting powers of $1/c_K$ gives exactly the finite formal logarithm in \eqref{eq:entropy-coefficient-algorithm}.
+For $P=0$ the direct bound $|\log(1+x)|\le2|x|$ gives the required $O(c_K^{-1})$ error.
+Finally the logarithm of the prefactor is
+\begin{equation}
+  \frac{\pi c_Kr}{3}-\frac12\log c_K
+          +\log A_\phi(\beta_*)-\frac12\log(2\pi H).
+  \label{eq:entropy-log-prefactor}
+\end{equation}
+Together these terms prove \eqref{eq:entropy-main}, with positivity and the stated uniform quantifier order.
+The coefficients depend only on the explicit BTZ amplitude and phase, so the cutoff, the prescribed gap, and the allowed atom choices affect only the remainder bounds and thresholds.
+\end{proof}

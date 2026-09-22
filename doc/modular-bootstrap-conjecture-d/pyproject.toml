@@ -1,7 +1,7 @@
 [project]
 name = "modular-bootstrap-conjecture-d-document"
-version = "0.1.0"
-description = "A human-readable blueprint for the Conjecture D counterexample"
+version = "0.2.0"
+description = "Bilingual articles on Conjecture D gap families and smooth BTZ entropy"
 requires-python = ">=3.11,<3.12"
 dependencies = ["leanblueprint"]
 

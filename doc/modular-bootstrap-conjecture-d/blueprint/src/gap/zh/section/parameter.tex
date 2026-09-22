@@ -1,0 +1,217 @@
+\section{两类谱隙族的参数选择}
+\label{sec:parameter}
+
+匹配的矩越多，模修正带来的误差就越小，而且衰减是指数级的；但与此同时，要找到正的单位节点表示也越困难。
+真空密度增长得足够快，可以同时满足这两个要求。
+剩下的关键是选择参数的顺序：分析估计中的常数必须先于谱隙比例确定，而充分大的中心荷门槛则可以依赖这个比例。
+这样才能覆盖某个区间内的每一个实数比例。
+
+\subsection{实数中心荷与整数矩阶数}
+
+采用定理~\ref{thm:gap-families}~中的精确中心荷：
+\begin{equation}
+  a=a_K=\frac{100K}{31},\qquad c=c_K=12a_K+1.
+  \label{eq:family-exact-charge}
+\end{equation}
+先选取引理~\ref{lem:initial-reference-bound}~中适当放大后的参考估计常数，它们对整个标记位置区间 $0\leq\delta\leq b$ 一致有效。
+特别地，固定 $R_0>6$ 和控制负质量的指数常数 $C_N$。
+再选取整数 $R$，使得
+\begin{equation}
+  R\geq16R_0,\qquad C_N\leq\sqrt R.
+  \label{eq:radius-choice}
+\end{equation}
+按下文引理~\ref{lem:tail-cell-budget}~固定尾部矩阶数的倍数 $K_{\mathrm{tail}}$。
+接下来选择一个充分大的整数 $s\geq11$，并令
+\begin{equation}
+  \kappa_0=\frac{1}{4Rs^2}>0.
+  \label{eq:family-kappa-interval}
+\end{equation}
+对任意固定的 $0<\kappa<\kappa_0$，令 $b=\kappa a$，并取
+\begin{equation}
+  U=\frac{a}{s^2},\qquad
+  k_{\mathrm{init}}=\left\lfloor\frac{a}{s}\right\rfloor,
+  \qquad B_0=2U+4.
+  \label{eq:family-initial-scale}
+\end{equation}
+这里不对 $a$ 或物理谱隙取整。
+整数 $k_{\mathrm{init}}$ 只用于计数需要匹配多少个矩；$B_0$ 则是高于所有初始单元的共同修正截断。
+
+当 $a/s\geq2$ 且 $U\geq1$ 时，取整估计给出
+\begin{equation}
+  \frac{a}{2s}\leq k_{\mathrm{init}}\leq\frac{a}{s}
+    =\sqrt{aU},\qquad
+  U\leq\frac{2k_{\mathrm{init}}}{s},\qquad
+  B_0\leq\frac{12k_{\mathrm{init}}}{s}.
+  \label{eq:family-floor-bound}
+\end{equation}
+条件 $\kappa<\kappa_0$ 还给出 $b\leq U/(4R)$ 以及比较式~\eqref{eq:family-initial-reserve}。
+因此，初始区间远离可能出现负质量的区域，而且负质量的指数增长率至多相当于每个匹配矩贡献一单位指数。
+正矩贡献的指数增长率则至少相当于每个矩贡献四单位指数。
+由于 $1+\log6<4$，当 $K$ 充分大时，引理~\ref{lem:initial-cell}~中对有符号测度求积所需的余量便得到保证。
+
+处理所有满足 $|J|\leq R_0b$，等价地满足 $|J|\leq T$，的整数自旋，并从以下整数层开始尾部构造：
+\begin{equation}
+  T=\lfloor R_0b\rfloor.
+  \label{eq:family-first-layer}
+\end{equation}
+初始余量还给出 $U\geq16R_0b\geq16T$，因此已处理区域的边界从远高于第一个尾部层的位置开始。
+当 $b\geq1$ 时，有 $T>R_0b-1>b$。
+当 $R_0b\geq2$ 时，还得到下界
+\begin{equation}
+  T\geq\frac{R_0b}{2}=\frac{R_0\kappa}{2}a.
+  \label{eq:family-tail-ray}
+\end{equation}
+这正是尾部起点随中心荷至少线性增长的条件，使同一个中心荷门槛足以控制整个无界尾部。
+
+\subsection{控制有限初始修正的误差}
+
+初始区间的全纯圆盘估计给出逼近比
+\begin{equation}
+  \rho=\frac{s}{100\sqrt2},\qquad \rho\geq2.
+\end{equation}
+仅在本项估计中，记 $Q=U/b=1/(\kappa s^2)$。
+将各个余项的全变差、逆算子估计以及初始自旋扇区的数量全部计入后，区间外的总误差除以 $H_a(e)$ 至多为
+\begin{equation}
+  A_Q(1+a+B_0)^{11}
+  \exp\bigl(C_1k_{\mathrm{init}}+C_2B_0\bigr)
+  \rho^{-k_{\mathrm{init}}}.
+  \label{eq:family-initial-budget}
+\end{equation}
+常数 $C_1,C_2$ 不依赖 $Q$ 或 $\delta\in[0,b]$；前因子 $A_Q$ 可以依赖 $Q$。
+这里的十一次幂已经包含有限个自旋扇区的求和，它们的数量至多为 $10(1+a)$。
+为得到这个形式，先用 $\sqrt{aU}$ 表示有限区间内质量估计的指数增长率，使该增长率不依赖 $U/b$ 的大小，再利用 $\sqrt{aU}\leq2k_{\mathrm{init}}$。
+移动标记原子产生的有界全变差也吸收在同一组常数中。
+
+将 $s$ 选得充分大，使 $\rho\geq2$ 且
+\begin{equation}
+  \log\rho\geq C_1+\frac{12C_2}{s}+1.
+\end{equation}
+这一步在选择 $\kappa$ 之前完成。
+由~\eqref{eq:family-floor-bound}，\eqref{eq:family-initial-budget}~便被以下量控制：
+\begin{equation}
+  A_Q(1+a+B_0)^{11}e^{-k_{\mathrm{init}}}\longrightarrow0
+  \qquad(K\longrightarrow\infty).
+\end{equation}
+因此，对每个固定的 $\kappa$，只要中心荷充分大，误差就至多为 $1/8$。
+较小的 $\kappa$ 可能增大 $A_Q$，从而提高所需的中心荷门槛；它不会改变已经固定的 $s$ 或 $\kappa_0$。
+正是这种区分保证了允许的实数谱隙比例构成一个非空区间。
+
+参考函数的误差已经至多为 $H_a/2$。
+因此，引理~\ref{lem:initial-state}~给出一个模不变的初始构造，其中保留原来的标记原子，所有初始节点都严格高于 $b$，而在尚未处理的区域有
+\begin{equation}
+  |q_J(E)-q^{(1)}_{a,J}(E)|\leq\frac58H_a(E)
+  \label{eq:initial-prepared-error}
+\end{equation}
+余下的误差余量足以容纳所有尾部修正的可求和误差。
+
+\subsection{每个尾部能量处的矩余量}
+
+在整数层 $m\geq T$，取
+\begin{equation}
+  k_m=K_{\mathrm{tail}}\bigl(\lceil a\rceil+m+1\bigr).
+  \label{eq:family-tail-degree}
+\end{equation}
+对任意左端点满足 $m\leq L<m+1$ 的单元，当 $a\geq1$ 时，
+\begin{equation}
+  K_{\mathrm{tail}}(a+L)\leq k_m,\qquad
+  k_m+1\leq3(K_{\mathrm{tail}}+1)(a+L).
+  \label{eq:family-tail-degree-bound}
+\end{equation}
+向上取整保留了保证指数抵消所需的下界。
+线性上界则保证匹配这些矩所需的额外代价仍只呈多项式增长。
+因此，引理~\ref{lem:quad-tail}~适用于实数中心荷 $a$，并且对每个固定的 $t>0$，在所有 $L\geq ta$ 上一致成立。
+由~\eqref{eq:family-tail-ray}，所选谱族的所有层均可取 $t=R_0\kappa/2$。
+相应的充分大中心荷门槛可以依赖 $\kappa$，但它同时适用于每个尾部能量和自旋。
+
+起作用的仍是严格的指数差
+\begin{equation}
+  8\sqrt{aL}-7\sqrt{a(L+1)}\geq\frac12\sqrt{aL}
+  \qquad(L\geq10).
+\end{equation}
+它在整个半直线上吸收关于 $k_m$ 的多项式损失。
+这也解释了为什么先于 $s$ 固定 $K_{\mathrm{tail}}$，不会使初始区间和尾部的矩条件发生冲突。
+
+\subsection{控制每次尾部修正的误差}
+
+尾部的修正截断取为
+\begin{equation}
+  B_m=U+m+4.
+  \label{eq:tail-band}
+\end{equation}
+对一个选定的单元，以 $\nu$ 表示其单位节点测度减去当前连续谱在该单元上的限制。
+实际的单元估计给出
+\begin{equation}
+  \|\nu\|_{\mathrm{TV}}\leq12\exp\bigl(4\pi(a+L)\bigr).
+  \label{eq:tail-residual-variation}
+\end{equation}
+这是对符号余项的估计，并未假定原来的密度处处非负。
+
+\begin{lemma}[尾部单元的一致误差界]
+  \label{lem:tail-cell-budget}
+  \lean{ConjectureD.Construction.TailCell.real_exteriorNumerator_le_slotBudget,ConjectureD.Construction.canonicalTailMomentMultiplier_budget,ConjectureD.Construction.eventually_realTailCell_with_budget}
+  \uses{lem:repair-exterior,lem:quad-tail}
+  \leanok
+  存在一个固定的正整数 $K_{\mathrm{tail}}$，使每个选定尾部单元的完整修正在区间外的分子满足
+  \begin{equation}
+    |q_{\mathcal D_{B_m}[\nu],j}(e)|
+    \leq\epsilon_m H_a(e),
+    \qquad e>B_m,\quad |j|\leq e,
+    \qquad
+    \epsilon_m=\frac{1}{512(2m+1)(m+1)(m+2)}.
+    \label{eq:slot-budget}
+  \end{equation}
+  所选的 $K_{\mathrm{tail}}$ 不依赖 $R,s,\kappa,K$ 或标记位置 $\delta$。
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  矩抵消与引理~\ref{lem:repair-exterior}~给出以下估计，其中 $A,C>0$ 为固定常数：
+  \begin{equation}
+    |q_{\mathcal D_{B_m}[\nu],j}(e)|
+    \leq A\|\nu\|_{\mathrm{TV}}(1+B_m+e)^2
+    \exp\bigl(CB_m+4\pi\sqrt e-k_m\log2\bigr).
+  \end{equation}
+  由于 $U\leq a$，有 $B_m\leq4(a+m+1)$。
+  此外，当 $e\geq1$ 时，关于 $e$ 的多项式因子可吸收到 $\exp(4\sqrt e)$ 中，代价是一个关于 $B_m$ 的指数因子。
+  当 $a\geq100$ 时，$4\pi+4\leq7\sqrt a$，因此输出能量带来的所有剩余增长都可吸收到 $H_a(e)$ 中。
+  再结合~\eqref{eq:tail-residual-variation}，得到某个固定的 $C_*>0$，使得
+  \begin{equation}
+    \frac{|q_{\mathcal D_{B_m}[\nu],j}(e)|}{H_a(e)}
+    \leq\exp\bigl((C_*-K_{\mathrm{tail}}\log2)(a+m+1)\bigr).
+  \end{equation}
+  选择 $K_{\mathrm{tail}}$，使 $K_{\mathrm{tail}}\log2\geq C_*+16$。
+  最后，由
+  \begin{equation}
+    512(2m+1)(m+1)(m+2)\leq\exp(16(m+1))
+  \end{equation}
+  可知剩余的指数衰减至多为 $\epsilon_m$。
+  这里使用的所有常数都在选择 $s$ 之前确定。
+\end{proof}
+
+\begin{lemma}[同时满足所有条件的参数选择]
+  \label{lem:parameter-choice}
+  \lean{ConjectureD.Construction.exists_proportional_initial_data,ConjectureD.Construction.exists_fixedCutoff_initial_data,ConjectureD.Construction.exists_realFixedCutoffInitialCell_threshold,ConjectureD.Construction.exists_fixedCutoffInitialRepair_budget_ratio,ConjectureD.Construction.realTailMomentDegree,ConjectureD.Construction.ray_le_floor_layerStart,ConjectureD.Construction.eventually_realTailCell_with_budget}
+  \uses{lem:family-marker-transfer,lem:initial-cell,lem:initial-reference-bound,lem:quad-tail,lem:tail-cell-budget}
+  \leanok
+  存在固定整数 $R,s$ 和固定的 $\kappa_0>0$，满足以下性质。
+  对每个实数 $0<\kappa<\kappa_0$，每个充分大的精确中心荷 $a_K$ 都允许构造上述所有初始单元及完整的尾部安排，并将标记原子放在 $\delta=b_K=\kappa a_K$。
+  对每个固定的 $\delta\geq0$，进一步要求 $b_K\geq\delta$ 后，同样的结论对位于 $\delta$ 的标记原子成立。
+  两种情形中，初始修正在区间外的总误差都至多为 $H_a/8$，每个尾部单元都有所需的矩余量和分配误差界，且第一个尾部层满足 $T>b_K\geq\delta$。
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  先根据参考估计选择 $R_0,C_N,R$，再根据尾部误差界选择 $K_{\mathrm{tail}}$，最后根据初始区间的对数增益选择 $s$。
+  按~\eqref{eq:family-kappa-interval}~定义 $\kappa_0$。
+  这些常数都不依赖之后选择的 $\kappa$ 或 $\delta$。
+  固定 $\kappa$ 后，参考估计的门槛、初始矩余量、初始修正误差界及实数中心荷下的尾部余量，都只对 $K$ 施加下界。
+  取这些下界的最大值，并将它增大到足以保证 $b\geq1$、$a\geq100$、$U\geq16$、$a/s\geq2$ 和 $T\geq10$。
+  这就得到比例谱隙所需的标记位置 $\delta=b$。
+  整个论证使用的参考估计本来就允许 $0\leq\delta\leq b$ 的所有标记位置，因此对于预先指定的固定 $\delta$，只需进一步提高门槛，使 $b_K\geq\delta$。
+  零阶矩匹配保证此后的每次修正都保留标记原子，也包括 $\delta=0$ 时的阈值原子。
+\end{proof}
+
+对比例谱隙族，保留所选的 $\kappa$，并令 $\delta_K=b_K$。
+对固定谱隙族，一次性选定 $\kappa=\kappa_0/2$，保持所需的 $\delta\geq0$ 不变，只让清空区间的截断 $b_K=\kappa a_K$ 增长。
+这里无需挑选满足整除条件的子序列：当整数 $K$ 依次增大时，$a_K$、$b_K$ 和 $k_{\mathrm{init}}$ 都趋于无穷。
+接下来两节将把同一套参数选择用于有限递推及其模不变极限。

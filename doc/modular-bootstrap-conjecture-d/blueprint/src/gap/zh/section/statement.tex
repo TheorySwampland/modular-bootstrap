@@ -1,0 +1,229 @@
+\section{谱问题与谱隙定理}
+\label{sec:statement}
+
+问题关乎环面配分函数包含的信息。
+模不变性将低温与高温展开联系起来，而态的解释要求非负整数重数。
+我们要问：在满足这些要求、并使左右两个共形权重都不低于特征标阈值的前提下，首个非真空初级态有多大的指定自由？
+原论文的定理 2.2 给出两种情形：第一平移能量可以随中心荷成比例增长，也可以保持在任意指定的非负值。
+比例增长的情形还否定了猜想 D 提出的渐近上界。
+
+全文取左右手征中心荷相等：$c_L=c_R=c>1$。
+因此总中心荷为 $2c$。
+我们采用标准的维数与自旋，并引入由 Virasoro 特征标自然选出的能量平移：
+\begin{equation}
+  a=\frac{c-1}{12},\qquad
+  \Delta=h+\bar h,\qquad J=h-\bar h,\qquad E=\Delta-a.
+  \label{eq:coordinates}
+\end{equation}
+这里 $\bar h$ 是实数的右共形权重，并非复共轭。
+本文的 $E$ 对应原论文记作 $\widehat E$ 的平移能量。
+在周长为 $2\pi$ 的空间圆上，圆柱能量为
+\begin{equation}
+  E_{\mathrm{cyl}}=\Delta-\frac{c}{12}=E-\frac1{12}.
+  \label{eq:cylinder-energy}
+\end{equation}
+在零谱隙端点，明确这一区别尤其重要：$E=0$ 意味着 $E_{\mathrm{cyl}}=-1/12$。
+
+\subsection{什么是容许的谱}
+
+对上半平面中的 $\tau=x+iy$，令 $q=\exp(2\pi i\tau)$；实指数 $r$ 的幂解释为 $q^r=\exp(2\pi ir\tau)$。
+规定特征标为
+\begin{equation}
+  \chi_0^{(c)}(\tau)=\frac{q^{-a/2}(1-q)}{\eta(\tau)},
+  \qquad
+  \chi_h^{(c)}(\tau)=\frac{q^{h-a/2}}{\eta(\tau)}\quad(h>0),
+  \label{eq:characters}
+\end{equation}
+其中 $\eta$ 为 Dedekind eta 函数。
+因子 $1-q$ 去掉真空模中第一级的零态后裔。
+
+\begin{definition}[容许的环面谱]
+  \label{def:spectral-class}
+  \lean{ConjectureD.Spectrum,ConjectureD.TorusAdmissible,ConjectureD.partitionFunction}
+  \leanok
+  一个谱由互不相同的非真空权重对 $(h,\bar h)$ 组成的集合 $\mathcal S$，以及每对权重处的正整数重数 $d_{h,\bar h}$ 给出。
+  它的配分函数为
+  \begin{equation}
+    Z(\tau)=|\chi_0^{(c)}(\tau)|^2+
+    \sum_{(h,\bar h)\in\mathcal S}
+      d_{h,\bar h}\chi_h^{(c)}(\tau)
+      \overline{\chi_{\bar h}^{(c)}(\tau)}.
+    \label{eq:partition-function}
+  \end{equation}
+  容许性要求 $h,\bar h>0$，所有自旋 $J$ 都是整数，对任意有限的 $D$ 仅有有限多个权重对满足 $\Delta\leq D$，并且
+  \begin{equation}
+    \sum_{(h,\bar h)\in\mathcal S}d_{h,\bar h}
+      e^{-2\pi y(h+\bar h)}<\infty\quad\text{for every }y>0.
+    \label{eq:thermal-condition}
+  \end{equation}
+  最后，同一个配分函数还满足
+  \begin{equation}
+    Z(-1/\tau)=Z(\tau),\qquad Z(\tau+1)=Z(\tau)
+    \quad\text{for every }\tau\in\mathbb H.
+    \label{eq:modular-condition}
+  \end{equation}
+\end{definition}
+
+局部有限性排除了有限能量处的态堆积。
+由于每个重数都是有限的正整数，按重数计数时，每个给定维数以下也只有有限多个初级态。
+热收敛条件表示，在任意正逆温度下，Boltzmann 因子都使态求和有限；通过特征标恢复后裔后，这一点仍然成立。
+真空项单独列出，重数为一。
+只有自旋被要求为整数；共形维数可以取实数。
+
+\begin{definition}[纯谱与维数谱隙]
+  \label{def:pure-spectrum}
+  \lean{ConjectureD.PureAdmissible,ConjectureD.HasGap,ConjectureD.firstDimension}
+  \leanok
+  \uses{def:spectral-class}
+  若一个容许谱的每个非真空初级态都满足
+  \begin{equation}
+    h,\bar h\geq\frac{c-1}{24}=\frac a2,
+    \label{eq:pure-bound}
+  \end{equation}
+  则称它为纯谱。
+  对非空谱，其维数谱隙是最小的非真空初级态维数：
+  \begin{equation}
+    \Delta_1=\min_{(h,\bar h)\in\mathcal S}(h+\bar h).
+    \label{eq:dimension-gap}
+  \end{equation}
+\end{definition}
+
+局部有限性保证最小值存在：任选一个初级态，在维数不大于它的有限非空初级态集合中取最小值即可。
+非真空支撑为空时约定谱隙为零；下文构造的每个谱都含有一个指定初级态，因此证明不依赖这一约定。
+由 \eqref{eq:coordinates} 解出左右权重，得到
+\begin{equation}
+  h=\frac{a+E+J}{2},\qquad
+  \bar h=\frac{a+E-J}{2}.
+  \label{eq:recover-weights}
+\end{equation}
+因此，纯谱条件恰好等价于包含边界的锥条件 $E\geq|J|$。
+这就是原论文中的 \emph{uncensored} 条件。
+平移谱隙为 $E_1=\Delta_1-a$；它与维数谱隙 $\Delta_1$、以及第一圆柱能量都不同。
+
+\subsection{两类谱隙族}
+
+主定理的两部分都使用精确的中心荷序列
+\begin{equation}
+  a_K=\frac{100K}{31},\qquad c_K=12a_K+1,
+  \qquad K\in\mathbb Z_{>0}.
+  \label{eq:gap-family-charge}
+\end{equation}
+$a_K$ 和 $c_K$ 均不取整。
+下面的陈述是原论文的定理 2.2，我们明确写出两类谱隙参数及其量词。
+
+\begin{theorem}[谱隙族]
+  \label{thm:gap-families}
+  \lean{ConjectureD.gap_families,ConjectureD.ProportionalGapFamilyExists,ConjectureD.FixedGapFamilyExists,ConjectureD.proportionalGapFamilyExists,ConjectureD.fixedGapFamilyExists,ConjectureD.HasUnitScalarGap,ConjectureD.RealizesGap}
+  \leanok
+  \uses{def:pure-spectrum}
+  沿 \eqref{eq:gap-family-charge}，存在以下纯容许环面谱。
+  \begin{enumerate}
+    \item \emph{比例谱隙。}
+    存在固定的 $\kappa_0>0$，使得对每个满足 $0<\kappa<\kappa_0$ 的实数 $\kappa$，都有整数 $K_0(\kappa)\geq1$，并且对每个整数 $K\geq K_0(\kappa)$ 都存在谱族成员 $Z_{K,\kappa}$，满足
+    \begin{equation}
+      E_1(Z_{K,\kappa})=\kappa a_K,\qquad
+      \Delta_1(Z_{K,\kappa})=(1+\kappa)a_K.
+      \label{eq:proportional-gap}
+    \end{equation}
+    因而
+    \begin{equation}
+      \lim_{K\to\infty}\frac{\Delta_1(Z_{K,\kappa})}{c_K}
+        =\frac{1+\kappa}{12}>\frac1{12}.
+      \label{eq:proportional-gap-limit}
+    \end{equation}
+    \item \emph{固定谱隙。}
+    对每个实数 $\delta\geq0$，都有整数 $K_0(\delta)\geq1$，并且对每个整数 $K\geq K_0(\delta)$ 都存在谱族成员 $\widetilde Z_{K,\delta}$，满足
+    \begin{equation}
+      E_1(\widetilde Z_{K,\delta})=\delta,\qquad
+      \Delta_1(\widetilde Z_{K,\delta})=a_K+\delta.
+      \label{eq:fixed-gap}
+    \end{equation}
+    特别地，
+    \begin{equation}
+      \lim_{K\to\infty}E_1(\widetilde Z_{K,\delta})=\delta,
+      \qquad
+      \lim_{K\to\infty}\frac{E_1(\widetilde Z_{K,\delta})}{a_K}=0.
+      \label{eq:fixed-gap-limit}
+    \end{equation}
+  \end{enumerate}
+  两类谱族的第一能级都恰好由一个标量初级态组成，满足
+  \begin{equation}
+    h=\bar h=\frac{\Delta_1}{2},\qquad d_{h,\bar h}=1.
+    \label{eq:unit-scalar-gap}
+  \end{equation}
+  其余非真空初级态的维数都严格更大。
+  同一个谱具有正整数重数、局部有限性、热收敛性、纯谱支撑条件，以及 \eqref{eq:partition-function} 在整个上半平面上的完整模不变性。
+\end{theorem}
+
+第一部分覆盖某个固定区间内的每个实数比值，而不局限于单一比值或一列有理比值。
+第二部分包含 $\delta=0$：此时首个初级态满足 $h=\bar h=a_K/2>0$，与真空不同；真空仍是 \eqref{eq:partition-function} 中单独列出的项。
+每个门槛都可以依赖于选定的谱隙参数。
+这里不主张在一整个 $\delta$ 区间上存在共同门槛，也不主张谱随该参数连续变化。
+
+证明在第 \ref{sec:limit} 节完成。各主要步骤组成一个共同构造，从一开始就指定首个标量的位置；零端点通过精确的阈值修正纳入。
+比例谱隙族已经给出以固定比例违反猜想 D 的谱：任选一个允许的 $\kappa$，再取任意 $0<\varepsilon<\kappa/12$，利用 \eqref{eq:proportional-gap-limit} 即可。
+
+\subsection{作为推论的猜想 D 反例}
+
+\begin{definition}[一致猜想 D]
+  \label{def:conjecture-d}
+  \lean{ConjectureD.UniformConjectureD}
+  \leanok
+  \uses{def:pure-spectrum}
+  对每个 $\varepsilon>0$，存在 $C_\varepsilon>1$，使得每个实数 $c\geq C_\varepsilon$ 处的所有纯容许谱都满足
+  \begin{equation}
+    \Delta_1\leq\left(\frac1{12}+\varepsilon\right)c.
+    \label{eq:conjecture-d}
+  \end{equation}
+\end{definition}
+
+“一致”二字很重要：同一个中心荷门槛必须适用于门槛以上的所有谱。
+要否定这个陈述，只需找到一个固定的正数 $\varepsilon$，以及在任意大中心荷处违反上界的谱。
+
+\begin{theorem}[任意大中心荷处的违例]
+  \label{thm:refutation}
+  \lean{ConjectureD.counterexample_above_every_charge,ConjectureD.not_uniformConjectureD}
+  \leanok
+  \uses{def:conjecture-d}
+  存在 $\varepsilon>0$，使得对每个实数 $C$，都在某个 $c\geq C$ 处存在一个纯容许谱，满足
+  \begin{equation}
+    \Delta_1>\left(\frac1{12}+\varepsilon\right)c.
+  \end{equation}
+  因此，一致猜想 D 不成立。
+\end{theorem}
+
+\begin{proof}
+  \leanok
+  \uses{thm:gap-families}
+  在定理 \ref{thm:gap-families} 中选定一个 $0<\kappa<\kappa_0$，并令 $\varepsilon=\kappa/24$。
+  沿相应的比例谱隙族，
+  \begin{equation}
+    \frac{\Delta_1}{c_K}\longrightarrow
+      \frac1{12}+\frac{\kappa}{12}
+      >\frac1{12}+\varepsilon.
+    \label{eq:fixed-margin}
+  \end{equation}
+  极限中的严格余量使猜想的上界在每个充分大的指标处都失效。
+  由于 $c_K\to\infty$，这些谱也能超过任意指定的中心荷门槛。
+\end{proof}
+
+这个余量可以很小，但它始终是中心荷的一个固定正比例。
+构造证明了允许区间和中心荷门槛的存在性，没有给出优化后的数值。
+
+上述结果构造的对象，精确地说就是定义 \ref{def:spectral-class} 中的环面谱与配分函数。
+这一亏格一的陈述没有给出算符乘积系数，也没有证明该谱能扩展为完整的共形场论。
+
+\subsection{如何阅读证明}
+
+初读时，可以先看定理 \ref{thm:gap-families} 和第 \ref{sec:overview} 节，理解如何在指定一个初级态的同时，满足模不变性与整数重数。
+第 \ref{sec:repair} 节构造具有指定低能输出的精确模修正。
+第 \ref{sec:initial} 节利用它准备具有所需首个标量的参考谱，包括零谱隙端点。
+第 \ref{sec:quadrature} 节解释带符号连续谱为何能够与单位权重态具有相同的有限阶矩。
+第 \ref{sec:parameter} 节选择实数能量尺度和整数矩阶数，使所有误差服从同一个可求和预算。
+第 \ref{sec:iteration} 节与第 \ref{sec:limit} 节实施构造，识别其完整特征标配分函数，并得出两类谱隙族。
+附录 \ref{sec:analysis} 给出修正背后的分析细节，附录 \ref{sec:traceability} 则定位相应的形式化声明。
+
+关于命题 2.3 的配套文稿研究所构造谱的平滑熵，并建立该结果额外需要的一致性；本文的谱隙族证明本身已经完整。
+
+预期读者是熟悉环面配分函数、Fourier 变换、基本线性代数与分析的数学物理研究者。
+遇到较不常见的分析构造时，我们先解释它要解决什么问题，再使用相应的定量估计。

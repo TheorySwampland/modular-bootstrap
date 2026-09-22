@@ -1,0 +1,417 @@
+\section{Creating the gap and preparing the first finite interval}
+\label{sec:initial}
+
+We first prepare a modular reference with a single chosen scalar primary at shifted energy $\delta$, where $0\leq\delta\leq b$.
+Its remaining continuum will vanish below a separate clearing cutoff $b$.
+This separation accommodates both parts of Theorem~\ref{thm:gap-families}: choose $\delta=b$ for a proportional gap, or keep $\delta$ fixed while $b$ grows.
+The second task is to replace a sufficiently long finite piece of this signed continuum by positive integer multiplicity.
+
+The starting point is the vacuum Poincar\'e series, also known as the MWK spectrum after Maloney, Witten, and Keller.
+Its continuum provides the large positive density needed later, but it also contains a negative threshold contribution and need not be positive at low energy.
+Throughout this section $a=(c-1)/12$ and $b\geq1$ are real parameters.
+Section~\ref{sec:parameter} will make them large at a fixed sufficiently small ratio $b/a$.
+All equalities between continuum densities are understood almost everywhere with respect to $d\omega_J$; statements about atoms are equalities of measures.
+
+\subsection{The vacuum completion and the retained state}
+
+The vacuum character contains the factor $(1-q)(1-\bar q)$.
+Consequently its four direct seeds, in $(E,J)$ coordinates, are
+\begin{equation}
+  (-a,0),\quad (1-a,1),\quad(1-a,-1),\quad(2-a,0),
+\end{equation}
+with coefficients $1,-1,-1,1$.
+Completing these seeds gives a modular function $F_{\mathrm{MWK}}$ whose direct part is precisely the single prescribed vacuum character.
+Its other output consists of a continuum $q^v_{a,J}(E)d\omega_J(E)$ in the physical cone and the scalar threshold atom $-6\delta_{(0,0)}$.
+The four terms are kept together; the negative coefficients encode the vacuum null-state subtraction.
+
+Now insert the unit atom
+\begin{equation}
+  \delta_{(b,0)}.
+\end{equation}
+We call this atom the marker because it fixes the eventual gap exactly.
+The open low band $0<E<b$ excludes it.
+The inverse and continuous threshold anchor from Section~\ref{sec:repair} will remove the unwanted output below $b$ without removing the marker.
+
+\begin{lemma}[Modular reference with an empty low band]
+\label{lem:initial-reference}
+\lean{ConjectureD.Construction.canonicalMarkerReferenceInput_total_threshold,ConjectureD.Construction.vacuumLowBandMeasure_add_canonicalMarkerReferenceInput_output,ConjectureD.Construction.canonicalMarkerReferenceNonthresholdOutput_singleton,ConjectureD.Construction.canonicalMarkerReferenceSeed_smul,ConjectureD.Construction.canonicalMarkerReferenceSeed_eq_character_output}
+\leanok
+Let $a\geq2$ and $b\geq1$.
+There is a modular reference function $F^{\mathrm{ref}}_{a,b}$ with the same direct vacuum character as $F_{\mathrm{MWK}}$, zero threshold mass, and no nonvacuum mass at $0<E<b$.
+Its only nonvacuum atom is the unit marker at $(b,0)$.
+All remaining nonvacuum output is an ordinary, possibly signed, continuum in $E\geq\max(b,|J|)$.
+\end{lemma}
+
+\begin{proof}
+  \leanok
+\uses{lem:repair-completion,lem:repair-inverse,lem:repair-finite-inverse,lem:repair-anchor}
+Let $P_b=I+\mathcal{R}_b$ be the invertible operator on the low-band Hilbert space, and solve
+\begin{equation}
+  u_b=P_b^{-1}\!\left[-\bigl(q^v_a+\mathcal{R}\delta_{(b,0)}\bigr)\big|_{0<E<b}\right],
+  \qquad d\mu_b=u_b\,d\omega.
+  \label{eq:initial-inverse}
+\end{equation}
+The right-hand side belongs both to the Hilbert space and to ordinary $L^1$.
+Indeed, in the scalar row its magnitude is bounded by a constant times $E+\sqrt{bE}$ near the origin.
+Both terms are integrable, and their squares are integrable, against $dE/E$.
+In each nonzero-spin row the edge singularity of $d\omega_J$ is integrable.
+The smoothing identity $u_b=f_b-\mathcal{R}_bu_b$, where $f_b$ is the right-hand side of \eqref{eq:initial-inverse}, then shows that $u_b$ defines an ordinary finite signed measure $\mu_b$.
+This step is needed because membership in the scalar space $L^2(dE/E)$ alone would not imply finite ordinary mass.
+
+Let $\theta_b$ be the atomless threshold anchor: it has threshold coefficient $\mathfrak{a}(\theta_b)=1$ and zero complete output in the open low band.
+Define
+\begin{equation}
+  F^{\mathrm{ref}}_{a,b}
+  =F_{\mathrm{MWK}}+\mathcal{C}\!\left[
+    \delta_{(b,0)}+\mu_b+
+    \bigl[7-\mathfrak{a}(\mu_b)\bigr]\theta_b
+  \right].
+  \label{eq:initial-reference}
+\end{equation}
+The inverse equation cancels the vacuum continuum plus the marker's induced continuum below $b$.
+The anchor leaves that cancellation unchanged.
+For the scalar threshold, the separate contributions are
+\begin{equation}
+  \underbrace{-6}_{\text{vacuum}}
+  \;\underbrace{-1}_{\text{marker seed}}
+  \;+\mathfrak{a}(\mu_b)
+  \;+\underbrace{7-\mathfrak{a}(\mu_b)}_{\text{anchor}}
+  =0.
+  \label{eq:initial-threshold}
+\end{equation}
+In particular, the coefficient $7$ includes the marker seed's own threshold contribution.
+
+The inverse measure and anchor are atomless, and their induced output is also continuous.
+Thus the marker remains a unit atom and no further atoms appear.
+All correction seeds have nonnegative physical energy, so the direct vacuum part is unchanged.
+Each complete correction is modular; its Fourier--Laplace output, including the direct density of the anchor, gives the claimed spectral representation.
+\end{proof}
+
+The reference is an intermediate signed spectrum.
+It already has the desired gap and exact marker, but integer multiplicity and positivity of the remaining spectrum are achieved by the subsequent replacements.
+
+\subsection{Moving the marker while keeping a large clearing band}
+
+The marker at $b$ already suffices for a proportional gap. To prescribe a fixed gap, we move it to $0\leq\delta\leq b$ while leaving the clearing cutoff large. Taking $b=\delta$ instead would remove the growing energy scale needed for the later estimates.
+
+Use the boundary-marker reference $F^{\mathrm{ref}}_{a,b}$ just constructed. Introduce the signed input in the scalar row
+\begin{equation}
+  \nu_0=
+  \begin{cases}
+    \delta_{\delta}-\delta_b,&\delta>0,\\
+    -\delta_b,&\delta=0,
+  \end{cases}
+  \qquad \nu_J=0\quad(J\ne0).
+  \label{eq:family-marker-transfer}
+\end{equation}
+Here $\delta_u$ denotes a Dirac measure at energy $u$, while the un-subscripted $\delta$ is the prescribed gap. Only positive-energy atoms enter the ordinary input. Its variation is at most two, uniformly over $0\leq\delta\leq b$.
+
+\begin{lemma}[Exact transfer, including the zero endpoint]
+  \label{lem:family-marker-transfer}
+  \lean{ConjectureD.Construction.fixedCutoffMarkerTransfer_threshold,ConjectureD.Construction.fixedCutoffMarkerRepairInput_threshold,ConjectureD.Construction.fixedCutoffMarkerRepairThermalMeasure_restrict_below,ConjectureD.Construction.fixedCutoffReferenceThermalMeasure_zero_gap,ConjectureD.Construction.fixedCutoffReferenceThermalMeasure_eq_marker_add_density,ConjectureD.Construction.hasSum_fixedCutoffReferenceSeed_thermalMeasure}
+  \uses{lem:repair-completion,lem:repair-local,lem:initial-reference}
+  \leanok
+  For $a\geq2$, $b\geq1$, and $0\leq\delta\leq b$, there is a modular reference with the same single vacuum, exactly one scalar atom of coefficient one at $E=\delta$, and a signed continuum vanishing below $\max(b,|J|)$ in every spin row. Its complete Fourier--Laplace output is
+  \begin{equation}
+    \begin{aligned}
+      F^{\mathrm{ref}}_{a,b,\delta}(x+iy)
+      ={}&\sqrt y\left(
+        e^{2\pi ay}|1-e^{2\pi i(x+iy)}|^2+e^{-2\pi y\delta}
+      \right)\\
+      &+\sqrt y\sum_{J\in\mathbb Z}e^{2\pi iJx}
+        \int e^{-2\pi yE}q_{a,b,\delta,J}(E)\,\mathrm{d}\omega_J(E).
+    \end{aligned}
+    \label{eq:family-independent-reference}
+  \end{equation}
+  The integral and spin sum are absolutely convergent at every $y>0$.
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  Repair the input~\eqref{eq:family-marker-transfer} at cutoff $2b$. Both positive-energy atoms lie strictly below this cutoff, including the atom removed at $b$. The inverse removes the unwanted low-band continuum. The input inside the completion is still $\nu-\mu+\mathfrak a(\mu)\theta_{2b}$, whose threshold functional is $\mathfrak a(\nu)$ because $\mathfrak a(\theta_{2b})=1$. This calculation does not require zero input mass: that hypothesis in Lemma~\ref{lem:repair-local} was used only to make the preserved threshold vanish. Here the repaired input instead has threshold coefficient
+  \begin{equation}
+    \mathfrak a(\nu)=-\nu_0(\mathbb R)
+    =\begin{cases}0,&\delta>0,\\1,&\delta=0.\end{cases}
+    \label{eq:family-transfer-threshold}
+  \end{equation}
+  For $\delta>0$, the ordinary output below $2b$ is the requested difference $\delta_{(\delta,0)}-\delta_{(b,0)}$, with no threshold atom. For $\delta=0$, the ordinary input removes the old marker and the preserved threshold coefficient supplies a unit atom at the origin. In both cases the complete low-energy output is exactly the same marker difference, now including its zero endpoint.
+
+  Add this complete modular correction to $F^{\mathrm{ref}}_{a,b}$. The atom at $b$ cancels and the atom at $\delta$ remains. The original continuum was zero below $b$, and the transfer's continuum is zero below $2b$, so the new continuum is still zero below $b$. There is no atom at the gluing boundary $2b$. Above it, use the actual exterior density of the repair, including its anchor band $[4b,6b]$, and add it to the original density. This gives the full measure identity, rather than only an identity of atomic coefficients.
+
+  The Fourier--Laplace formula for this sum gives~\eqref{eq:family-independent-reference}. In particular, at $\delta=0$ its scalar thermal measure assigns mass one to $\{0\}$ for every positive temperature. The endpoint has been constructed directly; no limit of spectra as $\delta\downarrow0$ is used.
+\end{proof}
+
+The threshold coefficient is essential here. The zero-mass repairs used later to discretize the continuum have vanishing threshold contribution, but the transfer input at $\delta=0$ deliberately has mass $-1$. Its threshold output is the desired first primary. Its weights are $h=\bar h=a/2>0$, whereas the separately retained vacuum has weights $(0,0)$. Its cylinder energy is $-1/12$.
+
+\subsection{The positive part of the vacuum continuum}
+
+The denominator-one term in the modular sum can be written in a form that exhibits both its positivity and its behavior at the spin boundary.
+Set
+\begin{equation}
+  D_a(t)=\cosh\!\left(2\pi\sqrt{at}\right)
+  -\cosh\!\left(2\pi\sqrt{(a-2)t}\right).
+\end{equation}
+The complete four-seed combination gives
+\begin{equation}
+  q^{(1)}_{a,J}(E)=2D_a(E+J)D_a(E-J).
+  \label{eq:initial-vacuum-factor}
+\end{equation}
+This exact factorization includes the null-state subtractions.
+In particular, it vanishes when $E=|J|$; there is no uniform positive lower bound independent of the distance to the spin boundary.
+
+\begin{lemma}[Vacuum estimate with the spin-edge factor]
+\label{lem:initial-vacuum}
+\lean{ConjectureD.Analytic.vacuumLeading_eq,ConjectureD.Analytic.vacuumLeading_ge_exp,ConjectureD.Analytic.vacuumLeading_le_exp,ConjectureD.Analytic.exists_vacuumFullRemainder_bound}
+\leanok
+For $a\geq100$ and $E\geq|J|$,
+\begin{equation}
+  \frac{2\pi^4}{625}(E^2-J^2)e^{8\sqrt{aE}}
+  \leq q^{(1)}_{a,J}(E)
+  \leq2e^{4\pi\sqrt{aE}}.
+  \label{eq:initial-vacuum-estimate}
+\end{equation}
+For $E\geq\max(1,|J|)$, the remaining vacuum continuum satisfies
+\begin{equation}
+  |q^v_{a,J}(E)-q^{(1)}_{a,J}(E)|
+  \leq C aE\,e^{2\pi\sqrt{aE}},
+  \label{eq:initial-vacuum-remainder}
+\end{equation}
+with an absolute constant $C$.
+\end{lemma}
+
+\begin{proof}
+  \leanok
+Apply
+\begin{equation}
+  \cosh A-\cosh B
+  =2\sinh\!\left(\frac{A+B}{2}\right)
+     \sinh\!\left(\frac{A-B}{2}\right)
+\end{equation}
+to each factor in \eqref{eq:initial-vacuum-factor}.
+Elementary lower bounds for $\sinh$, keeping its linear behavior at zero, give
+\begin{equation}
+  D_a(t)\geq\frac{\pi^2}{25}\,t\,
+  \exp\!\left[\frac{19\pi}{20}
+    \bigl(\sqrt{a}+\sqrt{a-2}\bigr)\sqrt{t}\right]
+  \qquad(t\geq0).
+\end{equation}
+Multiplying the two linear factors gives $(E+J)(E-J)=E^2-J^2$.
+For $a\geq100$, the sum of the two exponents is at least $8\sqrt{aE}$.
+For the upper bound use $D_a(t)\leq e^{2\pi\sqrt{at}}$ and
+\begin{equation}
+  \sqrt{E+J}+\sqrt{E-J}\leq2\sqrt{E}.
+\end{equation}
+
+In the terms with modular denominator at least two, the exponential argument is at most half the denominator-one argument.
+The convergent denominator sum, with the full vacuum subtraction retained, bounds these terms by a constant times $aE e^{2\pi\sqrt{aE}}$.
+The continued central term obeys a polynomial bound and is absorbed into the same estimate for $a\geq100$ and $E\geq1$.
+\end{proof}
+
+The three exponential scales will have distinct roles.
+The positive leading term grows at least like $e^{8\sqrt{aE}}$ away from its edge factor; we permit errors of size
+\begin{equation}
+  H_a(E)=e^{7\sqrt{aE}};
+  \label{eq:initial-envelope}
+\end{equation}
+the vacuum remainder grows only like $e^{2\pi\sqrt{aE}}$.
+Since $2\pi<7<8$, polynomial losses leave room for both the error estimate and moment positivity.
+
+\subsection{Controlling the reference correction}
+
+Write $q^{\mathrm{ref}}_{a,b,\delta,J}$ for the continuum density in~\eqref{eq:family-independent-reference}.
+The following estimates apply to the full transferred reference.
+
+\begin{lemma}[Reference estimate and negative mass]
+\label{lem:initial-reference-bound}
+\lean{ConjectureD.Construction.fixedCutoffReferenceDensity_uniform_error,ConjectureD.Construction.fixedCutoffReferenceDensity_lower,ConjectureD.Construction.fixedCutoffReferenceDensity_negativeMass_le,ConjectureD.Construction.log_one_add_sum_negativeMass_fixedCutoffReferenceDensity_le}
+\leanok
+There is a fixed integer $R_0>6$ such that, for all sufficiently large $b$, all $a\geq b$, and every $0\leq\delta\leq b$, the reference continuum satisfies
+\begin{equation}
+  |q^{\mathrm{ref}}_{a,b,\delta,J}(E)-q^{(1)}_{a,J}(E)|
+  \leq\tfrac12H_a(E),
+  \qquad E\geq\max(R_0b,|J|).
+  \label{eq:initial-reference-error}
+\end{equation}
+For $|J|\leq R_0b$, the density is positive at $E\geq R_0b+1$, and its total negative mass obeys
+\begin{equation}
+  \int\max(-q^{\mathrm{ref}}_{a,b,\delta,J}(E),0)\,d\omega_J(E)
+  \leq C(1+a)^9e^{C_N\sqrt{ab}}.
+  \label{eq:initial-negative-mass}
+\end{equation}
+The constants $R_0,C,C_N$ are independent of both the marker position $\delta\in[0,b]$ and the eventual ratio $b/a$.
+\end{lemma}
+
+\begin{proof}
+  \leanok
+\uses{lem:initial-reference,lem:family-marker-transfer,lem:initial-vacuum,lem:repair-inverse,lem:repair-anchor}
+The forcing in \eqref{eq:initial-inverse} is bounded by a polynomial in $a,b$ times $e^{4\pi\sqrt{ab}}$.
+The inverse, its ordinary $L^1$ smoothing, and the normalized anchor each cost at most an exponential $e^{Cb}$, with polynomial factors absorbed by increasing $C$.
+The marker-transfer input has total variation at most two, independently of $\delta$, so its inverse and anchor obey the same type of bound, with enlarged constants.
+Beyond $6b$, all direct correction seeds, including the transfer anchor, have ended.
+The remaining correction numerator is bounded by
+\begin{equation}
+  C(1+a+b+E)^p e^{4\pi\sqrt{ab}+Cb}
+  \label{eq:initial-correction-bound}
+\end{equation}
+for a fixed degree $p$.
+Choose $R_0$ large enough that at $E\geq R_0b$ the exponent in \eqref{eq:initial-correction-bound} is strictly below $7\sqrt{aE}$, using $b\leq a$.
+The remaining strict exponential margin absorbs the polynomial factors at a single sufficiently large band threshold.
+The same comparison absorbs \eqref{eq:initial-vacuum-remainder}; enlarging the threshold gives \eqref{eq:initial-reference-error}.
+
+If also $E\geq|J|+1$, then $E^2-J^2\geq1$.
+Half of the vacuum lower bound absorbs the permitted error, giving
+\begin{equation}
+  q^{\mathrm{ref}}_{a,b,\delta,J}(E)
+  \geq\frac{\pi^4}{625}(E^2-J^2)e^{8\sqrt{aE}}.
+  \label{eq:initial-reference-lower}
+\end{equation}
+For $|J|\leq R_0b$, any negative mass is therefore confined below $R_0b+1$.
+Integrating the ordinary absolute-mass estimates over that compact interval gives \eqref{eq:initial-negative-mass}.
+There are only $O(b)$ such rows, so their combined negative mass has the same exponential bound with a larger polynomial factor.
+\end{proof}
+
+This estimate deliberately concerns negative mass only on the finitely many rows $|J|\leq R_0b$.
+At arbitrarily large spin, \eqref{eq:initial-reference-error} permits a signed region close to $E=|J|$.
+The short-interval moment argument in Lemma~\ref{lem:quad-tail} is designed to include these openings.
+
+\subsection{Why a long initial interval absorbs the low-energy negative part}
+
+Choose integers $R\geq16R_0$ and $s\geq1$, with $C_N\leq\sqrt R$.
+For the moment assume a fixed ratio $0<\kappa<1/(4Rs^2)$ and use
+\begin{equation}
+  b=\kappa a,\qquad U=\frac{a}{s^2},\qquad
+  k_{\mathrm{init}}=\left\lfloor\frac{a}{s}\right\rfloor,
+  \qquad T=\lfloor R_0b\rfloor.
+  \label{eq:initial-schedule}
+\end{equation}
+Only the moment count and the first integer layer are rounded; the physical parameters $a$, $b$, and $\delta$ stay real.
+For sufficiently large $a$, these choices ensure
+\begin{equation}
+  R_0b\leq\frac{U}{16},\qquad
+  C_N\sqrt{ab}\leq\frac{a}{2s}\leq k_{\mathrm{init}}\leq\sqrt{aU}.
+  \label{eq:family-initial-reserve}
+\end{equation}
+The small ratio $b/a$ controls the negative part, while the large fixed $s$ will control the repair cost.
+Section~\ref{sec:parameter} chooses $s$ before $\kappa$ and verifies all these conditions on the exact charge sequence.
+
+For each $|J|\leq T$, start at $L_J=\max(b,|J|)$ and seek an endpoint $V_J\in[U,U+1]$.
+Only the continuum in $[L_J,V_J]$ is replaced.
+The marker at $\delta$ remains a separate atom; when $\delta=b$, it lies at the scalar interval's left endpoint.
+
+\begin{lemma}[The initial finite replacement]
+\label{lem:initial-cell}
+\lean{ConjectureD.Construction.exists_realFixedCutoffInitialCell_threshold,ConjectureD.Construction.exists_realInitialCell_variation_threshold,ConjectureD.Construction.exists_realInitialReferenceCell_threshold_of_bounds,ConjectureD.Construction.InitialReferenceCell.variation_le_fixedCutoff_endpoint}
+\leanok
+For fixed $R,s,\kappa$ as above and all sufficiently large real $a$, each row $|J|\leq T$ has an endpoint $V_J\in[U,U+1]$ and a positive integer $N_J$ such that the reference continuum on $[L_J,V_J]$ has mass $N_J$ and has the same moments in $x=\sqrt{E-|J|}$, through degree $k_{\mathrm{init}}$, as a sum $Q_J$ of exactly $N_J$ unit atoms strictly inside that interval.
+This assertion holds uniformly over $0\leq\delta\leq b$.
+The atoms-minus-continuum residual $\nu_J$ satisfies
+\begin{equation}
+  \|\nu_J\|_{\mathrm{TV}}
+  \leq2\int_{[L_J,V_J]}|q^{\mathrm{ref}}_{a,b,\delta,J}(E)|\,d\omega_J(E).
+  \label{eq:initial-tv}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+  \leanok
+\uses{lem:initial-reference-bound,lem:quad-unit-nodes,lem:quad-polynomial}
+Fix a row and an allowed endpoint $V$.
+In the $x$ coordinate the interval is
+\begin{equation}
+  I=\left[\sqrt{L_J-|J|},\sqrt{V-|J|}\right].
+\end{equation}
+Because $L_J\leq U/16$, its upper half has length comparable to $\sqrt{U}$ and lies at energies $E\geq U/4$, with $E-|J|$ also comparable to $U$.
+These energies exceed $R_0b+1$ once $a$ is large.
+The density \eqref{eq:quad-coordinate-density} and \eqref{eq:initial-reference-lower} then give an upper-half density at least
+\begin{equation}
+  cU^{3/2}e^{4\sqrt{aU}}.
+\end{equation}
+In particular, it is at least $cU^{-1/2}e^{4\sqrt{aU}}$; this weaker bound already suffices.
+The total negative mass anywhere in the interval is bounded by \eqref{eq:initial-negative-mass}.
+
+Let $p\geq0$ have degree at most $k=k_{\mathrm{init}}$, and let $S$ be its maximum on the upper half of the $x$ interval.
+Chebyshev's extremal inequality controls extrapolation to the entire interval:
+\begin{equation}
+  \max_I p\leq6^kS.
+  \label{eq:initial-extrapolation}
+\end{equation}
+To see the origin of this cost, map the upper half affinely to $[-1,1]$.
+The whole interval then maps to $[-3,1]$.
+A degree-$k$ polynomial bounded by $S$ on $[-1,1]$ is bounded by $|T_k|S$ outside it, and $|T_k(t)|\leq6^k$ for $|t|\leq3$.
+The peak estimate from Lemma~\ref{lem:quad-polynomial}, applied on the upper half, also gives
+\begin{equation}
+  \int_{\text{upper half}}p(x)\,dx
+  \geq\frac{c\sqrt{U}}{(k+1)^3}S.
+\end{equation}
+Consequently the signed moment functional obeys
+\begin{equation}
+  \mathcal{L}(p)\geq S\left[
+    \frac{c e^{4k}}{(k+1)^3}
+    -C(1+a)^9e^{C_N\sqrt{ab}}6^k
+  \right].
+  \label{eq:initial-moment-margin}
+\end{equation}
+
+Equation~\eqref{eq:family-initial-reserve} implies $C_N\sqrt{ab}\leq k$ and $\sqrt{aU}\geq k$.
+Thus the negative term has exponent at most $(1+\log6)k+O(\log a)$, whereas the positive term has exponent $4k-O(\log a)$.
+Since $1+\log6<4$, the bracket becomes positive uniformly over all rows and endpoints.
+Furthermore, the derivative bound and \eqref{eq:initial-extrapolation} give
+\begin{equation}
+  \operatorname{Var}_I(p)\leq4(k+1)^3 6^k S.
+\end{equation}
+Dividing \eqref{eq:initial-moment-margin} by this coefficient yields a variation margin satisfying, for sufficiently large $a$,
+\begin{equation}
+  \beta_a\geq\frac{c e^{(4-\log6)k}}{(k+1)^6}
+  \longrightarrow\infty.
+\end{equation}
+
+It remains to make the total mass an integer.
+The continuum on $[U,U+1]$ is positive and its mass exceeds one.
+The mass of $[L_J,V]$ is continuous in $V$, and the preceding positivity argument already makes the mass at $V=U$ positive.
+As $V$ runs from $U$ to $U+1$, the mass therefore crosses a positive integer $N_J$.
+At that endpoint, Theorem~\ref{lem:quad-unit-nodes} supplies exactly $N_J$ nodes with the required moments.
+The strict interior conclusion of Theorem~\ref{lem:quad-unit-nodes} gives $x$ strictly between the two endpoints.
+Returning to energy by $E=|J|+x^2$ therefore puts every node strictly above $L_J\geq b\geq\delta$.
+No initial node can coincide with the retained marker, even when $\delta=b$.
+Finally \eqref{eq:initial-tv} follows from the triangle inequality and equality of the signed total masses, as in \eqref{eq:quad-residual-variation}.
+\end{proof}
+
+\subsection{Applying all initial repairs}
+
+\begin{lemma}[Initial state and remaining error]
+\label{lem:initial-state}
+\lean{ConjectureD.Construction.realInitialRepairState_cleared,ConjectureD.Construction.realInitialRepairState_hasReferenceOutput,ConjectureD.Construction.realInitialRepairState_node_position_strict,ConjectureD.Construction.realInitialRepairState_error_le_five_eighths,ConjectureD.Construction.sum_abs_fixedCutoffInitialRepairExterior_indicator_le_budget}
+\leanok
+Suppose the sum of the initial exterior repair errors is at most $H_a/8$, as arranged in Lemma~\ref{lem:parameter-choice}.
+All initial cells can then be replaced simultaneously by their unit atoms.
+The resulting modular function preserves the vacuum and the unit marker at $\delta$, adds no threshold mass, and has no remaining continuum below the first integer layer $T$.
+On the unprocessed physical region its continuum satisfies
+\begin{equation}
+  |q^{\mathrm{init}}_J(E)-q^{(1)}_{a,J}(E)|\leq\tfrac58H_a(E).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+  \leanok
+\uses{lem:initial-cell,lem:initial-reference-bound,lem:repair-local,lem:repair-exterior}
+Use the common cutoff $B_0=2U+4$ and form
+\begin{equation}
+  F^{\mathrm{init}}=F^{\mathrm{ref}}_{a,b,\delta}
+  +\sum_{|J|\leq T}\mathcal{D}_{B_0}[\nu_J].
+  \label{eq:initial-repaired}
+\end{equation}
+Each complete local repair has low-band output exactly $\nu_J$ and zero threshold coefficient.
+Thus it replaces the continuum in its own row by $Q_J$, preserves the marker and all previously placed atoms, and leaves the continuum in every other initial row unchanged below $B_0$.
+There is no additional direct addition of $\nu_J$ to \eqref{eq:initial-repaired}: it is already the low-band output of $\mathcal{D}_{B_0}[\nu_J]$.
+
+All remaining continuum is above $T$.
+For the processed rows this follows from $V_J\geq U>T$; for the other rows it follows from $E\geq|J|>T$.
+The reference error on every unprocessed row is at most $H_a/2$.
+Indeed, a processed row begins at $V_J\geq U\geq R_0b$, while an unprocessed integer spin satisfies $|J|>R_0b$ because $T=\lfloor R_0b\rfloor$.
+The assumed initial repair cost adds at most $H_a/8$, giving the claimed $5H_a/8$ bound.
+At $\delta=0$, the threshold atom created in Lemma~\ref{lem:family-marker-transfer} is unchanged: each discretization residual matches its zeroth moment and hence has zero total mass.
+The same exact output formula relates the modular function to the retained marker, the actual finite node list, and the remaining continuum.
+\end{proof}
+
+We have reduced initialization to two quantitative requirements: enough moment reserve for each signed interval, and a total exterior repair cost at most $H_a/8$.
+Section~\ref{sec:parameter} chooses the parameters once and pays both costs, together with the costs of every later tail cell.

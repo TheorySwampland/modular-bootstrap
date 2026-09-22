@@ -3,10 +3,18 @@ document.addEventListener("DOMContentLoaded", () => {
     const chinese = document.documentElement.lang.startsWith("zh");
     const label = (english, chineseText) => chinese ? chineseText : english;
     const anchorData = document.getElementById("language-anchors");
-    const anchors = new Set(JSON.parse(anchorData.textContent));
+    let explicitAnchors = [];
+    try {
+        const parsed = JSON.parse(anchorData?.textContent || "[]");
+        if (Array.isArray(parsed)) explicitAnchors = parsed;
+    } catch {
+        // The ordinary language links remain useful without anchor metadata.
+    }
+    const anchors = new Set(explicitAnchors);
     const languageLinks = document.querySelectorAll("[data-language-target]");
     languageLinks.forEach(link => {
-        const page = link.getAttribute("href");
+        const page = link.getAttribute("href")?.split("#")[0];
+        if (!page) return;
         const update = () => {
             let anchor;
             try {
@@ -19,6 +27,12 @@ document.addEventListener("DOMContentLoaded", () => {
         update();
         window.addEventListener("hashchange", update);
     });
+
+    try {
+        localStorage.setItem("modular-bootstrap-language", chinese ? "zh" : "en");
+    } catch {
+        // Reading and language navigation also work when storage is disabled.
+    }
 
     function keyboardButton(element, name) {
         if (!element) return;

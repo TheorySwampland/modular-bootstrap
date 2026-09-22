@@ -27,6 +27,7 @@ DEFAULT_PROJECT = "research/modular-bootstrap-conjecture-d-lean-3/output"
 SOURCE = DOCUMENT / "blueprint/src"
 WEB = DOCUMENT / "blueprint/web/source"
 BASELINE = DOCUMENT / "baseline.json"
+ARTICLES = ("gap", "entropy")
 
 
 def git(*arguments: str) -> str:
@@ -168,7 +169,7 @@ def declaration_index(snapshot: SourceSnapshot) -> dict[str, dict[str, object]]:
         r"(?:[ \t]+([^\s(:=]+))?"
     )
     for relative, content in sorted(snapshot.files.items()):
-        if not relative.startswith("ConjectureD/") or not relative.endswith(".lean"):
+        if not relative.startswith(("ConjectureD/", "BTZEntropy/")) or not relative.endswith(".lean"):
             continue
         stack: list[tuple[str, str]] = []
         for number, line in enumerate(mask_comments(content.decode()).splitlines(), 1):
@@ -252,31 +253,46 @@ def mathematical_fragments(text: str) -> Counter[str]:
     return Counter(normalized)
 
 
-def references() -> tuple[list[str], list[str]]:
-    texts = {
-        "en": tex_document(SOURCE / "content.tex") + "\n" + tex_document(SOURCE / "abstract.tex"),
-        "zh": tex_document(SOURCE / "zh/content.tex") + "\n" + tex_document(SOURCE / "zh/abstract.tex"),
+def article_texts(article: str) -> dict[str, str]:
+    return {
+        language: tex_document(SOURCE / article / prefix / "content.tex")
+        + "\n" + tex_document(SOURCE / article / prefix / "abstract.tex")
+        for language, prefix in (("en", ""), ("zh", "zh"))
     }
+
+
+def article_references(article: str) -> tuple[list[str], list[str]]:
+    texts = article_texts(article)
     problems = []
     names = set()
     for language, text in texts.items():
         selected, issues = document_references(text)
         names.update(selected)
-        problems.extend(f"{language}: {issue}" for issue in issues)
-    # Translation may change prose and its word order, but not the mathematical
-    # notation, statement structure or links to the accepted formal baseline.
+        problems.extend(f"{article}/{language}: {issue}" for issue in issues)
+    # Each article has its own labels and mathematical narrative; compare its
+    # translations, never the independent articles against one another.
     for command in ("label", "lean", "uses", "proves", "ref", "eqref", "begin", "end"):
         pattern = rf"\\{command}\{{([^}}]+)\}}"
         entries = {language: Counter(re.findall(pattern, text)) for language, text in texts.items()}
         if entries["en"] != entries["zh"]:
             missing = list((entries["en"] - entries["zh"]).elements())
             extra = list((entries["zh"] - entries["en"]).elements())
-            problems.append(f"Translation mismatch in {command}: missing={missing}, extra={extra}")
+            problems.append(f"{article}: Translation mismatch in {command}: missing={missing}, extra={extra}")
     mathematics = {language: mathematical_fragments(text) for language, text in texts.items()}
     if mathematics["en"] != mathematics["zh"]:
         missing = list((mathematics["en"] - mathematics["zh"]).elements())
         extra = list((mathematics["zh"] - mathematics["en"]).elements())
-        problems.append(f"Translation mismatch in mathematics: missing={missing}, extra={extra}")
+        problems.append(f"{article}: Translation mismatch in mathematics: missing={missing}, extra={extra}")
+    return sorted(names), sorted(set(problems))
+
+
+def references() -> tuple[list[str], list[str]]:
+    names: set[str] = set()
+    problems = []
+    for article in ARTICLES:
+        selected, issues = article_references(article)
+        names.update(selected)
+        problems.extend(issues)
     return sorted(names), sorted(set(problems))
 
 
@@ -295,19 +311,33 @@ def page(title: str, body: str) -> str:
 
 def build_browser(selected: dict[str, dict[str, object]], baseline: dict[str, object], snapshot: SourceSnapshot) -> None:
     WEB.mkdir(parents=True, exist_ok=True)
-    for relative in sorted({str(entry["file"]) for entry in selected.values()}):
+    modules = {str(entry["file"]) for entry in selected.values()}
+    expected = {WEB / "module" / (relative + ".html") for relative in modules}
+    for old in (WEB / "module").rglob("*.html"):
+        if old not in expected:
+            old.unlink()
+    for relative in sorted(modules):
         target = WEB / "module" / (relative + ".html")
         target.parent.mkdir(parents=True, exist_ok=True)
         depth = len(Path(relative).parts)
         back = "../" * depth + "find/"
+        site = "../" * (depth + 1)
+        article_links = " · ".join(
+            f'<a href="{site}{language}/{article}/index.html" lang="{language}">{title}</a>'
+            for language, article, title in (("en", "gap", "Gap families"), ("zh", "gap", "谱隙族"),
+                                             ("en", "entropy", "Smooth BTZ entropy"), ("zh", "entropy", "平滑 BTZ 熵"))
+        )
         code = "".join(
             f'<span class="line" id="L{i}"><a class="number" href="#L{i}">{i}</a>{html.escape(line)}</span>'
             for i, line in enumerate(snapshot.files[relative].decode().splitlines(), 1)
         )
         target.write_text(page(relative,
-            f'<p><a href="{back}">Declaration index</a></p><h1>{html.escape(relative)}</h1>'
+            f'<nav aria-label="Article"><a href="{back}">Declaration index</a> · {article_links}</nav><h1>{html.escape(relative)}</h1>'
             f'<p class="meta">Lean {html.escape(str(baseline["lean_toolchain"]))}; source commit {snapshot.revision[:12]}; source snapshot {str(baseline["source_sha256"])[:16]}.</p>'
             f'<pre>{code}</pre>'))
+    article_names = {article: set(article_references(article)[0]) for article in ARTICLES}
+    selected = {name: {**entry, "articles": [article for article in ARTICLES if name in article_names[article]]}
+                for name, entry in selected.items()}
     data = {}
     for name, entry in selected.items():
         data[name] = {**entry, "url": f'../module/{entry["file"]}.html#L{entry["line"]}'}
@@ -318,7 +348,7 @@ def build_browser(selected: dict[str, dict[str, object]], baseline: dict[str, ob
     # Embedded data makes both fragment navigation and the index work offline,
     # without a fetch blocked by a browser's file:// security policy.
     embedded = json.dumps(data).replace("<", "\\u003c")
-    script = f"""<script>
+    script = rf"""<script>
 const declarationData={embedded};
 function locate(){{
   const fragment=decodeURIComponent(location.hash.replace(/^#doc\//,''));
@@ -328,11 +358,15 @@ function locate(){{
 addEventListener('hashchange',locate);locate();
 </script>"""
     (find / "index.html").write_text(page("Lean declaration index",
-        '<nav aria-label="Exposition language"><a href="../../index.html" lang="en">English exposition</a> · '
-        '<a href="../../zh/index.html" lang="zh-Hans">中文正文</a></nav>'
+        '<nav aria-label="Article"><a href="../../index.html">Reading guide / 阅读入口</a> · '
+        '<a href="../../en/gap/index.html" lang="en">Gap families</a> · '
+        '<a href="../../zh/gap/index.html" lang="zh-CN">谱隙族</a> · '
+        '<a href="../../en/entropy/index.html" lang="en">Smooth BTZ entropy</a> · '
+        '<a href="../../zh/entropy/index.html" lang="zh-CN">平滑 BTZ 熵</a></nav>'
         '<h1>Formal source</h1><p id="status">These links locate the declarations referenced in the exposition. They display the accepted source snapshot; this browser does not run Lean.</p>'
         f'<ul>{links}</ul>{script}'))
     (DOCUMENT / "work/decl-map.json").write_text(json.dumps(selected, indent=2) + "\n")
+    (DOCUMENT / "blueprint/lean_decls").write_text("\n".join(sorted(selected)) + "\n")
 
 
 def main() -> int:
@@ -346,17 +380,21 @@ def main() -> int:
                         help="Accepted commit to pin when recording or refreshing a baseline (default: HEAD)")
     parser.add_argument("--project", metavar="REPOSITORY_PATH",
                         help=f"Lean project to pin when recording or refreshing a baseline (default: {DEFAULT_PROJECT})")
+    parser.add_argument("--article", choices=ARTICLES,
+                        help="Check one article with --check-only (default: both)")
     args = parser.parse_args()
+    if args.article and not args.check_only:
+        parser.error("--article requires --check-only; baseline and source-browser updates cover both articles")
     if args.record_baseline or args.refresh_baseline:
         record_baseline(args.project or DEFAULT_PROJECT, args.source_revision or "HEAD", replace=args.refresh_baseline)
         return 0
     if args.source_revision or args.project:
         parser.error("--source-revision and --project require --record-baseline or --refresh-baseline")
     baseline = json.loads(BASELINE.read_text())
-    snapshot = read_source(baseline["project"], baseline.get("source_revision", baseline["last_project_commit"]))
+    snapshot = read_source(baseline["project"], baseline["source_revision"])
     if snapshot.tree != baseline["project_tree"] or source_digest(snapshot) != baseline["source_sha256"]:
         raise RuntimeError("The committed Lean source does not match baseline.json. Review the recorded revision, project tree, and digest before refreshing the baseline.")
-    names, problems = references()
+    names, problems = article_references(args.article) if args.article else references()
     index = declaration_index(snapshot)
     selected = {}
     for name in names:
@@ -371,7 +409,8 @@ def main() -> int:
         return 1
     if not args.check_only:
         build_browser(selected, baseline, snapshot)
-    print(f"Checked {len(names)} Lean declarations, bilingual TeX references and mathematics, and source commit {snapshot.revision[:12]} (worktree changes excluded).")
+    scope = args.article or "both articles"
+    print(f"Checked {len(names)} Lean declarations, {scope}: bilingual TeX references and mathematics, and source commit {snapshot.revision[:12]} (worktree changes excluded).")
     return 0
 
 

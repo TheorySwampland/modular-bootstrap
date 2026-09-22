@@ -1,0 +1,204 @@
+\section{参考谱的变换与整数自旋}
+\label{sec:entropy-reference}
+
+整数自旋参考谱仍保留着角动量的格点结构。
+将自旋连续化后，参考谱的热变换可以显式计算：计入后裔态和圆柱能量平移，它恰好就是微扰 BTZ 配分函数。
+我们先计算这一变换，再沿平滑计数所需的复积分路径，控制格点求和与连续积分之间的差。
+
+\subsection{包含有限平移的精确变换}
+
+将 \eqref{eq:entropy-reference-density} 延拓到实数 $J$，并在锥域 $|J|<e$ 上积分。
+对 $\operatorname{Re}z>0$，定义
+\begin{equation}
+  Z_{\mathrm{ref,prim}}(z)=\int_0^\infty\int_{-e}^{e}
+       e^{-ze}\frac{\rho_{a,J}(e)}{\sqrt{e^2-J^2}}\,\dd J\,\dd e.
+  \label{eq:entropy-primary-transform-definition}
+\end{equation}
+使用光锥变量 $u=e+J$、$v=e-J$。
+Jacobian 为 $1/2$，恰好抵消分子中的因子二，而锥域变成正象限。
+因此，积分分解为一个手征积分的平方。
+初等高斯积分恒等式给出
+\begin{equation}
+  \int_0^\infty e^{-zu/2}\frac{D_a(u)}{\sqrt u}\,\dd u
+   =\sqrt{\frac{2\pi}{z}}\,
+      e^{2\pi^2a/z}\bigl(1-e^{-4\pi^2/z}\bigr).
+  \label{eq:entropy-chiral-transform}
+\end{equation}
+当 $z$ 为正实数时，令 $u=t^2$，再将双曲余弦展开为指数项，对每一项配方即可。
+右半平面上的全纯性将等式推广到复数情形；热衰减所给出的支配估计保证可以在积分号下求导。
+平方后得到
+\begin{equation}
+  Z_{\mathrm{ref,prim}}(z)
+    =\frac{2\pi}{z}e^{4\pi^2a/z}\bigl(1-e^{-4\pi^2/z}\bigr)^2.
+  \label{eq:entropy-primary-transform}
+\end{equation}
+
+分别将普通后裔态和真空后裔态的配分函数写为
+\begin{equation}
+  G(z)=\prod_{m=1}^\infty(1-e^{-mz})^{-2},
+  \qquad V(z)=\prod_{m=2}^\infty(1-e^{-mz})^{-2}.
+  \label{eq:entropy-products}
+\end{equation}
+连续初级态参考谱配有普通后裔态，因此应将 \eqref{eq:entropy-primary-transform} 乘以 $G(z)$。
+从 $e$ 平移到圆柱能量 $e-1/12$，又带来因子 $e^{z/12}$。
+令 $z'=4\pi^2/z$。
+Dedekind eta 函数的模变换给出
+\begin{equation}
+  G(z)=\frac{z}{2\pi}e^{(z'-z)/12}G(z'),
+  \qquad (1-e^{-z'})^2G(z')=V(z').
+  \label{eq:entropy-eta}
+\end{equation}
+于是
+\begin{equation}
+  \begin{aligned}
+  Z_{\mathrm{ref}}(z)
+     &=e^{z/12}G(z)Z_{\mathrm{ref,prim}}(z)\\
+     &=e^{\pi^2c/(3z)}V(4\pi^2/z)
+       =Z_{\mathrm{BTZ}}^{\mathrm{pert}}(z),\qquad c=12a+1.
+  \end{aligned}
+  \label{eq:entropy-reference-btz}
+\end{equation}
+这个等式在有限中心荷下就精确成立。
+初级态的指数包含 $12a=c-1$；在作任何渐近展开之前，eta 因子与圆柱能量平移已经将它恢复为物理中心荷 $c$。
+忽略其中任一有限平移，都会改变熵展开的系数。
+余下的乘积从第二层开始，因为两个扣除零范数态的因子消去了一级模式。
+
+\subsection{平滑化与逆 Laplace 变换}
+
+平滑核的变换为
+\begin{equation}
+  K_\phi(z)=\int_{\mathbb R}\phi(u)e^{zu}\,\dd u.
+  \label{eq:entropy-kernel-transform}
+\end{equation}
+指数取正号，是因为观测量在 $E+u$ 处对态密度取样。
+$K_\phi$ 是整函数。
+在右半平面内的固定竖直带上，它随 $|\operatorname{Im}z|$ 的增长快于任意逆幂地衰减：只需对紧支撑光滑函数 $e^{\operatorname{Re}z\,u}\phi(u)$ 反复分部积分。
+这里不要求 $\phi$ 具有对称性。
+
+\begin{lemma}[物理连续参考谱的计数等于 BTZ 计数]
+\label{lem:entropy-reference-inversion}
+\lean{BTZEntropy.physicalComplexLaplace_eq_btz,BTZEntropy.physicalSmoothCount_eq_btzCount,BTZEntropy.continuousReferenceModules_eq_btzCount}
+\leanok
+包含左右后裔塔的连续自旋参考谱，其平滑计数为
+\begin{equation}
+  N_\phi^{\mathrm{BTZ}}(E)
+    =\int_{\gamma-i\infty}^{\gamma+i\infty}
+        \frac{\dd z}{2\pi i}\,
+        e^{zE}K_\phi(z)e^{\pi^2c/(3z)}V(4\pi^2/z),
+  \qquad \gamma>0.
+  \label{eq:entropy-btz-count}
+\end{equation}
+积分绝对收敛，并且等于实际参考测度的平滑计数。
+\end{lemma}
+
+\begin{proof}
+\leanok
+\uses{eq:entropy-reference-btz,def:entropy-count}
+对任一态的能量 $E_s$，将 Fourier 反演用于 $e^{\gamma u}\phi(u)$，得到
+\begin{equation}
+  \phi(E_s-E)
+   =\frac1{2\pi}\int_{\mathbb R}
+       K_\phi(\gamma+it)e^{(\gamma+it)(E-E_s)}\,\dd t.
+  \label{eq:entropy-kernel-inversion}
+\end{equation}
+在初级态锥域上对这个等式积分，并对左右后裔层级求和。
+可以应用绝对可积情形的 Fubini 定理：$|K_\phi(\gamma+it)|$ 的积分有限，而在 $\gamma$ 处带正热权重的参考谱积分及后裔求和也有限。
+内层变换恰好是 \eqref{eq:entropy-reference-btz}。
+这就对物理参考测度证明了 \eqref{eq:entropy-btz-count}，其中每个后裔态的圆柱能量都已精确计入。
+\end{proof}
+
+\subsection{整数自旋为何只产生超越所有逆幂阶的修正}
+
+只比较实温度下的变换，还不足以控制狭窄的平滑能量窗口。
+公式 \eqref{eq:entropy-kernel-inversion} 需要整条直线 $z=\gamma+it$。
+因此，我们需要在复逆温度下建立整数自旋的 Poisson 恒等式及其误差界。
+
+记 $w=z/(2\pi)$。
+对初级态自旋作 Poisson 求和，将整数自旋初级态的变换写成
+\begin{equation}
+  Z_{\mathbb Z,\mathrm{prim}}(z)=\sum_{n\in\mathbb Z}I_n(w),
+  \label{eq:entropy-poisson}
+\end{equation}
+其中
+\begin{equation}
+  \begin{aligned}
+  I_n(w)={}&\frac{1}{\sqrt{w^2+n^2}}
+       \exp\!\left(\pi a\left[\frac1{w+in}+\frac1{w-in}\right]\right)\\
+       &\mathrel{}\times
+       \left(1-e^{-2\pi/(w+in)}\right)
+       \left(1-e^{-2\pi/(w-in)}\right).
+  \end{aligned}
+  \label{eq:entropy-spin-image}
+\end{equation}
+平方根取主分支，对正实数 $w$ 和每个整数 $n$ 都取正值。
+中心项 $I_0$ 恰好就是 \eqref{eq:entropy-primary-transform}。
+在正实温度下，恒等式由对自旋作 Fourier 变换得到。
+在光锥变量 $u=e+J$ 和 $v=e-J$ 中，Fourier 因子将两个手征逆温度分别替换为 $z+2\pi in$ 和 $z-2\pi in$；对这两个因子应用 \eqref{eq:entropy-chiral-transform}，便得到 \eqref{eq:entropy-spin-image}。
+像项级数在右半平面内局部一致收敛，因此全纯延拓给出复温度下的同一恒等式。
+
+每个非中心像项的指数都受到一致抑制。
+事实上，对 $w=y+iu$、$y>0$ 和 $n\ne0$，有
+\begin{equation}
+  \begin{aligned}
+  \operatorname{Re}\frac{w}{w^2+n^2}
+    &=\frac12\left[\frac{y}{y^2+(u+n)^2}
+                   +\frac{y}{y^2+(u-n)^2}\right]\\
+    &\le\frac1y-\frac1{2y(1+y^2)}.
+  \end{aligned}
+  \label{eq:entropy-spin-phase-loss}
+\end{equation}
+$|u+n|$ 和 $|u-n|$ 中至少一个不小于一。
+因此，两个手征分母的倒数实部不可能同时达到最大值。
+这一观察对所有虚部都成立，包括接近任一手征因子表观共振的位置。
+
+扣除零范数态的因子也改善了像项求和的收敛性。
+在 $y$ 与零保持距离的竖直带上，对 $v=w\pm in$ 有 $|1-e^{-2\pi/v}|\le C/|v|$。
+结合 $|w^2+n^2|\ge y|n|$，就得到 \eqref{eq:entropy-spin-image} 的非指数部分可由可求和的 $|n|^{-3/2}$ 控制。
+当 $\gamma$ 处于正实轴上的固定紧区间内时，对像项求和并计入后裔态，便得到
+\begin{equation}
+  \left|e^{z/12}G(z)
+       \bigl(Z_{\mathbb Z,\mathrm{prim}}(z)-Z_{\mathrm{ref,prim}}(z)\bigr)\right|
+     \le C\exp\!\left(\frac{4\pi^2a}{\gamma}-d a\right),
+  \qquad z=\gamma+it,
+  \label{eq:entropy-spin-contour-bound}
+\end{equation}
+其中某个 $d>0$ 与 $t$ 无关。
+这里由 $|G(\gamma+it)|\le G(\gamma)$ 控制所有后裔层级。
+这个界是与实鞍点尺度作比较；它没有除以复温度下可能振荡的中心像项。
+
+\begin{lemma}[整数自旋的平滑计数比较]
+\label{lem:entropy-spin-comparison}
+\lean{BTZEntropy.integerSpinPrimaryComplexTransform_eq_images,BTZEntropy.spinComplexPhase_re_le,BTZEntropy.fullSpinCorrectionContour_uniform_bound,BTZEntropy.integerLeadingSmoothCount_sub_btz_exp_bound}
+\leanok
+存在 $C,d>0$，使得对 $\lambda\in[L,U]$ 一致地有
+\begin{equation}
+  \left|N_\phi^{\mathbb Z}(\lambda c)
+             -N_\phi^{\mathrm{BTZ}}(\lambda c)\right|
+      \le C e^{2\pi c\sqrt{\lambda/3}-da}.
+  \label{eq:entropy-spin-count-bound}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\leanok
+\uses{lem:entropy-reference-inversion,eq:entropy-spin-contour-bound}
+使用共同的反演公式，并将积分路径的实部取为
+\begin{equation}
+  \beta_* =\frac{2\pi}{\sqrt{12\lambda}}.
+  \label{eq:entropy-saddle-beta}
+\end{equation}
+当 $\lambda\in[L,U]$ 时，这些积分路径都处于同一个实部为正的固定竖直带内。
+其中 $|K_\phi(\beta_*+it)|$ 的积分有一致界。
+将 \eqref{eq:entropy-spin-contour-bound} 代入反演积分。
+由于 $c=12a+1$，所得指数至多为 $2\pi c\sqrt{\lambda/3}-da$ 再加一个一致常数。
+这就证明了所需估计。
+\end{proof}
+
+结合引理~\ref{lem:entropy-integer-reference} 和~\ref{lem:entropy-spin-comparison}，对每个固定的 $Q\ge1$，有
+\begin{equation}
+  N_{\phi,\sigma,K,\delta}(\lambda c_K)
+       -N_\phi^{\mathrm{BTZ}}(\lambda c_K)
+    =O\!\left(\mathcal N(c_K,\lambda)c_K^{-Q}\right).
+  \label{eq:entropy-count-comparison}
+\end{equation}
+剩下的任务是展开一个显式积分，其振幅与相位中已经没有未知的谱数据。

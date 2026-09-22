@@ -1,0 +1,439 @@
+\section{Analytic foundation of local repair}
+\label{sec:analysis}
+
+This appendix expands the three analytic mechanisms used in Section~\ref{sec:repair}: continuation at the scalar threshold, positivity with the correct normalization, and quantitative propagation in an energy variable.
+The distinction between these mechanisms matters.
+Continuation defines the modular completion, positivity rules out a negative quadratic direction, and propagation supplies the strictly positive lower bound needed for inversion.
+
+\subsection{Continuation and the ordinary kernel}
+
+\begin{lemma}[Canonical threshold continuation]
+  \leanok
+  \label{lem:analysis-continuation}
+  \lean{ConjectureD.Analytic.PoincareCompactContinuation.exists_compactPoincareContinuation,ConjectureD.Analytic.PoincareEnergyContinuation.exists_generalEnergyContinuation,ConjectureD.Analytic.PoincareEnergyContinuation.continuedSeedOn_eq_series_full_convergence,ConjectureD.Analytic.CuspSchur.continuedDenominator_threshold_ne_zero}
+  The series \eqref{eq:repair-poincare-series} has a canonical continuation to a neighborhood of $\sigma=1/2$, locally uniformly in the spatial variable and for bounded complex input energy.
+  It agrees with the original series throughout $\operatorname{Re}\sigma>1$.
+  For each compact spatial observation set, one threshold disk works for all integer spins, with a bound proportional to $1+J^2+|E|$ when $E$ ranges over a fixed bounded set.
+\end{lemma}
+
+\begin{proof}[Construction of the continuation]
+  \leanok
+  Write $\kappa=\sigma-1/2$, so the Laplace spectral parameter is $1/4-\kappa^2$.
+  The noncompact end of the modular surface is the cusp $y\to\infty$.
+  Separate an explicit high-cusp contribution from the zero-energy spinning seed; the remaining equation has a weighted source controlled by $C(1+J^2)$.
+  The residual solution is reconstructed from its horizontal average and the complementary part.
+  This is the infinite-dimensional version of solving a block matrix by eliminating one block, usually called the Schur-complement method.
+
+  Two estimates explain why the threshold is regular for the compact observations needed here.
+  On the part with zero horizontal average in the cusp and zero average trace at its lower boundary, the geometric estimate is
+  \begin{equation}
+    \|v\|^2\leq\frac{5}{2}\mathcal{E}(v),
+    \qquad
+    \mathcal{E}(v)=\int |\nabla v|^2\,\mathrm{d}x\,\mathrm{d}y.
+    \label{eq:analysis-constrained-gap}
+  \end{equation}
+  Thus $\mathcal{E}(v)-\tfrac14\|v\|^2$ remains coercive and the constrained inverse is analytic near $1/4$.
+  The estimate uses the circle Poincar\'e inequality on each horizontal cusp section, a trace estimate at $y=1$, and integration along vertical segments in the compact lower part of the fundamental domain.
+  Matching boundary values is essential: the lower-region estimate and the cusp estimate concern the same trace.
+
+  The horizontal-average equation is explicitly one-dimensional.
+  With $t=\log y$ and the usual factor $e^{-t/2}$ removing the hyperbolic volume weight, its differential expression is $-\partial_t^2+1/4$.
+  For a zero boundary value at $t=0$, the resolvent kernel is
+  \[
+    \frac{e^{-\kappa|t-u|}-e^{-\kappa(t+u)}}{2\kappa}.
+  \]
+  Its apparent singularity at $\kappa=0$ is removable: its value there is $\min(t,u)$.
+  On compact output intervals, exponentially weighted input bounds justify this continuation as a bounded operator.
+
+  Only one scalar boundary-matching denominator remains.
+  If $G$ denotes the constrained inverse at spectral parameter $1/4$, with its output included in the ambient space, the actual denominator at threshold is
+  \begin{equation}
+    -\frac{\pi}{12}-\frac{1}{16}\langle 1,G1\rangle-\frac14<0.
+    \label{eq:analysis-threshold-denominator}
+  \end{equation}
+  Positivity of the constrained inverse gives $\langle1,G1\rangle\geq0$.
+  Hence boundary matching is nonsingular near threshold.
+  The continued weighted solution, together with its local differential equation, gives a continuous representative on every compact spatial chart by interior elliptic regularity.
+  The resulting compact-observation operator is analytic in $\kappa$.
+  This assertion concerns compact observations of weighted inputs; it does not assert a bounded full $L^2$ resolvent at the continuous-spectrum threshold.
+
+  Restoring the explicit high-cusp term recovers the original Poincar\'e series in a common convergence region.
+  The identity theorem then glues the compact continuations and removes their cutoff dependence.
+  The exceptional constant pole is at $\sigma=1$, and the connected continuation region passes around it.
+
+  Finally, general energy is restored by the normally convergent difference
+  \[
+    \sum_\gamma y_\gamma^\sigma e^{2\pi iJx_\gamma}
+       \bigl(e^{-2\pi E y_\gamma}-1\bigr),
+    \qquad x_\gamma+iy_\gamma=\gamma\tau.
+  \]
+  On bounded energy and spatial sets, the expression in parentheses contributes an extra factor $y_\gamma$.
+  This shifts absolute convergence to $\operatorname{Re}\sigma>0$ and gives entire dependence on $E$.
+  Its compact bound is proportional to $|E|$; adding the zero-energy bound proves the stated uniform estimate.
+\end{proof}
+
+The preceding proof describes the construction of the threshold continuation, including the scalar obstruction that must be excluded.
+The local trace and elliptic-regularity estimates are used in their standard Sobolev-space form: the fields have square-integrable first derivatives, the lower-boundary trace is common to both pieces, and the Laplace equation holds weakly before interior regularity is applied.
+
+For completeness, the explicit entire part of the output kernel can be written without choosing any square-root branch.
+Let
+\[
+  \cos\sqrt{z}
+    =\sum_{m=0}^{\infty}\frac{(-1)^mz^m}{(2m)!},
+  \qquad
+  S(j,J;\ell)
+    =\sum_{d\in(\mathbb{Z}/\ell\mathbb{Z})^\times}
+       e^{2\pi i(jd+Jd^{-1})/\ell}.
+\]
+For $jJ\ne0$, let $\mathcal{Z}_{j,J}(1/2)$ be the canonical continuation of $\sum_{\ell\geq1}S(j,J;\ell)\ell^{-2\sigma}$ to $\sigma=1/2$.
+Then
+\begin{equation}
+  \begin{aligned}
+  Q_{jJ}^{\mathrm{hol}}(e,E)
+    ={}&2\mathbf{1}_{jJ\ne0}\mathcal{Z}_{j,J}(1/2)\\
+      &+2\sum_{\ell\geq1}\frac{S(j,J;\ell)}{\ell}
+      \left[
+        \cos\!\left(\frac{2\pi}{\ell}\sqrt{(E+J)(e+j)}\right)
+        \cos\!\left(\frac{2\pi}{\ell}\sqrt{(E-J)(e-j)}\right)-1
+      \right].
+  \end{aligned}
+  \label{eq:analysis-entire-kernel}
+\end{equation}
+The physical kernel $Q$ is the real restriction of this formula.
+On physical inputs the two entire factors are ordinary cosines of nonnegative square roots.
+The bracket must be summed intact: it is $O(\ell^{-2})$ on compact complex energy sets, whereas its two separated pieces would not have the required summability.
+
+The Fourier calculation leading to \eqref{eq:analysis-entire-kernel} unfolds primitive lower rows of modular matrices.
+Integration over the horizontal coordinate gives the Kloosterman sum, and the two shifted chiral energies produce the two cosine factors.
+The zero-order term is continued separately.
+It gives the central coefficient when both spins are nonzero and gives the scalar threshold coefficient \eqref{eq:repair-threshold-functional} in the scalar output.
+Consequently there is no additional induced atom at a nonzero-spin edge.
+
+\begin{lemma}[Uniform physical kernel bound]
+  \leanok
+  \label{lem:analysis-kernel-bound}
+  \lean{ConjectureD.Analytic.PoincareCentralZeta.exists_centralZeta_zero_joint_bound,ConjectureD.Analytic.exists_correctedKernel_physical_bound,ConjectureD.Analytic.norm_fullKernelHol_scalar_output_le,ConjectureD.Analytic.norm_fullKernelHol_scalar_input_le}
+  \uses{lem:analysis-continuation}
+  For physical energies $e\geq|j|$ and $E\geq|J|$,
+  \begin{equation}
+    |\mathcal{R}_{jJ}(e,E)|
+      \leq C\bigl(|jJ|+\sqrt{eE}\bigr),
+    \qquad
+    |Q_{0J}(e,E)|+|Q_{j0}(e,E)|\leq CeE,
+    \label{eq:analysis-physical-bound}
+  \end{equation}
+  where in the second inequality each term is evaluated on its physical cone.
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  For the higher series, $|S(j,J;\ell)|\leq\ell$ and the real cosine estimate bound the bracket by $C\min(1,eE/\ell^2)$.
+  Splitting the sum at $\ell\simeq\sqrt{eE}$ gives a bound $C\sqrt{eE}$.
+  Retaining the quadratic small-argument estimate instead gives $CeE$ in a scalar row or column, where the central term vanishes.
+
+  The arithmetic input is only $|\mathcal{Z}_{j,J}(1/2)|\leq C|jJ|$.
+  It is obtained from the canonical spin-one threshold seed.
+  Its nonzero Fourier coefficient contains $2\mathcal{Z}_{j,1}(1/2)\sqrt{y}K_0(2\pi|j|y)$, after the direct and higher terms have been separated.
+  The convergent Fourier remainder and the continued seed's cusp bound give a uniform $C\sqrt{y}$ bound on the fundamental domain.
+  Fundamental-domain reduction then bounds its ordinary Fourier coefficient by $C/\sqrt{y}$ for $0<y\leq1$.
+  At $y=(1+|j|)^{-1}$, the inverse of the central Fourier factor is bounded by $C\sqrt{1+|j|}$, as follows from its integral representation (equivalently, from bounds for $K_0$ on a fixed positive argument interval).
+  Dividing the Fourier coefficient by this factor gives $|\mathcal{Z}_{j,1}(1/2)|\leq C(1+|j|)\leq2C|j|$.
+  Selberg's finite divisor identity reduces the joint coefficient to these one-input coefficients.
+  At the threshold its divisor factor is one, and $\sum_{d\mid(j,J)}d^{-2}$ is uniformly bounded, giving the required joint bound.
+  Adding the scalar rank term proves \eqref{eq:analysis-physical-bound}.
+\end{proof}
+
+\subsection{A positive spatial kernel with the same normalization}
+
+Let $A$ be the nonnegative modular Laplacian, associated with the closed Dirichlet form $\mathcal{E}$ on the modular surface with hyperbolic measure $\mathrm{d}\mu=\mathrm{d}x\,\mathrm{d}y/y^2$.
+For real $\sigma>1$, define
+\begin{equation}
+  K_\sigma(z,w)
+    =\frac14\sum_{\gamma\in\mathrm{PSL}(2,\mathbb{Z})}
+      \left(1+\frac{|z-\gamma w|^2}
+        {4\operatorname{Im}z\operatorname{Im}(\gamma w)}\right)^{-\sigma}.
+  \label{eq:analysis-spatial-kernel}
+\end{equation}
+Write $\mathcal{K}_\sigma$ for its integral operator.
+Unfolding gives total mass $\pi/(\sigma-1)$, so
+\[
+  T_\sigma=\frac{\sigma-1}{\pi}\mathcal{K}_\sigma
+\]
+is a contraction and an approximate identity as $\sigma\to\infty$.
+Geometrically, the kernel mass concentrates near the diagonal: outside every fixed neighborhood, the radial factor decays geometrically with $\sigma$.
+
+\begin{lemma}[Spatial positivity]
+  \leanok
+  \label{lem:analysis-spatial-positive}
+  \lean{ConjectureD.Analytic.SpatialPoint.normalizedOrbitOperator_isPositive,ConjectureD.Analytic.form_quarter_mass_le_energy_of_constant_orthogonal,ConjectureD.Analytic.SpatialPoint.spatialOrbitMeanZeroContinuation_isPositive,ConjectureD.Analytic.SpatialPoint.spatialThresholdCorrectedKernel_posSemidef}
+  \uses{lem:analysis-continuation}
+  The canonically continued threshold kernel
+  \[
+    K_{1/2}(z,w)+6
+  \]
+  is positive semidefinite: for every finite set of points and complex coefficients, its associated quadratic form is nonnegative.
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  A nonnegative pointwise kernel need not have a positive quadratic form.
+  For \eqref{eq:analysis-spatial-kernel}, positivity instead follows from the radial differential identity
+  \[
+    (A-\sigma(1-\sigma))\mathcal{K}_\sigma
+       =\sigma^2\mathcal{K}_{\sigma+1}.
+  \]
+  Differentiating the radial factor proves this identity first for convergent orbit sums and then for their weak integral operators.
+  For $\sigma>1$, normalization gives
+  \[
+    T_\sigma=\sigma(\sigma-1)
+       (A+\sigma(\sigma-1))^{-1}T_{\sigma+1}.
+  \]
+  Each resolvent factor is a positive contraction, and the factors commute.
+  Iterating gives $T_\sigma=P_nT_{\sigma+n}$, where $P_n$ is a product of positive commuting contractions.
+  Since $T_{\sigma+n}\to I$ strongly,
+  \[
+    \|P_nf-T_\sigma f\|
+      \leq\|f-T_{\sigma+n}f\|\longrightarrow0.
+  \]
+  Thus $T_\sigma$ is a strong limit of positive operators and is positive.
+
+  Next remove the constant mode.
+  The needed form estimate is
+  \begin{equation}
+    \frac14\|u\|^2\leq\mathcal{E}(u),\qquad u\perp1.
+    \label{eq:analysis-quarter-gap}
+  \end{equation}
+  To see its origin, subtract the average trace of $u$ at height one and split the result into its scalar cusp profile and its remaining zero-horizontal-average part.
+  Their masses and Dirichlet energies are orthogonal.
+  For the scalar profile $b(y)$, the substitution $v(t)=e^{-t/2}b(e^t)$ and its zero boundary value give
+  \[
+    \int_1^\infty|b'(y)|^2\,\mathrm{d}y
+     =\int_0^\infty\left(|v'(t)|^2+\frac14|v(t)|^2\right)\mathrm{d}t.
+  \]
+  The complementary part satisfies \eqref{eq:analysis-constrained-gap}, which is stronger than the required quarter bound.
+  Since $u\perp1$, subtracting any constant increases its squared norm and leaves its energy unchanged.
+  Combining the two estimates proves \eqref{eq:analysis-quarter-gap}.
+
+  Let $P_{\perp1}$ be orthogonal projection off the constant function.
+  For $\sigma>1/2$, the continued mean-zero operator is
+  \[
+    \sigma^2(A-\sigma(1-\sigma))^{-1}
+      P_{\perp1}\mathcal{K}_{\sigma+1}.
+  \]
+  The inverse on the mean-zero subspace is positive because $\sigma(1-\sigma)<1/4$.
+  It commutes with the positive orbit operator, so the displayed product is positive.
+  For $\sigma>1$ its kernel is
+  \[
+    K_\sigma(z,w)-\frac{3}{\sigma-1},
+  \]
+  because the modular surface has volume $\pi/3$.
+  Uniqueness of the compactly observed continuation identifies this same kernel down to threshold; at $\sigma=1/2$ the subtracted constant is $-6$.
+
+  Finally, apply the positive operator to normalized indicator functions of small neighborhoods of finitely many points.
+  Its pairing matrix is positive.
+  Continuity gives the point-kernel matrix as those neighborhoods shrink.
+  Letting $\sigma\downarrow1/2$ preserves positivity of each finite matrix.
+  Modular invariance and continuity include fundamental-domain boundaries and extend the conclusion to the full upper half-plane.
+\end{proof}
+
+The normalization $1/4$ in \eqref{eq:analysis-spatial-kernel} fixes the entire chain of constants: orbit mass $\pi/(\sigma-1)$, constant kernel $3/(\sigma-1)$, threshold correction $6$, and energy rank correction $12$.
+
+\subsection{Transferring positivity to energy}
+
+The relation between the spatial kernel and the energy completion is an ordinary Fourier--Laplace identity with the \emph{same} continuation parameter $\sigma$.
+Writing $w=x'+iy'$, its convergent-region form is
+\begin{equation}
+  K_\sigma(z,w)
+   =\frac{2^{2\sigma-1}\pi^{2\sigma}}{\Gamma(\sigma)^2}
+      (y')^\sigma\sum_J e^{-2\pi iJx'}
+       \int_{|J|}^\infty(E^2-J^2)^{\sigma-1}
+          e^{-2\pi Ey'}P_{E,J}(z;\sigma)\,\mathrm{d}E.
+  \label{eq:analysis-spatial-energy}
+\end{equation}
+Two Gamma integrals determine its prefactor, which equals one at $\sigma=1/2$.
+Thus its threshold energy measure is precisely \eqref{eq:repair-reference-measure}.
+Changing the continuation parameter on one side would destroy this normalization.
+
+\begin{lemma}[Energy positivity]
+  \leanok
+  \label{lem:analysis-energy-positive}
+  \lean{ConjectureD.Analytic.SpatialPoint.weightedThresholdValue_sourceHeight_eq_reference_point,ConjectureD.Analytic.SpatialPoint.spatialLaplacePairing_eq_laplaceEnergyPairing,ConjectureD.Analytic.identityPlusCorrectedKernelQuadratic_nonneg,ConjectureD.Analytic.isPositive_correctedLowBandIdentityPlus}
+  \uses{lem:analysis-spatial-positive,lem:analysis-kernel-bound}
+  The operator $I+\mathcal{R}_B$ is bounded, self-adjoint, and positive on $H_B$.
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  Divide the spatial kernel by the two factors $\sqrt{y}$ and $\sqrt{y'}$.
+  Perform Fourier projection in the two horizontal coordinates and take the difference of adjacent heights
+  \[
+    y_k=\frac{k+1}{2\pi},\qquad y_{k+1}=\frac{k+2}{2\pi}.
+  \]
+  In energy variables this gives the tests
+  \[
+    \phi_k(E)=e^{-(k+1)E}(1-e^{-E}).
+  \]
+  Their zero at $E=0$ regularizes the scalar reference measure and cancels the threshold atom.
+  The common-parameter identity \eqref{eq:analysis-spatial-energy}, continued after taking these differences, identifies the resulting matrix entries with
+  \[
+    \begin{aligned}
+    &\delta_{jJ}\int\phi_k(E)\phi_l(E)\,\mathrm{d}\omega_j(E)\\
+    &\hspace{1em}+\iint\phi_k(e)\mathcal{R}_{jJ}(e,E)\phi_l(E)
+       \,\mathrm{d}\omega_j(e)\,\mathrm{d}\omega_J(E).
+    \end{aligned}
+  \]
+  Positivity is preserved under these finite linear tests and Fourier integration.
+  For example, realize the positive spatial kernel as inner products of Hilbert-space vectors; integrating and subtracting those vectors leaves an ordinary Gram matrix.
+  The spatial constant $6$ contributes exactly the rank-one term $12\sqrt{e}\sqrt{E}$ in the scalar entry.
+
+  It remains to extend from these special tests to the desired functions.
+  For a finite set of spins, work temporarily in
+  \[
+    \bigoplus_J L^2\bigl((1+E)^4\,\mathrm{d}\omega_J(E)\bigr).
+  \]
+  The physical kernel bound and weighted Cauchy--Schwarz make the quadratic form continuous in this norm.
+  The tests are a fixed factor $\psi(E)=e^{-E}(1-e^{-E})$ times polynomials in $e^{-E}$.
+  The measure $\psi(E)^2(1+E)^4\mathrm{d}\omega_J(E)$ is finite both at the scalar origin and at infinity.
+  Under $t=e^{-E}$ it becomes a finite measure on a compact interval.
+  Density of continuous functions in $L^2$ for a finite Borel measure, followed by the Weierstrass approximation theorem, proves polynomial density there.
+  Multiplication by the nonzero factor $\psi$ transfers this density to the weighted energy space.
+  A low-band vector extended by zero lies in that space, so positivity extends to it.
+  Symmetry of the real kernel gives self-adjointness, while the same kernel bounds give boundedness.
+\end{proof}
+
+\subsection{Quantitative propagation and coercivity}
+
+Analytic continuation is often ill-conditioned: a function can be very small on one real interval without being comparably small on another.
+Here the additional control on a fixed complex disk supplies exactly the quantitative loss that the later construction can afford.
+
+\begin{lemma}[Fixed-disk propagation]
+  \leanok
+  \label{lem:analysis-propagation}
+  \lean{ConjectureD.Analytic.norm_le_sqrt_l2_of_fixed_disk}
+  If $F$ is holomorphic on $|z|<16384$, continuous on its closure, and $|F|\leq A$ there, then
+  \begin{equation}
+    \sup_{0\leq t\leq1}|F(t)|
+       \leq100\sqrt{A\delta},
+    \qquad
+    \delta=\left(\int_{\sqrt{2}}^{\sqrt{3}}|F(t)|^2\,\mathrm{d}t\right)^{1/2}.
+    \label{eq:analysis-propagation}
+  \end{equation}
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  Let $p_n$ be the degree-$n$ Taylor polynomial at zero.
+  Cauchy's coefficient estimate bounds its remainder on $[0,2]$ by $A/(64\cdot64^{2n})$.
+  Chebyshev extrapolation from $[\sqrt{2},\sqrt{3}]$ to $[0,1]$, combined with the polynomial $L^2$-to-supremum estimate on the observation interval, gives
+  \[
+    |p_n(t)|\leq32\cdot64^n
+       \|p_n\|_{L^2([\sqrt{2},\sqrt{3}])}.
+  \]
+  The harmless linear degree factor is absorbed into the base $64$.
+  Applying the Taylor remainder on both intervals gives, for every $n$,
+  \[
+    |F(t)|\leq32\cdot64^n\delta+A\,64^{-n}.
+  \]
+  If $\delta=0$, let $n\to\infty$.
+  Otherwise choose $64^n$ within a factor $64$ of $\sqrt{A/\delta}$; the two terms then have size at most a fixed multiple of $\sqrt{A\delta}$.
+  Together with the trivial bound $|F(t)|\leq A$ when $\delta\geq A$, this yields the stated constant.
+\end{proof}
+
+Apply the lemma to the low-band response of a unit vector $f\in H_B$.
+Its holomorphic extension in an output coordinate is
+\begin{equation}
+  F_j(z)=\sum_J\int Q^{\mathrm{hol}}_{jJ}(|j|+Bz^2,E)
+                  f_J(E)\,\mathrm{d}\omega_J(E)
+    +12\mathbf{1}_{j=0}\sqrt{B}\,z
+       \int\sqrt{E}f_0(E)\,\mathrm{d}\omega_0(E).
+  \label{eq:analysis-output-response}
+\end{equation}
+For real $t\geq0$, this is the physical response at $e=|j|+Bt^2$.
+The scalar rank term is linear in the complex variable $z$; no complex identity $\sqrt{z^2}=z$ is used.
+For $j=0$ use $F_0(z)/z$, with its removable value at zero.
+The stronger scalar vanishing in \eqref{eq:analysis-physical-bound} makes this normalization analytic.
+
+The entire series gives a bound $e^{CB}$ on the fixed propagation disk for these functions.
+On $[\sqrt{2},\sqrt{3}]$, their output energies lie above $B$ and below $4B$.
+The enlarged positive operator therefore bounds the observation norm by a polynomial factor times $\sqrt{q}$, where $q=\langle f,(I+\mathcal{R}_B)f\rangle$.
+After propagation, the scalar division by $z$ is undone before integration against $\mathrm{d}e/e$; this avoids a false divergent endpoint integral.
+For nonzero spins, the substitution $e=|j|+Bt^2$ makes the square-root edge weight regular.
+Summing over $O(B)$ spins gives
+\[
+  \|\mathcal{R}_Bf\|^2\leq e^{CB}\sqrt{q}.
+\]
+The positive-operator inequality $\|(I+\mathcal{R}_B)f\|^2\leq\|I+\mathcal{R}_B\|q$, together with $f=(I+\mathcal{R}_B)f-\mathcal{R}_Bf$, now gives $q\geq e^{-CB}$.
+This is the coercivity estimate in Lemma~\ref{lem:repair-inverse}.
+
+For clarity, the functional-analytic inverse step is elementary once coercivity is available.
+If a bounded self-adjoint operator $P$ satisfies $\langle f,Pf\rangle\geq m\|f\|^2$ with $m>0$, Cauchy--Schwarz gives $\|Pf\|\geq m\|f\|$.
+It is injective and its range is closed.
+Its orthogonal complement is $\ker P^*=\ker P=0$, so the range is also dense and hence is the whole space.
+Therefore $P^{-1}$ exists and has norm at most $m^{-1}$.
+
+\subsection{The scalar response and its ordinary mass}
+
+The same analytic argument supplies the continuous scalar correction.
+For complex $z$, its column has entries
+\[
+  Q^{\mathrm{hol}}_{j0}(e,Bz^2)
+     +12\mathbf{1}_{j=0}\sqrt{e}\sqrt{B}\,z.
+\]
+Apply $(I+\mathcal{R}_B)^{-1}$ to this entire $H_B$-valued column.
+To evaluate its threshold mass, use the identity
+\[
+  (I+\mathcal{R}_B)^{-1}r
+       =r-\mathcal{R}_B(I+\mathcal{R}_B)^{-1}r.
+\]
+The first term is entire in ordinary $L^1(\mathrm{d}\omega)$; the second is entire there because smoothing is a bounded map from $H_B$ to $L^1$.
+The mass functional is bounded on this latter space, and the finite divisor weights cause no difficulty.
+This proves the entire continuation of $\zeta_B(Bz^2)$ used in Lemma~\ref{lem:repair-anchor}.
+
+At $z=0$ the column vanishes, so the continued response is $-1$.
+Its disk bound is $e^{CB}$.
+Equation \eqref{eq:analysis-propagation} at zero therefore forces an observation norm at least $e^{-CB}$.
+Since $\mathrm{d}E/E=2\,\mathrm{d}t/t$ on $E=Bt^2$, and $t$ stays between $\sqrt{2}$ and $\sqrt{3}$, this is precisely the lower bound for $I_B$, up to a change of the universal constant.
+The nonvanishing is thus quantitative and uses the same scalar normalization as the original completion.
+
+\subsection{Entire input dependence and the exterior estimate}
+
+To justify the sharp growth factor in Lemma~\ref{lem:repair-exterior}, keep the output $(e,j)$ physical and complexify the input coordinate by $E=|J|+z^2$.
+For the scalar rank term use $12\mathbf{1}_{j=J=0}\sqrt{e}\,z$.
+The entire cosine factors in \eqref{eq:analysis-entire-kernel} have growth governed by $|\operatorname{Im}z|$.
+More explicitly, for $a\geq0$,
+\[
+  |\operatorname{Im}\sqrt{z^2+a}|\leq|\operatorname{Im}z|,
+\]
+where the absolute value makes the statement independent of the sign of a square root.
+It follows either by writing $z=u+iv$ and squaring the real and imaginary parts, or from the elementary formula for the modulus of a square root.
+Together with $|\cos w|\leq e^{|\operatorname{Im}w|}$ and
+\[
+  \sqrt{e+j}+\sqrt{e-j}\leq2\sqrt{e},
+\]
+this bounds the product of cosine factors by
+\[
+  \exp\bigl(4\pi|\operatorname{Im}z|\sqrt{e}/\ell\bigr).
+\]
+Keeping the product-minus-one intact again supplies the summable $\ell^{-2}$ factor.
+On a disk $|z-x_*|\leq r$ with real center $x_*$, we have $|z|\leq|x_*|+r$ and $|\operatorname{Im}z|\leq r$.
+The corrected input column is therefore bounded by
+\[
+  C\bigl(1+|J|+(|x_*|+r)^2\bigr)(e+2\sqrt{e})e^{4\pi r\sqrt{e}}.
+\]
+
+The exterior repair kernel has three terms, as described in the proof of Lemma~\ref{lem:repair-exterior}.
+Applying the low-band inverse to the input column multiplies its bound by at most $e^{CB}$.
+Pairing the result with an exterior row costs a polynomial in $B$ and $e$ by \eqref{eq:analysis-physical-bound}.
+Taking its threshold mass uses ordinary $L^1$ smoothing and has the same exponential cost in $B$.
+Finally, the complete exterior numerator of $\mathcal{C}[\theta_B]$ is bounded by $e\,e^{CB}$ for $e\geq B$; this includes the direct high-band density.
+All polynomial factors in $B\geq1$ can be absorbed into one universal $e^{CB}$.
+This gives the majorant used in \eqref{eq:repair-exterior-estimate} directly on that disk.
+
+The remaining moment argument is Cauchy's estimate applied to an actual ordinary signed integral.
+If an entire function is bounded by $M$ on the disk of radius $r$ about $x_*$, its degree-$k$ Taylor remainder on $|x-x_*|\leq d/2<r$ is at most
+\[
+  M\frac{(d/(2r))^{k+1}}{1-d/(2r)}.
+\]
+The matched moments annihilate the Taylor polynomial exactly.
+The remainder is integrated against $|\nu_J|$, so no positivity of the signed error is required.
+This proves the exterior estimate with the original total variation of the input and completes the analytic justification of local repair.

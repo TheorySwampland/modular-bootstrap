@@ -1,0 +1,310 @@
+\section{离散极限及其配分函数}
+\label{sec:limit}
+
+有限构造产生了两个彼此关联的对象：一份不断增长的永久原子列表，以及一列完整的模不变函数。
+我们必须证明，二者的极限描述的是同一个配分函数。
+仅有局部有限性，还不足以保证配分和收敛；仅证明一个辅助极限具有模不变性，也还不够，除非进一步证明这个极限就是所构造原子的特征标之和。
+热包络界将补上这两个环节。
+
+\subsection{局部有限的单位权重节点能谱}
+
+保留构造中生成的每个节点的每次出现。
+所得列表包括标记态 $(\delta,0)$、一个有限的初始块，以及每层 $m\geq T$ 所产生的一个有限块。
+第 $m$ 层产生的每个节点都满足
+\begin{equation}
+  m\leq E<m+2,
+  \qquad E>b\geq\delta,
+  \qquad |J|\leq E.
+  \label{eq:permanent-node-geometry}
+\end{equation}
+即使坐标相同，也先将它们保留为各自独立的单位贡献，到最后再合并。
+
+\begin{lemma}[永久保留的能谱]
+  \label{lem:permanent-spectrum}
+  \lean{ConjectureD.Construction.PermanentSpectrumData.energy_sublevel_finite,ConjectureD.Construction.PermanentSpectrumData.multiplicity_pos,ConjectureD.Construction.PermanentSpectrumData.hasGap,ConjectureD.Construction.RealTailLocalData.permanentSpectrumData_permanentAtomList}
+  \uses{lem:finite-stage-invariant}
+  \leanok
+  永久保留的单位权重节点组成一个可数、局部有限的能谱。
+  将共形权相同的节点合并，得到正整数重数。
+  每个非真空态的标度维数都至少为 $a+\delta$，且标记态恰好达到这个值。
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  固定能量上界 $W$。
+  根据式~\eqref{eq:permanent-node-geometry}，若某一层产生了能量低于 $W$ 的节点，则这一层必须满足 $m\leq W$。
+  这样的层只有有限个，每一层的节点也只有有限个，再加上有限的初始块和标记态。
+  因而，低于 $W$ 的节点出现次数总共只有有限次。
+
+  对每个节点，定义其共形权为
+  \begin{equation}
+    h=\frac{a+E+J}{2},
+    \qquad \bar h=\frac{a+E-J}{2}.
+    \label{eq:node-conformal-weight}
+  \end{equation}
+  自旋为 $h-\bar h=J\in\mathbb Z$，物理锥条件则给出 $h,\bar h\geq a/2>0$。
+  对于任意固定的一对 $(h,\bar h)$，局部有限性保证该节点的出现次数有限；这个次数就是它的正整数重数。
+  由于 $h+\bar h=a+E$，且所有节点都满足 $E\geq\delta$，所以每个非真空态的标度维数至少为 $a+\delta$。
+  保留下来的节点 $(\delta,0)$ 达到这个下界。
+\end{proof}
+
+\begin{lemma}[孤立的单位重数标记态]
+  \label{lem:family-unit-marker}
+  \lean{ConjectureD.Construction.realInitialRepairState_node_position_strict,ConjectureD.Construction.RealTailLocalData.scheduledAbsoluteLayerBlock_strict,ConjectureD.Construction.PermanentSpectrumData.hasUnitScalarGap,ConjectureD.nodeSpectrum_hasUnitScalarGap}
+  \uses{lem:quad-unit-nodes,lem:permanent-spectrum}
+  \leanok
+  上述永久能谱的最低初级态唯一，且满足
+  \begin{equation}
+    (h,\bar h)=\left(\frac{a+\delta}{2},\frac{a+\delta}{2}\right),
+    \qquad d_{h,\bar h}=1,
+    \qquad \Delta_1=a+\delta.
+    \label{eq:family-unit-first-state}
+  \end{equation}
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  初始区间从 $\max(b,|J|)$ 开始，而参数选择保证 $T>b$。
+  引理~\ref{lem:quad-unit-nodes} 给出平方根坐标下严格位于区间内部的节点。
+  由于 $E=|J|+x^2$ 在 $x\geq0$ 上严格递增，每个初始节点都满足 $E>\max(b,|J|)\geq\delta$。
+  每个尾部节点都满足 $E\geq m\geq T>b\geq\delta$。
+  因此，平移能量 $\delta$ 处只有标记态这一次节点出现。
+
+  局部有限性保证每对共形权处的节点出现次数有限，这个次数正是特征标之和中的实际重数。
+  若某次节点出现与标记态有相同的共形权，它的能量和自旋也必然相同，因此它只能是标记态本身。
+  所以，这组共形权所对应的节点恰好只有一个。
+  同样的严格不等式排除了其他共形权达到最低标度维数的可能。
+  这样就直接证明了最低态的唯一性和单位重数，无须在节点合并后另行施加这两个条件。
+\end{proof}
+
+严格位于区间内部，是将“达到下界”加强为上述结论的关键。
+求积证明中的中点分位数参数严格介于零和一之间，因此实际的节点构造已经具备所需的严格性，无须扰动已完成矩匹配的节点。
+
+当 $\delta=0$ 时，这个标量的共形权为 $h=\bar h=a/2>0$，圆柱能量为 $-1/12$。
+它不同于共形权为 $(0,0)$ 的真空。
+因此，参考谱给出的阈值原子正是所需非真空谱的一部分。
+
+\subsection{原子的热估计}
+
+对每个自旋扇区，引入正测度
+\begin{equation}
+  d\Lambda_{a,J}(E)
+  =\bigl(q^{(1)}_{a,J}(E)+H_a(E)\bigr)
+    \mathbf{1}_{E\geq\max(T,|J|)}\,d\omega_J(E).
+  \label{eq:thermal-envelope-measure}
+\end{equation}
+它控制所有尚未处理的连续谱的绝对值。
+它起到类似态密度上界（density-of-states bound）的作用：不依赖于构造进行到哪个阶段，且仅按 $\sqrt E$ 的指数增长，因此任意正参数的玻尔兹曼权重都能压过这种增长。
+
+\begin{lemma}[热包络积分有限]
+  \label{lem:thermal-envelope}
+  \lean{ConjectureD.Construction.summable_integral_thermal_tailEnvelopeMeasure,ConjectureD.Construction.tailEnvelopeNumerator_le_exp}
+  \uses{lem:initial-vacuum}
+  \leanok
+  固定 $a\geq100$、$T\geq1$，则对每个 $t>0$ 都有
+  \begin{equation}
+    \sum_{J\in\mathbb Z}\int e^{-tE}\,d\Lambda_{a,J}(E)<\infty.
+    \label{eq:thermal-envelope-finite}
+  \end{equation}
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  真空主项的上界给出
+  \begin{equation}
+    0\leq q^{(1)}_{a,J}(E)+H_a(E)
+    \leq3\exp(4\pi\sqrt{aE})
+    \qquad(E\geq|J|).
+  \end{equation}
+  配方可得
+  \begin{equation}
+    4\pi\sqrt{aE}-tE
+    \leq\frac{8\pi^2a}{t}-\frac{tE}{2}.
+  \end{equation}
+  包络的支集位于 $E\geq T\geq1$，所以其热积分至多为一个依赖于 $a,t$ 的常数乘以
+  \begin{equation}
+    \int_{|J|}^{\infty}\frac{E e^{-tE/2}}{\sqrt{E^2-J^2}}\,dE.
+  \end{equation}
+  令 $u=\sqrt{E^2-J^2}$。
+  因子 $E/\sqrt{E^2-J^2}$ 恰好是这一换元的雅可比因子，因而积分变为
+  \begin{equation}
+    \int_0^{\infty}\exp\left(-\frac{t}{2}\sqrt{u^2+J^2}\right)\,du
+    \leq\frac{2\sqrt2}{t}\exp\left(-\frac{t|J|}{2\sqrt2}\right),
+  \end{equation}
+  其中使用了 $\sqrt{u^2+J^2}\geq(u+|J|)/\sqrt2$。
+  对整数自旋求和后得到一个几何级数。
+  这也直接说明，固定自旋扇区边界处的可积奇点不会引起热发散。
+\end{proof}
+
+\begin{lemma}[永久节点的热可求和性]
+  \label{lem:thermal-node-sum}
+  \lean{ConjectureD.Construction.TailCell.thermal_node_sum_le_of_envelope,ConjectureD.Construction.RealTailLocalData.permanentSpectrumData_thermal_summable}
+  \uses{lem:finite-stage-invariant,lem:thermal-envelope}
+  \leanok
+  对每个 $t>0$，将永久保留的节点逐次计数，有
+  \begin{equation}
+    \sum_i e^{-tE_i}<\infty.
+    \label{eq:node-thermal-sum}
+  \end{equation}
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  考察一个尾部区间 $(L,V)$、该区间当前的符号连续谱 $\mu$，以及替换得到的 $N$ 个单位原子 $E_i\in[L,V]$。
+  总质量恒等式与包络界给出
+  \begin{equation}
+    N=\mu((L,V))\leq\Lambda_{a,J}((L,V)).
+  \end{equation}
+  由于 $V-L\leq1$，
+  \begin{equation}
+    \begin{aligned}
+    \sum_{i=1}^{N}e^{-tE_i}
+    &\leq N e^{-tL}\\
+    &\leq e^t\int_{(L,V)}e^{-tE}\,d\Lambda_{a,J}(E).
+    \end{aligned}
+    \label{eq:thermal-cell-nodes}
+  \end{equation}
+  最后一步使用了整个区间内都成立的不等式 $e^{-tL}\leq e^t e^{-tE}$。
+  这个论证用到的是总质量为正整数，并不要求 $\mu$ 逐点为正。
+
+  在每个自旋扇区内，下一个区间的左端点就是当前区间的右端点，因此相继处理的区间内部互不相交。
+  包络测度在共享端点处的质量为零。
+  因此，将式~\eqref{eq:thermal-cell-nodes} 对所有区间和所有自旋求和，所得结果至多为式~\eqref{eq:thermal-envelope-finite} 的 $e^t$ 倍。
+  标记态和有限的初始块只会再贡献一个有限量。
+\end{proof}
+
+同样的比较也控制了一个区间的符号测度残差：
+\begin{equation}
+  \int e^{-tE}\,d|Q-\mu|(E)
+  \leq(1+e^t)\int_{(L,V)}e^{-tE}\,d\Lambda_{a,J}(E).
+  \label{eq:thermal-cell-residual}
+\end{equation}
+所以，直接替换产生的残差也满足热可求和性。
+不过，为了证明模不变性，我们仍将每个完整修正作为整体，并使用有限阶段的精确谱恒等式。
+
+\subsection{确定模不变函数的极限}
+
+写成 $\tau=x+iy$，其中 $y>0$。
+令 $F_m$ 为第 $m$ 层开始时完整的约化模不变函数，令 $P_m$ 包含真空以及该阶段已有的所有永久原子。
+有限阶段的谱恒等式给出精确分解
+\begin{equation}
+  F_m(\tau)
+  =P_m(\tau)
+   +\sqrt y\sum_{J\in\mathbb Z}e^{2\pi iJx}
+       \int e^{-2\pi yE}q_{m,J}(E)\,d\omega_J(E).
+  \label{eq:finite-output-decomposition}
+\end{equation}
+这里，$P_m$ 中的真空贡献为 $\sqrt y\,e^{2\pi ay}|1-e^{2\pi i\tau}|^2$，每个保留的非真空单位节点贡献 $\sqrt y\,e^{-2\pi yE_i+2\pi iJ_i x}$。
+这个公式使用的正是同一有限构造中实际产生的原子列表，并没有另行选取一份谱近似。
+
+\begin{lemma}[完整模不变函数收敛到特征标分子]
+  \label{lem:modular-limit}
+  \lean{ConjectureD.Construction.PermanentSpectrumData.referenceState_seed_eq_prefix_add_tail,ConjectureD.Construction.PermanentSpectrumData.referenceState_remainder_norm_le,ConjectureD.Construction.PermanentSpectrumData.tendsto_reducedNumerator_of_referenceState,ConjectureD.reducedNumerator_nodeSpectrum_eq_pointSeed_tsum}
+  \uses{lem:finite-stage-invariant,lem:permanent-spectrum,lem:thermal-node-sum,lem:thermal-envelope}
+  \leanok
+  在每个 $\tau\in\mathbb H$ 处，有限阶段的完整函数收敛到
+  \begin{equation}
+    F(\tau)
+    =\sqrt y\left(
+       e^{2\pi ay}|1-e^{2\pi i\tau}|^2
+       +\sum_i e^{-2\pi yE_i+2\pi iJ_i x}
+      \right).
+    \label{eq:limiting-reduced-numerator}
+  \end{equation}
+  这正是永久能谱的约化特征标分子，其中重合节点按其整数重数计数。
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  热可求和性保证式~\eqref{eq:limiting-reduced-numerator} 中的单位节点级数绝对收敛，因此其有限永久原子前缀 $P_m$ 也收敛。
+  另一方面，端点不变量使 $q_{m,J}$ 在能量 $m$ 以下消失。
+  因此，包络界将式~\eqref{eq:finite-output-decomposition} 中的余项控制为
+  \begin{equation}
+    |F_m(\tau)-P_m(\tau)|
+    \leq\sqrt y\sum_{J\in\mathbb Z}
+      \int_{E\geq m}e^{-2\pi yE}\,d\Lambda_{a,J}(E).
+    \label{eq:vanishing-continuum-tail}
+  \end{equation}
+  右侧趋于零，因为它是引理~\ref{lem:thermal-envelope} 中有限正热积分的尾部。
+  所以，$F_m$ 收敛到所述的节点之和。
+  局部有限性保证每个重复坐标的重数有限，而绝对收敛性允许按照这些坐标重新组合求和。
+  代入式~\eqref{eq:node-conformal-weight} 后，每一项就对应于其 Virasoro 特征标的分子。
+\end{proof}
+
+这个证明直接使用有限阶段的谱恒等式，以及不断向高能移动的剩余连续谱。
+它无须另外对各个 Poincar\'e 种子求无穷和，也无须将阈值项和锚定项拆开后分别求和。
+这些部分之间的相消可能是完整模不变修正不可缺少的一环。
+
+\subsection{模不变性与可达到的谱隙}
+
+\begin{theorem}[所构造的能谱]
+  \label{thm:constructed-spectrum}
+  \lean{ConjectureD.Construction.RealTailLocalData.permanentSpectrumData_pureAdmissible_and_hasUnitScalarGap,ConjectureD.partitionFunction_modular_of_pointwise_limit}
+  \uses{lem:parameter-choice,lem:permanent-spectrum,lem:family-unit-marker,lem:thermal-node-sum,lem:modular-limit}
+  \leanok
+  对于引理~\ref{lem:parameter-choice} 给出的实参数，永久能谱在 $c=12a+1$ 处定义了一个满足纯谱容许性条件的环面特征标配分函数。
+  其非真空态重数都是正整数，能谱局部有限，且最低初级态是唯一的单位重数标量，其标度维数为
+  \begin{equation}
+    \Delta_1=a+\delta.
+    \label{eq:attained-marker-gap}
+  \end{equation}
+  每个非真空初级态（primary）都满足 $h,\bar h\geq a/2>0$。
+\end{theorem}
+
+\begin{proof}
+  \leanok
+  每个 $F_m$ 都是完整模不变函数的有限和，因此在 $S:\tau\mapsto-1/\tau$ 和 $T:\tau\mapsto\tau+1$ 下不变。
+  引理~\ref{lem:modular-limit} 既适用于 $\tau$，也适用于这两个变换后的点。
+  因此，在 $F_m(S\tau)=F_m(\tau)$ 和 $F_m(T\tau)=F_m(\tau)$ 中取极限，就得到 $F$ 满足的相同恒等式。
+
+  永久能谱实际对应的特征标配分函数为
+  \begin{equation}
+    Z(\tau)=\frac{F(\tau)}{\sqrt y\,|\eta(\tau)|^2}.
+    \label{eq:final-partition-function}
+  \end{equation}
+  Dedekind eta 函数在上半平面内处处非零。
+  它的变换律说明 $\sqrt y\,|\eta(\tau)|^2$ 在 $S$ 和 $T$ 下都不变，因此 $Z$ 具有模不变性。
+  热可求和性证明了它的非真空特征标之和在每个 $y>0$ 处收敛。
+  有限阶段的构造始终保留系数为一的真空。
+  它保留唯一的标记态，包括 $\delta=0$ 时的非真空阈值原子，且没有引入其他阈值贡献。
+  局部有限性、整数重数、$h,\bar h$ 的下界，以及可达到的谱隙，都由引理~\ref{lem:permanent-spectrum} 给出。
+  引理~\ref{lem:family-unit-marker} 保证最低标量的唯一性和单位重数。
+\end{proof}
+
+\subsection{两类谱族及其极限}
+
+\begin{proof}[定理~\ref{thm:gap-families} 的证明]
+  \proves{thm:gap-families}
+  \lean{ConjectureD.gap_families,ConjectureD.proportionalGapFamilyExists,ConjectureD.fixedGapFamilyExists,ConjectureD.exists_gapFamily_of_eventually_realizesGap,ConjectureD.tendsto_proportionalGap_dimension_ratio,ConjectureD.tendsto_fixedGap_ratio_zero}
+  \uses{lem:parameter-choice,thm:constructed-spectrum}
+  \leanok
+  常数 $R,s$ 和 $\kappa_0=1/(4Rs^2)$ 在选择谱族参数之前就已固定。
+  首先，固定任意实数 $0<\kappa<\kappa_0$，令 $b_K=\kappa a_K$、$\delta_K=b_K$。
+  引理~\ref{lem:parameter-choice} 保证所需估计对所有 $K\geq K_0(\kappa)$ 都成立，定理~\ref{thm:constructed-spectrum} 则在每个这样的指标处给出一个满足纯谱容许性条件的能谱。
+  其最低初级态唯一，重数为一，标度维数为 $(1+\kappa)a_K$。
+  对门槛之后的每个指标，选取一个这样的能谱。
+  有限个初始指标可以任意补齐，因为最终成立的容许性和极限都不依赖于这个有限前缀。
+  最低标度维数的精确表达式给出
+  \begin{equation}
+    \frac{\Delta_1}{c_K}
+      =\frac{(1+\kappa)a_K}{12a_K+1}
+      =\frac{1+\kappa}{12+1/a_K}
+      \longrightarrow\frac{1+\kappa}{12}>\frac1{12}.
+    \label{eq:family-proportional-limit}
+  \end{equation}
+  这里 $a_K=100K/31\to\infty$，而实际达到的最小值等于定义 $\Delta_1$ 的下确界。
+
+  对于第二类谱族，固定任意实数 $\delta\geq0$。
+  一次性选定辅助比值 $\kappa=\kappa_0/2$，并保留随中心荷增长的清空截断 $b_K=\kappa a_K$。
+  将中心荷门槛提高到足以保证 $b_K\geq\delta$。
+  同一个参数引理此时适用于恒定的标记态能量 $\delta$，而定理~\ref{thm:constructed-spectrum} 在此后的每个 $K$ 处都给出所需的能谱。
+  其最低平移能量恰好为 $\delta$，因此
+  \begin{equation}
+    E_1=\Delta_1-a_K=\delta\longrightarrow\delta,
+    \qquad \frac{E_1}{a_K}=\frac{\delta}{a_K}\longrightarrow0.
+    \label{eq:family-fixed-limit}
+  \end{equation}
+  这包含 $\delta=0$ 的情形：参考谱直接构造阈值处的标记态，之后的每次修正都保留它。
+  两类谱族中的所有能谱都具有指定的中心荷 $c_K=12(100K/31)+1$；取整只作用于矩的阶数和层指标。
+  因此，两个结论对每个充分大的整数 $K$ 都成立，无须选取满足整除条件的子序列。
+\end{proof}

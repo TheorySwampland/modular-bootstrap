@@ -1,0 +1,146 @@
+\section{逐层替换连续谱}
+\label{sec:iteration}
+
+固定 $0<\kappa<\kappa_0$，按照引理~\ref{lem:parameter-choice} 取充分大的 $K$，并令 $a=a_K$、$b=\kappa a$。
+任选标记态能量 $0\leq\delta\leq b$。
+初始构造留下有限多个永久保留的原子，以及一份在所有尚未处理的区域内都满足估计的连续谱。
+现在，我们通过一系列有限步操作移除这份连续谱。
+操作次序的安排保证：每个有界能量区域最终都会处理完毕，而累积的外部误差始终不超过前面预留的余量。
+
+\subsection{有限阶段需要保留的数据}
+
+对每个自旋扇区，用 $\ell_J$ 表示连续谱已被移除到的能量位置。
+在尾部构造开始时，
+\begin{equation}
+  \ell_J=
+  \begin{cases}
+    V_J,& |J|\leq T,\\
+    |J|,& |J|>T.
+  \end{cases}
+  \label{eq:initial-front}
+\end{equation}
+由于 $V_J\geq U\geq16T$，每一行都满足 $\ell_J\geq\max(T,|J|)$。
+位于 $(\delta,0)$ 的标记态单独保留，不并入任何连续谱密度；$\delta=0$ 时也如此。
+其余原子作为单位贡献组成的有限列表保存，允许列表中出现重复项。
+
+有限阶段的模不变函数由参考函数加上所有已完成的完整修正组成。
+它的非真空谱恰好由保留的原子和当前的普通连续谱 $q_J(E)\,d\omega_J(E)$ 构成。
+真空项保持不变。
+当 $\delta=0$ 时，标记态就是非真空阈值处的单位原子；否则不存在阈值原子。
+此后的每个残差总质量都为零，因此相应修正不会引入额外的阈值贡献。
+连续谱在 $|J|\leq E<\ell_J$ 上消失。
+因为 $d\omega_J$ 不含原子，在进行估计时，可以将密度在个别端点处的取值选为与上述说法一致。
+
+我们只在 $E\geq\ell_J$ 上施加所需的误差界：
+\begin{equation}
+  |q_J(E)-q^{(1)}_{a,J}(E)|\leq H_a(E).
+  \label{eq:unprocessed-envelope}
+\end{equation}
+在 $\ell_J$ 以下，我们要求连续谱为零，因此不适合再与很大的真空密度作比较。
+在归纳过程中，必须始终区分这两个区域。
+
+\subsection{单次操作与一个有限层}
+
+对于每个整数 $m\geq T$，第 $m$ 层按以下次序访问各个自旋扇区：
+\begin{equation}
+  -m,-m,\; -m+1,-m+1,\;\ldots,\;m,m.
+  \label{eq:layer-schedule}
+\end{equation}
+因此，每一行都有两次连续向前推进的机会，整层恰好包含 $4m+2$ 个操作位置。
+轮到自旋扇区 $J$ 时，若 $\ell_J\geq m+1$，就保持当前状态不变。
+否则，令 $L=\ell_J$。
+归纳假设给出 $m\leq L<m+1$，因此尾部区间的构造给出 $V\in[L+1/2,L+1]$ 以及一个由单位权重节点组成的测度
+\begin{equation}
+  Q=\sum_{i=1}^{N}\delta_{(E_i,J)},
+  \qquad E_i\in[L,V],
+\end{equation}
+它与开区间 $(L,V)$ 上的当前连续谱匹配到式~\eqref{eq:family-tail-degree} 中的 $k_m$ 阶矩。
+实数中心荷参数通过 $\lceil a\rceil$ 进入这个整数阶数；取整并不改变 $a$、$b$ 或 $\delta$。
+相应的残差与更新为
+\begin{equation}
+  \nu=Q-q_J(E)\mathbf{1}_{(L,V)}(E)\,d\omega_J(E),
+  \qquad
+  F_{\mathrm{new}}=F_{\mathrm{old}}+\mathcal D_{B_m}[\nu],
+  \qquad \ell_J\leftarrow V.
+  \label{eq:actual-tail-update}
+\end{equation}
+这个公式中的 $\nu$ 包含其所在的固定自旋扇区信息。
+其他所有自旋扇区的端点保持不变。
+
+引理~\ref{lem:repair-local} 说明，修正在 $B_m$ 以下的完整谱输出就是 $\nu$ 本身。
+因此，式~\eqref{eq:actual-tail-update} 已经将该区间内的连续谱替换为 $Q$。
+无须再额外加入一份 $\nu$。
+在 $B_m$ 以上，唯一的变化是连续的外部响应，其大小由式~\eqref{eq:slot-budget} 控制。
+这样，操作的两个部分就包含在同一个模不变函数中。
+
+已有的每个原子都受到保护。
+初始原子的能量至多为 $U+1$；之前各个尾部层产生的原子能量低于 $m+2$；本层新产生的原子能量也低于 $m+2$。
+标记态位于 $\delta\leq b<T\leq m$。
+它们都位于 $B_m=U+m+4$ 以下。
+此外，式~\eqref{eq:actual-tail-update} 中的减法只作用于连续谱，因此，即使已有原子恰好位于两个区间共享的端点，也不会受到影响。
+同一个截断还保护了所有已清空连续谱的区域：在整层操作过程中，始终有
+\begin{equation}
+  \ell_j\leq\max\bigl(U+1,m+2,|j|\bigr).
+  \label{eq:front-upper}
+\end{equation}
+若 $|j|<B_m$，则已清空的整个物理区域都位于 $B_m$ 以下。
+若 $|j|\geq B_m$，则这一行在其物理阈值以上不存在需要保护的非空已清空区间。
+
+\subsection{完成归纳}
+
+\begin{lemma}[有限阶段的归纳不变量]
+  \label{lem:finite-stage-invariant}
+  \lean{ConjectureD.Construction.RealTailLocalData.state_spec,ConjectureD.Construction.RealTailLocalData.partialState_error_le,ConjectureD.Construction.RealTailLocalData.state_frontInvariant}
+  \uses{lem:parameter-choice,lem:tail-cell-budget,lem:repair-local}
+  \leanok
+  每个预定的有限层都有良好的定义。
+  在第 $m$ 层开始时，当前端点满足 $\ell_J\geq\max(m,|J|)$。
+  当前模不变函数的非真空谱恰好由保留的单位原子和当前连续谱组成；真空和标记态保持不变，且不会产生额外的阈值项。
+  连续谱在端点以下消失，并在端点以上满足式~\eqref{eq:unprocessed-envelope}。
+  完成这一层后，对每个 $J$ 都有 $\ell_J\geq\max(m+1,|J|)$。
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  初始构造保证这些结论在 $m=T$ 时成立，而且满足更强的误差界~\eqref{eq:initial-prepared-error}。
+  假设这些结论在某一层开始时成立，再沿该层的有限个操作位置依次证明。
+  对于实际执行替换的操作，有 $L\in[m,m+1)$ 且 $|J|\leq L$。
+  当前的包络界和局部可积性给出尾部区间定理所需的假设，因此存在所需的矩匹配区间。
+  每次更新都是一个有限的符号测度区间替换，加上一个热可积的外部响应，所以局部可积性得以保持。
+  低能带内的精确修正确保更新后的谱恒等式、连续谱清空条件以及已有原子的永久保留性质。
+
+  还需要证明用于选择下一个区间的包络界。
+  对于一次更新后仍未处理的能量，直接扣除区间连续谱的项在这里为零。
+  分子要么保持不变，要么只改变了外部响应这一项，因此它的绝对变化至多为 $\epsilon_mH_a(E)$。
+  端点只会向上移动，所以当前仍未处理的能量，在之前每个阶段也都未被处理。
+  因此，可以在同一个能量处，沿有限的操作历史将这些误差界相加。
+  即使将跳过的操作位置也计入误差预算，仍有
+  \begin{equation}
+    (4m+2)\epsilon_m
+    =\frac{1}{256(m+1)(m+2)}
+    =\frac{1}{256}\left(\frac{1}{m+1}-\frac{1}{m+2}\right).
+    \label{eq:layer-telescoping}
+  \end{equation}
+  因此，整个操作序列的任意有限前缀所用的误差预算都不超过 $1/256$。
+  加上初始的 $5/8$ 界，在未处理点处的误差至多为
+  \begin{equation}
+    \left(\frac{5}{8}+\frac{1}{256}\right)H_a(E)
+    =\frac{161}{256}H_a(E)<H_a(E).
+    \label{eq:closed-error-budget}
+  \end{equation}
+  这样就完成了对各个操作位置的归纳，无须借助无限极限的任何信息。
+
+  最后，每次实际执行替换时，该行至少向前推进 $1/2$。
+  从 $\ell_J\geq m$ 出发，两次操作要么使端点达到 $m+1$，要么第二次操作时发现第一次就已经达到该位置。
+  满足 $|J|>m$ 的行不会被访问，但由于自旋为整数，它们满足 $|J|\geq m+1$。
+  因此，每一行都满足第 $m+1$ 层所需的端点不变量。
+\end{proof}
+
+望远镜求和还给出了完成第 $m-1$ 层后的剩余误差预算：
+\begin{equation}
+  \sum_{r=m}^{\infty}(4r+2)\epsilon_r
+  =\frac{1}{256(m+1)}.
+  \label{eq:remaining-tail-budget}
+\end{equation}
+更关键的是，端点不变量表明：经过有限层后，任意固定的有界能量区间内都只剩下永久保留的原子。
+这个几何事实将确定极限能谱，而另外的热估计将保证其配分函数有意义。

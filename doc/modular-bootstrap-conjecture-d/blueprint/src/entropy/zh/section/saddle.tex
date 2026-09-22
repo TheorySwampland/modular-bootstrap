@@ -1,0 +1,224 @@
+\section{一致鞍点展开及其熵}
+\label{sec:entropy-saddle}
+
+谱的比较已将问题归结为显式的 BTZ 积分。
+其余的 $1/c$ 幂次来自逆温度在鞍点附近的涨落，以及平滑核和边界引力子行列式的导数。
+一个实的逆 Laplace 积分变量给出一个高斯因子 $c^{-1/2}$，因此产生熵修正 $-\tfrac12\log c$。
+
+\subsection{鞍点及其高斯尺度}
+
+记
+\begin{equation}
+  f_\lambda(z)=\lambda z+\frac{\pi^2}{3z},
+  \qquad A_\phi(z)=K_\phi(z)V(4\pi^2/z).
+  \label{eq:entropy-phase-amplitude}
+\end{equation}
+在 $E=\lambda c$ 处，\eqref{eq:entropy-btz-count} 的被积函数为 $e^{cf_\lambda(z)}A_\phi(z)$。
+令
+\begin{equation}
+  r=\sqrt{12\lambda},\qquad
+  \beta_* =\frac{2\pi}{r},\qquad
+  H=f_\lambda''(\beta_*)=\frac{r^3}{12\pi}.
+  \label{eq:entropy-saddle-data}
+\end{equation}
+驻点方程为 $f_\lambda'(\beta_*)=0$，且
+\begin{equation}
+  cf_\lambda(\beta_*)=\frac{\pi cr}{3}
+      =2\pi c\sqrt{\frac\lambda3}.
+  \label{eq:entropy-saddle-action}
+\end{equation}
+竖直方向是高斯衰减方向，因为对于有界的 $t$，
+\begin{equation}
+  c\bigl[f_\lambda(\beta_*+it/\sqrt c)-f_\lambda(\beta_*)\bigr]
+       =-\frac{Ht^2}{2}+O(c^{-1/2}|t|^3).
+  \label{eq:entropy-local-phase}
+\end{equation}
+因此，积分的主项为
+\begin{equation}
+  N_\phi^{\mathrm{BTZ}}(\lambda c)
+     \sim\frac{A_\phi(\beta_*)}{\sqrt{2\pi cH}}e^{\pi cr/3}
+     =\frac{\sqrt6\,A_\phi(\beta_*)}{\sqrt c\,r^{3/2}}e^{\pi cr/3}.
+  \label{eq:entropy-leading-count}
+\end{equation}
+在正实逆温度下，$K_\phi$ 和 $V$ 都为正。
+因此，当 $\lambda$ 处于正实轴上的固定紧区间内时，主项振幅既有上界，也有严格正的下界。
+这个事实将保证可以一致地取对数。
+
+\subsection{系数由有限算法确定}
+
+\begin{definition}[BTZ 计数与熵的系数]
+\label{def:entropy-coefficient}
+\lean{BTZEntropy.saddleCountCoefficient,BTZEntropy.entropyCoefficient,BTZEntropy.entropyCoefficient_one,BTZEntropy.entropyCoefficient_two_eq_count}
+\leanok
+令 $\varepsilon=c^{-1/2}$，并引入形式位移变量 $x$。
+将下列表达式只展开到所需的有限阶：
+\begin{equation}
+  A_\phi(\beta_*+\varepsilon x)
+  \exp\!\left(
+    \sum_{j\ge1}
+       \frac{(-1)^{j+2}\pi^2}{3\beta_*^{j+3}}
+          \varepsilon^j x^{j+2}\right).
+  \label{eq:entropy-formal-saddle}
+\end{equation}
+求和来自去掉常数项和二次项后的相位。
+沿虚位移方向应用归一化高斯泛函：
+\begin{equation}
+  \mathcal G_H(x^{2q})
+      =\frac{(-1)^q(2q)!}{2^q q!H^q},
+  \qquad \mathcal G_H(x^{2q+1})=0.
+  \label{eq:entropy-gaussian-functional}
+\end{equation}
+施加这个操作后，$\varepsilon^{2m}$ 的系数除以 $A_\phi(\beta_*)$，就定义为 $u_{m,\phi}(\lambda)$。
+特别地，$u_{0,\phi}=1$。
+定义
+\begin{equation}
+  \begin{aligned}
+  C_{0,\phi}(\lambda)&=\log A_\phi(\beta_*)-\frac12\log(2\pi H),\\
+  C_{m,\phi}(\lambda)&=[w^m]\log\!\left(1+\sum_{j\ge1}u_{j,\phi}(\lambda)w^j\right)
+       \quad(m\ge1).
+  \end{aligned}
+  \label{eq:entropy-coefficient-algorithm}
+\end{equation}
+方括号表示提取形式幂级数中相应项的系数。
+每个 $m$ 都只需用到有限项。
+\end{definition}
+
+\eqref{eq:entropy-gaussian-functional} 中的因子 $(-1)^q$ 记录了积分路径的虚方向：这里取的是 $(it)^{2q}$ 的高斯矩，而不是 $t^{2q}$ 的高斯矩。
+该算法在选定任何离散谱之前，就由显式振幅和相位确定各个系数。
+它只涉及有限步计算，不需要假定形式鞍点级数收敛。
+
+对于前几个熵修正项，算法给出
+\begin{equation}
+  \begin{aligned}
+  C_{0,\phi}(\lambda)
+     &=\frac12\log6-\frac32\log r
+       +\log K_\phi(\beta_*)+\log V(2\pi r),\\
+  C_{1,\phi}(\lambda)
+     &=-\frac{3\beta_*}{16\pi^2}
+       \left(3+12\beta_*\frac{A_\phi'(\beta_*)}{A_\phi(\beta_*)}
+                +4\beta_*^2\frac{A_\phi''(\beta_*)}{A_\phi(\beta_*)}\right),\\
+  C_{2,\phi}(\lambda)
+     &=u_{2,\phi}(\lambda)-\frac12u_{1,\phi}(\lambda)^2.
+  \end{aligned}
+  \label{eq:entropy-first-coefficient}
+\end{equation}
+其中 $C_{1,\phi}=u_{1,\phi}$。
+在这一阶上，振幅贡献其二阶导数，三次相位项与振幅的一阶导数耦合，四次相位项和三次相位项的平方则贡献其余部分。
+二次、四次和六次高斯矩确定了它们的符号与系数。
+
+常数项分离出三个效应：高斯归一化、所选的能量分辨率，以及边界引力子行列式。
+特别地，归一化条件 $\int\phi=1$ 固定了 $K_\phi(0)$，但并未固定 $K_\phi(\beta_*)$。
+因此，不同的平滑核虽然具有相同的 BTZ 主项，却可以有不同的常数项和更高阶熵系数。
+
+\subsection{为何余项一致地达到下一阶}
+
+仅在鞍点附近作形式 Taylor 展开还不够：积分路径的其余部分必须可积且可以忽略，积分后的 Taylor 余项也必须达到所声称的阶数。
+由于 $\beta_*$ 始终处于正实轴上的一个紧区间内，这两点都能得到一致控制。
+
+\begin{lemma}[一致的鞍点计数展开]
+\label{lem:entropy-saddle-expansion}
+\lean{BTZEntropy.complexAmplitude_contour_bound,BTZEntropy.actualRescaledSaddle_tail_uniform,BTZEntropy.uniform_localSaddleIntegral_taylor,BTZEntropy.uniformSaddleCountExpansion_btzCount}
+\leanok
+对每个固定的 $P\ge0$，有如下展开，且对 $\lambda\in[L,U]$ 一致成立：
+\begin{equation}
+  N_\phi^{\mathrm{BTZ}}(\lambda c)
+   =\frac{A_\phi(\beta_*)e^{\pi cr/3}}{\sqrt{2\pi cH}}
+      \left(\sum_{m=0}^{P}\frac{u_{m,\phi}(\lambda)}{c^m}
+                   +O(c^{-P-1})\right).
+  \label{eq:entropy-count-expansion}
+\end{equation}
+系数恰好是定义~\ref{def:entropy-coefficient} 中的系数。
+\end{lemma}
+
+\begin{proof}
+\leanok
+\uses{lem:entropy-reference-inversion,def:entropy-coefficient,eq:entropy-eta}
+先控制整条竖直积分路径。
+对于实数 $t$，相位实部的下降有精确表达式：
+\begin{equation}
+  \operatorname{Re}\bigl[f_\lambda(\beta_*+it)-f_\lambda(\beta_*)\bigr]
+     =-\frac{\pi^2t^2}{3\beta_*(\beta_*^2+t^2)}.
+  \label{eq:entropy-phase-loss}
+\end{equation}
+在原点附近，它的上界是一个负常数乘以 $t^2$；在任意固定邻域之外，它的上界是某个固定的负常数。
+后一个界对所取能量比区间一致成立。
+
+要使用这一点，需要给振幅找到可积的控制函数。
+若只用变换后乘积在 $\operatorname{Re}(4\pi^2/z)$ 处的值来估计，效果会很差，因为沿竖直积分路径远离实轴时，这个实部趋于零。
+因此，将 \eqref{eq:entropy-eta} 改写为
+\begin{equation}
+  V(4\pi^2/z)
+     =(1-e^{-4\pi^2/z})^2\frac{2\pi}{z}
+          e^{(z-4\pi^2/z)/12}G(z).
+  \label{eq:entropy-contour-determinant}
+\end{equation}
+在 $\operatorname{Re}z=\beta_*$ 上，普通后裔乘积满足 $|G(z)|\le G(\beta_*)$。
+当 $|\operatorname{Im}z|$ 很大时，每个扣除零范数态的因子都是 $O(|z|^{-1})$，而指数因子的模在该竖直带上有界。
+结合平滑核的变换，对于一个固定的 $\beta_{\min}>0$，得到
+\begin{equation}
+  |A_\phi(\beta_*+it)|\le\frac{C_{\phi,L,U}}{\beta_{\min}^2+t^2}.
+  \label{eq:entropy-amplitude-majorant}
+\end{equation}
+因此，在固定的小鞍点邻域之外，积分至多为 $C e^{-\eta c}$ 乘以 $e^{\pi cr/3}$，其中 $\eta>0$。
+用高斯尺度归一化后，即使多出一个 $\sqrt c$ 因子，它仍比任意逆幂更小。
+
+接下来用 $z=\beta_*+i\varepsilon t$ 重标度局部坐标。
+移去主导指数，并显式保留高斯因子 $e^{-Ht^2/2}$。
+余下部分是 $\varepsilon$ 的光滑函数，其 Taylor 系数是 \eqref{eq:entropy-formal-saddle} 中的多项式在 $x=it$ 处的值。
+当 $|\varepsilon t|\le\beta_{\min}/4$ 时，$A_\phi$ 在一个共同复邻域上的全纯性给出其导数的一致 Cauchy 界。
+有理相位也具有类似的显式导数界。
+将这些界与 \eqref{eq:entropy-phase-loss} 的局部估计结合，就能用 $|t|$ 的一个多项式乘以 $e^{-h t^2}$ 来控制重标度后被积函数所需的各阶导数，其中 $h>0$ 一致。
+这样的控制函数可积。
+
+因此，可以对带积分余项的 Taylor 公式逐项积分，并得到对 $\lambda$ 一致的界。
+按 $\varepsilon$ 展开至 $2P+1$ 阶。
+积分后的余项为 $O(\varepsilon^{2P+2})$。
+将有限的局部积分范围替换为整条实轴，只会使每个多项式乘高斯函数的积分改变一个指数小量。
+所有奇数幂都消失：在固定阶上，位移多项式的奇偶性与该阶的奇偶性相同，而中心高斯函数是偶函数。
+剩余偶数项恰好由 \eqref{eq:entropy-gaussian-functional} 给出。
+由于 $\varepsilon^2=1/c$，其系数和余项正是 \eqref{eq:entropy-count-expansion} 中的系数和余项。
+\end{proof}
+
+这一论证同时解释了 $1/c$ 的整数次幂，以及精确的下一阶误差。
+它并未将整条积分路径都替换为高斯积分：相位在鞍点附近二次下降，在其余区域具有固定的指数抑制；两部分采用不同的估计。
+
+\subsection{正性与取对数}
+
+计数比较式 \eqref{eq:entropy-count-comparison} 对每个固定的 $c$ 的逆幂都成立。
+\eqref{eq:entropy-count-expansion} 的主项前因子除以 $\mathcal N(c,\lambda)$ 后，在 $[L,U]$ 上有统一的上下界。
+因此，实际离散计数具有相同的相对展开：
+\begin{equation}
+  N_{\phi,\sigma,K,\delta}(\lambda c_K)
+    =\frac{A_\phi(\beta_*)e^{\pi c_Kr/3}}{\sqrt{2\pi c_KH}}
+       \left(1+\sum_{m=1}^{P}\frac{u_{m,\phi}(\lambda)}{c_K^m}
+                    +O(c_K^{-P-1})\right).
+  \label{eq:entropy-actual-count-expansion}
+\end{equation}
+例如，取 $P=0$ 就能看出：一旦超过同一个门槛，括号中的量便处于 $1/2$ 与 $3/2$ 之间。
+这为所述范围内每种允许的选择方案和谱隙证明了正性。
+
+\begin{proof}[定理~\ref{thm:entropy-main} 的证明]
+\leanok
+\proves{thm:entropy-main}
+\lean{BTZEntropy.uniformSmoothEntropyExpansion_of_saddleCountExpansion,BTZEntropy.smoothBTZFamily_fixedCutoff}
+\leanok
+\uses{lem:entropy-fixed-family,lem:entropy-integer-reference,lem:entropy-spin-comparison,lem:entropy-saddle-expansion,def:entropy-coefficient}
+引理~\ref{lem:entropy-fixed-family} 给出满足所需固定截断性质的非空实际谱族。
+给定 $P$，在 \eqref{eq:entropy-count-comparison} 中取 $Q=P+1$，并将鞍点展开保留至 $P$ 阶。
+由此得到 \eqref{eq:entropy-actual-count-expansion}，且余项具有同一个界。
+系数在紧的能量比区间上有界，因此括号中的修正一致地接近一。
+
+当 $|x|\le1/2$ 时，$\log(1+x)$ 的 Taylor 公式若保留至 $P$ 次，其余项可被一个常数乘以 $|x|^{P+1}$ 控制。
+将此公式用于计数的有限项修正，误差便是 $O(c_K^{-P-1})$。
+计数中已有的 $O(c_K^{-P-1})$ 误差也只贡献同阶项，因为当自变量处于 $[1/2,3/2]$ 时，对数的导数有界。
+收集 $1/c_K$ 的各幂次，恰好得到 \eqref{eq:entropy-coefficient-algorithm} 中的有限形式对数。
+对于 $P=0$，直接用界 $|\log(1+x)|\le2|x|$ 即得到所需的 $O(c_K^{-1})$ 误差。
+最后，前因子的对数为
+\begin{equation}
+  \frac{\pi c_Kr}{3}-\frac12\log c_K
+          +\log A_\phi(\beta_*)-\frac12\log(2\pi H).
+  \label{eq:entropy-log-prefactor}
+\end{equation}
+合并这些项，就证明了 \eqref{eq:entropy-main}，同时得到正性及所述量词顺序下的一致性。
+系数只依赖于显式的 BTZ 振幅和相位，因此截断、指定谱隙和允许的原子选择只影响余项界与门槛。
+\end{proof}

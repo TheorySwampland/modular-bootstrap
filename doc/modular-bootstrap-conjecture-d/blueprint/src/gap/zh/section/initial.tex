@@ -1,0 +1,417 @@
+\section{建立谱隙并准备第一个有限区间}
+\label{sec:initial}
+
+首先构造一个模不变参考函数，使其在平移能量 $\delta$ 处恰有一个指定的标量初级态，其中 $0\leq\delta\leq b$。
+其余连续谱在另行选定的清空截断值 $b$ 以下为零。
+将这两个位置分开，就能同时容纳定理~\ref{thm:gap-families} 的两种情形：比例谱隙取 $\delta=b$；固定谱隙则保持 $\delta$ 不变，让 $b$ 增长。
+第二步是将这一符号连续谱中足够长的有限部分，替换为具有正整数重数的离散态。
+
+构造从真空的 Poincar\'e 级数出发；按 Maloney、Witten 和 Keller 的名字，这也称为 MWK 能谱。
+其连续谱提供了后面所需的巨大正密度，但它也含有一个负的阈值贡献，而且在低能处未必为正。
+本节始终将 $a=(c-1)/12$ 和 $b\geq1$ 视为实参数。
+第~\ref{sec:parameter}~节会让它们以固定且充分小的比值 $b/a$ 一同增大。
+连续谱密度之间的等式均指相对于 $d\omega_J$ 几乎处处成立；关于原子的陈述则是测度意义下的等式。
+
+\subsection{真空的模补全与保留的态}
+
+真空特征标中含有因子 $(1-q)(1-\bar q)$。
+因此，在 $(E,J)$ 坐标中，它的四个直接种子项是
+\begin{equation}
+  (-a,0),\quad (1-a,1),\quad(1-a,-1),\quad(2-a,0),
+\end{equation}
+系数依次为 $1,-1,-1,1$。
+对这些种子项进行模补全，得到模不变函数 $F_{\mathrm{MWK}}$，其直接部分恰好就是指定的单个真空特征标。
+其余输出由物理锥内的连续谱 $q^v_{a,J}(E)d\omega_J(E)$，以及标量阈值处的原子 $-6\delta_{(0,0)}$ 组成。
+计算中始终将这四项作为整体处理；负系数体现了真空零范数态的扣除。
+
+现在加入单位原子
+\begin{equation}
+  \delta_{(b,0)}.
+\end{equation}
+我们称这个原子为标记态，因为它将精确确定最终的谱隙。
+低能开区间 $0<E<b$ 不包含它。
+第~\ref{sec:repair}~节的逆算子和连续阈值修正将去掉 $b$ 以下不需要的输出，同时保留这个标记态。
+
+\begin{lemma}[低能区间为空的模不变参考函数]
+\label{lem:initial-reference}
+\lean{ConjectureD.Construction.canonicalMarkerReferenceInput_total_threshold,ConjectureD.Construction.vacuumLowBandMeasure_add_canonicalMarkerReferenceInput_output,ConjectureD.Construction.canonicalMarkerReferenceNonthresholdOutput_singleton,ConjectureD.Construction.canonicalMarkerReferenceSeed_smul,ConjectureD.Construction.canonicalMarkerReferenceSeed_eq_character_output}
+\leanok
+设 $a\geq2$ 且 $b\geq1$。
+存在一个模不变参考函数 $F^{\mathrm{ref}}_{a,b}$，其直接真空特征标与 $F_{\mathrm{MWK}}$ 相同，阈值质量为零，并且在 $0<E<b$ 中没有非真空质量。
+它唯一的非真空原子是 $(b,0)$ 处的单位标记态。
+所有其余非真空输出都是 $E\geq\max(b,|J|)$ 内通常意义下的连续谱，密度可以变号。
+\end{lemma}
+
+\begin{proof}
+  \leanok
+\uses{lem:repair-completion,lem:repair-inverse,lem:repair-finite-inverse,lem:repair-anchor}
+令 $P_b=I+\mathcal{R}_b$ 为低能区间 Hilbert 空间上的可逆算子，并解出
+\begin{equation}
+  u_b=P_b^{-1}\!\left[-\bigl(q^v_a+\mathcal{R}\delta_{(b,0)}\bigr)\big|_{0<E<b}\right],
+  \qquad d\mu_b=u_b\,d\omega.
+  \label{eq:initial-inverse}
+\end{equation}
+右端既属于该 Hilbert 空间，也属于通常的 $L^1$ 空间。
+事实上，在标量自旋扇区中，原点附近其绝对值不超过常数乘以 $E+\sqrt{bE}$。
+这两项及其平方对 $dE/E$ 都可积。
+在每个非零自旋扇区中，$d\omega_J$ 的边缘奇点是可积的。
+再由平滑化恒等式 $u_b=f_b-\mathcal{R}_bu_b$，其中 $f_b$ 是 \eqref{eq:initial-inverse} 中的右端，可知 $u_b$ 定义了一个通常意义下的有限符号测度 $\mu_b$。
+这一步不可省略，因为仅仅属于标量空间 $L^2(dE/E)$ 并不蕴含普通质量有限。
+
+令 $\theta_b$ 为不含原子的阈值修正：它的阈值系数为 $\mathfrak{a}(\theta_b)=1$，而在低能开区间中的完整输出为零。
+定义
+\begin{equation}
+  F^{\mathrm{ref}}_{a,b}
+  =F_{\mathrm{MWK}}+\mathcal{C}\!\left[
+    \delta_{(b,0)}+\mu_b+
+    \bigl[7-\mathfrak{a}(\mu_b)\bigr]\theta_b
+  \right].
+  \label{eq:initial-reference}
+\end{equation}
+逆算子方程抵消了 $b$ 以下的真空连续谱与标记态诱导的连续谱之和。
+阈值修正不改变这一抵消。
+在标量阈值处，各项贡献分别为
+\begin{equation}
+  \underbrace{-6}_{\text{真空}}
+  \;\underbrace{-1}_{\text{标记种子}}
+  \;+\mathfrak{a}(\mu_b)
+  \;+\underbrace{7-\mathfrak{a}(\mu_b)}_{\text{阈值修正}}
+  =0.
+  \label{eq:initial-threshold}
+\end{equation}
+特别地，系数 $7$ 已计入标记种子自身的阈值贡献。
+
+逆算子得到的测度和阈值修正都不含原子，它们诱导的输出也是连续的。
+因此，标记态保持单位权重，也不会出现其他原子。
+所有修正种子的物理能量都非负，所以直接真空部分保持不变。
+每个完整修正都具有模不变性；其 Fourier--Laplace 输出连同阈值修正的直接密度，给出所述能谱表示。
+\end{proof}
+
+这个参考函数对应一个中间的符号能谱。
+它已经具有所需的谱隙和精确的标记态，而剩余能谱的整数重数与正性将由后续的替换实现。
+
+\subsection{移动标记态并保留宽阔的清空区间}
+
+比例谱隙只需将标记态放在 $b$ 处。为指定固定谱隙，我们将它移至 $0\leq\delta\leq b$，同时让清空截断值保持很大。若改取 $b=\delta$，就会失去后续估计所需的不断增长的能量尺度。
+
+使用刚构造的边界标记态参考函数 $F^{\mathrm{ref}}_{a,b}$。在标量自旋扇区中引入符号输入
+\begin{equation}
+  \nu_0=
+  \begin{cases}
+    \delta_{\delta}-\delta_b,&\delta>0,\\
+    -\delta_b,&\delta=0,
+  \end{cases}
+  \qquad \nu_J=0\quad(J\ne0).
+  \label{eq:family-marker-transfer}
+\end{equation}
+这里 $\delta_u$ 表示能量 $u$ 处的 Dirac 测度，不带下标的 $\delta$ 则表示指定的谱隙。只有正能原子进入普通输入。其全变差至多为二，这个界对 $0\leq\delta\leq b$ 一致成立。
+
+\begin{lemma}[包含零端点的精确移动]
+  \label{lem:family-marker-transfer}
+  \lean{ConjectureD.Construction.fixedCutoffMarkerTransfer_threshold,ConjectureD.Construction.fixedCutoffMarkerRepairInput_threshold,ConjectureD.Construction.fixedCutoffMarkerRepairThermalMeasure_restrict_below,ConjectureD.Construction.fixedCutoffReferenceThermalMeasure_zero_gap,ConjectureD.Construction.fixedCutoffReferenceThermalMeasure_eq_marker_add_density,ConjectureD.Construction.hasSum_fixedCutoffReferenceSeed_thermalMeasure}
+  \uses{lem:repair-completion,lem:repair-local,lem:initial-reference}
+  \leanok
+  对 $a\geq2$、$b\geq1$ 和 $0\leq\delta\leq b$，存在一个模不变参考函数，保留同一个唯一真空，在 $E=\delta$ 处恰有一个系数为一的标量原子，且每个自旋扇区中的符号连续谱在 $\max(b,|J|)$ 以下为零。其完整的 Fourier--Laplace 输出为
+  \begin{equation}
+    \begin{aligned}
+      F^{\mathrm{ref}}_{a,b,\delta}(x+iy)
+      ={}&\sqrt y\left(
+        e^{2\pi ay}|1-e^{2\pi i(x+iy)}|^2+e^{-2\pi y\delta}
+      \right)\\
+      &+\sqrt y\sum_{J\in\mathbb Z}e^{2\pi iJx}
+        \int e^{-2\pi yE}q_{a,b,\delta,J}(E)\,\mathrm{d}\omega_J(E).
+    \end{aligned}
+    \label{eq:family-independent-reference}
+  \end{equation}
+  对每个 $y>0$，积分与自旋求和均绝对收敛。
+\end{lemma}
+
+\begin{proof}
+  \leanok
+  在截断值 $2b$ 处修正输入~\eqref{eq:family-marker-transfer}。两个正能原子都严格位于该截断值以下，包括在 $b$ 处被移除的原子。逆算子消去不需要的低能连续谱。模补全内的输入仍为 $\nu-\mu+\mathfrak a(\mu)\theta_{2b}$；由于 $\mathfrak a(\theta_{2b})=1$，其阈值泛函等于 $\mathfrak a(\nu)$。这一计算并不要求输入总质量为零：引理~\ref{lem:repair-local} 中的零质量假设，只是用来让保留下来的阈值贡献消失。此处修正后输入的阈值系数为
+  \begin{equation}
+    \mathfrak a(\nu)=-\nu_0(\mathbb R)
+    =\begin{cases}0,&\delta>0,\\1,&\delta=0.\end{cases}
+    \label{eq:family-transfer-threshold}
+  \end{equation}
+  当 $\delta>0$ 时，$2b$ 以下的普通输出是所需的差 $\delta_{(\delta,0)}-\delta_{(b,0)}$，且不含阈值原子。当 $\delta=0$ 时，普通输入移除旧标记态，而保留的阈值系数在原点提供一个单位原子。两种情形下，完整的低能输出都恰好是同一个标记态之差，并且包含零端点。
+
+  将这一完整的模不变修正加到 $F^{\mathrm{ref}}_{a,b}$ 上。$b$ 处的原子被抵消，$\delta$ 处的原子则保留下来。原连续谱在 $b$ 以下为零，移动修正的连续谱在 $2b$ 以下为零，因此新连续谱在 $b$ 以下仍为零。拼接边界 $2b$ 处没有原子。在其上方，将修正实际产生的外部密度加到原密度上，包括其位于 $[4b,6b]$ 的阈值修正区间。这就得到完整的测度恒等式，而不仅是原子系数的恒等式。
+
+  对这一和式写出 Fourier--Laplace 公式，便得到~\eqref{eq:family-independent-reference}。特别地，当 $\delta=0$ 时，对每个正温度，其标量热测度都赋予 $\{0\}$ 质量一。这个端点是直接构造出来的，没有使用 $\delta\downarrow0$ 时的能谱极限。
+\end{proof}
+
+阈值系数在这里至关重要。后续离散化连续谱所用的零质量修正，没有阈值贡献；但在 $\delta=0$ 时，移动标记态的输入特意具有质量 $-1$。它的阈值输出正是所需的首个初级态。该态的权为 $h=\bar h=a/2>0$，而另行保留的真空权为 $(0,0)$。该态的圆柱能量是 $-1/12$。
+
+\subsection{真空连续谱的正部分}
+
+模求和中分母为一的项，可以写成一个同时显出其正性与自旋边界行为的形式。
+令
+\begin{equation}
+  D_a(t)=\cosh\!\left(2\pi\sqrt{at}\right)
+  -\cosh\!\left(2\pi\sqrt{(a-2)t}\right).
+\end{equation}
+将四个种子项完整组合起来，得到
+\begin{equation}
+  q^{(1)}_{a,J}(E)=2D_a(E+J)D_a(E-J).
+  \label{eq:initial-vacuum-factor}
+\end{equation}
+这个精确因式分解已经包含零范数态的扣除。
+特别地，它在 $E=|J|$ 处为零，因此不存在一个与到自旋边界的距离无关的一致正下界。
+
+\begin{lemma}[保留自旋边缘因子的真空估计]
+\label{lem:initial-vacuum}
+\lean{ConjectureD.Analytic.vacuumLeading_eq,ConjectureD.Analytic.vacuumLeading_ge_exp,ConjectureD.Analytic.vacuumLeading_le_exp,ConjectureD.Analytic.exists_vacuumFullRemainder_bound}
+\leanok
+对 $a\geq100$ 和 $E\geq|J|$，
+\begin{equation}
+  \frac{2\pi^4}{625}(E^2-J^2)e^{8\sqrt{aE}}
+  \leq q^{(1)}_{a,J}(E)
+  \leq2e^{4\pi\sqrt{aE}}.
+  \label{eq:initial-vacuum-estimate}
+\end{equation}
+对 $E\geq\max(1,|J|)$，真空连续谱的其余部分满足
+\begin{equation}
+  |q^v_{a,J}(E)-q^{(1)}_{a,J}(E)|
+  \leq C aE\,e^{2\pi\sqrt{aE}},
+  \label{eq:initial-vacuum-remainder}
+\end{equation}
+其中 $C$ 为绝对常数。
+\end{lemma}
+
+\begin{proof}
+  \leanok
+对 \eqref{eq:initial-vacuum-factor} 中的每个因子应用
+\begin{equation}
+  \cosh A-\cosh B
+  =2\sinh\!\left(\frac{A+B}{2}\right)
+     \sinh\!\left(\frac{A-B}{2}\right)
+\end{equation}
+这一恒等式。
+保留 $\sinh$ 在零点附近的线性行为，利用它的初等下界可得
+\begin{equation}
+  D_a(t)\geq\frac{\pi^2}{25}\,t\,
+  \exp\!\left[\frac{19\pi}{20}
+    \bigl(\sqrt{a}+\sqrt{a-2}\bigr)\sqrt{t}\right]
+  \qquad(t\geq0).
+\end{equation}
+两个线性因子相乘，给出 $(E+J)(E-J)=E^2-J^2$。
+当 $a\geq100$ 时，两个指数之和至少为 $8\sqrt{aE}$。
+上界则使用 $D_a(t)\leq e^{2\pi\sqrt{at}}$ 以及
+\begin{equation}
+  \sqrt{E+J}+\sqrt{E-J}\leq2\sqrt{E}.
+\end{equation}
+
+模分母至少为二的各项，其指数中的量至多是分母为一时的一半。
+保留完整的真空扣除后，收敛的分母求和将这些项控制在常数乘以 $aE e^{2\pi\sqrt{aE}}$ 以内。
+解析延拓后的中心项满足多项式界，当 $a\geq100$ 且 $E\geq1$ 时也可纳入同一估计。
+\end{proof}
+
+三个指数尺度各有作用。
+除去边缘因子，正的主项至少以 $e^{8\sqrt{aE}}$ 的速度增长；我们允许的误差尺度为
+\begin{equation}
+  H_a(E)=e^{7\sqrt{aE}};
+  \label{eq:initial-envelope}
+\end{equation}
+而真空余项只以 $e^{2\pi\sqrt{aE}}$ 的速度增长。
+由于 $2\pi<7<8$，即使估计中损失一些多项式因子，仍有足够余量控制误差并保证矩泛函的正性。
+
+\subsection{控制参考函数的修正}
+
+以 $q^{\mathrm{ref}}_{a,b,\delta,J}$ 表示~\eqref{eq:family-independent-reference} 中的连续谱密度。
+以下估计适用于移动标记态之后的完整参考函数。
+
+\begin{lemma}[参考函数的估计与负质量]
+\label{lem:initial-reference-bound}
+\lean{ConjectureD.Construction.fixedCutoffReferenceDensity_uniform_error,ConjectureD.Construction.fixedCutoffReferenceDensity_lower,ConjectureD.Construction.fixedCutoffReferenceDensity_negativeMass_le,ConjectureD.Construction.log_one_add_sum_negativeMass_fixedCutoffReferenceDensity_le}
+\leanok
+存在固定整数 $R_0>6$，使得对所有充分大的 $b$、所有 $a\geq b$ 以及每个 $0\leq\delta\leq b$，参考连续谱满足
+\begin{equation}
+  |q^{\mathrm{ref}}_{a,b,\delta,J}(E)-q^{(1)}_{a,J}(E)|
+  \leq\tfrac12H_a(E),
+  \qquad E\geq\max(R_0b,|J|).
+  \label{eq:initial-reference-error}
+\end{equation}
+对 $|J|\leq R_0b$，密度在 $E\geq R_0b+1$ 处为正，其总负质量满足
+\begin{equation}
+  \int\max(-q^{\mathrm{ref}}_{a,b,\delta,J}(E),0)\,d\omega_J(E)
+  \leq C(1+a)^9e^{C_N\sqrt{ab}}.
+  \label{eq:initial-negative-mass}
+\end{equation}
+常数 $R_0,C,C_N$ 既不依赖于标记态位置 $\delta\in[0,b]$，也不依赖于最终选定的比值 $b/a$。
+\end{lemma}
+
+\begin{proof}
+  \leanok
+\uses{lem:initial-reference,lem:family-marker-transfer,lem:initial-vacuum,lem:repair-inverse,lem:repair-anchor}
+\eqref{eq:initial-inverse} 中的非齐次项不超过关于 $a,b$ 的某个多项式乘以 $e^{4\pi\sqrt{ab}}$。
+逆算子、其普通 $L^1$ 平滑化估计以及归一化后的阈值修正，各自至多引入一个 $e^{Cb}$ 的指数因子；多项式因子可通过增大 $C$ 吸收。
+移动标记态的输入全变差至多为二，与 $\delta$ 无关，因此其逆算子与阈值修正也满足同类估计，只需增大常数。
+超过 $6b$ 后，所有直接修正种子都已结束，包括移动标记态时的阈值修正。
+剩余修正的分子满足界
+\begin{equation}
+  C(1+a+b+E)^p e^{4\pi\sqrt{ab}+Cb}
+  \label{eq:initial-correction-bound}
+\end{equation}
+其中 $p$ 为固定次数。
+利用 $b\leq a$，选取足够大的 $R_0$，使得在 $E\geq R_0b$ 时，\eqref{eq:initial-correction-bound} 中的指数严格小于 $7\sqrt{aE}$。
+只需令低能区间的尺度超过一个充分大的统一阈值，这个严格的指数余量就能吸收多项式因子。
+同样的比较也能吸收 \eqref{eq:initial-vacuum-remainder}；再增大阈值便得到 \eqref{eq:initial-reference-error}。
+
+若另有 $E\geq|J|+1$，则 $E^2-J^2\geq1$。
+真空下界的一半就足以吸收允许的误差，从而
+\begin{equation}
+  q^{\mathrm{ref}}_{a,b,\delta,J}(E)
+  \geq\frac{\pi^4}{625}(E^2-J^2)e^{8\sqrt{aE}}.
+  \label{eq:initial-reference-lower}
+\end{equation}
+所以，对 $|J|\leq R_0b$，所有负质量都局限于 $R_0b+1$ 以下。
+在这个紧区间上积分普通绝对质量估计，便得到 \eqref{eq:initial-negative-mass}。
+这样的自旋扇区只有 $O(b)$ 个，因此它们的负质量之和仍满足同样的指数界，只需增大多项式因子。
+\end{proof}
+
+这个估计有意只控制有限多个自旋扇区 $|J|\leq R_0b$ 中的负质量。
+对任意大的自旋，\eqref{eq:initial-reference-error} 仍允许 $E=|J|$ 附近存在变号区域。
+引理~\ref{lem:quad-tail} 中的短区间矩论证正是为了涵盖这些扇区刚开始时的区间。
+
+\subsection{为什么足够长的初始区间能够吸收低能负部分}
+
+选取整数 $R\geq16R_0$ 和 $s\geq1$，使 $C_N\leq\sqrt R$。
+暂时假定比值 $0<\kappa<1/(4Rs^2)$ 固定，并取
+\begin{equation}
+  b=\kappa a,\qquad U=\frac{a}{s^2},\qquad
+  k_{\mathrm{init}}=\left\lfloor\frac{a}{s}\right\rfloor,
+  \qquad T=\lfloor R_0b\rfloor.
+  \label{eq:initial-schedule}
+\end{equation}
+只对矩的阶数和首个整数层取整；物理参数 $a$、$b$ 和 $\delta$ 仍为实数。
+对充分大的 $a$，这些选择保证
+\begin{equation}
+  R_0b\leq\frac{U}{16},\qquad
+  C_N\sqrt{ab}\leq\frac{a}{2s}\leq k_{\mathrm{init}}\leq\sqrt{aU}.
+  \label{eq:family-initial-reserve}
+\end{equation}
+小比值 $b/a$ 控制负部分，而固定的大参数 $s$ 将控制修正的代价。
+第~\ref{sec:parameter}~节会先选 $s$，再选 $\kappa$，并在精确的中心荷序列上验证这些条件。
+
+对每个 $|J|\leq T$，从 $L_J=\max(b,|J|)$ 出发，寻找端点 $V_J\in[U,U+1]$。
+替换的对象只有 $[L_J,V_J]$ 内的连续谱。
+$\delta$ 处的标记态始终作为单独的原子保留；当 $\delta=b$ 时，它位于标量扇区区间的左端点。
+
+\begin{lemma}[初始的有限替换]
+\label{lem:initial-cell}
+\lean{ConjectureD.Construction.exists_realFixedCutoffInitialCell_threshold,ConjectureD.Construction.exists_realInitialCell_variation_threshold,ConjectureD.Construction.exists_realInitialReferenceCell_threshold_of_bounds,ConjectureD.Construction.InitialReferenceCell.variation_le_fixedCutoff_endpoint}
+\leanok
+固定上述 $R,s,\kappa$ 后，对所有充分大的实数 $a$，每个自旋扇区 $|J|\leq T$ 都有端点 $V_J\in[U,U+1]$ 和正整数 $N_J$，使得 $[L_J,V_J]$ 内的参考连续谱质量等于 $N_J$，且它关于 $x=\sqrt{E-|J|}$ 的直到 $k_{\mathrm{init}}$ 次的矩，与严格位于该区间内部的恰好 $N_J$ 个单位原子之和 $Q_J$ 完全相同。
+这一结论对 $0\leq\delta\leq b$ 一致成立。
+原子减去连续谱所得的残差 $\nu_J$ 满足
+\begin{equation}
+  \|\nu_J\|_{\mathrm{TV}}
+  \leq2\int_{[L_J,V_J]}|q^{\mathrm{ref}}_{a,b,\delta,J}(E)|\,d\omega_J(E).
+  \label{eq:initial-tv}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+  \leanok
+\uses{lem:initial-reference-bound,lem:quad-unit-nodes,lem:quad-polynomial}
+固定一个自旋扇区和一个容许端点 $V$。
+在 $x$ 坐标中，对应区间为
+\begin{equation}
+  I=\left[\sqrt{L_J-|J|},\sqrt{V-|J|}\right].
+\end{equation}
+由于 $L_J\leq U/16$，该区间右半段的长度与 $\sqrt{U}$ 同阶，且对应能量满足 $E\geq U/4$，同时 $E-|J|$ 也与 $U$ 同阶。
+只要 $a$ 足够大，这些能量就都超过 $R_0b+1$。
+于是，密度公式 \eqref{eq:quad-coordinate-density} 和 \eqref{eq:initial-reference-lower} 给出右半段上的密度下界
+\begin{equation}
+  cU^{3/2}e^{4\sqrt{aU}}.
+\end{equation}
+特别地，密度至少为 $cU^{-1/2}e^{4\sqrt{aU}}$；这个较弱的界已经够用。
+整个区间内的总负质量由 \eqref{eq:initial-negative-mass} 控制。
+
+设 $p\geq0$ 是次数不超过 $k=k_{\mathrm{init}}$ 的多项式，以 $S$ 表示它在 $x$ 区间右半段上的最大值。
+Chebyshev 极值不等式控制了向整个区间的外推：
+\begin{equation}
+  \max_I p\leq6^kS.
+  \label{eq:initial-extrapolation}
+\end{equation}
+这个代价可以这样理解：将右半段仿射映射到 $[-1,1]$。
+整个区间就映射到 $[-3,1]$。
+一个 $k$ 次多项式若在 $[-1,1]$ 上被 $S$ 控制，则在该区间外被 $|T_k|S$ 控制，而对 $|t|\leq3$，有 $|T_k(t)|\leq6^k$。
+在右半段上应用引理~\ref{lem:quad-polynomial} 的峰值估计，还可得到
+\begin{equation}
+  \int_{\text{右半段}}p(x)\,dx
+  \geq\frac{c\sqrt{U}}{(k+1)^3}S.
+\end{equation}
+因此，该符号测度的矩泛函满足
+\begin{equation}
+  \mathcal{L}(p)\geq S\left[
+    \frac{c e^{4k}}{(k+1)^3}
+    -C(1+a)^9e^{C_N\sqrt{ab}}6^k
+  \right].
+  \label{eq:initial-moment-margin}
+\end{equation}
+
+式~\eqref{eq:family-initial-reserve} 保证 $C_N\sqrt{ab}\leq k$ 且 $\sqrt{aU}\geq k$。
+因此，负项的指数至多为 $(1+\log6)k+O(\log a)$，而正项的指数为 $4k-O(\log a)$。
+由于 $1+\log6<4$，方括号中的量对所有自旋扇区和端点都会一致地变为正数。
+此外，导数界与 \eqref{eq:initial-extrapolation} 给出
+\begin{equation}
+  \operatorname{Var}_I(p)\leq4(k+1)^3 6^k S.
+\end{equation}
+将 \eqref{eq:initial-moment-margin} 除以这个系数，得到以变差衡量的正性余量；对充分大的 $a$，它满足
+\begin{equation}
+  \beta_a\geq\frac{c e^{(4-\log6)k}}{(k+1)^6}
+  \longrightarrow\infty.
+\end{equation}
+
+最后还需使总质量成为整数。
+$[U,U+1]$ 内的连续谱为正，且质量超过一。
+$[L_J,V]$ 的质量随 $V$ 连续变化，而前面的正性论证已经保证 $V=U$ 时质量为正。
+因此，当 $V$ 从 $U$ 变化到 $U+1$ 时，质量必然经过某个正整数 $N_J$。
+在这一端点，定理~\ref{lem:quad-unit-nodes} 给出恰好 $N_J$ 个具有所需矩的节点。
+定理~\ref{lem:quad-unit-nodes} 的严格内部性结论保证 $x$ 严格位于两个端点之间。
+通过 $E=|J|+x^2$ 换回能量坐标后，每个节点的能量都严格大于 $L_J\geq b\geq\delta$。
+因此，即使 $\delta=b$，初始节点也不会与保留的标记态重合。
+最后，像 \eqref{eq:quad-residual-variation} 一样，由三角不等式和符号总质量相等，得到 \eqref{eq:initial-tv}。
+\end{proof}
+
+\subsection{实施全部初始修正}
+
+\begin{lemma}[初始状态与剩余误差]
+\label{lem:initial-state}
+\lean{ConjectureD.Construction.realInitialRepairState_cleared,ConjectureD.Construction.realInitialRepairState_hasReferenceOutput,ConjectureD.Construction.realInitialRepairState_node_position_strict,ConjectureD.Construction.realInitialRepairState_error_le_five_eighths,ConjectureD.Construction.sum_abs_fixedCutoffInitialRepairExterior_indicator_le_budget}
+\leanok
+假设初始修正产生的全部外部误差之和至多为 $H_a/8$，如引理~\ref{lem:parameter-choice} 所安排。
+此时可同时将全部初始单元替换为相应的单位原子。
+所得模不变函数保留真空与 $\delta$ 处的单位标记态，不增加阈值质量，并且首个整数层 $T$ 以下不再有连续谱。
+在尚未处理的物理区域中，其连续谱满足
+\begin{equation}
+  |q^{\mathrm{init}}_J(E)-q^{(1)}_{a,J}(E)|\leq\tfrac58H_a(E).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+  \leanok
+\uses{lem:initial-cell,lem:initial-reference-bound,lem:repair-local,lem:repair-exterior}
+使用共同截断值 $B_0=2U+4$，并构造
+\begin{equation}
+  F^{\mathrm{init}}=F^{\mathrm{ref}}_{a,b,\delta}
+  +\sum_{|J|\leq T}\mathcal{D}_{B_0}[\nu_J].
+  \label{eq:initial-repaired}
+\end{equation}
+每个完整局部修正在低能区间中的输出恰好为 $\nu_J$，而阈值系数为零。
+因此，它将所在自旋扇区内的连续谱替换为 $Q_J$，保留标记态和所有已经放入的原子，并且在 $B_0$ 以下保持其他每个初始自旋扇区中的连续谱不变。
+无需再向 \eqref{eq:initial-repaired} 直接加入 $\nu_J$：它已经是 $\mathcal{D}_{B_0}[\nu_J]$ 在低能区间中的输出。
+
+所有剩余连续谱都位于 $T$ 以上。
+对已经处理的扇区，这是因为 $V_J\geq U>T$；对其他扇区，这是因为 $E\geq|J|>T$。
+每个尚未处理区域中的参考误差都至多为 $H_a/2$。
+事实上，已处理扇区的剩余部分始于 $V_J\geq U\geq R_0b$；而未处理的整数自旋满足 $|J|>R_0b$，因为 $T=\lfloor R_0b\rfloor$。
+假设中的初始修正至多增加 $H_a/8$ 的误差，因此得到所述 $5H_a/8$ 的界。
+当 $\delta=0$ 时，引理~\ref{lem:family-marker-transfer} 所产生的阈值原子保持不变：每个离散化残差都匹配零阶矩，因而总质量为零。
+同一个精确输出公式，将模不变函数与保留的标记态、实际选取的有限节点列以及剩余连续谱联系起来。
+\end{proof}
+
+至此，初始化归结为两个定量要求：每个符号区间都有足够的矩正性余量，且全部外部修正的总代价至多为 $H_a/8$。
+第~\ref{sec:parameter}~节将一次选定参数，同时满足这两个要求，并控制此后每个尾部单元的修正代价。
