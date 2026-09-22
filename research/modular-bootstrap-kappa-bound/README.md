@@ -30,6 +30,10 @@ Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数
 
 新的加权对偶剖面改写全部源自旋行，把普通矩次数提高到 floor(21a/25)，并同时匹配标量平方根矩，相对成本指数严格小于 −0.013。平方根项的切口解析估计只增加多项式因子。该剖面由可达到的有限维优化问题定义，尚未计算最优系数；其热矩、完整能量和真实阈值须重新分析，前述固定 Legendre 行的排除不直接适用。κ 的已知区间不变。
 
+新剖面的热矩现已得到独立控制：取普通次数 floor(18a/25)，可同时保留平方根矩并精确匹配一个全自旋热矩，合计相对成本率严格小于 −0.05。证明直接约束新剖面的实际残差。普通标量优化器另有唯一的完整交替根结构、有限根方程及可验证的误差公式；这些根尚未数值求出。
+
+有限行限制也已加强到任意自旋尺度：只要其余 Legendre 行固定，达到当前能量预算要求改变的行数趋于无穷。对应的构造已能在旧 floor(7a/10) 普通矩族上，额外匹配约 a^(1/4) 个合法的高阶角向零模，保留原热矩、平方根矩及已消除的固定角向矩，同时维持负成本率。这个增长族仍未控制完整逆能量。
+
 | 文档 | 职责 |
 | --- | --- |
 | [ENTRY.md](ENTRY.md) | 唯一研究入口：任务目标、交付、权限和工作方式 |
@@ -101,6 +105,10 @@ Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数
 | [output/weighted-row-cost.md](output/weighted-row-cost.md) | 加权多项式对偶与可达到的饱和剖面，普通矩次数提高至 floor(0.84a) |
 | [output/weighted-rank-cost.md](output/weighted-rank-cost.md) | 平方根切口估计保留相同加权指数，实现 floor(0.84a) 阶普通矩加秩约束 |
 | [output/finite-row-replacement.md](output/finite-row-replacement.md) | 任意有限行替换仍保留其余指定 Legendre 行的逆能量障碍 |
+| [output/bounded-row-replacement.md](output/bounded-row-replacement.md) | 任意自旋尺度下有界行数替换的统一能量下界及行数增长必要性 |
+| [output/weighted-optimizer.md](output/weighted-optimizer.md) | 最优符号剖面的唯一性、实际标量源的完整交替根与有限认证公式 |
+| [output/weighted-thermal-dual.md](output/weighted-thermal-dual.md) | 新加权剖面的实际热残差界，以及 floor(0.72a) 阶普通矩加平方根和热矩 |
+| [output/weighted-angular-matrix.md](output/weighted-angular-matrix.md) | 精确自旋与径向矩阵，以及约 a^(1/4) 个角向零模的可承担修正 |
 | [output/riesz-residual.md](output/riesz-residual.md) | 实际 Riesz 剖面的遗漏矩、有限全自旋尾界及验证能量下界 |
 | [output/riesz-threshold.md](output/riesz-threshold.md) | 值为一的热窗口、真实阈值能量恒等式与自旋平衡修正限制 |
 | [output/growing-compact-window.md](output/growing-compact-window.md) | 增长阶紧窗的源与尾部精确指数，以及基准能量和远尾预算的不同要求 |
