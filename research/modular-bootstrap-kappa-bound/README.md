@@ -18,6 +18,8 @@ Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数
 
 实际主项现已有一个完整有限证书：a = 100 的平方根变体在标量输出 e = 25 处约为 1.13665×10¹⁹⁵，误差远小于主值；导数界进一步证明，此时标量直接场范数超过 6.08025×10³⁴ exp(πa)。这排除了该有限剖面的这项直接残差预算，不是逆能量或谱可行性的排除。新的单独平方根修正则能保留每行全部 floor(a/2) 阶普通能量矩及原成本率；另一个更宽壳层允许非零行次数和标量半幂次数 floor(3a/5)。
 
+原平方根剖面的现象已推进到解析结论：完整实际标量场在 (C−1,C) 上的范数具有精确指数率 χ ≈ 4.57824 > π，证明控制了相位抵消、全部算术分母和其余自旋行。该结论只排除这一剖面的相应直接残差估计。保留每行 50 阶普通矩并补齐平方根矩的新剖面，在 a = 100 的单点试算中也未满足该预算；其完整逆能量仍未确定。
+
 | 文档 | 职责 |
 | --- | --- |
 | [ENTRY.md](ENTRY.md) | 唯一研究入口：任务目标、交付、权限和工作方式 |
@@ -74,6 +76,9 @@ Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数
 | [output/row-shell-cost.md](output/row-shell-cost.md) | 参数化壳层成本与 floor(3a/5) 次数的具体几何 |
 | [output/row-small-output.md](output/row-small-output.md) | 完整实际直接场在低输出能区的全分母上界 |
 | [output/row-source-refinement.md](output/row-source-refinement.md) | 较高次数构造的三分母源近似与完整误差率 |
+| [output/scalar-field-growth.md](output/scalar-field-growth.md) | 原平方根剖面完整实际标量场的精确带范数增长率 |
+| [output/row-rank-field.md](output/row-rank-field.md) | 秩修正的增广投影、真实源配对及完整场误差 |
+| [output/scalar-rank-pilot.md](output/scalar-rank-pilot.md) | 保留全部普通次数的秩修正剖面之有限主项与范数下界 |
 | [output/riesz-residual.md](output/riesz-residual.md) | 实际 Riesz 剖面的遗漏矩、有限全自旋尾界及验证能量下界 |
 | [output/riesz-threshold.md](output/riesz-threshold.md) | 值为一的热窗口、真实阈值能量恒等式与自旋平衡修正限制 |
 | [output/growing-compact-window.md](output/growing-compact-window.md) | 增长阶紧窗的源与尾部精确指数，以及基准能量和远尾预算的不同要求 |
