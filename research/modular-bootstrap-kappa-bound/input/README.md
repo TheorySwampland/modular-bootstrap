@@ -29,7 +29,7 @@
 | 材料 | 本单元中的用途 |
 | --- | --- |
 | [原始题面 TeX](../../modular-bootstrap-conjecture-d-lean-2/input/source/statement/conjectures.tex)、[题面整理](../../modular-bootstrap-conjecture-d-lean-2/input/statement.md) | Conjecture D 和完整 pure torus 谱条件 |
-| [形式化定理](../../modular-bootstrap-conjecture-d-lean-2/output/THEOREM.md)、[公开源码](../../modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Counterexample.lean)、[谱定义](../../modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Contract.lean) | 已有反例存在性和精确定义 |
+| [公开定理源码](../../modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Counterexample.lean)、[谱定义](../../modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Contract.lean) | 已有反例存在性和精确定义 |
 | [解析基础](../../modular-bootstrap-conjecture-d-lean-2/input/foundation.md)、[构造说明](../../modular-bootstrap-conjecture-d-lean-2/input/construction.md)、[marker 原文](../../modular-bootstrap-conjecture-d-lean-2/input/source/marker.md) | 已形式化路线的数学接口和完整构造 |
 | [反例展开 TeX](../../modular-bootstrap-conjecture-d-lean-2/input/source/counterexample/expanded.tex) | κ 研究引用的 `notes/conjecture-d-counterexample/conjecture-d-counterexample.tex`；核、inverse、anchor、求积及全局极限 |
 | [递归构造 TeX](../../modular-bootstrap-conjecture-d-lean-2/input/source/counterexample/recursive.tex)、[完整证明 TeX](../../modular-bootstrap-conjecture-d-lean-2/input/source/counterexample/proof-review.tex) | κ 研究中的原递归方案与共同解析基础 |
