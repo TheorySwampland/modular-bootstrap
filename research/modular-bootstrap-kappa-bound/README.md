@@ -34,6 +34,8 @@ Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数
 
 有限行限制也已加强到任意自旋尺度：只要其余 Legendre 行固定，达到当前能量预算要求改变的行数趋于无穷。对应的构造已能在旧 floor(7a/10) 普通矩族上，额外匹配约 a^(1/4) 个合法的高阶角向零模，保留原热矩、平方根矩及已消除的固定角向矩，同时维持负成本率。这个增长族仍未控制完整逆能量。
 
+增长角向族现已接到新的 floor(18a/25) 加权剖面上，并扩大到任意满足 R(a)² log a = o(a) 的整数规模，例如 floor(sqrt(a)/log(a))。普通矩、平方根矩、固定热矩和所述 R 个角向方程同时精确成立，合计相对成本率仍低于 −0.05。角向窗阶取 64+8R，匹配其第 0 至 R−1 个后继；这不意味着所有固定窗阶的角向方程均已匹配。
+
 | 文档 | 职责 |
 | --- | --- |
 | [ENTRY.md](ENTRY.md) | 唯一研究入口：任务目标、交付、权限和工作方式 |
@@ -109,6 +111,7 @@ Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数
 | [output/weighted-optimizer.md](output/weighted-optimizer.md) | 最优符号剖面的唯一性、实际标量源的完整交替根与有限认证公式 |
 | [output/weighted-thermal-dual.md](output/weighted-thermal-dual.md) | 新加权剖面的实际热残差界，以及 floor(0.72a) 阶普通矩加平方根和热矩 |
 | [output/weighted-angular-matrix.md](output/weighted-angular-matrix.md) | 精确自旋与径向矩阵，以及约 a^(1/4) 个角向零模的可承担修正 |
+| [output/weighted-angular-transfer.md](output/weighted-angular-transfer.md) | 新加权剖面同时匹配普通矩、秩、热矩与 R² log a = o(a) 个角向方程 |
 | [output/riesz-residual.md](output/riesz-residual.md) | 实际 Riesz 剖面的遗漏矩、有限全自旋尾界及验证能量下界 |
 | [output/riesz-threshold.md](output/riesz-threshold.md) | 值为一的热窗口、真实阈值能量恒等式与自旋平衡修正限制 |
 | [output/growing-compact-window.md](output/growing-compact-window.md) | 增长阶紧窗的源与尾部精确指数，以及基准能量和远尾预算的不同要求 |
