@@ -2,6 +2,27 @@
 
 An English mathematical exposition of the Conjecture D counterexample for readers with a mathematical-physics background. The document develops the main theorem, the construction, and the analytic proof in successive layers, with Lean declaration links and a dependency graph in the web edition.
 
+## Quick start
+
+From the repository root, with `uv`, `make` and Graphviz installed (`dot` plus its development headers/libraries for `pygraphviz`; a C build toolchain may be needed):
+
+```sh
+cd doc/modular-bootstrap-conjecture-d
+uv sync
+make web
+make serve
+```
+
+Open <http://127.0.0.1:8000/>. No Lean installation or Lean build is needed. To publish the website, upload the entire generated `blueprint/web/` directory to a static web host, including its `source/` directory. Formula rendering loads MathJax from a CDN, so readers need internet access. For a temporary preview accessible from another machine, replace `make serve` with:
+
+```sh
+uv run python -m http.server 8000 --bind 0.0.0.0 --directory blueprint/web
+```
+
+There is one reading PDF: [A counterexample to Conjecture D](output/pdf/conjecture-d.pdf). Run `make pdf` to generate it; this additionally requires `latexmk`, pdfLaTeX and the `yurie`, `yurie-math`, `yurie-phy`, and `yurie-thm` packages. These Yurie packages are not bundled in this repository. Generated PDF and HTML files are not committed, so a fresh clone must build them or obtain the built artifacts from a collaborator.
+
+Read Sections 1–2 first for the theorem and construction idea, Sections 3–8 for the proof, Appendix A for analytic detail, and Appendix B for correspondence with Lean. The PDF and website contain the same mathematical text; the website also provides expandable proofs, a dependency graph and source links. No prior Lean knowledge is required.
+
 ## Entry
 
 * PDF: [output/pdf/conjecture-d.pdf](output/pdf/conjecture-d.pdf).
