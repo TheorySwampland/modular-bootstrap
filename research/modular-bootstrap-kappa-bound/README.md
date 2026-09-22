@@ -12,6 +12,8 @@ Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数
 
 完整能量仍需要带逆算子权重的交叉 Gram 谱界。新增矩消除了已识别的平方根逼近障碍，但没有给出剩余谱界；直接删去正秩一项后假设算子仍正，也已有精确反例。空间路线则保留实际源与壳层的抵消，把相对误差约化为有限观察场及显式远尾。有限观察场和真实阈值的充分成本尚未控制，κ 区间不变。
 
+另一个显式构造在每个源自旋行独立匹配约 a/4 个普通能量矩，成本指数小于 −3/4；平方根变体同时保留约 a/8 阶能量矩与标量平方根矩，成本指数小于 −23/40。这两族不自动保留此前的热矩族。它们的远场 E ≥ 2a 已有负指数界，剩余近场仍待控制。实际响应矩是 P_C⁻¹g_C 而非 g_C；新增容量定理证明可保留旧约束补齐它，但尚无充分的渐近成本界。
+
 | 文档 | 职责 |
 | --- | --- |
 | [ENTRY.md](ENTRY.md) | 唯一研究入口：任务目标、交付、权限和工作方式 |
@@ -53,6 +55,10 @@ Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数
 | [output/scalar-rank-positivity.md](output/scalar-rank-positivity.md) | 删去标量正秩一项后正性失效的精确反例 |
 | [output/spin-opening-module.md](output/spin-opening-module.md) | 自旋开口的解析分子、参考权重及真正 Taylor 伴随空间 |
 | [output/spatial-shell-transfer.md](output/spatial-shell-transfer.md) | 保留有符号抵消的实际空间观察证书、远尾及同时阈值对偶 |
+| [output/support-energy-transfer.md](output/support-energy-transfer.md) | 利用真实支撑与固定源的能量压缩、显式有限二次候选 |
+| [output/scalar-response-row.md](output/scalar-response-row.md) | 真正平方根响应矩的独立性、符号及有限修正容量 |
+| [output/row-polynomial-cost.md](output/row-polynomial-cost.md) | 各自旋行的显式多项式匹配、平方根变体与远场界 |
+| [output/row-response-capacity.md](output/row-response-capacity.md) | 保留逐行矩和标量质量的真实响应修正 |
 | [output/riesz-residual.md](output/riesz-residual.md) | 实际 Riesz 剖面的遗漏矩、有限全自旋尾界及验证能量下界 |
 | [output/riesz-threshold.md](output/riesz-threshold.md) | 值为一的热窗口、真实阈值能量恒等式与自旋平衡修正限制 |
 | [output/growing-compact-window.md](output/growing-compact-window.md) | 增长阶紧窗的源与尾部精确指数，以及基准能量和远尾预算的不同要求 |
