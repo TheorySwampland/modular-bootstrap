@@ -2,7 +2,7 @@
 
 ## Result
 
-This exploration identifies a sharp exponential obstruction in the existing complete repair mechanism. It does **not** determine the optimal κ over all constructions permitted in [the problem](../input/statement.md).
+This exploration identifies a sharp exponential obstruction in the existing complete repair mechanism and now gives exact spatial formulations for continuing beyond that obstruction. It does **not** determine the optimal κ over all constructions permitted in [the problem](../input/statement.md). Research remains active.
 
 For the shaped domain Ω_B and the inherited canonical modular kernel, the new proof gives
 
@@ -58,6 +58,9 @@ The universal upper bound covers every subclass of the full admissible class. Th
 | Golden endpoint fails the displayed quarter-budget certificate | [Rate analysis](rate.md): its upper envelope is at least a positive constant times a²⁵ at κ ≥ κ_g. This is failure of that sufficient test, not failure of the spectrum. |
 | κ ≤ 0.411209376108679245… universally | [Universal-bound transfer](universal-bound.md) of Hartman–Mazáč–Rastelli, arXiv:1905.01319v2, retaining the published functional theorem. Positive thermal characters and contour swapping suffice; no genuine CFT/OPE assumption is needed. |
 | κ ≤ 1 without a literature functional theorem | Independent, weaker [elementary thermal proof](thermal-bound.md), checked directly from the spectrum contract. |
+| Exact complete relative-repair minimax | New [full-S/T duality](relative-duality.md), with attainment at finite value and an increasing finite-constraint hierarchy on the untruncated exterior. This optimizes measurable signed repair; positive integer completion remains a separate conditional step. |
+| A convergent relative thermal dual strictly improves the cubic rate | New [heat-window theorem](relative-control.md), with a proved small-parameter improvement and an exterior contour bound. The available rate has not established a stronger κ upper bound. |
+| Exact shell criterion and nonnegative-profile obstruction at κ = 1/10 | New [compact-shell theorem](relative-control.md), including threshold, pointwise reserve, energy, and remote tail. Every nonnegative shell output at the stated benchmark fails the base-energy cap; signed output remains unresolved. |
 
 ## Limiting mechanism
 
@@ -90,13 +93,15 @@ The new necessity q ≥ 4π explains why optimizing this uniform absolute-norm m
 
 The exterior result is a lower bound for the stated source and norm. The inherited q > 4π family approaches that lower rate as q decreases to 4π; this does not assert that one fixed anchor geometry attains the limiting coefficient. The inverse energy is independent of the auxiliary anchor geometry, so the same upper-estimate family proves its exact rate.
 
-The witnesses are normalized compact Bessel windows minus their thermal Hankel transforms. Their exterior tail is exponentially small in B and polynomial in E. This achieves the sharp inverse and polynomial-norm exponents. However, its absolute integral against the spatial vacuum comparison exp(2π√a S(E,J)) diverges. Therefore this dual test cannot establish failure of the actual *relative* positivity budget. That precise mismatch is the central unresolved step between the sharp repair-norm result and a true construction upper bound.
+The original witnesses are normalized compact Bessel windows minus their thermal Hankel transforms. Their exterior tail is exponentially small in B and polynomial in E. This achieves the sharp inverse and polynomial-norm exponents. Their absolute integral against the spatial vacuum comparison exp(2π√a S(E,J)) diverges, so those witnesses cannot establish failure of the actual *relative* positivity budget. The new heat-regularized family has a convergent pairing and a strictly improved necessary relative rate. The remaining problem is the strength of that bound, rather than its integrability.
+
+The new shell formulation permits output on Ω_C minus Ω_B while controlling the distant tail through the full compact seed energy. At (κ,β,γ) = (1/10,1/5,1/4), the base energy would allow a decaying remote relative error, whereas exactly clearing the shell incurs an excessive enlarged-source energy. A single positive bump can cheaply cancel one thermal moment, but an adjacent-window combination proves that every nonnegative shell output still incurs the enlarged energy exponent. A successful profile for this criterion must use signed output on the lower shell. This restriction does not exclude κ = 1/10 in the allowed construction class.
 
 ## Endpoint and next question
 
 Neither the golden endpoint nor the universal upper endpoint has been realized or excluded as a spectral endpoint. No new feasible κ larger than the inherited golden range is claimed. The explicit certified historical tuple remains κ = 0.090169943749 at a₀ = 10¹⁶, on its stated analytic premises.
 
-The most relevant next problem is a spatially resolved estimate of the **complete** signed gap correction relative to the exterior vacuum density, including the threshold anchor. A large global polynomial norm or inverse energy may be concentrated where the vacuum density is much larger than its boundary minimum. Proving or excluding that possibility requires a different norm or a dual functional with a convergent pairing against the critical comparison. A growing-order thermal functional or a noncompact window with sufficiently rapid tails is a concrete candidate; a fixed derivative order cannot improve the known leading relative exponent, as proved in [rate.md](rate.md).
+The most relevant next problem is the full signed shell criterion or an effective estimate of the exact relative minimax value, including the threshold anchor. A large global polynomial norm or inverse energy may be concentrated where the vacuum comparison is much larger than its boundary minimum. The shell criterion now states the required inequality exactly, while the noncompact thermal dual supplies a valid convergent test. The ongoing growing-order analysis and signed moment extrapolation must improve their quantitative strength; matching finitely many moments does not suffice. A fixed derivative order cannot improve the old leading relative exponent, as proved in [rate.md](rate.md).
 
 Changes to the protection region, correlated initialization, or a different repair architecture also remain allowed by the problem. The sharp statements here concern the specified Ω_B, canonical compression, source, and norms; they do not automatically survive those changes. A bare scalar inverse improvement cannot settle the full problem, since the obstruction is already present in the even spinning Schur complement.
 
@@ -104,4 +109,6 @@ Changes to the protection region, correlated initialization, or a different repa
 
 The finite arithmetic certificate [rate-certificate.json](rate-certificate.json) is generated by [verify-rate.py](verify-rate.py) with Python standard-library rational arithmetic. It checks thermal derivative identities, the golden algebraic value, and the rigorous elliptic constant enclosure. The [historical replay](../work/replay/README.md) reran 228 comparisons from rounds 13, 18, and 19 without changing inputs. The separate Bessel-window check is a numerical sanity check of the analytic transform identity, with its parameters and dependency recorded beside its source.
 
-The sharp window theorem is an analytic proof, not an inference from finite matrices or sampled cutoffs. No spectrum, integer ceiling, moment list, or actual quadrature node was computed. This unit performs no Lean formalization. Independent reviews and unsuccessful route limitations are retained under [work](../work/STATUS.md).
+The [shell certificate](../work/shell-certificate.json) verifies nine exact rational rate comparisons; it does not decide the full shell criterion. The [heat record](../work/heat-window.json) contains exploratory floating-point optimizations, with independent replay and separate analytic review scopes. Negative sampled rates do not prove feasibility or a global limitation of the family.
+
+The sharp window, relative duality, and shell results are analytic proofs under their enumerated premises, not inferences from finite matrices or sampled cutoffs. No spectrum, integer ceiling, moment list, or actual quadrature node was computed. This unit performs no Lean formalization. Independent reviews and unsuccessful route limitations are retained under [work](../work/STATUS.md).

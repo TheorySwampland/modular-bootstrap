@@ -4,6 +4,8 @@
 
 2026-09-22 的阶段结果见 [结果报告](output/RESULT.md)。在列明的 canonical 分析前提下，新证明给出完整／偶对称逆与 spinning Schur 逆的精确指数率 8π、统一多项式外部范数修补的必要系数 q ≥ 4π，以及实际删隙源逆能量的精确指数率。真正最优 κ 和端点可达性仍未确定；研究正在继续处理空间相对误差，状态见 [工作记录](work/STATUS.md)。
 
+继续研究已得到完整 S/T 相对修补的精确对偶、可与临界权重配对的热核见证，以及包含阈值和远尾的空间壳层判据。在 κ = 1/10 的候选几何下，非负壳层输出被排除；允许有符号输出的完整构造仍未解决。这些结果没有改变目前的 κ 可行区间。
+
 | 文档 | 职责 |
 | --- | --- |
 | [ENTRY.md](ENTRY.md) | 唯一研究入口：任务目标、交付、权限和工作方式 |
@@ -15,6 +17,8 @@
 | [output/inverse-rate.md](output/inverse-rate.md) | 新的 Bessel window 证明：sharp inverse、统一修补与实际源成本 |
 | [output/rate.md](output/rate.md) | 全自旋源率、黄金比例充分模型、端点证书障碍及固定阶 thermal 限制 |
 | [output/universal-bound.md](output/universal-bound.md) | HMR 普适谱上界的适用性与严格常数区间 |
+| [output/relative-duality.md](output/relative-duality.md) | 完整 S/T 相对修补的精确 minimax、达到性与条件性必要界 |
+| [output/relative-control.md](output/relative-control.md) | 收敛热核对偶、完整壳层判据及非负输出障碍 |
 | [work/STATUS.md](work/STATUS.md) | 持久状态、复核及后续研究入口 |
 
 任务登记、启动提示词和运行记录由 [research-task 控制平面](https://github.com/ACACIA0047/research-task/blob/main/log/modular-bootstrap-kappa-bound.md)管理。
