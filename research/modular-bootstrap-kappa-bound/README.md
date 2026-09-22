@@ -8,7 +8,7 @@
 
 Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数衰减成本。在 a = 200 时，13 个真实源矩的剖面相对幅度小于 0.000330；补上共同热矩后，14 矩剖面幅度小于 0.03，两项证书都通过独立重放。新的有限自旋定理证明：任意固定有限自旋集，以及行数有界且最大自旋为 o(√a) 的输出，均无法达到当前充分能量预算。
 
-构造方面，允许自旋支撑增长后，约 a²/65536 个真正模零行的联合矩可精确匹配，相对成本指数小于 −9/64。该矩族需要随 a 增长的起始窗口阶数，尚未并入原来的低阶热矩。完整能量、真实阈值及更精细的空间估计是当前缺口；矩的数量本身不证明控制了所有危险方向。
+构造方面，约 a²/65536 个真正模零行的联合矩已能与原来的约 a/16 个热矩同时匹配，总相对成本指数仍小于 −3/80。完整能量已约化为一个带逆算子权重的交叉 Gram 谱界，所需数值／渐近上界尚未得到。要求整个 Taylor 压缩空间被现有矩族指数精确逼近，则有明确的标量平方根障碍。共同热矩加入后，真实阈值仍可精确补齐，但容量的充分成本界尚未证明。
 
 | 文档 | 职责 |
 | --- | --- |
@@ -39,6 +39,11 @@ Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数
 | [output/spinning-window-cost.md](output/spinning-window-cost.md) | 保持全部能量矩、匹配线性增长角向窗族的三行修正 |
 | [output/two-variable-moment.md](output/two-variable-moment.md) | 具有二次增长维数的真实模零行矩族、整数自旋插值与一致储备成本 |
 | [output/common-moment-cost.md](output/common-moment-cost.md) | 共同热矩增广、显式 Gram 更新与十四矩有限幅度证书 |
+| [output/mixed-thermal-union.md](output/mixed-thermal-union.md) | 保留原热矩并同时匹配二次增长角向族的一致成本证明 |
+| [output/mixed-energy-transfer.md](output/mixed-energy-transfer.md) | 矩匹配到完整能量的精确转移、带逆权交叉 Gram 证书与整体逼近障碍 |
+| [output/growing-spin-obstruction.md](output/growing-spin-obstruction.md) | 自旋行数缓慢增长时的统一带符号源与能量障碍 |
+| [output/augmented-threshold-capacity.md](output/augmented-threshold-capacity.md) | 共同热矩加入后的真实阈值独立性、最优修正与尚待控制的容量 |
+| [output/laplacian-tower.md](output/laplacian-tower.md) | 无限解析 Laplacian 塔的完备性与有限阶的显式不可见方向 |
 | [output/riesz-residual.md](output/riesz-residual.md) | 实际 Riesz 剖面的遗漏矩、有限全自旋尾界及验证能量下界 |
 | [output/riesz-threshold.md](output/riesz-threshold.md) | 值为一的热窗口、真实阈值能量恒等式与自旋平衡修正限制 |
 | [output/growing-compact-window.md](output/growing-compact-window.md) | 增长阶紧窗的源与尾部精确指数，以及基准能量和远尾预算的不同要求 |

@@ -326,6 +326,8 @@ No upper bound for \(Q(y)\) is supplied by the relative-reserve estimate, so (20
 
 In particular, the previous scalar endpoint argument for independence of the true threshold row no longer applies unchanged. Previously every selected window vanished at \(E=0\), whereas \(u_{C,0}(0)=-1\). The augmented space contains \(w_{32,C}(0)=1\), so this endpoint distinction has been consumed. A further exact threshold correction preserving the new moment requires a new independence and quantitative capacity estimate for the actual remainder row, or a direct controlled evaluation of (20). No such estimate is assumed here.
 
+The subsequent [augmented threshold theorem](augmented-threshold-capacity.md) proves the required strict independence by entire continuation and supplies an attained optimal correction quotient. Its asymptotic capacity bound remains open, so it does not upgrade the reserve certificate here to affordable true-threshold completion.
+
 ## Finite certificate route
 
 The stored refined matrix, single-window cross vector, and single-window source moment already determine every entry of (13) except \(\beta_w\). Therefore one additional validated integral of \(k_w^2\) suffices to evaluate this augmentation at \(a=200,N=12,s=6\). The original Gram and source certificates need not be recomputed.

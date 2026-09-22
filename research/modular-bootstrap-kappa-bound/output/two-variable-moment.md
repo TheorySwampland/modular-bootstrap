@@ -422,6 +422,8 @@ The spin-node condition holds for this choice. All constants in (28) are uniform
 
 ## Scope and verification
 
+The subsequent [union theorem](mixed-thermal-union.md) combines this rectangle with the complete earlier thermal band through order 32 + floor(a/16), preserving the strict total cost rate below −3/80. This additional conclusion requires its separate scalar-module and mixed-denominator argument; it is not implicit in the rectangular theorem above.
+
 The exact module calculation and the integer-spin interpolation were derived independently. A separate check confirmed the shell geometry, the physical Jacobian and the rational phase margin. The global regularity issue is essential: omitting the growing starting order would leave the claimed function-valued null family undefined for sufficiently high derivatives.
 
 The construction controls a two-dimensional collection of exact source moments at affordable reserve cost. It leaves the full compact inverse energy and the true threshold equation unresolved. The number of constraints and their location are not evidence that they exhaust the full small-eigenvalue subspace.
