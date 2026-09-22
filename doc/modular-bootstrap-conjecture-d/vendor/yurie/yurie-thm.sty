@@ -1,0 +1,156 @@
+\ProvidesPackage{yurie-thm}[2026/08/08 v2.0 Yurie Theorem Utility]
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Package dependency
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% LaTeXParser-LaTeXWorkshop-Off
+
+\RequirePackage{amsthm}
+
+\RequirePackage{zref-clever}
+\zcsetup{cap,abbrev,nameinlink}
+
+% LaTeXParser-LaTeXWorkshop-On
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Theorem setting
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Theorem style by amsthm
+
+\newtheoremstyle{TheoremStyle}{\parskip}{\parskip}{\itshape}{}{\bfseries}{.}{ }{}
+\newtheoremstyle{RemarkStyle}{\parskip}{\parskip}{\normalfont}{}{\bfseries}{.}{ }{}
+
+% Numbered theorem environment
+
+\begingroup
+\theoremstyle{TheoremStyle}
+\newtheorem{definition}{Definition}[section]
+\newtheorem{lemma}{Lemma}
+\newtheorem{theorem}{Theorem}
+\newtheorem{statement}{Statement}
+\endgroup
+
+% Unnumbered theorem environment
+
+\begingroup
+\theoremstyle{RemarkStyle}
+\newtheorem*{remark}{Remark}
+\newtheorem*{fact}{Fact}
+\endgroup
+
+% Proof environment
+
+\newenvironment{derivation}[1][Derivation]{
+    \begin{proof}[#1]
+    }{
+    \end{proof}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Reference style by zref-clever
+
+\zcRefTypeSetup{definition}{
+    Name-sg=Definition,
+    name-sg=definition,
+    Name-pl=Definitions,
+    name-pl=definitions,
+    Name-sg-ab=Def.,
+    name-sg-ab=def.,
+    Name-pl-ab=Defs.,
+    name-pl-ab=defs.,
+}
+
+\zcRefTypeSetup{theorem}{
+    Name-sg=Theorem,
+    name-sg=theorem,
+    Name-pl=Theorems,
+    name-pl=theorems,
+    Name-sg-ab=Thm.,
+    name-sg-ab=thm.,
+    Name-pl-ab=Thms.,
+    name-pl-ab=thms.,
+}
+
+\zcRefTypeSetup{lemma}{
+    Name-sg=Lemma,
+    name-sg=lemma,
+    Name-pl=Lemmas,
+    name-pl=lemmas,
+    Name-sg-ab=Lem.,
+    name-sg-ab=lem.,
+    Name-pl-ab=Lems.,
+    name-pl-ab=lems.,
+}
+
+\zcRefTypeSetup{statement}{
+    Name-sg=Statement,
+    name-sg=statement,
+    Name-pl=Statements,
+    name-pl=statements,
+    Name-sg-ab=Stat.,
+    name-sg-ab=stat.,
+    Name-pl-ab=Stats.,
+    name-pl-ab=stats.,
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Enumerate environment in theorem
+
+\AddToHook{env/definition/begin}{
+    \zcsetup{countertype={enumi=definition}}
+    \renewcommand{\labelenumi}{\textnormal{\arabic{enumi}.}}
+    \renewcommand{\theenumi}{\thedefinition.\arabic{enumi}}
+}
+
+\AddToHook{env/theorem/begin}{
+    \zcsetup{countertype={enumi=theorem}}
+    \renewcommand{\labelenumi}{\textnormal{\arabic{enumi}.}}
+    \renewcommand{\theenumi}{\thetheorem.\arabic{enumi}}
+}
+
+\AddToHook{env/lemma/begin}{
+    \zcsetup{countertype={enumi=lemma}}
+    \renewcommand{\labelenumi}{\textnormal{\arabic{enumi}.}}
+    \renewcommand{\theenumi}{\thelemma.\arabic{enumi}}
+}
+
+\AddToHook{env/statement/begin}{
+    \zcsetup{countertype={enumi=statement}}
+    \renewcommand{\labelenumi}{\textnormal{\arabic{enumi}.}}
+    \renewcommand{\theenumi}{\thestatement.\arabic{enumi}}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Expl3 implementation
+
+\ExplSyntaxOn
+
+% Shared theorem counter
+
+\cs_new_protected:Npn \__yurie_thm_share_counter:nn #1 #2
+{
+    \cs_gset_eq:cc {c@#1} {c@#2}
+    \cs_gset_eq:cc {p@#1} {p@#2}
+    \cs_gset_eq:cc {cl@#1} {cl@#2}
+    \cs_gset:cpn {the#1} {\use:c {the#2}}
+    \cs_gset:cpn {theH#1} {\use:c {theH#2}}
+}
+
+\cs_gset:Npn \theHdefinition {\thesection.\arabic{definition}}
+
+\__yurie_thm_share_counter:nn {lemma} {definition}
+\__yurie_thm_share_counter:nn {theorem} {definition}
+\__yurie_thm_share_counter:nn {statement} {definition}
+
+\ExplSyntaxOff
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

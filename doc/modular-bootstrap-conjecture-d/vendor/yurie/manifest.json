@@ -1,0 +1,14 @@
+{
+  "upstream": "https://github.com/yuriever/Yurie-LaTeXTool",
+  "commit": "5d0541b4792b85e7bf76ba198c40ad835f9c04ce",
+  "source_directory": "LaTeXMacro/Package",
+  "license": "MIT",
+  "local_modification": false,
+  "sha256": {
+    "yurie.sty": "a17acd6750270391f74a70022fb95c89850a8dcfd9e48ead1d7ce228a1458dd8",
+    "yurie-math.sty": "a27a440295ff3c26e639c2a091fef6c0ccb6f32be68469bf018e86c028bc9e5b",
+    "yurie-phy.sty": "f88f730cb660c4ca6d3c08ef6167a02365340542000a846f81a7e8d4fcbd400f",
+    "yurie-thm.sty": "6788c857af08b5e2a731b274bdd6d10e76002b9505f4e1b8c2b1989290da0cae",
+    "LICENSE": "b60fc1d84edadccc69b477b457938e50e5390bf03370b8037f62cb58574bda87"
+  }
+}

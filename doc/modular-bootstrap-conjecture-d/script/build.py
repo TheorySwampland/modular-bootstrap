@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 from pathlib import Path
 import shutil
 import subprocess
@@ -14,14 +15,20 @@ SOURCE = ROOT / "blueprint" / "src"
 WEB = ROOT / "blueprint" / "web"
 
 
-def run(command: list[str], cwd: Path = ROOT) -> None:
+def run(command: list[str], cwd: Path = ROOT, env: dict[str, str] | None = None) -> None:
     print("+", " ".join(command), flush=True)
-    subprocess.run(command, cwd=cwd, check=True)
+    subprocess.run(command, cwd=cwd, env=env, check=True)
 
 
 def pdf() -> None:
     auxiliary = SOURCE / ".aux"
     auxiliary.mkdir(exist_ok=True)
+    environment = os.environ.copy()
+    # Prefer the reviewed package snapshot; an empty path component retains
+    # the TeX distribution's default search path for standard dependencies.
+    environment["TEXINPUTS"] = os.pathsep.join(
+        [str(ROOT / "vendor" / "yurie"), environment.get("TEXINPUTS", ""), ""]
+    )
     run(
         [
             "latexmk",
@@ -31,6 +38,7 @@ def pdf() -> None:
             "print.tex",
         ],
         SOURCE,
+        env=environment,
     )
     output = ROOT / "output" / "pdf"
     output.mkdir(parents=True, exist_ok=True)
@@ -40,6 +48,8 @@ def pdf() -> None:
 
 
 def web() -> None:
+    if shutil.which("kpsewhich") is None:
+        raise SystemExit("The web build requires kpsewhich from a TeX installation to resolve nested TeX inputs.")
     # The leanblueprint CLI assumes a Lake project at the Git repository root.
     # This standalone document uses its plasTeX plugin directly instead.
     run(["plastex", "-c", "plastex.cfg", "web.tex"], SOURCE)

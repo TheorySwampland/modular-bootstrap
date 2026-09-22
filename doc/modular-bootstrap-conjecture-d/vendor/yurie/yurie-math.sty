@@ -1,0 +1,661 @@
+\ProvidesPackage{yurie-math}[2026/02/22 v1.1 Yurie Math Utility]
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Package dependency
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\RequirePackage{xparse} % LaTeXParser-LaTeXWorkshop-Skip
+\RequirePackage{xspace} % LaTeXParser-LaTeXWorkshop-Skip
+\RequirePackage{xcolor} % LaTeXParser-LaTeXWorkshop-Skip
+
+% Math
+\RequirePackage{amsmath}
+\RequirePackage{amssymb}
+\RequirePackage{mathtools}
+
+% Math font
+\RequirePackage{mathrsfs} % LaTeXParser-LaTeXWorkshop-Skip
+
+% Vertical and diagonal dot
+\RequirePackage{mathdots}
+
+% Bracket spacing
+\RequirePackage{mleftright}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Font
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Alternative frak font
+\DeclareFontFamily{U}{jkpmia}{\skewchar\font=127}
+\DeclareFontShape{U}{jkpmia}{m}{it}{<->s*[1.0] jkpmia}{}
+\DeclareFontShape{U}{jkpmia}{bx}{it}{<->ssub * jkpmia/m/it}{}
+\DeclareMathAlphabet{\mathfrakalt}{U}{jkpmia}{m}{it}
+
+% Wide check
+\DeclareFontFamily{U}{mathx}{\skewchar\font=127}
+\DeclareFontShape{U}{mathx}{m}{n}{<-> mathx10}{}
+\DeclareSymbolFont{mathx}{U}{mathx}{m}{n}
+\DeclareMathAccent{\widecheck}{0}{mathx}{"71}
+
+% Upright phi
+\DeclareFontFamily{U}{txmia}{\skewchar\font=127}
+\DeclareFontShape{U}{txmia}{m}{it}{<->s*[1.0] txmia}{}
+\DeclareFontShape{U}{txmia}{bx}{it}{<->ssub * txmia/m/it}{}
+\DeclareSymbolFont{lettersA}{U}{txmia}{m}{it}
+\DeclareMathSymbol{\phiup}{\mathord}{lettersA}{30}
+
+% Identity symbol
+\DeclareFontFamily{U}{bbold}{}
+\DeclareFontShape{U}{bbold}{m}{n}{<-> bbold10}{}
+\DeclareSymbolFont{bbold}{U}{bbold}{m}{n}
+\DeclareMathSymbol{\id}{\mathord}{bbold}{"31}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Constant
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\newcommand{\deltaMCDim}{4}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Macro
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Standard macro redefinition
+
+\renewcommand{\geq}{\geqslant}
+\renewcommand{\ge}{\geqslant}
+\renewcommand{\leq}{\leqslant}
+\renewcommand{\le}{\leqslant}
+
+\renewcommand{\Re}{\operatorname{Re}}
+\renewcommand{\Im}{\operatorname{Im}}
+
+\renewcommand{\mod}{\bmod}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Format control
+
+\newcommand{\checkk}[1]{\widecheck{#1}} % LaTeXParser-MathJax-Skip
+\newcommand{\barr}[1]{\overline{#1}}
+\newcommand{\hatt}[1]{\widehat{#1}}
+\newcommand{\tildee}[1]{\widetilde{#1}}
+
+\newcommand{\wave}[1]{\widetilde{#1}}
+
+\newcommand{\sss}[1]{#1} % LaTeXParser-MathJax-Skip
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Pairing
+
+\newcommand{\LR}[1]{\mleft(#1\mright)}
+\newcommand{\LRa}[1]{\bigl(#1\bigr)}
+\newcommand{\LRb}[1]{\Bigl(#1\Bigr)}
+\newcommand{\LRc}[1]{\biggl(#1\biggr)}
+\newcommand{\LRd}[1]{\Biggl(#1\Biggr)}
+
+\newcommand{\llbrack}{\mathopen{\lbrack\mspace{-2mu}\lbrack}}
+\newcommand{\rrbrack}{\mathclose{\rbrack\mspace{-2mu}\rbrack}}
+\newcommand{\llangle}{\mathopen{\langle\mspace{-4mu}\langle}}
+\newcommand{\rrangle}{\mathclose{\rangle\mspace{-4mu}\rangle}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Relation
+
+% Identical equal sign
+\newcommand{\eqq}{\equiv}
+
+% Defined equal sign
+\newcommand{\eqqq}{\coloneqq}
+\newcommand{\eqdef}{\coloneqq}
+
+% Phantom equal sign
+\newcommand{\peq}{\phantom{{}={}}}
+\newcommand{\peqq}{\phantom{{}=={}}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Operator
+
+% Times
+\newcommand{\xx}{\times}
+% Dot
+\newcommand{\cc}{\mathbin{\mathchoice{\mspace{-3mu}\cdot\mspace{-3mu}}{\mspace{-3mu}\cdot\mspace{-3mu}}{\cdot}{\cdot}}}
+% Tensor product
+\newcommand{\ox}{\otimes}
+\newcommand{\oxx}{\bigotimes}
+% Direct sum
+\newcommand{\os}{\oplus}
+\newcommand{\oss}{\bigoplus}
+% Wedge
+\newcommand{\ww}{\wedge}
+% Vee
+\newcommand{\vv}{\vee}
+% Small bullet
+\newcommand{\ccw}{\vcenter{\hbox{\scalebox{0.5}{$\circ$}}}} % LaTeXParser-MathJax-Skip
+\newcommand{\ccb}{\vcenter{\hbox{\scalebox{0.5}{$\bullet$}}}} % LaTeXParser-MathJax-Skip
+
+% Derivative
+\newcommand{\pp}{\partial}
+\newcommand{\ppb}{\bar{\partial}}
+\newcommand{\dd}{\mathrm{d}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Named function
+
+\newcommand{\abs}[1]{\mleft\lvert #1 \mright\rvert}
+
+% \newcommand{\arg}[1]{\operatorname{arg}\mleft(#1\mright)}
+\newcommand{\sign}[1]{\operatorname{sign}\mleft(#1\mright)}
+\newcommand{\step}[1]{\operatorname{\theta}\mleft(#1\mright)}
+\newcommand{\deltaD}[1]{\operatorname{\delta}\mleft(#1\mright)}
+\newcommand{\deltaC}[1]{\operatorname{\delta_{\mathbb{C}}}\mleft(#1\mright)}
+\newcommand{\deltaK}[1]{\operatorname{\delta_{\mathrm{K}}}\mleft(#1\mright)}
+\newcommand{\deltaMC}[1]{\operatorname{\delta^{(\deltaMCDim)}}\mleft(#1\mright)}
+\newcommand{\BigO}[1]{O\mleft(#1\mright)}
+\newcommand{\SmallO}[1]{o\mleft(#1\mright)}
+
+\newcommand{\gm}[1]{\operatorname{\Gamma}\mleft(#1\mright)}
+\newcommand{\bt}[1]{\operatorname{B}\mleft(#1\mright)}
+\newcommand{\mg}[2]{\operatorname{\Gamma}\mleft[\genfrac..{0pt}{}{#1}{#2}\mright]}
+\newcommand{\Foa}[1]{\operatorname{{}_{0}F_{1}}\mleft(#1\mright)}
+\newcommand{\Faa}[1]{\operatorname{{}_{1}F_{1}}\mleft(#1\mright)}
+\newcommand{\Fba}[1]{\operatorname{{}_{2}F_{1}}\mleft(#1\mright)}
+\newcommand{\Fcb}[1]{\operatorname{{}_{3}F_{2}}\mleft(#1\mright)}
+\newcommand{\Fpq}[5]{\operatorname{{}_{#1}F_{#2}}\mleft[\genfrac..{0pt}{}{#3}{#4};#5\mright]}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Analysis
+
+% Set
+\newcommand{\set}[1]{\lbrace #1 \rbrace}
+\newcommand{\given}{\,\vert\,\mathopen{}}
+
+% Evaluation
+\newcommand{\eval}[2]{\mleft. #1 \mright\vert_{#2}}
+\newcommand{\evall}[2]{\mleft.\mleft( #1 \mright)\mright\vert_{#2}}
+
+% Support
+\newcommand{\supp}{\operatorname{supp}}
+
+% Integral
+\newcommand{\intt}[1]{\int #1\,}
+\newcommand{\inttt}[2]{\int_{#2} #1\,}
+\newcommand{\intrange}[3]{\int_{#2}^{#3} #1\,}
+\newcommand{\ointt}[1]{\oint #1\,}
+\newcommand{\ointtt}[2]{\oint_{#2} #1\,}
+% Residue
+% \newcommand{\res}{\operatorname{res}}
+% \newcommand{\Res}{\operatorname{Res}}
+% Discontinuity
+\newcommand{\Disc}{\operatorname{Disc}}
+% Volume
+\newcommand{\Vol}{\operatorname{Vol}}
+
+% Hilbert space
+\newcommand{\hil}{\mathcal{H}}
+% Inner product
+\newcommand{\ip}[1]{\langle #1 \rangle}
+% Norm
+\newcommand{\norm}[1]{\lVert #1 \rVert}
+% Direct integral
+\newcommand{\osint}{\int^{\oplus}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Algebra
+
+% Transpose
+\newcommand{\tp}{{\scriptscriptstyle\mathsf{T}}}
+% Dual
+\newcommand{\dual}{\prime}
+
+% Diagonal
+\newcommand{\diag}{\operatorname{diag}}
+% Trace
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Tr}{\operatorname{Tr}}
+
+% Automorphism and endomorphism
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\End}{\operatorname{End}}
+
+% Adjoint action
+\newcommand{\ad}{\operatorname{ad}}
+\newcommand{\Ad}{\operatorname{Ad}}
+
+% Symmetrization
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Alt}{\operatorname{Alt}}
+
+% Ideal
+\newcommand{\ideal}[1]{\left\langle #1 \right\rangle}
+% Spectrum
+\newcommand{\spec}{\operatorname{spec}}
+\newcommand{\Spec}{\operatorname{Spec}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Lie algebra
+
+\newcommand{\lie}[1]{\mathfrak{#1}}
+
+% Universal enveloping algebra
+\newcommand{\Ulie}{\operatorname{U}}
+% Center of universal enveloping algebra
+\newcommand{\Clie}{\operatorname{Z}}
+
+% Classical Lie algebra
+\newcommand{\gllie}{\operatorname{\mathfrak{gl}}}
+\newcommand{\glgroup}{\operatorname{GL}}
+%
+\newcommand{\oolie}{\operatorname{\mathfrak{o}}}
+\newcommand{\oogroup}{\operatorname{O}}
+%
+\newcommand{\solie}{\operatorname{\mathfrak{so}}}
+\newcommand{\sogroup}{\operatorname{SO}}
+\newcommand{\spingroup}{\operatorname{Spin}}
+%
+\newcommand{\isolie}{\operatorname{\mathfrak{iso}}}
+\newcommand{\isogroup}{\operatorname{ISO}}
+%
+\newcommand{\uulie}{\operatorname{\mathfrak{u}}}
+\newcommand{\uugroup}{\operatorname{U}}
+%
+\newcommand{\sulie}{\operatorname{\mathfrak{su}}}
+\newcommand{\sugroup}{\operatorname{SU}}
+%
+\newcommand{\sllie}{\operatorname{\mathfrak{sl}}}
+\newcommand{\slgroup}{\operatorname{SL}}
+%
+\newcommand{\splie}{\operatorname{\mathfrak{sp}}}
+\newcommand{\spgroup}{\operatorname{Sp}}
+
+% Lie algebra font
+\newcommand{\alie}{\mathfrak{a}}
+\newcommand{\blie}{\mathfrak{b}}
+\newcommand{\clie}{\mathfrak{c}}
+\newcommand{\dlie}{\mathfrak{d}}
+\newcommand{\elie}{\mathfrak{e}}
+\newcommand{\flie}{\mathfrak{f}}
+\newcommand{\glie}{\mathfrak{g}}
+\newcommand{\hlie}{\mathfrak{h}}
+\newcommand{\ilie}{\mathfrak{i}}
+\newcommand{\jlie}{\mathfrak{j}}
+\newcommand{\klie}{\mathfrakalt{k}}
+\newcommand{\llie}{\mathfrak{l}}
+\newcommand{\mlie}{\mathfrak{m}}
+\newcommand{\nlie}{\mathfrak{n}}
+\newcommand{\olie}{\mathfrak{o}}
+\newcommand{\plie}{\mathfrak{p}}
+\newcommand{\qlie}{\mathfrak{q}}
+\newcommand{\rlie}{\mathfrak{r}}
+\newcommand{\slie}{\mathfrak{s}}
+\newcommand{\tlie}{\mathfrak{t}}
+\newcommand{\ulie}{\mathfrak{u}}
+\newcommand{\vlie}{\mathfrakalt{v}}
+\newcommand{\wlie}{\mathfrakalt{w}}
+\newcommand{\xlie}{\mathfrakalt{x}}
+\newcommand{\ylie}{\mathfrakalt{y}}
+\newcommand{\zlie}{\mathfrakalt{z}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Category theory
+
+% Category
+\newcommand{\cat}[1]{\mathsf{#1}}
+\newcommand{\catSet}{\mathsf{Set}}
+\newcommand{\catVec}{\mathsf{Vec}}
+\newcommand{\catMod}{\mathsf{Mod}}
+\newcommand{\catRep}{\mathsf{Rep}}
+\newcommand{\catCat}{\mathsf{Cat}}
+
+% Functor
+\newcommand{\obj}{\operatorname{obj}}
+\newcommand{\Obj}{\operatorname{Obj}}
+% \newcommand{\hom}{\operatorname{hom}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\ind}{\operatorname{ind}}
+\newcommand{\Ind}{\operatorname{Ind}}
+\newcommand{\res}{\operatorname{res}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\Tor}{\operatorname{Tor}}
+
+% Injective
+\newcommand{\inj}{\rightarrowtail}
+% Surjective
+\newcommand{\surj}{\twoheadrightarrow}
+% Isomorphism
+\newcommand{\iso}{\simeq}
+
+% Kernel/cokernel/image/coimage
+% \newcommand{\ker}{\operatorname{ker}}
+\newcommand{\coker}{\operatorname{coker}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\coim}{\operatorname{coim}}
+
+% Dimension
+% \newcommand{\dim}{\operatorname{dim}}
+\newcommand{\codim}{\operatorname{codim}}
+
+% Inverse and direct limit
+\newcommand{\limInverse}{\varprojlim}
+\newcommand{\limDirect}{\varinjlim}
+
+% Category font
+\newcommand{\catA}{\mathsf{A}}
+\newcommand{\catB}{\mathsf{B}}
+\newcommand{\catC}{\mathsf{C}}
+\newcommand{\catD}{\mathsf{D}}
+\newcommand{\catE}{\mathsf{E}}
+\newcommand{\catF}{\mathsf{F}}
+\newcommand{\catG}{\mathsf{G}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Number system
+
+% Real
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\RRstar}{\mathbb{R}^{*}}
+\newcommand{\RRgeq}{\mathbb{R}_{\scriptscriptstyle \geqslant 0}}
+\newcommand{\RRleq}{\mathbb{R}_{\scriptscriptstyle \leqslant 0}}
+\newcommand{\RRg}{\mathbb{R}_{\scriptscriptstyle > 0}}
+\newcommand{\RRl}{\mathbb{R}_{\scriptscriptstyle < 0}}
+
+% Integer
+\newcommand{\ZZ}{\mathbb{Z}}
+\newcommand{\NN}{\mathbb{N}}
+\newcommand{\ZZgeq}{\mathbb{Z}_{\scriptscriptstyle \geqslant 0}}
+\newcommand{\ZZleq}{\mathbb{Z}_{\scriptscriptstyle \leqslant 0}}
+\newcommand{\ZZg}{\mathbb{Z}_{\scriptscriptstyle > 0}}
+\newcommand{\ZZl}{\mathbb{Z}_{\scriptscriptstyle < 0}}
+
+% Rational
+\newcommand{\QQ}{\mathbb{Q}}
+\newcommand{\QQstar}{\mathbb{Q}^{*}}
+\newcommand{\QQgeq}{\mathbb{Q}_{\scriptscriptstyle \geqslant 0}}
+\newcommand{\QQleq}{\mathbb{Q}_{\scriptscriptstyle \leqslant 0}}
+\newcommand{\QQg}{\mathbb{Q}_{\scriptscriptstyle > 0}}
+\newcommand{\QQl}{\mathbb{Q}_{\scriptscriptstyle < 0}}
+
+% Complex
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\CCstar}{\mathbb{C}^{*}}
+
+% Projective
+\newcommand{\CP}{\mathbb{CP}}
+\newcommand{\RP}{\mathbb{RP}}
+
+% P-adic
+\newcommand{\Qp}{\mathbb{Q}_{p}}
+\newcommand{\Zp}{\mathbb{Z}_{p}}
+\newcommand{\Up}{\mathbb{U}_{p}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Calligraphic capital letter
+
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cC}{\mathcal{C}}
+\newcommand{\cD}{\mathcal{D}}
+\newcommand{\cE}{\mathcal{E}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cH}{\mathcal{H}}
+\newcommand{\cI}{\mathcal{I}}
+\newcommand{\cJ}{\mathcal{J}}
+\newcommand{\cK}{\mathcal{K}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cO}{\mathcal{O}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cQ}{\mathcal{Q}}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\cS}{\mathcal{S}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\cU}{\mathcal{U}}
+\newcommand{\cV}{\mathcal{V}}
+\newcommand{\cW}{\mathcal{W}}
+\newcommand{\cX}{\mathcal{X}}
+\newcommand{\cY}{\mathcal{Y}}
+\newcommand{\cZ}{\mathcal{Z}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Misc
+
+% Half
+\newcommand{\half}{\frac{1}{2}}
+\newcommand{\thalf}{\tfrac{1}{2}}
+% Imaginary unit
+\newcommand{\ii}{i}
+% Infinity
+\newcommand{\oo}{\infty}
+% Natural exponent
+\newcommand{\ee}{e}
+
+% Matrix
+\newcommand{\bmat}[1]{\begin{bmatrix}#1\end{bmatrix}} % tex-fmt: skip
+\newcommand{\pmat}[1]{\begin{pmatrix}#1\end{pmatrix}} % tex-fmt: skip
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\ExplSyntaxOn
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Private helper
+%
+% \__yurie_math_short_sign:n        {tl} - map +,- to \mathord{+},\mathord{-}
+% \__yurie_math_op:nn               {op} {arg} - op(arg); arg optional
+% \__yurie_math_op_star:nnn         {op} {star} {arg} - op(arg); arg optional; star applies short-sign
+% \__yurie_math_op_star_sup:nnnn    {op} {star} {arg} {sup} - op^(sup)(arg); arg and sup optional; star applies short-sign
+% \__yurie_math_genfrac:nnnn        {op} {num} {den} {suffix} - op[genfrac(num,den) suffix]
+% \__yurie_math_genfrac_star:nnnnn  {op} {star} {num} {den} {suffix} - op[genfrac(num,den) suffix]; star applies short-sign to num and den
+
+\tl_new:N \l__yurie_math_tmp_tl
+
+\cs_new_protected:Npn \__yurie_math_short_sign:n #1
+{
+    \tl_set:Nn \l__yurie_math_tmp_tl {#1}
+    \tl_replace_all:Nnn \l__yurie_math_tmp_tl {+} {\mathord{+}}
+    \tl_replace_all:Nnn \l__yurie_math_tmp_tl {-} {\mathord{-}}
+    \tl_use:N \l__yurie_math_tmp_tl
+}
+
+\cs_new_protected:Npn \__yurie_math_op:nn #1 #2
+{
+    \IfNoValueTF{#2}{ #1\mathclose{} }{ #1\mleft(#2\mright) }
+}
+
+\cs_new_protected:Npn \__yurie_math_op_star:nnn #1 #2 #3
+{
+    \IfNoValueTF{#3}
+    { #1\mathclose{} }
+    {
+        #1\mleft(
+            \IfBooleanTF{#2}{ \__yurie_math_short_sign:n {#3} }{ #3 }
+        \mright)
+    }
+}
+
+\cs_new_protected:Npn \__yurie_math_op_star_sup:nnnn #1 #2 #3 #4
+{
+    \IfNoValueTF{#3}
+    { #1\mathclose{} }
+    {
+        #1 \IfNoValueF{#4}{ \sp{(#4)} }
+        \mleft(
+            \IfBooleanTF{#2}{ \__yurie_math_short_sign:n {#3} }{ #3 }
+        \mright)
+    }
+}
+
+\cs_new_protected:Npn \__yurie_math_genfrac:nnnn #1 #2 #3 #4
+{
+    #1\mleft[ \genfrac..{0pt}{}{#2}{#3} #4 \mright]
+}
+
+\cs_new_protected:Npn \__yurie_math_genfrac_star:nnnnn #1 #2 #3 #4 #5
+{
+    #1\mleft[
+        \genfrac..{0pt}{}{
+            \IfBooleanTF{#2}{ \__yurie_math_short_sign:n {#3} }{ #3 }
+        }{
+            \IfBooleanTF{#2}{ \__yurie_math_short_sign:n {#4} }{ #4 }
+        }
+        #5
+    \mright]
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Public interface
+
+\NewDocumentCommand{\YurieMathShortSign}{m}{
+    \__yurie_math_short_sign:n {#1}
+}
+
+\NewDocumentCommand{\YurieMathOp}{m g}{
+    \__yurie_math_op:nn {#1} {#2}
+}
+
+\NewDocumentCommand{\YurieMathOpStar}{s m g}{
+    \__yurie_math_op_star:nnn {#2} {#1} {#3}
+}
+
+\NewDocumentCommand{\YurieMathOpStarSup}{s m g g}{
+    \__yurie_math_op_star_sup:nnnn {#2} {#1} {#3} {#4}
+}
+
+\NewDocumentCommand{\YurieMathGenfrac}{m m m m}{
+    \__yurie_math_genfrac:nnnn {#1} {#2} {#3} {#4}
+}
+
+\NewDocumentCommand{\YurieMathGenfracStar}{s m m m m}{
+    \__yurie_math_genfrac_star:nnnnn {#2} {#1} {#3} {#4} {#5}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% User interface
+
+\RenewDocumentCommand{\sss}{m}{
+    \__yurie_math_short_sign:n {#1}
+}
+
+\RenewDocumentCommand{\arg}{s g}{
+    \__yurie_math_op_star:nnn {\operatorname{arg}} {#1} {#2}
+}
+
+\RenewDocumentCommand{\sign}{s g}{
+    \__yurie_math_op_star:nnn {\operatorname{sign}} {#1} {#2}
+}
+
+\RenewDocumentCommand{\step}{s g}{
+    \__yurie_math_op_star:nnn {\operatorname{\theta}} {#1} {#2}
+}
+
+\RenewDocumentCommand{\deltaD}{s g g}{
+    \__yurie_math_op_star_sup:nnnn {\operatorname{\delta}} {#1} {#2} {#3}
+}
+
+\RenewDocumentCommand{\deltaC}{s g}{
+    \__yurie_math_op_star:nnn {\operatorname{\delta}\sb{\mathbb{C}}} {#1} {#2}
+}
+
+\RenewDocumentCommand{\deltaK}{s g}{
+    \__yurie_math_op_star:nnn {\operatorname{\delta}\sb{\mathrm{K}}} {#1} {#2}
+}
+
+\RenewDocumentCommand{\deltaMC}{s g}{
+    \__yurie_math_op_star:nnn {\operatorname{\delta}\sp{(\deltaMCDim)}} {#1} {#2}
+}
+
+\RenewDocumentCommand{\BigO}{s g}{
+    \__yurie_math_op_star:nnn {O} {#1} {#2}
+}
+
+\RenewDocumentCommand{\SmallO}{s g}{
+    \__yurie_math_op_star:nnn {o} {#1} {#2}
+}
+
+\RenewDocumentCommand{\gm}{s g}{
+    \__yurie_math_op_star:nnn {\operatorname{\Gamma}} {#1} {#2}
+}
+
+\RenewDocumentCommand{\bt}{s g}{
+    \__yurie_math_op_star:nnn {\operatorname{B}} {#1} {#2}
+}
+
+\RenewDocumentCommand{\mg}{s m m}{
+    \__yurie_math_genfrac_star:nnnnn {\operatorname{\Gamma}} {#1} {#2} {#3} {}
+}
+
+\RenewDocumentCommand{\Foa}{g}{
+    \__yurie_math_op:nn {\operatorname{{}\sb{0}F\sb{1}}} {#1}
+}
+
+\RenewDocumentCommand{\Faa}{g}{
+    \__yurie_math_op:nn {\operatorname{{}\sb{1}F\sb{1}}} {#1}
+}
+
+\RenewDocumentCommand{\Fba}{g}{
+    \__yurie_math_op:nn {\operatorname{{}\sb{2}F\sb{1}}} {#1}
+}
+
+\RenewDocumentCommand{\Fcb}{g}{
+    \__yurie_math_op:nn {\operatorname{{}\sb{3}F\sb{2}}} {#1}
+}
+
+\RenewDocumentCommand{\Fpq}{m m m m m}{
+    \__yurie_math_genfrac:nnnn {\operatorname{{}\sb{#1}F\sb{#2}}} {#3} {#4} {;#5}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Redefinition with mathtools
+
+\cs_undefine:N \set
+\cs_undefine:N \eval
+\cs_undefine:N \evall
+\cs_undefine:N \ip
+\cs_undefine:N \norm
+
+\DeclarePairedDelimiterX{\set}[1]{\lbrace}{\rbrace}{
+    \cs_set:Npn \given { \,\delimsize\vert\allowbreak\,\mathopen{} }
+    #1
+}
+
+\DeclarePairedDelimiterXPP{\eval}[2]{}{.}{\rvert}{\sb{#2}}{#1}
+
+\DeclarePairedDelimiterXPP{\evall}[2]{}{.}{\rvert}{\sb{#2}}{
+    \delimsize\lparen #1 \delimsize\rparen \!
+}
+
+\DeclarePairedDelimiter{\ip}{\langle}{\rangle}
+\DeclarePairedDelimiter{\norm}{\lVert}{\rVert}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\ExplSyntaxOff
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

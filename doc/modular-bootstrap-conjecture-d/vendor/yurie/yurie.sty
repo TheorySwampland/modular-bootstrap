@@ -1,0 +1,278 @@
+\ProvidesPackage{yurie}[2026/08/08 v1.2 Yurie Package Utility]
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Package dependency
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% LaTeXParser-LaTeXWorkshop-Off
+
+\RequirePackage{xparse}
+\RequirePackage{xspace}
+\RequirePackage{xcolor}
+
+\RequirePackage{amsmath}
+\RequirePackage{graphicx}
+
+\RequirePackage{indentfirst}
+
+% LaTeXParser-LaTeXWorkshop-On
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Color
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\definecolor{LinkColor}{rgb}{0.06,0.31,0.55}
+\definecolor{CiteColor}{rgb}{0.0,0.55,0.0}
+\definecolor{UrlColor}{rgb}{0.55,0.28,0.55}
+
+\newcommand{\red}[1]{{\color{red} #1}}
+\newcommand{\green}[1]{{\color{green} #1}}
+\newcommand{\blue}[1]{{\color{blue} #1}}
+\newcommand{\cyan}[1]{{\color{cyan} #1}}
+\newcommand{\magenta}[1]{{\color{magenta} #1}}
+\newcommand{\yellow}[1]{{\color{yellow} #1}}
+\newcommand{\brown}[1]{{\color{brown} #1}}
+\newcommand{\orange}[1]{{\color{orange} #1}}
+\newcommand{\pink}[1]{{\color{pink} #1}}
+\newcommand{\purple}[1]{{\color{purple} #1}}
+\newcommand{\gray}[1]{{\color{gray} #1}}
+\newcommand{\black}[1]{{\color{black} #1}}
+\newcommand{\white}[1]{{\color{white} #1}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Macro
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Phrase shortcut
+
+\ExplSyntaxOn
+
+% Lightweight xspace
+
+\cs_new_protected:Npn \__yurie_light_xspace:
+{
+    \mode_if_math:TF
+    {}
+    { \peek_catcode:NTF a { \c_space_tl } { } }
+}
+
+% Smart period for abbreviation
+
+\cs_new_protected:Npn \__yurie_only_onedot:
+{
+    \peek_meaning:NTF .
+    { }
+    { .\null }
+}
+
+\NewDocumentCommand{\YurieXLightSpace}{}{\__yurie_light_xspace:}
+\NewDocumentCommand{\YurieOnlyOneDot}{}{\__yurie_only_onedot:}
+
+\NewDocumentCommand{\eg}{}{\emph{e.g} \__yurie_only_onedot: \xspace}
+\NewDocumentCommand{\ie}{}{\emph{i.e} \__yurie_only_onedot: \xspace}
+\NewDocumentCommand{\cf}{}{\emph{c.f} \__yurie_only_onedot: \xspace}
+\NewDocumentCommand{\etc}{}{\emph{etc} \__yurie_only_onedot: \xspace}
+\NewDocumentCommand{\etal}{}{\emph{et \c_space_tl al} \__yurie_only_onedot: \xspace}
+\NewDocumentCommand{\vs}{}{\emph{vs} \__yurie_only_onedot: \xspace}
+\NewDocumentCommand{\wrt}{}{w.r.t \__yurie_only_onedot: \xspace}
+\NewDocumentCommand{\dof}{}{d.o.f \__yurie_only_onedot: \xspace}
+
+\NewDocumentCommand{\lhs}{}{\ensuremath{\mathsf{l.h.s \__yurie_only_onedot:}} \xspace}
+\NewDocumentCommand{\rhs}{}{\ensuremath{\mathsf{r.h.s \__yurie_only_onedot:}} \xspace}
+\NewDocumentCommand{\const}{}{\ensuremath{\mathsf{const \__yurie_only_onedot:}} \xspace}
+\NewDocumentCommand{\rest}{}{\ensuremath{\,\mathord{\cdots}\,} \xspace}
+\NewDocumentCommand{\become}{}{\ensuremath{\to} \xspace}
+\NewDocumentCommand{\pass}{}{{\color{gray}\textbf{PASS}} \xspace}
+
+\ExplSyntaxOff
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Misc
+
+% Text in math environment
+\newcommand{\textInMath}[1]{\, \text{ #1 }\, }
+% Math environment in section title; modified by the option hyperref
+\newcommand{\mathInTitle}[2]{$#1$}
+
+% Numbering in math environment
+\newcommand{\nn}{\nonumber}
+\newcommand{\nnn}{\addtocounter{equation}{1}\tag{\theequation}}
+
+% Table setting
+\newcommand{\TableHSpace}[1]{\setlength{\tabcolsep}{#1}}
+\newcommand{\TableVSpaceBy}[1]{\renewcommand{\arraystretch}{#1}}
+\newcommand{\TableLineWidth}[1]{\setlength{\arrayrulewidth}{#1}}
+
+% Author info
+\newcommand{\affiliation}[2]{{\centering${}^{#1}${\itshape\small#2}\par}}
+\newcommand{\email}[1]{{\centering\ttfamily#1\par}}
+
+% Reference; modified by the option zref
+\newcommand{\eref}[1]{\eqref{#1}}
+\newcommand{\rref}[1]{\ref{#1}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Option
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Option flag
+
+% LaTeXParser-LaTeXWorkshop-Off
+
+\ExplSyntaxOn
+
+% Option value
+\bool_new:N \l__yurie_geometry_bool
+\bool_new:N \l__yurie_hyperref_bool
+\bool_new:N \l__yurie_biblatex_bool
+\bool_new:N \l__yurie_tikz_bool
+\bool_new:N \l__yurie_zref_bool
+
+% Option error message
+\msg_new:nnn {yurie} {unknown-option}
+{
+    Unknown~option:~'#1'~with~value~'#2'.~
+    Valid~options:~geometry,~hyperref,~biblatex,~tikz,~zref.
+}
+
+% Option declaration
+\DeclareKeys
+{
+    geometry .bool_set:N = \l__yurie_geometry_bool,
+    geometry .initial:n = true,
+    geometry .default:n = true,
+
+    hyperref .bool_set:N = \l__yurie_hyperref_bool,
+    hyperref .initial:n = true,
+    hyperref .default:n = true,
+
+    biblatex .bool_set:N = \l__yurie_biblatex_bool,
+    biblatex .initial:n = true,
+    biblatex .default:n = true,
+
+    tikz .bool_set:N = \l__yurie_tikz_bool,
+    tikz .initial:n = false,
+    tikz .default:n = true,
+
+    zref .bool_set:N = \l__yurie_zref_bool,
+    zref .initial:n = false,
+    zref .default:n = true,
+
+    unknown .code:n = {
+        \msg_error:nnxxx {yurie} {unknown-option} {\l_keys_key_str} {\exp_not:n {#1}} {}
+    }
+}
+
+% Option processing
+\ProcessKeyOptions
+
+% Geometry (layout + list tuning)
+\bool_if:NT \l__yurie_geometry_bool
+{
+    \RequirePackage{geometry}
+    \geometry{margin=20mm}
+    \setlength{\parskip}{1em}
+    \linespread{1.1}
+
+    \RequirePackage{enumitem}
+    \setlist{leftmargin=*,topsep=0pt}
+    \setlist[1]{labelindent=\parindent}
+}
+
+% Hyperref
+\bool_if:NT \l__yurie_hyperref_bool
+{
+    \RequirePackage{hyperref}
+    \hypersetup{
+        linktoc=all,
+        colorlinks=true,
+        linkcolor=LinkColor,
+        citecolor=CiteColor,
+        urlcolor=UrlColor
+    }
+
+    % Hyperref expects local \def/\let substitutions in PDF strings.
+    \pdfstringdefDisableCommands{
+        \def\YurieXLightSpace{\xspace}
+        \def\YurieSmartPeriod{.\xspace}
+        \def\eg{e.g.\xspace}
+        \def\ie{i.e.\xspace}
+        \def\cf{c.f.\xspace}
+        \def\etc{etc.\xspace}
+        \def\etal{et al.\xspace}
+        \def\vs{vs.\xspace}
+        \def\wrt{w.r.t.\xspace}
+        \def\dof{d.o.f.\xspace}
+        \def\lhs{l.h.s.\xspace}
+        \def\rhs{r.h.s.\xspace}
+        \def\const{const.\xspace}
+        \def\become{->\xspace}
+        \def\rest{...\xspace}
+        \def\pass{PASS\xspace}
+        \def\mathInTitle#1#2{#2}
+    }
+
+    \RenewDocumentCommand{\mathInTitle}{m m}{\texorpdfstring{$#1$}{#2}}
+}
+
+% Biblatex
+\bool_if:NT \l__yurie_biblatex_bool
+{
+    \RequirePackage[citestyle=numeric-comp,backend=biber]{biblatex}
+    \ExecuteBibliographyOptions{
+        backref=true,
+        backrefstyle=none,
+        sorting=none,
+        maxbibnames=10
+    }
+}
+
+% Tikz
+\bool_if:NT \l__yurie_tikz_bool
+{
+    \RequirePackage{tikz}
+    \RequirePackage{tikz-cd}
+    \RequirePackage{quiver}
+}
+
+% Zref
+\bool_if:NT \l__yurie_zref_bool
+{
+    \RequirePackage{zref-clever}
+    \zcsetup{cap,abbrev,nameinlink}
+
+    \zcRefTypeSetup{equation}{
+        name-sg = {},
+        name-pl = {},
+        Name-sg = {},
+        Name-pl = {}
+    }
+
+    \RenewDocumentCommand{\eref}{m}
+    {
+        \tl_if_empty:nTF {#1}
+        { {\color{blue}\bfseries (??)} }
+        { \zcref{#1} }
+    }
+    \RenewDocumentCommand{\rref}{m}
+    {
+        \tl_if_empty:nTF {#1}
+        { {\color{blue}\bfseries ??} }
+        { \zcref{#1} }
+    }
+}
+
+\ExplSyntaxOff
+
+% LaTeXParser-LaTeXWorkshop-On
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

@@ -1,0 +1,382 @@
+\ProvidesPackage{yurie-phy}[2026/02/22 v1.1 Yurie Physics Utility]
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Package dependency
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\RequirePackage{xparse} % LaTeXParser-LaTeXWorkshop-Skip
+\RequirePackage{xspace} % LaTeXParser-LaTeXWorkshop-Skip
+\RequirePackage{xcolor} % LaTeXParser-LaTeXWorkshop-Skip
+\RequirePackage{trimclip} % LaTeXParser-LaTeXWorkshop-Skip
+
+\RequirePackage{mathtools}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Color
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\definecolor{Incoming}{rgb}{0.8,0,0}
+\definecolor{Outgoing}{rgb}{0,0,0.8}
+\definecolor{Tachyonic}{rgb}{0.5,0.15,0.8}
+\definecolor{ColorSymmetrizer}{rgb}{0.6,0.4,0.2}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Macro
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Incoming/outgoing
+
+% LaTeXParser-MathJax-Off
+
+\newcommand{\io}[1]{\mathcolor{Tachyonic}{#1}}
+\newcommand{\oi}[1]{\mathcolor{Tachyonic}{#1}}
+\newcommand{\tac}[1]{\mathcolor{Tachyonic}{#1}}
+
+\newcommand{\inn}{\mathcolor{Incoming}{\mathsf{i}}}
+\newcommand{\out}{\mathcolor{Outgoing}{\mathsf{o}}}
+\newcommand{\innout}{\mathcolor{Incoming}{\mathsf{i}}\mathcolor{Outgoing}{\mathsf{o}}}
+\newcommand{\outinn}{\mathcolor{Outgoing}{\mathsf{o}}\mathcolor{Incoming}{\mathsf{i}}}
+
+\newcommand{\tacp}{\mathcolor{Tachyonic}{\texttt{+}}}
+\newcommand{\tacm}{\mathcolor{Tachyonic}{\texttt{-}}}
+\newcommand{\tacpm}{\mathcolor{Tachyonic}{\text{\ttfamily \rlap{+}\raisebox{-0.5ex}{-}}}}
+\newcommand{\tacmp}{\mathcolor{Tachyonic}{\text{\ttfamily \rlap{+}\raisebox{0.5ex}{-}}}}
+
+% LaTeXParser-MathJax-On
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Braket notation
+
+% Operator
+\newcommand{\op}{\mathcal{O}}
+% Normal ordering
+\newcommand{\normal}[1]{\mathopen{:}#1\mathclose{:}}
+
+% Vacuum
+\newcommand{\vacL}{\langle 0 \rvert}
+\newcommand{\vacR}{\lvert 0 \rangle}
+\newcommand{\vac}{\lvert 0 \rangle}
+
+% Expectation value
+\newcommand{\ev}[1]{\langle #1 \rangle}
+\newcommand{\vev}[1]{\langle #1 \rangle}
+\newcommand{\vevv}[1]{\langle\!\langle #1 \rangle\!\rangle}
+
+% Braket
+\newcommand{\bra}[1]{\langle #1 \rvert}
+\newcommand{\ket}[1]{\lvert #1 \rangle}
+\newcommand{\braket}[2]{\langle #1 \mathclose{}\vert\mathopen{} #2 \rangle}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Spinor helicity
+
+% Angle bra
+\newcommand{\braA}[1]{\langle #1 \rvert}
+
+% Angle ket
+\newcommand{\ketA}[1]{\lvert #1 \rangle}
+
+% Square bra
+\newcommand{\braS}[1]{\mathopen{\lbrack} #1 \rvert}
+
+% Square ket
+\newcommand{\ketS}[1]{\lvert #1 \mathclose{\rbrack}}
+
+% Angle braket
+\newcommand{\braketA}[1]{\langle #1 \rangle}
+
+% Square braket
+\newcommand{\braketS}[1]{\mathopen{\lbrack} #1 \mathclose{\rbrack}}
+
+% Angle-square braket
+\newcommand{\braketAS}[3]{\langle #1 \mathclose{}\vert\mathopen{} #2 \mathclose{}\vert\mathopen{} #3 \mathclose{\rbrack}}
+
+% Square-angle braket
+\newcommand{\braketSA}[3]{\mathopen{\lbrack} #1 \mathclose{}\vert\mathopen{} #2 \mathclose{}\vert\mathopen{} #3 \rangle}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Manifold
+
+% LaTeXParser-MathJax-Off
+
+\newcommand{\sphere}[1]{\text{S}\ensuremath{^{#1}}}
+\newcommand{\hyperbolic}[1]{\text{H}\ensuremath{^{#1}}}
+\newcommand{\ads}[1]{\text{AdS}\ensuremath{_{#1}}}
+\newcommand{\eads}[1]{\text{EAdS}\ensuremath{_{#1}}}
+\newcommand{\ds}[1]{\text{dS}\ensuremath{_{#1}}}
+\newcommand{\kds}[1]{\text{KdS}\ensuremath{_{#1}}}
+\newcommand{\lightcone}[1]{\text{LC}\ensuremath{_{#1}}}
+\newcommand{\lightconeproj}[1]{\text{PC}\ensuremath{_{#1}}}
+
+% LaTeXParser-MathJax-On
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% STU channel
+
+\newcommand{\schannel}{\mathsf{s}}
+\newcommand{\tchannel}{\mathsf{t}}
+\newcommand{\uchannel}{\mathsf{u}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Shadow/lightray transform
+
+\newcommand{\shadow}{\mathcal{S}}
+\newcommand{\lightray}{\mathcal{L}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Vector
+
+\newcommand{\vx}{\vec{x}}
+\newcommand{\vy}{\vec{y}}
+\newcommand{\vp}{\vec{p}}
+\newcommand{\vq}{\vec{q}}
+\newcommand{\vk}{\vec{k}}
+
+\newcommand{\phat}{\hat{p}}
+\newcommand{\qhat}{\hat{q}}
+\newcommand{\khat}{\hat{k}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Tensor index
+
+\newcommand{\slot}{{\ }}
+\newcommand{\symL}{{\color{ColorSymmetrizer}\boldsymbol{\lparen}}}
+\newcommand{\symR}{{\color{ColorSymmetrizer}\boldsymbol{\rparen}}}
+\newcommand{\altL}{{\color{ColorSymmetrizer}\boldsymbol{\lbrack}}}
+\newcommand{\altR}{{\color{ColorSymmetrizer}\boldsymbol{\rbrack}}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Complex conjugate
+
+\newcommand{\zb}{\bar{z}}
+\newcommand{\wb}{\bar{w}}
+\newcommand{\hb}{\bar{h}}
+
+\newcommand{\Tb}{\bar{T}}
+\newcommand{\Lb}{\bar{L}}
+
+% Dirac conjugation
+
+\newcommand{\psib}{\bar{\psi}}
+\newcommand{\chib}{\bar{\chi}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Convention
+
+% Signature
+\newcommand{\signature}{{\color{red}s}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\ExplSyntaxOn
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Short sign
+%
+% \__yurie_phy_short_sign:n        {tl} - map +,- to \mathord{+},\mathord{-}
+
+\tl_new:N \l__yurie_phy_tmp_tl
+
+\cs_new_protected:Npn \__yurie_phy_short_sign:n #1
+{
+    \tl_set:Nn \l__yurie_phy_tmp_tl {#1}
+    \tl_replace_all:Nnn \l__yurie_phy_tmp_tl {+} {\mathord{+}}
+    \tl_replace_all:Nnn \l__yurie_phy_tmp_tl {-} {\mathord{-}}
+    \tl_use:N \l__yurie_phy_tmp_tl
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Left right color
+%
+% \__yurie_phy_left_right_color_cache_ensure:Nnnn {math style}{left color}{right color}{content}
+%   - Ensure colored clipped left/right box exists in cache and set \l__yurie_phy_left_right_color_cache_hash_tl
+%
+% \__yurie_phy_left_right_color_render_aux:Nnnn {math style}{left color}{right color}{content}
+%   - Render cached left/right-color symbol in a specific math style
+%
+% \__yurie_phy_left_right_color_render:nnn       {left color}{right color}{content}
+%   - Render cached left/right-color symbol
+
+\tl_new:N \l__yurie_phy_left_right_color_cache_hash_tl
+
+\cs_new:Npn \__yurie_phy_left_right_color_clip_left_spec:
+{
+    0pt\c_space_tl 0pt\c_space_tl {.5\exp_not:N\width}\c_space_tl 0pt
+}
+
+\cs_new:Npn \__yurie_phy_left_right_color_clip_right_spec:
+{
+    {.5\exp_not:N\width}\c_space_tl 0pt\c_space_tl 0pt\c_space_tl 0pt
+}
+
+\cs_new_protected:Npn \__yurie_phy_left_right_color_cache_ensure:Nnnn #1#2#3#4
+{
+    \tl_set:Nx \l__yurie_phy_left_right_color_cache_hash_tl
+    {
+        \str_mdfive_hash:n
+        {
+            \token_to_str:N #1 | \tl_to_str:n {#2} | \tl_to_str:n {#3} | \tl_to_str:n {#4}
+        }
+    }
+    \exp_args:Nx \cs_if_exist:cTF {g__yurie_phy_left_right_color_left_\l__yurie_phy_left_right_color_cache_hash_tl _box}
+    {}
+    {
+        \exp_args:Nx \box_new:c {g__yurie_phy_left_right_color_left_\l__yurie_phy_left_right_color_cache_hash_tl _box}
+        \exp_args:Nx \box_new:c {g__yurie_phy_left_right_color_right_\l__yurie_phy_left_right_color_cache_hash_tl _box}
+
+        \exp_args:Nx \hbox_gset:cn {g__yurie_phy_left_right_color_left_\l__yurie_phy_left_right_color_cache_hash_tl _box}
+        {
+            \textcolor{#2}{\exp_args:Ne \clipbox {\__yurie_phy_left_right_color_clip_left_spec:} {$#1#4$}}
+        }
+        \exp_args:Nx \hbox_gset:cn {g__yurie_phy_left_right_color_right_\l__yurie_phy_left_right_color_cache_hash_tl _box}
+        {
+            \textcolor{#3}{\exp_args:Ne \clipbox {\__yurie_phy_left_right_color_clip_right_spec:} {$#1#4$}}
+        }
+    }
+}
+
+\cs_new_protected:Npn \__yurie_phy_left_right_color_render_aux:Nnnn #1#2#3#4
+{
+    \__yurie_phy_left_right_color_cache_ensure:Nnnn #1 {#2} {#3} {#4}
+    \mathord
+    {
+        \exp_args:Nx \box_use:c {g__yurie_phy_left_right_color_left_\l__yurie_phy_left_right_color_cache_hash_tl _box}
+        \kern-0.01em
+        \exp_args:Nx \box_use:c {g__yurie_phy_left_right_color_right_\l__yurie_phy_left_right_color_cache_hash_tl _box}
+    }
+}
+
+\cs_new_protected:Npn \__yurie_phy_left_right_color_render:nnn #1#2#3
+{
+    \mathchoice
+    {\__yurie_phy_left_right_color_render_aux:Nnnn \displaystyle {#1} {#2} {#3}}
+    {\__yurie_phy_left_right_color_render_aux:Nnnn \textstyle {#1} {#2} {#3}}
+    {\__yurie_phy_left_right_color_render_aux:Nnnn \scriptstyle {#1} {#2} {#3}}
+    {\__yurie_phy_left_right_color_render_aux:Nnnn \scriptscriptstyle {#1} {#2} {#3}}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Public interface
+
+\NewDocumentCommand{\YuriePhyShortSign}{m}{
+    \__yurie_phy_short_sign:n {#1}
+}
+
+\NewDocumentCommand{\YuriePhyLeftRightColorClipLeftSpec}{}{
+    \__yurie_phy_left_right_color_clip_left_spec:
+}
+
+\NewDocumentCommand{\YuriePhyLeftRightColorClipRightSpec}{}{
+    \__yurie_phy_left_right_color_clip_right_spec:
+}
+
+\NewDocumentCommand{\YuriePhyLeftRightColorCacheEnsure}{m m m m}{
+    \__yurie_phy_left_right_color_cache_ensure:Nnnn #1 {#2} {#3} {#4}
+}
+
+\NewDocumentCommand{\YuriePhyLeftRightColorRenderAux}{m m m m}{
+    \__yurie_phy_left_right_color_render_aux:Nnnn #1 {#2} {#3} {#4}
+}
+
+\NewDocumentCommand{\YuriePhyLeftRightColorRender}{m m m}{
+    \__yurie_phy_left_right_color_render:nnn {#1} {#2} {#3}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% User interface
+
+% Incoming/outgoing symbol
+
+\RenewDocumentCommand{\io}{m}{
+    \__yurie_phy_left_right_color_render:nnn {Incoming} {Outgoing} {#1}
+}
+
+\RenewDocumentCommand{\oi}{m}{
+    \__yurie_phy_left_right_color_render:nnn {Outgoing} {Incoming} {#1}
+}
+
+% STU channel
+
+\RenewDocumentCommand{\schannel}{}{
+    \mode_if_math:TF{\mathsf{s}}{$\mathsf{s}$-channel\xspace}
+}
+
+\RenewDocumentCommand{\tchannel}{}{
+    \mode_if_math:TF{\mathsf{t}}{$\mathsf{t}$-channel\xspace}
+}
+
+\RenewDocumentCommand{\uchannel}{}{
+    \mode_if_math:TF{\mathsf{u}}{$\mathsf{u}$-channel\xspace}
+}
+
+% Shadow/lightray transform
+
+\RenewDocumentCommand{\shadow}{g}{
+    \IfNoValueTF{#1}{\mathcal{S}}{\mathcal{S}[#1]}
+}
+
+\RenewDocumentCommand{\lightray}{g}{
+    \IfNoValueTF{#1}{\mathcal{L}}{\mathcal{L}[#1]}
+}
+
+% Tensor index
+
+\RenewDocumentCommand{\slot}{g}{
+    \IfNoValueTF{#1}{{\ }}{\hphantom{#1}}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Redefinition with mathtools
+
+\cs_undefine:N \ev
+\cs_undefine:N \vev
+\cs_undefine:N \vevv
+\cs_undefine:N \bra
+\cs_undefine:N \ket
+\cs_undefine:N \braket
+
+\DeclarePairedDelimiter{\ev}{\langle}{\rangle}
+
+\DeclarePairedDelimiter{\vev}{\langle}{\rangle}
+
+\DeclarePairedDelimiter{\vevv}{\langle\mspace{-4mu}\langle}{\rangle\mspace{-4mu}\rangle}
+
+\DeclarePairedDelimiterX{\bra}[1]{\langle}{\rvert}{
+    \__yurie_phy_short_sign:n {#1}
+}
+
+\DeclarePairedDelimiterX{\ket}[1]{\lvert}{\rangle}{
+    \__yurie_phy_short_sign:n {#1}
+}
+
+\DeclarePairedDelimiterX{\braket}[2]{\langle}{\rangle}{
+    \__yurie_phy_short_sign:n {#1}
+    \mathclose{}\delimsize\vert\mathopen{}
+    \__yurie_phy_short_sign:n {#2}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\ExplSyntaxOff
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
