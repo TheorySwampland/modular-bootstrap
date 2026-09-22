@@ -25,6 +25,8 @@
 | [output/constraint-complexity.md](output/constraint-complexity.md) | 受控增长模取值网格至少需要 a/log a 量级约束的定量必要条件 |
 | [output/shell-extrapolation-model.md](output/shell-extrapolation-model.md) | 极限壳层模型的精确外推成本、线性增长矩匹配及交替饱和最优输出 |
 | [output/physical-window-moment.md](output/physical-window-moment.md) | 真实窗口在线性增长阶数下的一致正性、精确独立性及物理矩对偶 |
+| [output/physical-moment-cost.md](output/physical-moment-cost.md) | 真实全自旋源的线性增长矩匹配：约 a/16 阶的精确解及指数衰减成本 |
+| [output/growing-compact-window.md](output/growing-compact-window.md) | 增长阶紧窗的源与尾部精确指数，以及基准能量和远尾预算的不同要求 |
 | [output/shell-optimizer.md](output/shell-optimizer.md) | 含阈值和能量的完整壳层优化、投影刻画与原始／对偶差证书 |
 | [output/operator-compression.md](output/operator-compression.md) | 完整算子的有限秩压缩、阈值误差及可行／排除证书 |
 | [output/concentration-transfer.md](output/concentration-transfer.md) | 完整壳层的危险谱方向数界与 Hankel 集中理论的适用范围 |

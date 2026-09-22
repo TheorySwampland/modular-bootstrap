@@ -1,0 +1,237 @@
+{
+  "format_version": 1,
+  "arithmetic": "Python standard-library fractions.Fraction",
+  "scope": "Finite arithmetic in the physical growing-moment cost proof; no numerical Bessel, optimizer, complete energy or spectrum certification",
+  "analytic_premises_not_computed": [
+    "Machin identity with alternating arctangent bounds",
+    "Exponential power series with the displayed positive tail bounds",
+    "Exact Bessel module and confluent Markov interpolation determinant",
+    "Inherited all-spin vacuum and cumulative spin-measure estimates",
+    "Weighted L1/L-infinity duality and exact moment attainment"
+  ],
+  "parameters": {
+    "kappa": "1/10",
+    "beta": "1/5",
+    "gamma": "1/4",
+    "shell_upper": "21/100",
+    "starting_order": 32,
+    "order_slope": "1/16",
+    "coarser_order_slope": "1/24",
+    "a_minimum": 100,
+    "interpolation_degree": "2N+66"
+  },
+  "check_count": 30,
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "source_sqrt_upper",
+      "left": "1000014129/10000000000",
+      "relation": ">",
+      "right": "1/10",
+      "passed": true
+    },
+    {
+      "name": "mixed_sqrt_upper",
+      "left": "15000129/400000000",
+      "relation": ">",
+      "right": "3/80",
+      "passed": true
+    },
+    {
+      "name": "source_action_upper",
+      "left": "12747/25000",
+      "relation": "==",
+      "right": "12747/25000",
+      "passed": true
+    },
+    {
+      "name": "shell_sqrt_lower",
+      "left": "3359889/16000000",
+      "relation": "<",
+      "right": "21/100",
+      "passed": true
+    },
+    {
+      "name": "shell_mixed_sqrt_exact",
+      "left": "1/100",
+      "relation": "==",
+      "right": "1/100",
+      "passed": true
+    },
+    {
+      "name": "machin_pi_lower",
+      "left": "281476/89625",
+      "relation": ">",
+      "right": "157/50",
+      "passed": true
+    },
+    {
+      "name": "reserve_lower_exact",
+      "left": "759409/1250000",
+      "relation": "==",
+      "right": "759409/1250000",
+      "passed": true
+    },
+    {
+      "name": "reserve_exponent_above_three_fifths",
+      "left": "759409/1250000",
+      "relation": ">",
+      "right": "3/5",
+      "passed": true
+    },
+    {
+      "name": "exponential_one_upper",
+      "left": "49/18",
+      "relation": "<",
+      "right": "3",
+      "passed": true
+    },
+    {
+      "name": "exponential_six_taylor_exact",
+      "left": "2101/7",
+      "relation": "==",
+      "right": "2101/7",
+      "passed": true
+    },
+    {
+      "name": "logarithmic_cost_upper",
+      "left": "252",
+      "relation": "<",
+      "right": "2101/7",
+      "passed": true
+    },
+    {
+      "name": "linear_order_rate_margin",
+      "left": "-134409/1250000",
+      "relation": "<",
+      "right": "-1/10",
+      "passed": true
+    },
+    {
+      "name": "shell_interval_length",
+      "left": "1/25",
+      "relation": "==",
+      "right": "1/25",
+      "passed": true
+    },
+    {
+      "name": "small_value_set_minimum_measure",
+      "left": "1/50",
+      "relation": "==",
+      "right": "1/50",
+      "passed": true
+    },
+    {
+      "name": "lagrange_numerator_and_separation",
+      "left": "42",
+      "relation": "==",
+      "right": "42",
+      "passed": true
+    },
+    {
+      "name": "binomial_lagrange_factor",
+      "left": "84",
+      "relation": "==",
+      "right": "84",
+      "passed": true
+    },
+    {
+      "name": "all_spin_source_prefactor",
+      "left": "33",
+      "relation": "==",
+      "right": "33",
+      "passed": true
+    },
+    {
+      "name": "moment_dual_prefactor",
+      "left": "1650",
+      "relation": "==",
+      "right": "1650",
+      "passed": true
+    },
+    {
+      "name": "shell_polynomial_denominator",
+      "left": "221/100",
+      "relation": "<",
+      "right": "3",
+      "passed": true
+    },
+    {
+      "name": "source_action_increasing_range",
+      "left": "1/10",
+      "relation": "<",
+      "right": "1/5",
+      "passed": true
+    },
+    {
+      "name": "shell_action_turning_point",
+      "left": "1/5",
+      "relation": "==",
+      "right": "1/5",
+      "passed": true
+    },
+    {
+      "name": "chebyshev_patch_reciprocal",
+      "left": "2500",
+      "relation": "==",
+      "right": "2500",
+      "passed": true
+    },
+    {
+      "name": "cardinal_distortion_exponent",
+      "left": "1049/49000",
+      "relation": "<",
+      "right": "1/10",
+      "passed": true
+    },
+    {
+      "name": "cardinal_distortion_geometric_bound",
+      "left": "10/9",
+      "relation": "<",
+      "right": "2",
+      "passed": true
+    },
+    {
+      "name": "chebyshev_growth_base",
+      "left": "1680",
+      "relation": "<",
+      "right": "1681",
+      "passed": true
+    },
+    {
+      "name": "refined_source_prefactor",
+      "left": "165000",
+      "relation": "==",
+      "right": "165000",
+      "passed": true
+    },
+    {
+      "name": "refined_logarithmic_taylor_exact",
+      "left": "1178747/14336",
+      "relation": "==",
+      "right": "1178747/14336",
+      "passed": true
+    },
+    {
+      "name": "refined_logarithmic_cost_upper",
+      "left": "82",
+      "relation": "<",
+      "right": "1178747/14336",
+      "passed": true
+    },
+    {
+      "name": "refined_linear_order_rate_margin",
+      "left": "-14071/312500",
+      "relation": "<",
+      "right": "-3/80",
+      "passed": true
+    },
+    {
+      "name": "explicit_source_scale",
+      "left": "10",
+      "relation": ">",
+      "right": "2",
+      "passed": true
+    }
+  ]
+}

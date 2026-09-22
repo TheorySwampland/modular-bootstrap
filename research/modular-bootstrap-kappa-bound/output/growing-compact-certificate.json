@@ -1,0 +1,118 @@
+{
+  "format_version": 1,
+  "arithmetic": "fractions.Fraction, math.isqrt; all interval endpoints rational",
+  "parameters": {
+    "kappa": "1/10",
+    "beta": "1/5",
+    "gamma": "1/4",
+    "atan_terms": 64,
+    "sqrt_decimal_places": 40,
+    "log_terms": 128,
+    "display_decimal_places": 18
+  },
+  "scope": "Directed benchmark margins for the base cap and the sufficient remote-tail estimate; analytic source/tail rates, energy bound, monotonicity and residual-source condition are not computed",
+  "base_root_interval": [
+    "0.248736120771",
+    "0.248736120772"
+  ],
+  "remote_root_interval": [
+    "0.025479311543",
+    "0.025479311544"
+  ],
+  "check_count": 10,
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "order_23_over_100",
+      "theta": "23/100",
+      "margin_outward_decimal": [
+        "0.032308286493884089",
+        "0.032308286493884090"
+      ],
+      "required_sign": "positive",
+      "passed": true
+    },
+    {
+      "name": "order_6_over_25",
+      "theta": "6/25",
+      "margin_outward_decimal": [
+        "0.014899930413097258",
+        "0.014899930413097259"
+      ],
+      "required_sign": "positive",
+      "passed": true
+    },
+    {
+      "name": "critical_root_lower",
+      "theta": "248736120771/1000000000000",
+      "margin_outward_decimal": [
+        "0.000000000000862864",
+        "0.000000000000862865"
+      ],
+      "required_sign": "positive",
+      "passed": true
+    },
+    {
+      "name": "critical_root_upper",
+      "theta": "62184030193/250000000000",
+      "margin_outward_decimal": [
+        "-0.000000000000826706",
+        "-0.000000000000826705"
+      ],
+      "required_sign": "negative",
+      "passed": true
+    },
+    {
+      "name": "remote_root_lower",
+      "theta": "25479311543/1000000000000",
+      "margin_outward_decimal": [
+        "0.000000000001675147",
+        "0.000000000001675148"
+      ],
+      "required_sign": "positive",
+      "passed": true
+    },
+    {
+      "name": "remote_root_upper",
+      "theta": "3184913943/125000000000",
+      "margin_outward_decimal": [
+        "-0.000000000002201381",
+        "-0.000000000002201380"
+      ],
+      "required_sign": "negative",
+      "passed": true
+    },
+    {
+      "name": "remote_order_1_over_24",
+      "theta": "1/24",
+      "margin_outward_decimal": [
+        "-0.058498823920605157",
+        "-0.058498823920605156"
+      ],
+      "required_sign": "negative",
+      "passed": true
+    },
+    {
+      "name": "remote_order_1_over_16",
+      "theta": "1/16",
+      "margin_outward_decimal": [
+        "-0.124732774597124388",
+        "-0.124732774597124387"
+      ],
+      "required_sign": "negative",
+      "passed": true
+    },
+    {
+      "name": "strict_remote_margin",
+      "theta": "1/24",
+      "margin_upper_strictly_below": "-1/20",
+      "passed": true
+    },
+    {
+      "name": "strict_remote_margin",
+      "theta": "1/16",
+      "margin_upper_strictly_below": "-1/10",
+      "passed": true
+    }
+  ]
+}

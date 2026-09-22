@@ -30,8 +30,7 @@ The full compact seed is \(\sigma=(w,0)+(-P_B^{-1}K\eta,\eta)\), and its energy 
 Let H be the critical reserve restricted to A, and define
 
 \[
-\mathcal B_\varepsilon=\{r\in\mathcal H:|r|\le\varepsilon H\ {
-m a.e.}\},
+\mathcal B_\varepsilon=\{r\in\mathcal H:|r|\le\varepsilon H\ \text{a.e.}\},
 \qquad I(y)=\int_AH|y|\,d\omega.
 \tag{2}
 \]
