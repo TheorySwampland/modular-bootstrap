@@ -9,18 +9,21 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter
+from dataclasses import dataclass
 import hashlib
 import html
+import io
 import json
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 import re
 import subprocess
 import sys
+import tarfile
 
 
 DOCUMENT = Path(__file__).resolve().parents[1]
 REPOSITORY = DOCUMENT.parents[1]
-PROJECT = REPOSITORY / "research/modular-bootstrap-conjecture-d-lean-2/output"
+DEFAULT_PROJECT = "research/modular-bootstrap-conjecture-d-lean-3/output"
 SOURCE = DOCUMENT / "blueprint/src"
 WEB = DOCUMENT / "blueprint/web/source"
 BASELINE = DOCUMENT / "baseline.json"
@@ -32,47 +35,80 @@ def git(*arguments: str) -> str:
     ).strip()
 
 
-def source_digest() -> str:
+@dataclass(frozen=True)
+class SourceSnapshot:
+    project: str
+    revision: str
+    tree: str
+    files: dict[str, bytes]
+
+
+def read_source(project: str, revision: str) -> SourceSnapshot:
+    """Read one committed source tree in memory, without using the worktree."""
+    path = PurePosixPath(project)
+    if path.is_absolute() or ".." in path.parts or path.as_posix() in {"", "."}:
+        raise RuntimeError("The baseline project must be a path relative to the repository")
+    project = path.as_posix()
+    commit = git("rev-parse", "--verify", "--end-of-options", f"{revision}^{{commit}}")
+    tree = git("rev-parse", f"{commit}:{project}")
+    archive = subprocess.check_output(
+        ["git", "-C", str(REPOSITORY), "archive", "--format=tar", f"{commit}:{project}"]
+    )
+    files = {}
+    with tarfile.open(fileobj=io.BytesIO(archive), mode="r:") as members:
+        for member in members:
+            relative = PurePosixPath(member.name)
+            if not member.isfile() or ".lake" in relative.parts:
+                continue
+            if relative.suffix not in {".lean", ".json", ".toml"} and relative.name != "lean-toolchain":
+                continue
+            source = members.extractfile(member)
+            if source is None:
+                raise RuntimeError(f"Cannot read committed source: {relative}")
+            files[relative.as_posix()] = source.read()
+    if "lean-toolchain" not in files:
+        raise RuntimeError(f"No lean-toolchain in {commit}:{project}")
+    return SourceSnapshot(project, commit, tree, files)
+
+
+def source_digest(snapshot: SourceSnapshot) -> str:
     """Hash the accepted project's source/configuration, including vendored Lean."""
     digest = hashlib.sha256()
-    for path in sorted(PROJECT.rglob("*")):
-        relative = path.relative_to(PROJECT)
-        if ".lake" in relative.parts or not path.is_file():
-            continue
-        if path.suffix not in {".lean", ".json", ".toml"} and path.name != "lean-toolchain":
-            continue
-        digest.update(str(relative).encode())
+    # Match the original Path-based ordering, including a directory's contents
+    # before a sibling file whose stem is that directory's name.
+    for relative in sorted(snapshot.files, key=PurePosixPath):
+        digest.update(relative.encode())
         digest.update(b"\0")
-        digest.update(path.read_bytes())
+        digest.update(snapshot.files[relative])
         digest.update(b"\0")
     return digest.hexdigest()
 
 
-def record_baseline(replace: bool = False) -> None:
-    relative = PROJECT.relative_to(REPOSITORY).as_posix()
+def record_baseline(project: str, revision: str, replace: bool = False) -> None:
     if BASELINE.exists() and not replace:
         raise RuntimeError("baseline.json already exists; use --refresh-baseline only after reviewing source changes")
-    if git("status", "--porcelain", "--", relative):
-        raise RuntimeError("Commit the accepted Lean project changes before recording its source baseline")
+    snapshot = read_source(project, revision)
     if replace:
         names, problems = references()
-        index = declaration_index()
+        index = declaration_index(snapshot)
         for name in names:
             if name not in index or index[name].get("ambiguous"):
                 problems.append(f"Lean declaration missing or ambiguous: {name}")
         if problems:
             raise RuntimeError("Cannot refresh the baseline:\n" + "\n".join(problems))
     baseline = {
-        "project": relative,
+        "project": snapshot.project,
+        "source_mode": "git-commit",
+        "source_revision": snapshot.revision,
         "repository_commit": git("rev-parse", "HEAD"),
-        "project_tree": git("rev-parse", f"HEAD:{relative}"),
-        "last_project_commit": git("log", "-1", "--format=%H", "--", relative),
-        "lean_toolchain": (PROJECT / "lean-toolchain").read_text().strip(),
-        "source_sha256": source_digest(),
-        "scope": "Source and configuration of the accepted lean-2 output; proof validation is recorded by that research unit.",
+        "project_tree": snapshot.tree,
+        "last_project_commit": git("log", "-1", "--format=%H", snapshot.revision, "--", snapshot.project),
+        "lean_toolchain": snapshot.files["lean-toolchain"].decode().strip(),
+        "source_sha256": source_digest(snapshot),
+        "scope": "Committed source and configuration of the accepted Lean output; proof validation is recorded by that research unit. Subsequent worktree changes are excluded.",
     }
     BASELINE.write_text(json.dumps(baseline, indent=2) + "\n")
-    print(f"Recorded baseline {baseline['last_project_commit'][:12]}")
+    print(f"Recorded baseline {snapshot.revision[:12]} ({snapshot.project})")
 
 
 def mask_comments(text: str) -> str:
@@ -124,16 +160,18 @@ def mask_comments(text: str) -> str:
     return "".join(out)
 
 
-def declaration_index() -> dict[str, dict[str, object]]:
+def declaration_index(snapshot: SourceSnapshot) -> dict[str, dict[str, object]]:
     index: dict[str, dict[str, object]] = {}
     command = re.compile(
         r"^\s*(?:(?:noncomputable|private|protected|public|unsafe|partial)\s+)*"
         r"(namespace|section|end|theorem|lemma|def|abbrev|structure|class|opaque|axiom|inductive)"
         r"(?:[ \t]+([^\s(:=]+))?"
     )
-    for path in sorted((PROJECT / "ConjectureD").rglob("*.lean")):
+    for relative, content in sorted(snapshot.files.items()):
+        if not relative.startswith("ConjectureD/") or not relative.endswith(".lean"):
+            continue
         stack: list[tuple[str, str]] = []
-        for number, line in enumerate(mask_comments(path.read_text()).splitlines(), 1):
+        for number, line in enumerate(mask_comments(content.decode()).splitlines(), 1):
             line = re.sub(r"^\s*(?:@\[[^\]]*\]\s*)+", "", line)
             match = command.match(line)
             if not match:
@@ -151,7 +189,7 @@ def declaration_index() -> dict[str, dict[str, object]]:
             name = name.split(".{", 1)[0]
             namespace = ".".join(value for key, value in stack if key == "namespace")
             full = name.removeprefix("_root_.") if name.startswith("_root_.") else ".".join(filter(None, [namespace, name]))
-            entry = {"file": path.relative_to(PROJECT).as_posix(), "line": number, "kind": kind}
+            entry = {"file": relative, "line": number, "kind": kind}
             if full in index and index[full] != entry:
                 # Private helpers can legitimately repeat across modules; only
                 # public declarations actually requested by the blueprint matter.
@@ -255,21 +293,20 @@ def page(title: str, body: str) -> str:
     return f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{html.escape(title)}</title><style>{STYLE}</style></head><body>{body}</body></html>'
 
 
-def build_browser(selected: dict[str, dict[str, object]], baseline: dict[str, object]) -> None:
+def build_browser(selected: dict[str, dict[str, object]], baseline: dict[str, object], snapshot: SourceSnapshot) -> None:
     WEB.mkdir(parents=True, exist_ok=True)
     for relative in sorted({str(entry["file"]) for entry in selected.values()}):
-        path = PROJECT / relative
         target = WEB / "module" / (relative + ".html")
         target.parent.mkdir(parents=True, exist_ok=True)
         depth = len(Path(relative).parts)
         back = "../" * depth + "find/"
         code = "".join(
             f'<span class="line" id="L{i}"><a class="number" href="#L{i}">{i}</a>{html.escape(line)}</span>'
-            for i, line in enumerate(path.read_text().splitlines(), 1)
+            for i, line in enumerate(snapshot.files[relative].decode().splitlines(), 1)
         )
         target.write_text(page(relative,
             f'<p><a href="{back}">Declaration index</a></p><h1>{html.escape(relative)}</h1>'
-            f'<p class="meta">Lean {html.escape(str(baseline["lean_toolchain"]))}; source snapshot {str(baseline["source_sha256"])[:16]}.</p>'
+            f'<p class="meta">Lean {html.escape(str(baseline["lean_toolchain"]))}; source commit {snapshot.revision[:12]}; source snapshot {str(baseline["source_sha256"])[:16]}.</p>'
             f'<pre>{code}</pre>'))
     data = {}
     for name, entry in selected.items():
@@ -305,15 +342,22 @@ def main() -> int:
     actions.add_argument("--record-baseline", action="store_true")
     actions.add_argument("--refresh-baseline", action="store_true",
                          help="Replace the baseline after reviewing accepted source changes and both translations")
+    parser.add_argument("--source-revision", metavar="COMMIT",
+                        help="Accepted commit to pin when recording or refreshing a baseline (default: HEAD)")
+    parser.add_argument("--project", metavar="REPOSITORY_PATH",
+                        help=f"Lean project to pin when recording or refreshing a baseline (default: {DEFAULT_PROJECT})")
     args = parser.parse_args()
     if args.record_baseline or args.refresh_baseline:
-        record_baseline(replace=args.refresh_baseline)
+        record_baseline(args.project or DEFAULT_PROJECT, args.source_revision or "HEAD", replace=args.refresh_baseline)
         return 0
+    if args.source_revision or args.project:
+        parser.error("--source-revision and --project require --record-baseline or --refresh-baseline")
     baseline = json.loads(BASELINE.read_text())
-    if source_digest() != baseline["source_sha256"]:
-        raise RuntimeError("The Lean source baseline changed. Review and update the exposition before recording a new baseline.")
+    snapshot = read_source(baseline["project"], baseline.get("source_revision", baseline["last_project_commit"]))
+    if snapshot.tree != baseline["project_tree"] or source_digest(snapshot) != baseline["source_sha256"]:
+        raise RuntimeError("The committed Lean source does not match baseline.json. Review the recorded revision, project tree, and digest before refreshing the baseline.")
     names, problems = references()
-    index = declaration_index()
+    index = declaration_index(snapshot)
     selected = {}
     for name in names:
         if name not in index:
@@ -326,8 +370,8 @@ def main() -> int:
         print("\n".join(problems), file=sys.stderr)
         return 1
     if not args.check_only:
-        build_browser(selected, baseline)
-    print(f"Checked {len(names)} Lean declarations, bilingual TeX references and mathematics, and the unchanged source baseline.")
+        build_browser(selected, baseline, snapshot)
+    print(f"Checked {len(names)} Lean declarations, bilingual TeX references and mathematics, and source commit {snapshot.revision[:12]} (worktree changes excluded).")
     return 0
 
 

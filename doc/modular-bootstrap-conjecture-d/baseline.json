@@ -1,9 +1,11 @@
 {
-  "project": "research/modular-bootstrap-conjecture-d-lean-2/output",
-  "repository_commit": "10108e19dab77bfbbe183521474445e665acbdaf",
-  "project_tree": "858df9cafa60a43a5740cb17098335d88c921cba",
-  "last_project_commit": "11f69ee28ab8dc928ab56b9d81ab806f02850e3e",
+  "project": "research/modular-bootstrap-conjecture-d-lean-3/output",
+  "source_mode": "git-commit",
+  "source_revision": "ca7e442dbfe14e4ce05233aa9f8fc8476f105e54",
+  "repository_commit": "aa071e613da7d87d0f2aee29104f98dcd47eb21d",
+  "project_tree": "ca64ae98dae24983d7b461b47748fba4287ee535",
+  "last_project_commit": "ca7e442dbfe14e4ce05233aa9f8fc8476f105e54",
   "lean_toolchain": "leanprover/lean4:v4.34.0",
-  "source_sha256": "3dd04301bae02824d910987dc62608f8ff28ad7ea26dd62c78072ebcb30db443",
-  "scope": "Source and configuration of the accepted lean-2 output; proof validation is recorded by that research unit."
+  "source_sha256": "655c3b924246417f8aeda0845cd50be623cd1c7b33942a983d57b638b3f321dd",
+  "scope": "Committed source and configuration of the accepted Lean output; proof validation is recorded by that research unit. Subsequent worktree changes are excluded."
 }
