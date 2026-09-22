@@ -1,0 +1,70 @@
+{
+  "format_version": 1,
+  "arithmetic": "Python standard-library fractions.Fraction",
+  "scope": "Finite rational constants only; the analytic interpolation, Gram norm and source remainder proofs are separate premises",
+  "inherited_strict_bounds": [
+    "pi > 157/50",
+    "log(82) < 9/2",
+    "w_min > 3/5"
+  ],
+  "check_count": 8,
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "source_sqrt_lower",
+      "left": "6241/62500",
+      "relation": "<",
+      "right": "1/10",
+      "passed": true
+    },
+    {
+      "name": "all_spin_remainder_constant",
+      "left": "384/25",
+      "relation": "==",
+      "right": "384/25",
+      "passed": true
+    },
+    {
+      "name": "dual_remainder_constant",
+      "left": "76800",
+      "relation": "==",
+      "right": "76800",
+      "passed": true
+    },
+    {
+      "name": "cardinal_log_derivative_minimum_degree",
+      "left": "1305/4",
+      "relation": "<=",
+      "right": "330",
+      "passed": true
+    },
+    {
+      "name": "quarter_slope_remainder_rate",
+      "left": "-4181/12500",
+      "relation": "<",
+      "right": "-1/3",
+      "passed": true
+    },
+    {
+      "name": "six_twenty_fifths_remainder_rate",
+      "left": "-2653/6250",
+      "relation": "<",
+      "right": "-2/5",
+      "passed": true
+    },
+    {
+      "name": "weight_log_derivative_rational_part",
+      "left": "10/3",
+      "relation": "==",
+      "right": "10/3",
+      "passed": true
+    },
+    {
+      "name": "peak_interval_fits_shell",
+      "left": "760157076",
+      "relation": ">",
+      "right": "50",
+      "passed": true
+    }
+  ]
+}

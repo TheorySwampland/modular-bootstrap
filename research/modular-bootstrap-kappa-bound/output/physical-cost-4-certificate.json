@@ -1,0 +1,929 @@
+{
+  "format_version": 2,
+  "scope": "Validated finite-a relative cost of exact scalar-shell matching of the actual vacuum-only all-spin source moments; no threshold, full Schur-energy, modular-repair or spectrum certificate",
+  "dependency": {
+    "python_flint": "0.9.0",
+    "flint": "3.6.0",
+    "precision_bits": 256,
+    "threads": 1
+  },
+  "serialization": "Arb outward decimal balls at ctx.dps+20 digits; accuracy field describes the internal ball before serialization",
+  "integration": "Finite returned balls supply the enclosure; requested tolerance is a goal and is not used as an asserted error bound",
+  "parameters": {
+    "a": 200,
+    "N": 4,
+    "order_min": 32,
+    "order_max": 36,
+    "kappa": "1/10",
+    "beta": "1/5",
+    "gamma": "1/4",
+    "shell_x_interval": [
+      "4/25",
+      "1/5"
+    ],
+    "tolerance_bits": 180
+  },
+  "analytic_premises": [
+    "Exact physical-window and denominator-one vacuum formulas",
+    "Positive Gram matrix and polynomial L1/L2 comparison in physical-cost-gram.md",
+    "V2/V6 remainder <= 512 a E exp(2 pi sqrt(aE)) on every physical row",
+    "Integrated spin measure <= 3 b^2 and positive-series window bounds"
+  ],
+  "gram": [
+    [
+      {
+        "enclosure": "[1.09227702296213322702494172879004320390500419853142990591482530155782929509638693038339252194158e+618 +/- 1.27e+562]",
+        "internal_relative_accuracy_bits": 185
+      },
+      {
+        "enclosure": "[2.36435063930114304917432169741208085087798495466976094883535567021542005295656027804636861584565e+618 +/- 2.55e+562]",
+        "internal_relative_accuracy_bits": 185
+      },
+      {
+        "enclosure": "[5.11296197953315770733735287219960120818233497091942458532499805632675037912655204114349014812207e+618 +/- 5.12e+562]",
+        "internal_relative_accuracy_bits": 185
+      },
+      {
+        "enclosure": "[1.10456462924161765222520668133694503123227365390440928248217133077597912171250596505430745827645e+619 +/- 1.03e+563]",
+        "internal_relative_accuracy_bits": 185
+      },
+      {
+        "enclosure": "[2.38366637123564334546589819957591229596142309052049861391583285359726843954286309915143779750332e+619 +/- 2.07e+563]",
+        "internal_relative_accuracy_bits": 185
+      }
+    ],
+    [
+      {
+        "enclosure": "[2.36435063930114304917432169741208085087798495466976094883535567021542005295656027804636861584565e+618 +/- 2.55e+562]",
+        "internal_relative_accuracy_bits": 185
+      },
+      {
+        "enclosure": "[5.12028664960600799338714705382511206045596657700419522317606712599229675621910962948368602132287e+618 +/- 5.13e+562]",
+        "internal_relative_accuracy_bits": 185
+      },
+      {
+        "enclosure": "[1.10778183467663002835184097198104365602436287865148807873988117060670879216815158347273297597982e+619 +/- 1.03e+563]",
+        "internal_relative_accuracy_bits": 185
+      },
+      {
+        "enclosure": "[2.39424231543675532229364947363527251331288930252259802617537773721341235283468309066674138271145e+619 +/- 2.07e+563]",
+        "internal_relative_accuracy_bits": 185
+      },
+      {
+        "enclosure": "[5.16908621791528207689355124477768008774952434793705854366481434678587121138421006262591815270636e+619 +/- 4.15e+563]",
+        "internal_relative_accuracy_bits": 185
+      }
+    ],
+    [
+      {
+        "enclosure": "[5.11296197953315770733735287219960120818233497091942458532499805632675037912655204114349014812207e+618 +/- 5.12e+562]",
+        "internal_relative_accuracy_bits": 185
+      },
+      {
+        "enclosure": "[1.10778183467663002835184097198104365602436287865148807873988117060670879216815158347273297597982e+619 +/- 1.03e+563]",
+        "internal_relative_accuracy_bits": 185
+      },
+      {
+        "enclosure": "[2.39778085661168978171628026691772654675845311216705180209741628032037431989265424787515832444157e+619 +/- 2.07e+563]",
+        "internal_relative_accuracy_bits": 185
+      },
+      {
+        "enclosure": "[5.18459299331800953681792394601509669111572062756261995686655631932587602721305978581220545719739e+619 +/- 4.16e+563]",
+        "internal_relative_accuracy_bits": 185
+      },
+      {
+        "enclosure": "[1.11981873626593826899877371366789803270312640723624030583345753769057340205445099174568177725289e+620 +/- 8.34e+563]",
+        "internal_relative_accuracy_bits": 185
+      }
+    ],
+    [
+      {
+        "enclosure": "[1.10456462924161765222520668133694503123227365390440928248217133077597912171250596505430745827645e+619 +/- 1.03e+563]",
+        "internal_relative_accuracy_bits": 185
+      },
+      {
+        "enclosure": "[2.39424231543675532229364947363527251331288930252259802617537773721341235283468309066674138271145e+619 +/- 2.07e+563]",
+        "internal_relative_accuracy_bits": 185
+      },
+      {
+        "enclosure": "[5.18459299331800953681792394601509669111572062756261995686655631932587602721305978581220545719739e+619 +/- 4.16e+563]",
+        "internal_relative_accuracy_bits": 185
+      },
+      {
+        "enclosure": "[1.12152052518241284017433531258807558121194004325979172121195887473248023770049068272707434670321e+620 +/- 8.35e+563]",
+        "internal_relative_accuracy_bits": 185
+      },
+      {
+        "enclosure": "[2.42339253752236987149360176850625649982156918662399660631572576903829343630496365512779155283567e+620 +/- 1.68e+564]",
+        "internal_relative_accuracy_bits": 185
+      }
+    ],
+    [
+      {
+        "enclosure": "[2.38366637123564334546589819957591229596142309052049861391583285359726843954286309915143779750332e+619 +/- 2.07e+563]",
+        "internal_relative_accuracy_bits": 185
+      },
+      {
+        "enclosure": "[5.16908621791528207689355124477768008774952434793705854366481434678587121138421006262591815270636e+619 +/- 4.15e+563]",
+        "internal_relative_accuracy_bits": 185
+      },
+      {
+        "enclosure": "[1.11981873626593826899877371366789803270312640723624030583345753769057340205445099174568177725289e+620 +/- 8.34e+563]",
+        "internal_relative_accuracy_bits": 185
+      },
+      {
+        "enclosure": "[2.42339253752236987149360176850625649982156918662399660631572576903829343630496365512779155283567e+620 +/- 1.68e+564]",
+        "internal_relative_accuracy_bits": 185
+      },
+      {
+        "enclosure": "[5.23865649538100983827299756151385023878230634621154895185371223926539615242264811617321333760134e+620 +/- 3.36e+564]",
+        "internal_relative_accuracy_bits": 185
+      }
+    ]
+  ],
+  "source_q1": [
+    {
+      "enclosure": "[4.26172733697059313761176794689479216917818406822693715382959715285178509841406419821517489563081e+285 +/- 2.11e+226]",
+      "internal_relative_accuracy_bits": 196
+    },
+    {
+      "enclosure": "[5.25702453539269882882226215263315770634248754104211316735035943600235518964136222832325329849533e+285 +/- 2.36e+226]",
+      "internal_relative_accuracy_bits": 197
+    },
+    {
+      "enclosure": "[6.48580902137872757683889060141275198880590802107727606529868038990132316039847681275923419308417e+285 +/- 2.64e+226]",
+      "internal_relative_accuracy_bits": 196
+    },
+    {
+      "enclosure": "[8.00288255384615075660885651528295545329854811043981403937665147908563799915112595805108111863647e+285 +/- 2.98e+226]",
+      "internal_relative_accuracy_bits": 196
+    },
+    {
+      "enclosure": "[9.87588105490299384999318214204095874951276423566504139459246776032845331748023062746899659292777e+285 +/- 3.38e+226]",
+      "internal_relative_accuracy_bits": 197
+    }
+  ],
+  "source_q1_row": [
+    {
+      "order": 32,
+      "spin": 0,
+      "parity_multiplicity": 1,
+      "enclosure": "[1.20329561040113205197133959438451196148540898955163348236332023356551546198121789581812112615256e+285 +/- 5.98e+213]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 32,
+      "spin": 1,
+      "parity_multiplicity": 2,
+      "enclosure": "[9.37625552017340520983941141439158923887096862920496574114725520745978297373799279546051265002734e+284 +/- 2.94e+225]",
+      "internal_relative_accuracy_bits": 197
+    },
+    {
+      "order": 32,
+      "spin": 2,
+      "parity_multiplicity": 2,
+      "enclosure": "[4.42564804924696747439599221122037132801782227706150791245020446841860062085279975037397219839585e+284 +/- 2.54e+225]",
+      "internal_relative_accuracy_bits": 196
+    },
+    {
+      "order": 32,
+      "spin": 3,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.25632499782275280716987157493677886650098110437390618040439046242545088255276300779434665138947e+284 +/- 2.00e+225]",
+      "internal_relative_accuracy_bits": 194
+    },
+    {
+      "order": 32,
+      "spin": 4,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.11873399872659137150273705780518483032044203980389656473918638257657125330572612565710967193605e+283 +/- 1.46e+225]",
+      "internal_relative_accuracy_bits": 193
+    },
+    {
+      "order": 32,
+      "spin": 5,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.08512071290170693943673347888946592152538089928120556065912320208244462100658131492544865870912e+282 +/- 9.76e+224]",
+      "internal_relative_accuracy_bits": 189
+    },
+    {
+      "order": 32,
+      "spin": 6,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.16872312476370459202041449237154263343971171215643151505191731038433867422083714464010211092773e+281 +/- 6.34e+224]",
+      "internal_relative_accuracy_bits": 186
+    },
+    {
+      "order": 32,
+      "spin": 7,
+      "parity_multiplicity": 2,
+      "enclosure": "[3.61389305800716904072992782716886091340155603151984749111730705634857843836198855043586530412446e+279 +/- 3.54e+211]",
+      "internal_relative_accuracy_bits": 225
+    },
+    {
+      "order": 32,
+      "spin": 8,
+      "parity_multiplicity": 2,
+      "enclosure": "[5.91662836210962435935797100829584296837408022711783935510859718584928202673218245248958438274153e+277 +/- 1.36e+207]",
+      "internal_relative_accuracy_bits": 233
+    },
+    {
+      "order": 32,
+      "spin": 9,
+      "parity_multiplicity": 2,
+      "enclosure": "[4.86551077363764350514195233624080775322791000858287204400889331554486295937265276904373562719034e+275 +/- 2.48e+204]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 32,
+      "spin": 10,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.87817771696410154108756126888051157319938216376707512394773291734947893253426415296789121024750e+273 +/- 9.54e+201]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 32,
+      "spin": 11,
+      "parity_multiplicity": 2,
+      "enclosure": "[3.11723809252068446462823102928269390317886603377974980617234550538564770670667396972404090339747e+270 +/- 5.72e+203]",
+      "internal_relative_accuracy_bits": 221
+    },
+    {
+      "order": 32,
+      "spin": 12,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.98150243838578541928677162311925180077525203128899069417869263705891228655766221271649376121221e+267 +/- 2.00e+198]",
+      "internal_relative_accuracy_bits": 228
+    },
+    {
+      "order": 32,
+      "spin": 13,
+      "parity_multiplicity": 2,
+      "enclosure": "[4.12753382450884131888142872006011655007149514288988826978984913682602166237480720649363073653119e+263 +/- 3.36e+192]",
+      "internal_relative_accuracy_bits": 235
+    },
+    {
+      "order": 32,
+      "spin": 14,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.26783269870351842225557214197784561197155678095161173706756372676730812196544934813773662751577e+259 +/- 1.15e+188]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 32,
+      "spin": 15,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.39726322870455027324555933191110168363237389416859238452035678687483674453120424468682417547248e+254 +/- 1.20e+183]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 32,
+      "spin": 16,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.99288448028486222111331669485587574009797962576986486739030631078365250471483319363333976797007e+248 +/- 1.49e+177]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 32,
+      "spin": 17,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.93155606620418135519972653182998685101089862477479747498239095055642948477331567910802374780236e+241 +/- 4.38e+174]",
+      "internal_relative_accuracy_bits": 220
+    },
+    {
+      "order": 32,
+      "spin": 18,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.27643729072148333108013285791997322142945124261875843455383885808160200205089393948341636501584e+232 +/- 6.36e+160]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 32,
+      "spin": 19,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.29067650531893671549829561334281383552473521883216494874929265827938019550779179967452008451427e+219 +/- 6.43e+147]",
+      "internal_relative_accuracy_bits": 235
+    },
+    {
+      "order": 32,
+      "spin": 20,
+      "parity_multiplicity": 2,
+      "enclosure": "0",
+      "internal_relative_accuracy_bits": 9223372036854775807
+    },
+    {
+      "order": 33,
+      "spin": 0,
+      "parity_multiplicity": 1,
+      "enclosure": "[1.48431163556813537274105447461330482588915720320297308882218397289426918060959917197815278318880e+285 +/- 7.18e+213]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 33,
+      "spin": 1,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.15659947163857424295852015249978346915632913044462843134425974007080328437862356321364881469373e+285 +/- 3.27e+225]",
+      "internal_relative_accuracy_bits": 196
+    },
+    {
+      "order": 33,
+      "spin": 2,
+      "parity_multiplicity": 2,
+      "enclosure": "[5.45924795243693901716120496321342234333974244502661792623149550999504440236906262780984382024969e+284 +/- 2.83e+225]",
+      "internal_relative_accuracy_bits": 196
+    },
+    {
+      "order": 33,
+      "spin": 3,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.54975106344188208275346070098307661584000304744415878144620271049706664364346932162873154559520e+284 +/- 2.24e+225]",
+      "internal_relative_accuracy_bits": 195
+    },
+    {
+      "order": 33,
+      "spin": 4,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.61361728747382423570371905034364892419119901855926669223632737143188078985794046966770080364154e+283 +/- 1.63e+225]",
+      "internal_relative_accuracy_bits": 192
+    },
+    {
+      "order": 33,
+      "spin": 5,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.57219579017418766385833656306792963162856382709663041152638442578475848916998191873799344709865e+282 +/- 1.10e+225]",
+      "internal_relative_accuracy_bits": 190
+    },
+    {
+      "order": 33,
+      "spin": 6,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.44176141728932129017228028764732702775611150255411656716067650909702487036016394193203262040551e+281 +/- 7.15e+224]",
+      "internal_relative_accuracy_bits": 186
+    },
+    {
+      "order": 33,
+      "spin": 7,
+      "parity_multiplicity": 2,
+      "enclosure": "[4.45828393572751979747838362220254644084769352909885790972644150053321305279518981706684697954243e+279 +/- 1.50e+212]",
+      "internal_relative_accuracy_bits": 223
+    },
+    {
+      "order": 33,
+      "spin": 8,
+      "parity_multiplicity": 2,
+      "enclosure": "[7.29926558359098341623900905477244747528016693699311347287996943710036609503987285238357086534684e+277 +/- 4.63e+207]",
+      "internal_relative_accuracy_bits": 233
+    },
+    {
+      "order": 33,
+      "spin": 9,
+      "parity_multiplicity": 2,
+      "enclosure": "[6.00271355003236722681491341148174302212546960327961747860999961223624657084856251693320243885008e+275 +/- 2.99e+204]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 33,
+      "spin": 10,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.31724593402292892008059643577489319462907472517993228879279733431239375411419977329045285957009e+273 +/- 1.15e+202]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 33,
+      "spin": 11,
+      "parity_multiplicity": 2,
+      "enclosure": "[3.84612835908001491556907937830881501886296476650699550173444309349893496523066149085170582010798e+270 +/- 1.24e+204]",
+      "internal_relative_accuracy_bits": 220
+    },
+    {
+      "order": 33,
+      "spin": 12,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.44494464759817001442950357168360138010082502278129747792821988653478750734759171999206298983229e+267 +/- 4.21e+198]",
+      "internal_relative_accuracy_bits": 228
+    },
+    {
+      "order": 33,
+      "spin": 13,
+      "parity_multiplicity": 2,
+      "enclosure": "[5.09317020963061197331049665960616950627204055058477029601385156020666317197332607190128301042565e+263 +/- 5.13e+192]",
+      "internal_relative_accuracy_bits": 235
+    },
+    {
+      "order": 33,
+      "spin": 14,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.79855947426826386476443756454771267678058763188595657334354477695745499154050114355685214615555e+259 +/- 1.38e+188]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 33,
+      "spin": 15,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.95847962946453776673159253351167871419522448851582665777267518266835124803130629037046839677813e+254 +/- 1.45e+183]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 33,
+      "spin": 16,
+      "parity_multiplicity": 2,
+      "enclosure": "[3.69382472735468546928692983434875638725080966312818928462900791109511651141073947112181195151392e+248 +/- 1.79e+177]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 33,
+      "spin": 17,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.38414464968869379374304734696601644109742816240468161041265000589210734315436011193158074030981e+241 +/- 9.25e+174]",
+      "internal_relative_accuracy_bits": 219
+    },
+    {
+      "order": 33,
+      "spin": 18,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.57569387178759229002508786598079897649470042285183088004974772734684731222069619544013557810781e+232 +/- 7.64e+160]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 33,
+      "spin": 19,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.59349921000801667200162887348534099355801519386037926965089822994156680010240455798050274437150e+219 +/- 7.72e+147]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 33,
+      "spin": 20,
+      "parity_multiplicity": 2,
+      "enclosure": "0",
+      "internal_relative_accuracy_bits": 9223372036854775807
+    },
+    {
+      "order": 34,
+      "spin": 0,
+      "parity_multiplicity": 1,
+      "enclosure": "[1.83125011755606838133486540743854608401810554464258330796501710651582627361986289552594748889408e+285 +/- 8.65e+213]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 34,
+      "spin": 1,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.42694211667200616334446234134122174437458386465977423197397276362090091928897331708720761188049e+285 +/- 3.66e+225]",
+      "internal_relative_accuracy_bits": 197
+    },
+    {
+      "order": 34,
+      "spin": 2,
+      "parity_multiplicity": 2,
+      "enclosure": "[6.73532520368142207741255981363622459207899965046353521218212566177847815303427749384662876038365e+284 +/- 3.16e+225]",
+      "internal_relative_accuracy_bits": 196
+    },
+    {
+      "order": 34,
+      "spin": 3,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.91201667333568294715050398938641414504571043408211349075012953340177334469546362788501225037218e+284 +/- 2.51e+225]",
+      "internal_relative_accuracy_bits": 195
+    },
+    {
+      "order": 34,
+      "spin": 4,
+      "parity_multiplicity": 2,
+      "enclosure": "[3.22461094940374143252180819269941737520849880384301686461399398537790100899388612386789442879058e+283 +/- 1.84e+225]",
+      "internal_relative_accuracy_bits": 192
+    },
+    {
+      "order": 34,
+      "spin": 5,
+      "parity_multiplicity": 2,
+      "enclosure": "[3.17355911079264746372748045653776535004911321664166827555075902626844556420701733395773977866346e+282 +/- 1.24e+225]",
+      "internal_relative_accuracy_bits": 190
+    },
+    {
+      "order": 34,
+      "spin": 6,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.77887274288245908808104950309050214996872790040489444329159955006173727561262488847378216468768e+281 +/- 8.10e+224]",
+      "internal_relative_accuracy_bits": 186
+    },
+    {
+      "order": 34,
+      "spin": 7,
+      "parity_multiplicity": 2,
+      "enclosure": "[5.50085043137842466149891622017923315289944890111627534722157185335371884762008800646908766998978e+279 +/- 3.94e+209]",
+      "internal_relative_accuracy_bits": 232
+    },
+    {
+      "order": 34,
+      "spin": 8,
+      "parity_multiplicity": 2,
+      "enclosure": "[9.00645092165864128408851794634015226457594490549538814515662118057765534768578435723748511318016e+277 +/- 1.79e+208]",
+      "internal_relative_accuracy_bits": 231
+    },
+    {
+      "order": 34,
+      "spin": 9,
+      "parity_multiplicity": 2,
+      "enclosure": "[7.40689865432460719909838598205135754827891769929345932132240746256080455419571125544766807591197e+275 +/- 3.66e+204]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 34,
+      "spin": 10,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.85941458071822000205481546825523272521182205238358943976162887935406925654628315437688769394434e+273 +/- 1.39e+202]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 34,
+      "spin": 11,
+      "parity_multiplicity": 2,
+      "enclosure": "[4.74621134722815289040956540723425484281878653522140678411989712170235695478713999189209532716768e+270 +/- 2.69e+204]",
+      "internal_relative_accuracy_bits": 219
+    },
+    {
+      "order": 34,
+      "spin": 12,
+      "parity_multiplicity": 2,
+      "enclosure": "[3.01726109347864931982398210942549627035639650971122524088454467783215694504513519777358872463760e+267 +/- 8.92e+198]",
+      "internal_relative_accuracy_bits": 227
+    },
+    {
+      "order": 34,
+      "spin": 13,
+      "parity_multiplicity": 2,
+      "enclosure": "[6.28572124177175007852485791234587078173442856352417061808249585787444191512440621696009913786958e+263 +/- 8.47e+192]",
+      "internal_relative_accuracy_bits": 235
+    },
+    {
+      "order": 34,
+      "spin": 14,
+      "parity_multiplicity": 2,
+      "enclosure": "[3.45404012175393196074098758643441167328737691194726435166666701576758261051560799727858550751783e+259 +/- 1.66e+188]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 34,
+      "spin": 15,
+      "parity_multiplicity": 2,
+      "enclosure": "[3.65166289122116001288060497957085420755441046327556750500862148706218613664013186725045371179893e+254 +/- 1.74e+183]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 34,
+      "spin": 16,
+      "parity_multiplicity": 2,
+      "enclosure": "[4.55965275981217067079816405500908763441441747066646126931566029577772616369884471841376125653246e+248 +/- 2.16e+177]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 34,
+      "spin": 17,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.94324864992254685611154973235365550136727037516422737825545585201705503151852298021653488270465e+241 +/- 1.98e+175]",
+      "internal_relative_accuracy_bits": 219
+    },
+    {
+      "order": 34,
+      "spin": 18,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.94541913461214257437468339255231007657874097335149152229152525691662239532418154842477156435797e+232 +/- 9.22e+160]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 34,
+      "spin": 19,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.96768314302432041680907970464461090399426303007083937287284772575115777218077621043135781502095e+219 +/- 9.32e+147]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 34,
+      "spin": 20,
+      "parity_multiplicity": 2,
+      "enclosure": "0",
+      "internal_relative_accuracy_bits": 9223372036854775807
+    },
+    {
+      "order": 35,
+      "spin": 0,
+      "parity_multiplicity": 1,
+      "enclosure": "[2.25958341881360568328227034878768621907022999832939836356055213190021938759302466915694396882865e+285 +/- 1.05e+214]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 35,
+      "spin": 1,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.76071012065525447269109074063411352822979172610625103556821936167423083445867117762349736235033e+285 +/- 4.11e+225]",
+      "internal_relative_accuracy_bits": 197
+    },
+    {
+      "order": 35,
+      "spin": 2,
+      "parity_multiplicity": 2,
+      "enclosure": "[8.31079267934504595959025662171352579705674943244754101353170711968203883692163978283749708188457e+284 +/- 3.56e+225]",
+      "internal_relative_accuracy_bits": 196
+    },
+    {
+      "order": 35,
+      "spin": 3,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.35928019779766865502138653929208346718676562889843666609635029414807533596732127639677142508073e+284 +/- 2.83e+225]",
+      "internal_relative_accuracy_bits": 195
+    },
+    {
+      "order": 35,
+      "spin": 4,
+      "parity_multiplicity": 2,
+      "enclosure": "[3.97897078889579551154077676150281872151314565066989878314637379018819075543098967803530941690471e+283 +/- 2.08e+225]",
+      "internal_relative_accuracy_bits": 193
+    },
+    {
+      "order": 35,
+      "spin": 5,
+      "parity_multiplicity": 2,
+      "enclosure": "[3.91604102157316063154102701653114152392842131509923224837599025838648547708700029794053228955624e+282 +/- 1.41e+225]",
+      "internal_relative_accuracy_bits": 190
+    },
+    {
+      "order": 35,
+      "spin": 6,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.19510047609561835727160192334718908217289896300553801098808417211108908594674411530253477750652e+281 +/- 9.22e+224]",
+      "internal_relative_accuracy_bits": 186
+    },
+    {
+      "order": 35,
+      "spin": 7,
+      "parity_multiplicity": 2,
+      "enclosure": "[6.78812695463993404376404409458352280624379730799687238460708335935189248266041829978665781025697e+279 +/- 9.19e+209]",
+      "internal_relative_accuracy_bits": 231
+    },
+    {
+      "order": 35,
+      "spin": 8,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.11144038833657252247889315699055502366837403098838925452570721858793077242664229485166974204778e+278 +/- 7.20e+208]",
+      "internal_relative_accuracy_bits": 229
+    },
+    {
+      "order": 35,
+      "spin": 9,
+      "parity_multiplicity": 2,
+      "enclosure": "[9.14077684658914334382950916603381962563219752734212128858377993308543173813556224424057201569563e+275 +/- 4.64e+204]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 35,
+      "spin": 10,
+      "parity_multiplicity": 2,
+      "enclosure": "[3.52890523901607582367714117957727643683197461515474198033656987615346628419306480676870239012436e+273 +/- 1.67e+202]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 35,
+      "spin": 11,
+      "parity_multiplicity": 2,
+      "enclosure": "[5.85771431828798761968815469872387869123728935337923875125611139067120944025531275084204889023940e+270 +/- 2.76e+199]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 35,
+      "spin": 12,
+      "parity_multiplicity": 2,
+      "enclosure": "[3.72404146541017805422350804409009439990381705684204681799655524320901330418660550083482725625281e+267 +/- 1.91e+199]",
+      "internal_relative_accuracy_bits": 226
+    },
+    {
+      "order": 35,
+      "spin": 13,
+      "parity_multiplicity": 2,
+      "enclosure": "[7.75853514643954885899587356487172746388143471728683248457456517347031338834937617902227546396898e+263 +/- 1.51e+193]",
+      "internal_relative_accuracy_bits": 234
+    },
+    {
+      "order": 35,
+      "spin": 14,
+      "parity_multiplicity": 2,
+      "enclosure": "[4.26361352907357052036528278399537033883766214459689241330888968134332354886704798945036308609594e+259 +/- 2.01e+188]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 35,
+      "spin": 15,
+      "parity_multiplicity": 2,
+      "enclosure": "[4.50785888741759904193434732598097662401918132172579017752936364359781060410257511515576263577593e+254 +/- 2.10e+183]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 35,
+      "spin": 16,
+      "parity_multiplicity": 2,
+      "enclosure": "[5.62917451239726413642698891148899110926035990822825900150046342549536336333018162569325676534187e+248 +/- 2.61e+177]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 35,
+      "spin": 17,
+      "parity_multiplicity": 2,
+      "enclosure": "[3.63394769151447050529756317848300019905395455507371036769182837051554473243714730369298891402709e+241 +/- 4.23e+175]",
+      "internal_relative_accuracy_bits": 218
+    },
+    {
+      "order": 35,
+      "spin": 18,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.40221450937467018370513779279828084146259783997551294536300901857443711878954928456188439316923e+232 +/- 1.12e+161]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 35,
+      "spin": 19,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.43005232849822145151358950638049961774468074476164332907714351658114955656362796717201074058147e+219 +/- 1.13e+148]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 35,
+      "spin": 20,
+      "parity_multiplicity": 2,
+      "enclosure": "0",
+      "internal_relative_accuracy_bits": 9223372036854775807
+    },
+    {
+      "order": 36,
+      "spin": 0,
+      "parity_multiplicity": 1,
+      "enclosure": "[2.78840734774735073900106731025448624780418499904743309124194539321344407331832921073292865300291e+285 +/- 1.26e+214]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 36,
+      "spin": 1,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.17278366520729565129235194755096726685123285823574996460215941031166351438057591735220620503873e+285 +/- 4.66e+225]",
+      "internal_relative_accuracy_bits": 197
+    },
+    {
+      "order": 36,
+      "spin": 2,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.02558920722010015708347933341131133129263080004194012666150722827971264938304043171562455420339e+285 +/- 4.03e+225]",
+      "internal_relative_accuracy_bits": 196
+    },
+    {
+      "order": 36,
+      "spin": 3,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.91148442022242429956745782417713828101186976909621733983111381811067956754989163660720228324606e+284 +/- 3.21e+225]",
+      "internal_relative_accuracy_bits": 194
+    },
+    {
+      "order": 36,
+      "spin": 4,
+      "parity_multiplicity": 2,
+      "enclosure": "[4.91033653876020157435028729642211787193007917974215316156204602354096366917457274327952122738167e+283 +/- 2.36e+225]",
+      "internal_relative_accuracy_bits": 193
+    },
+    {
+      "order": 36,
+      "spin": 5,
+      "parity_multiplicity": 2,
+      "enclosure": "[4.83275667050673785808323530586681423575523051542320791936779446924507084489783752633819390113586e+282 +/- 1.60e+225]",
+      "internal_relative_accuracy_bits": 190
+    },
+    {
+      "order": 36,
+      "spin": 6,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.70901214792790631864611358010651599390426993387059717686558092108162784620616924001637612666434e+281 +/- 1.06e+225]",
+      "internal_relative_accuracy_bits": 186
+    },
+    {
+      "order": 36,
+      "spin": 7,
+      "parity_multiplicity": 2,
+      "enclosure": "[8.37755069937168801038031645176218463997654254577257060696648767499901037865925999795425196297043e+279 +/- 2.20e+210]",
+      "internal_relative_accuracy_bits": 230
+    },
+    {
+      "order": 36,
+      "spin": 8,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.37172043925083790686929179517272508635817631319412798396197408803665685002108532247242434367665e+278 +/- 2.97e+209]",
+      "internal_relative_accuracy_bits": 227
+    },
+    {
+      "order": 36,
+      "spin": 9,
+      "parity_multiplicity": 2,
+      "enclosure": "[1.12817562396092338769217445034564844484032752836622786917444808103154335696901610994678906680645e+276 +/- 6.44e+204]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 36,
+      "spin": 10,
+      "parity_multiplicity": 2,
+      "enclosure": "[4.35561730321404260206650599668860527084254592235754301720847090758492457113514922844855772218361e+273 +/- 2.02e+202]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 36,
+      "spin": 11,
+      "parity_multiplicity": 2,
+      "enclosure": "[7.23029625666832216922661060013687229053424820100304155650498216628726646929013939074439808471269e+270 +/- 3.33e+199]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 36,
+      "spin": 12,
+      "parity_multiplicity": 2,
+      "enclosure": "[4.59687666693161367834404106083217085499559115228738914446230504098132824707478346617819791906853e+267 +/- 4.11e+199]",
+      "internal_relative_accuracy_bits": 225
+    },
+    {
+      "order": 36,
+      "spin": 13,
+      "parity_multiplicity": 2,
+      "enclosure": "[9.57747455903853335982634109597086688391609584878700074272917299524402812255673556027023625169771e+263 +/- 2.84e+193]",
+      "internal_relative_accuracy_bits": 233
+    },
+    {
+      "order": 36,
+      "spin": 14,
+      "parity_multiplicity": 2,
+      "enclosure": "[5.26350296451797768486463244782152027347124229850758891038606303316856529680240122624749529923186e+259 +/- 2.43e+188]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 36,
+      "spin": 15,
+      "parity_multiplicity": 2,
+      "enclosure": "[5.56540089875306293700600031605065202063445976074427323076188455268531815757838543859312685453127e+254 +/- 2.53e+183]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 36,
+      "spin": 16,
+      "parity_multiplicity": 2,
+      "enclosure": "[6.95030839717696613182933030674277305998655955211365297628486684342444216377606299106578857721481e+248 +/- 3.15e+177]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 36,
+      "spin": 17,
+      "parity_multiplicity": 2,
+      "enclosure": "[4.48721331638760557565650520155532003606428798255144190291806949988153624226162168746056736676961e+241 +/- 9.14e+175]",
+      "internal_relative_accuracy_bits": 217
+    },
+    {
+      "order": 36,
+      "spin": 18,
+      "parity_multiplicity": 2,
+      "enclosure": "[2.96658372234108816955001442580304472261106782385467466993717709561945546164916542251513234714326e+232 +/- 1.35e+161]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 36,
+      "spin": 19,
+      "parity_multiplicity": 2,
+      "enclosure": "[3.00138829105562637512762477402863731929144294436465078964718130524999703484208966162887915336754e+219 +/- 1.36e+148]",
+      "internal_relative_accuracy_bits": 236
+    },
+    {
+      "order": 36,
+      "spin": 20,
+      "parity_multiplicity": 2,
+      "enclosure": "0",
+      "internal_relative_accuracy_bits": 9223372036854775807
+    }
+  ],
+  "quadratic_q1_norm": {
+    "enclosure": "[4.00836155759575809357258551745675148394895947262139194602501116619993010111489980521499357340235e-19 +/- 1.63e-52]",
+    "internal_relative_accuracy_bits": 110
+  },
+  "quadratic_remainder_norm_upper": {
+    "enclosure": "[4.84731769967113343527211227368014864057436266971708194389056645934758163618892627339768437569253e-120 +/- 6.25e-158]",
+    "internal_relative_accuracy_bits": 125
+  },
+  "actual_cost_lower_bound": {
+    "enclosure": "[2.00418077879787904678629275872837574197447973631069597301250558309996505055741993987882675663188e-18 +/- 8.12e-52]",
+    "internal_relative_accuracy_bits": 110
+  },
+  "actual_cost_upper_bound": {
+    "enclosure": "[3.01529951303461480698703441362912459622098401654468786102033216480162052244410148050931403228838e-14 +/- 1.23e-47]",
+    "internal_relative_accuracy_bits": 110
+  },
+  "explicit_profile_upper_bound": {
+    "enclosure": "[2.61132597830682351076290038902707238345066220668404161591787250267795254947958534706113642765878e-14 +/- 1.06e-47]",
+    "internal_relative_accuracy_bits": 110
+  },
+  "budget": "0.001",
+  "actual_cost_below_budget": true,
+  "explicit_profile_below_budget": true,
+  "actual_cost_below_one": true,
+  "integral_count": 115,
+  "elapsed_seconds": 21.015601916937158
+}
