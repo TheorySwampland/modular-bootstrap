@@ -36,7 +36,7 @@
 ### modular-bootstrap-conjecture-d-lean-3
 
 * `Program`: 从 lean-2 的完整工程副本出发，形式化参考论文 Theorem 2.2 的正比例与任意固定非负 shifted gap 两族，包含首能级唯一的单位标量 primary 和所述极限；Proposition 2.3 不在范围内。
-* `Status`: 待启动（2026-09-23 已初始化并登记，初始化提交 `ed638b4`）。源码、依赖和既有反例定理已完整继承，新目标尚未新增 Lean 证明。使用 `.codex4`，初始提示词及启动配置已保存到 [research-task 控制记录](https://github.com/ACACIA0047/research-task/blob/main/log/modular-bootstrap-conjecture-d-lean-3.md)。见[研究入口](research/modular-bootstrap-conjecture-d-lean-3/ENTRY.md)、[目标陈述](research/modular-bootstrap-conjecture-d-lean-3/input/theorem.md)及[当前状态](research/modular-bootstrap-conjecture-d-lean-3/work/STATE.md)。
+* `Status`: 进行中（2026-09-23 00:25 启动，goal 为 active）。使用 `.codex4` 的 GPT-6 Astra Ultra，从继承的反例工程推进参数推广、固定 cutoff 初始化与首能级唯一性；完整 Theorem 2.2 尚未完成。实际初始提示词、启动基线与 Session 已保存到 [research-task 控制记录](https://github.com/ACACIA0047/research-task/blob/main/log/modular-bootstrap-conjecture-d-lean-3.md)。见[研究入口](research/modular-bootstrap-conjecture-d-lean-3/ENTRY.md)、[目标陈述](research/modular-bootstrap-conjecture-d-lean-3/input/theorem.md)及[当前状态](research/modular-bootstrap-conjecture-d-lean-3/work/STATE.md)。
 
 ### modular-bootstrap-kappa-bound
 
