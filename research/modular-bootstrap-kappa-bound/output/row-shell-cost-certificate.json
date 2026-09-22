@@ -1,0 +1,306 @@
+{
+  "description": "Exact constants for the wider-shell degree-3a/5 construction",
+  "verifier_sha256": "145d6e4e3e2a0f9af76df416c7d4b9470ef114c3d20b137327ed9e8d840a65de",
+  "arithmetic": "Python standard-library Fraction; no floating-point check",
+  "parameters": {
+    "alpha": "427/2000",
+    "v": "499/2000",
+    "degree_slope": "3/5"
+  },
+  "scope": "Finite arithmetic only; actual-source, phase, and reproduction proofs remain analytic.",
+  "new_source_integral_count": 0,
+  "exp_positive_sum_degree": 12,
+  "strict_row_margin": "541/10000",
+  "strict_scalar_margin": "1141/10000",
+  "check_count": 41,
+  "checks": [
+    {
+      "name": "Machin lower bound",
+      "lhs": "1032153801479908028/328544769287109375",
+      "relation": ">",
+      "rhs": "314159/100000",
+      "passed": true
+    },
+    {
+      "name": "pi exceeds three",
+      "lhs": "314159/100000",
+      "relation": ">",
+      "rhs": "3",
+      "passed": true
+    },
+    {
+      "name": "inner shell margin",
+      "lhs": "1/1000",
+      "relation": "=",
+      "rhs": "1/1000",
+      "passed": true
+    },
+    {
+      "name": "outer shell margin",
+      "lhs": "1/2000",
+      "relation": "=",
+      "rhs": "1/2000",
+      "passed": true
+    },
+    {
+      "name": "shell width",
+      "lhs": "9/250",
+      "relation": "=",
+      "rhs": "9/250",
+      "passed": true
+    },
+    {
+      "name": "denominator factor",
+      "lhs": "2519/2000",
+      "relation": "<",
+      "rhs": "63/50",
+      "passed": true
+    },
+    {
+      "name": "density factor",
+      "lhs": "499/72",
+      "relation": "=",
+      "rhs": "499/72",
+      "passed": true
+    },
+    {
+      "name": "density factor upper",
+      "lhs": "499/72",
+      "relation": "<",
+      "rhs": "7",
+      "passed": true
+    },
+    {
+      "name": "common numerator constant",
+      "lhs": "770",
+      "relation": "=",
+      "rhs": "770",
+      "passed": true
+    },
+    {
+      "name": "sqrt source below one third",
+      "lhs": "1/10",
+      "relation": "<",
+      "rhs": "1/9",
+      "passed": true
+    },
+    {
+      "name": "ordinary product",
+      "lhs": "67873/4000000",
+      "relation": "=",
+      "rhs": "67873/4000000",
+      "passed": true
+    },
+    {
+      "name": "ordinary product lower",
+      "lhs": "67873/4000000",
+      "relation": ">",
+      "rhs": "1/64",
+      "passed": true
+    },
+    {
+      "name": "ordinary phase derivative bound",
+      "lhs": "66/5",
+      "relation": "=",
+      "rhs": "66/5",
+      "passed": true
+    },
+    {
+      "name": "sqrt alpha lower for phase",
+      "lhs": "427/2000",
+      "relation": ">",
+      "rhs": "529/2500",
+      "passed": true
+    },
+    {
+      "name": "sqrt upper lower for phase",
+      "lhs": "499/2000",
+      "relation": ">",
+      "rhs": "2401/10000",
+      "passed": true
+    },
+    {
+      "name": "sqrt source upper for phase",
+      "lhs": "1/10",
+      "relation": "<",
+      "rhs": "64/625",
+      "passed": true
+    },
+    {
+      "name": "scalar phase product",
+      "lhs": "119/5000",
+      "relation": "=",
+      "rhs": "119/5000",
+      "passed": true
+    },
+    {
+      "name": "scalar phase product lower",
+      "lhs": "119/5000",
+      "relation": ">",
+      "rhs": "1/49",
+      "passed": true
+    },
+    {
+      "name": "scalar phase derivative bound",
+      "lhs": "39/5",
+      "relation": "=",
+      "rhs": "39/5",
+      "passed": true
+    },
+    {
+      "name": "sqrt alpha plus source lower",
+      "lhs": "3134992081/10000000000",
+      "relation": "<",
+      "rhs": "627/2000",
+      "passed": true
+    },
+    {
+      "name": "sqrt alpha minus source lower",
+      "lhs": "113499588609/1000000000000",
+      "relation": "<",
+      "rhs": "227/2000",
+      "passed": true
+    },
+    {
+      "name": "sqrt source upper for ordinary gap",
+      "lhs": "6250009249/62500000000",
+      "relation": ">",
+      "rhs": "1/10",
+      "passed": true
+    },
+    {
+      "name": "ordinary reserve gap lower",
+      "lhs": "83048245809/50000000000",
+      "relation": ">",
+      "rhs": "16609/10000",
+      "passed": true
+    },
+    {
+      "name": "ordinary extrapolation coordinate",
+      "lhs": "263/36",
+      "relation": "=",
+      "rhs": "263/36",
+      "passed": true
+    },
+    {
+      "name": "ordinary rho comparison",
+      "lhs": "263/36",
+      "relation": "<",
+      "rhs": "85081/11640",
+      "passed": true
+    },
+    {
+      "name": "ordinary logarithm bound",
+      "lhs": "1702219210345899923878076962739619215447521/116943750000000000000000000000000000000000",
+      "relation": ">",
+      "rhs": "291/20",
+      "passed": true
+    },
+    {
+      "name": "ordinary final margin",
+      "lhs": "541/10000",
+      "relation": "=",
+      "rhs": "541/10000",
+      "passed": true
+    },
+    {
+      "name": "ordinary margin above .054",
+      "lhs": "541/10000",
+      "relation": ">",
+      "rhs": "27/500",
+      "passed": true
+    },
+    {
+      "name": "sqrt alpha lower for scalar gap",
+      "lhs": "5337499951809/25000000000000",
+      "relation": "<",
+      "rhs": "427/2000",
+      "passed": true
+    },
+    {
+      "name": "sqrt source upper for scalar gap",
+      "lhs": "2500000537321/25000000000000",
+      "relation": ">",
+      "rhs": "1/10",
+      "passed": true
+    },
+    {
+      "name": "scalar reserve gap lower",
+      "lhs": "57268358269/31250000000",
+      "relation": ">",
+      "rhs": "733/400",
+      "passed": true
+    },
+    {
+      "name": "sqrt alpha upper for rho",
+      "lhs": "213500367721/1000000000000",
+      "relation": ">",
+      "rhs": "427/2000",
+      "passed": true
+    },
+    {
+      "name": "sqrt upper lower for rho",
+      "lhs": "249499251001/1000000000000",
+      "relation": "<",
+      "rhs": "499/2000",
+      "passed": true
+    },
+    {
+      "name": "sqrt source lower for rho",
+      "lhs": "99999515529/1000000000000",
+      "relation": "<",
+      "rhs": "1/10",
+      "passed": true
+    },
+    {
+      "name": "rational interval positive",
+      "lhs": "499499/1000000",
+      "relation": ">",
+      "rhs": "462061/1000000",
+      "passed": true
+    },
+    {
+      "name": "scalar extrapolation rational coordinate",
+      "lhs": "164553/18719",
+      "relation": "=",
+      "rhs": "164553/18719",
+      "passed": true
+    },
+    {
+      "name": "scalar rho comparison",
+      "lhs": "164553/18719",
+      "relation": "<",
+      "rhs": "3083009/350600",
+      "passed": true
+    },
+    {
+      "name": "scalar logarithm bound",
+      "lhs": "119336202902259858941379184081339/6807022145949304103851318359375",
+      "relation": ">",
+      "rhs": "1753/100",
+      "passed": true
+    },
+    {
+      "name": "scalar final margin",
+      "lhs": "1141/10000",
+      "relation": "=",
+      "rhs": "1141/10000",
+      "passed": true
+    },
+    {
+      "name": "scalar margin above .114",
+      "lhs": "1141/10000",
+      "relation": ">",
+      "rhs": "57/500",
+      "passed": true
+    },
+    {
+      "name": "scalar margin exceeds ordinary",
+      "lhs": "1141/10000",
+      "relation": ">",
+      "rhs": "541/10000",
+      "passed": true
+    }
+  ],
+  "all_passed": true
+}

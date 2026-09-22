@@ -16,6 +16,8 @@ Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数
 
 联合估计源的指数与外推因子后，同一壳层上可承担的普通逐行次数提高到 floor(a/2)；非零自旋使用该次数、标量使用相同次数的半幂矩时，总相对成本率仍小于 −0.047。直接场现已保留源与 Legendre 投影的相关抵消，并给出有限求值公式。在 a = 400 时，两种原次数构造的完整近似误差分别小于 2×10⁻²⁵e^(πa) 与 2×10⁻¹⁵e^(πa)。这只是误差证书，尚未求出主项。标量输出的全部算术分母可精确求和，为实际求值提供较短路径。
 
+实际主项现已有一个完整有限证书：a = 100 的平方根变体在标量输出 e = 25 处约为 1.13665×10¹⁹⁵，误差远小于主值；导数界进一步证明，此时标量直接场范数超过 6.08025×10³⁴ exp(πa)。这排除了该有限剖面的这项直接残差预算，不是逆能量或谱可行性的排除。新的单独平方根修正则能保留每行全部 floor(a/2) 阶普通能量矩及原成本率；另一个更宽壳层允许非零行次数和标量半幂次数 floor(3a/5)。
+
 | 文档 | 职责 |
 | --- | --- |
 | [ENTRY.md](ENTRY.md) | 唯一研究入口：任务目标、交付、权限和工作方式 |
@@ -67,6 +69,11 @@ Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数
 | [output/row-field-evaluation.md](output/row-field-evaluation.md) | 源相关的分母尾、有限多项式求值与真实源误差 |
 | [output/row-field-error.md](output/row-field-error.md) | a = 400 的零新增积分误差证书与重放入口 |
 | [output/scalar-row-field.md](output/scalar-row-field.md) | 标量输出的精确算术求和及带统一余项的有限求值 |
+| [output/scalar-field-pilot.md](output/scalar-field-pilot.md) | 实际标量主项、完整误差与有限直接场范数下界 |
+| [output/row-rank-lift.md](output/row-rank-lift.md) | 保留全部普通能量次数的平方根矩修正及成本 |
+| [output/row-shell-cost.md](output/row-shell-cost.md) | 参数化壳层成本与 floor(3a/5) 次数的具体几何 |
+| [output/row-small-output.md](output/row-small-output.md) | 完整实际直接场在低输出能区的全分母上界 |
+| [output/row-source-refinement.md](output/row-source-refinement.md) | 较高次数构造的三分母源近似与完整误差率 |
 | [output/riesz-residual.md](output/riesz-residual.md) | 实际 Riesz 剖面的遗漏矩、有限全自旋尾界及验证能量下界 |
 | [output/riesz-threshold.md](output/riesz-threshold.md) | 值为一的热窗口、真实阈值能量恒等式与自旋平衡修正限制 |
 | [output/growing-compact-window.md](output/growing-compact-window.md) | 增长阶紧窗的源与尾部精确指数，以及基准能量和远尾预算的不同要求 |

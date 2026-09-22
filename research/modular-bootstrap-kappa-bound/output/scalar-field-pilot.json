@@ -1,0 +1,355 @@
+{
+  "format_version": 1,
+  "scope": "One scalar-output point of the direct R_C field of the square-root Legendre profile, plus a finite scalar norm lower bound from a separately proved derivative estimate; exact arithmetic denominator sum, denominator-one vacuum-source center with separate actual-source enclosure. No uniform upper bound, inverse response, energy, threshold, or spectrum certificate.",
+  "parameters": {
+    "a": 100,
+    "b": 10,
+    "C": 25,
+    "output_e": 25,
+    "output_J": 0,
+    "L": 12,
+    "scalar_sqrt_degree": 25,
+    "shell_energy": [
+      "45/2",
+      "24"
+    ],
+    "field_Taylor_cutoff": 800,
+    "sinhc_large_order": 600,
+    "sinhc_small_order": 120,
+    "physical_source_J": [
+      -10,
+      10
+    ],
+    "evaluated_absolute_J": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "endpoint_rows_plus_minus_10": "zero continuous source mass"
+  },
+  "arithmetic": {
+    "python": "3.14.6",
+    "python_flint": "0.9.0",
+    "FLINT": "3.6.0",
+    "precision_bits": 4096,
+    "threads": 1,
+    "serialization": "Outward Arb balls; analytical error bounds are separately enlarged using their upper endpoints."
+  },
+  "source_input": {
+    "output/scalar-row-field.md": "b4789a0b5a897fa839bbc613909461e5f594c7b44cd85499135ddf70404c42a2",
+    "output/row-field-evaluation.md": "71b59234beb81f2a3e77fbc724851d2c73c8f4d047e2327b22fc8aa7746f6f5c",
+    "output/row-polynomial-cost.md": "371e2ab1f389dc1e3d9b86ab842ff6deb9f9e3ae8e15b2c50250a57367f68ea9",
+    "output/physical-cost-gram.md": "700d796dd8d3e34daea8ef38504dc46e5fccdefed87a875edf8fcd81dda80adf",
+    "input/source/reference/research/conjecture-d/exact-levels/2026-09-14-first-three/parameters/frozen/vacuum-global-constants.md": "693164d0e913ceb18945d403587c750851ce240f2785e285b18798c5f3f95da4"
+  },
+  "script_sha256": "96132ede0ba8975c36b5eef363b8eafa20dfdf3eef6c749698b97c249de3714f",
+  "self_check": {
+    "exact_Chebyshev_identity_48_cases": true,
+    "energy_and_sqrt_projection_reproduction": true,
+    "source_moment_measure_normalization": true,
+    "finite_source_polynomial_identity": true
+  },
+  "row": [
+    {
+      "J_abs": 0,
+      "multiplicity": 1,
+      "source_polynomial_degree": 2884,
+      "residual_polynomial_degree": 1600,
+      "value_single_signed_row": {
+        "ball": "[1.13665249607391786090124047509739153140938958980932245584069e+195 +/- 4.53e+135]",
+        "relative_accuracy_bits": 3506
+      },
+      "elapsed_seconds": 0.5539865840692073
+    },
+    {
+      "J_abs": 1,
+      "multiplicity": 2,
+      "source_polynomial_degree": 1442,
+      "residual_polynomial_degree": 800,
+      "value_single_signed_row": {
+        "ball": "[-4.74085264714316814018237087561718047119801279543895510927813e+182 +/- 8.61e+121]",
+        "relative_accuracy_bits": 3596
+      },
+      "elapsed_seconds": 0.7709498330950737
+    },
+    {
+      "J_abs": 2,
+      "multiplicity": 2,
+      "source_polynomial_degree": 1442,
+      "residual_polynomial_degree": 800,
+      "value_single_signed_row": {
+        "ball": "[3.81230294243259505184285927031809737590335726667877877446661e+182 +/- 1.46e+122]",
+        "relative_accuracy_bits": 3598
+      },
+      "elapsed_seconds": 0.6394718331284821
+    },
+    {
+      "J_abs": 3,
+      "multiplicity": 2,
+      "source_polynomial_degree": 1442,
+      "residual_polynomial_degree": 800,
+      "value_single_signed_row": {
+        "ball": "[8.88083173929176290834167978528807123406844978602932062821583e+181 +/- 4.43e+121]",
+        "relative_accuracy_bits": 3600
+      },
+      "elapsed_seconds": 0.95295758289285
+    },
+    {
+      "J_abs": 4,
+      "multiplicity": 2,
+      "source_polynomial_degree": 1442,
+      "residual_polynomial_degree": 800,
+      "value_single_signed_row": {
+        "ball": "[3.63241404906894750633413307438044616288677086688096278699214e+180 +/- 3.01e+120]",
+        "relative_accuracy_bits": 3600
+      },
+      "elapsed_seconds": 0.9377125829923898
+    },
+    {
+      "J_abs": 5,
+      "multiplicity": 2,
+      "source_polynomial_degree": 1442,
+      "residual_polynomial_degree": 800,
+      "value_single_signed_row": {
+        "ball": "[2.58447846857940958398961896140782306085149853671436307977862e+178 +/- 1.48e+118]",
+        "relative_accuracy_bits": 3600
+      },
+      "elapsed_seconds": 0.4190221668686718
+    },
+    {
+      "J_abs": 6,
+      "multiplicity": 2,
+      "source_polynomial_degree": 1442,
+      "residual_polynomial_degree": 800,
+      "value_single_signed_row": {
+        "ball": "[1.85148467754996798180703232188669199255138626587885087397969e+175 +/- 1.31e+115]",
+        "relative_accuracy_bits": 3598
+      },
+      "elapsed_seconds": 1.3466966249980032
+    },
+    {
+      "J_abs": 7,
+      "multiplicity": 2,
+      "source_polynomial_degree": 1442,
+      "residual_polynomial_degree": 800,
+      "value_single_signed_row": {
+        "ball": "[-9.06142372778544112714997756517302157715050826745987294890149e+170 +/- 3.81e+110]",
+        "relative_accuracy_bits": 3592
+      },
+      "elapsed_seconds": 1.2495475001633167
+    },
+    {
+      "J_abs": 8,
+      "multiplicity": 2,
+      "source_polynomial_degree": 1442,
+      "residual_polynomial_degree": 800,
+      "value_single_signed_row": {
+        "ball": "[-1.37523197303476297388668580154050936328074891543635019281909e+166 +/- 3.81e+106]",
+        "relative_accuracy_bits": 3580
+      },
+      "elapsed_seconds": 1.260479124961421
+    },
+    {
+      "J_abs": 9,
+      "multiplicity": 2,
+      "source_polynomial_degree": 1442,
+      "residual_polynomial_degree": 800,
+      "value_single_signed_row": {
+        "ball": "[-4.41758557717012958241366520548448346196989317151889288863669e+157 +/- 7.21e+96]",
+        "relative_accuracy_bits": 3553
+      },
+      "elapsed_seconds": 0.8275457909330726
+    }
+  ],
+  "finite_polynomial_center": {
+    "ball": "[1136652496073917084149779586459843973741431769084816381869996374687969402747844971334429640011533310366578065164908572207395108958577952403141612928549030052759829287104413706999543651182598319992.8684778471221492208681402239085405416681672111928842887985149654947365696935488169071600857420817531835946919423782430367037 +/- 3.65e-125]",
+    "relative_accuracy_bits": 3506
+  },
+  "center_arithmetic_radius": {
+    "ball": "[1.83301107827629978960397312600919523665837289646120321138716e-861 +/- 4.75e-921]",
+    "relative_accuracy_bits": 9223372036854775807,
+    "natural_log": {
+      "ball": "[-1981.91980505523899428669117842837108812419183816969513582207 +/- 1.34e-57]",
+      "relative_accuracy_bits": 4094
+    }
+  },
+  "analytic_bound": {
+    "sinhc_product_uniform_error": {
+      "ball": "[4.27213407220301713673219710365344790061777764505855368125686e-122 +/- 1.34e-182]",
+      "relative_accuracy_bits": 4081,
+      "natural_log": {
+        "ball": "[-279.463267860165491535326437887489081207755529767056970108922 +/- 3.92e-58]",
+        "relative_accuracy_bits": 4090
+      }
+    },
+    "finite_source_polynomial_error": {
+      "ball": "[1.59037292397609882939806041761030293678019545289550098332443e-55 +/- 4.77e-115]",
+      "relative_accuracy_bits": 4081,
+      "natural_log": {
+        "ball": "[-126.178211582560177028045277251410337077615715583185550561858 +/- 3.36e-58]",
+        "relative_accuracy_bits": 4088
+      }
+    },
+    "all_denominator_field_Taylor_error": {
+      "ball": "[1.15328144969792124768461154072970341896309552839639590899786e-220 +/- 7.63e-281]",
+      "relative_accuracy_bits": 4082,
+      "natural_log": {
+        "ball": "[-506.426109145111470173608370746426991389029541546272137961679 +/- 2.01e-58]",
+        "relative_accuracy_bits": 4090
+      }
+    },
+    "actual_minus_q1_complete_field_error": {
+      "ball": "[1.75106870587228648933397999521152414136207990000685200765461e+142 +/- 4.78e+82]",
+      "relative_accuracy_bits": 4083,
+      "natural_log": {
+        "ball": "[327.527309495765100048194111621666281875127417857799439579197 +/- 1.73e-59]",
+        "relative_accuracy_bits": 4092
+      }
+    },
+    "projection_bound_complete_source": {
+      "ball": "14638238708370370747483632470592876361721727545270861824.0000",
+      "relative_accuracy_bits": 9223372036854775807,
+      "natural_log": {
+        "ball": "[127.023232216168885710032153312514749010785016138268486741031 +/- 4.04e-58]",
+        "relative_accuracy_bits": 4094
+      }
+    },
+    "projection_bound_source_endpoint": {
+      "ball": "[37450293115580595985753576847471226074264000.0217333316879981 +/- 3.66e-17]",
+      "relative_accuracy_bits": 4083,
+      "natural_log": {
+        "ball": "[100.331588442533801845022177265862018197879762888293957605836 +/- 3.52e-58]",
+        "relative_accuracy_bits": 4090
+      }
+    },
+    "residual_polynomial_supremum_bound": {
+      "ball": "[2.28143604307377231804602577684842063316734777293494079571168e+60 +/- 3.60]",
+      "relative_accuracy_bits": 4091,
+      "natural_log": {
+        "ball": "[138.979910667794359012310774113128418544878398904628299995664 +/- 2.65e-58]",
+        "relative_accuracy_bits": 4094
+      }
+    },
+    "q1_source_mass_bound": {
+      "ball": "[6.22472763957495662203583553304101249588282170469459777300828e+178 +/- 2.64e+118]",
+      "relative_accuracy_bits": 4083,
+      "natural_log": {
+        "ball": "[411.688676241655004872312413335764370576107164188970058303275 +/- 3.02e-58]",
+        "relative_accuracy_bits": 4092
+      }
+    },
+    "source_weight_mass": {
+      "ball": "[523.475465859061280719536264339245813662799543520821875594884 +/- 4.42e-58]",
+      "relative_accuracy_bits": 4092,
+      "natural_log": {
+        "ball": "[6.26049016361362825131051651024720789829473535578059699474310 +/- 1.87e-60]",
+        "relative_accuracy_bits": 4093
+      }
+    }
+  },
+  "complete_q1_source_field_enclosure": {
+    "ball": "[1136652496073917084149779586459843973741431769084816381869996374687969402747844971334429640011533310366578065164908572207395108958577952403141612928549030052759829287104413706999543651182598319992.8684778471221492208681402239085405416681672111928842887985149654947365696935488169071600857420817531835946919423782430367037 +/- 1.60e-55]",
+    "relative_accuracy_bits": 829
+  },
+  "actual_source_field_enclosure": {
+    "ball": "[1.13665249607391708414977958645984397374143176908481638187000e+195 +/- 1.76e+142]",
+    "relative_accuracy_bits": 174
+  },
+  "reference_exp_pi_a": {
+    "ball": "[2.73927342475748563402737137640272177918428555135200095241022e+136 +/- 1.61e+76]",
+    "relative_accuracy_bits": 4086,
+    "natural_log": {
+      "ball": "[314.159265358979323846264338327950288419716939937510582097494 +/- 4.60e-58]",
+      "relative_accuracy_bits": 4093
+    }
+  },
+  "normalized_q1_field": {
+    "ball": "[41494671024837457491053204607769732527596779051898135465910.7 +/- 0.0414]",
+    "relative_accuracy_bits": 829
+  },
+  "normalized_actual_field": {
+    "ball": "[41494671024837457491053204607769732527596779051898135465910.7 +/- 6.40e+5]",
+    "relative_accuracy_bits": 174
+  },
+  "actual_source_error_normalized": {
+    "ball": "[639245.681006565728415383904411391216477415825481275008846758 +/- 7.17e-56]",
+    "relative_accuracy_bits": 4083,
+    "natural_log": {
+      "ball": "[13.3680441367857762019297732937159934554104779202888574817026 +/- 4.20e-59]",
+      "relative_accuracy_bits": 4086
+    }
+  },
+  "finite_direct_norm_diagnostic": {
+    "actual_source_plus_profile_TV_upper": {
+      "ball": "[8.49160507509825515904337270980110115742554721562682711746562e+236 +/- 3.82e+176]",
+      "relative_accuracy_bits": 4085,
+      "natural_log": {
+        "ball": "[545.549159983831325226448914325922546358478850739158480214549 +/- 3.24e-58]",
+        "relative_accuracy_bits": 4093
+      }
+    },
+    "scalar_field_derivative_upper": {
+      "ball": "[2.64691050171213772585965434914738405035399908511484794567405e+240 +/- 4.60e+180]",
+      "relative_accuracy_bits": 4085,
+      "natural_log": {
+        "ball": "[553.593815430028652470108784338625664045445530662621002771207 +/- 4.32e-58]",
+        "relative_accuracy_bits": 4093
+      }
+    },
+    "point_value_lower": {
+      "ball": "[1.13665249607391708414977958645984397374143176908481636435931e+195 +/- 7.21e+134]",
+      "relative_accuracy_bits": 9223372036854775807,
+      "natural_log": {
+        "ball": "[449.132180669591372557548656747467458594573286042961833244117 +/- 3.79e-58]",
+        "relative_accuracy_bits": 4094
+      }
+    },
+    "certified_interval_width": {
+      "ball": "[2.14713057985655433103218867145898583524444899025081464332107e-46 +/- 2.72e-106]",
+      "relative_accuracy_bits": 9223372036854775807,
+      "natural_log": {
+        "ball": "[-105.154781940997225221977359712616382018947744754019424781210 +/- 1.30e-58]",
+        "relative_accuracy_bits": 4094
+      }
+    },
+    "interval": "[C-width,C] with C=25; it stays away from the scalar origin",
+    "scalar_Hilbert_norm_lower": {
+      "ball": "[1.66554717673061375335825360921096844333192871179475974167441e+171 +/- 1.65e+111]",
+      "relative_accuracy_bits": 4093,
+      "natural_log": {
+        "ball": "[394.252204606098714262541985436474903377498312177323347877479 +/- 1.16e-58]",
+        "relative_accuracy_bits": 4094
+      }
+    },
+    "log_norm_lower_minus_pi_a": {
+      "ball": "[80.0929392471193904162776471085246149577813722398127657799847 +/- 4.35e-59]",
+      "relative_accuracy_bits": 4091
+    },
+    "norm_lower_divided_by_exp_pi_a": {
+      "ball": "[60802516524178983366812643822442786.7809677828762843300920021 +/- 2.49e-26]",
+      "relative_accuracy_bits": 4085,
+      "natural_log": {
+        "ball": "[80.0929392471193904162776471085246149577813722398127657799847 +/- 4.35e-59]",
+        "relative_accuracy_bits": 4092
+      }
+    },
+    "scalar_norm_exceeds_exp_pi_a": true,
+    "proof": "|F'(e)|<=8*pi^2*zeta(2)*U*TV(f); F(C)>=A>0; width<=A/(2*slope); F>=A/2 on [C-width,C]; ||F_0||>=A/2*sqrt(width/C).",
+    "scope": "A finite lower bound on the direct scalar field norm only; no inverse-energy or asymptotic conclusion."
+  },
+  "scalar_rank_correction": "exactly zero: scalar sqrt moment is matched",
+  "quadrature_count": 0,
+  "Kloosterman_sum_count": 0,
+  "matrix_count": 0,
+  "full_inverse_energy_claimed": false,
+  "uniform_scalar_norm_upper_claimed": false,
+  "scalar_norm_lower_bound_certified": true,
+  "elapsed_seconds": 9.423874833853915
+}
