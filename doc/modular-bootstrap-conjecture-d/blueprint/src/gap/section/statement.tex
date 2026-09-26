@@ -101,13 +101,12 @@ The shifted gap is $E_1=\Delta_1-a$; it is distinct from the dimension gap $\Del
 
 \subsection{The two gap families}
 
-Both parts of the main theorem use the exact central-charge sequence
+Both parts of the main theorem use the real parameter
 \begin{equation}
-  a_K=\frac{100K}{31},\qquad c_K=12a_K+1,
-  \qquad K\in\mathbb Z_{>0}.
+  a>0,\qquad c=12a+1.
   \label{eq:gap-family-charge}
 \end{equation}
-There is no rounding of $a_K$ or $c_K$.
+The spectra exist at every sufficiently large real $a$.
 The following statement is Theorem 2.2 of the source paper, with its two gap parameters and their quantifiers made explicit.
 
 \begin{theorem}[Gap families]
@@ -115,33 +114,33 @@ The following statement is Theorem 2.2 of the source paper, with its two gap par
   \lean{ConjectureD.gap_families,ConjectureD.ProportionalGapFamilyExists,ConjectureD.FixedGapFamilyExists,ConjectureD.proportionalGapFamilyExists,ConjectureD.fixedGapFamilyExists,ConjectureD.HasUnitScalarGap,ConjectureD.RealizesGap}
   \leanok
   \uses{def:pure-spectrum}
-  The following pure admissible torus spectra exist along \eqref{eq:gap-family-charge}.
+  The following pure admissible torus spectra exist at the charges \eqref{eq:gap-family-charge}.
   \begin{enumerate}
     \item \emph{Proportional gap.}
-    There is a fixed $\kappa_0>0$ such that, for every real $\kappa$ with $0<\kappa<\kappa_0$, there is an integer $K_0(\kappa)\geq1$ and a family $Z_{K,\kappa}$ for every integer $K\geq K_0(\kappa)$ satisfying
+    There is a fixed $\kappa_0>0$ such that, for every real $\kappa$ with $0<\kappa<\kappa_0$, there is a real threshold $A_\kappa\geq1$ and a family $Z_{a,\kappa}$ for every real $a\geq A_\kappa$ satisfying
     \begin{equation}
-      E_1(Z_{K,\kappa})=\kappa a_K,\qquad
-      \Delta_1(Z_{K,\kappa})=(1+\kappa)a_K.
+      E_1(Z_{a,\kappa})=\kappa a,\qquad
+      \Delta_1(Z_{a,\kappa})=(1+\kappa)a.
       \label{eq:proportional-gap}
     \end{equation}
     Consequently,
     \begin{equation}
-      \lim_{K\to\infty}\frac{\Delta_1(Z_{K,\kappa})}{c_K}
+      \lim_{a\to\infty}\frac{\Delta_1(Z_{a,\kappa})}{12a+1}
         =\frac{1+\kappa}{12}>\frac1{12}.
       \label{eq:proportional-gap-limit}
     \end{equation}
     \item \emph{Fixed gap.}
-    For every real $\delta\geq0$, there is an integer $K_0(\delta)\geq1$ and a family $\widetilde Z_{K,\delta}$ for every integer $K\geq K_0(\delta)$ satisfying
+    For every real $\delta\geq0$, there is a real threshold $A_\delta\geq1$ and a family $\widetilde Z_{a,\delta}$ for every real $a\geq A_\delta$ satisfying
     \begin{equation}
-      E_1(\widetilde Z_{K,\delta})=\delta,\qquad
-      \Delta_1(\widetilde Z_{K,\delta})=a_K+\delta.
+      E_1(\widetilde Z_{a,\delta})=\delta,\qquad
+      \Delta_1(\widetilde Z_{a,\delta})=a+\delta.
       \label{eq:fixed-gap}
     \end{equation}
     In particular,
     \begin{equation}
-      \lim_{K\to\infty}E_1(\widetilde Z_{K,\delta})=\delta,
+      \lim_{a\to\infty}E_1(\widetilde Z_{a,\delta})=\delta,
       \qquad
-      \lim_{K\to\infty}\frac{E_1(\widetilde Z_{K,\delta})}{a_K}=0.
+      \lim_{a\to\infty}\frac{E_1(\widetilde Z_{a,\delta})}{a}=0.
       \label{eq:fixed-gap-limit}
     \end{equation}
   \end{enumerate}
@@ -154,10 +153,10 @@ The following statement is Theorem 2.2 of the source paper, with its two gap par
   The same spectrum has positive integer multiplicities, local finiteness, thermal convergence, the pure support condition, and the full modular invariance of \eqref{eq:partition-function} on the upper half-plane.
 \end{theorem}
 
-The first part covers every real ratio in one fixed interval, not just a single ratio or a sequence of rational ratios.
-The second part includes $\delta=0$: the first primary then has $h=\bar h=a_K/2>0$ and is distinct from the vacuum, which remains the separate term in \eqref{eq:partition-function}.
+The first part covers every real ratio in one fixed interval, and each family covers all real charges above its threshold.
+The second part includes $\delta=0$: the first primary then has $h=\bar h=a/2>0$ and is distinct from the vacuum, which remains the separate term in \eqref{eq:partition-function}.
 Each threshold may depend on the chosen gap parameter.
-No common threshold over a whole interval of $\delta$, or continuity of the spectra in that parameter, is asserted here.
+No common threshold over a whole interval of $\delta$, or continuity of the chosen spectra in $a$ or the gap parameter, is asserted here.
 
 The proof is completed in Section~\ref{sec:limit}. Its main steps build one common construction, with the position of the first scalar specified from the outset; the zero endpoint enters through an exact threshold correction.
 Its proportional family already gives a fixed-fraction violation of Conjecture D: choose any one allowed $\kappa$, then any $0<\varepsilon<\kappa/12$, and use \eqref{eq:proportional-gap-limit}.
@@ -166,8 +165,6 @@ Its proportional family already gives a fixed-fraction violation of Conjecture D
 
 \begin{definition}[Uniform Conjecture D]
   \label{def:conjecture-d}
-  \lean{ConjectureD.UniformConjectureD}
-  \leanok
   \uses{def:pure-spectrum}
   For every $\varepsilon>0$, there exists $C_\varepsilon>1$ such that every pure admissible spectrum at every real $c\geq C_\varepsilon$ satisfies
   \begin{equation}
@@ -181,9 +178,7 @@ To disprove this assertion it suffices to find one fixed positive $\varepsilon$ 
 
 \begin{theorem}[Violation at arbitrarily large central charge]
   \label{thm:refutation}
-  \lean{ConjectureD.counterexample_above_every_charge,ConjectureD.not_uniformConjectureD}
-  \leanok
-  \uses{def:conjecture-d}
+  \uses{def:conjecture-d,thm:gap-families}
   There is $\varepsilon>0$ such that, for every real $C$, a pure admissible spectrum exists at some $c\geq C$ with
   \begin{equation}
     \Delta_1>\left(\frac1{12}+\varepsilon\right)c.
@@ -192,20 +187,20 @@ To disprove this assertion it suffices to find one fixed positive $\varepsilon$ 
 \end{theorem}
 
 \begin{proof}
-  \leanok
   \uses{thm:gap-families}
   Choose one $0<\kappa<\kappa_0$ from Theorem~\ref{thm:gap-families}, and let $\varepsilon=\kappa/24$.
   Along its proportional family,
   \begin{equation}
-    \frac{\Delta_1}{c_K}\longrightarrow
+    \frac{\Delta_1}{12a+1}\longrightarrow
       \frac1{12}+\frac{\kappa}{12}
       >\frac1{12}+\varepsilon.
     \label{eq:fixed-margin}
   \end{equation}
-  The strict limiting margin makes the proposed bound fail at every sufficiently large index.
-  Since $c_K\to\infty$, these spectra also exceed any prescribed central-charge threshold.
+  The strict limiting margin makes the proposed bound fail at every sufficiently large real $a$.
+  Since $12a+1\to\infty$, these spectra also exceed any prescribed central-charge threshold.
 \end{proof}
 
+This corollary is the direct consequence of the proportional family just proved.
 The margin can be small, but it is a fixed positive fraction of the central charge.
 The construction proves the existence of the allowed interval and the charge thresholds without assigning optimized numerical values.
 

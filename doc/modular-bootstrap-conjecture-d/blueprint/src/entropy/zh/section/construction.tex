@@ -10,7 +10,7 @@
 \subsection{哪些参数要在中心荷增大之前固定}
 
 选择一个扩大后的清空截断 $b\ge B$、一个有限的初始自旋半径兼首个尾部层级 $T>b$，以及一个远大于 $T$ 的初始处理终点 $U_B$。
-这三个量都只依赖于 $B$。
+这些量都只依赖于 $B$。
 指定的标记态可以位于 $0\le\delta<B$ 中的任意位置。
 构造在该位置保留一个单位标量原子，并清空 $b$ 以下的其余区域。
 其余初始求积节点都严格高于 $b$，所有尾部节点都不低于 $T$。
@@ -26,7 +26,7 @@
 \label{lem:entropy-fixed-family}
 \lean{BTZEntropy.Construction.eventually_actualFixedFamilyDatum,BTZEntropy.Construction.exists_actualFixedFamilyThreshold,BTZEntropy.Construction.actual_uniformFixedCutoffFamily,BTZEntropy.Construction.eventually_fixedTail_hasTailCell,BTZEntropy.Construction.exists_fixedBand_initialRepair_bound}
 \leanok
-对于上述几何参数，存在同一个门槛 $K_0(B)$，使每个 $K\ge K_0(B)$ 和 $\delta\in[0,B)$ 都对应一个实际的谱。
+对于上述几何参数，存在同一个实数门槛 $a_0(B)$，使每个实数 $a\ge a_0(B)$ 和 $\delta\in[0,B)$ 都对应一个实际的谱。
 其初级态重数为正整数，平移谱隙恰为 $\delta$，首态是唯一的、重数为一的标量初级态；所有其他初级态的平移能量都严格大于 $B$。
 完整的特征标配分函数收敛且具有模不变性。
 构造数据保留了产生同一个谱的实际求积单元及有限阶段修正历史。
@@ -39,7 +39,6 @@
 在一条初始自旋行上，清空后的参考对象的负部分质量至多为
 \begin{equation}
   C_B(1+a)^9\exp\!\left(D_B\sqrt{ab}\right),
-  \qquad a=a_K,
   \label{eq:entropy-initial-negative}
 \end{equation}
 而 $U_B$ 附近的末端子区间具有尺度为 $\exp(4\sqrt{aU_B})$ 的正质量储备。
@@ -100,7 +99,8 @@
 剩余连续谱在热权范数下趋于零，有限阶段的特征标恒等式便可传递到极限。
 这就为同一组永久原子证明了模不变性。
 支集限制则给出谱隙和首态结论。
-所有对 $a$ 的下界都只涉及固定几何参数和共同的界，因此可归结为同一个 $K$ 的门槛。
+所有对 $a$ 的下界都只涉及固定几何参数和共同的界，因此可归结为对整个类有效的同一个实数门槛。
+构造在该门槛以上的每个实数 $a$ 处进行：矩的整数次数由上面已经给出的向下、向上取整确定，而物理中心荷始终精确等于 $12a+1$。
 \end{proof}
 
 初始次数按 $\sqrt c$ 增长，尾部次数至少按 $c$ 增长。

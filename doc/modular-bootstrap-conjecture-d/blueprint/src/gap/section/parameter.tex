@@ -4,13 +4,13 @@
 Moment matching improves a modular repair exponentially in the number of matched moments, but asking for more moments makes a positive unit-node representation harder to obtain.
 The vacuum density grows fast enough to meet both requirements.
 The remaining point is the order of choices: the analytic constants must be fixed before the gap ratio, while the sufficiently large charge threshold may depend on that ratio.
-This gives every real ratio in an interval, rather than a discrete sequence of special ratios.
+This gives every real ratio in an interval and every real charge above its threshold.
 
 \subsection{Real charges and integer moment counts}
 
-Use the exact charges in Theorem~\ref{thm:gap-families}:
+Use the real parameter of Theorem~\ref{thm:gap-families}:
 \begin{equation}
-  a=a_K=\frac{100K}{31},\qquad c=c_K=12a_K+1.
+  a>0,\qquad c=12a+1.
   \label{eq:family-exact-charge}
 \end{equation}
 Choose the enlarged reference constants from Lemma~\ref{lem:initial-reference-bound}, which apply uniformly to the marker position $0\leq\delta\leq b$.
@@ -47,7 +47,7 @@ For $a/s\geq2$ and $U\geq1$, the floor bounds give
 The choice $\kappa<\kappa_0$ also gives $b\leq U/(4R)$ and the comparisons~\eqref{eq:family-initial-reserve}.
 They place the initial intervals well beyond the region of negative mass and make the negative exponent at most one per matched moment.
 The positive moment contribution has exponent at least four per moment.
-Thus $1+\log6<4$ supplies the signed quadrature reserve of Lemma~\ref{lem:initial-cell} once $K$ is large.
+Thus $1+\log6<4$ supplies the signed quadrature reserve of Lemma~\ref{lem:initial-cell} once $a$ is large.
 
 Process every integer spin with $|J|\leq R_0b$, equivalently $|J|\leq T$, and start the tail layers at
 \begin{equation}
@@ -90,7 +90,7 @@ This choice precedes $\kappa$.
 Equation~\eqref{eq:family-floor-bound} then bounds~\eqref{eq:family-initial-budget} by
 \begin{equation}
   A_Q(1+a+B_0)^{11}e^{-k_{\mathrm{init}}}\longrightarrow0
-  \qquad(K\longrightarrow\infty).
+  \qquad(a\longrightarrow\infty).
 \end{equation}
 For each fixed $\kappa$, a sufficiently large charge therefore makes the cost at most $1/8$.
 A small $\kappa$ can enlarge $A_Q$ and hence the required threshold; it cannot change the already fixed $s$ or $\kappa_0$.
@@ -161,7 +161,7 @@ This bound concerns the signed residual; it does not presume that the original d
     \epsilon_m=\frac{1}{512(2m+1)(m+1)(m+2)}.
     \label{eq:slot-budget}
   \end{equation}
-  This choice of $K_{\mathrm{tail}}$ is independent of $R,s,\kappa,K$, and the marker position $\delta$.
+  This choice of $K_{\mathrm{tail}}$ is independent of $R,s,\kappa,a$, and the marker position $\delta$.
 \end{lemma}
 
 \begin{proof}
@@ -195,9 +195,9 @@ This bound concerns the signed residual; it does not presume that the original d
   \uses{lem:family-marker-transfer,lem:initial-cell,lem:initial-reference-bound,lem:quad-tail,lem:tail-cell-budget}
   \leanok
   There are fixed integers $R,s$ and a fixed $\kappa_0>0$ with the following properties.
-  For each real $0<\kappa<\kappa_0$, every sufficiently large exact charge $a_K$ admits all initial cells and the complete tail schedule above, with the marker at $\delta=b_K=\kappa a_K$.
-  For each fixed $\delta\geq0$, the same conclusion holds with the marker at $\delta$ after also requiring $b_K\geq\delta$.
-  In both cases the summed initial exterior error is at most $H_a/8$, every tail cell has the required moment reserve and slot budget, and the first tail layer satisfies $T>b_K\geq\delta$.
+  For each real $0<\kappa<\kappa_0$, every sufficiently large real $a$ admits all initial cells and the complete tail schedule above, with the marker at $\delta=b=\kappa a$.
+  For each fixed $\delta\geq0$, the same conclusion holds with the marker at $\delta$ after also requiring $b\geq\delta$.
+  In both cases the summed initial exterior error is at most $H_a/8$, every tail cell has the required moment reserve and slot budget, and the first tail layer satisfies $T>b\geq\delta$.
 \end{lemma}
 
 \begin{proof}
@@ -205,14 +205,14 @@ This bound concerns the signed residual; it does not presume that the original d
   Choose $R_0,C_N,R$ from the reference estimates, then $K_{\mathrm{tail}}$ from the tail budget, and finally $s$ from the initial logarithmic gain.
   Set $\kappa_0$ by~\eqref{eq:family-kappa-interval}.
   These constants do not depend on the later $\kappa$ or $\delta$.
-  Once $\kappa$ is fixed, the reference threshold, the initial moment reserve, the initial repair budget, and the real-charge tail reserve each impose only a lower bound on $K$.
+  Once $\kappa$ is fixed, the reference threshold, the initial moment reserve, the initial repair budget, and the real-charge tail reserve each impose only a lower bound on $a$.
   Take their maximum and enlarge it to ensure $b\geq1$, $a\geq100$, $U\geq16$, $a/s\geq2$, and $T\geq10$.
   This gives the proportional marker choice $\delta=b$.
-  The reference estimates used throughout already allow the entire interval $0\leq\delta\leq b$, so for a prescribed fixed $\delta$ one only enlarges the threshold until $b_K\geq\delta$.
+  The reference estimates used throughout already allow the entire interval $0\leq\delta\leq b$, so for a prescribed fixed $\delta$ one only enlarges the threshold until $b\geq\delta$.
   Zeroth-moment matching makes every later repair preserve the marker, including the threshold atom when $\delta=0$.
 \end{proof}
 
-For the proportional family, retain the chosen $\kappa$ and put $\delta_K=b_K$.
-For the fixed-gap family, choose once and for all $\kappa=\kappa_0/2$, keep the desired $\delta\geq0$ fixed, and let only the clearing cutoff $b_K=\kappa a_K$ grow.
-No divisibility subsequence is selected: $a_K$, $b_K$, and $k_{\mathrm{init}}$ tend to infinity for every later integer $K$.
+For the proportional family, retain the chosen $\kappa$ and put the marker at $\delta=b=\kappa a$.
+For the fixed-gap family, choose once and for all $\kappa=\kappa_0/2$, keep the desired $\delta\geq0$ fixed, and let the clearing cutoff $b=\kappa a$ grow.
+These estimates hold for every real $a$ above the resulting threshold, with $b$ and $k_{\mathrm{init}}$ tending to infinity as $a\to\infty$.
 The next two sections apply these same parameter choices to the finite recurrence and its modular limit.

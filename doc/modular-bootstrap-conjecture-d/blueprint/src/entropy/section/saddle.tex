@@ -189,18 +189,18 @@ The count comparison \eqref{eq:entropy-count-comparison} holds to every fixed in
 The leading prefactor in \eqref{eq:entropy-count-expansion}, divided by $\mathcal N(c,\lambda)$, is bounded above and below on $[L,U]$.
 Hence the actual discrete count has the same relative expansion:
 \begin{equation}
-  N_{\phi,\sigma,K,\delta}(\lambda c_K)
-    =\frac{A_\phi(\beta_*)e^{\pi c_Kr/3}}{\sqrt{2\pi c_KH}}
-       \left(1+\sum_{m=1}^{P}\frac{u_{m,\phi}(\lambda)}{c_K^m}
-                    +O(c_K^{-P-1})\right).
+  N_{\phi,\sigma,a,\delta}(\lambda c)
+    =\frac{A_\phi(\beta_*)e^{\pi cr/3}}{\sqrt{2\pi cH}}
+       \left(1+\sum_{m=1}^{P}\frac{u_{m,\phi}(\lambda)}{c^m}
+                    +O(c^{-P-1})\right).
   \label{eq:entropy-actual-count-expansion}
 \end{equation}
 For example, taking $P=0$ shows that the parenthesis is between $1/2$ and $3/2$ once one common threshold has been reached.
 This proves positivity for every allowed selector and gap in the stated range.
 
-\begin{proof}[Proof of Theorem~\ref{thm:entropy-main}]
+\begin{proof}[Proof of Theorem~\ref{thm:entropy-uniform}]
 \leanok
-\proves{thm:entropy-main}
+\proves{thm:entropy-uniform}
 \lean{BTZEntropy.uniformSmoothEntropyExpansion_of_saddleCountExpansion,BTZEntropy.smoothBTZFamily_fixedCutoff}
 \leanok
 \uses{lem:entropy-fixed-family,lem:entropy-integer-reference,lem:entropy-spin-comparison,lem:entropy-saddle-expansion,def:entropy-coefficient}
@@ -210,16 +210,28 @@ This gives \eqref{eq:entropy-actual-count-expansion} with one common remainder b
 The coefficients are bounded on the compact energy-ratio interval, so the correction in parentheses is uniformly close to one.
 
 On $|x|\le1/2$, Taylor's formula for $\log(1+x)$ has a remainder bounded by a constant times $|x|^{P+1}$ when terms through degree $P$ are retained.
-Apply this formula to the finite count correction; its error is $O(c_K^{-P-1})$.
-The existing $O(c_K^{-P-1})$ error in the count contributes at the same order, since the derivative of the logarithm is bounded when its argument lies in $[1/2,3/2]$.
-Collecting powers of $1/c_K$ gives exactly the finite formal logarithm in \eqref{eq:entropy-coefficient-algorithm}.
-For $P=0$ the direct bound $|\log(1+x)|\le2|x|$ gives the required $O(c_K^{-1})$ error.
+Apply this formula to the finite count correction; its error is $O(c^{-P-1})$.
+The existing $O(c^{-P-1})$ error in the count contributes at the same order, since the derivative of the logarithm is bounded when its argument lies in $[1/2,3/2]$.
+Collecting powers of $1/c$ gives exactly the finite formal logarithm in \eqref{eq:entropy-coefficient-algorithm}.
+For $P=0$ the direct bound $|\log(1+x)|\le2|x|$ gives the required $O(c^{-1})$ error.
 Finally the logarithm of the prefactor is
 \begin{equation}
-  \frac{\pi c_Kr}{3}-\frac12\log c_K
+  \frac{\pi cr}{3}-\frac12\log c
           +\log A_\phi(\beta_*)-\frac12\log(2\pi H).
   \label{eq:entropy-log-prefactor}
 \end{equation}
 Together these terms prove \eqref{eq:entropy-main}, with positivity and the stated uniform quantifier order.
 The coefficients depend only on the explicit BTZ amplitude and phase, so the cutoff, the prescribed gap, and the allowed atom choices affect only the remainder bounds and thresholds.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:entropy-main}]
+\proves{thm:entropy-main}
+\lean{BTZEntropy.smoothBTZEntropy_fixedGap}
+\leanok
+\uses{thm:entropy-uniform}
+Fix $\delta\ge0$, set $B=\delta+1$, and choose one selector from the nonempty class in Theorem~\ref{thm:entropy-uniform}.
+For every real $a\ge a_0(B)$, take its spectrum at the marker $\delta$.
+The first shifted energy is exactly $\delta$, so it tends to $\delta$ and its ratio to $a$ tends to zero.
+For this same family, the uniform theorem gives positivity and \eqref{eq:entropy-main} for every fixed kernel and every finite order on each positive compact interval of energy ratios.
+Only the constants and the final real threshold depend on those analytic choices; the spectra have already been fixed.
 \end{proof}

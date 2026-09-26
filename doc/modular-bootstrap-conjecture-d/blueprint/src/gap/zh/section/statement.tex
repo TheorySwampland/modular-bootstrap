@@ -102,13 +102,12 @@
 
 \subsection{两类谱隙族}
 
-主定理的两部分都使用精确的中心荷序列
+主定理的两部分都以实数参数化中心荷：
 \begin{equation}
-  a_K=\frac{100K}{31},\qquad c_K=12a_K+1,
-  \qquad K\in\mathbb Z_{>0}.
+  a>0,\qquad c=12a+1.
   \label{eq:gap-family-charge}
 \end{equation}
-$a_K$ 和 $c_K$ 均不取整。
+结论覆盖每个充分大的实数 $a$。
 下面的陈述是原论文的定理 2.2，我们明确写出两类谱隙参数及其量词。
 
 \begin{theorem}[谱隙族]
@@ -116,33 +115,33 @@ $a_K$ 和 $c_K$ 均不取整。
   \lean{ConjectureD.gap_families,ConjectureD.ProportionalGapFamilyExists,ConjectureD.FixedGapFamilyExists,ConjectureD.proportionalGapFamilyExists,ConjectureD.fixedGapFamilyExists,ConjectureD.HasUnitScalarGap,ConjectureD.RealizesGap}
   \leanok
   \uses{def:pure-spectrum}
-  沿 \eqref{eq:gap-family-charge}，存在以下纯容许环面谱。
+  在 \eqref{eq:gap-family-charge} 的中心荷处，存在以下纯容许环面谱。
   \begin{enumerate}
     \item \emph{比例谱隙。}
-    存在固定的 $\kappa_0>0$，使得对每个满足 $0<\kappa<\kappa_0$ 的实数 $\kappa$，都有整数 $K_0(\kappa)\geq1$，并且对每个整数 $K\geq K_0(\kappa)$ 都存在谱族成员 $Z_{K,\kappa}$，满足
+    存在固定的 $\kappa_0>0$，使得对每个满足 $0<\kappa<\kappa_0$ 的实数 $\kappa$，都有实数门槛 $A_\kappa\geq1$ 和谱族 $Z_{a,\kappa}$，对每个实数 $a\geq A_\kappa$ 满足
     \begin{equation}
-      E_1(Z_{K,\kappa})=\kappa a_K,\qquad
-      \Delta_1(Z_{K,\kappa})=(1+\kappa)a_K.
+      E_1(Z_{a,\kappa})=\kappa a,\qquad
+      \Delta_1(Z_{a,\kappa})=(1+\kappa)a.
       \label{eq:proportional-gap}
     \end{equation}
     因而
     \begin{equation}
-      \lim_{K\to\infty}\frac{\Delta_1(Z_{K,\kappa})}{c_K}
+      \lim_{a\to\infty}\frac{\Delta_1(Z_{a,\kappa})}{12a+1}
         =\frac{1+\kappa}{12}>\frac1{12}.
       \label{eq:proportional-gap-limit}
     \end{equation}
     \item \emph{固定谱隙。}
-    对每个实数 $\delta\geq0$，都有整数 $K_0(\delta)\geq1$，并且对每个整数 $K\geq K_0(\delta)$ 都存在谱族成员 $\widetilde Z_{K,\delta}$，满足
+    对每个实数 $\delta\geq0$，都有实数门槛 $A_\delta\geq1$ 和谱族 $\widetilde Z_{a,\delta}$，对每个实数 $a\geq A_\delta$ 满足
     \begin{equation}
-      E_1(\widetilde Z_{K,\delta})=\delta,\qquad
-      \Delta_1(\widetilde Z_{K,\delta})=a_K+\delta.
+      E_1(\widetilde Z_{a,\delta})=\delta,\qquad
+      \Delta_1(\widetilde Z_{a,\delta})=a+\delta.
       \label{eq:fixed-gap}
     \end{equation}
     特别地，
     \begin{equation}
-      \lim_{K\to\infty}E_1(\widetilde Z_{K,\delta})=\delta,
+      \lim_{a\to\infty}E_1(\widetilde Z_{a,\delta})=\delta,
       \qquad
-      \lim_{K\to\infty}\frac{E_1(\widetilde Z_{K,\delta})}{a_K}=0.
+      \lim_{a\to\infty}\frac{E_1(\widetilde Z_{a,\delta})}{a}=0.
       \label{eq:fixed-gap-limit}
     \end{equation}
   \end{enumerate}
@@ -155,10 +154,10 @@ $a_K$ 和 $c_K$ 均不取整。
   同一个谱具有正整数重数、局部有限性、热收敛性、纯谱支撑条件，以及 \eqref{eq:partition-function} 在整个上半平面上的完整模不变性。
 \end{theorem}
 
-第一部分覆盖某个固定区间内的每个实数比值，而不局限于单一比值或一列有理比值。
-第二部分包含 $\delta=0$：此时首个初级态满足 $h=\bar h=a_K/2>0$，与真空不同；真空仍是 \eqref{eq:partition-function} 中单独列出的项。
+第一部分覆盖某个固定区间内的每个实数比值，而每个谱族都覆盖门槛以上的所有实数中心荷。
+第二部分包含 $\delta=0$：此时首个初级态满足 $h=\bar h=a/2>0$，与真空不同；真空仍是 \eqref{eq:partition-function} 中单独列出的项。
 每个门槛都可以依赖于选定的谱隙参数。
-这里不主张在一整个 $\delta$ 区间上存在共同门槛，也不主张谱随该参数连续变化。
+这里不主张在一整个 $\delta$ 区间上存在共同门槛，也不主张谱随 $a$ 或谱隙参数连续变化。
 
 证明在第 \ref{sec:limit} 节完成。各主要步骤组成一个共同构造，从一开始就指定首个标量的位置；零端点通过精确的阈值修正纳入。
 比例谱隙族已经给出以固定比例违反猜想 D 的谱：任选一个允许的 $\kappa$，再取任意 $0<\varepsilon<\kappa/12$，利用 \eqref{eq:proportional-gap-limit} 即可。
@@ -167,8 +166,6 @@ $a_K$ 和 $c_K$ 均不取整。
 
 \begin{definition}[一致猜想 D]
   \label{def:conjecture-d}
-  \lean{ConjectureD.UniformConjectureD}
-  \leanok
   \uses{def:pure-spectrum}
   对每个 $\varepsilon>0$，存在 $C_\varepsilon>1$，使得每个实数 $c\geq C_\varepsilon$ 处的所有纯容许谱都满足
   \begin{equation}
@@ -182,9 +179,7 @@ $a_K$ 和 $c_K$ 均不取整。
 
 \begin{theorem}[任意大中心荷处的违例]
   \label{thm:refutation}
-  \lean{ConjectureD.counterexample_above_every_charge,ConjectureD.not_uniformConjectureD}
-  \leanok
-  \uses{def:conjecture-d}
+  \uses{def:conjecture-d,thm:gap-families}
   存在 $\varepsilon>0$，使得对每个实数 $C$，都在某个 $c\geq C$ 处存在一个纯容许谱，满足
   \begin{equation}
     \Delta_1>\left(\frac1{12}+\varepsilon\right)c.
@@ -193,20 +188,20 @@ $a_K$ 和 $c_K$ 均不取整。
 \end{theorem}
 
 \begin{proof}
-  \leanok
   \uses{thm:gap-families}
   在定理 \ref{thm:gap-families} 中选定一个 $0<\kappa<\kappa_0$，并令 $\varepsilon=\kappa/24$。
   沿相应的比例谱隙族，
   \begin{equation}
-    \frac{\Delta_1}{c_K}\longrightarrow
+    \frac{\Delta_1}{12a+1}\longrightarrow
       \frac1{12}+\frac{\kappa}{12}
       >\frac1{12}+\varepsilon.
     \label{eq:fixed-margin}
   \end{equation}
-  极限中的严格余量使猜想的上界在每个充分大的指标处都失效。
-  由于 $c_K\to\infty$，这些谱也能超过任意指定的中心荷门槛。
+  极限中的严格余量使猜想的上界在每个充分大的实数 $a$ 处都失效。
+  由于 $12a+1\to\infty$，这些谱也能超过任意指定的中心荷门槛。
 \end{proof}
 
+这个推论直接来自刚才证明的比例谱隙族。
 这个余量可以很小，但它始终是中心荷的一个固定正比例。
 构造证明了允许区间和中心荷门槛的存在性，没有给出优化后的数值。
 

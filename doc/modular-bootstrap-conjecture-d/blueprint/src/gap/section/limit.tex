@@ -270,32 +270,32 @@ Those pieces can have cancellations essential to the complete modular correction
   \uses{lem:parameter-choice,thm:constructed-spectrum}
   \leanok
   The constants $R,s$ and $\kappa_0=1/(4Rs^2)$ are fixed before the family parameters.
-  First fix any real $0<\kappa<\kappa_0$ and set $b_K=\kappa a_K$ and $\delta_K=b_K$.
-  Lemma~\ref{lem:parameter-choice} supplies every required estimate for all $K\geq K_0(\kappa)$, and Theorem~\ref{thm:constructed-spectrum} gives a pure admissible spectrum at each such index.
-  Its unique first primary has multiplicity one and dimension $(1+\kappa)a_K$.
-  Choose one resulting spectrum for each index beyond the threshold.
-  Any finite prefix can be filled arbitrarily, since neither eventual admissibility nor a limit depends on that prefix.
+  First fix any real $0<\kappa<\kappa_0$ and set $b=\kappa a$ and $\delta=b$.
+  Lemma~\ref{lem:parameter-choice} supplies every required estimate for all real $a\geq A_\kappa$, and Theorem~\ref{thm:constructed-spectrum} gives a pure admissible spectrum at each such $a$.
+  Its unique first primary has multiplicity one and dimension $(1+\kappa)a$.
+  Choose one resulting spectrum for each real $a$ above the threshold.
+  Below the threshold the family can be defined arbitrarily, since eventual admissibility and the limit as $a\to\infty$ only depend on its values above that threshold.
   The exact first dimension gives
   \begin{equation}
-    \frac{\Delta_1}{c_K}
-      =\frac{(1+\kappa)a_K}{12a_K+1}
-      =\frac{1+\kappa}{12+1/a_K}
+    \frac{\Delta_1}{c}
+      =\frac{(1+\kappa)a}{12a+1}
+      =\frac{1+\kappa}{12+1/a}
       \longrightarrow\frac{1+\kappa}{12}>\frac1{12}.
     \label{eq:family-proportional-limit}
   \end{equation}
-  Here $a_K=100K/31\to\infty$, and the attained minimum agrees with the infimum defining $\Delta_1$.
+  Here $a\to\infty$ through real values, and the attained minimum agrees with the infimum defining $\Delta_1$.
 
   For the second family, fix any real $\delta\geq0$.
-  Select once and for all the auxiliary ratio $\kappa=\kappa_0/2$ and keep the growing clearing cutoff $b_K=\kappa a_K$.
-  Increase the charge threshold until $b_K\geq\delta$.
-  The same parameter lemma now applies with the constant marker energy $\delta$, and Theorem~\ref{thm:constructed-spectrum} gives the required spectrum at every later $K$.
+  Select once and for all the auxiliary ratio $\kappa=\kappa_0/2$ and keep the growing clearing cutoff $b=\kappa a$.
+  Increase the charge threshold until $b\geq\delta$.
+  The same parameter lemma now applies with the constant marker energy $\delta$, and Theorem~\ref{thm:constructed-spectrum} gives the required spectrum at every real $a\geq A_\delta$.
   Its first shifted energy is exactly $\delta$, so
   \begin{equation}
-    E_1=\Delta_1-a_K=\delta\longrightarrow\delta,
-    \qquad \frac{E_1}{a_K}=\frac{\delta}{a_K}\longrightarrow0.
+    E_1=\Delta_1-a=\delta\longrightarrow\delta,
+    \qquad \frac{E_1}{a}=\frac{\delta}{a}\longrightarrow0.
     \label{eq:family-fixed-limit}
   \end{equation}
   This includes $\delta=0$: the reference constructs the threshold marker directly, and every later repair preserves it.
-  All spectra in both families have the prescribed charges $c_K=12(100K/31)+1$; only moment degrees and layer indices were rounded.
-  Thus both conclusions hold for every sufficiently large integer $K$, without passing to a divisibility subsequence.
+  All spectra in both families have the exact central charge $c=12a+1$; only moment degrees and layer indices were rounded.
+  Thus both conclusions hold for every sufficiently large real $a$.
 \end{proof}

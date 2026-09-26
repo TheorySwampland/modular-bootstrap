@@ -14,16 +14,16 @@ Modular invariance and the gap alone do not supply the second ingredient.
 \subsection{Primary energy and cylinder energy}
 
 We use equal left and right central charges $c_L=c_R=c$, so the sum of the two central charges is $2c$.
-The sequence relevant to the construction is exact:
+The construction covers every sufficiently large real parameter $a$, with exact central charge
 \begin{equation}
-  a_K=\frac{100K}{31},\qquad c_K=12a_K+1,\qquad K\in\mathbb N_{>0}.
+  c=12a+1,\qquad a\in\mathbb R.
   \label{eq:entropy-charge}
 \end{equation}
 For a primary of weights $(h,\bar h)$, write
 \begin{equation}
   \Delta=h+\bar h,\qquad J=h-\bar h,\qquad
-  \widehat E=\Delta-a_K,\qquad
-  E_{\mathrm{prim}}=\Delta-\frac{c_K}{12}=\widehat E-\frac1{12}.
+  \widehat E=\Delta-a,\qquad
+  E_{\mathrm{prim}}=\Delta-\frac{c}{12}=\widehat E-\frac1{12}.
   \label{eq:entropy-energy}
 \end{equation}
 The construction arranges the shifted primary energy $\widehat E$.
@@ -31,18 +31,16 @@ The entropy is a function of the physical cylinder energy $E$.
 The companion gap article denotes the shifted primary energy $\widehat E$ simply by $E$; here the hat keeps it distinct from the entropy variable.
 Keeping the difference $1/12$ is essential for the finite-order coefficients.
 
-Fix $B>0$, independently of $K$.
-For every sufficiently large $K$ and every $\delta\in[0,B)$, we use a spectrum with one scalar primary at
+For each fixed $\delta\ge0$ and every sufficiently large real $a$, we construct a spectrum whose unique first nonvacuum primary is the scalar
 \begin{equation}
-  h=\bar h=\frac{a_K+\delta}{2},
+  h=\bar h=\frac{a+\delta}{2},
   \label{eq:entropy-marker}
 \end{equation}
-with multiplicity one; every other nonvacuum primary has $\widehat E>B$.
+with multiplicity one and exact shifted gap $\widehat E_1=\delta$.
 At $\delta=0$ this is a nonvacuum primary with cylinder energy $-1/12$.
-The vacuum remains a separate state of dimension zero and cylinder energy $-c_K/12$.
-All nonvacuum primaries also satisfy $\widehat E\ge |J|$, equivalently $h,\bar h\ge a_K/2$, as in the gap theorem.
-The common lower bound on $K$ is independent of $\delta$.
-Section~\ref{sec:entropy-construction} explains the additional construction behind this uniform assertion.
+The vacuum remains a separate state of dimension zero and cylinder energy $-c/12$.
+All nonvacuum primaries also satisfy $\widehat E\ge |J|$, equivalently $h,\bar h\ge a/2$, as in the gap theorem.
+We will obtain these spectra from a stronger construction with a fixed cleared energy band.
 
 \subsection{What is counted}
 
@@ -59,7 +57,7 @@ For the vacuum, replace $p(n)$ by the number $p_{\mathrm{vac}}(n)$ of partitions
   p_{\mathrm{vac}}(n)=p(n)-p(n-1)\quad(n\ge1).
   \label{eq:entropy-vacuum-partition}
 \end{equation}
-Its energy is $n+\bar n-c_K/12$.
+Its energy is $n+\bar n-c/12$.
 The subtraction removes the level-one null state and its descendants.
 Thus the two generating functions start at different levels:
 \begin{equation}
@@ -74,7 +72,7 @@ Thus the two generating functions start at different levels:
 \lean{BTZEntropy.SmoothKernel,BTZEntropy.stateMultiplicity,BTZEntropy.stateEnergy,BTZEntropy.smoothCount,BTZEntropy.smoothEntropy}
 \leanok
 Choose a fixed nonnegative function $\phi\in C_c^\infty(\mathbb R)$ with $\int_{\mathbb R}\phi(u)\,\dd u=1$.
-Its shape and width are independent of $K$.
+Its shape and width are independent of $a$.
 For the complete state spectrum described above, define
 \begin{equation}
   N_\phi(E)=\sum_s d_s\phi(E_s-E),
@@ -91,45 +89,71 @@ At any fixed $E$ the effective sum is finite.
 Indeed, compact support of $\phi$ bounds the dimension of the contributing primaries and the descendant levels, and the primary spectrum is locally finite.
 This observation also allows a finite stage of the spectral construction to determine the final observable exactly.
 
-\subsection{The uniform assertion}
-
-A selector $\sigma$ is a simultaneous choice of actual quadrature data in the construction for all admitted $(K,\delta)$.
-The allowed class is nonempty and fixes common moment degrees, the same reference measure, and common quantitative bounds.
-We display $\sigma$ only where its role in a uniform statement matters.
-In intermediate calculations $N_\phi$ always means the count of the same chosen spectrum.
+\subsection{The entropy assertion}
 
 \begin{theorem}[Smooth BTZ entropy: Proposition 2.3]
 \label{thm:entropy-main}
-\lean{BTZEntropy.smoothBTZFamily_fixedCutoff,BTZEntropy.smoothBTZFamily_exists,BTZEntropy.SmoothBTZFamily,BTZEntropy.UniformRemainder}
+\lean{BTZEntropy.smoothBTZEntropy_fixedGap,BTZEntropy.FixedGapSmoothEntropyFamilyExists}
 \leanok
-Fix $B>0$.
-There is a nonempty class of constructed spectral families $s_{\sigma,K,\delta}$ with the fixed-cutoff property above, exact torus modular invariance, positive integer primary multiplicities, and one vacuum.
-For every fixed kernel $\phi$ from Definition~\ref{def:entropy-count}, every integer $P\ge0$, and every $0<L\le U$, there are constants $C>0$ and $K_*$ such that, simultaneously for all allowed $\sigma$, all $K\ge K_*$, all $\delta\in[0,B)$, and all $\lambda\in[L,U]$, the count is positive and
+For every fixed $\delta\ge0$, there are a real threshold $a_0\ge1$ and a spectral family $s_a$, defined for every real $a\ge a_0$, with exact torus modular invariance, positive integer primary multiplicities, one vacuum, and a unique unit scalar first primary of shifted energy $\delta$.
+This same family satisfies both limits of Theorem 2.2(ii):
 \begin{equation}
-  \left|S_{\phi,\sigma,K,\delta}(\lambda c_K)
-  -\left[2\pi c_K\sqrt{\frac\lambda3}-\frac12\log c_K
-       +\sum_{m=0}^{P}\frac{C_{m,\phi}(\lambda)}{c_K^m}\right]\right|
-  \le\frac{C}{c_K^{P+1}}.
+  \lim_{a\to\infty}\widehat E_1=\delta,
+  \qquad \lim_{a\to\infty}\frac{\widehat E_1}{a}=0.
+  \label{eq:entropy-gap-limit}
+\end{equation}
+The family can be chosen so that, for every fixed kernel $\phi$ from Definition~\ref{def:entropy-count}, every integer $P\ge0$, and every $0<L\le U$, there are constants $C>0$ and $A\ge a_0$ such that its count is positive and
+\begin{equation}
+  \left|S_\phi(\lambda c)
+  -\left[2\pi c\sqrt{\frac\lambda3}-\frac12\log c
+       +\sum_{m=0}^{P}\frac{C_{m,\phi}(\lambda)}{c^m}\right]\right|
+  \le\frac{C}{c^{P+1}},\qquad c=12a+1,
   \label{eq:entropy-main}
 \end{equation}
+for all real $a\ge A$ and all $\lambda\in[L,U]$.
 The coefficients $C_{m,\phi}(\lambda)$ are the prescribed BTZ saddle coefficients defined in Section~\ref{sec:entropy-saddle}.
-They depend only on $\phi$ and $\lambda$, and are independent of $B$, $\delta$, and $\sigma$.
+They depend only on $\phi$ and $\lambda$.
 \end{theorem}
 
-The constants and the threshold may depend on the fixed cutoff, kernel, order, energy interval, and the common construction bounds; they are chosen before the individual selector, gap, or energy ratio.
-In particular, $P=0$ gives the leading, logarithmic, and constant terms with an $O(c_K^{-1})$ remainder.
+The spectral family is chosen before the smoothing kernel or the expansion order.
+Changing the kernel or asking for another finite order therefore does not require a different spectrum.
+Only the error constant and the charge threshold may change.
+The two gap limits concern this very family; its first shifted energy is already exactly $\delta$ at every sufficiently large real $a$.
+In particular, $P=0$ gives the leading, logarithmic, and constant terms with an $O(c^{-1})$ remainder.
 The assertion holds at every finite order; it does not assert convergence of the resulting infinite formal series.
-The construction need not vary continuously with $\delta$.
 
-Dividing by $c_K$ gives the physical leading rate
+Dividing by $c$ gives the physical leading rate
 \begin{equation}
-  \lim_{K\to\infty}\frac{S_{\phi,\sigma,K,\delta}(\lambda c_K)}{c_K}
+  \lim_{a\to\infty}\frac{S_\phi(\lambda c)}{c}
      =2\pi\sqrt{\frac\lambda3}.
   \label{eq:entropy-leading-rate}
 \end{equation}
-The finite-order result contains substantially more information: every permitted choice of atoms has the same smooth entropy coefficients.
 The theorem concerns all spins and a fixed compactly supported smooth kernel.
 Sharp windows, Gaussian kernels without compact support, and fixed-spin counting require additional comparison arguments and are not part of this statement.
+
+\subsection{A uniform strengthening at fixed cutoff}
+
+The proof constructs more than one suitable family.
+Fix a clearing cutoff $B>0$ before letting the charge grow, and allow any prescribed gap $\delta\in[0,B)$.
+A selector $\sigma$ is a simultaneous choice of actual quadrature data for all admitted real pairs $(a,\delta)$.
+The allowed class fixes common moment degrees, the same reference measure, and common quantitative bounds.
+Section~\ref{sec:entropy-construction} constructs this class before any entropy estimate is used.
+
+\begin{theorem}[Uniform entropy at fixed cutoff]
+\label{thm:entropy-uniform}
+\lean{BTZEntropy.smoothBTZFamily_fixedCutoff,BTZEntropy.smoothBTZFamily_exists,BTZEntropy.SmoothBTZFamily,BTZEntropy.UniformRemainder}
+\leanok
+For each fixed $B>0$, there is a nonempty class of spectral families $s_{\sigma,a,\delta}$ and one real threshold $a_0(B)$ such that every allowed selector, every real $a\ge a_0(B)$, and every $\delta\in[0,B)$ give an exactly modular invariant spectrum with positive integer primary multiplicities, one vacuum, and a unique unit scalar first primary at shifted energy $\delta$.
+Every other nonvacuum primary has shifted energy strictly greater than $B$.
+For each fixed $\phi$, $P$, and $[L,U]$, the count is positive and the estimate \eqref{eq:entropy-main} holds with one constant $C$ and one real threshold $A\ge a_0(B)$, simultaneously for all allowed selectors, all real $a\ge A$, all $\delta\in[0,B)$, and all $\lambda\in[L,U]$.
+The coefficient sequence is independent of $B$, $\delta$, and the selector.
+\end{theorem}
+
+The common error bound may depend on the fixed cutoff, kernel, order, energy interval, and common construction bounds.
+It is chosen before the individual selector, gap, or energy ratio.
+The construction need not vary continuously with $a$ or $\delta$.
+We display $\sigma$ only where this uniformity matters; intermediate counts always belong to the same chosen spectrum.
+The direct fixed-gap statement follows by taking $B=\delta+1$ and choosing one allowed selector once and for all.
 
 \subsection{The proof route}
 

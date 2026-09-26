@@ -1,17 +1,23 @@
 \section{Relation to the formal theorem}
 \label{sec:entropy-traceability}
 
-The mathematical endpoint of this article is Proposition 2.3, the smooth entropy of the fixed-cutoff spectra.
+The mathematical endpoint of this article is Proposition 2.3: for each fixed nonnegative gap, one family at every sufficiently large real charge has the two gap limits and every finite-order smooth entropy expansion.
 The companion gap article proves the existence of the two gap families in Theorem 2.2.
 This article uses the common construction mechanisms but adds the fixed-cutoff uniformity, full-state counting, and analytic estimates needed for entropy.
 A reader interested in the physical result can follow the theorem and proof without knowing Lean.
 
 \subsection{The source correspondence}
 
-The accepted formal source is the \texttt{BTZEntropy} library in the \texttt{lean-3} output at commit \texttt{c8cc5e4}.
-Its final public theorem \texttt{smoothBTZFamily\_fixedCutoff} refers to the actual allowed selector class and its actual permanent spectra.
-The existential version \texttt{smoothBTZFamily\_exists} follows from that explicit construction.
+The accepted formal source is the \texttt{BTZEntropy} library in the \texttt{lean-3} output at commit \texttt{ac93466}, with the delivery statement dated 26 September 2026.
+Its direct public endpoint is \texttt{smooth\allowbreak{}BTZ\allowbreak{}Entropy\_\allowbreak{}fixed\allowbreak{}Gap}.
+The predicate \texttt{Fixed\allowbreak{}Gap\allowbreak{}Smooth\allowbreak{}Entropy\allowbreak{}Family\allowbreak{}Exists} records the exact gap, both limits, positivity, and the all-order entropy estimate for one real-parameter family chosen before the kernel and order.
+The stronger theorem \texttt{smooth\allowbreak{}BTZ\allowbreak{}Family\_\allowbreak{}fixed\allowbreak{}Cutoff} refers to the actual allowed selector class and its actual permanent spectra.
+The existential version \texttt{smooth\allowbreak{}BTZ\allowbreak{}Family\_\allowbreak{}exists} follows from that explicit construction.
 The source links attached to the mathematical statements open the corresponding declarations in this fixed snapshot.
+
+The corresponding paper version is commit \texttt{9116027} of the reference repository: Proposition 2.3, Sections 6.1--6.2, and Appendix F specify the observable and the BTZ coefficients.
+The formal proof identifies the finite Taylor--Gaussian algorithm with the all-order expansion of the actual inverse Laplace integral.
+Appendix F also expresses the coefficients through closed differential operators and a general recurrence; separate Lean equalities for those alternative formulas are not part of this source correspondence.
 
 The proof follows the same mathematical sequence in the source:
 \begin{enumerate}
@@ -24,10 +30,12 @@ The proof follows the same mathematical sequence in the source:
   \item The analytic comparison proves complex Poisson summation and physical inverse Laplace identities.
   It identifies the continuous reference with the BTZ integrand at the exact physical central charge.
   \item A uniform saddle theorem connects that integral to the specified Taylor--Gaussian coefficient algorithm.
-  Positivity and the logarithm estimate then produce the entropy remainder in Theorem~\ref{thm:entropy-main}.
+  Positivity and the logarithm estimate then produce the uniform entropy remainder in Theorem~\ref{thm:entropy-uniform}.
+  \item Choosing one allowed selector and $B=\delta+1$ gives Theorem~\ref{thm:entropy-main} for a single family with exact gap $\delta$.
+  Exactness supplies both gap limits, while the uniform estimate supplies every kernel and expansion order for that same family.
 \end{enumerate}
 
-The contract keeps the key quantifiers visible: one threshold for every allowed selector and gap, and for each fixed kernel and finite order a common error bound on each compact positive energy-ratio interval.
+The contract keeps the key quantifiers visible: every sufficiently large real $a$, one construction threshold for every allowed selector and gap at fixed cutoff, and for each fixed kernel and finite order a common error bound on each compact positive energy-ratio interval.
 No spectrum, comparison estimate, or analytic premise is supplied by a caller of the final theorem.
 
 \subsection{How to read the two articles}

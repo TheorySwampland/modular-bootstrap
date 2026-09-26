@@ -279,32 +279,32 @@
   \uses{lem:parameter-choice,thm:constructed-spectrum}
   \leanok
   常数 $R,s$ 和 $\kappa_0=1/(4Rs^2)$ 在选择谱族参数之前就已固定。
-  首先，固定任意实数 $0<\kappa<\kappa_0$，令 $b_K=\kappa a_K$、$\delta_K=b_K$。
-  引理~\ref{lem:parameter-choice} 保证所需估计对所有 $K\geq K_0(\kappa)$ 都成立，定理~\ref{thm:constructed-spectrum} 则在每个这样的指标处给出一个满足纯谱容许性条件的能谱。
-  其最低初级态唯一，重数为一，标度维数为 $(1+\kappa)a_K$。
-  对门槛之后的每个指标，选取一个这样的能谱。
-  有限个初始指标可以任意补齐，因为最终成立的容许性和极限都不依赖于这个有限前缀。
+  首先，固定任意实数 $0<\kappa<\kappa_0$，令 $b=\kappa a$、$\delta=b$。
+  引理~\ref{lem:parameter-choice} 保证所需估计对所有实数 $a\geq A_\kappa$ 都成立，定理~\ref{thm:constructed-spectrum} 则在每个这样的 $a$ 处给出一个满足纯谱容许性条件的能谱。
+  其最低初级态唯一，重数为一，标度维数为 $(1+\kappa)a$。
+  对门槛以上的每个实数 $a$，选取一个这样的能谱。
+  门槛以下可以任意定义，因为最终成立的容许性和 $a\to\infty$ 时的极限只依赖于门槛以上的谱。
   最低标度维数的精确表达式给出
   \begin{equation}
-    \frac{\Delta_1}{c_K}
-      =\frac{(1+\kappa)a_K}{12a_K+1}
-      =\frac{1+\kappa}{12+1/a_K}
+    \frac{\Delta_1}{c}
+      =\frac{(1+\kappa)a}{12a+1}
+      =\frac{1+\kappa}{12+1/a}
       \longrightarrow\frac{1+\kappa}{12}>\frac1{12}.
     \label{eq:family-proportional-limit}
   \end{equation}
-  这里 $a_K=100K/31\to\infty$，而实际达到的最小值等于定义 $\Delta_1$ 的下确界。
+  这里的 $a\to\infty$ 是实变量极限，而实际达到的最小值等于定义 $\Delta_1$ 的下确界。
 
   对于第二类谱族，固定任意实数 $\delta\geq0$。
-  一次性选定辅助比值 $\kappa=\kappa_0/2$，并保留随中心荷增长的清空截断 $b_K=\kappa a_K$。
-  将中心荷门槛提高到足以保证 $b_K\geq\delta$。
-  同一个参数引理此时适用于恒定的标记态能量 $\delta$，而定理~\ref{thm:constructed-spectrum} 在此后的每个 $K$ 处都给出所需的能谱。
+  一次性选定辅助比值 $\kappa=\kappa_0/2$，并保留随中心荷增长的清空截断 $b=\kappa a$。
+  将中心荷门槛提高到足以保证 $b\geq\delta$。
+  同一个参数引理此时适用于恒定的标记态能量 $\delta$，而定理~\ref{thm:constructed-spectrum} 在每个实数 $a\geq A_\delta$ 处都给出所需的能谱。
   其最低平移能量恰好为 $\delta$，因此
   \begin{equation}
-    E_1=\Delta_1-a_K=\delta\longrightarrow\delta,
-    \qquad \frac{E_1}{a_K}=\frac{\delta}{a_K}\longrightarrow0.
+    E_1=\Delta_1-a=\delta\longrightarrow\delta,
+    \qquad \frac{E_1}{a}=\frac{\delta}{a}\longrightarrow0.
     \label{eq:family-fixed-limit}
   \end{equation}
   这包含 $\delta=0$ 的情形：参考谱直接构造阈值处的标记态，之后的每次修正都保留它。
-  两类谱族中的所有能谱都具有指定的中心荷 $c_K=12(100K/31)+1$；取整只作用于矩的阶数和层指标。
-  因此，两个结论对每个充分大的整数 $K$ 都成立，无须选取满足整除条件的子序列。
+  两类谱族中的所有能谱都具有指定的中心荷 $c=12a+1$；取整只作用于矩的阶数和层指标。
+  因此，两个结论对每个充分大的实数 $a$ 都成立。
 \end{proof}

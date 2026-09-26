@@ -214,12 +214,12 @@ def landing_page() -> None:
     title_zh = "谱隙与 BTZ 熵"
     descriptions = {
         "gap": (
-            "Constructing modular invariant spectra with a prescribed first primary: the two gap families, the counterexample to Conjecture D, and the proof of Theorem 2.2.",
-            "如何构造首个初级态谱隙可指定的模不变谱：两类谱隙族、猜想 D 的反例，以及定理 2.2 的证明。",
+            "Constructing modular invariant spectra at every sufficiently large real central charge: the two prescribed gap families, the counterexample to Conjecture D, and the proof of Theorem 2.2.",
+            "如何在每个充分大的实数中心荷处构造模不变谱：两类可指定的谱隙族、猜想 D 的反例，以及定理 2.2 的证明。",
         ),
         "entropy": (
-            "Counting all states in the constructed spectra: the uniform construction, smoothing, Virasoro descendants, and the saddle point expansion in Proposition 2.3.",
-            "如何计算构造谱中的完整态数：统一构造、平滑化、Virasoro 后裔，以及命题 2.3 的鞍点展开。",
+            "One fixed-gap family with the BTZ entropy expansion for every fixed smooth kernel: full-state counting, the uniform construction, and the saddle analysis in Proposition 2.3.",
+            "同一固定谱隙族如何对每个固定平滑核满足 BTZ 熵展开：完整态计数、一致构造，以及命题 2.3 的鞍点分析。",
         ),
     }
     cards = []
@@ -243,8 +243,8 @@ def landing_page() -> None:
         )
     source_label = bilingual("Proof source", "证明源码")
     intro = bilingual(
-        "Two companion articles for mathematical physicists. Start with the spectral construction, then follow the same spectra into their high-energy state count. Each article develops its proof from the physical picture to the analytic estimates.",
-        "两篇面向数学物理读者的配套文稿。先理解谱的构造，再研究同一谱的高能态计数；每篇均从物理图景出发，逐层展开到分析估计。",
+        "Two companion articles for mathematical physicists. Start with the spectral construction, then study the smooth high-energy count of a fixed-gap family. Each article develops its proof from the physical picture to the analytic estimates.",
+        "两篇面向数学物理读者的配套文稿。先理解谱的构造，再研究固定谱隙族的高能平滑态计数；每篇均从物理图景出发，逐层展开到分析估计。",
     )
     footer = bilingual(
         "Each reading edition links to its companion article, PDF, and formal proof. You can switch language within a section without losing an explicitly labeled theorem or equation.",

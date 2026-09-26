@@ -1,7 +1,7 @@
 \section{与形式化证明的对应}
 \label{sec:traceability}
 
-本文依据 \texttt{lean-3/output} 中已验收的定理 2.2 证明，固定于 2026 年 9 月 23 日的项目提交 \texttt{c8cc5e417794}，使用 Lean 4.34.0。目标是论文快照 \texttt{c4e141e2159d} 中的定理 2.2。配套的 \texttt{baseline.json} 记录完整源码版本、树对象及内容哈希。源码链接由这一已提交快照生成，因此工作目录中的后续研究不会改变本文所对应的证明。
+本文依据 \texttt{lean-3/output} 中已验收的定理 2.2 证明，固定于 2026 年 9 月 26 日的项目提交 \texttt{ac9346665002}，使用 Lean 4.34.0。目标是论文快照 \texttt{9116027bf287} 中的定理 2.2。配套的 \texttt{baseline.json} 记录完整源码版本、树对象及内容哈希。源码链接由这一已提交快照生成，因此工作目录中的后续研究不会改变本文所对应的证明。
 
 阅读数学论证无需了解 Lean。网页版本将每个陈述的接口链接到相应的形式化声明；依赖图则记录本文采用的逻辑组织。
 
@@ -9,7 +9,7 @@
 
 形式化入口 \texttt{Gap\allowbreak{}Family\allowbreak{}.lean} 导出 \texttt{gap\_families}，即定理 \ref{thm:gap-families} 中两个结论的合取。它的两个分量为 \texttt{proportional\allowbreak{}Gap\allowbreak{}Family\allowbreak{}Exists} 与 \texttt{fixed\allowbreak{}Gap\allowbreak{}Family\allowbreak{}Exists}。调用者无需再补充任何构造、收敛性或容许性假设。
 
-\texttt{Gap\allowbreak{}Family\allowbreak{}Contract\allowbreak{}.lean} 定义精确的中心荷序列与全部量词。其中 \texttt{Has\allowbreak{}Unit\allowbreak{}Scalar\allowbreak{}Gap} 同时要求最小值达到、该维数处有一个重数为一的标量支撑点，以及该维数处的唯一性。\texttt{Realizes\allowbreak{}Gap} 将这些条件与同一个谱的完整特征标容许性联系起来。\texttt{Gap\allowbreak{}Family\allowbreak{}Limit\allowbreak{}.lean} 从最终成立的逐点存在结论中选出谱族，并证明相应极限。形式化定义将第一维数写成下确界，而谱隙证明说明它等于一个实际达到的最小值。
+\texttt{Gap\allowbreak{}Family\allowbreak{}Contract\allowbreak{}.lean} 定义 $c=12a+1$ 以及实数参数 $a$ 上的全部量词。其中 \texttt{Has\allowbreak{}Unit\allowbreak{}Scalar\allowbreak{}Gap} 同时要求最小值达到、该维数处有一个重数为一的标量支撑点，以及该维数处的唯一性。\texttt{Realizes\allowbreak{}Gap} 将这些条件与同一个谱的完整特征标容许性联系起来。\texttt{Gap\allowbreak{}Family\allowbreak{}Limit\allowbreak{}.lean} 在共同门槛以上的每个实数 $a$ 处选取一个谱，并证明 $a\to\infty$ 时的极限。形式化定义将第一维数写成下确界，而谱隙证明说明它等于一个实际达到的最小值。
 
 容许性和特征标求和定义在 \texttt{Contract\allowbreak{}.lean} 中。
 

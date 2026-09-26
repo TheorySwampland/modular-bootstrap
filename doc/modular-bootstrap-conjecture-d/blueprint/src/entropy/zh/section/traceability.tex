@@ -1,17 +1,23 @@
 \section{与形式化定理的对应}
 \label{sec:entropy-traceability}
 
-本文的数学目标是命题 2.3，即固定截断谱的平滑熵。
+本文的数学目标是命题 2.3：对于每个固定的非负谱隙，同一个谱族覆盖每个充分大的实数中心荷，同时满足两个谱隙极限和每个有限阶的平滑熵展开。
 配套的谱隙文稿证明定理 2.2 中两类谱隙族的存在性。
 本文使用共同的构造机制，并补充熵计算所需的固定截断一致性、完整态计数及分析估计。
 关心物理结论的读者无需了解 Lean，就能阅读定理和证明。
 
 \subsection{源码对应关系}
 
-所依据的已验收形式化源码，是提交 \texttt{c8cc5e4} 中 \texttt{lean-3} 输出的 \texttt{BTZEntropy} 库。
-最终公开定理 \texttt{smoothBTZFamily\_fixedCutoff} 直接涉及实际允许的选择方案类及其实际永久谱。
-存在性版本 \texttt{smoothBTZFamily\_exists} 由这个显式构造推出。
+所依据的已验收形式化源码，是提交 \texttt{ac93466} 中 \texttt{lean-3} 输出的 \texttt{BTZEntropy} 库，对应的交付陈述日期为 2026 年 9 月 26 日。
+其直接公开终点为 \texttt{smooth\allowbreak{}BTZ\allowbreak{}Entropy\_\allowbreak{}fixed\allowbreak{}Gap}。
+谓词 \texttt{Fixed\allowbreak{}Gap\allowbreak{}Smooth\allowbreak{}Entropy\allowbreak{}Family\allowbreak{}Exists} 记录了同一个实参数谱族的精确谱隙、两个极限、正性和任意阶熵估计；该谱族先于核和展开阶数选定。
+更强的定理 \texttt{smooth\allowbreak{}BTZ\allowbreak{}Family\_\allowbreak{}fixed\allowbreak{}Cutoff} 涉及实际允许的选择方案类及其实际永久谱。
+存在性版本 \texttt{smooth\allowbreak{}BTZ\allowbreak{}Family\_\allowbreak{}exists} 由这个显式构造推出。
 附在数学陈述旁的源码链接，会打开这一固定快照中的相应声明。
+
+对应的论文版本是参考仓库的提交 \texttt{9116027}：其中命题 2.3、第 6.1--6.2 节和附录 F 指定了观测量与 BTZ 系数。
+形式化证明将有限 Taylor--高斯算法与实际逆 Laplace 积分的任意阶展开联系起来。
+附录 F 还用闭式微分算子和一般递推关系表达这些系数；这些替代表达式各自对应的 Lean 等式不在此处的源码对应范围内。
 
 源码中的证明遵循相同的数学顺序：
 \begin{enumerate}
@@ -24,10 +30,12 @@
   \item 分析比较证明复 Poisson 求和与物理逆 Laplace 恒等式。
   它在精确的物理中心荷下，将连续参考谱等同于 BTZ 被积函数。
   \item 一致鞍点定理将这个积分与指定的 Taylor--高斯系数算法联系起来。
-  随后的正性和对数估计给出定理~\ref{thm:entropy-main} 中的熵余项。
+  随后的正性和对数估计给出定理~\ref{thm:entropy-uniform} 中的一致熵余项。
+  \item 选定一个允许的选择方案，并取 $B=\delta+1$，就得到定理~\ref{thm:entropy-main} 中精确谱隙为 $\delta$ 的单个谱族。
+  精确谱隙给出两个谱隙极限，一致估计则让同一个谱族适用于每个核和展开阶数。
 \end{enumerate}
 
-形式化结论明确保留了关键量词：同一个门槛适用于所有允许的选择方案和谱隙；对每个固定平滑核和有限展开阶数，在每个正能量比的紧区间上都有共同误差界。
+形式化结论明确保留了关键量词：覆盖每个充分大的实数 $a$；在固定截断下，同一个构造门槛适用于所有允许的选择方案和谱隙；对每个固定平滑核和有限展开阶数，在每个正能量比的紧区间上都有共同误差界。
 应用最终定理时，无需额外提供谱、比较估计或分析前提。
 
 \subsection{两篇文稿的阅读顺序}

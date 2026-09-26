@@ -8,9 +8,9 @@
 
 \subsection{实数中心荷与整数矩阶数}
 
-采用定理~\ref{thm:gap-families}~中的精确中心荷：
+采用定理~\ref{thm:gap-families}~中的实数参数：
 \begin{equation}
-  a=a_K=\frac{100K}{31},\qquad c=c_K=12a_K+1.
+  a>0,\qquad c=12a+1.
   \label{eq:family-exact-charge}
 \end{equation}
 先选取引理~\ref{lem:initial-reference-bound}~中适当放大后的参考估计常数，它们对整个标记位置区间 $0\leq\delta\leq b$ 一致有效。
@@ -47,7 +47,7 @@
 条件 $\kappa<\kappa_0$ 还给出 $b\leq U/(4R)$ 以及比较式~\eqref{eq:family-initial-reserve}。
 因此，初始区间远离可能出现负质量的区域，而且负质量的指数增长率至多相当于每个匹配矩贡献一单位指数。
 正矩贡献的指数增长率则至少相当于每个矩贡献四单位指数。
-由于 $1+\log6<4$，当 $K$ 充分大时，引理~\ref{lem:initial-cell}~中对有符号测度求积所需的余量便得到保证。
+由于 $1+\log6<4$，当 $a$ 充分大时，引理~\ref{lem:initial-cell}~中对有符号测度求积所需的余量便得到保证。
 
 处理所有满足 $|J|\leq R_0b$，等价地满足 $|J|\leq T$，的整数自旋，并从以下整数层开始尾部构造：
 \begin{equation}
@@ -90,7 +90,7 @@
 由~\eqref{eq:family-floor-bound}，\eqref{eq:family-initial-budget}~便被以下量控制：
 \begin{equation}
   A_Q(1+a+B_0)^{11}e^{-k_{\mathrm{init}}}\longrightarrow0
-  \qquad(K\longrightarrow\infty).
+  \qquad(a\longrightarrow\infty).
 \end{equation}
 因此，对每个固定的 $\kappa$，只要中心荷充分大，误差就至多为 $1/8$。
 较小的 $\kappa$ 可能增大 $A_Q$，从而提高所需的中心荷门槛；它不会改变已经固定的 $s$ 或 $\kappa_0$。
@@ -160,7 +160,7 @@
     \epsilon_m=\frac{1}{512(2m+1)(m+1)(m+2)}.
     \label{eq:slot-budget}
   \end{equation}
-  所选的 $K_{\mathrm{tail}}$ 不依赖 $R,s,\kappa,K$ 或标记位置 $\delta$。
+  所选的 $K_{\mathrm{tail}}$ 不依赖 $R,s,\kappa,a$ 或标记位置 $\delta$。
 \end{lemma}
 
 \begin{proof}
@@ -194,9 +194,9 @@
   \uses{lem:family-marker-transfer,lem:initial-cell,lem:initial-reference-bound,lem:quad-tail,lem:tail-cell-budget}
   \leanok
   存在固定整数 $R,s$ 和固定的 $\kappa_0>0$，满足以下性质。
-  对每个实数 $0<\kappa<\kappa_0$，每个充分大的精确中心荷 $a_K$ 都允许构造上述所有初始单元及完整的尾部安排，并将标记原子放在 $\delta=b_K=\kappa a_K$。
-  对每个固定的 $\delta\geq0$，进一步要求 $b_K\geq\delta$ 后，同样的结论对位于 $\delta$ 的标记原子成立。
-  两种情形中，初始修正在区间外的总误差都至多为 $H_a/8$，每个尾部单元都有所需的矩余量和分配误差界，且第一个尾部层满足 $T>b_K\geq\delta$。
+  对每个实数 $0<\kappa<\kappa_0$，每个充分大的实数 $a$ 都允许构造上述所有初始单元及完整的尾部安排，并将标记原子放在 $\delta=b=\kappa a$。
+  对每个固定的 $\delta\geq0$，进一步要求 $b\geq\delta$ 后，同样的结论对位于 $\delta$ 的标记原子成立。
+  两种情形中，初始修正在区间外的总误差都至多为 $H_a/8$，每个尾部单元都有所需的矩余量和分配误差界，且第一个尾部层满足 $T>b\geq\delta$。
 \end{lemma}
 
 \begin{proof}
@@ -204,14 +204,14 @@
   先根据参考估计选择 $R_0,C_N,R$，再根据尾部误差界选择 $K_{\mathrm{tail}}$，最后根据初始区间的对数增益选择 $s$。
   按~\eqref{eq:family-kappa-interval}~定义 $\kappa_0$。
   这些常数都不依赖之后选择的 $\kappa$ 或 $\delta$。
-  固定 $\kappa$ 后，参考估计的门槛、初始矩余量、初始修正误差界及实数中心荷下的尾部余量，都只对 $K$ 施加下界。
+  固定 $\kappa$ 后，参考估计的门槛、初始矩余量、初始修正误差界及实数中心荷下的尾部余量，都只对实数 $a$ 施加下界。
   取这些下界的最大值，并将它增大到足以保证 $b\geq1$、$a\geq100$、$U\geq16$、$a/s\geq2$ 和 $T\geq10$。
   这就得到比例谱隙所需的标记位置 $\delta=b$。
-  整个论证使用的参考估计本来就允许 $0\leq\delta\leq b$ 的所有标记位置，因此对于预先指定的固定 $\delta$，只需进一步提高门槛，使 $b_K\geq\delta$。
+  整个论证使用的参考估计本来就允许 $0\leq\delta\leq b$ 的所有标记位置，因此对于预先指定的固定 $\delta$，只需进一步提高门槛，使 $b\geq\delta$。
   零阶矩匹配保证此后的每次修正都保留标记原子，也包括 $\delta=0$ 时的阈值原子。
 \end{proof}
 
-对比例谱隙族，保留所选的 $\kappa$，并令 $\delta_K=b_K$。
-对固定谱隙族，一次性选定 $\kappa=\kappa_0/2$，保持所需的 $\delta\geq0$ 不变，只让清空区间的截断 $b_K=\kappa a_K$ 增长。
-这里无需挑选满足整除条件的子序列：当整数 $K$ 依次增大时，$a_K$、$b_K$ 和 $k_{\mathrm{init}}$ 都趋于无穷。
+对比例谱隙族，保留所选的 $\kappa$，并令 $\delta=b=\kappa a$。
+对固定谱隙族，一次性选定 $\kappa=\kappa_0/2$，保持所需的 $\delta\geq0$ 不变，只让清空区间的截断 $b=\kappa a$ 增长。
+当实数 $a\to\infty$ 时，$b$ 和 $k_{\mathrm{init}}$ 都趋于无穷，全部条件对每个充分大的实数 $a$ 成立。
 接下来两节将把同一套参数选择用于有限递推及其模不变极限。

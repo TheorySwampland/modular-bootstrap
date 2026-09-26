@@ -10,7 +10,7 @@ For entropy, we need the same construction with its low-energy geometry held fix
 \subsection{What is fixed before the charge grows}
 
 Choose an enlarged clearing cutoff $b\ge B$, a finite initial spin radius and first tail layer $T>b$, and an initial processing endpoint $U_B$ much larger than $T$.
-All three depend on $B$ alone.
+These quantities depend on $B$ alone.
 The requested marker may lie anywhere in $0\le\delta<B$.
 The construction leaves one unit scalar atom there and clears the rest of the region below $b$.
 The remaining initial quadrature nodes lie strictly above $b$, and all tail nodes lie at or above $T$.
@@ -26,7 +26,7 @@ The reference has the exact form ``one unit marker plus a density vanishing belo
 \label{lem:entropy-fixed-family}
 \lean{BTZEntropy.Construction.eventually_actualFixedFamilyDatum,BTZEntropy.Construction.exists_actualFixedFamilyThreshold,BTZEntropy.Construction.actual_uniformFixedCutoffFamily,BTZEntropy.Construction.eventually_fixedTail_hasTailCell,BTZEntropy.Construction.exists_fixedBand_initialRepair_bound}
 \leanok
-For the geometry just described, one threshold $K_0(B)$ supplies a genuine spectrum for every $K\ge K_0(B)$ and $\delta\in[0,B)$.
+For the geometry just described, one real threshold $a_0(B)$ supplies a genuine spectrum for every real $a\ge a_0(B)$ and $\delta\in[0,B)$.
 Its primary multiplicities are positive integers, its shifted gap is exactly $\delta$ with one unit scalar first primary, and all other primaries have shifted energy strictly greater than $B$.
 The full character partition function converges and is modular invariant.
 The data of the construction retain the actual quadrature cells and the finite repair history producing this same spectrum.
@@ -39,7 +39,6 @@ The main point is to choose one charge threshold before choosing the marker or t
 In an initial spin row, the negative part of the cleared reference has mass at most
 \begin{equation}
   C_B(1+a)^9\exp\!\left(D_B\sqrt{ab}\right),
-  \qquad a=a_K,
   \label{eq:entropy-initial-negative}
 \end{equation}
 whereas a terminal subinterval near $U_B$ has a positive reserve at the scale $\exp(4\sqrt{aU_B})$.
@@ -100,7 +99,8 @@ Thus the permanent spectrum is locally finite, with integer multiplicities.
 The remaining continuum tends to zero in the thermally weighted norm, and the finite-stage character identities pass to the limit.
 This proves modular invariance for the same permanent atoms.
 The support restrictions prove the gap and first-state assertions.
-All required lower bounds on $a$ concern the fixed geometry and common bounds, so they yield one threshold on $K$.
+All required lower bounds on $a$ concern the fixed geometry and common bounds, so they yield one real threshold valid for the whole class.
+The construction is performed at each real $a$ above that threshold: the integer moment degrees are obtained by the floor and ceiling operations already displayed, while the physical charge remains exactly $12a+1$.
 \end{proof}
 
 The initial degree grows as $\sqrt c$, and the tail degrees grow at least as $c$.

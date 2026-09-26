@@ -188,18 +188,18 @@
 \eqref{eq:entropy-count-expansion} 的主项前因子除以 $\mathcal N(c,\lambda)$ 后，在 $[L,U]$ 上有统一的上下界。
 因此，实际离散计数具有相同的相对展开：
 \begin{equation}
-  N_{\phi,\sigma,K,\delta}(\lambda c_K)
-    =\frac{A_\phi(\beta_*)e^{\pi c_Kr/3}}{\sqrt{2\pi c_KH}}
-       \left(1+\sum_{m=1}^{P}\frac{u_{m,\phi}(\lambda)}{c_K^m}
-                    +O(c_K^{-P-1})\right).
+  N_{\phi,\sigma,a,\delta}(\lambda c)
+    =\frac{A_\phi(\beta_*)e^{\pi cr/3}}{\sqrt{2\pi cH}}
+       \left(1+\sum_{m=1}^{P}\frac{u_{m,\phi}(\lambda)}{c^m}
+                    +O(c^{-P-1})\right).
   \label{eq:entropy-actual-count-expansion}
 \end{equation}
 例如，取 $P=0$ 就能看出：一旦超过同一个门槛，括号中的量便处于 $1/2$ 与 $3/2$ 之间。
 这为所述范围内每种允许的选择方案和谱隙证明了正性。
 
-\begin{proof}[定理~\ref{thm:entropy-main} 的证明]
+\begin{proof}[定理~\ref{thm:entropy-uniform} 的证明]
 \leanok
-\proves{thm:entropy-main}
+\proves{thm:entropy-uniform}
 \lean{BTZEntropy.uniformSmoothEntropyExpansion_of_saddleCountExpansion,BTZEntropy.smoothBTZFamily_fixedCutoff}
 \leanok
 \uses{lem:entropy-fixed-family,lem:entropy-integer-reference,lem:entropy-spin-comparison,lem:entropy-saddle-expansion,def:entropy-coefficient}
@@ -209,16 +209,28 @@
 系数在紧的能量比区间上有界，因此括号中的修正一致地接近一。
 
 当 $|x|\le1/2$ 时，$\log(1+x)$ 的 Taylor 公式若保留至 $P$ 次，其余项可被一个常数乘以 $|x|^{P+1}$ 控制。
-将此公式用于计数的有限项修正，误差便是 $O(c_K^{-P-1})$。
-计数中已有的 $O(c_K^{-P-1})$ 误差也只贡献同阶项，因为当自变量处于 $[1/2,3/2]$ 时，对数的导数有界。
-收集 $1/c_K$ 的各幂次，恰好得到 \eqref{eq:entropy-coefficient-algorithm} 中的有限形式对数。
-对于 $P=0$，直接用界 $|\log(1+x)|\le2|x|$ 即得到所需的 $O(c_K^{-1})$ 误差。
+将此公式用于计数的有限项修正，误差便是 $O(c^{-P-1})$。
+计数中已有的 $O(c^{-P-1})$ 误差也只贡献同阶项，因为当自变量处于 $[1/2,3/2]$ 时，对数的导数有界。
+收集 $1/c$ 的各幂次，恰好得到 \eqref{eq:entropy-coefficient-algorithm} 中的有限形式对数。
+对于 $P=0$，直接用界 $|\log(1+x)|\le2|x|$ 即得到所需的 $O(c^{-1})$ 误差。
 最后，前因子的对数为
 \begin{equation}
-  \frac{\pi c_Kr}{3}-\frac12\log c_K
+  \frac{\pi cr}{3}-\frac12\log c
           +\log A_\phi(\beta_*)-\frac12\log(2\pi H).
   \label{eq:entropy-log-prefactor}
 \end{equation}
 合并这些项，就证明了 \eqref{eq:entropy-main}，同时得到正性及所述量词顺序下的一致性。
 系数只依赖于显式的 BTZ 振幅和相位，因此截断、指定谱隙和允许的原子选择只影响余项界与门槛。
+\end{proof}
+
+\begin{proof}[定理~\ref{thm:entropy-main} 的证明]
+\proves{thm:entropy-main}
+\lean{BTZEntropy.smoothBTZEntropy_fixedGap}
+\leanok
+\uses{thm:entropy-uniform}
+固定 $\delta\ge0$，取 $B=\delta+1$，并从定理~\ref{thm:entropy-uniform} 中的非空类里选定一个选择方案。
+对于每个实数 $a\ge a_0(B)$，取该选择方案在标记位置 $\delta$ 处给出的谱。
+首个平移能量恰为 $\delta$，因此它趋于 $\delta$，而它与 $a$ 的比值趋于零。
+对于同一个谱族，一致定理对每个固定核、每个有限阶数和每个正能量比的紧区间，都给出正性及估计 \eqref{eq:entropy-main}。
+只有常数和最终的实数门槛依赖于这些分析参数的选择；谱本身已预先选定。
 \end{proof}

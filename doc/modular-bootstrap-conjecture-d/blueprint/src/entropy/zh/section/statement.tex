@@ -14,16 +14,16 @@
 \subsection{初级态能量与圆柱能量}
 
 我们采用相同的左右中心荷 $c_L=c_R=c$，因此两个中心荷之和是 $2c$。
-构造中使用的序列精确地为
+构造覆盖每个充分大的实参数 $a$，对应的中心荷精确地为
 \begin{equation}
-  a_K=\frac{100K}{31},\qquad c_K=12a_K+1,\qquad K\in\mathbb N_{>0}.
+  c=12a+1,\qquad a\in\mathbb R.
   \label{eq:entropy-charge}
 \end{equation}
 对于共形权为 $(h,\bar h)$ 的初级态，记
 \begin{equation}
   \Delta=h+\bar h,\qquad J=h-\bar h,\qquad
-  \widehat E=\Delta-a_K,\qquad
-  E_{\mathrm{prim}}=\Delta-\frac{c_K}{12}=\widehat E-\frac1{12}.
+  \widehat E=\Delta-a,\qquad
+  E_{\mathrm{prim}}=\Delta-\frac{c}{12}=\widehat E-\frac1{12}.
   \label{eq:entropy-energy}
 \end{equation}
 构造所安排的是平移后的初级态能量 $\widehat E$。
@@ -31,18 +31,16 @@
 配套的谱隙文稿将平移初级态能量 $\widehat E$ 简记为 $E$；本文加上帽号，以区别于熵所使用的能量变量。
 要得到各有限阶的系数，就必须保留两者之间的 $1/12$。
 
-固定一个与 $K$ 无关的 $B>0$。
-对每个充分大的 $K$ 和每个 $\delta\in[0,B)$，我们使用的谱都恰有一个标量初级态位于
+对于每个固定的 $\delta\ge0$ 和每个充分大的实数 $a$，我们构造的谱都有唯一的首个非真空初级态；它是标量，位于
 \begin{equation}
-  h=\bar h=\frac{a_K+\delta}{2},
+  h=\bar h=\frac{a+\delta}{2},
   \label{eq:entropy-marker}
 \end{equation}
-且其重数为一；其余每个非真空初级态都满足 $\widehat E>B$。
+其重数为一，平移谱隙恰为 $\widehat E_1=\delta$。
 在 $\delta=0$ 时，这仍是一个非真空初级态，圆柱能量为 $-1/12$。
-真空始终是另一个独立的态，其维数为零，圆柱能量为 $-c_K/12$。
-与谱隙定理相同，所有非真空初级态还满足 $\widehat E\ge|J|$，等价地，$h,\bar h\ge a_K/2$。
-这里对 $K$ 的共同下界与 $\delta$ 无关。
-第~\ref{sec:entropy-construction} 节解释实现这一一致结论所需的附加构造。
+真空始终是另一个独立的态，其维数为零，圆柱能量为 $-c/12$。
+与谱隙定理相同，所有非真空初级态还满足 $\widehat E\ge|J|$，等价地，$h,\bar h\ge a/2$。
+我们将通过一个清空固定能带的更强构造得到这些谱。
 
 \subsection{究竟计数哪些态}
 
@@ -59,7 +57,7 @@
   p_{\mathrm{vac}}(n)=p(n)-p(n-1)\quad(n\ge1).
   \label{eq:entropy-vacuum-partition}
 \end{equation}
-相应的能量为 $n+\bar n-c_K/12$。
+相应的能量为 $n+\bar n-c/12$。
 这一扣除移去了一级零范数态（null state）及其后裔态。
 因此，两种生成函数的乘积从不同层级开始：
 \begin{equation}
@@ -74,7 +72,7 @@
 \lean{BTZEntropy.SmoothKernel,BTZEntropy.stateMultiplicity,BTZEntropy.stateEnergy,BTZEntropy.smoothCount,BTZEntropy.smoothEntropy}
 \leanok
 选取固定的非负函数 $\phi\in C_c^\infty(\mathbb R)$，满足 $\int_{\mathbb R}\phi(u)\,\dd u=1$。
-其形状和宽度均与 $K$ 无关。
+其形状和宽度均与 $a$ 无关。
 对上述完整的态谱，定义
 \begin{equation}
   N_\phi(E)=\sum_s d_s\phi(E_s-E),
@@ -91,45 +89,72 @@
 原因是 $\phi$ 的紧支集限制了有贡献的初级态维数和后裔层级，而初级态谱本身局部有限。
 这个事实还使得谱构造的某个有限阶段就能精确确定最终的计数。
 
-\subsection{一致结论}
-
-选择方案（selector）$\sigma$ 是指：对所有允许的 $(K,\delta)$，同时选定构造中实际使用的求积数据。
-允许的选择方案构成非空类；其中所有选择共用相同的矩次数、参考测度和定量界。
-只有在需要说明一致性的地方，我们才显式写出 $\sigma$。
-在中间计算中，$N_\phi$ 始终表示同一个已选定谱的计数。
+\subsection{熵的结论}
 
 \begin{theorem}[平滑 BTZ 熵：命题 2.3]
 \label{thm:entropy-main}
-\lean{BTZEntropy.smoothBTZFamily_fixedCutoff,BTZEntropy.smoothBTZFamily_exists,BTZEntropy.SmoothBTZFamily,BTZEntropy.UniformRemainder}
+\lean{BTZEntropy.smoothBTZEntropy_fixedGap,BTZEntropy.FixedGapSmoothEntropyFamilyExists}
 \leanok
-固定 $B>0$。
-存在一个非空的构造谱族类 $s_{\sigma,K,\delta}$，具有上述固定截断性质、严格的环面模不变性、正整数初级态重数，以及唯一真空。
-对于定义~\ref{def:entropy-count} 中任意固定的核 $\phi$、任意整数 $P\ge0$ 和任意 $0<L\le U$，存在常数 $C>0$ 与 $K_*$，使得对所有允许的 $\sigma$、所有 $K\ge K_*$、所有 $\delta\in[0,B)$ 和所有 $\lambda\in[L,U]$，计数同时为正，且
+对于每个固定的 $\delta\ge0$，存在实数门槛 $a_0\ge1$，以及在每个实数 $a\ge a_0$ 处都有定义的谱族 $s_a$。
+这些谱严格满足环面模不变性，具有正整数初级态重数、唯一真空，以及唯一的首个非真空初级态；首态为重数一的标量，平移能量为 $\delta$。
+同一个谱族满足定理 2.2(ii) 中的两个极限：
 \begin{equation}
-  \left|S_{\phi,\sigma,K,\delta}(\lambda c_K)
-  -\left[2\pi c_K\sqrt{\frac\lambda3}-\frac12\log c_K
-       +\sum_{m=0}^{P}\frac{C_{m,\phi}(\lambda)}{c_K^m}\right]\right|
-  \le\frac{C}{c_K^{P+1}}.
+  \lim_{a\to\infty}\widehat E_1=\delta,
+  \qquad \lim_{a\to\infty}\frac{\widehat E_1}{a}=0.
+  \label{eq:entropy-gap-limit}
+\end{equation}
+可以选定这个谱族，使得对定义~\ref{def:entropy-count} 中任意固定的核 $\phi$、任意整数 $P\ge0$ 和任意 $0<L\le U$，都存在常数 $C>0$ 与 $A\ge a_0$，使其计数为正，且
+\begin{equation}
+  \left|S_\phi(\lambda c)
+  -\left[2\pi c\sqrt{\frac\lambda3}-\frac12\log c
+       +\sum_{m=0}^{P}\frac{C_{m,\phi}(\lambda)}{c^m}\right]\right|
+  \le\frac{C}{c^{P+1}},\qquad c=12a+1,
   \label{eq:entropy-main}
 \end{equation}
+对所有实数 $a\ge A$ 和所有 $\lambda\in[L,U]$ 成立。
 系数 $C_{m,\phi}(\lambda)$ 是第~\ref{sec:entropy-saddle} 节定义的 BTZ 鞍点系数。
-它们只依赖于 $\phi$ 和 $\lambda$，与 $B$、$\delta$ 和 $\sigma$ 无关。
+它们只依赖于 $\phi$ 和 $\lambda$。
 \end{theorem}
 
-常数和门槛可以依赖于固定截断、核、展开阶数、能量区间和共同的构造界；但它们要在指定某个选择方案、谱隙或能量比值之前选定。
-特别地，$P=0$ 给出主项、对数项和常数项，余项为 $O(c_K^{-1})$。
+谱族先于平滑核和展开阶数选定。
+因此，改变平滑核或要求另一个有限阶展开，都不需要改换谱。
+只有误差常数和中心荷门槛可能随之改变。
+两个谱隙极限涉及的也是这个谱族：在每个充分大的实数 $a$ 处，其首个平移能量就已经精确等于 $\delta$。
+特别地，$P=0$ 给出主项、对数项和常数项，余项为 $O(c^{-1})$。
 结论在每个有限阶上成立，并不声称所得无穷形式级数收敛。
-构造也不必连续依赖于 $\delta$。
 
-除以 $c_K$，便得到物理上的熵增长主项
+除以 $c$，便得到物理上的熵增长主项
 \begin{equation}
-  \lim_{K\to\infty}\frac{S_{\phi,\sigma,K,\delta}(\lambda c_K)}{c_K}
+  \lim_{a\to\infty}\frac{S_\phi(\lambda c)}{c}
      =2\pi\sqrt{\frac\lambda3}.
   \label{eq:entropy-leading-rate}
 \end{equation}
-有限阶结论包含多得多的信息：每一种允许的原子选择都给出相同的平滑熵系数。
 本定理计数所有自旋，并使用一个固定的紧支集光滑核。
 硬截断窗口、没有紧支集的高斯核，以及固定自旋的计数，都需要额外的比较论证，不在本结论之内。
+
+\subsection{固定截断下的一致强化}
+
+证明会构造出不止一个满足结论的谱族。
+在中心荷增大之前，先固定清空截断 $B>0$，再允许指定任意谱隙 $\delta\in[0,B)$。
+选择方案（selector）$\sigma$ 是指：对所有允许的实参数对 $(a,\delta)$，同时选定构造中实际使用的求积数据。
+允许的选择方案共用相同的矩次数、参考测度和定量界。
+第~\ref{sec:entropy-construction} 节会在使用任何熵估计之前，构造出这个类。
+
+\begin{theorem}[固定截断下的一致熵结论]
+\label{thm:entropy-uniform}
+\lean{BTZEntropy.smoothBTZFamily_fixedCutoff,BTZEntropy.smoothBTZFamily_exists,BTZEntropy.SmoothBTZFamily,BTZEntropy.UniformRemainder}
+\leanok
+对于每个固定的 $B>0$，存在非空的谱族类 $s_{\sigma,a,\delta}$ 和同一个实数门槛 $a_0(B)$，使得对每个允许的选择方案、每个实数 $a\ge a_0(B)$ 和每个 $\delta\in[0,B)$，所得谱都严格满足模不变性，具有正整数初级态重数、唯一真空，以及唯一的首个非真空初级态；首态为重数一的标量，平移能量为 $\delta$。
+其余每个非真空初级态的平移能量都严格大于 $B$。
+对于每组固定的 $\phi$、$P$ 和 $[L,U]$，同一个常数 $C$ 和实数门槛 $A\ge a_0(B)$ 保证：对所有允许的选择方案、所有实数 $a\ge A$、所有 $\delta\in[0,B)$ 和所有 $\lambda\in[L,U]$，计数同时为正，且估计 \eqref{eq:entropy-main} 成立。
+系数序列与 $B$、$\delta$ 和选择方案无关。
+\end{theorem}
+
+共同的误差界可以依赖于固定截断、核、展开阶数、能量区间和共同的构造界。
+它要在指定某个选择方案、谱隙或能量比值之前选定。
+构造不必连续依赖于 $a$ 或 $\delta$。
+只有在需要说明这一致性时，我们才显式写出 $\sigma$；中间计算中的计数始终属于同一个已选定谱。
+取 $B=\delta+1$，再一次性选定一个允许的选择方案，就得到前述固定谱隙结论。
 
 \subsection{证明路线}
 

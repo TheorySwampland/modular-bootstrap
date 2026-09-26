@@ -14,6 +14,7 @@ BTZEntropy.Construction.fixedFamilyAdmission
 BTZEntropy.Construction.fixedFamilySelectors
 BTZEntropy.Construction.fixedFamilySelectors_nonempty
 BTZEntropy.Construction.fixedFamily_selected_hasBounds
+BTZEntropy.FixedGapSmoothEntropyFamilyExists
 BTZEntropy.SmoothBTZFamily
 BTZEntropy.SmoothKernel
 BTZEntropy.UniformRemainder
@@ -29,6 +30,7 @@ BTZEntropy.integerSpinPrimaryComplexTransform_eq_images
 BTZEntropy.physicalComplexLaplace_eq_btz
 BTZEntropy.physicalSmoothCount_eq_btzCount
 BTZEntropy.saddleCountCoefficient
+BTZEntropy.smoothBTZEntropy_fixedGap
 BTZEntropy.smoothBTZFamily_exists
 BTZEntropy.smoothBTZFamily_fixedCutoff
 BTZEntropy.smoothCount
@@ -156,14 +158,11 @@ ConjectureD.Quadrature.translated_variationReserveBall_subset_interior
 ConjectureD.RealizesGap
 ConjectureD.Spectrum
 ConjectureD.TorusAdmissible
-ConjectureD.UniformConjectureD
-ConjectureD.counterexample_above_every_charge
 ConjectureD.exists_gapFamily_of_eventually_realizesGap
 ConjectureD.firstDimension
 ConjectureD.fixedGapFamilyExists
 ConjectureD.gap_families
 ConjectureD.nodeSpectrum_hasUnitScalarGap
-ConjectureD.not_uniformConjectureD
 ConjectureD.partitionFunction
 ConjectureD.partitionFunction_modular_of_pointwise_limit
 ConjectureD.proportionalGapFamilyExists

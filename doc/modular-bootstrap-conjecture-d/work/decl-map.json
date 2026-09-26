@@ -127,9 +127,17 @@
       "entropy"
     ]
   },
+  "BTZEntropy.FixedGapSmoothEntropyFamilyExists": {
+    "file": "BTZEntropy/Contract.lean",
+    "line": 95,
+    "kind": "def",
+    "articles": [
+      "entropy"
+    ]
+  },
   "BTZEntropy.SmoothBTZFamily": {
     "file": "BTZEntropy/Contract.lean",
-    "line": 90,
+    "line": 85,
     "kind": "def",
     "articles": [
       "entropy"
@@ -145,7 +153,7 @@
   },
   "BTZEntropy.UniformRemainder": {
     "file": "BTZEntropy/Contract.lean",
-    "line": 53,
+    "line": 48,
     "kind": "def",
     "articles": [
       "entropy"
@@ -177,7 +185,7 @@
   },
   "BTZEntropy.entropyCoefficient": {
     "file": "BTZEntropy/Coefficient.lean",
-    "line": 130,
+    "line": 128,
     "kind": "def",
     "articles": [
       "entropy"
@@ -185,7 +193,7 @@
   },
   "BTZEntropy.entropyCoefficient_one": {
     "file": "BTZEntropy/Coefficient.lean",
-    "line": 191,
+    "line": 189,
     "kind": "theorem",
     "articles": [
       "entropy"
@@ -193,7 +201,7 @@
   },
   "BTZEntropy.entropyCoefficient_two_eq_count": {
     "file": "BTZEntropy/Coefficient.lean",
-    "line": 183,
+    "line": 181,
     "kind": "theorem",
     "articles": [
       "entropy"
@@ -241,8 +249,16 @@
   },
   "BTZEntropy.saddleCountCoefficient": {
     "file": "BTZEntropy/Coefficient.lean",
-    "line": 113,
+    "line": 111,
     "kind": "def",
+    "articles": [
+      "entropy"
+    ]
+  },
+  "BTZEntropy.smoothBTZEntropy_fixedGap": {
+    "file": "BTZEntropy/SmoothEntropy.lean",
+    "line": 77,
+    "kind": "theorem",
     "articles": [
       "entropy"
     ]
@@ -313,7 +329,7 @@
   },
   "BTZEntropy.uniformSmoothEntropyExpansion_of_saddleCountExpansion": {
     "file": "BTZEntropy/Analytic/SaddleEntropyUniform.lean",
-    "line": 77,
+    "line": 78,
     "kind": "theorem",
     "articles": [
       "entropy"
@@ -1089,7 +1105,7 @@
   },
   "ConjectureD.FixedGapFamilyExists": {
     "file": "ConjectureD/GapFamilyContract.lean",
-    "line": 51,
+    "line": 46,
     "kind": "def",
     "articles": [
       "gap"
@@ -1097,7 +1113,7 @@
   },
   "ConjectureD.HasGap": {
     "file": "ConjectureD/Contract.lean",
-    "line": 78,
+    "line": 76,
     "kind": "def",
     "articles": [
       "gap"
@@ -1105,7 +1121,7 @@
   },
   "ConjectureD.HasUnitScalarGap": {
     "file": "ConjectureD/GapFamilyContract.lean",
-    "line": 29,
+    "line": 24,
     "kind": "structure",
     "articles": [
       "gap"
@@ -1113,7 +1129,7 @@
   },
   "ConjectureD.ProportionalGapFamilyExists": {
     "file": "ConjectureD/GapFamilyContract.lean",
-    "line": 43,
+    "line": 38,
     "kind": "def",
     "articles": [
       "gap"
@@ -1121,7 +1137,7 @@
   },
   "ConjectureD.PureAdmissible": {
     "file": "ConjectureD/Contract.lean",
-    "line": 73,
+    "line": 71,
     "kind": "def",
     "articles": [
       "gap"
@@ -1241,7 +1257,7 @@
   },
   "ConjectureD.RealizesGap": {
     "file": "ConjectureD/GapFamilyContract.lean",
-    "line": 36,
+    "line": 32,
     "kind": "def",
     "articles": [
       "gap"
@@ -1249,7 +1265,7 @@
   },
   "ConjectureD.Spectrum": {
     "file": "ConjectureD/Contract.lean",
-    "line": 35,
+    "line": 33,
     "kind": "structure",
     "articles": [
       "gap"
@@ -1257,31 +1273,15 @@
   },
   "ConjectureD.TorusAdmissible": {
     "file": "ConjectureD/Contract.lean",
-    "line": 58,
+    "line": 56,
     "kind": "structure",
-    "articles": [
-      "gap"
-    ]
-  },
-  "ConjectureD.UniformConjectureD": {
-    "file": "ConjectureD/Contract.lean",
-    "line": 86,
-    "kind": "def",
-    "articles": [
-      "gap"
-    ]
-  },
-  "ConjectureD.counterexample_above_every_charge": {
-    "file": "ConjectureD/Counterexample.lean",
-    "line": 15,
-    "kind": "theorem",
     "articles": [
       "gap"
     ]
   },
   "ConjectureD.exists_gapFamily_of_eventually_realizesGap": {
     "file": "ConjectureD/GapFamilyLimit.lean",
-    "line": 73,
+    "line": 49,
     "kind": "theorem",
     "articles": [
       "gap"
@@ -1289,7 +1289,7 @@
   },
   "ConjectureD.firstDimension": {
     "file": "ConjectureD/Contract.lean",
-    "line": 83,
+    "line": 81,
     "kind": "def",
     "articles": [
       "gap"
@@ -1319,17 +1319,9 @@
       "gap"
     ]
   },
-  "ConjectureD.not_uniformConjectureD": {
-    "file": "ConjectureD/Counterexample.lean",
-    "line": 29,
-    "kind": "theorem",
-    "articles": [
-      "gap"
-    ]
-  },
   "ConjectureD.partitionFunction": {
     "file": "ConjectureD/Contract.lean",
-    "line": 52,
+    "line": 50,
     "kind": "def",
     "articles": [
       "gap"
@@ -1361,7 +1353,7 @@
   },
   "ConjectureD.tendsto_fixedGap_ratio_zero": {
     "file": "ConjectureD/GapFamilyLimit.lean",
-    "line": 45,
+    "line": 21,
     "kind": "theorem",
     "articles": [
       "gap"
@@ -1369,7 +1361,7 @@
   },
   "ConjectureD.tendsto_proportionalGap_dimension_ratio": {
     "file": "ConjectureD/GapFamilyLimit.lean",
-    "line": 49,
+    "line": 25,
     "kind": "theorem",
     "articles": [
       "gap"
