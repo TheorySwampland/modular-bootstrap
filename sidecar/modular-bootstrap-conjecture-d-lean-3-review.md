@@ -43,6 +43,6 @@ lake env lean EntropyAudit.lean
 
 ## 交付完整性
 
-当前 17 份论文源文件与采用提交逐字节一致，远端 main 也指向该提交。1645 个 Lean 源模块均位于公开入口与审计的依赖闭包，所有本地 import 均有源码；Markdown 链接与论文 include 均可解析，独立项目没有指向研究单元外的源码依赖。
+当前 17 份论文源文件与采用提交逐字节一致，核验时远端 main 也指向该提交。正式项目 `output/` 的 1645 个 Lean 源模块均位于公开入口与审计的依赖闭包，所有本地 import 均有源码；Markdown 链接与论文 include 均可解析，正式项目没有指向研究单元外的源码依赖。可复用的额外证明在 [draft/lean](../research/modular-bootstrap-conjecture-d-lean-3/draft/README.md) 的独立补充工程中维护，单向引用正式项目。
 
 本机缓存中没有源码已不存在的模块产物，也没有 `.DS_Store`。`.lake/` 仅承担可再生成的构建缓存和本机依赖配置；交付源码保留必要的第三方许可证、适配补丁及来源信息。
