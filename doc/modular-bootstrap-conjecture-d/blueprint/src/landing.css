@@ -2,7 +2,7 @@
     color-scheme: light;
     font-family: Georgia, "Times New Roman", "Songti SC", serif;
     color: #222c35;
-    background: #faf9f6;
+    background: #f3f9f3;
     font-synthesis: none;
 }
 
@@ -47,7 +47,7 @@ a:focus-visible, button:focus-visible {
     flex-wrap: wrap;
     margin-bottom: 3.5rem;
     padding-bottom: 1rem;
-    border-bottom: 1px solid #d9dee2;
+    border-bottom: 1px solid #c8d8c8;
 }
 
 .site-header > p {
@@ -77,13 +77,13 @@ a:focus-visible, button:focus-visible {
 }
 
 .language-switch button[aria-pressed="true"] {
-    border-color: #a6b2bc;
+    border-color: #779977;
     color: #222c35;
-    background: #fff;
+    background: #f9fcf9;
 }
 
 .language-switch button:hover {
-    background: #edf1f4;
+    background: #dae8da;
 }
 
 .site-title {
@@ -113,15 +113,15 @@ a:focus-visible, button:focus-visible {
     flex-direction: column;
     min-width: 0;
     padding: 1.75rem;
-    border: 1px solid #d7dfe5;
-    border-top: 3px solid #42637e;
+    border: 1px solid #c8d8c8;
+    border-top: 3px solid #779977;
     border-radius: 0.2rem;
-    background: #fff;
+    background: #f9fcf9;
 }
 
 .article-number {
     margin: 0 0 0.8rem;
-    color: #526677;
+    color: #476447;
     font-family: system-ui, sans-serif;
     font-size: 0.85rem;
     letter-spacing: 0.03em;
@@ -146,7 +146,7 @@ a:focus-visible, button:focus-visible {
     gap: 0.4rem;
     margin-top: auto;
     padding-top: 1rem;
-    border-top: 1px solid #e2e7eb;
+    border-top: 1px solid #d8e4d8;
     font-family: system-ui, sans-serif;
     font-size: 0.95rem;
 }

@@ -1,55 +1,54 @@
 # Validation record
 
-Checked on 2026-09-23 against the accepted lean-3 snapshot `c8cc5e417794faaaaf953dc744f0c3e021a18955`, recorded in [baseline.json](../baseline.json). The two articles have independent numbering and share one source snapshot and website.
+Checked on 2026-09-26 against lean-3 snapshot `ac9346665002e365ed2eaacc71bf0da5117ab849`, recorded in [baseline.json](../baseline.json). The gap and entropy articles remain independent bilingual documents with one shared website. This update uses targeted visual review, as requested by Owner.
 
 ## Mathematical scope
 
-* The gap article gives one direct proof of Theorem 2.2 along the exact sequence `a_K = 100 K / 31`. It includes every sufficiently small positive real proportional gap and every fixed nonnegative gap, the zero endpoint, a unique unit scalar first primary, and full character admissibility of the same permanent spectrum. The former integer teaching model and separate extension chapter are removed.
-* The entropy article explains Proposition 2.3 for the stronger fixed-cutoff construction. Its full-state count includes every spin, both descendant towers and the null-subtracted vacuum. For each fixed compact smooth kernel, finite expansion order and compact positive energy-ratio interval, the threshold and error bound are uniform over the prescribed gap and allowed quadrature selectors.
-* The fixed-cutoff entropy statement is distinguished from the proportional-gap counterexample. The text does not infer entropy asymptotics for that proportional family, sharp-window or fixed-spin counting, convergence of an infinite expansion, or a complete CFT.
-* Independent mathematical review checked the gap proof's constant order, real floor/ceiling schedules, direct threshold transfer, strict node separation, actual unit multiplicity and thermal limit. The common reference estimates are uniform over the marker interval used by the construction.
-* Independent review of the entropy proof checked the fixed-start reserve and initial repair budget; signed moment comparison and descendant summation; low-energy reference mass; exact density normalization and cylinder shift; complex Poisson comparison on the full contour; saddle coefficients, Gaussian parity, next-order remainder and positivity before taking logarithms. A Chinese spot-check verified the key quantifiers, energy conventions, coefficients and remainder orders.
-* Formal proof validation remains the research unit's responsibility. This task read its accepted source and review record; it did not rerun Lean elaboration or kernel replay.
+* Theorem 2.2 now covers every sufficiently large real $a$, with exact central charge $c=12a+1$. Both the proportional and fixed-gap statements, parameter estimates, construction and limits use this real parameter. Integer moment degrees and layer indices still use floor or ceiling operations. Choosing the family pointwise does not assert continuity in the charge or gap.
+* Proposition 2.3 is stated directly for each fixed nonnegative gap: one family has the exact gap, both gap limits, and every fixed-kernel, finite-order smooth entropy expansion. The family is chosen before the kernel and order. A separate theorem gives the stronger uniform construction at fixed cutoff; taking $B=\delta+1$ and one selector proves the direct statement.
+* The all-spin observable, descendant count, cylinder-energy shift, prescribed coefficients and analytic proof remain explicit. The text does not infer entropy asymptotics for the proportional-gap family, sharp windows, fixed-spin counting, convergence of an infinite expansion, or a complete CFT.
+* The source correspondence uses the new direct entropy endpoint and removes three retired gap bindings. The human Conjecture D corollary follows from the current proportional family. The corresponding paper snapshot is `9116027bf2876591a0283459e8a1dd0d26270f43`; the text distinguishes the implemented coefficient algorithm from Appendix F's alternative coefficient formulas.
+* Article review checked the changed quantifiers and proof steps against the accepted contracts. Formal proof validation remains the research unit's responsibility; this task did not rerun Lean elaboration or kernel replay.
 
 ## Source correspondence
 
-`make source-check` and the source stage of `make all` passed. The source browser reads the pinned Git archive in memory, so concurrent working-tree changes are excluded.
+The source stage of `make all` passed. It reads the pinned Git archive in memory, excluding concurrent working-tree changes. All 171 declaration links resolve to module pages and line anchors in that snapshot.
 
 | Check | Gap article | Entropy article |
 | --- | ---: | ---: |
-| Resolved Lean declarations | 131 | 41 |
-| Matched bilingual mathematical fragments | 1,271 | 375 |
-| Matched PDF label numbers | 170 | 80 |
-| Matched PDF/web theorem and equation numbers | 158 | 74 |
-| Checked visible equation references per language | 86 | 32 |
+| Resolved Lean declarations | 128 | 43 |
+| Matched bilingual mathematical fragments | 1,279 | 404 |
+| Matched PDF label numbers | 170 | 82 |
+| Matched PDF/web theorem and equation numbers | 158 | 76 |
+| Checked visible equation references per language | 86 | 34 |
 
-The 172 declaration links resolve to module pages and line anchors in the accepted snapshot. Bilingual labels, references, environments and formal-proof metadata agree within each article. The declaration map records article membership.
+Bilingual labels, references, environments and proof metadata agree within each article. [output-check.json](output-check.json) records the current machine checks and artifact hashes.
 
 ## PDF
 
-All four builds passed, using pdfLaTeX for English and XeLaTeX for Chinese. Final logs contain no warnings, overfull or underfull boxes, missing characters, undefined references or repeated labels.
+All four builds passed, using pdfLaTeX for English and XeLaTeX for Chinese. Final logs contain no warnings, overfull or underfull boxes, missing characters, undefined references or repeated labels. Long source identifiers have explicit line-break opportunities.
 
-| Article | English page count | Chinese page count |
-| --- | ---: | ---: |
-| Gap families | 54 | 48 |
-| Smooth BTZ entropy | 21 | 18 |
+| Edition | Page count | Physical pages visually sampled |
+| --- | ---: | --- |
+| Gap, English | 54 | 6 |
+| Gap, Chinese | 49 | 5, 6 |
+| Entropy, English | 22 | 4, 5, 20, 21 |
+| Entropy, Chinese | 19 | 4, 18 |
 
-All 141 pages were rendered with Poppler and visually reviewed. Detailed checks covered the main theorems, zero endpoint, thermal estimates, analytic appendix, entropy coefficients and final proofs. Heading reserves keep subsection titles with their following content; single multiline identities use `aligned` so the identity stays on one page. The Chinese source-name and derivative paragraphs were adjusted to remove overflow. Changed pages were rendered and reviewed again.
+These nine pages were rendered with `pdftoppm -cropbox` and inspected for the updated theorem statements, final entropy proofs, source correspondence, formula visibility and page numbering. No clipping or overlap was found in the sample. This was not a full-page visual audit. Rendered samples are kept under the ignored `work/render/update-20260926/` directory.
 
-[output-check.json](output-check.json) records the final PDF hashes and machine checks. The website's four downloads match those PDFs byte for byte. Reproduce those checks with `uv run python script/validate_output.py` after a complete build.
+All editions use the reference template's `yurie-dev` setting `\yurieDev{ref}`: pale green paper, muted green page numbers near the upper left and the default outer-margin crop. The checked first-page CropBox is `[39.78, 51.48, 572.22, 740.52]`, a 6.5% inset on each side of the underlying letter page. The text layout remains unchanged by cropping. Each web download matches its reading PDF byte for byte.
 
 ## Web
 
-The site has one bilingual landing page and four article editions: `en/gap/`, `zh/gap/`, `en/entropy/` and `zh/entropy/`. It contains 20 language-switchable page pairs, including each article's index and dependency graph. Old single-article routes and compatibility aliases are absent.
+The lightweight browser run scanned all 36 reading and index pages: 3,366 MathJax containers rendered without mathematical or JavaScript errors. It checked all four PDF downloads and bidirectional language anchors for the gap theorem, direct entropy theorem and uniform strengthening. Their source links reached the correct declarations, and the displayed source matched the pinned Git revision.
 
-The browser matrix exercised the landing language preference, article/companion/home navigation, theorem and equation anchors across languages, proof expansion by mouse and keyboard, dependency-graph popups, all four PDF downloads, pinned source navigation, 390-pixel mobile layouts and deployment below a nested URL prefix. The gap graph has 38 nodes and 50 edges; the entropy graph has 10 nodes and 9 edges.
+The changed entropy dependency graph was sampled: 11 nodes, 10 edges and a working theorem popup. Four screenshots covered the landing page, both English main theorems and the Chinese entropy theorem at a 390-pixel viewport. The pale green theme, navigation and statement text remained legible; wide formulas retain their local horizontal scrolling container.
 
-Across 36 article reading/index pages, all 3,292 MathJax containers rendered without mathematical or JavaScript errors. Source-page lines for both public results were compared with the pinned Git revision. Detailed browser results and final focused regressions are recorded in [browser-check.json](browser-check.json). The temporary QA server is stopped when testing finishes; use `make serve` for local reading.
-
-Visual review found and corrected a dependency-graph header overlap caused by the added navigation row. A focused regression checked all four graph headers and legend menus at 1,440 and 390 pixels, the final bilingual analytic appendix, and all four final PDF hashes. All 22 browser screenshots were reviewed; the only optional missing resource was the favicon. Temporary QA servers have been stopped.
+[browser-check.json](browser-check.json) records this run's results and hashes. The earlier exhaustive interaction and nested-prefix deployment checks were not repeated. The only optional missing resource was the favicon. The temporary QA server has been stopped; use `make serve` for local reading.
 
 ## Package portability
 
-* Manifest hashes for all four bundled Yurie packages and their MIT license were verified. The four LaTeX recorder files show those packages loaded from this document's `vendor/yurie/` directory, with no personal TeX input outside the document directory.
-* The Chinese editions use the TeX distribution's Fandol fonts. Standard TeX packages, Graphviz and the locked Python dependencies remain required.
-* All authored source, generated reading artifacts and current validation records are under `doc/modular-bootstrap-conjecture-d/`. Generated PDFs, HTML, auxiliary files and review screenshots are ignored by Git; the reading and update guides describe rebuilding and static hosting.
+* All five bundled Yurie packages and their MIT license match [the manifest](../vendor/yurie/manifest.json). The LaTeX recorder files show the bundled packages loaded from `vendor/yurie/`, with no personal TeX input outside this document directory. The newly included `yurie-dev.sty` is unmodified upstream source.
+* Chinese editions use the TeX distribution's Fandol fonts. Standard TeX packages, Graphviz and the locked Python dependencies remain required.
+* Authored source, generated reading artifacts and validation records stay under `doc/modular-bootstrap-conjecture-d/`. Generated PDF, HTML, auxiliary files and screenshots are ignored by Git. The reading and update guides describe rebuilding and static hosting.

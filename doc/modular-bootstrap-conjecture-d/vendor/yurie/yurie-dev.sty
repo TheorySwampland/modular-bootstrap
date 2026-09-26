@@ -1,0 +1,474 @@
+\ProvidesPackage{yurie-dev}[2026/08/12 v2.2 Yurie Developer Mode]
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\ExplSyntaxOn
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Empty definition for LaTeXTool parser
+
+\newcommand{\yurieBegin}{}
+\newcommand{\yurieEnd}{}
+\newcommand{\yurieLine}{}
+
+\newcommand{\yurie}{}
+\newcommand{\yurieTypeSet}{}
+\newcommand{\yurieEndnotePrint}{}
+
+\newcommand{\yurieCite}{}
+
+\newcommand{\yurieDev}[1]{}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Package dependency
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% LaTeXParser-LaTeXWorkshop-Off
+
+\RequirePackage{xcolor}
+\RequirePackage{xparse}
+
+\cs_if_exist:NF \hyperlink
+{
+    \RequirePackage{hyperref}
+}
+
+% % LaTeXParser-LaTeXWorkshop-On
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Color
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\definecolor{BackgroundColor}{RGB}{243,249,243}
+\definecolor{LineColor}{RGB}{200,200,200}
+
+\definecolor{MyGO}{RGB}{51,136,187}
+\definecolor{AveMujica}{RGB}{136,17,68}
+\definecolor{Mutsumi}{RGB}{119,153,119}
+\definecolor{Soyo}{RGB}{255,221,136}
+\definecolor{Anon}{RGB}{255,136,153}
+\definecolor{Raana}{RGB}{119,221,119}
+
+\definecolor{YurieCiteColor}{rgb}{0.0,0.55,0.0}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Message
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\cs_new_protected:Npn \__yurie_warn_endnote_not_loaded:
+{
+    \PackageWarning{yurie-dev}{Package~option~'endnote'~not~loaded}
+}
+
+\cs_new_protected:Npn \__yurie_warn_unknown_comment_type:n #1
+{
+    \PackageWarning{yurie-dev}{Unknown~Yurie~Comment~Type:~'#1'}
+}
+
+\cs_new_protected:Npn \__yurie_warn_invalid_trim:n #1
+{
+    \PackageWarning{yurie-dev}{
+        Page~trim~'#1'~must~be~at~least~0~and~less~than~100;
+        ~page~trim~disabled
+    }
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Option
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\bool_new:N \l__yurie_enotez_loaded_bool
+
+\DeclareKeys
+{
+    endnote .bool_set:N = \l__yurie_enotez_loaded_bool,
+    endnote .initial:n = false,
+    endnote .default:n = true
+}
+
+\ProcessKeyOptions
+
+% Conditional endnote configuration
+\bool_if:NT \l__yurie_enotez_loaded_bool
+{
+    \RequirePackage{enotez} % LaTeXParser-LaTeXWorkshop-Skip
+
+    \setenotez{
+        list-name = {Endnote},
+        list-heading = \section{#1}, % tex-fmt: skip
+        counter-format = Alph,
+        backref = true
+    }
+
+    % Make in-text endnote mark more visible, e.g. [A].
+    % Enotez wraps this mark style inside the hyperlink target.
+    \cs_set:Npn \enmarkstyle #1 {\textsf{[Endnote~#1]}}
+
+    % Render in-text endnote mark on baseline (not superscript).
+    \cs_set:Npn \enotezwritemark #1 {#1}
+
+    \DeclareInstance{enotez-list}{yurie}{list}
+    {
+        format = \normalfont,
+        number-format = \normalfont,
+        list-type = enumerate
+    }
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Annotation block
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\dim_const:Nn \c__yurie_thick_dim {2pt}
+
+% Start corner marker
+\cs_new_protected:Npn \__yurie_begin:
+{
+    \noindent
+    {
+        \color{LineColor}
+        \dim_set:Nn \l_tmpa_dim {\c__yurie_thick_dim-\baselineskip}
+        \dim_set:Nn \l_tmpb_dim {\linewidth-\c__yurie_thick_dim}
+        \rule[\l_tmpa_dim]{\c__yurie_thick_dim}{\baselineskip}
+        \rule{\l_tmpb_dim}{\c__yurie_thick_dim}
+    }
+}
+
+% End corner marker
+\cs_new_protected:Npn \__yurie_end:
+{
+    \noindent
+    {
+        \color{LineColor}
+        \dim_set:Nn \l_tmpa_dim {\linewidth-\c__yurie_thick_dim}
+        \rule{\l_tmpa_dim}{\c__yurie_thick_dim}
+        \rule{\c__yurie_thick_dim}{\baselineskip}
+    }
+}
+
+% Horizontal line separator
+\cs_new_protected:Npn \__yurie_separator:
+{
+    \noindent
+    {
+        \color{LineColor}
+        \rule{\linewidth}{\c__yurie_thick_dim}
+    }
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Public interface
+
+\RenewDocumentCommand{\yurieBegin}{}
+{
+    \__yurie_begin:
+}
+
+\RenewDocumentCommand{\yurieEnd}{}
+{
+    \__yurie_end:
+}
+
+\RenewDocumentCommand{\yurieLine}{}
+{
+    \__yurie_separator:
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Comment system
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Valid comment type
+\clist_new:N \l__yurie_comment_type_clist
+\clist_set:Nn \l__yurie_comment_type_clist {none,inline,footnote,endnote,paragraph}
+
+% Default comment type
+\tl_new:N \g__yurie_comment_type_tl
+\tl_gset:Nn \g__yurie_comment_type_tl {inline}
+
+% Common comment style
+\cs_new_protected:Npn \__yurie_comment_style:n #1
+{
+    {\color{MyGO}\sffamily #1}
+}
+
+% Apply comment style: #1 = type, #2 = content
+\cs_new_protected:Npn \__yurie_comment_apply:nn #1#2
+{
+    \str_case:nnF {#1}
+    {
+        {none}
+        {
+        }
+        {inline}
+        {
+            \__yurie_comment_style:n {#2}
+        }
+        {footnote}
+        {
+            \footnote{\__yurie_comment_style:n {#2}\smallskip}
+        }
+        % This requires enotez package and is slow to compile
+        {endnote}
+        {
+            \bool_if:NTF \l__yurie_enotez_loaded_bool
+            {
+                \endnote{\noindent #2}
+            }
+            {
+                \__yurie_warn_endnote_not_loaded:
+                \__yurie_comment_style:n {#2}
+            }
+        }
+        % This is slow to compile (similar to endnote) and should be improved later
+        {paragraph}
+        {
+            \mode_if_horizontal:T {\par}
+            \skip_vertical:n {-\baselineskip}
+            \__yurie_begin:
+            \skip_vertical:n {-\baselineskip}
+            \__yurie_comment_style:n {#2}
+            \skip_vertical:n {-\baselineskip}
+            \__yurie_end:
+        }
+    }
+    {
+        \__yurie_warn_unknown_comment_type:n {#1}
+    }
+}
+
+% Generate variant :Vn (expands variable argument)
+\cs_generate_variant:Nn \__yurie_comment_apply:nn {Vn}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Public interface
+
+% \yurie[type]{content} - Apply comment with optional type override; +m allows blank line in the argument
+\RenewDocumentCommand{\yurie}{o +m}
+{
+    \IfNoValueTF{#1}
+    {
+        \__yurie_comment_apply:Vn \g__yurie_comment_type_tl {#2}
+    }
+    {
+        \__yurie_comment_apply:nn {#1} {#2}
+    }
+}
+
+% \yurieTypeSet{type} - Set default comment type
+\RenewDocumentCommand{\yurieTypeSet}{m}
+{
+    \clist_if_in:NnTF \l__yurie_comment_type_clist {#1}
+    {
+        \tl_gset:Nn \g__yurie_comment_type_tl {#1}
+    }
+    {
+        \__yurie_warn_unknown_comment_type:n {#1}
+    }
+}
+
+% Print endnote
+\RenewDocumentCommand{\yurieEndnotePrint}{}
+{
+    \bool_if:NT \l__yurie_enotez_loaded_bool
+    {
+        \printendnotes[yurie]
+    }
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Citation
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\cs_new_protected:Npn \__yurie_cite_list:n #1
+{
+    \clist_use:nn {#1} {,\allowbreak\space}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Public interface
+
+\RenewDocumentCommand{\yurieCite}{o m}
+{
+    \IfNoValueTF{#1}
+    {
+        {\color{YurieCiteColor} \lbrack \, \__yurie_cite_list:n {#2} \, \rbrack}
+    }
+    {
+        {\color{YurieCiteColor} \lbrack \, \__yurie_cite_list:n {#2} \; --- \; \__yurie_cite_list:n {#1} \, \rbrack}
+    }
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Developer mode
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Set page background color
+\cs_new_protected:Npn \__yurie_background_color:
+{
+    \pagecolor{BackgroundColor}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Set common header for each page
+\cs_new_protected:Npn \__yurie_page_style_head:
+{
+    \reset@font
+    \raisebox{-11mm}{\hspace{-5mm}{\color{Mutsumi}\thepage}}
+    \hfil
+}
+
+% Define the page style
+\cs_new_protected:cpn {ps@yurie_page_number}
+{
+    \cs_set_eq:cN {@mkboth} \use_none:nn
+    \cs_set:cpn {@oddfoot} {}
+    \cs_set:cpn {@evenfoot} {}
+    \cs_set_eq:cN {@oddhead} \__yurie_page_style_head:
+    \cs_set_eq:cN {@evenhead} \__yurie_page_style_head:
+}
+
+% Activate custom page numbering
+\cs_new_protected:Npn \__yurie_page_number:
+{
+    \pagestyle{yurie_page_number}
+}
+
+% Trim the visible PDF page without changing the TeX page layout.
+\dim_new:N \l__yurie_crop_left_dim
+\dim_new:N \l__yurie_crop_bottom_dim
+\dim_new:N \l__yurie_crop_right_dim
+\dim_new:N \l__yurie_crop_top_dim
+
+\cs_new_protected:Npn \__yurie_page_trim:
+{
+    \fp_compare:nNnTF {\l__yurie_dev_trim_fp} < {0}
+    {
+        \__yurie_warn_invalid_trim:n {\fp_use:N \l__yurie_dev_trim_fp}
+    }
+    {
+        \fp_compare:nNnTF {\l__yurie_dev_trim_fp} < {100}
+        {
+            \fp_compare:nNnT {\l__yurie_dev_trim_fp} > {0}
+            {
+                \dim_set:Nn \l__yurie_crop_left_dim
+                {\fp_eval:n {\l__yurie_dev_trim_fp / 200} \paperwidth}
+                \dim_set:Nn \l__yurie_crop_bottom_dim
+                {\fp_eval:n {\l__yurie_dev_trim_fp / 200} \paperheight}
+                \dim_set:Nn \l__yurie_crop_right_dim
+                {\paperwidth - \l__yurie_crop_left_dim}
+                \dim_set:Nn \l__yurie_crop_top_dim
+                {\paperheight - \l__yurie_crop_bottom_dim}
+
+                \exp_args:Nx \hypersetup
+                {
+                    pdfpagescrop =
+                    {
+                        \dim_to_decimal_in_bp:n {\l__yurie_crop_left_dim}~
+                        \dim_to_decimal_in_bp:n {\l__yurie_crop_bottom_dim}~
+                        \dim_to_decimal_in_bp:n {\l__yurie_crop_right_dim}~
+                        \dim_to_decimal_in_bp:n {\l__yurie_crop_top_dim}
+                    }
+                }
+            }
+        }
+        {
+            \__yurie_warn_invalid_trim:n {\fp_use:N \l__yurie_dev_trim_fp}
+        }
+    }
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Disable bibliography
+\cs_new_protected:Npn \__yurie_ref_off:
+{
+    \DeclareDocumentCommand{\cite}{O{} m}{{\color{blue} \lbrack \, {\bfseries \textperiodcentered\,\textperiodcentered\,\textperiodcentered} \, \rbrack}}
+    \DeclareDocumentCommand{\addbibresource}{m}{}
+    \DeclareDocumentCommand{\printbibliography}{}{}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Activate developer mode
+\bool_new:N \l__yurie_dev_page_bool
+\bool_new:N \l__yurie_dev_ref_bool
+\fp_new:N \l__yurie_dev_trim_fp
+
+\keys_define:nn {yurie / dev}
+{
+    page .bool_set:N = \l__yurie_dev_page_bool,
+    page .initial:n = true,
+    page .default:n = true,
+    ref .bool_set:N = \l__yurie_dev_ref_bool,
+    ref .initial:n = false,
+    ref .default:n = true,
+    trim .fp_set:N = \l__yurie_dev_trim_fp,
+    trim .initial:n = 13,
+    trim .value_required:n = true
+}
+
+\cs_new_protected:Npn \__yurie_page:
+{
+    \__yurie_background_color:
+    \__yurie_page_number:
+    \__yurie_page_trim:
+}
+
+\cs_new_protected:Npn \__yurie_dev_activate:
+{
+    \bool_if:NT \l__yurie_dev_page_bool
+    {
+        \__yurie_page:
+    }
+    \bool_if:NF \l__yurie_dev_ref_bool
+    {
+        \__yurie_ref_off:
+    }
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Public interface
+
+\RenewDocumentCommand{\yurieDev}{m}
+{
+    \keys_set:nn {yurie / dev}
+    {
+        page = true,
+        ref = false,
+        trim = 13
+    }
+    \tl_if_blank:nF {#1}
+    {
+        \keys_set:nn {yurie / dev} {#1}
+    }
+    \__yurie_dev_activate:
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\ExplSyntaxOff
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

@@ -1,50 +1,74 @@
 {
-  "date": "2026-09-23",
-  "source_revision": "c8cc5e417794faaaaf953dc744f0c3e021a18955",
-  "source_sha256": "689d6f27a09d38d0b2bbaaf2e37702b1a39d9d6316c75b6178fa9056883e68fe",
+  "date": "2026-09-26",
+  "source_revision": "ac9346665002e365ed2eaacc71bf0da5117ab849",
+  "source_sha256": "2121c0ddcb08c5cf0a715c670c6a2c9af72ecfe32b92a37cdabf478ae86533cb",
   "articles": {
     "gap": {
-      "lean_declarations": 131,
-      "mathematical_fragments": 1271,
+      "lean_declarations": 128,
+      "mathematical_fragments": 1279,
       "pdf_label_numbers_matched": 170,
       "pdf_html_numbers_matched": 158,
       "editions": {
         "en": {
           "pdf_pages": 54,
-          "pdf_sha256": "5c7d93bcc363b58e3518034684520537a65b04c4045a73b0cf3f8e288abf6cf3",
+          "pdf_sha256": "eb0b4ba308387a92715c618c6885de3c17649328181984a9a7f6c0d3471bd413",
+          "pdf_first_page_crop_box": [
+            39.78,
+            51.48,
+            572.22,
+            740.52
+          ],
           "html_reading_pages": 10,
           "equation_references_checked": 86
         },
         "zh": {
-          "pdf_pages": 48,
-          "pdf_sha256": "4205b9cb0377d8c072c6d7ecf4471fbf2696c39b6ef86720b3cff3fe054fdb26",
+          "pdf_pages": 49,
+          "pdf_sha256": "94b17639f663107bb7508ca2662b27fe443fd841fce6c17463e4c4b10f2c7552",
+          "pdf_first_page_crop_box": [
+            39.78,
+            51.48,
+            572.22,
+            740.52
+          ],
           "html_reading_pages": 10,
           "equation_references_checked": 86
         }
       }
     },
     "entropy": {
-      "lean_declarations": 41,
-      "mathematical_fragments": 375,
-      "pdf_label_numbers_matched": 80,
-      "pdf_html_numbers_matched": 74,
+      "lean_declarations": 43,
+      "mathematical_fragments": 404,
+      "pdf_label_numbers_matched": 82,
+      "pdf_html_numbers_matched": 76,
       "editions": {
         "en": {
-          "pdf_pages": 21,
-          "pdf_sha256": "1ef3324ae25ca7b5eb0e11a2eff280e30d968dbf4f8931f8162c086d9099a934",
+          "pdf_pages": 22,
+          "pdf_sha256": "81e39cb2f6d8813bb9864c8bc735b69e7e85b37f5a1d77dc1993262561159d05",
+          "pdf_first_page_crop_box": [
+            39.78,
+            51.48,
+            572.22,
+            740.52
+          ],
           "html_reading_pages": 6,
-          "equation_references_checked": 32
+          "equation_references_checked": 34
         },
         "zh": {
-          "pdf_pages": 18,
-          "pdf_sha256": "0536771790bc593688881843ad62170ce643c3109b1937bdee8ed3ab6d4e3dbe",
+          "pdf_pages": 19,
+          "pdf_sha256": "f7f4c714928b4e980bf714b6b2d2e284a68b00a0e7db6e4293ef262d542b3d57",
+          "pdf_first_page_crop_box": [
+            39.78,
+            51.48,
+            572.22,
+            740.52
+          ],
           "html_reading_pages": 6,
-          "equation_references_checked": 32
+          "equation_references_checked": 34
         }
       }
     }
   },
-  "source_links_checked": 172,
+  "source_links_checked": 171,
   "vendor_hashes_verified": true,
   "personal_tex_inputs_outside_document": [],
   "final_latex_warnings": [],

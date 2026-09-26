@@ -91,15 +91,26 @@ def validate_article(article: str) -> dict[str, object]:
         pdf = ROOT / "output/pdf" / f"{stem}.pdf"
         digest = sha256(pdf)
         require(sha256(ROOT / "blueprint/web/pdf" / pdf.name) == digest, f"{stem}: stale PDF download")
-        info = subprocess.check_output(["pdfinfo", str(pdf)], text=True)
+        info = subprocess.check_output(["pdfinfo", "-box", str(pdf)], text=True)
         page_count = re.search(r"^Pages:\s+(\d+)", info, re.M)
         require(page_count is not None, f"{stem}: PDF page count missing")
+        boxes = {}
+        for name in ("MediaBox", "CropBox"):
+            match = re.search(rf"^{name}:\s+([-\d.]+)\s+([-\d.]+)\s+([-\d.]+)\s+([-\d.]+)", info, re.M)
+            require(match is not None, f"{stem}: PDF {name} missing")
+            boxes[name] = [float(value) for value in match.groups()]
+        left, bottom, right, top = boxes["MediaBox"]
+        inset_x, inset_y = (right - left) * 0.065, (top - bottom) * 0.065
+        expected_crop = [left + inset_x, bottom + inset_y, right - inset_x, top - inset_y]
+        require(all(abs(actual - expected) < 0.02 for actual, expected in zip(boxes["CropBox"], expected_crop)),
+                f"{stem}: PDF crop does not match the reference template: {boxes['CropBox']}")
         recorder = auxiliary.with_suffix(".fls").read_text().splitlines()
         personal = [line for line in recorder if line.startswith("INPUT /Users/") and not line.startswith(f"INPUT {ROOT}/")]
         require(not personal, f"{stem}: personal TeX input: {personal}")
-        for package in ("yurie.sty", "yurie-math.sty", "yurie-phy.sty", "yurie-thm.sty"):
+        for package in ("yurie.sty", "yurie-math.sty", "yurie-phy.sty", "yurie-thm.sty", "yurie-dev.sty"):
             require(f"INPUT {ROOT / 'vendor/yurie' / package}" in recorder, f"{stem}: bundled {package} not loaded")
         editions[language] = {"pdf_pages": int(page_count[1]), "pdf_sha256": digest,
+                              "pdf_first_page_crop_box": boxes["CropBox"],
                               "html_reading_pages": len(pages), "equation_references_checked": len(parser.references)}
     require(labels["en"] == labels["zh"], f"{article}: PDF label numbers differ between languages")
     require(numbers["en"] == numbers["zh"], f"{article}: HTML label numbers differ between languages")
