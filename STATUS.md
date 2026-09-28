@@ -35,8 +35,8 @@
 
 ### modular-bootstrap-conjecture-d-lean-3
 
-* `Program`: 形式化参考论文 Theorem 2.2 两类实参数 gap 谱族及 Proposition 2.3 平滑 BTZ 熵。
-* `Status`: 已完成（2026-09-26）。对应 upstream `9116027bf2876591a0283459e8a1dd0d26270f43`，覆盖所有充分大的实数 `a` 与中心荷 `c = 12a + 1`；公开终点为 `GapFamily.gap_families` 和 `BTZEntropy.smoothBTZEntropy_fixedGap`，同时提供固定 cutoff 的一致强结论。默认增量构建通过（5725 jobs），三个审计入口均通过，最终定理仅依赖 `propext`、`Classical.choice`、`Quot.sound`，无 `sorry` 或额外 CAS 公理。见[研究状态](research/modular-bootstrap-conjecture-d-lean-3/work/STATE.md)、[Gap 核验指南](research/modular-bootstrap-conjecture-d-lean-3/output/HUMAN-REVIEW.md)、[熵核验指南](research/modular-bootstrap-conjecture-d-lean-3/output/ENTROPY-REVIEW.md)及[核验记录](sidecar/modular-bootstrap-conjecture-d-lean-3-review.md)。
+* `Program`: 形式化两类实参数 gap 谱族和平滑 BTZ 熵，分别对应参考论文 Theorem 2.2 与 Proposition 2.3。
+* `Status`: 已完成。对应 upstream `9116027bf2876591a0283459e8a1dd0d26270f43`，覆盖所有充分大的实数 `a` 与中心荷 `c = 12a + 1`；公开终点为 `GapFamily.gap_families` 和 `BTZEntropy.smoothBTZEntropy_fixedGap`，同时提供固定 cutoff 的一致强结论。2026-09-29，两个正式库及熵审计辅助模块构建通过（5726 jobs），三个审计入口的 54 次公理检查均通过，最终定理仅依赖 `propext`、`Classical.choice`、`Quot.sound`，无 `sorry` 或额外 CAS 公理。见[研究状态](research/modular-bootstrap-conjecture-d-lean-3/work/STATE.md)、[gap 谱族核验说明](research/modular-bootstrap-conjecture-d-lean-3/output/doc/human-review-gap-family.md)、[BTZ 熵核验说明](research/modular-bootstrap-conjecture-d-lean-3/output/doc/human-review-btz-entropy.md)及[核验记录](sidecar/modular-bootstrap-conjecture-d-lean-3-review.md)。
 
 ### modular-bootstrap-kappa-bound
 
