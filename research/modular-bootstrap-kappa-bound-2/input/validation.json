@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-09-29T07:44:20.237519+00:00",
+  "design_only": true,
+  "status": "passed",
+  "template_generic_section": "byte-identical",
+  "problem": "complete U_c contract, all-spin gap, fixed-kappa quantifiers and endpoint distinction manually reviewed",
+  "authored_markdown_local_link_count": 46,
+  "upstream_file_count": 19,
+  "arxiv_version_count": 3,
+  "arxiv_extracted_file_count": 90,
+  "arxiv_archive_member_identity": "passed",
+  "prior_archive_file_count": 2143,
+  "reference_paper_local_input_count": 15,
+  "work_and_output": "empty except .gitkeep",
+  "remote_write": false,
+  "mathematical_proof_revalidation": false,
+  "note": "Original source documents retain their original navigation; local-link checking covers the newly authored design documents. This validates input integrity and design completeness, not the research conjecture."
+}

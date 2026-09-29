@@ -1,0 +1,218 @@
+% !TEX root = ../ModularBootstrapV3.tex
+
+\section{The relation between sphere packing and modular bootstrap}\label{sec:Relation}
+
+There are clear similarities between the modular bootstrap and the Cohn-Elkies method for bounding the sphere packing density. In this section, we will describe the precise relation, and summarize how the same analytic functionals can be applied to both problems. 
+%The rest of the paper will be fill in all the technical details.
+%The , and give a preview of results from the more technical sections that follow.
+
+
+\subsection{The case of isodual lattices}
+As a warm-up, the modular bootstrap problem with $U(1)^c$ characters can be directly used to constrain isodual lattices in $\mathbb{R}^{2c}$. An isodual lattice is one which is isometric (geometrically congruent) to its dual lattice. In particular,  the vector norms and their multiplicities are the same for $\Lambda$ and $\Lambda^*$, and we have $|\Lambda| = |\Lambda^*|=1$. We define the partition function of an isodual lattice $\Lambda$ as a special case of \eqref{zsphere} with $N=1$ and $v_1=0$,
+\be\label{ziso}
+\mathcal{Z}(\tau) = \sum_{x \in \Lambda} \chi_{x^2/2}^U(\tau) \ .
+\ee
+%where as usual the the space dimension $d$  and ghe central charge $c$ and are related by
+%\be
+%d = 2 c \ .
+%\ee
+It follows from the Poisson summation formula \eqref{spherecrossing} and isoduality of $\Lambda$ that $\mathcal{Z}(\tau)$ is $S$-invariant,
+\be\label{zisos}
+\mathcal{Z}(\tau) = \mathcal{Z}(-1/\tau) \ .
+\ee
+The problem of maximizing the length of the shortest nonzero lattice vector in the sum \eqref{ziso} subject to S-invariance \eqref{zisos} is manifestly identical to the problem of maximizing $\Delta_0$ in the $U(1)^c$ modular bootstrap discussed in section \ref{ss:modularboundreview}. Thus for any isodual lattice in $\mathbb{R}^{2c}$, the length $L_{\rm min}$ of the shortest non-zero vector obeys
+\be
+L_{\rm min} %\colonequals \min_{x \in \Lambda \backslash \{ 0 \} } |x| 
+\leq \sqrt{2 \DeltaU(c) } \ .
+\ee
+Since in a lattice packing the sphere radius  is bounded above by  $L_{\rm min}/2$, we immediately obtain an upper bound on the sphere-packing density among all isodual lattice packings,
+\be\label{isodualbound}
+\rho_d^{\rm isodual} \leq    \mbox{vol}(B^d) \left( \frac{L_{\rm  min}}{2} \right)^d =   \mbox{vol}(B^d) \left[ \frac{\DeltaU ( \frac{d}{2} ) }{2}
+\right]^{\frac{d}{2}}\,.
+\ee
+%where   $\mbox{vol}(B^d) = $ is the volume of the $d$-dimensional unit ball.
+
+\subsection{A bound on arbitrary sphere packings}
+
+Now we turn to general  sphere packings. Let $\omega$ be the optimal functional for the $U(1)^c$ bootstrap, leading to the bound $\DeltaU(c)$. Consider the radial function $g: \mathbb{R}^{2c} \to \mathbb{R}$ obtained by acting with $\omega$ on the crossing equation,
+\begin{align}
+&g(x) = \omega[ \Phi^{U}_{x^2/2} ]
+\end{align}
+where $\Phi^{U}_\Delta(\tau)$ is defined in \eqref{defF}. As explained above, $g$ obeys $g(0) = 0$, is odd under the Fourier transform in $x \in \mathbb{R}^{2c}$ and satisfies the positivity condition
+\be
+g(x) \geq 0 \quad \mbox{for all} \quad |x|  \geq \sqrt{2\DeltaU(c)} \ .
+\ee
+Suppose that one can construct {\it another} radial function $h(x): \mathbb{R}^{2c} \to \mathbb{R}$, which is even under the Fourier transform, and satisfies
+\begin{align}
+&(1) \quad h(0) > 0  \notag\\
+&(2) \quad h(x) - g(x) \leq 0 \quad \textrm{for all} \quad |x| \geq \sqrt{2\Delta_U(c)}\\
+&(3) \quad h(x) + g(x) \geq 0 \quad \textrm{for all}\quad x \in \mathbb{R}^{2c}\notag
+\end{align}
+The Cohn-Elkies theorem states that if such $h(x)$ exists, then the bound on the density \eqref{isodualbound} actually applies to arbitrary sphere packings. Experimentally, both with numerics and with the analytic functionals described below, we find that given $g(x)$, it is always possible to find $h(x)$ satisfying the above properties. This is essentially equivalent to the observation of Cohn and Elkies, stated above as conjecture 3.1, that $h(x)$ always exists given some choice of single and double zeroes inherited from $g(x)$.
+
+\bigskip
+
+Thus we have the conjecture that for all sphere packings in $\mathbb{R}^{d}$,
+\be\label{generalbound}
+\rho_d \leq \mathrm{vol}(B^d)\left[ \frac{\DeltaU(\frac{d}{2})}{2}\right]^{\frac{d}{2}} \ .
+\ee
+For all of the analytic and numerical functionals that have been constructed explicitly, this upper bound is actually a theorem, because in these cases we also have $h$.
+
+
+\subsection{Asymptotics of the sphere-packing bounds at large $d$}
+
+The large-$c$ (or equivalently large-$d$) limit is of great interest. In modular bootstrap, this limit is related to holographic theories of 3d gravity. In sphere packing the large-$d$ limit has applications to the construction of efficient codes \cite{ConwaySloane}.
+
+The Minkowski lower bound on the sphere packing density, $\rho_d \geq 2^{-d}$, combined with the conjecture \eqref{generalbound}, leads to a lower bound on $\DeltaU(c)$,
+\be
+\DeltaU(c) \geq \frac{\Gamma(c+1)^{\frac{1}{c}}}{2\pi} \ .
+\ee
+For $c \gg 1$, this becomes
+\be
+\DeltaU(c) \geq \frac{c}{2\pi e} + o(c) \ .
+\ee
+Numerically, $\frac{1}{2\pi e} \approx 0.05855 \approx \frac{1}{17.08}$. At large $d$, the densest known sphere packings have these same asymptotics. It has been proved in \cite{torquato2006new} that the linear programming bound of Cohn and Elkies on the density cannot be better than $2^{-(0.7786\dots + o(1))d}$, which (assuming conjecture \eqref{generalbound}) translates into
+\be
+\DeltaU(c) \geq \frac{c}{12.57} + o(c) \ .
+\ee 
+The best upper bound on the density at large $d$ is that of Kabatiansky and Levenshtein (KL) \cite{kabatiansky1978bounds},
+\be
+ \rho_{d} \leq 2^{-(a + o(1))d} \ , 
+ \ee
+ with $a  = 0.5990\dots$. Cohn and Zhao \cite{cohn2014sphere} proved that linear programming is at least as strong as the KL bound (and improved this bound by a linear prefactor). Since the linear programming bound on isodual lattice packings is at least as strong as the linear programming bound on general packings, we find the rigorous inequality (not relying on the conjecture \eqref{generalbound})
+ \be
+ \frac{\pi^c}{\Gamma(c+1)}\left[ \frac{\DeltaU(c)}{2} \right]^{c} \leq 2^{-2(a+o(1))c} \ .
+ \ee
+ For $c\gg 1$, this gives
+ \be
+ \Delta_U(c) \leq \frac{c}{9.795} + o(c) .
+ \label{eq:KLBound}
+ \ee
+ In summary, sphere packing bounds lead to
+ \be
+ \frac{c}{12.57} \lesssim \DeltaU(c) \lesssim \frac{c}{9.795}
+ \ee
+ at large $c$, with the lower bound conditional on conjecture \eqref{generalbound}. 
+ The $U(1)^c$ modular bootstrap bound is at least as good as the best upper bound on general sphere packings, 
+and it is of great interest to determine the asymptotic slope of $\DeltaU(c)$, either analytically or numerically.
+ 
+
+We can compare these asymptotic bounds on $\DeltaU(c)$ with what is known about the bound in the Virasoro case at large $c$. It was shown in \cite{Friedan:2013cba} that $\Delta_V(c)$ can never drop below $(c-1)/12$ and prior to the present work, the best asymptotic upper bound on $\Delta_V(c)$ was that of Hellerman \cite{Hellerman:2009bu}
+\be
+\frac{c}{12} \lesssim \Delta_V(c) \lesssim \frac{c}{6}\,.
+\ee
+In this paper, we will improve the slope of the upper bound to $\Delta_V(c) \lesssim \frac{c}{8.503}$. The same technique also applies to $\Delta_U(c)$, but only leads to $\Delta_U(c) \lesssim \frac{c}{8.856}$, which is weaker than the KL bound \eqref{eq:KLBound}.
+ 
+
+
+\subsection{Preview of analytic functionals}
+So far, we have described the relation between sphere packing and the $U(1)^c$ bootstrap. Now we will connect both of these problems to the Virasoro bootstrap, relevant to generic CFTs and to 3D quantum gravity.  The Virasoro bootstrap is not equivalent to $U(1)^c$, but the key point is that exactly the same analytic functionals can be applied to both problems. These functionals have already been constructed in the bootstrap literature in the context of the four-point function bootstrap on a line \cite{Mazac:2016qev,Mazac:2018mdx}. This will reproduce the results of Viazovska et al.~in 8 and 24 dimensions \cite{viazovska8,viazovska24}, and unify the sphere packing solutions with new bounds on black holes from the Virasoro bootstrap. In this section we introduce the functionals, and preview some results of the more technical sections that follow.
+
+\begin{figure}
+\begin{center}
+\begin{overpic}[scale=1.0]{Figures/comparebounds.pdf}
+\put(57,-3){$c$}
+\put(-5,24){\rotatebox{90}{$\Delta_{U,V}(c) - (c+4)/8$}}
+\end{overpic}
+\end{center}
+\caption{\small Upper bounds from linear programming on the gap for $U(1)^c$ and $\mathrm{Vir}_c$, denoted $\Delta_{U}(c)$ and $\Delta_V(c)$. We have subtracted $\frac{c+4}{8}$ from both bounds. $\frac{c+4}{8}$ is the optimal bound in the case of the four-point function bootstrap in 1D, translated to modular bootstrap variables. \label{fig:comparebounds}}
+\end{figure}
+
+First, let us directly compare the linear programming bounds for Virasoro and $U(1)^c$. Numerical results are shown in Figure \ref{fig:comparebounds}. We plotted $\Delta_{U}(c) - \frac{c+4}{8}$ and $\Delta_{V}(c) - \frac{c+4}{8}$. We can see that the bounds coincide with each other and with $\frac{c+4}{8}$ at $c=4$ and $c=12$. In other words
+\ba
+&\Delta_U(4) = \Delta_V(4) = 1\\
+&\Delta_U(12) = \Delta_V(12) = 2\,.
+\ea
+Note that the $U(1)^c$ problem with $c=4,12$ maps precisely to the sphere-packing problem in $d=8,24$.
+
+We provide the following explanation for the above behaviour of $\Delta_{U}(c)$ and $\Delta_{V}(c)$. Firstly, the torus partition function of a 2D CFT can be computed as the sphere four-point function of twist operators in the symmetric product orbifold of two copies of said theory \cite{Lunin:2000yv}. When the theory has central charge $c$, the twist operator has total scaling dimension
+\be
+\Df=\frac{c}{8}\,.
+\ee
+The Euclidean partition function on a torus of modulus $\tau$ maps to the Euclidean four-point function with cross-ratio
+\be
+z = \lambda(\tau)\,,
+\label{eq:zFromTau1}
+\ee
+where $\lambda(\tau)=\frac{\theta_2(\tau)^4}{\theta_3(\tau)^4}$ is the modular lambda function, and the cross-ratio is related to the location of the twist operators $w_i\in\mathbb{R}^{2}$, $i=1,\ldots,4$ by
+\be
+|z|^2 = \frac{w^2_{12}w^2_{34}}{w^2_{13}w^2_{24}}\,,\quad
+|1-z|^2 = \frac{w^2_{14}w^2_{23}}{w^2_{13}w^2_{24}}\,,
+\ee
+where $w_{ij}=w_i-w_j$. The $S$-transformation on the torus $\tau\leftrightarrow-1/\tau$ maps to the standard crossing transformation of four points $z\leftrightarrow 1-z$. The configurations which are relevant for the spinless modular bootstrap correspond to rectangular tori, i.e. $\tau\in i\,\mathbb{R}_{>0}$. Under \eqref{eq:zFromTau1}, this maps to the locus $z\in(0,1)$, which corresponds to configurations where the four twist operators are collinear. Therefore, spinless modular bootstrap at central charge $c$ is almost equivalent to the four-point function bootstrap in 1D with external operators of dimension $c/8$. The only difference is that the torus characters $\chi^{U}_{\Delta}(\tau)$ and $\chi^{V}_{\Delta}(\tau)$ do not map exactly to the conformal blocks of the 1D conformal algebra $sl(2,\mathbb{R})$. In fact, thanks to the large symmetry algebra of the symmetric product orbifold, a torus character of dimension $\Delta$ maps to a positive linear combination of the 1D conformal blocks of dimensions $2\Delta,\,2\Delta+2,\,2\Delta+4,\ldots$. The prefactor $2$ is present because a single primary of the original theory maps to two copies of that primary in the doubled theory.
+
+The merit of the mapping from the torus partition function to the sphere four-point function is that the optimal upper bound on the gap coming from the four-point function bootstrap in 1D with $sl(2,\mathbb{R})$ blocks is known exactly, since the extremal functionals have been constructed in this case \cite{Mazac:2016qev,Mazac:2018mdx}. For any value of the external dimension $\Df>0$, the bound is saturated by fermionic mean field theory, where the gap in the spectrum of $sl(2,\mathbb{R})$ primaries is
+\be
+\Delta_{\textrm{1D}}(\Df) = 2\Df+1\,.
+\ee
+Therefore, if we could ignore the difference between the torus character $\chi^{U,V}_{\Delta}(\tau)$ and $sl(2,\mathbb{R})$ block of dimension $2\Delta$, the modular bootstrap bounds $\Delta_{U,V}(c)$ would both be equal to
+\be
+\frac{\Delta_{\textrm{1D}}(c/8)}{2} = \frac{c+4}{8}\,.
+\label{eq:naiveBound}
+\ee
+It is precisely for $c=4$ and $c=12$ that the difference between torus characters and $sl(2,\mathbb{R})$ blocks plays no role, and \eqref{eq:naiveBound} becomes the correct bound for both $U(1)^c$ and $\mathrm{Vir}_c$. Furthermore, we can argue that $\Delta_{U,V}(c)<\frac{c+4}{8}$ for $c\in(1,4)$ and $c\in(12,\infty)$, as suggested by Figure \ref{fig:comparebounds}.
+
+The claims of the previous paragraph can be proven simply by taking the extremal functionals for the 1D four-point function bootstrap, and applying them to modular bootstrap using the inverse of the mapping \eqref{eq:zFromTau1}
+\be
+\tau(z) = i \frac{K(1-z)}{K(z)} \ ,
+\ee
+where $K(z)$ is the complete elliptic integral of the first kind. For any $c>1$, this gives a linear functional $\beta_c$ acting on functions $\mathcal{F}(\tau)$ of $\tau\in\mathbb{H}_{+}$. As we will explain in the following sections, $\beta_c$ takes the form
+\be
+\beta_c[{\cal F}] = \int_{\frac{1}{2}}^1 dz  \mu_c(z) Q^{\beta}_{\frac{c}{8}}(z) {\cal F}(\tau (z)) + \frac{1}{2} \int_{\frac{1}{2}}^{\frac{1}{2} + i \infty} dz \mu_c(z) R^{\beta}_{\frac{c}{8}}(z) {\cal F}(\tau(z)) \ .
+\ee
+Here $\mu_c(z) = [2^8 z(1-z)]^{-\frac{c}{12}}$ is a measure arising from the Weyl transformation needed to go from the torus partition function to the sphere four-point function. The functional is specified by kernels $Q^{\beta}_{\Df}(z)$, $R^{\beta}_{\Df}(z)$. For general $\Df$, the kernels are given in terms of generalized hypergeometric functions. $R^{\beta}_{\Df}(z)$ takes the form \eqref{eq:fBeta}, and $Q^{\beta}_{\Df}(z) = - (1-z)^{2\Df-2}R^{\beta}_{\Df}\left(\mbox{$\frac{z}{z-1}$}\right)$. The special cases $c=4$ and $c=12$ map to $\Df=\frac{1}{2}$ and $\Df=\frac{3}{2}$. The kernels reduce to rational functions of $z$ at these points, see \eqref{eq:gBetaHalfs}.
+
+We will see that $\beta_c$ has the following properties in the context of modular bootstrap:
+\begin{itemize}
+\item For any $c>1$, the functions of $\Delta$ given by $\beta_c[\Phi^{U}_{\Delta}]$ and $\beta_c[\Phi^{V}_{\Delta}]$ have a simple zero at
+\be
+\Delta_0 = \frac{c+4}{8}
+\ee
+and double zeroes at
+\be
+\Delta_n = \frac{c+4}{8} + n , \qquad n =1,2,\dots \ .
+\ee
+\item $\beta_c[\Phi^{U}_{\Delta}]$ and $\beta_c[\Phi^{V}_{\Delta}]$ are non-negative for $\Delta>\Delta_0$.
+\item $\beta_c[\Phi^{U}_{\textrm{vac}}]$ and $\beta_c[\Phi^{V}_{\textrm{vac}}]$ both vanish for $c=4,12$ and are positive for $c\in(1,4)$ and $c\in(12,\infty)$.
+\end{itemize}
+It follows that for $c=4$ and $c=12$, $\beta_c$ is the optimal functional for both the $U(1)^c$ and $\mathrm{Vir}_c$ gap maximization problem. Moreover, for these values of $c$, the functions of $x\in\mathbb{R}^{2c}$ given by $\beta_c[\Phi^U_{x^2/2}]$ are precisely the Fourier-odd parts of the magic functions for sphere packing found by Viazovska \cite{viazovska8} and Cohn et al.~\cite{viazovska24}. We will also exhibit the linear functionals giving the Fourier-even part.
+
+
+A result worth highlighting is that from the bootstrap point of view, the prefactor $\sin^2(\pi r^2/2)$ in Viazovska's ansatz has a very natural origin. We will see that it comes from a double discontinuity, an object which has played a central role in recent analytic approaches to the conformal bootstrap \cite{Hartman:2015lfa,Caron-Huot:2017vep}.
+
+For $c\in(1,4)$, and $c\in(12,\infty)$, functional $\beta_c$ proves the upper bounds
+\be
+\DeltaU(c) <\frac{c+4}{8} , \qquad \DeltaVir(c) < \frac{c+4}{8} \ .
+\ee
+At large $c$, this improves on the Hellerman bound, $\DeltaVir(c) \lesssim \frac{c}{6}$. Away from $c=4,12$, these bounds are not optimal because the functional is positive, rather than zero, when acting on the modular bootstrap vacuum characters. (It vanishes on the $sl(2,\mathbb{R})$ vacuum conformal blocks, but the vacuum torus characters contain additional contributions from $sl(2,\mathbb{R})$ blocks of dimensions $2,4,\ldots$.) With a bit more work, in section \ref{ssec:ImprovedLargeC}, we will also find a functional that vanishes on the vacuum at large $c$, and leads to the asymptotic bounds 
+\be
+\DeltaU(c) \lesssim \frac{c}{8.856}\,,\qquad\DeltaVir(c) \lesssim \frac{c}{8.503} \ .
+\ee
+As noted in the introduction, the latter is slightly weaker than the conjectured true asymptotics based on extrapolating the numerical bound, $\DeltaVir(c) \sim c/9.08$ \cite{Afkhami-Jeddi:2019zci}.
+
+The relations between various variables and objects entering the three problems  (sphere packing bounds, Virasoro modular bootstrap and the four-point bootstrap on a line) are summarized in Table \ref{tab:dictionary}.
+
+\begin{table}
+\centering
+  \begin{tabular}{l l l l}
+\thickhline
+Sphere packing& Virasoro mod.~boot.  & 1D 4-point boot. & Relationship \\\hline
+$d$: dimension of $\mathbb{R}^{d}$ & $c$: central charge& $\Df$: external dim. & $\Df=\frac{c}{8}=\frac{d}{16}$\\
+$\tau$: torus modulus & $\tau$: torus modulus & $z$: 4-point cross ratio& $z(\tau)=\frac{\theta_2(\tau)^4}{\theta_3(\tau)^4}$\\
+\multirow{2}{*}{$\Theta(\tau)$: theta fn.} & \multirow{2}{*}{$\mathcal{Z}(\tau)$: partition fn.} & \multirow{2}{*}{$\mathcal{G}(z)$: 4-point fn.} & $\mbox{\small$\mathcal{G}(z)$} \!=\! \mbox{\tiny$\left[\frac{2^{-8}z^2}{(1-z)}\right]^{\frac{c}{12}}$}\mbox{\small$\mathcal{Z}(\tau)$}$\\
+&&& $\mbox{\small$\mathcal{Z}(\tau)$} \!=\! \frac{\Theta(\tau)}{\eta(\tau)^d}$\\
+$r$: distance in $\mathbb{R}^d$ &$\Delta$: exchanged dim. & $\Delta_{\textrm{1D}}$: exchanged dim. & $\Delta_{\textrm{1D}}=2\Delta = r^2$\\
+$\chi^{U}_{\frac{r^2}{2}}(\tau) = \frac{e^{i\pi r^2 \tau}}{\eta(\tau)^{d}}$ & $\chi^{V}_{\Delta}(\tau) =\frac{e^{2\pi i\Delta\tau}}{\eta(\tau)^2}$ & $G_{\Delta_{\textrm{1D}}}(z)$: eqn. \eqref{eq:sl2Block} & eqn. \eqref{eq:characterExpansion}\\
+\vspace{-0.5cm}\\
+\thickhline
+  \end{tabular}
+  \caption{Dictionary relating the bounds on sphere packing, the Virasoro modular bootstrap and the four-point function bootstrap on a line.}
+  \label{tab:dictionary}
+\end{table}
+
+
+
+
+
+
+

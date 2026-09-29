@@ -1,0 +1,66 @@
+% !TEX program = pdflatex
+% Version 1: Sections 1--7 and Appendices A--E; independent manuscript sources.
+% Build: make -C paper/v1 pdf (from the repository root).
+\documentclass[12pt,letterpaper]{article}
+\input{preamble}
+\hypersetup{pdftitle={Large gaps and BTZ entropy in modular spectra with positive integer degeneracies},
+  pdfauthor={Chi-Ming Chang, Reiko Liu, Wen-Jie Ma},
+  pdfsubject={Gap families, local repair, recursive construction, global consistency, and BTZ matching of smoothed densities of states}}
+
+\begin{document}
+\thispagestyle{empty}
+\vspace*{1cm}
+\begin{center}
+  {\LARGE\bfseries Large gaps and BTZ entropy in modular spectra\\[0.2em]
+    with positive integer degeneracies\par}
+  \vspace{1cm}
+  {\normalsize\bfseries Chi-Ming Chang\textsuperscript{a,b},\quad
+    Reiko Liu\textsuperscript{c},\quad
+    Wen-Jie Ma\textsuperscript{c,d}\par}
+  \vspace{9mm}
+  {\normalsize\rmfamily
+    \textsuperscript{a}Yau Mathematical Sciences Center (YMSC),\\
+    Tsinghua University, Beijing, China\par
+    \textsuperscript{b}Beijing Institute of Mathematical Sciences and Applications (BIMSA),\\
+    Beijing, China\par
+    \textsuperscript{c}Shanghai Institute for Mathematics and Interdisciplinary Sciences (SIMIS),\\
+    Shanghai 200433, China\par
+    \textsuperscript{d}Fudan Center for Mathematics and Interdisciplinary Study,\\
+    Fudan University, Shanghai 200438, China\par}
+\end{center}
+\vspace{4mm}
+\input{abstract}
+\vfill
+\begin{center}
+  {\small Version 1\par}
+  \vspace{0.35em}
+  {\small 28 September 2026\par}
+\end{center}
+\clearpage
+
+\setcounter{tocdepth}{2}
+\tableofcontents
+\clearpage
+
+\input{sections/01-introduction}
+\input{sections/02-setup}
+\input{sections/03-local-repair}
+\input{sections/04-construction}
+\input{sections/05-global-consistency}
+\input{sections/06-entropy}
+\input{sections/07-discussion}
+
+\section*{Acknowledgements}
+\addcontentsline{toc}{section}{Acknowledgements}
+C.C. is supported by NSFC Grant No.~12575075.
+
+\appendix
+\input{appendices/A-canonical-completion}
+\input{appendices/B-inversion-repair}
+\input{appendices/C-integer-moments}
+\input{appendices/D-global-estimates}
+\input{appendices/E-spectral-asymptotics}
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\end{document}

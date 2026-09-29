@@ -1,0 +1,78 @@
+% !TEX root = ../ModularBootstrapV3.tex
+
+\section{Introduction}\label{sec:Introduction}
+
+
+Charting the space of  quantum field theories is a central task of theoretical physics, which has received renewed impetus with the modern resurgence of the conformal bootstrap program.  
+Theories that live at the {\it boundary} of theory space  (because, {\it e.g}, they attain the largest allowed value of a certain operator dimension or central charge)
+are prime targets for the bootstrap, as they are often amenable to precise analytical or numerical study. 
+
+Thanks to holographic duality, statements about  the space of conformal field theories (CFTs) are equivalent to statements about the landscape of quantum gravity theories  in asymptotically anti de Sitter (AdS) space. 
+The tight consistency conditions of CFT are expected to translate into non-obvious consistency requirements on the AdS side.  To wit,
+a low-energy effective theory in AdS with arbitrarily prescribed matter content and symmetries  is in danger of belonging to the ``swampland'', that is,  of 
+not admitting a non-perturbative completion. Can this intuition be made precise, leveraging the recent advances in the bootstrap program?
+
+A fundamental question of this kind is
+  whether  ``pure''  AdS gravity is a consistent theory, or whether instead 
+ new degrees of freedom below the Planck scale (in addition to multi-gravitons) are needed  for non-perturbative consistency.  Via AdS/CFT, the quest for pure gravity can be phrased as follows.
+One is looking  for a sequence of unitarity CFTs, with increasing number $N$ of degrees of freedom (as measured, for example, by the normalization $C_T$ of the stress tensor), such that for  $N \to \infty$ the only operators with finite scaling dimension are multi-trace composites of the stress tensor, and  correlation functions are of mean-field type, {\it i.e.}, they obey large $N$ factorization. One can also relax these assumptions slightly by allowing for a  {\it finite} number of additional single-trace operators whose dimensions remain bounded in the large $N$ limit. 
+
+Black holes, and quantum gravity more generally, seem to live near the edge of theory space, as a consequence of the large hierarchy between the Planck scale and the low-energy effective theory. Pure gravity, or, if pure gravity does not exist, the theory of gravity with the largest gap, lives exactly at the edge, so it could be particularly amenable to bootstrap. Black holes also suggest a UV/IR connection in quantum gravity, whose implications on the CFT side are largely unexplored. For example, the weak gravity conjecture \cite{ArkaniHamed:2006dz}, motivated by properties of extremal black holes, translates into constraints on the spectrum of charged states in large-$N$ CFTs, with no known origin in quantum field theory.
+
+These questions are particularly sharp for 3D AdS gravity, dual to 2D CFT, because multigraviton states in AdS$_3$ map to the Virasoro module of the identity in CFT$_2$,  which is a key technical simplification.
+Consider again the question about  ``pure gravity''.  A natural strategy to look for 2D CFTs dual to pure gravity (or to rule them out) is to explore the {boundary} of theory space characterized by the largest allowed {\it gap} -- the largest dimension of the first non-trivial Virasoro primary.  The simplest (though by no means the only)  set of constraints on the gap arise from modular invariance of the CFT partition function. This is the ``modular bootstrap'' program pioneered by Hellerman \cite{Hellerman:2009bu} and pursued by several authors \cite{Friedan:2013cba,Collier:2016cls,Afkhami-Jeddi:2019zci}.  
+
+In this work, we establish a precise connection between the modular bootstrap in 2D CFT  and the sphere packing problem in Euclidean geometry. The central question in sphere packing 
+is finding the densest configuration of identical, non-overlapping spheres in $\mathbb{R}^d$. It is surprisingly deep, with connections to diverse areas from number theory to cryptography  \cite{ConwaySloane}.
+For $d=2$, the answer is the honeycomb lattice, a result proved rigorously by T\'{o}th in 1940. For $d=3$, the answer is the face-centered cubic lattice. This was conjectured by Kepler four centuries ago, and famously proved by Hales in 1998 \cite{hales2005proof}. The epic proof fills hundreds of pages, relies on extensive use of computers to exhaustively check special cases, and took over a decade to be fully verified by a 22-person team \cite{hales2017formal}. 
+
+In a remarkable paper in 2016, Viazovska solved the case $d=8$ \cite{viazovska8}, building on work of Cohn and Elkies \cite{cohn1,cohn2}. The answer is the $E_8$ root lattice, $\Lambda_8$, and the proof is simple and elegant. Viazovska's proof was immediately extended to $d=24$ \cite{viazovska24}, where the densest packing is the Leech lattice, $\Lambda_{24}$. The proofs of Hales and Viazovska both rely essentially on the method of linear programming, which is used (either on a computer or analytically) to rule out the existence of denser sphere packings. Cohn and Elkies conjectured the existence of `magic functions' which could be used to prove optimality of the $\Lambda_8$ and $\Lambda_{24}$ lattices, and gave overwhelming numerical evidence for their existence. Viazovska's breakthrough was to devise a method to construct magic functions analytically.
+
+In hearing of a relation between sphere packings and modular bootstrap, one's 
+first thought might be that lattices will provide the key connection.  After all, a $d$-dimensional lattice $\Lambda$ defines both a sphere packing  and a 2D CFT (the theory of $d$ free bosons compactified on $\Lambda$). However, this does not appear to be either a very natural or very useful connection. 
+The compactified boson CFT depends on additional data -- it admits  a continuous moduli space,
+more naturally related to the geometry of a $2d$-dimensional Lorentzian lattice than to the geometry of a $d$-dimensional Euclidean lattice. And
+lattice sphere packings are very special, indeed it is widely believed that in sufficiently high dimension the densest packings are  not  lattice packings.  
+
+ 
+
+  The  relation that we establish in this work is more surprising. We relate the  spinless\footnote{This means that we set the angular  potential of the partition function to zero.} modular bootstrap
+    of {\it general} CFTs with central charge $c$  to the {\it general} 
+   sphere packing problem in $\mathbb{R}^{2c}$. The key fact is that both problems can be addressed by linear programming methods.
+  The connection is  immediate  if one assumes that the CFT has chiral algebra $U(1)^c$. The  spinless modular bootstrap of such a CFT
+    can be directly translated  to the Cohn-Elkies  linear programming approach to sphere packing in   $\mathbb{R}^{2c}$. If a certain technical conjecture holds (which can be verified in many cases), the two problems are fully mathematically equivalent. On the other hand, the modular bootstrap  of greater physical interest is for CFTs whose chiral algebra is just the Virasoro algebra.  The Virasoro modular bootstrap is 
+    not directly equivalent to the  Cohn-Elkies problem, but can be formulated in a very similar way. 
+    
+Our main observation  is that the  {\it same} analytic functionals can be used to establish rigorous bounds for the Cohn-Elkies problem, the closely related $U(1)^c$ modular bootstrap 
+{\it and} also the Virasoro modular bootstrap. What's more, these are precisely the analytic functionals previously constructed  in the context of the {\it four-point function} bootstrap in 1D CFT!
+By a curious historical coincidence, in the same year that Viazovska found the magic functions that prove optimality of the $E_8$ lattice, one of us \cite{Mazac:2016qev} independently constructed analytic functionals for the crossing problem of four identical operators in CFT$_1$. These functionals  (further studied and generalized in \cite{Mazac:2018mdx, Mazac:2018ycv, Mazac:2018qmi,Mazac:2018biw,Kaviraj:2018tfd}) 
+prove optimality of the generalized free fermion CFT$_1$, for arbitrary external dimension $\Delta_\phi$. In this context, this means attaining the largest allowed dimension of the first exchanged operator.
+
+There is a simple dictionary that allows to apply the very same analytic functionals to the other linear programming problems that we have described.
+Table 1 in Section 4 is our key relating the Cohn-Elkies approach to sphere packing, the spinless modular bootstrap and the CFT$_1$ four-point function bootstrap.
+Our functionals turn out to be optimal for the modular bootstrap with central charges $c=4$ and $c=12$,   for both  the $U(1)^c$ case (which, as we have mentioned, is equivalent to the Cohn-Elkies problem)
+and the Virasoro case.
+Remarkably, when translated into sphere packing variables, they exactly reproduce the  magic functions used 
+by Viazovska \cite{viazovska8} and by Cohn et al.~\cite{viazovska24} to prove that the $E_8$ and Leech lattices are the densest packings in dimensions 8 and 24, respectively. We also show how a complete basis of functionals for 1D CFTs, constructed in \cite{Mazac:2018ycv}, underlies the complete basis of sphere-packing functions found by mathematicians recently in \cite{InterpolationMath}, and generalizes their results to all dimensions.
+
+ For $c \neq 4, 12$ our modular bootstrap functionals are not optimal, but still lead to the rigorous upper bound 
+ $\Delta_0 (c) \leq c/8 + 1/2$  for  the largest scaling dimension of the first non-trivial primary, for any  $c \in (1, 4) \cup (12, \infty)$, for both Virasoro and  $U(1)^c$.
+As we have emphasized, the $c \to \infty$ limit is especially interesting because large-$c$ CFTs with sparse spectrum are dual to $AdS_3$ quantum gravity.
+In this limit, we are able to find an improved (though still suboptimal) functional that leads to the Virasoro analytic bound
+$\Delta_0 (c) \lesssim c / 8.503$. This is the first analytic improvement over Hellerman's original bound \cite{Hellerman:2009bu} of $c/6$. It is not  quite as strong as the conjectured asymptotics $c/9.08$, based on extrapolating the numerics \cite{Afkhami-Jeddi:2019zci}.
+
+Like the Hellerman bound, our bound constrains the spectrum of black holes in 3D quantum gravity. It is related (though somewhat indirectly due to the distinction between Virasoro and $U(1)^c$) to constraints on the density of sphere packing in high dimensions. In turn, dense sphere packings provide the most efficient classical error-correcting codes. Black holes are already known or conjectured to saturate bounds on entropy \cite{bekenstein1981universal}, scrambling \cite{Hayden:2007cs,Sekino:2008he}, chaos \cite{Maldacena:2015waa}, complexity \cite{Susskind:2014rva}, weak gravity \cite{ArkaniHamed:2006dz}, and more. It is intriguing to find yet another sense in which black holes live on the boundary of theory space.
+
+
+
+\medskip
+  
+  The rest of the paper is organized as follows. Section 2 and Section 3 review modular bootstrap and  sphere packing, respectively, emphasizing the parallels between the linear programming approaches to both problems. In Section 4 we describe succinctly our main results, leaving most of the technical details for later sections. Section 5 reviews the construction of analytic functionals for the crossing problem in CFT$_1$.
+It also contains some new results for a generalized crossing equation, which we need later to make full contact with the Cohn-Elkies problem. In Section 6 we present the technical details
+of the analytic functionals for the modular bootstrap and reproduce the sphere packing magic functions. In Section 7 we study the large central charge limit and derive our asymptotic analytic bound of $c / 8.503$. In Section 8 we sketch the construction of a complete basis of functionals for the Cohn-Elkies problem in arbitrary dimension. We conclude in Section 9 with a discussion and some speculations.
+Two appendices contain basic reference material on modular forms and further technical details on analytic functionals.
+ 
+   
+
+
+

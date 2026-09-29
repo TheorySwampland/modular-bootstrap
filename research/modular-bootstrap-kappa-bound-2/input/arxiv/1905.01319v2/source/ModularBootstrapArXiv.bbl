@@ -1,0 +1,468 @@
+\providecommand{\href}[2]{#2}\begingroup\raggedright\begin{thebibliography}{10}
+
+\bibitem{viazovska8}
+M.~S. Viazovska, ``The sphere packing problem in dimension 8,'' {\em Annals of
+  Mathematics} (2017) 991--1015.
+
+\bibitem{viazovska24}
+H.~Cohn, A.~Kumar, S.~D. Miller, D.~Radchenko, and M.~Viazovska, ``The sphere
+  packing problem in dimension 24,'' {\em Annals of Mathematics} (2017)
+  1017--1033.
+
+\bibitem{ArkaniHamed:2006dz}
+N.~Arkani-Hamed, L.~Motl, A.~Nicolis, and C.~Vafa, ``{The String landscape,
+  black holes and gravity as the weakest force},''
+  \href{http://dx.doi.org/10.1088/1126-6708/2007/06/060}{{\em JHEP} {\bfseries
+  06} (2007) 060},
+\href{http://arxiv.org/abs/hep-th/0601001}{{\ttfamily arXiv:hep-th/0601001
+  [hep-th]}}.
+%%CITATION = HEP-TH/0601001;%%.
+
+\bibitem{Hellerman:2009bu}
+S.~Hellerman, ``{A Universal Inequality for CFT and Quantum Gravity},''
+  \href{http://dx.doi.org/10.1007/JHEP08(2011)130}{{\em JHEP} {\bfseries 08}
+  (2011) 130},
+\href{http://arxiv.org/abs/0902.2790}{{\ttfamily arXiv:0902.2790 [hep-th]}}.
+%%CITATION = ARXIV:0902.2790;%%.
+
+\bibitem{Friedan:2013cba}
+D.~Friedan and C.~A. Keller, ``{Constraints on 2d CFT partition functions},''
+  \href{http://dx.doi.org/10.1007/JHEP10(2013)180}{{\em JHEP} {\bfseries 10}
+  (2013) 180},
+\href{http://arxiv.org/abs/1307.6562}{{\ttfamily arXiv:1307.6562 [hep-th]}}.
+%%CITATION = ARXIV:1307.6562;%%.
+
+\bibitem{Collier:2016cls}
+S.~Collier, Y.-H. Lin, and X.~Yin, ``{Modular Bootstrap Revisited},''
+  \href{http://dx.doi.org/10.1007/JHEP09(2018)061}{{\em JHEP} {\bfseries 09}
+  (2018) 061},
+\href{http://arxiv.org/abs/1608.06241}{{\ttfamily arXiv:1608.06241 [hep-th]}}.
+%%CITATION = ARXIV:1608.06241;%%.
+
+\bibitem{Afkhami-Jeddi:2019zci}
+N.~Afkhami-Jeddi, T.~Hartman, and A.~Tajdini, ``{Fast Conformal Bootstrap and
+  Constraints on 3d Gravity},''
+\href{http://arxiv.org/abs/1903.06272}{{\ttfamily arXiv:1903.06272 [hep-th]}}.
+%%CITATION = ARXIV:1903.06272;%%.
+
+\bibitem{ConwaySloane}
+J.~H. Conway, N.~J.~A. Sloane, and E.~Bannai, {\em Sphere-packings, Lattices,
+  and Groups}.
+\newblock Springer-Verlag, Berlin, Heidelberg, 1987.
+
+\bibitem{hales2005proof}
+T.~C. Hales, ``A proof of the {K}epler conjecture,'' {\em Annals of
+  Mathematics} (2005) 1065--1185.
+
+\bibitem{hales2017formal}
+T.~Hales, M.~Adams, G.~Bauer, T.~D. Dang, J.~Harrison, H.~Le~Truong,
+  C.~Kaliszyk, V.~Magron, S.~McLaughlin, T.~T. Nguyen, {\em et al.}, ``A formal
+  proof of the {K}epler conjecture,'' in {\em Forum of Mathematics, Pi},
+  vol.~5, Cambridge University Press.
+\newblock 2017.
+
+\bibitem{cohn1}
+H.~Cohn and N.~Elkies, ``New upper bounds on sphere packings {I},'' {\em Annals
+  of Mathematics} (2003) 689--714.
+
+\bibitem{cohn2}
+H.~Cohn, ``New upper bounds on sphere packings {II},'' {\em Geometry \&
+  Topology} {\bfseries 6} no.~1, (2002) 329--353.
+
+\bibitem{Mazac:2016qev}
+D.~Mazac, ``{Analytic bounds and emergence of AdS$_{2}$ physics from the
+  conformal bootstrap},'' \href{http://dx.doi.org/10.1007/JHEP04(2017)146}{{\em
+  JHEP} {\bfseries 04} (2017) 146},
+\href{http://arxiv.org/abs/1611.10060}{{\ttfamily arXiv:1611.10060 [hep-th]}}.
+%%CITATION = ARXIV:1611.10060;%%.
+
+\bibitem{Mazac:2018mdx}
+D.~Mazac and M.~F. Paulos, ``{The analytic functional bootstrap. Part I: 1D
+  CFTs and 2D S-matrices},''
+  \href{http://dx.doi.org/10.1007/JHEP02(2019)162}{{\em JHEP} {\bfseries 02}
+  (2019) 162},
+\href{http://arxiv.org/abs/1803.10233}{{\ttfamily arXiv:1803.10233 [hep-th]}}.
+%%CITATION = ARXIV:1803.10233;%%.
+
+\bibitem{Mazac:2018ycv}
+D.~Mazac and M.~F. Paulos, ``{The analytic functional bootstrap. Part II.
+  Natural bases for the crossing equation},''
+  \href{http://dx.doi.org/10.1007/JHEP02(2019)163}{{\em JHEP} {\bfseries 02}
+  (2019) 163},
+\href{http://arxiv.org/abs/1811.10646}{{\ttfamily arXiv:1811.10646 [hep-th]}}.
+%%CITATION = ARXIV:1811.10646;%%.
+
+\bibitem{Mazac:2018qmi}
+D.~Mazac, ``{A Crossing-Symmetric OPE Inversion Formula},''
+\href{http://arxiv.org/abs/1812.02254}{{\ttfamily arXiv:1812.02254 [hep-th]}}.
+%%CITATION = ARXIV:1812.02254;%%.
+
+\bibitem{Mazac:2018biw}
+D.~Mazac, L.~Rastelli, and X.~Zhou, ``{An Analytic Approach to BCFT$_d$},''
+\href{http://arxiv.org/abs/1812.09314}{{\ttfamily arXiv:1812.09314 [hep-th]}}.
+%%CITATION = ARXIV:1812.09314;%%.
+
+\bibitem{Kaviraj:2018tfd}
+A.~Kaviraj and M.~F. Paulos, ``{The Functional Bootstrap for Boundary CFT},''
+\href{http://arxiv.org/abs/1812.04034}{{\ttfamily arXiv:1812.04034 [hep-th]}}.
+%%CITATION = ARXIV:1812.04034;%%.
+
+\bibitem{InterpolationMath}
+H.~{Cohn}, A.~{Kumar}, S.~D. {Miller}, D.~{Radchenko}, and M.~{Viazovska},
+  ``{Universal optimality of the $E_8$ and Leech lattices and interpolation
+  formulas},'' \href{http://arxiv.org/abs/1902.05438}{{\ttfamily
+  arXiv:1902.05438 [math.MG]}}.
+
+\bibitem{bekenstein1981universal}
+J.~D. Bekenstein, ``Universal upper bound on the entropy-to-energy ratio for
+  bounded systems,'' {\em Physical Review D} {\bfseries 23} no.~2, (1981) 287.
+
+\bibitem{Hayden:2007cs}
+P.~Hayden and J.~Preskill, ``{Black holes as mirrors: Quantum information in
+  random subsystems},''
+  \href{http://dx.doi.org/10.1088/1126-6708/2007/09/120}{{\em JHEP} {\bfseries
+  09} (2007) 120},
+\href{http://arxiv.org/abs/0708.4025}{{\ttfamily arXiv:0708.4025 [hep-th]}}.
+%%CITATION = ARXIV:0708.4025;%%.
+
+\bibitem{Sekino:2008he}
+Y.~Sekino and L.~Susskind, ``{Fast Scramblers},''
+  \href{http://dx.doi.org/10.1088/1126-6708/2008/10/065}{{\em JHEP} {\bfseries
+  10} (2008) 065},
+\href{http://arxiv.org/abs/0808.2096}{{\ttfamily arXiv:0808.2096 [hep-th]}}.
+%%CITATION = ARXIV:0808.2096;%%.
+
+\bibitem{Maldacena:2015waa}
+J.~Maldacena, S.~H. Shenker, and D.~Stanford, ``{A bound on chaos},''
+  \href{http://dx.doi.org/10.1007/JHEP08(2016)106}{{\em JHEP} {\bfseries 08}
+  (2016) 106},
+\href{http://arxiv.org/abs/1503.01409}{{\ttfamily arXiv:1503.01409 [hep-th]}}.
+%%CITATION = ARXIV:1503.01409;%%.
+
+\bibitem{Susskind:2014rva}
+L.~Susskind, ``{Computational Complexity and Black Hole Horizons},''
+  \href{http://dx.doi.org/10.1002/prop.201500093, 10.1002/prop.201500092}{{\em
+  Fortsch. Phys.} {\bfseries 64} (2016) 44--48},
+  \href{http://arxiv.org/abs/1403.5695}{{\ttfamily arXiv:1403.5695 [hep-th]}}.
+[Fortsch. Phys.64,24(2016)].
+%%CITATION = ARXIV:1403.5695;%%.
+
+\bibitem{hohn2007selbstduale}
+G.~H{\"o}hn, ``Selbstduale vertexoperatorsuperalgebren und das babymonster
+  (self-dual vertex operator super algebras and the baby monster),'' {\em arXiv
+  preprint arXiv:0706.0236} (2007) .
+
+\bibitem{hohn2008conformal}
+G.~H{\"o}hn, ``Conformal designs based on vertex operator algebras,'' {\em
+  Advances in Mathematics} {\bfseries 217} no.~5, (2008) 2301--2335.
+
+\bibitem{Witten:2007kt}
+E.~Witten, ``{Three-Dimensional Gravity Revisited},''
+\href{http://arxiv.org/abs/0706.3359}{{\ttfamily arXiv:0706.3359 [hep-th]}}.
+%%CITATION = ARXIV:0706.3359;%%.
+
+\bibitem{Rattazzi:2008pe}
+R.~Rattazzi, V.~S. Rychkov, E.~Tonni, and A.~Vichi, ``{Bounding scalar operator
+  dimensions in 4D CFT},''
+  \href{http://dx.doi.org/10.1088/1126-6708/2008/12/031}{{\em JHEP} {\bfseries
+  12} (2008) 031},
+\href{http://arxiv.org/abs/0807.0004}{{\ttfamily arXiv:0807.0004 [hep-th]}}.
+%%CITATION = ARXIV:0807.0004;%%.
+
+\bibitem{Hartman:2014oaa}
+T.~Hartman, C.~A. Keller, and B.~Stoica, ``{Universal Spectrum of 2d Conformal
+  Field Theory in the Large c Limit},''
+  \href{http://dx.doi.org/10.1007/JHEP09(2014)118}{{\em JHEP} {\bfseries 09}
+  (2014) 118},
+\href{http://arxiv.org/abs/1405.5137}{{\ttfamily arXiv:1405.5137 [hep-th]}}.
+%%CITATION = ARXIV:1405.5137;%%.
+
+\bibitem{Keller:2012mr}
+C.~A. Keller and H.~Ooguri, ``{Modular Constraints on Calabi-Yau
+  Compactifications},'' \href{http://dx.doi.org/10.1007/s00220-013-1797-8}{{\em
+  Commun. Math. Phys.} {\bfseries 324} (2013) 107--127},
+\href{http://arxiv.org/abs/1209.4649}{{\ttfamily arXiv:1209.4649 [hep-th]}}.
+%%CITATION = ARXIV:1209.4649;%%.
+
+\bibitem{Qualls:2013eha}
+J.~D. Qualls and A.~D. Shapere, ``{Bounds on Operator Dimensions in 2D
+  Conformal Field Theories},''
+  \href{http://dx.doi.org/10.1007/JHEP05(2014)091}{{\em JHEP} {\bfseries 05}
+  (2014) 091},
+\href{http://arxiv.org/abs/1312.0038}{{\ttfamily arXiv:1312.0038 [hep-th]}}.
+%%CITATION = ARXIV:1312.0038;%%.
+
+\bibitem{Qualls:2014oea}
+J.~D. Qualls, ``{Universal Bounds in Even-Spin CFTs},''
+  \href{http://dx.doi.org/10.1007/JHEP12(2015)001}{{\em JHEP} {\bfseries 12}
+  (2015) 001},
+\href{http://arxiv.org/abs/1412.0383}{{\ttfamily arXiv:1412.0383 [hep-th]}}.
+%%CITATION = ARXIV:1412.0383;%%.
+
+\bibitem{Benjamin:2016fhe}
+N.~Benjamin, E.~Dyer, A.~L. Fitzpatrick, and S.~Kachru, ``{Universal Bounds on
+  Charged States in 2d CFT and 3d Gravity},''
+  \href{http://dx.doi.org/10.1007/JHEP08(2016)041}{{\em JHEP} {\bfseries 08}
+  (2016) 041},
+\href{http://arxiv.org/abs/1603.09745}{{\ttfamily arXiv:1603.09745 [hep-th]}}.
+%%CITATION = ARXIV:1603.09745;%%.
+
+\bibitem{Ashrafi:2016mns}
+M.~Ashrafi and F.~Loran, ``{Non-chiral 2d CFT with integer energy levels},''
+  \href{http://dx.doi.org/10.1007/JHEP09(2016)121}{{\em JHEP} {\bfseries 09}
+  (2016) 121},
+\href{http://arxiv.org/abs/1607.08516}{{\ttfamily arXiv:1607.08516 [hep-th]}}.
+%%CITATION = ARXIV:1607.08516;%%.
+
+\bibitem{Cho:2017fzo}
+M.~Cho, S.~Collier, and X.~Yin, ``{Genus Two Modular Bootstrap},''
+  \href{http://dx.doi.org/10.1007/JHEP04(2019)022}{{\em JHEP} {\bfseries 04}
+  (2019) 022},
+\href{http://arxiv.org/abs/1705.05865}{{\ttfamily arXiv:1705.05865 [hep-th]}}.
+%%CITATION = ARXIV:1705.05865;%%.
+
+\bibitem{Dyer:2017rul}
+E.~Dyer, A.~L. Fitzpatrick, and Y.~Xin, ``{Constraints on Flavored 2d CFT
+  Partition Functions},'' \href{http://dx.doi.org/10.1007/JHEP02(2018)148}{{\em
+  JHEP} {\bfseries 02} (2018) 148},
+\href{http://arxiv.org/abs/1709.01533}{{\ttfamily arXiv:1709.01533 [hep-th]}}.
+%%CITATION = ARXIV:1709.01533;%%.
+
+\bibitem{Belin:2018oza}
+A.~Belin, A.~Castro, J.~Gomes, and C.~A. Keller, ``{Siegel paramodular forms
+  and sparseness in AdS$_{3}$/CFT$_{2}$},''
+  \href{http://dx.doi.org/10.1007/JHEP11(2018)037}{{\em JHEP} {\bfseries 11}
+  (2018) 037},
+\href{http://arxiv.org/abs/1805.09336}{{\ttfamily arXiv:1805.09336 [hep-th]}}.
+%%CITATION = ARXIV:1805.09336;%%.
+
+\bibitem{Anous:2018hjh}
+T.~Anous, R.~Mahajan, and E.~Shaghoulian, ``{Parity and the modular
+  bootstrap},'' \href{http://dx.doi.org/10.21468/SciPostPhys.5.3.022}{{\em
+  SciPost Phys.} {\bfseries 5} no.~3, (2018) 022},
+\href{http://arxiv.org/abs/1803.04938}{{\ttfamily arXiv:1803.04938 [hep-th]}}.
+%%CITATION = ARXIV:1803.04938;%%.
+
+\bibitem{Bae:2018qym}
+J.-B. Bae, S.~Lee, and J.~Song, ``{Modular Constraints on Superconformal Field
+  Theories},'' \href{http://dx.doi.org/10.1007/JHEP01(2019)209}{{\em JHEP}
+  {\bfseries 01} (2019) 209},
+\href{http://arxiv.org/abs/1811.00976}{{\ttfamily arXiv:1811.00976 [hep-th]}}.
+%%CITATION = ARXIV:1811.00976;%%.
+
+\bibitem{Lin:2019kpn}
+Y.-H. Lin and S.-H. Shao, ``{Anomalies and Bounds on Charged Operators},''
+  \href{http://dx.doi.org/10.1103/PhysRevD.100.025013}{{\em Phys. Rev.}
+  {\bfseries D100} no.~2, (2019) 025013},
+\href{http://arxiv.org/abs/1904.04833}{{\ttfamily arXiv:1904.04833 [hep-th]}}.
+%%CITATION = ARXIV:1904.04833;%%.
+
+\bibitem{Maloney:2007ud}
+A.~Maloney and E.~Witten, ``{Quantum Gravity Partition Functions in Three
+  Dimensions},'' \href{http://dx.doi.org/10.1007/JHEP02(2010)029}{{\em JHEP}
+  {\bfseries 02} (2010) 029},
+\href{http://arxiv.org/abs/0712.0155}{{\ttfamily arXiv:0712.0155 [hep-th]}}.
+%%CITATION = ARXIV:0712.0155;%%.
+
+\bibitem{Keller:2014xba}
+C.~A. Keller and A.~Maloney, ``{Poincare Series, 3D Gravity and CFT
+  Spectroscopy},'' \href{http://dx.doi.org/10.1007/JHEP02(2015)080}{{\em JHEP}
+  {\bfseries 02} (2015) 080},
+\href{http://arxiv.org/abs/1407.6008}{{\ttfamily arXiv:1407.6008 [hep-th]}}.
+%%CITATION = ARXIV:1407.6008;%%.
+
+\bibitem{Afkhami-Jeddi:2017idc}
+N.~Afkhami-Jeddi, K.~Colville, T.~Hartman, A.~Maloney, and E.~Perlmutter,
+  ``{Constraints on higher spin CFT$_{2}$},''
+  \href{http://dx.doi.org/10.1007/JHEP05(2018)092}{{\em JHEP} {\bfseries 05}
+  (2018) 092},
+\href{http://arxiv.org/abs/1707.07717}{{\ttfamily arXiv:1707.07717 [hep-th]}}.
+%%CITATION = ARXIV:1707.07717;%%.
+
+\bibitem{Bae:2017kcl}
+J.-B. Bae, S.~Lee, and J.~Song, ``{Modular Constraints on Conformal Field
+  Theories with Currents},''
+  \href{http://dx.doi.org/10.1007/JHEP12(2017)045}{{\em JHEP} {\bfseries 12}
+  (2017) 045},
+\href{http://arxiv.org/abs/1708.08815}{{\ttfamily arXiv:1708.08815 [hep-th]}}.
+%%CITATION = ARXIV:1708.08815;%%.
+
+\bibitem{frenkel1984natural}
+I.~B. Frenkel, J.~Lepowsky, and A.~Meurman, ``A natural representation of the
+  fischer-griess monster with the modular function j as character,'' {\em
+  Proceedings of the National Academy of Sciences} {\bfseries 81} no.~10,
+  (1984) 3256--3260.
+
+\bibitem{thompson1983error}
+T.~M. Thompson, {\em From error-correcting codes through sphere packings to
+  simple groups}.
+\newblock No.~21. Cambridge University Press, 1983.
+
+\bibitem{cohnReviewAMS}
+H.~Cohn, ``A conceptual breakthrough in sphere packing,'' {\em Notices of the
+  AMS} {\bfseries 64} no.~2, (2017) 102--115,
+  \href{http://arxiv.org/abs/1611.01685}{{\ttfamily arXiv:1611.01685
+  [math.MG]}}.
+
+\bibitem{2016arXiv160702111D}
+D.~{de Laat} and F.~{Vallentin}, ``{A Breakthrough in Sphere Packing: The
+  Search for Magic Functions},'' {\em ArXiv e-prints} (July, 2016) ,
+  \href{http://arxiv.org/abs/1607.02111}{{\ttfamily arXiv:1607.02111
+  [math.MG]}}.
+
+\bibitem{tothpacking}
+G.~F. T\'{o}th, ``Packing and covering,'' in {\em Handbook of Discrete and
+  Computational Geometry}, J.~Goodman, J.~O'Rourke, and C.D.T\'{o}th, eds.,
+  ch.~2, pp.~27--66.
+\newblock CRC Press, Boca Raton, FL, 2017.
+
+\bibitem{Hlawka1943}
+E.~Hlawka, ``Zur geometrie der zahlen,''
+  \href{http://dx.doi.org/10.1007/BF01174201}{{\em Mathematische Zeitschrift}
+  {\bfseries 49} no.~1, (Dec, 1943) 285--312}.
+
+\bibitem{Blichfeldt1929}
+H.~F. Blichfeldt, ``The minimum value of quadratic forms, and the closest
+  packing of spheres,'' \href{http://dx.doi.org/10.1007/BF01454863}{{\em
+  Mathematische Annalen} {\bfseries 101} no.~1, (Dec, 1929) 605--608}.
+
+\bibitem{kabatiansky1978bounds}
+G.~A. Kabatiansky and V.~I. Levenshtein, ``On bounds for packings on a sphere
+  and in space,'' {\em Problemy Peredachi Informatsii} {\bfseries 14} no.~1,
+  (1978) 3--25.
+
+\bibitem{cohn2014sphere}
+H.~Cohn, Y.~Zhao, {\em et al.}, ``Sphere packing bounds via spherical codes,''
+  {\em Duke Mathematical Journal} {\bfseries 163} no.~10, (2014) 1965--2002.
+
+\bibitem{delsarte1972bounds}
+P.~Delsarte, ``Bounds for unrestricted codes, by linear programming,'' {\em
+  Philips Res. Rep} {\bfseries 27} (1972) 272--289.
+
+\bibitem{gorbachev2000}
+D.~V. Gorbachev, ``Extremal problem for entire functions of exponential
+  spherical type, connected with the levenshtein bound on the sphere packing
+  density in $r^n$ (russian),'' {\em Izvestiya of the Tula State University
+  Ser. Mathematics Mechanics Informatics} {\bfseries 6} (2000) 71--78.
+
+\bibitem{odlyzko1980theta}
+A.~M. Odlyzko and N.~J. Sloane, ``A theta-function identity for nonlattice
+  packings,'' {\em Stud. Sci. Math. Hung} {\bfseries 15} (1980) 461--465.
+
+\bibitem{Rychkov:2017tpc}
+J.~Qiao and S.~Rychkov, ``{Cut-touching linear functionals in the conformal
+  bootstrap},'' \href{http://dx.doi.org/10.1007/JHEP06(2017)076}{{\em JHEP}
+  {\bfseries 06} (2017) 076},
+\href{http://arxiv.org/abs/1705.01357}{{\ttfamily arXiv:1705.01357 [hep-th]}}.
+%%CITATION = ARXIV:1705.01357;%%.
+
+\bibitem{viazovska2018sharp}
+M.~Viazovska, ``Sharp sphere packings,'' {\em Proc. Int. Cong. of Math., Rio de
+  Janeiro} {\bfseries 1} (2018) 453--464.
+
+\bibitem{de2015semidefinite}
+D.~de~Laat and F.~Vallentin, ``A semidefinite programming hierarchy for packing
+  problems in discrete geometry,'' {\em Mathematical Programming} {\bfseries
+  151} no.~2, (2015) 529--553.
+
+\bibitem{cohn2009optimality}
+H.~Cohn and A.~Kumar, ``Optimality and uniqueness of the {L}eech lattice among
+  lattices,'' {\em Annals of mathematics} (2009) 1003--1050.
+
+\bibitem{torquato2006new}
+S.~Torquato and F.~H. Stillinger, ``New conjectural lower bounds on the optimal
+  density of sphere packings,'' {\em Experimental Mathematics} {\bfseries 15}
+  no.~3, (2006) 307--331.
+
+\bibitem{Lunin:2000yv}
+O.~Lunin and S.~D. Mathur, ``{Correlation functions for M**N / S(N)
+  orbifolds},'' \href{http://dx.doi.org/10.1007/s002200100431}{{\em Commun.
+  Math. Phys.} {\bfseries 219} (2001) 399--442},
+\href{http://arxiv.org/abs/hep-th/0006196}{{\ttfamily arXiv:hep-th/0006196
+  [hep-th]}}.
+%%CITATION = HEP-TH/0006196;%%.
+
+\bibitem{Hartman:2015lfa}
+T.~Hartman, S.~Jain, and S.~Kundu, ``{Causality Constraints in Conformal Field
+  Theory},'' \href{http://dx.doi.org/10.1007/JHEP05(2016)099}{{\em JHEP}
+  {\bfseries 05} (2016) 099},
+\href{http://arxiv.org/abs/1509.00014}{{\ttfamily arXiv:1509.00014 [hep-th]}}.
+%%CITATION = ARXIV:1509.00014;%%.
+
+\bibitem{Caron-Huot:2017vep}
+S.~Caron-Huot, ``{Analyticity in Spin in Conformal Theories},''
+  \href{http://dx.doi.org/10.1007/JHEP09(2017)078}{{\em JHEP} {\bfseries 09}
+  (2017) 078},
+\href{http://arxiv.org/abs/1703.00278}{{\ttfamily arXiv:1703.00278 [hep-th]}}.
+%%CITATION = ARXIV:1703.00278;%%.
+
+\bibitem{Costa:2012cb}
+M.~S. Costa, V.~Goncalves, and J.~Penedones, ``{Conformal Regge theory},''
+  \href{http://dx.doi.org/10.1007/JHEP12(2012)091}{{\em JHEP} {\bfseries 12}
+  (2012) 091},
+\href{http://arxiv.org/abs/1209.4355}{{\ttfamily arXiv:1209.4355 [hep-th]}}.
+%%CITATION = ARXIV:1209.4355;%%.
+
+\bibitem{Maldacena:2015iua}
+J.~Maldacena, D.~Simmons-Duffin, and A.~Zhiboedov, ``{Looking for a bulk
+  point},'' \href{http://dx.doi.org/10.1007/JHEP01(2017)013}{{\em JHEP}
+  {\bfseries 01} (2017) 013},
+\href{http://arxiv.org/abs/1509.03612}{{\ttfamily arXiv:1509.03612 [hep-th]}}.
+%%CITATION = ARXIV:1509.03612;%%.
+
+\bibitem{Mukhametzhanov:2019pzy}
+B.~Mukhametzhanov and A.~Zhiboedov, ``{Modular Invariance, Tauberian Theorems,
+  and Microcanonical Entropy},''
+\href{http://arxiv.org/abs/1904.06359}{{\ttfamily arXiv:1904.06359 [hep-th]}}.
+%%CITATION = ARXIV:1904.06359;%%.
+
+\bibitem{zong2008sphere}
+C.~Zong, {\em Sphere packings}.
+\newblock Springer Science \& Business Media, 2008.
+
+\bibitem{levkissing}
+V.~Levenshtein, ``Bounds for packings in $n$-dimensional {E}uclidean space,''
+  {\em Soviet Math. Dokl.} {\bfseries 20} (1979) 417--421.
+
+\bibitem{Parisi2006}
+G.~Parisi and F.~Zamponi, ``Amorphous packings of hard spheres for large space
+  dimension,'' \href{http://dx.doi.org/10.1088/1742-5468/2006/03/p03017}{{\em
+  Journal of Statistical Mechanics: Theory and Experiment} {\bfseries 2006}
+  no.~03, (Mar, 2006) P03017--P03017}.
+
+\bibitem{RevModPhys.82.789}
+G.~Parisi and F.~Zamponi, ``Mean-field theory of hard sphere glasses and
+  jamming,'' \href{http://dx.doi.org/10.1103/RevModPhys.82.789}{{\em Rev. Mod.
+  Phys.} {\bfseries 82} (Mar, 2010) 789--845}.
+
+\bibitem{Kravchuk:2018htv}
+P.~Kravchuk and D.~Simmons-Duffin, ``{Light-ray operators in conformal field
+  theory},'' \href{http://dx.doi.org/10.1007/JHEP11(2018)102}{{\em JHEP}
+  {\bfseries 11} (2018) 102}.
+
+\bibitem{Fitzpatrick:2012yx}
+A.~L. Fitzpatrick, J.~Kaplan, D.~Poland, and D.~Simmons-Duffin, ``{The Analytic
+  Bootstrap and AdS Superhorizon Locality},''
+  \href{http://dx.doi.org/10.1007/JHEP12(2013)004}{{\em JHEP} {\bfseries 12}
+  (2013) 004},
+\href{http://arxiv.org/abs/1212.3616}{{\ttfamily arXiv:1212.3616 [hep-th]}}.
+%%CITATION = ARXIV:1212.3616;%%.
+
+\bibitem{Komargodski:2012ek}
+Z.~Komargodski and A.~Zhiboedov, ``{Convexity and Liberation at Large Spin},''
+  \href{http://dx.doi.org/10.1007/JHEP11(2013)140}{{\em JHEP} {\bfseries 11}
+  (2013) 140},
+\href{http://arxiv.org/abs/1212.4103}{{\ttfamily arXiv:1212.4103 [hep-th]}}.
+%%CITATION = ARXIV:1212.4103;%%.
+
+\bibitem{Mukhametzhanov:2018zja}
+B.~Mukhametzhanov and A.~Zhiboedov, ``{Analytic Euclidean Bootstrap},''
+\href{http://arxiv.org/abs/1808.03212}{{\ttfamily arXiv:1808.03212 [hep-th]}}.
+%%CITATION = ARXIV:1808.03212;%%.
+
+\bibitem{zagier2008elliptic}
+D.~Zagier, ``Elliptic modular forms and their applications,'' in {\em The 1-2-3
+  of modular forms}, pp.~1--103.
+\newblock Springer, 2008.
+
+\end{thebibliography}\endgroup

@@ -1,0 +1,166 @@
+% !TEX root = ../ModularBootstrapV3.tex
+
+\section{Review of Modular Bootstrap}\label{sec:ReviewModular}
+
+
+\subsection{Overview of existing bounds}
+
+The modular bootstrap is a method to constrain possible spectra of 2D CFTs. The simplest question it can address is: Given the central charge $c$, what is the largest allowed scaling dimension, $\Delta_0$, of the first non-trivial primary \cite{Hellerman:2009bu}?
+
+The answer depends on the choice of the chiral algebra that we impose as a symmetry of the CFT. We will focus on two cases: $\mathrm{Vir}_c\times\mathrm{Vir}_c$, and the current algebra $U(1)^c \times U(1)^c$. Here $\mathrm{Vir}_c$ stands for the Virasoro algebra of central charge $c$, and the two copies of the algebra correspond to left and right movers. By the Sugawara construction, $\mathrm{Vir}_c$ is a subalgebra of $U(1)^c$. We will assume $c>1$ throughout this paper. The best possible upper bounds on the dimension of the first nontrivial primary $\Delta_0$ from the spinless modular bootstrap will be denoted $\DeltaVir(c)$ and $\DeltaU(c)$ for Virasoro and $U(1)^c$, respectively.
+
+
+The bounds come from imposing invariance of the partition function $Z(\tau,\btau)$ under the modular group $PSL(2,\mathbb{Z})$. A restricted class of solutions of this problem comes from assuming that the partition function factorizes $Z(\tau,\btau)=Z_{\textrm{hol}}(\tau)Z_{\textrm{hol}}(-\btau)$, where $Z_{\textrm{hol}}(\tau)$ is a weakly holomorphic modular form of weight zero. In this case, the central charge must be an integer multiple of 24 and all scaling dimensions take integer values. Furthermore, it follows from the theory of modular forms that $\Delta_0 \leq \frac{c}{24} + 1$ for this class of partition functions \cite{hohn2007selbstduale,hohn2008conformal,Witten:2007kt}. We will not assume holomorphic factorization in this paper.
+
+The first constraints valid for general unitary 2D CFTs with $c>1$ were obtained by Hellerman \cite{Hellerman:2009bu}, who proved $\DeltaVir(c) < \frac{c}{6} + 0.4737$. Using the linear programming method introduced by Rattazzi, Rychkov, Tonni, and Vichi \cite{Rattazzi:2008pe}, the bound on $\Delta_0$ has since been improved numerically \cite{Friedan:2013cba,Collier:2016cls,Afkhami-Jeddi:2019zci}. The strongest current numerical bounds, as a function of $c$, were found in \cite{Afkhami-Jeddi:2019zci}. There are two salient points. First, the bound is saturated by known partition functions at $c=4$ and $c=12$, to very high numerical accuracy. Second, the numerics become increasingly difficult at large $c$, so for $c \gtrsim 2000$, the numerical constraints are weak, and Hellerman's bound remains the strongest that has been established rigorously. Extrapolating the numerics from $c \lesssim 2000$ led to the conjectured asymptotics $\DeltaVir \approx c/9.08$ as $c \to \infty$ \cite{Afkhami-Jeddi:2019zci}.
+
+
+
+\begin{figure}
+\centering
+\includegraphics[scale=1.0]{Figures/gravityspectrum-1.pdf}
+\caption{\small Universal features of the spectrum of 3D gravity \label{fig:gravityfeatures}}
+\end{figure}
+
+
+The large-$c$ limit is especially interesting because 2D CFTs with large $c$ and a large gap are holographically dual to quantum gravity in three-dimensional anti-de Sitter space. All of the known, consistent constructions of 3D gravity come from string theory and share several features in the spectrum. This is summarized by the microcanonical entropy $S(\Delta)$, in Figure~\ref{fig:gravityfeatures}. There are black holes with entropy of order $c$ above some threshold, $\Delta_{\rm{BH}} \leq \frac{c}{12}$. The array of black hole solutions and the exact threshold depend on the particular theory, but at a minimum, all examples contain BTZ black holes for $\Delta \geq \Delta_{\rm BTZ} = \frac{c}{12}$. In the so-called enigma range, $\frac{c}{12} \leq \Delta \leq \frac{c}{6}$, BTZ black holes do not necessarily dominate the entropy, so $S$ is not universal, but it is bounded above by $S \leq 2\pi \Delta$. Finally, for $\Delta \geq \frac{c}{6}$, all theories have universal $S(\Delta)$ given by the Cardy entropy. These universal properties follow from modular invariance in the large-$c$ limit and the assumption of a sparse low-lying spectrum \cite{Hartman:2014oaa}.
+For other applications and extensions of the modular bootstrap, see, {\it e.g.},~\cite{Keller:2012mr,Qualls:2013eha,Qualls:2014oea,Benjamin:2016fhe,Ashrafi:2016mns,Cho:2017fzo,Dyer:2017rul,Belin:2018oza,Anous:2018hjh,Bae:2018qym,Lin:2019kpn}.
+
+The universality of BTZ black holes on the gravity side suggests that perhaps the bound from modular invariance is $c/12$, a factor of two stronger than the Hellerman bound. If so, and if there are theories with gap $\Delta_0  \approx \frac{c}{12}$ and arbitrarily large $c$, then these would be  theories of ``pure" 3D gravity, consisting only of gravitons and BTZ black holes. It is an open question whether pure gravity exists as a quantum theory \cite{Witten:2007kt,Maloney:2007ud,Keller:2014xba}. One goal of modular bootstrap is to settle this question. More generally, the eventual goal is to explore whether every consistent theory of quantum gravity in three dimensions comes from string theory, or to find alternative theories of 3D gravity. This may be possible if the bound on $\Delta_0$ can be pushed down to the BTZ black hole threshold, $c/12$. If the spectrum is allowed to be continuous then $\DeltaVir(c) \geq \frac{c-1}{12}$ \cite{Keller:2014xba}, but it is logically possible that the bound with a discrete spectrum could even surpass the BTZ black hole threshold.
+
+
+
+
+\subsection{Partition functions}
+
+The partition function of a unitary 2D CFT is
+\be
+Z(\tau,\btau) = \sum_{\mbox{\scriptsize states}} q^{h - c/24} \bq^{\bh - \bc/24} \ ,\qquad
+q =e^{2\pi i \tau} \ , \quad \bq = e^{-2\pi i \btau} 
+\label{eq:Zdefinition}
+\ee
+where the sum runs over all states of the theory on $S^1$, $(h,\bh)$ are their non-negative conformal weights and $(c,\bc)$ are the left and right central charges. There is a unique vacuum state with $h=\bh=0$. The partition function on a Euclidean torus of modulus $\tau$ equals $Z(\tau,\btau)$ restricted to $\btau=\tau^*$, where the star stands for complex conjugation. However, the sum \eqref{eq:Zdefinition} converges for any $\tau \in \mathbb{H}_{+}$ and $\btau \in \mathbb{H}_{-}$, with $\mathbb{H}_+$ and $\mathbb{H}_-$ the upper and lower half-planes, so we can treat $\tau$ and $\btau$ as independent and complex. In fact, $Z(\tau,\btau)$ is a holomorphic function in $\mathbb{H}_{+}\times\mathbb{H}_{-}$,
+because each summand in \eqref{eq:Zdefinition} is holomorphic in this region and the sum converges uniformly in any compact set.
+
+Modular invariance is the statement
+\be
+Z\left( \frac{a \tau + b}{c \tau + d} ,  \frac{a \btau + b}{c \btau + d} \right) = Z(\tau, \btau) , \quad \mbox{for all} \quad 
+\begin{pmatrix}a & b\\ c& d \end{pmatrix} 
+\in SL(2,\mathbb{Z}) \ .
+\ee
+States are organized under the symmetry algebra of the theory, so $Z$ can be expressed as a sum of characters,
+\be
+Z(\tau,\btau) = X_{\rm vac}(\tau,\btau) + \sum X_{h,\bh}(\tau,\btau) \ ,
+\ee
+where the sum runs over non-vacuum primary operators. The characters include the contribution of a primary and its descendants, so they take the form
+\be
+X_{h,\bh}(\tau,\btau) = q^{h - c/24} \bq^{\bh - \bc/24} (1 + \mbox{non-negative integer powers of\ }q,\bq ) \ .
+\ee
+$X_{\rm vac}$ may or may not be the analytic continuation of $X_{h,\bh}$ to $h=\bh=0$, hence the different name.
+
+We will specialize to the one-complex-dimensional section $\tau = - \btau$, and denote the restricted partition function
+\be
+\mathcal{Z}(\tau) = Z(\tau, -\tau) \ .
+\ee
+This includes in particular all the rectangular Euclidean tori, for which $\tau = i\beta$ with real $\beta >0$. The partition function $\mathcal{Z}(i\beta)$ is the usual partition function of statistical mechanics at inverse temperature $\beta$. $\mathcal{Z}(\tau)$ is simply the analytic continuation of this function to the entire upper half-plane. By restricting to $\tau = -\btau$, we have set the angular potential to zero, and therefore dropped information about the spin $h - \bh$ in the partition function. $\mathcal{Z}(\tau)$ is holomorphic in $\mathbb{H}_+$, but it generally does not admit a series expansion into \emph{integer} powers of $q$ as $\tau\rightarrow i\infty$. The only non-identity element of $PSL(2,\mathbb{Z})$ which remains a symmetry of $\mathcal{Z}(\tau)$ is the $S$-transformation,
+\be\label{strans}
+\mathcal{Z}(\tau) = \mathcal{Z}(-1/\tau) \ .
+\ee
+The $T$-transformation $\tau \rightarrow \tau + 1$, $\btau \to \btau + 1$ does not respect the condition $\tau = - \btau$. 
+
+$\mathcal{Z}(\tau)$ can be expanded into characters of the symmetry algebra
+\be
+\mathcal{Z}(\tau) = \chi_{\rm vac}(\tau) + \sum_{\Delta>0}\rho_\Delta \chi_{\Delta}(\tau) \ ,
+\ee
+where $\Delta = h + \bh$, and $\rho_\Delta$ is the integer degeneracy of primaries with this scaling dimension. The positivity condition $\rho_{\Delta} > 0$, which we assume throughout, is referred to as unitarity. We will primarily be interested in modular bootstrap with symmetry algebras $\mathrm{Vir}_c\times\mathrm{Vir}_c$ and $U(1)^c\times U(1)^c$. For $\mathrm{Vir}_c\times\mathrm{Vir}_c$, the characters take the form
+\be
+\chi_\Delta^V(\tau) = \frac{q^{\Delta - c/12}}{\prod_{k=1}^\infty(1-q^k)^2} = \frac{q^{\Delta - \frac{c-1}{12}}}{\eta(\tau)^2} \ , \quad
+\chi_{\rm vac}^V(\tau) = (1-q)^2\chi_0^V(\tau) \ .
+\ee
+For the current algebra $U(1)^c \times U(1)^c$, we have
+\be\label{u1char}
+\chi_{\Delta}^U(\tau) = \frac{q^{\Delta-c/12}}{\prod_{k=1}^\infty(1-q^k)^{2c}}  = \frac{q^\Delta}{\eta(\tau)^{2c}} \ , \quad
+\chi_{\rm vac}^U(\tau) = \chi_0^U(\tau) \ .
+\ee
+
+
+\subsection{Linear programming bounds}\label{ss:modularboundreview}
+We can derive bounds on the gap by constructing linear functionals acting on functions of $\tau$ \cite{Rattazzi:2008pe,Hellerman:2009bu}. Let us write $S$-invariance \eqref{strans} as
+\be
+\Phi^{A}_{\rm vac}(\tau) + \sum_{\Delta >0 }\rho_\Delta \Phi^{A}_{\Delta}(\tau)  = 0
+\ee
+for all $\tau\in\mathbb{H}_{+}$, where
+\be\label{defF}
+\Phi^{A}_{\rm vac}(\tau) = \chi^{A}_{\rm vac}(\tau) - \chi^{A}_{\rm vac}(-1/\tau) \ ,\quad
+\Phi^{A}_{\Delta}(\tau) = \chi^{A}_{\Delta}(\tau) - \chi^{A}_{\Delta}(-1/\tau)\,.
+\ee
+Here and in the following $A=U,V$ is a placeholder for the symmetry algebra of choice. If we can find a linear functional $\omega$ satisfying
+\begin{align}
+&\omega[\Phi^{A}_{\rm vac}] > 0\\
+&\omega[\Phi^{A}_{\Delta}] \geq 0 \quad \mbox{for all}\quad \Delta\geq \Delta_*\,,
+\end{align}
+then all unitary partition functions must have a nontrivial primary with $\Delta < \Delta_*$. The infimum over all functionals with the above properties is the optimal linear programming bound on the gap. For the limiting functional the first condition is replaced with $\omega[\Phi^{A}_{\rm vac}] = 0$ and there is an associated modular-invariant partition function whose spectrum is annihilated by the optimal (also called extremal) functional.
+
+The optimal bounds, over the space of all linear functionals acting on the spinless partition function $\mathcal{Z}(\tau)$, are denoted $\DeltaVir(c)$ for Virasoro and $\DeltaU(c)$ for $U(1)^c$. We will see that sphere packing is most directly connected to the modular bootstrap with a $U(1)^c$ chiral algebra, and that the linear programming bounds on sphere packing can be stated in terms of $\DeltaU(c)$.
+
+\subsection{Functionals as eigenfunctions of the Fourier transform}
+By construction, the antisymmetrized character $\Phi^{A}_{\Delta}$ is a $-1$ eigenfunction of the $S$ transformation. We 
+It follows that the  function
+\be
+\omega(\Delta) = \omega[\Phi^{A}_{\Delta}]
+\ee
+can also be understood as a $-1$ eigenfunction of $S$, in the following sense \cite{Friedan:2013cba}. 
+%$S$ acts as an integral transform on the characters,
+%\be
+%S\cdot  \chi^{A}_{\Delta}(\tau) \equiv \chi^{A}_\Delta(-1/\tau) = \int d\Delta' K_A(\Delta,\Delta') \chi^{A}_{\Delta'}(\tau)\,
+%\ee
+%where $K_A(\Delta,\Delta')$ is the crossing kernel for the characters of choice. The functional action is
+%\be
+%\omega(\Delta) = \omega[\chi^{A}_{\Delta} - S \cdot \chi^{A}_{\Delta}]  = f(\Delta) - \widetilde{f}(\Delta) \ ,
+%\ee
+%where $f(\Delta) = \omega[\chi^{A}_{\Delta}]$, and $\widetilde{f}(\Delta) = \int d\Delta' K_A(\Delta,\Delta') f(\Delta')$. Also, $S^2 = 1$. Therefore $\omega(\Delta)$ has eigenvalue $-1$ under the action of this integral transform.
+For Virasoro symmetry, let us parametrize $\Delta$ by a vector $x\in\mathbb{R}^2$ as
+\be
+\Delta(x) = \frac{x^2}{2}  + \frac{c-1}{12} \ .
+\ee
+The crossing kernel takes the form of a 2D Fourier transform
+\be
+S \cdot \chi^V_{\Delta(x)} = \int\! d^2 y \, e^{-2\pi i x\cdot y} \chi^V_{\Delta(y)},
+\ee
+so  the function
+\be
+g(x) = \omega(\Delta(x))
+\ee
+is an eigenfunction of the 2D Fourier transform with eigenvalue $-1$.
+
+For $U(1)^c$, the same argument demonstrates that $g(x)$ is a $-1$ eigenfunction of the $(2c)$-dimensional Fourier transform, with the identification
+\be
+\Delta(x) = \frac{1}{2}x^2 \ , \qquad x \in \mathbb{R}^{2c} \ .
+\ee
+
+A basis of $-1$ eigenfunctions for the Fourier transform in $\mathbb{R}^{d}$ is provided by the odd-degree associated Laguerre polynomials, 
+\be\label{omegaibasis}
+\omega_i(\Delta(x) ) = L_{2i-1}^{d/2-1}(4\pi x^2)e^{-2\pi x^2} \ .
+\ee
+The standard strategy for numerical bootstrap is to construct a basis of functionals by acting with derivatives $(\partial_\tau)^k$ at the crossing-symmetric point $\tau = i$. For modular bootstrap, this of course produces the same basis, \eqref{omegaibasis}. The corresponding derivative operator for Virasoro can be found in \cite{Afkhami-Jeddi:2017idc} and easily generalizes to $U(1)^c$.
+
+\subsection{Saturation at $c=4,12$}
+The Virasoro bootstrap converges to known, $S$-invariant functions for $c=4,12$ \cite{Collier:2016cls,Bae:2017kcl,Afkhami-Jeddi:2017idc}. The numerical bound at $c=12$, obtained by truncating to the first 2000 Laguerre polynomials, is \cite{Afkhami-Jeddi:2017idc}
+\be
+\DeltaVir(12) \leq 2 + 10^{-30} \ .
+\ee
+The zeros of the numerical functional appear to converge toward the non-negative integers, $\Delta = 0,1,2,3,\dots$. There are single roots at $0,1,2$ and double roots at the higher integers. The numerical bootstrap also produces a candidate partition function saturating this bound. To very high accuracy, it appears to be related to the theta function\footnote{The theta function of a lattice $\Lambda$ in $\mathbb{R}^d$ is defined as $\Theta_{\Lambda}(\tau) = \sum\limits_{x\in\Lambda}e^{i\pi\tau x^2}$.}
+ for the Leech lattice $\Lambda_{24}$,
+\be
+\mathcal{Z}_{12}(\tau) = \frac{1}{\eta(\tau)^{24}} \Theta_{\Lambda_{24}}(\tau) -24 \ .
+\ee
+This can also be written in terms of the modular $j$-function, $\mathcal{Z}_{12}(\tau)= j(\tau) - 744$. 
+This also happens to be the partition function of the chiral monster CFT \cite{frenkel1984natural}, with $c=24, \bc = 0$, but the appearance of the $j$-function in the present context is a surprise. Recall that we did not impose $T$-invariance; it appears for free in the optimal partition function at $c=12$. In other words, there is no obvious reason \textit{a priori} to expect an integer spectrum in a non-chiral CFT.
+
+For $c=4$, the situation is similar. The numerics converge towards $\DeltaVir(4) = 1$, with zeroes at the nonnegative integers. The candidate partition function with this spectrum is built from the theta function for the the $E_8$ lattice,
+\be
+\mathcal{Z}_{4}(\tau) = \frac{1}{\eta(\tau)^8} \Theta_{\Lambda_8}(\tau)  = (j(\tau))^{1/3}\ .
+\ee
+
+\bigskip
+

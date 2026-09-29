@@ -1,0 +1,581 @@
+% !TEX root = ../paper.tex
+\section{Setup and overview of results}
+\label{sec:setup}
+
+We study torus partition functions obtained by modifying the modular
+completion of the Virasoro vacuum. The aim is to replace its signed
+continuous spectrum by positive integer primary multiplicities while
+preserving exact modular invariance and uncensored support. This section
+specifies the spectral problem, states the gap theorem and the BTZ
+entropy result for a smoothed density of states, and describes the
+recursive construction.
+
+\subsection{Characters, energies, and thresholds}
+\label{sec:conventions}
+
+Throughout, the central charges are $c_L=c_R=c>1$, so that the total
+central charge is $2c$. For a state of weights $(h,\bar h)$, set
+\begin{equation}
+  \Delta=h+\bar h,\qquad J=h-\bar h,\qquad
+  a=\frac{c-1}{12}.
+  \label{eq:weights}
+\end{equation}
+On a spatial circle of circumference $2\pi$, we distinguish the cylinder
+energy from the energy appearing in the primary character numerator:
+\begin{equation}
+  E:=\Delta-\frac{c}{12},\qquad
+  \Ehat:=\Delta-a=E+\frac1{12}.
+  \label{eq:energies}
+\end{equation}
+The hat always denotes this exact shift. The construction uses
+$\Ehat$; $E$ is used for the physical cylinder Hamiltonian.
+
+For $q=\exp(2\pi i\tau)$, the characters are
+\begin{equation}
+  \chi_0(\tau)=\frac{q^{-a/2}(1-q)}{\eta(\tau)},\qquad
+  \chi_h(\tau)=\frac{q^{h-a/2}}{\eta(\tau)}\quad(h>0).
+  \label{eq:characters}
+\end{equation}
+In particular, writing $\tau=x+iy$, a nonvacuum primary with both weights
+positive contributes
+\begin{equation}
+  \chi_h(\tau)\overline{\chi_{\bar h}(\tau)}
+  =\frac{\exp(-2\pi y\Ehat+2\pi i xJ)}{|\eta(\tau)|^2}.
+  \label{eq:primary-character}
+\end{equation}
+This factorization makes $\Ehat$ the natural variable for the primary
+spectral measure.
+
+We call a nonvacuum primary \emph{uncensored} when
+\begin{equation}
+  h,\bar h\ge\frac{c-1}{24}
+  \quad\Longleftrightarrow\quad
+  \Ehat\ge |J|.
+  \label{eq:uncensored}
+\end{equation}
+This is the convention used for the primary spectrum in the MWK
+construction and subsequent pure-gravity modular-bootstrap discussions
+\cite{KellerMaloney2014,BenjaminEtAl2019}. It is an additional spectral
+condition, beyond the nonnegative weights required by unitarity.
+The vacuum module is kept separately.
+
+\Needspace{12\baselineskip}
+The finite-$c$ distinction between the two energies is physical. In the
+classical BTZ dictionary, $M\ell=E$ and the horizon condition is
+$E\ge |J|$. The scalar uncensored threshold instead occurs at
+$\Ehat=0$. Keller and Maloney interpret the shift of the primary threshold
+as a one-loop shift of the lightest black-hole mass
+\cite{KellerMaloney2014}. We use the following terminology:
+\begin{center}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Scalar configuration & $h=\bar h$ & $E$ & $\Ehat$\\
+\midrule
+Classical massless BTZ & $c/24$ & $0$ & $1/12$\\
+Scalar uncensored threshold & $(c-1)/24$ & $-1/12$ & $0$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Both rows have $J=0$. When discussing the MWK interpretation, we also
+refer to the second row as the \emph{one-loop-shifted BTZ threshold}.
+Our exact support condition is \eqref{eq:uncensored}, or equivalently
+$E\ge |J|-1/12$.
+
+\subsection{The genus-one spectral class}
+\label{sec:spectral-class}
+
+The data to be constructed consist of primary weights and their
+multiplicities. Descendants are then supplied by the characters
+\eqref{eq:characters}.
+
+\begin{definition}[Discrete uncensored torus spectrum]
+\label{def:class}
+Let $\Uc$ be the class of partition functions
+\begin{equation}
+  Z(\tau,\bar\tau)=|\chi_0(\tau)|^2+
+  \sum_\alpha d_\alpha\,
+  \chi_{h_\alpha}(\tau)\overline{\chi_{\bar h_\alpha}(\tau)}
+  \label{eq:partition-function}
+\end{equation}
+with the following properties:
+\begin{enumerate}[label=(\roman*)]
+  \item The vacuum module has multiplicity one. Every other primary has
+    $h_\alpha,\bar h_\alpha\ge(c-1)/24$.
+  \item The multiplicities satisfy $d_\alpha\in\Z_{>0}$ and the spins
+    satisfy $J_\alpha\in\Z$.
+  \item There are finitely many primaries below every finite dimension,
+    counted with multiplicity, and
+    \begin{equation}
+      \sum_\alpha d_\alpha\exp(-t\Delta_\alpha)<\infty
+      \qquad\text{for every }t>0.
+      \label{eq:thermal-convergence}
+    \end{equation}
+  \item On $\HH$, the partition function is invariant under
+    $\mathsf S:\tau\mapsto-1/\tau$ and
+    $\mathsf T:\tau\mapsto\tau+1$, acting also on $\bar\tau$ by conjugation.
+\end{enumerate}
+\end{definition}
+
+This definition states the genus-one spectral properties under study.
+It does not require parity invariance or specify OPE coefficients,
+correlation functions, or higher-genus amplitudes. In particular, proving
+$Z\in\Uc$ does not by itself construct a full CFT. The uncensored
+condition is an additional restriction, which general unitary compact
+CFTs need not satisfy.
+
+The dimension gap is the infimum over all nonvacuum primaries and all
+spins,
+\begin{equation}
+  \Delta_1(Z):=\inf_\alpha\Delta_\alpha,\qquad
+  \Ehat_1(Z)=\Delta_1(Z)-a.
+  \label{eq:dimension-gap}
+\end{equation}
+The constructed spectra are nonempty and locally finite, so their gaps
+are attained. The twist of a primary is
+$\Delta-|J|=2\min(h,\bar h)$. The uncensored condition bounds this
+quantity below by $a$, whereas a lower bound on $\Delta_1$ concerns
+the total dimension. A primary near a chiral threshold can have
+arbitrarily large dimension if its spin is large.
+
+\Needspace{16\baselineskip}
+\subsection{Main results}
+\label{sec:analytic-result}
+
+\paragraph{Gap families.}
+The construction gives two large-$c$ regimes: a dimension gap exceeding
+$c/12$ by an amount of order $c$, and a shifted gap equal to any
+fixed nonnegative value. Both regimes are available for
+all sufficiently large real central charges, parametrized by
+\begin{equation}
+  c=12a+1,\qquad a\in\R_{>0}.
+  \label{eq:family}
+\end{equation}
+
+\begin{theorem}[Gap families]
+\label{thm:analytic}
+There exist families in $\mathcal U_c$ with the following properties.
+\begin{enumerate}[label=(\roman*),ref=(\roman*)]
+  \item \label{item:positive-fraction}
+  There is a constant $\kappa_0>0$ such that, for every fixed
+  $0<\kappa<\kappa_0$, a family $Z_{a,\kappa}\in\mathcal U_c$
+  exists for all sufficiently large real $a$, with $b=\kappa a$ and
+  \begin{equation}
+    \Ehat_1(Z_{a,\kappa})=b,\qquad
+    \Delta_1(Z_{a,\kappa})=a+b.
+    \label{eq:gap-bounds}
+  \end{equation}
+  In particular, for each such fixed $\kappa$,
+  \begin{equation}
+    \lim_{a\to\infty}\frac{\Delta_1(Z_{a,\kappa})}{c}
+    =\frac{1+\kappa}{12}>\frac1{12}.
+    \label{eq:asymptotic-gap}
+  \end{equation}
+  \item \label{item:finite-gap}
+  For every fixed real $\delta\ge0$, there are a threshold $a_\delta>0$
+  and a family $\widetilde Z_{a,\delta}\in\mathcal U_c$ for every
+  real $a\ge a_\delta$ such that
+  \begin{equation}
+    \Ehat_1(\widetilde Z_{a,\delta})=\delta.
+    \label{eq:prescribed-gap}
+  \end{equation}
+  In particular,
+  \begin{equation}
+    \lim_{a\to\infty}\Ehat_1(\widetilde Z_{a,\delta})=\delta,
+    \qquad
+    \lim_{a\to\infty}
+    \frac{\Ehat_1(\widetilde Z_{a,\delta})}{a}=0.
+    \label{eq:finite-shifted-gap}
+  \end{equation}
+\end{enumerate}
+\end{theorem}
+
+The constant $\kappa_0$ specifies a sufficient positive range, with no
+optimal value claimed. The lower thresholds on $a$ may depend on
+$\kappa$ or $\delta$.
+In part~\ref{item:finite-gap}, the normalized
+limit follows from fixed $\delta$ and $a\to\infty$.
+Equivalently, $\Delta_1(\widetilde Z_{a,\delta})=a+\delta$,
+so its dimension-gap ratio tends to $1/12$. The target $\delta$ is
+fixed before taking $a$ large. No identification
+with a fixed-$a$ limit as $\kappa\downarrow0$ is assumed.
+
+The cylinder energies retain the finite-$c$ shift:
+\begin{equation}
+  E_1(Z_{a,\kappa})=b-\frac1{12},\qquad
+  E_1(\widetilde Z_{a,\delta})=\delta-\frac1{12}.
+  \label{eq:cylinder-gap-bound}
+\end{equation}
+The first family's primary dimension gap exceeds $c/12$ once $b>1/12$.
+In the finite-gap family, $\delta=0$ gives scalar threshold primaries with
+$h=\bar h=a/2>0$, whereas $\delta=1/12$
+places the first scalar level at the classical massless BTZ dimension
+$\Delta=c/12$.
+For positive $\delta$ in this family, the scalar threshold
+coefficient is zero. The chiral support bound remains $(c-1)/24$.
+
+Local finiteness makes the threshold choice substantive. An exact gap
+$\Delta_1=a$ must be attained, and uncensored support then forces
+$\Ehat=J=0$ with positive integer multiplicity. Such a gap cannot coexist
+with zero threshold coefficient. More generally, $\Ehat_1\ge0$ excludes
+a negative asymptotic shifted-gap slope within $\Uc$.
+The construction allows freedom in the spins and multiplicities at the
+first level, as described in Section~\ref{sec:method-overview}.
+
+\paragraph{BTZ entropy from a smoothed density of states.}
+The families in part~\ref{item:finite-gap} can also reproduce
+the spectral prediction of a perturbative BTZ saddle.
+Choose a nonnegative kernel $\phi\in C_c^\infty(\R)$, with fixed
+shape and width, normalized by $\int_{\R}\phi(u)\dd u=1$.
+For states of cylinder energy $E_s$ and multiplicity $d_s$, define
+\[
+  N_\phi(E)=\sum_s d_s\,\phi(E_s-E),
+  \qquad
+  S_\phi(E)=\log N_\phi(E).
+\]
+The sum includes every spin, all Virasoro descendants and the vacuum
+module. Thus $N_\phi$ is a smoothed density of states and
+$S_\phi$ its spectral entropy.
+
+\begin{proposition}[BTZ entropy]
+\label{prop:btz-entropy}
+The families in part~\ref{item:finite-gap} of Theorem~\ref{thm:analytic}
+can be chosen so that, for every fixed $\delta\ge0$, the following
+expansion holds at the exact center $E=\lambda c$ for every fixed
+integer $P\ge0$:
+\begin{equation}
+  \begin{aligned}
+    S_\phi(\lambda c)
+      &=2\pi c\sqrt{\frac{\lambda}{3}}-\frac12\log c
+         +C_{0,\phi}(\lambda)\\
+      &\quad+\sum_{m=1}^{P}\frac{C_{m,\phi}(\lambda)}{c^m}
+         +O_P(c^{-P-1}).
+  \end{aligned}
+  \label{eq:btz-entropy-leading}
+\end{equation}
+The estimate is uniform for $\lambda$ in compact subsets of $(0,\infty)$
+as $a\to\infty$.
+The coefficients are those obtained from the single perturbative
+BTZ saddle by using the same kernel and summing over all spins,
+as defined in Section~\ref{sec:entropy-smooth}.
+They depend only on $\phi$ and $\lambda$.
+\end{proposition}
+
+In particular,
+\begin{equation}
+  \lim_{a\to\infty}
+    \frac{S_\phi(\lambda c)}{c}
+       =2\pi\sqrt{\frac{\lambda}{3}}.
+  \label{eq:btz-entropy-rate}
+\end{equation}
+The result includes $0<E<c/12$, or $c/12<\Delta<c/6$:
+the intermediate range whose entropy is not fixed by the general
+HKS assumptions~\cite{HartmanKellerStoica2014}.
+The construction supplies the additional spectral information here.
+The comparison concerns the perturbative contribution of one bulk
+saddle at genus one and does not assume its canonical dominance.
+
+Section~\ref{sec:entropy-matching} derives this matching, gives explicit
+coefficients, and specifies the freedom in choosing discrete energy levels
+without changing these coefficients.
+Appendix~\ref{sec:entropy-sharp} treats sharp windows: their leading,
+logarithmic and constant terms are also determined, while sharp-window
+counts can distinguish these choices at order $1/c$.
+Counts at fixed total spin have their own logarithmic prefactor.
+
+Section~\ref{sec:entropy-positive-kappa} analyzes a specific realization
+of the positive-$\kappa$ family in part~\ref{item:positive-fraction}.
+It establishes the same all-order BTZ expansion at sufficiently high
+energies. With the compact smooth
+bump kernel specified there, it also identifies an interval of width
+proportional to $c$ above the primary gap in which
+the smoothed density exceeds the BTZ prediction exponentially. Thus
+the agreement at higher energies coexists with a distinct spectral
+regime above the engineered gap.
+
+\subsection{From MWK to a discrete spectrum}
+\label{sec:method-overview}
+
+It is convenient to work with the reduced modular function
+\begin{equation}
+  F(\tau):=\sqrt y\,|\eta(\tau)|^2Z(\tau).
+  \label{eq:reduced-function}
+\end{equation}
+The prefactor is modular invariant. We write $\delta_{(\Ehat_0,J_0)}$
+for the unit Dirac measure at $(\Ehat_0,J_0)$. A nonzero
+contribution $w\delta_{(\Ehat_0,J_0)}$ to a spectral measure is called
+an \emph{atom} of weight $w$; it contributes
+$w\sqrt y\exp(-2\pi y\Ehat_0+2\pi ixJ_0)$ to $F$.
+In the final nonvacuum primary measure, $w$ is the positive integer
+multiplicity at that energy and spin. Signed measures, including atoms
+of negative weight, are allowed at intermediate stages of the construction.
+
+\paragraph{The MWK starting point.}
+Let $F_{\mathrm{MWK}}$ denote the canonical modular completion of the
+Virasoro vacuum \cite{MaloneyWitten2007,KellerMaloney2014}. Its spectral
+decomposition has three contributions:
+\begin{equation}
+  \begin{aligned}
+    F_{\mathrm{MWK}}(\tau)
+    &=F_{\mathrm{vac}}(\tau)-6\sqrt y\\
+    &\quad+\sqrt y\sum_{J\in\Z}e^{2\pi ixJ}
+      \int_{\Ehat>|J|}e^{-2\pi y\Ehat}
+      \dd\mu_{\mathrm{MWK},J}^{>0}(\Ehat).
+  \end{aligned}
+  \label{eq:mwk-spectrum}
+\end{equation}
+Here $F_{\mathrm{vac}}(\tau)=\sqrt y\,e^{2\pi ay}|1-q|^2$ is the
+reduced contribution of the Virasoro vacuum module, with multiplicity one.
+The term $-6\sqrt y$ is a signed atom of weight $-6$ at
+$(\Ehat,J)=(0,0)$, or $h=\bar h=(c-1)/24$. This is the only
+nonvacuum atom. We write $\mu_{\mathrm{MWK}}^{>0}$ for the remaining
+signed nonvacuum primary measure on positive energies, and
+$\mu_{\mathrm{MWK},J}^{>0}$ for its spin-$J$ component. In each
+integer-spin sector, this measure has a density with respect
+to $\mathrm d\Ehat$ and has support in $\Ehat\ge|J|$. The superscript
+$>0$ denotes the restriction to positive energy.
+
+Thus MWK already has exact modular invariance, the required vacuum,
+integer spin and uncensored nonvacuum support. Its defects are the
+negative threshold atom, the possible negativity of the continuum,
+and the absence of a discrete nonvacuum spectrum. In particular, the
+continuum becomes negative sufficiently close to $\Ehat=|J|$ at large
+odd spin~\cite{BenjaminEtAl2019}. Cancelling the scalar atom therefore
+does not establish positivity. Our construction must also replace the
+continuum by discrete levels with positive integer multiplicities.
+
+\paragraph{Exact local modular repair.}
+For a positive cutoff $B$, let $\nu$ be a finite signed measure
+supported in $0<\Ehat\le B$,
+$\Ehat\ge|J|$. We construct a modular function $\Repair_B[\nu]$
+whose spectral measure in this band is precisely $\nu$. Its full
+spectral support lies in the uncensored region $\Ehat\ge|J|$, and
+its scalar threshold coefficient vanishes. Above $B$, its spectral
+measure admits a density with respect to $\mathrm d\Ehat$ in each
+spin sector. The construction also provides quantitative bounds on
+this exterior density.
+
+The repair is constructed in two steps. First, we determine the seed
+measure whose modular completion produces the desired band measure
+$\nu$. Completing a seed adds an induced spectrum to the seed itself,
+and this induced contribution generally extends into the band. We must
+therefore invert the map from a seed supported in $0<\Ehat\le B$ to
+its complete spectral measure in that band. For the modular completion
+used in our construction, we establish this inverse on finite signed
+measures, including Dirac measures. This allows us to prescribe
+discrete spectral contributions as well as spectral densities.
+
+Second, we control the scalar threshold independently of the
+positive-energy band. The completion obtained in the first step may
+have a nonzero coefficient at $(\Ehat,J)=(0,0)$. We construct an
+auxiliary modular function $\mathcal A_B$, called a threshold anchor,
+with coefficient one at this point and zero spectral measure in
+$0<\Ehat\le B$. Its remaining spectral contribution has uncensored support and is described
+by densities above $B$. Subtracting the threshold coefficient times
+this anchor cancels the threshold atom while preserving modularity and
+the prescribed band measure $\nu$.
+
+\paragraph{Clearing the low-energy band.}
+All the initializations below use the same band-clearing operation:
+\begin{equation}
+  F_B^{\mathrm{clear}}=F_{\mathrm{MWK}}+6\mathcal A_B+
+  \Repair_B\bigl[-\mu_{\mathrm{MWK}}^{>0}|_{0<\Ehat\le B}\bigr].
+  \label{eq:band-clearing}
+\end{equation}
+The term $6\mathcal A_B$ cancels the MWK threshold coefficient, while
+the zero-threshold repair clears the positive-energy band. Thus
+$F_B^{\mathrm{clear}}$ retains the original vacuum, has zero scalar
+threshold coefficient, and has no spectral support in $0<\Ehat\le B$.
+Its remaining nonvacuum spectral measure is continuous and lies above $B$.
+The exterior densities of both corrections enter the subsequent estimates.
+
+\paragraph{Choosing the first level.}
+At a target shifted energy $\Ehat_*\ge0$, choose a finite nonempty set of integer
+spins $S$ satisfying $|J|\le \Ehat_*$, and positive integer multiplicities
+$d_J$. Fix an integer $M_*\ge1$, independent of $a$, bounding their
+total. Write the prescribed measure as
+\begin{equation}
+  \nu_{\mathrm{first}}=\sum_{J\in S}d_J\delta_{(\Ehat_*,J)},
+  \qquad d_{\mathrm{first}}=\sum_{J\in S}d_J\le M_*.
+  \label{eq:first-level-measure}
+\end{equation}
+The target energy is $\Ehat_*=b$ in part~\ref{item:positive-fraction} and
+$\Ehat_*=\delta$ in part~\ref{item:finite-gap}.
+For $0\le \Ehat_*<1$, integer spin
+and uncensored support force $S=\{0\}$, while its multiplicity may
+be any positive integer. No pairing of $J$ with $-J$ is required.
+The family symbols suppress these construction choices. We initialize
+the spectrum as follows:
+\begin{itemize}[leftmargin=1.5em,itemsep=6pt]
+\item \textbf{Part (i): fixed positive $\kappa$.}
+Keep $S$ and $d_J$ fixed as $a$ grows. Set $b=\kappa a$, with
+$b\ge\max_{J\in S}|J|$, and place the
+prescribed first level at the upper endpoint of the cleared band:
+\begin{equation}
+  F_0=F_b^{\mathrm{clear}}+\Repair_b[\nu_{\mathrm{first}}].
+  \label{eq:positive-fraction-initialization}
+\end{equation}
+The measure inverse permits atoms at this closed upper endpoint,
+including nonzero-spin edges $b=|J|$.
+Here the cleared-band scale grows with $a$ at fixed $\kappa$.
+In the recursive discretization described below, all replacement atoms
+have $\Ehat>b$ and uncensored support, so the first level retains
+exactly its prescribed spins and multiplicities.
+
+\item \textbf{Part (ii): $\delta>0$.}
+Fix $\delta>0$ and choose $B>\delta$, independently
+of $a$. For the admissible first-level data at $\Ehat_*=\delta$, set
+\begin{equation}
+  F_0=F_B^{\mathrm{clear}}+
+    \Repair_B[\nu_{\mathrm{first}}].
+  \label{eq:positive-gap-initialization}
+\end{equation}
+The complete measure of $F_0$ in $0<\Ehat\le B$ is precisely the
+measure $\nu_{\mathrm{first}}$, and its scalar threshold coefficient is zero.
+The cutoff $B$ and the attained
+gap $\delta$ are separate quantities.
+
+\item \textbf{Part (ii): $\delta=0$.}
+Fix any $B>0$, independently of $a$, and set
+\begin{equation}
+  F_0=F_B^{\mathrm{clear}}+d_0\mathcal A_B.
+  \label{eq:threshold-initialization}
+\end{equation}
+Here $S=\{0\}$. The anchor supplies scalar threshold multiplicity $d_0$, while the
+positive-energy band through $B$ remains empty. The inverse never
+acts on an origin atom.
+\end{itemize}
+
+\paragraph{Recursive discretization.}
+After initialization, the remaining continuum may still be signed.
+We discretize it one cell at a time, where a cell is an energy interval
+in a single spin sector. At each step, we replace the selected
+continuous cell measure by a finite atomic measure with positive integer weights
+and matching moments, using the exact modular repair. The repair uses
+a single cutoff for all spin sectors, chosen above the current cell
+and all previously processed cells. Up to this cutoff, the spectral
+change is exactly the prescribed cell replacement; additional continuous
+corrections are confined to higher energies. Each step therefore advances
+discretization only in the selected spin sector.
+
+\paragraph{Moment matching and integer multiplicities.}
+At step $n$, choose a half-open cell $I_n=(L_n,V_n]$ in spin row $j_n$.
+We use $J$ for a general spin label and $j_n$ for the spin of the
+selected row. We write $j$ when the step index is suppressed.
+Here $L_n$ is the upper endpoint of the energy range already processed
+in that row. Processing the cell extends this range to $V_n$.
+Cells in the same spin row are disjoint.
+Let $\mu_n^{\mathrm{cell}}$ be the finite signed continuous measure
+on this cell. The upper cell endpoint $V_n$ and moment degree are chosen
+so that this measure can be replaced by a positive integer atomic
+measure $Q_n$.
+The energy positions of its atoms are called \emph{nodes}, and the
+atomic weights give the primary multiplicities. We choose every node
+in the same half-open cell, $L_n<\Ehat_{n,\ell}\le V_n$, and require
+\begin{equation}
+  \int (\Ehat-|j_n|)^{r/2}
+  \dd\bigl(Q_n-\mu_n^{\mathrm{cell}}\bigr)=0,
+  \qquad r=0,\ldots,k_n.
+  \label{eq:moment-matching}
+\end{equation}
+These are polynomial moments in $u=\sqrt{\Ehat-|j_n|}$.
+The construction ensures that
+\begin{equation}
+  \int_{I_n}p(u)\,\dd\mu_n^{\mathrm{cell}}
+  =\int_{I_n}p(u)\,\dd Q_n\ge0
+  \label{eq:cell-moment-positivity}
+\end{equation}
+for every polynomial $p$ of degree at most $k_n$ that is nonnegative
+on the cell's $u$-interval. The equality follows from
+\eqref{eq:moment-matching}; the inequality is required for a
+positive atomic replacement. This condition can hold even when
+the cell density changes sign.
+
+The reason is that polynomials of bounded degree have a limited ability
+to concentrate in regions of negative density while remaining small
+in regions of positive density. Polynomial estimates quantify this
+limitation. Combined with the large-$c$ density estimates and our
+choices of upper cell endpoints and moment degrees, they ensure that the
+positive contribution to the integral dominates the possible negative
+contribution for every such polynomial. The resulting quantitative lower
+bounds on the polynomial moments provide the positivity needed for the
+atomic replacement.
+
+We choose the upper cell endpoint $V_n$ so that the total weight
+$M_n=\mu_n^{\mathrm{cell}}(I_n)$ of the cell measure is a positive integer.
+Together with these lower bounds, this allows a quadrature theorem
+to produce $Q_n$ as a sum of exactly $M_n$ unit Dirac measures matching all the
+required moments. Their positions may coincide; the weight at each
+distinct node is the number of summands supported there.
+
+The node selection must also enforce the strict lower bound
+$\Ehat_{n,\ell}>L_n$. Direct minimization over the half-open node
+domain need not attain a minimum. We therefore restrict the allowed
+node positions to a smaller closed interval contained in $I_n$.
+The quantitative lower bounds on polynomial moments described above
+also ensure that a sum of $M_n$ unit Dirac measures supported in this
+smaller interval can still match all required moments of the entire
+continuous cell, including its leftmost portion.
+The admissible node vectors then form a nonempty compact set.
+Every vector in this set gives a valid $Q_n$; for the explicit
+prescription below, a fixed minimization rule selects one of them.
+
+\paragraph{Modular update and spectral protection.}
+All these cell replacements have positive-energy support. Choose a
+cutoff $B_n$ above both the cell and the previously fixed region and set
+\begin{equation}
+  \nu_n=Q_n-\mu_n^{\mathrm{cell}},\qquad
+  F_{n+1}=F_n+\Repair_{B_n}[\nu_n].
+  \label{eq:recursive-update}
+\end{equation}
+Below $B_n$ this makes exactly the intended replacement and preserves
+earlier atoms. Exact moment cancellation controls the exterior error.
+In part~\ref{item:finite-gap}, each initial cell in row $j$ starts at
+$\max(B,|j|)$, and all primary energies introduced by the replacements
+satisfy $\Ehat>B$. Every recursive repair has cutoff $B_n>B$,
+zero measure change in $0<\Ehat\le B$, and zero threshold output.
+It therefore preserves the first-level measure in
+\eqref{eq:positive-gap-initialization} or \eqref{eq:threshold-initialization}.
+Thus the spectrum in $0\le\Ehat\le B$ is fixed, and every other
+nonvacuum primary lies strictly above $B$.
+No origin atom enters a cell residual.
+
+\paragraph{Schedule and convergence.}
+Starting from $F_0$, we use \eqref{eq:recursive-update} at every step.
+Section~\ref{sec:construction} first states the requirements on the
+recursion and then gives an explicit schedule satisfying them.
+The schedule specifies which spin row to process and the allowed
+cell-endpoint interval, moment degree and repair cutoff at each step.
+The explicit schedule begins by processing one cell in each of finitely
+many low-spin rows.
+The upper endpoints and moment degrees of these initial cells are chosen
+so that their high-energy portions supply the quantitative positivity
+needed for integer moment matching.
+Thereafter, we repeatedly select a row whose processed range has the
+lowest upper endpoint and use cells whose energy widths are uniformly
+bounded above and bounded away from zero. Since only finitely many spin
+rows meet any bounded energy region, this processing order completes its
+discretization in finitely many steps.
+
+A summable error bound keeps these positivity bounds valid for
+subsequent cells. Absolute thermal convergence of the complete
+corrections then gives a modular limit with a locally finite integer spectrum.
+At a finite stage the remaining continuum is still part of $F_n$;
+the atomic prefix alone need not be modular.
+
+\paragraph{The two gap regimes.}
+For part~\ref{item:positive-fraction}, the cutoff $b=\kappa a$ grows
+with $a$, so the construction requires quantitative control of the
+inverse and anchor as the cutoff increases.
+
+For part~\ref{item:finite-gap}, keep $B>0$ and $M_*$ fixed as $a$ grows.
+The repair and cell moment estimates, together with the uniform reference
+and summable tail bounds, give a threshold $a_0(B,M_*)$ such that the
+construction is well defined and converges for every real
+$a\ge a_0(B,M_*)$. This threshold is uniform over all admissible
+first-level data with $\delta\in[0,B)$ and total multiplicity at most
+$M_*$.
+
+In both regimes, all later replacement atoms lie above the cleared band,
+so the prescribed first-level measure $\nu_{\mathrm{first}}$ remains
+unchanged. Section~\ref{sec:global-gaps} uses this preservation to obtain
+the exact gaps and their large-$c$ limits.

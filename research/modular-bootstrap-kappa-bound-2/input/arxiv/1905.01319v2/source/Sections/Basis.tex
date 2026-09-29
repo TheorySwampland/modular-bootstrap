@@ -1,0 +1,172 @@
+% !TEX root = ../ModularBootstrapV3.tex
+
+
+\section{Complete Sets of Functionals and Fourier Interpolation in any Dimension}
+\subsection{A complete set for the $sl(2,\mathbb{R})$ problem}
+It is natural to ask whether the functional $\beta$, which played a central role in this work, is a part of a more general framework. An affirmative answer was provided in \cite{Mazac:2018ycv}, where it was explained that there is a distinguished basis for the space of functionals, and $\beta$ is simply one element of this basis. Remarkably, the analogous basis was recently constructed independently in the literature related to the sphere-packing problem \cite{InterpolationMath}, where it was shown to lead, among other impressive results, to Fourier interpolation formulas in $d=8,24$. The purpose of this section is to explain the connection between these sets of results, and sketch how to generalize them to arbitrary $d$.
+
+We start by recalling some of the results of \cite{Mazac:2018ycv}. There, a basis of functionals acting on crossing-antisymmetric functions was constructed. We will find it useful to generalize the discussion to include functionals acting on crossing-symmetric functions too. Thus, define
+\ba
+F^{+}_{\Delta}(z) &= z^{-2\Df} G_{\Delta}(z) + (1-z)^{-2\Df} G_{\Delta}(1-z)\,,\\
+F^{-}_{\Delta}(z) &= z^{-2\Df} G_{\Delta}(z) - (1-z)^{-2\Df} G_{\Delta}(1-z)\,,
+\ea
+where $G_{\Delta}(z)$ is the $sl(2,\mathbb{R})$ block \eqref{eq:sl2Block}. Set $\Delta_n=2\Df+2n+1$. The claim is that there exist linear functionals $\alpha^{+}_n$, $\beta^{+}_n$ for $n\in\mathbb{N}$ acting on functions satisfying $\mathcal{F}(z) = \mathcal{F}(1-z)$ and functionals $\alpha^{-}_n$, $\beta^{-}_n$ acting on functions satisfying $\mathcal{F}(z) =- \mathcal{F}(1-z)$, such that\footnote{$\mathbb{N}$ stands for the set of \emph{non-negative} integers. To avoid cluttered notation, we drop the $\Df$ label from all functionals.}
+\ba
+\alpha^{+}_n[F^+_{\Delta_m}] &= \delta_{m n}\qquad \alpha^{+}_n[\partial_{\Delta}F^+_{\Delta_m}] = 0\\
+\beta^{+}_n[F^+_{\Delta_m}] &= 0\qquad\quad\, \beta^{+}_n[\partial_{\Delta}F^+_{\Delta_m}] = \delta_{m n}
+\ea
+and
+\ba
+\alpha^{-}_n[F^-_{\Delta_m}] &= \delta_{m n}\qquad \alpha^{-}_n[\partial_{\Delta}F^-_{\Delta_m}] = 0\\
+\beta^{-}_n[F^-_{\Delta_m}] &= 0\qquad\quad\, \beta^{-}_n[\partial_{\Delta}F^-_{\Delta_m}] = \delta_{m n}
+\ea
+for all $m,n\in\mathbb{N}$. The functionals used earlier in this paper are specific elements of the basis. In particular: $\beta=\beta^{-}_0$, $\alpha=\alpha^{-}_0$, $\beta^+=\beta^{+}_0$. The functionals for higher values of $n$ are constructed in a similar way as the $n=0$ functionals. They always take the form \eqref{eq:funDef}, \eqref{eq:omegaPlus}, and the kernels satisfy essentially the same constraints discussed in Sections \ref{ssec:funConstruction}, \ref{ssec:alpha} and \ref{ssec:omegaPlus} for all $n\in\mathbb{N}$. Indeed, the functionals $\alpha^{\pm}_{n}$, $\beta^{\pm}_{n}$ can be thought of as a complete set of solutions of these constraints.
+
+
+This basis of functionals can be used for example to prove interesting theorems about the distribution of primary operators in unitary solutions to crossing and for perturbative calculations around mean field theory. The existence of the basis is closely connected to a Lorentzian inversion formula for $sl(2,\mathbb{R})$ \cite{Mazac:2018qmi}.
+
+It follows from the completeness of the functional basis that the functions $F^{\pm}_{\Delta}(z)$ with general $\Delta$ can be expanded in the basis consisting of functions $F^{\pm}_{\Delta_n}(z)$ and $\partial_{\Delta}F^{\pm}_{\Delta_n}(z)$
+\ba
+F^{+}_{\Delta}(z) &= \sum\limits_{n=0}^{\infty}
+\left[\alpha^{+}_n[F^{+}_{\Delta}] F^{+}_{\Delta_n}(z) + \beta^{+}_n[F^{+}_{\Delta}] \partial_{\Delta}F^{+}_{\Delta_n}(z)\right]\\
+F^{-}_{\Delta}(z) &= \sum\limits_{n=0}^{\infty}
+\left[\alpha^{-}_n[F^{-}_{\Delta}] F^{-}_{\Delta_n}(z) + \beta^{-}_n[F^{-}_{\Delta}] \partial_{\Delta}F^{-}_{\Delta_n}(z)\right]\,.
+\label{eq:completeness}
+\ea
+
+For most practical purposes, we need some control over the functional actions $\alpha^{\pm}_n[F^{\pm}_{\Delta}]$, $\beta^{\pm}_n[F^{\pm}_{\Delta}]$. For that and other reasons, it is useful to package these functions of $\Delta$ into generating functions, dubbed the Polyakov blocks
+\ba
+P^{+}_{\Delta}(z) &= G_{\Delta}(z) - \sum\limits_{n=0}^{\infty}
+\left[\alpha^{+}_n[F^{+}_{\Delta}] G_{\Delta_n}(z) + \beta^{+}_n[F^{+}_{\Delta}] \partial_{\Delta}G_{\Delta_n}(z)\right]\\
+P^{-}_{\Delta}(z) &= G_{\Delta}(z) - \sum\limits_{n=0}^{\infty}
+\left[\alpha^{-}_n[F^{-}_{\Delta}] G_{\Delta_n}(z) + \beta^{-}_n[F^{-}_{\Delta}] \partial_{\Delta}G_{\Delta_n}(z)\right]\,.
+\label{eq:polyakovP}
+\ea
+The Polyakov blocks contain the single-trace contribution $G_{\Delta}(z)$ as well as an infinite tower of double-trace contributions, whose coefficients are computed precisely by the basis functionals. The advantage of this presentation is that there is a constructive way to compute $P^{\pm}_{\Delta}(z)$ without knowing the integral kernels defining the individual functionals. Indeed, $P^{\pm}_{\Delta}(z)$ are computed by sums of appropriate exchange Witten diagrams in $AdS_2$ in the s-, t- and u-channel with fermionic external legs and exchange dimension $\Delta$. The functional actions can then be read off by expanding $P^{\pm}_{\Delta}(z)$ in conformal blocks.
+
+Finally, note that equations \eqref{eq:completeness} are equivalent to saying that $P_{\Delta}^{+}(z)$ and $P_{\Delta}^{-}(z)$ are respectively antisymmetric and symmetric under crossing
+\ba
+&z^{-2\Df}P_{\Delta}^{+}(z) + (1-z)^{-2\Df}P_{\Delta}^{+}(1-z) = 0\\
+&z^{-2\Df}P_{\Delta}^{-}(z) - (1-z)^{-2\Df}P_{\Delta}^{-}(1-z) = 0\,.
+\ea
+
+\subsection{A complete set for the $U(1)^c$ problem}
+It is relatively straightforward to adjust the above discussion to the context of the modular bootstrap. We will focus on the modular bootstrap with $U(1)^c$ characters. In order to emphasize the connection to the sphere-packing literature, we will set $c=d/2$ and $\Delta=r^2/2$, where $d$ is the dimension of space and $r$ is the distance in $\mathbb{R}^{d}$. We start by defining the analogue of the functions\footnote{We change notation slightly with respect to \eqref{defF} and label the $\Phi(\tau)$ functions by $r$ rather than by $\Delta=r^2/2$.} $F^{\pm}_{\Delta}(z)$
+\ba
+\Phi^{+}_{r}(\tau) &= \frac{e^{i \pi r^2 \tau}}{\eta(\tau)^d} + \frac{e^{-i\pi\,r^2/\tau}}{\eta(-1/\tau)^d}\,,\\
+\Phi^{-}_{r}(\tau) &= \frac{e^{i\pi r^2 \tau}}{\eta(\tau)^d} - \frac{e^{-i\pi\,r^2/\tau}}{\eta(-1/\tau)^d}\,.
+\ea
+Note that $\Phi^{+}_{|x|}(\tau)$ and $\Phi^{-}_{|x|}(\tau)$ are respectively even and odd under the $d$-dimensional Fourier transform in $x$. Recall from \eqref{eq:gFullExpansion1} that the characters can be expanded in the $sl(2,\mathbb{R})$ blocks
+\be
+\nu_{\frac{d}{2}}(\tau)\frac{e^{i \pi r^2 \tau}}{\eta(\tau)^d} = \sum\limits_{j=0}^{\infty}s_j(d,r)\lambda(\tau)^{-\frac{d}{8}} G_{r^2+2j}(\lambda(\tau))\,,
+\label{eq:decompositionChar}
+\ee
+where $\nu_{c}(\tau)\equiv\left[2^8\lambda(\tau)(1-\lambda(\tau))\right]^{-\frac{c}{12}}$ and $s_j(d,r)$ are computable rational functions. It follows that $\Phi^{\pm}_{r}(\tau)$ can be expanded in $F^{\pm}_{\Delta}(\lambda(\tau))$
+\ba
+\nu_{\frac{d}{2}}(\tau)\Phi^{+}_{r}(\tau) &=
+\sum\limits_{j=0}^{\infty}s_j(d,r) F^{+}_{r^2+2j}(\lambda(\tau))\\
+\nu_{\frac{d}{2}}(\tau)\Phi^{-}_{r}(\tau) &=
+\sum\limits_{j=0}^{\infty}s_j(d,r) F^{-}_{r^2+2j}(\lambda(\tau))\,.
+\label{eq:changeOfBasisF}
+\ea
+Recall that $F^{\pm}_{\Delta_n}(z)$ and $\partial_{\Delta}F^{\pm}_{\Delta_n}(z)$ form a basis for the space of functions of $z$. Equations \eqref{eq:changeOfBasisF} then give a change of basis to $\Phi^{\pm}_{r_n}(\tau)$ and $\partial_{r}\Phi^{\pm}_{r_n}(\tau)$, where $r_n$ is the set of radii given by
+\be
+r^2_n = \Delta_n = \frac{d}{8}+2n+1\quad\textrm{for}\quad n\in\mathbb{N}\,,
+\label{eq:radii}
+\ee
+where we used $\Df=d/16$. Explicitly, we find
+\ba
+\Phi^{\pm}_{r_n}(\tau) &=
+\nu_{\frac{d}{2}}(\tau)^{-1}\sum\limits_{j=0}^{\infty}s_j(d,r_n) F^{\pm}_{\Delta_{n+j}}(\lambda(\tau))\\
+\partial_r\Phi^{\pm}_{r_n}(\tau) &=
+\nu_{\frac{d}{2}}(\tau)^{-1}\sum\limits_{j=0}^{\infty}\left[\partial_r s_j(d,r_n) F^{\pm}_{\Delta_{n+j}}(\lambda(\tau))+
+2r_n s_j(d,r_n) \partial_{\Delta}F^{\pm}_{\Delta_{n+j}}(\lambda(\tau))
+\right]\,.
+\label{eq:PhiFromF}
+\ea
+Analogously to the previous section, we can now define a set of linear functionals $A^{\pm}_n$ and $B^{\pm}_n$ as the dual basis of $\Phi^{\pm}_{r_n}(\tau)$ and $\partial_{r}\Phi^{\pm}_{r_n}(\tau)$. Thus $A^{+}_n$ and $B^{+}_n$ act on functions $\tau$ satisfying $\mathcal{F}(\tau) = \mathcal{F}(-1/\tau)$ and $A^{-}_n$ and $B^{-}_n$ act on functions satisfying $\mathcal{F}(\tau) = -\mathcal{F}(-1/\tau)$, and we have
+\ba
+A^{+}_n[\Phi^{+}_{r_m}] &= \delta_{m n}\qquad A^{+}_n[\partial_{r}\Phi^{+}_{r_m}] = 0\\
+B^{+}_n[\Phi^{+}_{r_m}] &= 0\qquad\quad\, B^{+}_n[\partial_{r}\Phi^{+}_{r_m}] = \delta_{m n}
+\label{eq:dualityPlus}
+\ea
+and
+\ba
+A^{-}_n[\Phi^{}_{r_m}] &= \delta_{m n}\qquad A^{-}_n[\partial_{r}\Phi^{-}_{r_m}] = 0\\
+B^{-}_n[\Phi^{-}_{r_m}] &= 0\qquad\quad\, B^{-}_n[\partial_{r}\Phi^{-}_{r_m}] = \delta_{m n}\,.
+\label{eq:dualityMinus}
+\ea
+It follows from \eqref{eq:PhiFromF} that $A^{\pm}_n$ and $B^{\pm}_n$ are \emph{finite} linear combinations of the $sl(2,\mathbb{R})$ functionals $\alpha^{\pm}_n$ and $\beta^{\pm}_n$.\footnote{Here and in the following, we will use the tacit convention that when $\alpha^{\pm}_n$ and $\beta^{\pm}_n$ act on a function of $\tau$, we first need to multiply the function by the conversion factor $\nu_{\frac{d}{2}}(\tau)$ and then act with the functional.} More precisely, $B_n^{+}$ is a computable linear combination of $\beta_m^{+}$ with $0\leq m\leq n$ and $A_n^{+}$ is a linear combination of $\alpha_m^{+}$ and $\beta_m^{+}$ with $0\leq m\leq n$ (and similarly for $A_n^{-}$, $B_n^{-}$).
+
+Analogously to \eqref{eq:completeness}, we can expand $\Phi^{\pm}_{r}(\tau)$ for general $r$ in the basis as follows
+\ba
+\Phi^{+}_{r}(\tau) &= \sum\limits_{n=0}^{\infty}
+\left[A^{+}_n[\Phi^{+}_{r}] \Phi^{+}_{r_n}(\tau) + B^{+}_n[\Phi^{+}_{r}] \partial_{r}\Phi^{+}_{r_n}(\tau)\right]\\
+\Phi^{-}_{r}(\tau) &= \sum\limits_{n=0}^{\infty}
+\left[A^{-}_n[\Phi^{-}_{r}] \Phi^{-}_{r_n}(\tau) + B^{-}_n[\Phi^{-}_{r}] \partial_{r}\Phi^{-}_{r_n}(\tau)\right]\,.
+\label{eq:completeness2}
+\ea
+Again by analogy with \eqref{eq:polyakovP}, we can define the Polyakov blocks for the $U(1)^{\frac{d}{2}}$ problem as the generating functions for the functional actions
+\ba
+\Pi^{+}_{r}(\tau) &= e^{i\pi r^2\tau} - \sum\limits_{n=0}^{\infty}
+\left[A^{+}_n[\Phi^{+}_{r}] e^{i\pi r_n^2\tau} +2\pi i r_n\tau B^{+}_n[\Phi^{+}_{r}] e^{i\pi r_n^2\tau}\right]\\
+\Pi^{-}_{r}(\tau) &= e^{i\pi r^2\tau} - \sum\limits_{n=0}^{\infty}
+\left[A^{-}_n[\Phi^{-}_{r}] e^{i\pi r_n^2\tau} +2\pi i r_n\tau B^{-}_n[\Phi^{-}_{r}] e^{i\pi r_n^2\tau}\right]\,.
+\label{eq:polyakovPI}
+\ea
+It follows from the completeness of the two functional bases that the Polyakov blocks for $U(1)^\frac{d}{2}$ can be decomposed into the Polyakov blocks for $sl(2,\mathbb{R})$ with exactly the same terms and coefficients that appear in the decomposition of $U(1)^{\frac{d}{2}}$ characters into conformal blocks, i.e. \eqref{eq:decompositionChar}
+\be
+\Pi^{\pm}_{r}(\tau) = \eta(\tau)^{d}\lambda(\tau)^{-\frac{d}{8}}\nu_{\frac{d}{2}}(\tau)^{-1}\sum\limits_{j=0}^{\infty}s_j(d,r) P^{\pm}_{r^2+2j}(\lambda(\tau))\,.
+\ee
+In particular, $\Pi^{\pm}_{r}(\tau)$ is still computed by exchange Witten diagrams in $AdS_2$, where the usual bulk to bulk propagator is replaced with an exchange of infinitely many particles of dimensions $r^2+2j$. Note that equations \eqref{eq:completeness2} are equivalent to
+\ba
+&\Pi^{+}_{r}(\tau) + (-i\tau)^{-\frac{d}{2}}\Pi^{+}_{r}(-1/\tau) = 0\\
+&\Pi^{-}_{r}(\tau) - (-i\tau)^{-\frac{d}{2}}\Pi^{-}_{r}(-1/\tau) = 0\,.
+\ea
+
+
+\subsection{Fourier interpolation in any $d$}
+The functionals $A^{\pm}_n$ and $B^{\pm}_n$ can be used to generalize the Fourier interpolation formula of \cite{InterpolationMath} to any $d$. It will be convenient to introduce shorthand notation for the actions of the basis functionals on the functions $\Phi^{\pm}_{r}(\tau)$ for general $r$
+\ba
+a^{+}_n(r) &= A^{+}_n[\Phi^{+}_{r}]\qquad b^{+}_n(r) = B^{+}_n[\Phi^{+}_{r}]\\
+a^{-}_n(r) &= A^{-}_n[\Phi^{-}_{r}]\qquad b^{-}_n(r) = B^{-}_n[\Phi^{-}_{r}]\,.
+\ea
+$a^{\pm}_n(x)$ and $b^{\pm}_n(x)$ are radial Schwartz functions on $\mathbb{R}^d$. Here and in the following $a^{\pm}_n(x)$, $b^{\pm}_n(x)$ really means $a^{\pm}_n(|x|)$ and $b^{\pm}_n(|x|)$. $a^{+}_n(x)$ and $b^{+}_n(x)$ are even under the Fourier transform in $\mathbb{R}^d$, while $a^{-}_n(x)$ and $b^{-}_n(x)$ are Fourier-odd. Equations \eqref{eq:dualityPlus} and \eqref{eq:dualityMinus} translate into a specific structure of double zeros of the functions $a^{\pm}_n(r)$, $b^{\pm}_n(r)$ on the radii $r_m=\frac{d}{8}+2m+1$. Let us also introduce the functions
+\ba
+a_n(r) &= \frac{a_n^+(r)+ a_n^-(r)}{2}\qquad b_n(r) = \frac{b_n^+(r)+ b_n^-(r)}{2}\\
+\widetilde{a}_n(r) &= \frac{a_n^+(r)- a_n^-(r)}{2}\qquad \widetilde{b}_n(r) = \frac{b_n^+(r)- b_n^-(r)}{2}\,.
+\ea
+These functions have the following structure of double zeros
+\ba
+a_n(r_m) &= \delta_{m n} \qquad a'_n(r_m) = 0\\
+b_n(r_m) &= 0 \qquad\quad\; b'_n(r_m) = \delta_{m n}\\
+\widetilde{a}_n(r_m) &= 0 \qquad\quad\;  \widetilde{a}'_n(r_m) = 0\\
+\widetilde{b}_n(r_m) &= 0 \qquad\quad\;  \widetilde{b}'_n(r_m) = 0\,
+\ea
+where the prime denotes the radial derivative. Furthermore, $\widetilde{a}_n(x)$ and $\widetilde{b}_n(x)$ are the Fourier transforms of $a_n(x)$ and $b_n(x)$ respectively.
+
+The key observation is that by taking the average of the two lines in \eqref{eq:completeness2}, we can write $e^{i\pi r^2\tau}$ for an arbitrary $r$ and $\tau$ as the linear combination
+\ba
+e^{i\pi r^2\tau} &=\sum\limits_{n=0}^{\infty}a_n(r)e^{i\pi r_n^2\tau} +
+2\pi i \tau \sum\limits_{n=0}^{\infty}r_nb_n(r)e^{i\pi r_n^2\tau}+\\
+&+\sum\limits_{n=0}^{\infty}\widetilde{a}_n(r)\frac{e^{-i\pi r_n^2/\tau}}{(-i\tau)^{\frac{d}{2}}}-
+\frac{2\pi i}{\tau} \sum\limits_{n=0}^{\infty}r_n\widetilde{b}_n(r)\frac{e^{-i\pi r_n^2/\tau}}{(-i\tau)^{\frac{d}{2}}}\,.
+\label{eq:EXPansion}
+\ea
+Consider now a linear functional $\omega$ acting on holomorphic functions of $\tau$ in the upper half-plane. Set
+\be
+f(x) = \omega[e^{i\pi x^2\tau}]\,.
+\ee
+$f(x)$ is a radial function on $\mathbb{R}^{d}$ and (under a suitable restriction on $\omega$) is in the Schwartz space.\footnote{For example, if $\omega$ is a finite linear combination of derivatives at $\tau=i$, then $f(x)$ is a Schwartz function.} Furthermore, every radial Schwartz function on $\mathbb{R}^d$ arises in this way from some $\omega$. Let us apply $\omega$ to \eqref{eq:EXPansion}. If $f(x)$ is Schwartz then $\omega$ can be chosen such that it commutes with the infinite sums on the RHS. We find
+\ba
+f(x) &=\sum\limits_{n=0}^{\infty}f(r_n)a_n(x) +
+\sum\limits_{n=0}^{\infty}f'(r_n)b_n(x)+\\
+&+\sum\limits_{n=0}^{\infty}\widehat{f}(r_n)\widetilde{a}_n(x)+
+\sum\limits_{n=0}^{\infty}\widehat{f}'(r_n)\widetilde{b}_n(x)\,,
+\ea
+where $\widehat{f}(x)$ is the Fourier transform of $f(x)$. This is the Fourier interpolation theorem, proven rigorously in \cite{InterpolationMath} for $d=8$ and $d=24$. The theorem reconstructs an arbitrary radial Schwartz function $f(x)$ from the values $f(r_n)$, $f'(r_n)$, $\widehat{f}(r_n)$ and $\widehat{f}'(r_n)$ using the interpolating functions $a_n(x)$, $b_n(x)$, $\widetilde{a}_n(x)$ and $\widetilde{b}_n(x)$. Furthermore, the existence of the individual interpolating functions shows that there is no universal linear relation among $f(r_n)$, $f'(r_n)$, $\widehat{f}(r_n)$ and $\widehat{f}'(r_n)$ valid for all radial Schwartz functions.
+
+We sketched how to generalize the theorem to arbitrary $d$. One of the main remaining technical challenges is a more explicit construction of the interpolating functions. As mentioned after equation \eqref{eq:polyakovPI}, the interpolating functions in any $d$ are in principle computed by infinite sums of exchange Witten diagrams in $AdS_2$. It will be important to study and simplify this prescription further, and fill in the remaining details of our sketch.
+
+
+

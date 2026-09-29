@@ -1,0 +1,362 @@
+{
+  "arxiv_id_version": "2604.01275v3",
+  "source_url": "https://arxiv.org/src/2604.01275v3",
+  "abstract_url": "https://arxiv.org/abs/2604.01275v3",
+  "retrieved_at": "2026-09-29T07:28:47.026967+00:00",
+  "archive": "source.tar.gz",
+  "archive_bytes": 1743673,
+  "archive_sha256": "18bc030f2dc9a70c060de30e54e5afe3a53ee78074e560e9100a5087fa0bc475",
+  "abstract_sha256": "dbed8c0ced8d4d84e070678be49e7a8e49708b3941ff2841a78a5e4706d5365e",
+  "citation_metadata": {
+    "citation_title": [
+      "Descending into the Modular Bootstrap"
+    ],
+    "citation_author": [
+      "Benjamin, Nathan",
+      "Fitzpatrick, A. Liam",
+      "Li, Wei",
+      "Thaler, Jesse"
+    ],
+    "citation_date": [
+      "2026/04/01"
+    ],
+    "citation_online_date": [
+      "2026/08/02"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2604.01275"
+    ],
+    "citation_arxiv_id": [
+      "2604.01275"
+    ],
+    "citation_abstract": [
+      "In this paper, we attempt to explore the landscape of two-dimensional conformal field theories (2d CFTs) by efficiently searching for numerical solutions to the modular bootstrap equation using machine-learning-style optimization. The torus partition function of a 2d CFT is fixed by the spectrum of its primary operators and its chiral algebra, which we take to be the Virasoro algebra with $c>1$. We translate the requirement that this partition function is modular invariant into a loss function, which we then minimize to identify possible primary spectra. Our approach involves two technical innovations that facilitate finding reliable candidate CFTs. The first is a strategy to estimate the uncertainty associated with truncating the spectrum to the lowest dimension operators. The second is the use of a new singular-value-based optimizer (Sven) that is more effective than gradient descent at navigating the hierarchical structure of the loss landscape. We numerically construct candidate truncated CFT partition functions with central charges between 1 and $\\frac{8}{7}$, a range devoid of known examples, and argue that these candidates likely come from a continuous space of modular bootstrap solutions. We also provide evidence for a more stringent constraint on the spectral gap near $c = 1$ than the existing bound of $\\Delta_{\\rm gap} \\le \\frac{c}{6} + \\frac{1}{3}$."
+    ]
+  },
+  "file": [
+    {
+      "path": "source/00README.json",
+      "bytes": 213,
+      "sha256": "d1f6b1a71c9accb812ec5121d1fff7910c025ca7bb201948bacdb40941bc14e5"
+    },
+    {
+      "path": "source/JHEP.bst",
+      "bytes": 21278,
+      "sha256": "1853d514619385d348c4936d88617d664c764c3c5350ee3d765c71c0d4ac94ec"
+    },
+    {
+      "path": "source/biblio.bib",
+      "bytes": 25147,
+      "sha256": "6ce45c2e5a81832b6547018b30b7c2f881f07946f762ddc244f68e3034be4f82"
+    },
+    {
+      "path": "source/jheppub.sty",
+      "bytes": 11794,
+      "sha256": "c4fed207fc31ea2fc1bb878ba959b1a94ef314252bfb9195b675e99252b0e9c5"
+    },
+    {
+      "path": "source/main.tex",
+      "bytes": 145913,
+      "sha256": "d25b2748b3e6dbdf88003d987357127e3371404a2820e1ed472d1d1459ba5d49"
+    },
+    {
+      "path": "source/plots/fbcb_spectrum_rsqrt1.pdf",
+      "bytes": 28471,
+      "sha256": "13e4dd673b844ef369a9d947c5f3d716e39baf4a6da90a2d4e21f046a4d97bf0"
+    },
+    {
+      "path": "source/plots/fbcb_spectrum_rsqrt2.pdf",
+      "bytes": 29127,
+      "sha256": "8d55687241d3128286bad2382252b115e0c65398a8c27db2c3038ef23751e46b"
+    },
+    {
+      "path": "source/plots/fbcb_spectrum_rsqrt3.pdf",
+      "bytes": 29172,
+      "sha256": "2f003aa07c665fdc411669eb5b99fb008a9eb8f07f2ce9ace8038fa02ebf1799"
+    },
+    {
+      "path": "source/plots/fbcb_spectrum_rsqrt4.pdf",
+      "bytes": 29193,
+      "sha256": "c6fd5369d0c91e26623db5581ca09057f41f037dc3f58d440d3695baa633510f"
+    },
+    {
+      "path": "source/plots/hunt_c105_sv16_ending_plot.pdf",
+      "bytes": 29991,
+      "sha256": "23284a06d9545f9948de486333a1c5c7e6aa6f4c37c4df703c04e2cf94898e40"
+    },
+    {
+      "path": "source/plots/hunt_c105_sv16_uncertainty.pdf",
+      "bytes": 30796,
+      "sha256": "652ada635d0cca5aadd045107a04977b400ff2e4566e04989f9d57e95204e5b1"
+    },
+    {
+      "path": "source/plots/hunt_c107_sv16_ending_plot.pdf",
+      "bytes": 30036,
+      "sha256": "c441ee1db24aae30f1b4e461dc6d91bf75ff6732eb05c76997d4f0ff62a649b5"
+    },
+    {
+      "path": "source/plots/hunt_c107_sv16_uncertainty.pdf",
+      "bytes": 30874,
+      "sha256": "01ba6bb4f613f5ee0ed0a37e3b7c80d4cd5547583475f1a84354f1cc7eb8b78e"
+    },
+    {
+      "path": "source/plots/hunt_c109_grad_ending_plot.pdf",
+      "bytes": 36454,
+      "sha256": "0c4a5325556f64fc00fae148b73a0a32afbc890dc74e015ced9fdf27a11b80be"
+    },
+    {
+      "path": "source/plots/hunt_c109_loss_vs_iter.pdf",
+      "bytes": 35159,
+      "sha256": "971d863fc66635a0fc4a04c901d2c3c08edef139eb806280dc3fc6f4613aafdf"
+    },
+    {
+      "path": "source/plots/hunt_c109_sv16_ending_plot.pdf",
+      "bytes": 30012,
+      "sha256": "79854a54c7699650b6e45ce7f3a54904675489632d56c8aa91b32ce223b4e2f1"
+    },
+    {
+      "path": "source/plots/hunt_c109_sv16_ending_plot_alt.pdf",
+      "bytes": 30613,
+      "sha256": "63040266f6d73f76333d3934121745bb3fb0993d6c3fd83b93621a68703eb79f"
+    },
+    {
+      "path": "source/plots/hunt_c109_sv16_starting_plot.pdf",
+      "bytes": 34717,
+      "sha256": "6289d343979c544529432c4bd9ef980e53f29e24297e30a3acab2381933eae9d"
+    },
+    {
+      "path": "source/plots/hunt_c109_sv16_uncertainty.pdf",
+      "bytes": 30881,
+      "sha256": "e2d5c7297af2d38275174d785f6909bc34a571ff4684ba7692d7f3b96ea11d16"
+    },
+    {
+      "path": "source/plots/hunt_c109_sv1_ending_plot.pdf",
+      "bytes": 36133,
+      "sha256": "3a305b6eda411dad247df502e4887c995fd450e23a96758a2c6d5fb2d366abe9"
+    },
+    {
+      "path": "source/plots/hunt_c109_sv2_ending_plot.pdf",
+      "bytes": 36128,
+      "sha256": "a017c202c1968fe37112fc25b21bbc4b1ad66517c7154c20496137825446bf7b"
+    },
+    {
+      "path": "source/plots/hunt_c109_sv4_ending_plot.pdf",
+      "bytes": 35243,
+      "sha256": "6489879dd875a6aa1f6baaf47a3b3943de2f32c93a085dad4ac27374519f06fa"
+    },
+    {
+      "path": "source/plots/hunt_c109_sv8_ending_plot.pdf",
+      "bytes": 34632,
+      "sha256": "bc2cb7a032e28caafb708c85a79416e9a0045e25cd6d7850ddcbca7609f0caf8"
+    },
+    {
+      "path": "source/plots/hunt_c111_sv16_ending_plot.pdf",
+      "bytes": 29545,
+      "sha256": "a206a6d9a40208bd7398dc34e7b9cfe3be21ef8f06ff04289eb9339aab0f1f9d"
+    },
+    {
+      "path": "source/plots/hunt_c111_sv16_uncertainty.pdf",
+      "bytes": 30893,
+      "sha256": "2f5f0b8d847108f0760b546df6eb30e82157bb9d5bd3ca5688d3a5655ce9132b"
+    },
+    {
+      "path": "source/plots/hunt_c113_sv16_ending_plot.pdf",
+      "bytes": 30306,
+      "sha256": "a4a4c36c390435c03cdd83cf8d01b01960dfd840d34bba7b818a0feaca1d44ab"
+    },
+    {
+      "path": "source/plots/hunt_c113_sv16_uncertainty.pdf",
+      "bytes": 31189,
+      "sha256": "6f6c58466d251f682d524a778075418bff7d4740da64df8bb5f7842d0436db84"
+    },
+    {
+      "path": "source/plots/hunt_m_vs_c_table.tex",
+      "bytes": 356,
+      "sha256": "ec2d4c07ad893933c0ab8e83ade0b19144f388564f9d92260dd5ce65a8fffa2e"
+    },
+    {
+      "path": "source/plots/hunt_m_vs_c_table_alpha.tex",
+      "bytes": 358,
+      "sha256": "9aa00540c74c2cd68f170d6687a265b93aa590cfc3a5d6b1c2b7a0411ce9ac7b"
+    },
+    {
+      "path": "source/plots/hunt_sv16_loss_vs_iter.pdf",
+      "bytes": 32438,
+      "sha256": "aaf4562cf44f4aba68585da45bb173f99caf2864f8add080d7e7b621e7f3a497"
+    },
+    {
+      "path": "source/plots/n1mm_cut_scan_improved.pdf",
+      "bytes": 26540,
+      "sha256": "4d233d5fbf5250ef3bc32468944380bdf39a9c3c7c24388eb7c9677017b2e844"
+    },
+    {
+      "path": "source/plots/n1mm_cut_scan_naive.pdf",
+      "bytes": 26171,
+      "sha256": "174d86e2c7041fc310c2c2a1dc9874c3e7f59c5a649b3df642ab4654339b46bb"
+    },
+    {
+      "path": "source/plots/n1mm_loss_histo_improved.pdf",
+      "bytes": 29897,
+      "sha256": "c842c7797e72ffc311732d194df1b7ca30c326a34a5f5a3986374f6a8cc18343"
+    },
+    {
+      "path": "source/plots/n1mm_loss_histo_naive.pdf",
+      "bytes": 28331,
+      "sha256": "ee96d1ffddbf5c339b3c6b3e0352fb2538843820111c15422c71121b3e55b4cb"
+    },
+    {
+      "path": "source/plots/n1mm_m_vs_r_table.tex",
+      "bytes": 338,
+      "sha256": "d10f9a84212d3e855516c6a2f3b7bf7cdc811f3e158e2ac8fe08d5a2cd7b75b9"
+    },
+    {
+      "path": "source/plots/n1mm_m_vs_r_table_alpha.tex",
+      "bytes": 351,
+      "sha256": "b29a236e0932d9cf3bd57680754828cce0d0cadd3ecd9502a0d0ccc1a42ce33b"
+    },
+    {
+      "path": "source/plots/n1mm_spectrum_m5.pdf",
+      "bytes": 31427,
+      "sha256": "a803cfc388685f6b64b368199fefe1e7423a0cf0d0802c404af92e116266d72e"
+    },
+    {
+      "path": "source/plots/n1mm_spectrum_m6.pdf",
+      "bytes": 33720,
+      "sha256": "7c4fd088542cde5c2ed62be0c0ff54181352fc737d694546c9db56fbc620395e"
+    },
+    {
+      "path": "source/plots/n1mm_spectrum_m7.pdf",
+      "bytes": 35077,
+      "sha256": "9349c037c343b646d30a4793a837d680c9c47029ebc48a56c798e2735d083f11"
+    },
+    {
+      "path": "source/plots/n1mm_spectrum_m8.pdf",
+      "bytes": 37774,
+      "sha256": "ed7bedb3013748899e1c1d977d5c2086e1db7f9ae5df26dbe0a16b52cd9f21b4"
+    },
+    {
+      "path": "source/plots/n1mm_spectrum_m9.pdf",
+      "bytes": 39911,
+      "sha256": "96e825bf72f0db2ec6ffdde48803d39a2e2fd06eb5f3a3ef612cc866683b218a"
+    },
+    {
+      "path": "source/plots/n1mm_tau2_scan_improved.pdf",
+      "bytes": 26708,
+      "sha256": "4940ad60f50af575c17dc9019aaa1c2a1f18ffaf2c50ccc43d6ca9f49daa897f"
+    },
+    {
+      "path": "source/plots/n1mm_tau2_scan_naive.pdf",
+      "bytes": 26304,
+      "sha256": "b09bd4ca4f523f25da6e93587133a92f9f65e9b1a7fc184f7ac7ef96a2bdf3ed"
+    },
+    {
+      "path": "source/plots/n1mm_uncertainty.pdf",
+      "bytes": 33753,
+      "sha256": "e7d53d6ed38bb97358539413bd01b7cd2a20f7a24c3207369284983bdbfa461e"
+    },
+    {
+      "path": "source/plots/summary_deltamax4_yesno_candidate_cfts.pdf",
+      "bytes": 45244,
+      "sha256": "1366ba1081b4fb3890547a8194c282c2cd27a28613f8445c84e1dd45492fb45a"
+    },
+    {
+      "path": "source/plots/summary_known_cfts.pdf",
+      "bytes": 28128,
+      "sha256": "0234b72d608fdeea077d9e9a70ab952a058f9142e60516d06f893cc213c0d649"
+    },
+    {
+      "path": "source/plots/survey_deltamax3.pdf",
+      "bytes": 31956,
+      "sha256": "78874877800ca4177549231d06398c1f616a0cb0ec2f04ae2e72e2f2526de317"
+    },
+    {
+      "path": "source/plots/survey_deltamax4_flexdegen.pdf",
+      "bytes": 32337,
+      "sha256": "f12592c2b54ae9e64269409426f3e850bef00cc4792623ebc78c29de40efdec3"
+    },
+    {
+      "path": "source/plots/survey_deltamax4_loss_distribution.pdf",
+      "bytes": 20403,
+      "sha256": "98db7c8cd9cd76588da8e9fa143a038b1d5f994f0a36fb9999addf973e46abaa"
+    },
+    {
+      "path": "source/plots/survey_deltamax4_no_candidate_cfts.pdf",
+      "bytes": 33853,
+      "sha256": "4a449dceb301d06912a12aff4f96dbf255a2afbd91db4769f2a53fc000917e68"
+    },
+    {
+      "path": "source/plots/survey_deltamax4_no_high_example.pdf",
+      "bytes": 29135,
+      "sha256": "e33ad25ac36cda7347a2b5cfe4ca4e20a1624c986cbc8bedc0db2c895331f541"
+    },
+    {
+      "path": "source/plots/survey_deltamax4_no_low_example.pdf",
+      "bytes": 30099,
+      "sha256": "fdfd872c68ea3c07e8c076674c3fd54f9bb343e9fcd1fd757e87ce7a3ec4ab53"
+    },
+    {
+      "path": "source/plots/survey_deltamax4_no_medium_example.pdf",
+      "bytes": 29571,
+      "sha256": "137acec398fe79ff1bd030ed15e63a01bc9d355415cfaa5f9811ab43da3751d5"
+    },
+    {
+      "path": "source/plots/survey_deltamax4_trunc3.pdf",
+      "bytes": 44477,
+      "sha256": "155fe112cb638ee2da71afcfcab12bf66edf3071480579b8ee6437008dc56bfa"
+    },
+    {
+      "path": "source/plots/survey_deltamax4_yes_candidate_cfts.pdf",
+      "bytes": 40304,
+      "sha256": "9e08f3e58ebe349b50a8f22ac4db2e2da6cf707e2d135b8a0e89a0093a3e697d"
+    },
+    {
+      "path": "source/plots/survey_deltamax4_yes_high_example.pdf",
+      "bytes": 29889,
+      "sha256": "d84cae7e7fcf2e451b43040414d9377d9b5b18fc82a3854631c1583b8281a1e3"
+    },
+    {
+      "path": "source/plots/survey_deltamax4_yes_low_example.pdf",
+      "bytes": 29756,
+      "sha256": "735b9d736d35e2dd8cec536e5358b185e55cf904599db473b5c6ab3b4170e578"
+    },
+    {
+      "path": "source/plots/survey_deltamax4_yes_medium_example.pdf",
+      "bytes": 30099,
+      "sha256": "fe5dce994b96f36c3afea8ab9d35780815227d62d3886d6bcb006da76e1ce1ac"
+    },
+    {
+      "path": "source/plots/survey_deltamax5.pdf",
+      "bytes": 29853,
+      "sha256": "7f86bde50f3e62de575f51375ef4686f220b7fdd94ab33b463ceb1b4212fdcf9"
+    },
+    {
+      "path": "source/plots/survey_deltamax5_trunc4.pdf",
+      "bytes": 29967,
+      "sha256": "06cf1c59afca12d1aff049168a76b53a812fba29b23ea84e8eb5874b70a5bada"
+    },
+    {
+      "path": "source/plots/survey_max4_sv16_c108_dg28_starting_plot.pdf",
+      "bytes": 35358,
+      "sha256": "642142795e98f236fa345a962ec4b6fa54224e76fc3fb6e0db0d0b422af02117"
+    },
+    {
+      "path": "source/plots/tau_coarse_deterministic.pdf",
+      "bytes": 47697,
+      "sha256": "bbf1e205d20ebc6513d40adda2bbc782f467cbf75b5dcfb8f860060e754a3da0"
+    },
+    {
+      "path": "source/plots/tau_fine_deterministic.pdf",
+      "bytes": 237692,
+      "sha256": "12bc76dc5a342065de646a3db40003598bad858e649198b67080e5411d2e2e57"
+    },
+    {
+      "path": "source/plots/tau_large_stochastic.pdf",
+      "bytes": 33113,
+      "sha256": "8a30c09840ac2dc02fb8e7f3bad34f2862beb20735ef5ce674e64dd12ecc68d3"
+    }
+  ],
+  "version_date": "2026-08-02",
+  "version_date_basis": "arXiv submission history; checked 2026-09-29",
+  "latest_checked_on": "2026-09-29",
+  "latest_version_observed": "2604.01275v3"
+}
