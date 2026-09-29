@@ -318,3 +318,74 @@ The nine proof batches leave κ₍*₎≥0.142351 conditional on P1–P4 and κ�
 The updated [result](../output/RESULT.md) also preserves the alternative angular-sign and atomic-cusp questions. No new infinite target, optimal κ, or endpoint attainment has been proved. The goal remains active. This continuation consists of the nine proof commits above and a separate result/log integration; no other research unit was modified.
 
 The [independent integration review](observation-geometry/integration-review.md) approved the mathematical summaries after correcting the extremal review attribution and making its thermal/support hypotheses explicit. The final read-only artifact audit covered the fixed nine-commit range: 69 additions in eight work directories, 157 local links across 39 handwritten Markdown files, and 56 SHA-256 declarations matching 30 distinct targets. All ten JSON files parsed strictly, and all six archived HTML hashes and byte counts passed. The archive contents were not reparsed during this final audit. Root separately checked the integrated document links and scoped Git whitespace before the final commit.
+
+
+## Atomic mass and finite continuation
+
+This continuation began from clean revision `83aa47b`. Root classified the preceding turn as verified progress, reread the entry and precise problem, and kept the research goal active. Existing agents continued in disjoint owned work directories; root performed the commits and canonical integration. The style-markdown skill was applied. No other research unit or repository instruction file was modified.
+
+The bounds remain κ₍*₎≥0.142351 conditional on P1–P4 and κ₍*₎≤0.402044 with the explicit published HMR positivity input. No new infinite target, optimal value, or endpoint attainment is proved.
+
+## Infinite chiral signature
+
+Root derived the [signature theorem](chiral-signature/REPORT.md), and the direct-primal-route agent independently reviewed it. The positive lightcone density and integer spin supply arbitrarily many occupied pairs in distinct fractional classes, with one coordinate below half the positive gap and the other arbitrarily large. The symmetric nonvacuum coefficient matrix therefore contains arbitrarily many independent blocks of negative determinant, proving infinite positive and negative index without a parity assumption. Positive Gram constructions and finite negative-index repairs cannot realize the target. This auxiliary form does not diagnose negative physical multiplicities. Commit: `e9a6179`.
+
+## Atomic critical boundary
+
+The central-charge-rigidity agent's [atomic boundary proof](atomic-cusp-boundary/REPORT.md) strengthens the earlier weighted critical criterion to a scale-by-scale necessary condition. A fixed-spin spectral-cluster estimate, exact thermally windowed Bessel identity, and Wiener atom formula imply positive critical Maass mass on every sufficiently large dyadic interval. Critical partial mass grows at least logarithmically, and the squared orbital boundary norm grows at least as the square of the boundary logarithm. In particular, finite unweighted critical mass forces an atomic scalar-free direction to vanish. The available Cardy upper bounds still allow this growth.
+
+Independent review checked the full window identity and quantitative argument, as well as a separate critical Sobolev proof. Root read both derivations and the source audit in full. The audit explains why unitary mixing, individual-eigenfunction wavefront results, and ordinary distributional boundaries do not automatically apply to the unrestricted infinite atomic series. Commit: `37ac2e2`.
+
+The separately reviewed [phase classification](atomic-cusp-boundary/phase.md) derives finite holomorphic rank from one exact energy phase. A unit coset forces the eta direction; a half-unit coset permits only eta or the radius-one circle theta, whose origin precludes positive gap. Both have scalar components. Root checked the subgroup, cusp-growth, and theta-section arguments. Arbitrary phase sets and arbitrary real energies remain outside the result. Commit: `8072ba2`.
+
+## Aperiodic completion obstruction
+
+The direct-primal-route agent's [aperiodic batch](aperiodic-modular-measure/README.md) proves that countably many movable chiral affine completions cannot cancel the actual mixed vacuum for a>2 under the stated factorwise absolute summability at one temperature below one. Their aggregate remains atomic, whereas the cancellation identity requires the continuous positive chiral vacuum transform. The perturbation-source assessment preserves the actual interpolation hypotheses and does not infer prescribed integer dual weights.
+
+The conditional circle-theta theorem handles the arithmetic radius family R,2R,3R,… without absolute radius summability, allowing arbitrary scalar replacement. A discrete all-temperature integral completion forces a periodic scalar momentum measure; bounded Fourier coefficients and Möbius inversion then force only finitely many radii. The square-root-radius variant remains conditional on an additional coefficient bound. Independent reviews and root full-proof review passed. Commit: `3fac98e`.
+
+## Linear angular resolution
+
+The convex-formulation agent's [linear angular theorem](growing-crossing/linear-angular.md) proves exact integer feasibility at warm height 1/2 for every fixed odd angular-count slope M/a<8, with κ≤1, the exact unit gap, anchor T=6, and strict canonical cap. Positive continuous-spin S-vacuum density gives positive periodized Fourier coefficients; an alternative energy window bounds even the small high-spin coefficients. The nonlinear energy correction remains exponentially small uniformly over the stated grids and every sufficiently large real a.
+
+The physical atom energy remains 4a, while the lower-bound Fourier window can be centered at 6a. These two energies have different roles. Independent review corrected an aliasing-sensitive upper estimate and distinguished the sufficient fixed-window rate from the true saddle rate. Root checked the full proof, exact anchor, parity, and contraction. No growing radial hierarchy or fixed-a infinite grid follows. Commit: `780bef6`.
+
+## Inherited jet and seed
+
+The uniform-crossing-control agent's [inherited-jet batch](inherited-jet/README.md) proves exact fixed-depth relocation and projected composition, an explicit degree commutator, and a weighted energy identity governed by the correction's boundary trace. One tracked earlier shell has subexponential degree cost at bounded displacement; its age cannot be reset during iteration.
+
+An actual positive third-jet vacuum-feasible source family at one fixed sufficiently large a undergoes the specified first-order floor projection and acquires a nonzero third residual. Preserving its exact thermal value and freezing the intermediate core restricts future repair delay to the square-root reserve scale; for the constructed normalization with γ=0, a delay of two already fails once the constructed family exists. The family is nonnested, and the frozen intermediate core may be continuous. Under a shared upper cap alone the exclusion is weaker. Root independently checked the finite-jet proof's full-rank ten-energy premise and the explicit delayed-capacity estimates.
+
+The seed audit proves a total Cardy reserve ceiling and requires any hypothesized critical reserve lower envelope to vanish at the chiral purity edge. It preserves the distinction between a conditional positive shifted shell in the signed upstream initialization and a globally positive modular seed. Independent analytic and symbolic reviews passed; no all-stage positive iteration is established. Commit: `90b6e83`.
+
+## Correlated integer energy motion
+
+The infinite-primal-mechanism agent's [motion certificate](correlated-integerization/README.md) proves that every one of 2¹⁴⁷ parity-tied floor-or-ceiling patterns of the saved real tail admits a unique nearby exact integer root for all 147 samples. The retained prefix is the nine-row prefix through 24, not the separately extended cutoff-25 prefix. A common exact dyadic cube has radius about 10⁻¹⁴⁵; all-root thermal transport is below 0.013955 and cap slack exceeds 5.8673×10¹³⁹. Every root still fails the fixed holdout by more than 9.6349×10⁷³.
+
+The independent direct-primal-route reviewer replayed at 2560 bits and then substituted independently implemented complex kernels, separately expanding signed spins. Root read the proof and validator, replayed at 2048 bits, and reproduced every mathematical JSON field and CSV byte, excluding runtime only. The certificate distinguishes the exact uniqueness cube from its coarse displayed CSV enclosure. Local attributes preserve certificate-bound CRLF bytes. The companion independently reviewed cell theorem excludes retained sign-definite finite-order quadrature errors as an exact or all-accuracy mechanism; it does not exclude signed crossing corrections. Commit: `421ca71`.
+
+## Moving vacuum and repair cost
+
+The upper-bound-audit agent's [angular batch](angular-vacuum-sign/README.md) constructs a Gaussian family at t=AT with favorable complete vacuum and proved absolute spectral swapping. Its spin-one gap coefficient remains negative of order A⁻¹. A uniform vacuum-cost estimate excludes every finite-cost positive mixture of the studied moving endpoint family as a repair, including infinite charge-dependent mixtures. The separate two-endpoint theorem controls arbitrarily close signed parameters in its stated regime.
+
+The continuum seed argument gives automatic favorable vacuum for its regular nonzero separately even nonnegative seeds. Every finite positive periodic mixture fails a fixed-spin tail. An infinite Poisson family repairs fixed spins but fails a moving spin and lacks a proved swapping bound; an infinite heat family supplies swapping under σt>4πA but still fails at spin of order E¹⁄⁴. The certified degree-19 radial example at A=10 is a finite-charge benchmark only.
+
+Root read all analytic notes and reviews. A separate central-charge-rigidity audit replayed all four README commands successfully, including exact rational half-line root counting and 384-bit vacuum evaluation. Its three README scope clarifications were incorporated and reread before commit. The numerical checks supplement the global proofs. Commit: `a90a63d`.
+
+
+## Nested finite prefix sequence
+
+The adaptive-crossing agent's [bounded sequence](prefix-sequence/README.md) preserves the cutoff-25 prefix and extends through cutoffs 26, 27, and 28, with respectively 148, 149, and 150 exact full crossing samples. The integer prefixes have 15, 21, and 28 parity rows, and their positive real tails share one strict cap. The observed inherited-tail replacement cost grows from about 1.78×10⁻¹³ to 7.91×10⁻⁹ of the cap, while new-layer rounding is much cheaper. These are policy costs, not lower bounds on an optimal extension.
+
+The fourth chosen point still has a nonzero residual. Although HiGHS reported success, the selected 151-column system has exactly 58 negative coefficients at its unique exact solution. The floating diagnostic identifies amplification of discarded small matrix entries. A nearby rational phase-I dual has positive allowed generators both on the original grid and off it, so it is not a separator. Neither failure excludes another support or a continuum continuation of the frozen prefix.
+
+The compactness-review agent checked the entire proof and code, replayed the stages at 2304 bits, proved that the four pool choices are strict unique maxima, and independently rejected the dual at 1024 bits. Root read the final batch and replayed all three stages, the failed support, and the dual at their default precisions: five mathematical JSON records and seven generated CSV files matched exactly, apart from runtime metadata. The final validator enforces its own source hash, prior-state binding, selection containment, and prefix uniqueness. No inherited artifact was edited. Commit: `2f98db8`.
+
+## Integrated continuation result
+
+The nine proof commits sharpen both the constructive obligations and restricted exclusion routes. Actual finite rounding can have much cheaper energy preimages than an inverse-norm estimate suggests, and three more compatible prefix extensions are certified. The unresolved construction still requires control of inherited residuals and positive reserves through every accuracy at one fixed sufficiently large real a. The atomic route now has a proved dyadic critical-mass floor rather than an undecided unweighted endpoint. The angular route attains favorable vacuum with justified swapping, but still lacks global primary positivity outside the excluded repair families.
+
+The [updated result](../output/RESULT.md) retains the conditional lower bound 0.142351, the upper bound 0.402044, and unresolved optimal value and endpoint. No new infinite target or larger existence interval is claimed. The goal remains active. The [independent integration review](growing-crossing/integration-review.md) checks the final summaries and their scope; root incorporated corrections distinguishing primary and reduced eta normalizations, the old weighted counterexample from the new unweighted theorem, the finite-charge polynomial benchmark from an all-large-charge bound, the a>2 summable-completion hypothesis, and the specified reserve normalization in the two-unit delay example.
+
+
+The final independent read-only artifact audit passed for 91 files across the eight new work directories: 189 local links to 100 distinct targets, 95 SHA-256 bindings to 42 targets, 23 strictly parsed JSON records, 16 structurally checked CSV files, and syntax checks for 11 Python files, eight shell blocks, and one Wolfram source. No cache, unexpected output, control byte, broken link, or stale hash remained. Raw Git-blob comparison confirmed that all 488 prior files other than the intended RESULT/log updates were byte-identical to `83aa47b`. Root separately checked the canonical links and scoped Git whitespace. This continuation ends with nine proof commits and this separate integration commit; the research goal remains active.
