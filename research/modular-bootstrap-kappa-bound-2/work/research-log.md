@@ -48,11 +48,18 @@ Only named, finished files were staged; work in other research units was left un
 | `68fea67` | Twist literature audit and uniform thermal family estimate |
 | `e99616b` | Compactness, independent review, finite grid equivalence |
 | `46d4678` | Thermal escape and quantitative isolated-vacuum moment ceiling |
+| `8530bf6` | Integrated result and continuation record |
+| `d2f1c26` | Optional moment-depth side result; surrogate route closed |
+| `650d94e` | Explicit finite integer crossing candidates and interval-certified unsampled failure |
 
 ## Next investigation
 
 The actual κ interval and its asymptotic endpoint remain unresolved. All new structural theorems are independent of upstream P1–P4; none supplies a new actual infinite spectrum.
 
-The next direct test solves selected **full off-axis crossing evaluations**, with a pinned gap atom and integer spin, at fixed a=30 and 30.125 and κ=1/5. A delegated diagnostic under `work/direct-primal-numerics/` is exploring positive real-weight feasibility using Cardy-scaled columns and temperature-scaled rows. It must report the relaxation honestly: a restricted-grid failure is not an exclusion, and real weights or finitely many small residuals do not constitute the target integer spectrum. Its purpose is to test the actual crossing combinations after ruling out the stronger isolated-vacuum moment target.
+The direct test of selected **full off-axis crossing evaluations**, with a pinned gap atom and integer spin, succeeded at fixed a=30 and 30.125 and κ=1/5. The [numerical record](direct-primal-numerics/README.md) includes positive-real-weight discovery, 1250-digit refinement, actual integer rounding, exact CSV candidates, and 4096-bit Arb verification. Both candidates have 36 distinct signed-spin primary points. All 18 selected equations have absolute reduced residual below 10⁻¹⁸. At the unsampled point 1/2+6i/5, the same verifier proves residual larger than 10¹¹⁵ for both. This is strong finite-instance evidence accompanied by a certified failure of full modularity, not an existence claim for κ=1/5.
+
+Root read all three scripts and independently replayed the strengthened certificate after the exact 18-point manifest and unsampled failure check were added. The separate reviewer confirmed the pair convention, rational inputs, gap scalar, all integer multiplicities, and certificate scope. All numerical outputs and proofs have been persisted; no process remains running for this batch.
+
+The next step is to expand and control the **actual crossing** sample set at fixed a, particularly its unsampled off-axis failures, while keeping integer coefficients and absolute-error certificates. A bounded-grid LP failure alone would not exclude the full class. The proved finite-grid hierarchy supplies the exact mathematical standard; the current sparse search is not an implementation or solution of every stage of that hierarchy. Adaptive constraints, thermal tail bounds, and a uniform interpolation bound are concrete possibilities to investigate. Merely repeating the same fitted observations at higher precision no longer addresses the remaining obstacle.
 
 A successful new existence route must control every stage at each fixed sufficiently large a with one threshold depending only on κ, allow the invariant part of the primary transform to vary, retain the unit atom at κa, and meet the forced high-energy range. Closedness permits dense-a constructions; it does not repair a sparse central-charge sequence or nonuniform stage thresholds.

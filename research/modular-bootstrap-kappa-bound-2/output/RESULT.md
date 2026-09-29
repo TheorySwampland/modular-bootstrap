@@ -19,6 +19,17 @@ The [independent review](../work/compactness-review.md) found no gap in the limi
 
 The complementary [crossing-cone theorem](../work/convex-formulation/duality.md), with [independent review](../work/convex-formulation/review.md), proves that the positive-real-measure relaxation has a closed crossing image and a complete finite-evaluation separating-functional alternative. The integer crossing image is closed but genuinely nonconvex; its closed convex hull is exactly the relaxed cone. Linear inequalities therefore cannot detect the additional integrality obstruction. The same note proves that a nontrivial modular change between two positive-gap spectra requires infinitely many removals and additions by total multiplicity. Finite spectral surgery cannot adjust the exact gap while preserving full modularity.
 
+## Certified finite crossing witness
+
+The [direct primal calculation](../work/direct-primal-numerics/README.md) produced explicit finite integer candidates at \(\kappa=1/5\), \(a=30\) and \(a=241/8\). They have exact shifted gaps 6 and 241/40, positive integer multiplicities, integer spins, uncensored support, and exact T invariance. An [Arb verifier](../work/direct-primal-numerics/certify.py) evaluates the full saved integers and exact rational parameters, certifying absolute reduced S-crossing residual below \(10^{-18}\) at all 18 specified points, including off-axis points. [Independent review](../work/direct-primal-numerics/review.md) and root replay both confirmed the certificates.
+
+| a | Explicit integer data | Maximum absolute residual upper bound |
+| --- | --- | --- |
+| 30 | [CSV](../work/direct-primal-numerics/a-30_0-integer.csv), [certificate](../work/direct-primal-numerics/a-30_0-arb-certificate.json) | \(7.006\times10^{-19}\) |
+| 241/8 | [CSV](../work/direct-primal-numerics/a-30_125-integer.csv), [certificate](../work/direct-primal-numerics/a-30_125-arb-certificate.json) | \(6.695\times10^{-19}\) |
+
+The same verifier proves \(|R(1/2+6i/5)|>10^{115}\) for both candidates. They therefore fail full S invariance and are **not** elements of the target class. Positive real-weight LP discovery and 1250-digit refinement precede integer rounding, but the final finite-sample certificates depend only on the saved integer data and interval arithmetic. This is a concrete finite-stage result; it proves neither a new κ interval nor feasibility of every stage at either fixed a.
+
 ## Finite derivative barrier
 
 The [finite-jet theorem](../work/universal-obstruction/finite-jet-barrier.md) gives a sharp warning about that order of quantifiers. For every fixed derivative order N and every fixed \(0<\kappa<1\), finite spectra with exact gap κa, positive integer multiplicities, integer spins, uncensored support, and all S-crossing derivatives through order N equal to zero exist for every sufficiently large real a. The threshold may depend on N. These spectra fail full S invariance and are not target objects.
@@ -49,4 +60,4 @@ The [lightcone and rational-cusp audit](../work/universal-obstruction/literature
 
 ## Continuation
 
-The most direct new route is the fixed-a integer feasibility criterion. Its central requirement is uniform control as the full modular constraint set grows. The finite-jet theorem shows why excellent finite-order matches, including exact integer matches, cannot be extrapolated without that control. The moment ceiling rules out extending the stronger isolated-vacuum matching target. Further construction must solve the actual crossing combinations, permit the invariant part of the primary transform to change, and reach the energy ranges forced by the thermal escape estimate. The [research log](../work/research-log.md) records ownership and the commit sequence.
+The most direct new route is the fixed-a integer feasibility criterion. Its central requirement is uniform control as the full modular constraint set grows. The certified finite candidates show that selected full crossing equations can be matched with actual integer multiplicities beyond the inherited conditional κ endpoint, while their certified unsampled failure prevents extrapolation. Further work must grow and control the sample set, permit the invariant part of the primary transform to change, and reach the energy ranges forced by the thermal escape estimate. The moment ceiling rules out reverting to the stronger isolated-vacuum matching target. The [research log](../work/research-log.md) records ownership and the commit sequence.
