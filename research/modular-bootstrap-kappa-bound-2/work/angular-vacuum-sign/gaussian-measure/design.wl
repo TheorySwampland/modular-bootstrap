@@ -1,0 +1,49 @@
+(* Arbitrary-precision design only; sampled inequalities are not a certificate. *)
+ClearAll["Global`*"];
+argument=Rest[$ScriptCommandLine];
+charge=If[Length[argument]>=1,ToExpression[argument[[1]]],10];
+kappa=If[Length[argument]>=2,ToExpression[argument[[2]]],2/5];
+degree=If[Length[argument]>=3,ToExpression[argument[[3]]],49];
+Print["Entered design script: ",InputForm[{charge,kappa,degree}]];
+precision=90;
+order=Range[1,degree,2];
+variable=Array[b,Length[order]];
+vacuum=Table[
+    N[Sum[
+        {1,-2,1}[[j+1]]*Exp[-2*Pi*j]*LaguerreL[n,4*Pi*(j-2*charge)],
+        {j,0,2}
+    ],precision],
+    {n,order}
+];
+lower=8*Pi*charge*kappa;
+endpoint=Max[lower+40,8*degree];
+sample=N[Subdivide[lower,endpoint,400],precision];
+row[t_]:=Map[Function[n,LaguerreL[n,t]],order]/vacuum;
+normalize[r_]:=r/Max[Abs[r]];
+matrix=Map[Function[t,row[t]//normalize],sample];
+tail=Table[
+    Table[
+        If[order[[i]]>=j,(-1)^j*LaguerreL[order[[i]]-j,j,N[endpoint,precision]]/vacuum[[i]],0],
+        {i,Length[order]}
+    ]//normalize,
+    {j,0,degree}
+];
+matrix=Join[matrix,tail];
+constraint=Join[Thread[matrix.variable>=0],{Total[variable]==1}];
+Print["Starting ",InputForm[{charge,kappa,degree}]," with ",Length[matrix]," inequalities"];
+solution=TimeConstrained[
+    LinearOptimization[
+        0,constraint,variable,"PrimalMinimizerVector",
+        WorkingPrecision->80,Method->"Simplex",Tolerance->10^-55
+    ],50,$Aborted
+];
+If[VectorQ[solution,NumberQ],
+    dense=N[Subdivide[lower,endpoint,2000],precision];
+    minimum=Min[Map[Function[t,(row[t]//normalize).solution],dense]];
+    Print[InputForm[<|
+        "A"->charge,"Kappa"->kappa,"Degree"->degree,
+        "DenseMinimum"->minimum,"MaximumScaledCoefficient"->Max[Abs[solution]],
+        "LaguerreCoefficient"->solution/vacuum,"DesignOnly"->True
+    |>]],
+    Print["No candidate: ",InputForm[solution]]
+];

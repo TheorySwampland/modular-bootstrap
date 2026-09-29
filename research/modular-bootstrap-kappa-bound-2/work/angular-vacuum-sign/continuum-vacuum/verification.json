@@ -1,0 +1,210 @@
+{
+  "status": "PASS",
+  "precision_decimal_digits": 80,
+  "poisson_coefficient_identity_error_max": "4.2168792e-81",
+  "continuum_gaussian_integral_relative_error": "4.4489446e-80",
+  "positive_sine_square_vacuum": "2.79662846849e+15",
+  "poisson_diagnostic": [
+    {
+      "r": "0.2",
+      "t": "0.4",
+      "N": 30,
+      "E": "8645.06247851",
+      "moving_spin": 15,
+      "fixed_spin_action_over_asymptotic": "1.00323641939",
+      "moving_spin_action_over_positive_asymptotic": "-0.969878012484",
+      "absolute_series_tail_over_asymptotic": "2.5012e-139"
+    },
+    {
+      "r": "0.2",
+      "t": "0.4",
+      "N": 60,
+      "E": "69160.4998281",
+      "moving_spin": 30,
+      "fixed_spin_action_over_asymptotic": "1.00159423453",
+      "moving_spin_action_over_positive_asymptotic": "-0.984737332491",
+      "absolute_series_tail_over_asymptotic": "8.8997e-276"
+    },
+    {
+      "r": "0.2",
+      "t": "0.4",
+      "N": 120,
+      "E": "553283.998625",
+      "moving_spin": 60,
+      "fixed_spin_action_over_asymptotic": "1.00079118887",
+      "moving_spin_action_over_positive_asymptotic": "-0.992318374772",
+      "absolute_series_tail_over_asymptotic": "1.5886e-548"
+    },
+    {
+      "r": "0.5",
+      "t": "1.0",
+      "N": 30,
+      "E": "1489.29030103",
+      "moving_spin": 15,
+      "fixed_spin_action_over_asymptotic": "1.00949759927",
+      "moving_spin_action_over_positive_asymptotic": "-0.934130954988",
+      "absolute_series_tail_over_asymptotic": "2.6036e-61"
+    },
+    {
+      "r": "0.5",
+      "t": "1.0",
+      "N": 60,
+      "E": "11914.3224082",
+      "moving_spin": 30,
+      "fixed_spin_action_over_asymptotic": "1.00459182201",
+      "moving_spin_action_over_positive_asymptotic": "-0.965969360771",
+      "absolute_series_tail_over_asymptotic": "3.6738e-120"
+    },
+    {
+      "r": "0.5",
+      "t": "1.0",
+      "N": 120,
+      "E": "95314.5792659",
+      "moving_spin": 60,
+      "fixed_spin_action_over_asymptotic": "1.00225771746",
+      "moving_spin_action_over_positive_asymptotic": "-0.982713291295",
+      "absolute_series_tail_over_asymptotic": "1.0312e-237"
+    },
+    {
+      "r": "0.8",
+      "t": "2.0",
+      "N": 30,
+      "E": "239.722194672",
+      "moving_spin": 15,
+      "fixed_spin_action_over_asymptotic": "1.00903568769",
+      "moving_spin_action_over_positive_asymptotic": "-0.801340685022",
+      "absolute_series_tail_over_asymptotic": "1.0109e-34"
+    },
+    {
+      "r": "0.8",
+      "t": "2.0",
+      "N": 60,
+      "E": "1917.77755738",
+      "moving_spin": 30,
+      "fixed_spin_action_over_asymptotic": "1.00387623168",
+      "moving_spin_action_over_positive_asymptotic": "-0.890890823645",
+      "absolute_series_tail_over_asymptotic": "3.0885e-47"
+    },
+    {
+      "r": "0.8",
+      "t": "2.0",
+      "N": 120,
+      "E": "15342.220459",
+      "moving_spin": 60,
+      "fixed_spin_action_over_asymptotic": "1.001787901",
+      "moving_spin_action_over_positive_asymptotic": "-0.942868525873",
+      "absolute_series_tail_over_asymptotic": "3.8272e-78"
+    }
+  ],
+  "heat_diagnostic": [
+    {
+      "A": "1.0",
+      "t": "1.0",
+      "sigma": "20.0",
+      "N": 10,
+      "swapping_margin_sigma_t_minus_4piA": "7.43362938564",
+      "moving_spin": 5,
+      "E": "31830.9886184",
+      "fixed_spin_action_over_positive_tail": "1.0",
+      "moving_spin_action_over_positive_tail": "-0.967580857029",
+      "absolute_series_tail_over_positive_tail": "5.5575e-11796"
+    },
+    {
+      "A": "1.0",
+      "t": "1.0",
+      "sigma": "20.0",
+      "N": 20,
+      "swapping_margin_sigma_t_minus_4piA": "7.43362938564",
+      "moving_spin": 10,
+      "E": "509295.817894",
+      "fixed_spin_action_over_positive_tail": "1.0",
+      "moving_spin_action_over_positive_tail": "-0.99333148937",
+      "absolute_series_tail_over_positive_tail": "3.4471e-47929"
+    },
+    {
+      "A": "1.0",
+      "t": "1.0",
+      "sigma": "20.0",
+      "N": 40,
+      "swapping_margin_sigma_t_minus_4piA": "7.43362938564",
+      "moving_spin": 20,
+      "E": "8148733.08631",
+      "fixed_spin_action_over_positive_tail": "1.0",
+      "moving_spin_action_over_positive_tail": "-0.998434186375",
+      "absolute_series_tail_over_positive_tail": "3.0364e-193157"
+    },
+    {
+      "A": "2.0",
+      "t": "0.7",
+      "sigma": "40.0",
+      "N": 10,
+      "swapping_margin_sigma_t_minus_4piA": "2.86725877128",
+      "moving_spin": 5,
+      "E": "90945.6817668",
+      "fixed_spin_action_over_positive_tail": "1.0",
+      "moving_spin_action_over_positive_tail": "-0.956199554815",
+      "absolute_series_tail_over_positive_tail": "1.4624e-23585"
+    },
+    {
+      "A": "2.0",
+      "t": "0.7",
+      "sigma": "40.0",
+      "N": 20,
+      "swapping_margin_sigma_t_minus_4piA": "2.86725877128",
+      "moving_spin": 10,
+      "E": "1455130.90827",
+      "fixed_spin_action_over_positive_tail": "1.0",
+      "moving_spin_action_over_positive_tail": "-0.988538016292",
+      "absolute_series_tail_over_positive_tail": "1.735e-95850"
+    },
+    {
+      "A": "2.0",
+      "t": "0.7",
+      "sigma": "40.0",
+      "N": 40,
+      "swapping_margin_sigma_t_minus_4piA": "2.86725877128",
+      "moving_spin": 20,
+      "E": "23282094.5323",
+      "fixed_spin_action_over_positive_tail": "1.0",
+      "moving_spin_action_over_positive_tail": "-0.99735135669",
+      "absolute_series_tail_over_positive_tail": "8.0539e-386306"
+    },
+    {
+      "A": "5.0",
+      "t": "2.0",
+      "sigma": "40.0",
+      "N": 10,
+      "swapping_margin_sigma_t_minus_4piA": "17.1681469282",
+      "moving_spin": 5,
+      "E": "31830.9886184",
+      "fixed_spin_action_over_positive_tail": "1.0",
+      "moving_spin_action_over_positive_tail": "-0.992708874098",
+      "absolute_series_tail_over_positive_tail": "1.9091e-23640"
+    },
+    {
+      "A": "5.0",
+      "t": "2.0",
+      "sigma": "40.0",
+      "N": 20,
+      "swapping_margin_sigma_t_minus_4piA": "17.1681469282",
+      "moving_spin": 10,
+      "E": "509295.817894",
+      "fixed_spin_action_over_positive_tail": "1.0",
+      "moving_spin_action_over_positive_tail": "-0.999516282273",
+      "absolute_series_tail_over_positive_tail": "4.9367e-95909"
+    },
+    {
+      "A": "5.0",
+      "t": "2.0",
+      "sigma": "40.0",
+      "N": 40,
+      "swapping_margin_sigma_t_minus_4piA": "17.1681469282",
+      "moving_spin": 20,
+      "E": "8148733.08631",
+      "fixed_spin_action_over_positive_tail": "1.0",
+      "moving_spin_action_over_positive_tail": "-0.9999692606",
+      "absolute_series_tail_over_positive_tail": "1.0722e-386365"
+    }
+  ],
+  "scope": "Coefficient and normalization checks plus tail-controlled finite numerical diagnostics. The global negative-tail conclusions rely on the analytic proofs in REPORT.md and heat-seed.md; no modular spectrum or new gap certificate is constructed."
+}

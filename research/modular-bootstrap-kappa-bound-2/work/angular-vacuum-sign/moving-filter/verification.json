@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "precision_decimal_digits": 60,
+  "symbolic_check_count": 3,
+  "vacuum_window_rational_check": "PASS for A>=4",
+  "density_laplace_check": [
+    {
+      "A": "1.0",
+      "u": "5.0",
+      "D_relative_error": "9.334522917e-61",
+      "C_relative_error": "1.555753819e-61"
+    },
+    {
+      "A": "1.5",
+      "u": "7.0",
+      "D_relative_error": "1.400178438e-60",
+      "C_relative_error": "3.111507639e-61"
+    }
+  ],
+  "fixed_spin_kernel_check": [
+    {
+      "E": 10000,
+      "spin": 1,
+      "cusp_asymptotic_ratio": "0.921422681997835534",
+      "ordinary_asymptotic_ratio": "0.442442129538217442",
+      "ordinary_over_cusp": "4.95800755866953172e-137",
+      "complete_kernel_sign": "negative: -I4-I1/2"
+    },
+    {
+      "E": 1000000,
+      "spin": 1,
+      "cusp_asymptotic_ratio": "0.991987339047398485",
+      "ordinary_asymptotic_ratio": "0.938514527339912822",
+      "ordinary_over_cusp": "1.12493135498471083e-1364",
+      "complete_kernel_sign": "negative: -I4-I1/2"
+    },
+    {
+      "E": 100000000,
+      "spin": 1,
+      "cusp_asymptotic_ratio": "0.999197165456303099",
+      "ordinary_asymptotic_ratio": "0.993791509423241063",
+      "ordinary_over_cusp": "4.84898302433246516e-13644",
+      "complete_kernel_sign": "negative: -I4-I1/2"
+    }
+  ],
+  "logarithmic_singularity_check": [
+    {
+      "j": "0.00001",
+      "K0_plus_log": "0.115931515974133873"
+    },
+    {
+      "j": "0.000000000000001",
+      "K0_plus_log": "0.115931515658412449"
+    },
+    {
+      "j": "1.0e-30",
+      "K0_plus_log": "0.115931515658412449"
+    }
+  ],
+  "scope": "Numerical normalization checks; the analytic proof establishes exact swapping threshold, positive vacuum inside its stated window, and all-gap negative tail."
+}

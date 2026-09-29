@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "precision_decimal_digits": 70,
+  "exact_uniform_vacuum_margin": "671088637/34359738368",
+  "parameters": {
+    "T": "100.0",
+    "s": "1.0",
+    "kappa": "0.4"
+  },
+  "absolute_swapping_inequality": "1 < 100/32",
+  "density_mass_error": "0.0",
+  "null_spin_one_error": "5.1226811e-76",
+  "vacuum_limit": "-0.0765431204025151580223551",
+  "gap_spin_one_limit": "-0.0374234447996916761561344",
+  "sample": [
+    {
+      "A": "10.0",
+      "A_times_vacuum": "-0.07568924249363428984864",
+      "vacuum_ratio_to_limit": "0.9888444852471312328248",
+      "A_times_gap_spin_one": "-0.037423382704676697433441",
+      "primary_ratio_to_limit": "0.999998340745612514156337"
+    },
+    {
+      "A": "100.0",
+      "A_times_vacuum": "-0.0764665539258417743078486",
+      "vacuum_ratio_to_limit": "0.998999694861265836387146",
+      "A_times_gap_spin_one": "-0.0374234441798416676561433",
+      "primary_ratio_to_limit": "0.999999983436853239520647"
+    },
+    {
+      "A": "1000.0",
+      "A_times_vacuum": "-0.076535555646872852648833",
+      "vacuum_ratio_to_limit": "0.999901170012373093683206",
+      "A_times_gap_spin_one": "-0.0374234447934932860886496",
+      "primary_ratio_to_limit": "0.999999999834371472197133"
+    }
+  ],
+  "scope": "Exact rational bound and numerical normalization diagnostics; the report proves the global statements."
+}
