@@ -1,0 +1,21 @@
+{
+  "scope": "Necessary bulk-floor bound and explicit cap-free propagation constants. No feasibility or full modular spectrum is certified.",
+  "precision_bits": 512,
+  "a": "30",
+  "gap": "6",
+  "thermal_s": "4/5",
+  "cap_anchor": "5/4",
+  "local_thermal_point": "9/8",
+  "absolute_residual_tolerance": "1",
+  "anchor_q_interval": "[5.361393731853417072206792047485562417209913672915313143e-8 +/- 3.27e-64]",
+  "thermal_cap_interval": "[2.659495868260263362578351068206773590982753477499766345e+102 +/- 1.66e+47]",
+  "bulk_floor_upper_bound_interval": "[42.37780724082279683380068313527143866811306214531669652 +/- 4.32e-54]",
+  "bulk_floor_strictly_below_42_378": true,
+  "gap_pin_absolute_contribution_interval": "[2.636388452942018649873071812166162162997304096180535426e-15 +/- 3.83e-70]",
+  "gap_pin_vacuum_relative_contribution_interval": "[1.998798985006382716885428068507608047964890964762718837e-107 +/- 4.10e-162]",
+  "strip_half_width": "2",
+  "log_thermal_half_width": "log(9/8)",
+  "propagation_theta_interval": "[0.01004576711089151094433002134406702430619240505176428675 +/- 1.50e-57]",
+  "cutoff_coefficient_of_log_inverse_error_interval": "[0.0002185743304226623457311569415350915095697956627701573589 +/- 2.85e-60]",
+  "script_sha256": "87c0c45cc00cb007642245a949ccb8b9ccd603c61315d292024c91001a4a1352"
+}
