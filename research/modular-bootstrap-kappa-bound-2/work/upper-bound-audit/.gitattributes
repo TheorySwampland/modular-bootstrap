@@ -1,0 +1,3 @@
+# Archived primary sources retain their original bytes and manifest hashes.
+source/*.html -whitespace
+source/*.md -whitespace

@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "scope": "Exact geometry of result.cover.json; no analytic inequality",
+  "leaf_count": 4115,
+  "radial_strip_count": 256,
+  "angular_grid": 8192,
+  "disjoint_exact_partition": true,
+  "radial_domain": [
+    "1355/10000",
+    "137/1000"
+  ],
+  "angular_domain": [
+    "0",
+    "1"
+  ],
+  "cover_sha256": "a1cc1b888613cad1bd5f3e8f24777dcc3d0606f5a1a56be675c4f5c5c09e2b97",
+  "checker_sha256": "a110e579b1573e14347dc60b355121323553a953e33c107c5ca07ea1a3557dc2"
+}

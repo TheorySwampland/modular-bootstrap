@@ -1,0 +1,133 @@
+{
+  "upstream_revision": "cab0bd30072d431e98c73019602580531cd4713a",
+  "file": [
+    {
+      "file": "hmr-1905.01319v2.html",
+      "sha256": "9d1a71b916bef6ef6db6384f8247328c4b714b560fcaf81838d4acfb64f53745",
+      "bytes": 2184268,
+      "url": "https://arxiv.org/html/1905.01319v2",
+      "retrieved": "2026-09-29",
+      "method": "HTTPS curl"
+    },
+    {
+      "file": "round-14.md",
+      "sha256": "889a04c6ac97dd2f042ed4f59994e72261f68ac504e346ee9e54a114439db915",
+      "bytes": 14476,
+      "url": "https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-c/round-14.md",
+      "retrieved": "2026-09-29",
+      "method": "authenticated gh api contents, pinned ref; base64 decoded"
+    },
+    {
+      "file": "round-15.md",
+      "sha256": "90182e172363888483fea850fd46e0ce754960d9d67dd22be8dc702a382d7d0d",
+      "bytes": 15307,
+      "url": "https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-c/round-15.md",
+      "retrieved": "2026-09-29",
+      "method": "authenticated gh api contents, pinned ref; base64 decoded"
+    },
+    {
+      "file": "round-16-checks.py",
+      "sha256": "f61b74d38f72bb015357cb87d7c24a0aacb5219ab0df5e1801b710e1570a81e8",
+      "bytes": 10042,
+      "url": "https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-c/round-16-checks.py",
+      "retrieved": "2026-09-29",
+      "method": "authenticated gh api contents, pinned ref; base64 decoded"
+    },
+    {
+      "file": "round-16.md",
+      "sha256": "9f043fc8fb616f879c1a986ff096e397fc2a136e400317f038bec5e33916c483",
+      "bytes": 16555,
+      "url": "https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-c/round-16.md",
+      "retrieved": "2026-09-29",
+      "method": "authenticated gh api contents, pinned ref; base64 decoded"
+    },
+    {
+      "file": "round-17-checks.py",
+      "sha256": "843940fc9f57dd88e021c1c58169e4309d04ef08ac5bf639542f3a76f4f76b5d",
+      "bytes": 12949,
+      "url": "https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-c/round-17-checks.py",
+      "retrieved": "2026-09-29",
+      "method": "authenticated gh api contents, pinned ref; base64 decoded"
+    },
+    {
+      "file": "round-17.md",
+      "sha256": "3efcd6345d9b3dc0e7585908ba4080d51add499c8b19293331f846a93e0882ce",
+      "bytes": 17772,
+      "url": "https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-c/round-17.md",
+      "retrieved": "2026-09-29",
+      "method": "authenticated gh api contents, pinned ref; base64 decoded"
+    },
+    {
+      "file": "round-18-checks.py",
+      "sha256": "f704a0148fddc9f3c7295adcc6c0ecc0f66086cd81e91ed8beb5b376ca83c2f8",
+      "bytes": 11521,
+      "url": "https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-c/round-18-checks.py",
+      "retrieved": "2026-09-29",
+      "method": "authenticated gh api contents, pinned ref; base64 decoded"
+    },
+    {
+      "file": "round-18.md",
+      "sha256": "90e01963140fabc58a17d976c6792ad5b289edba7af9cc4a30fbc07cd7ba66b3",
+      "bytes": 19165,
+      "url": "https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-c/round-18.md",
+      "retrieved": "2026-09-29",
+      "method": "authenticated gh api contents, pinned ref; base64 decoded"
+    },
+    {
+      "file": "round-19-checks.py",
+      "sha256": "90b3c20b46edca35c73686f3cac348d4cb987a52f0e7953e7255f3e0d818018e",
+      "bytes": 12567,
+      "url": "https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-c/round-19-checks.py",
+      "retrieved": "2026-09-29",
+      "method": "authenticated gh api contents, pinned ref; base64 decoded"
+    },
+    {
+      "file": "round-19.md",
+      "sha256": "b1efa4f7c8bd8b68de07d4f0c6c8d1f5a2ea27f6a4dec28f4e1834372d3d997e",
+      "bytes": 18052,
+      "url": "https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-c/round-19.md",
+      "retrieved": "2026-09-29",
+      "method": "authenticated gh api contents, pinned ref; base64 decoded"
+    },
+    {
+      "file": "round-20-checks.py",
+      "sha256": "b9e01bdc7ea2c19b06372b26f83642a1608b7db012addf5db7eb78e86ce1bf97",
+      "bytes": 11388,
+      "url": "https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-c/round-20-checks.py",
+      "retrieved": "2026-09-29",
+      "method": "authenticated gh api contents, pinned ref; base64 decoded"
+    },
+    {
+      "file": "round-20.md",
+      "sha256": "67db863cdd06817eb8b44dad51f1f256121421a9a6fe92b5d03300a597a2b8cf",
+      "bytes": 15710,
+      "url": "https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-c/round-20.md",
+      "retrieved": "2026-09-29",
+      "method": "authenticated gh api contents, pinned ref; base64 decoded"
+    },
+    {
+      "file": "round-21-checks.json",
+      "sha256": "fe72b2d49d17dd04cd6d94bf07a556d695de938edac64e3ee4cd3cf8c93ffe1f",
+      "bytes": 10654,
+      "provenance": "Actual local replay of pinned round-21-checks.py on 2026-09-29; not a downloaded upstream JSON",
+      "command": "uv run --with mpmath --with sympy python research/modular-bootstrap-kappa-bound-2/work/upper-bound-audit/source/round-21-checks.py",
+      "exit_code": 0
+    },
+    {
+      "file": "round-21-checks.py",
+      "sha256": "10f5811f9aa8a0e00ac4580ac38ca08d0dd07ac6577d4fb312a8893912570249",
+      "bytes": 10618,
+      "url": "https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-c/round-21-checks.py",
+      "retrieved": "2026-09-29",
+      "method": "authenticated gh api contents, pinned ref; base64 decoded"
+    },
+    {
+      "file": "round-21.md",
+      "sha256": "52df979a3b5528caef5e97b044b79638e4ac592a248c6e5eb08806b768a25b16",
+      "bytes": 15269,
+      "url": "https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-c/round-21.md",
+      "retrieved": "2026-09-29",
+      "method": "authenticated gh api contents, pinned ref; base64 decoded"
+    }
+  ]
+}

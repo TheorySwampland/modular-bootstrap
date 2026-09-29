@@ -1,0 +1,22 @@
+{
+  "complete": true,
+  "r_slab": 0,
+  "r_slabs": 1,
+  "precision": 160,
+  "cutoff": 48,
+  "cauchy_radius": "1/20",
+  "evaluated": 8229,
+  "passed": 4115,
+  "remaining": 0,
+  "maximum_upper": "[0.99971507702933793699076260973813122339334174760 +/- 2.93e-48]",
+  "max_depth": [
+    8,
+    13
+  ],
+  "cover_sha256": "a1cc1b888613cad1bd5f3e8f24777dcc3d0606f5a1a56be675c4f5c5c09e2b97",
+  "seconds": 1.4944673330028309,
+  "coefficient_sha256": "fa4dce0a6ade2d499765a52cda132fab60a6c3b4ed9cd17bedd66770a02b00c5",
+  "saved_cover_reverified": true,
+  "source_sha256": "a98c023a8722071359ba22fcb80065136bc043c54879aa8414a415a003fb7c0a",
+  "python_flint_version": "0.9.0"
+}

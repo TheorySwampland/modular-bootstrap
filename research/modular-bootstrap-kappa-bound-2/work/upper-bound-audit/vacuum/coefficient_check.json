@@ -1,0 +1,95 @@
+{
+  "complete": true,
+  "scope": "Exact E4, Delta and six W series through q^48 only",
+  "cutoff": 48,
+  "shape": [
+    [
+      21000,
+      6000,
+      11692
+    ],
+    [
+      21000,
+      16000,
+      231413
+    ],
+    [
+      23000,
+      2500,
+      121173
+    ],
+    [
+      23000,
+      6000,
+      46115
+    ],
+    [
+      23000,
+      10000,
+      197463
+    ],
+    [
+      25000,
+      2500,
+      57864
+    ]
+  ],
+  "coefficient_count": 294,
+  "checks": {
+    "shape_and_cutoff_match": true,
+    "e4_e6_identity_matches_delta_recurrence": true,
+    "e4_e6_identity_matches_delta_linear_product": true,
+    "w_sum_of_squares_matches_certificate": true
+  },
+  "checker_sha256": "ec6416286f0ac1de6c80f5322c54e2aaaa9ebb599e004c43ccd5dee3dc9d7efb",
+  "certificate_sha256": "a98c023a8722071359ba22fcb80065136bc043c54879aa8414a415a003fb7c0a",
+  "coefficient_sha256": "fa4dce0a6ade2d499765a52cda132fab60a6c3b4ed9cd17bedd66770a02b00c5",
+  "e4_sha256": "676aca556ab2585f4e55bed7f642380dbd3ddeebf47ee411e2c1b61f2669d0cc",
+  "e6_sha256": "4d8744f792bd1281450e160b85816c27134725ef10180ecfe99dbbeabd697cf9",
+  "delta_sha256": "66024e3245eff82f6c1d389de8c645dba4772bbd7c03a1117a4a7555a96ceda2",
+  "delta_first_11": [
+    0,
+    1,
+    -24,
+    252,
+    -1472,
+    4830,
+    -6048,
+    -16744,
+    84480,
+    -113643,
+    -115920
+  ],
+  "w_first_3": [
+    [
+      1,
+      -40560,
+      448644960
+    ],
+    [
+      1,
+      -40560,
+      668644960
+    ],
+    [
+      1,
+      -44560,
+      504110960
+    ],
+    [
+      1,
+      -44560,
+      533860960
+    ],
+    [
+      1,
+      -44560,
+      597860960
+    ],
+    [
+      1,
+      -48560,
+      597326960
+    ]
+  ]
+}
