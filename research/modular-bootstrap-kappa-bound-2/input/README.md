@@ -18,7 +18,7 @@
 | [构造报告](upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/report.md)；[proof map](upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/proof-map.md)；[障碍证明](upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/obstacle_barrier.md) | 当前条件性构造与方法上限的论证 |
 | [原始包](upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/)；[包清单](upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/archive-inventory.json) | 其余阶段与依赖材料 |
 
-副本保留原始目录导航；未展开的依赖可从原始包或固定提交链接读取。
+Markdown 阅读副本仅修订链接目标：已收录材料链接到本地，未收录材料链接到同一固定提交，后者需要 GitHub 仓库访问权限。[原始 Markdown 归档](upstream/original.tar.gz) 保留修订前的全部字节；清单中的 `original` 记录原件路径及校验值，`sha256` 和 `bytes` 记录本地阅读副本。
 
 ## Prior unit
 

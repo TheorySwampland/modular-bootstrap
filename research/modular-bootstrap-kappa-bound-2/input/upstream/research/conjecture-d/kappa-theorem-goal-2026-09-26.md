@@ -62,10 +62,10 @@ Theorem 2.2(i) 本身也沒有要求第一個 primary 必須為 scalar、其 mul
 
 來源：
 
-- [黃金方案及 no-Theta／半開 cell 相容性](kappa-upper-bound-2026-09-19/packages/no_theta_half_open_kappa/comparison.md)。
-- [黃金方案的條件命題、全實數量詞及待補引理](kappa-compatibility-2026-09-24/minimal-variant-analysis.md)。
-- [原固定構造的 9 月 24 日界](kappa-current-bound-2026-09-24/report.md)。
-- [9 月 26 日 Pro 結果核查](kappa-pro-review-2026-09-26/review.md)。
+- [黃金方案及 no-Theta／半開 cell 相容性](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-19/packages/no_theta_half_open_kappa/comparison.md)。
+- [黃金方案的條件命題、全實數量詞及待補引理](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-compatibility-2026-09-24/minimal-variant-analysis.md)。
+- [原固定構造的 9 月 24 日界](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-current-bound-2026-09-24/report.md)。
+- [9 月 26 日 Pro 結果核查](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-pro-review-2026-09-26/review.md)。
 
 ## 4. 後續研究應如何表述進展
 

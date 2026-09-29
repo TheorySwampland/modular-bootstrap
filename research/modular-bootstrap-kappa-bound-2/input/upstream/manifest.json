@@ -121,43 +121,85 @@
       "path": "upstream/kappa-record.md",
       "repository_path": "research/conjecture-d/kappa-upper-bound-2026-09-19/README.md",
       "git_blob": "5a4c475652d0568dcfca2a4646305a89786d92d2",
-      "sha256": "33784684d5e849b537504908b12a81e6861a0ebaccd74be3d397fc8bbba81366",
-      "bytes": 3849
+      "sha256": "adff5444eaa2d55dca9896cc1e622e81cfd2631a6b430ba25a49ff8398a3a8bd",
+      "bytes": 6460,
+      "original": {
+        "archive": "upstream/original.tar.gz",
+        "member": "research/conjecture-d/kappa-upper-bound-2026-09-19/README.md",
+        "sha256": "33784684d5e849b537504908b12a81e6861a0ebaccd74be3d397fc8bbba81366",
+        "bytes": 3849
+      },
+      "transformation": "Markdown link destinations only; mathematical and explanatory text is unchanged."
     },
     {
       "path": "upstream/kappa-summary.md",
       "repository_path": "research/conjecture-d/kappa-upper-bound-2026-09-19/research-summary.md",
       "git_blob": "f9696aa03a4f54ef97d8d157cdf8d782ce97a8b5",
-      "sha256": "b95892565783e76538ae56faa51939fcbb3d2f3f5e0612b207f6ec1ee9be8959",
-      "bytes": 7874
+      "sha256": "00f2cf6a08fe519649dcae86acdcb3a518977053605720147d53b38d608f63bb",
+      "bytes": 8660,
+      "original": {
+        "archive": "upstream/original.tar.gz",
+        "member": "research/conjecture-d/kappa-upper-bound-2026-09-19/research-summary.md",
+        "sha256": "b95892565783e76538ae56faa51939fcbb3d2f3f5e0612b207f6ec1ee9be8959",
+        "bytes": 7874
+      },
+      "transformation": "Markdown link destinations only; mathematical and explanatory text is unchanged."
     },
     {
       "path": "upstream/proof-review.md",
       "repository_path": "paper/assembled-proof-review-2026-09-26.md",
       "git_blob": "7497d6ac711ecfd4a43869b849b17a53c1e183eb",
-      "sha256": "a39659d3091206b4e65ab9f69a25e3117540fab63905d3901c1a9a5de367dd23",
-      "bytes": 12462
+      "sha256": "18847fa924b2a1aef7a9c464afcf06465c59c7c400c319c177aa9e4040eb8358",
+      "bytes": 12564,
+      "original": {
+        "archive": "upstream/original.tar.gz",
+        "member": "paper/assembled-proof-review-2026-09-26.md",
+        "sha256": "a39659d3091206b4e65ab9f69a25e3117540fab63905d3901c1a9a5de367dd23",
+        "bytes": 12462
+      },
+      "transformation": "Markdown link destinations only; mathematical and explanatory text is unchanged."
     },
     {
       "path": "upstream/research/conjecture-d/kappa-theorem-goal-2026-09-26.md",
       "repository_path": "research/conjecture-d/kappa-theorem-goal-2026-09-26.md",
       "git_blob": "b138957d624a4ca1fd13e31ca31d83aceab81fc9",
-      "sha256": "f1ed41e6aa813e4d9efd9e88bb9ba22eaffa556501301d963d02c7f3a0e35e61",
-      "bytes": 8056
+      "sha256": "d4eb38b0a588dea18ab2a282b3539e2461d1d6edc66d661a1653f50dcff7c4a0",
+      "bytes": 8528,
+      "original": {
+        "archive": "upstream/original.tar.gz",
+        "member": "research/conjecture-d/kappa-theorem-goal-2026-09-26.md",
+        "sha256": "f1ed41e6aa813e4d9efd9e88bb9ba22eaffa556501301d963d02c7f3a0e35e61",
+        "bytes": 8056
+      },
+      "transformation": "Markdown link destinations only; mathematical and explanatory text is unchanged."
     },
     {
       "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/README.md",
       "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/README.md",
       "git_blob": "c773dd751a5fa230789b6b4e0ebd7f8929e8970c",
-      "sha256": "3fe55cdeed5ddc651c6bb34c8019b3ec0097570384e8794e72c78797a5e8983b",
-      "bytes": 3912
+      "sha256": "8180ac0e5f40262827e71646f09da406d19a4ffe62c326fa34634cdbb7cf036c",
+      "bytes": 6192,
+      "original": {
+        "archive": "upstream/original.tar.gz",
+        "member": "research/conjecture-d/kappa-theorem-progress-2026-09-28/README.md",
+        "sha256": "3fe55cdeed5ddc651c6bb34c8019b3ec0097570384e8794e72c78797a5e8983b",
+        "bytes": 3912
+      },
+      "transformation": "Markdown link destinations only; mathematical and explanatory text is unchanged."
     },
     {
       "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/review.md",
       "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/review.md",
       "git_blob": "b68eb82023a6c8175453a268656010549f5c2882",
-      "sha256": "c8c6a28c3461b509689d37fbf3e1fe5f1e6e58c4a885a165c78e9b8b37eb02d7",
-      "bytes": 11212
+      "sha256": "17265596262b4a96b343506b3203aac40477a39b7a937f797c89802db9e2c400",
+      "bytes": 11311,
+      "original": {
+        "archive": "upstream/original.tar.gz",
+        "member": "research/conjecture-d/kappa-theorem-progress-2026-09-28/review.md",
+        "sha256": "c8c6a28c3461b509689d37fbf3e1fe5f1e6e58c4a885a165c78e9b8b37eb02d7",
+        "bytes": 11212
+      },
+      "transformation": "Markdown link destinations only; mathematical and explanatory text is unchanged."
     },
     {
       "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/archive-inventory.json",
@@ -504,5 +546,12 @@
       "research/conjecture-d/kappa-theorem-progress-2026-09-28"
     ],
     "note": "The precise goal and 2026-09-28 result were already present at the original pin. Reference working-tree HEAD was not advanced; these paths were compared against the available latest upstream Git object."
-  }
+  },
+  "original_archive": {
+    "path": "upstream/original.tar.gz",
+    "sha256": "60458fbeb5e9bc8d8fabc93a938acb081c7097eb5cc27b5b198119dd265ceaae",
+    "bytes": 21609,
+    "scope": "Byte-for-byte upstream Markdown originals for the link-adjusted reading copies listed with an original field."
+  },
+  "file_checksum_note": "The sha256 and bytes fields describe the local reading copy. git_blob always identifies the pinned upstream source. For link-adjusted copies, original records the archived upstream bytes and their checksum; only link destinations were changed."
 }

@@ -4,7 +4,7 @@ This snapshot preserves the [updated shared conversation](https://chatgpt.com/sh
 42 visible messages, comprising 19 numbered research rounds, a separate
 no-Theta/half-open comparison, and the initial repository-access discussion.
 The first 36 messages have the same IDs, order, roles and exact content as the
-[17-round archive](../kappa-upper-bound-2026-09-18/README.md).
+[17-round archive](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-18/README.md).
 That earlier archive is unchanged.
 
 The reported conditional record remains
@@ -21,13 +21,13 @@ value is established in the new reports.
 
 | Research item | Reported result | Reading copy | Original note | Original ZIP |
 |---|---|---|---|---|
-| Round 18 | Full-spin and even Schur inverse log norms grow as \(\Theta(B)\), with asymptotic rate between \(4\pi\) and \(8\pi\) | [Report](rounds/round-18.md) | [Analysis](packages/kappa_round18/analysis.md) | [Package](archives/conjecture_D_kappa_round18.zip) |
-| No-Theta/half-open comparison | The optimized construction retains the sufficient kappa range and has a unique first scalar at \(\Delta_1=a+b\) | [Report](rounds/no-theta-half-open-comparison.md) | [Comparison](packages/no_theta_half_open_kappa/comparison.md) | [Package](archives/no_theta_half_open_kappa_comparison.zip) |
-| Round 19 | For subsequent short cells, a sufficient degree is \(\lceil6\sqrt{a(L+2)}\rceil\), for \(a,L\ge10^6\) | [Report](rounds/round-19.md) | [Analysis](packages/kappa_round19/analysis.md) | [Package](archives/conjecture_D_kappa_round19.zip) |
+| Round 18 | Full-spin and even Schur inverse log norms grow as \(\Theta(B)\), with asymptotic rate between \(4\pi\) and \(8\pi\) | [Report](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-19/rounds/round-18.md) | [Analysis](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-19/packages/kappa_round18/analysis.md) | [Package](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-19/archives/conjecture_D_kappa_round18.zip) |
+| No-Theta/half-open comparison | The optimized construction retains the sufficient kappa range and has a unique first scalar at \(\Delta_1=a+b\) | [Report](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-19/rounds/no-theta-half-open-comparison.md) | [Comparison](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-19/packages/no_theta_half_open_kappa/comparison.md) | [Package](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-19/archives/no_theta_half_open_kappa_comparison.zip) |
+| Round 19 | For subsequent short cells, a sufficient degree is \(\lceil6\sqrt{a(L+2)}\rceil\), for \(a,L\ge10^6\) | [Report](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-19/rounds/round-19.md) | [Analysis](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-19/packages/kappa_round19/analysis.md) | [Package](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-19/archives/conjecture_D_kappa_round19.zip) |
 
-Read the [research summary](research-summary.md) for the assumptions, comparison
+Read the [research summary](kappa-summary.md) for the assumptions, comparison
 with the previous results, and remaining obstacle to increasing kappa.
-The [complete conversation](conversation.md) includes all earlier reports,
+The [complete conversation](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-19/conversation.md) includes all earlier reports,
 with their attachments linked into the previous archive.
 
 The comparison is an extension of the optimized delayed-gap construction;
@@ -43,13 +43,13 @@ Their source verification programs, certificates, replay logs and self-reviews
 are included. The three embedded dependency ZIPs are also preserved, with
 identical originals available in this or the previous snapshot.
 
-- [Exact visible messages and citation metadata](source/conversation.json)
-- [Compressed original public HTML](source/shared-page.html.gz)
-- [Provenance and complete report index](source/provenance.json)
-- [Attachment mapping](source/attachment-map.json)
-- [Download hashes](source/download-checks.json)
-- [Archival validation](source/archive-validation.json)
-- [SHA-256 manifest](SHA256SUMS)
+- [Exact visible messages and citation metadata](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-19/source/conversation.json)
+- [Compressed original public HTML](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-19/source/shared-page.html.gz)
+- [Provenance and complete report index](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-19/source/provenance.json)
+- [Attachment mapping](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-19/source/attachment-map.json)
+- [Download hashes](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-19/source/download-checks.json)
+- [Archival validation](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-19/source/archive-validation.json)
+- [SHA-256 manifest](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-19/SHA256SUMS)
 
 The extraction, rendering and archival verification are reproducible offline:
 

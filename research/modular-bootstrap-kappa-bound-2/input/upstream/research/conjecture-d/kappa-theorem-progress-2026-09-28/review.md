@@ -175,7 +175,7 @@ K_{\rm env}(q)=\left(\frac{4\pi}{q}\right)^2
 由 `Δ₁/c→(1+κ)/12`，換算為 `κ_*≤12μ_V−1=0.411209376108…`。
 此處採用外部泛函定理，本次只核查適用類別、慣例與常數，未重證整篇論文。
 
-另須保留 repository 的 [Conjecture C 研究狀態](../../2512-methods-for-conjectures-a-c.md)：
+另須保留 repository 的 [Conjecture C 研究狀態](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/2512-methods-for-conjectures-a-c.md)：
 其中已有報告 `Δ₁<0.11714c`，完整獨立核查仍待完成。若其全域 theorem 成立，
 將給更小的條件性必要界 `κ_*≤0.40568`。因此本文不把 HMR 數字稱為 repository
 所有研究聲稱中的最佳上界，也不把該未完成核查的研究當成既定外部定理。

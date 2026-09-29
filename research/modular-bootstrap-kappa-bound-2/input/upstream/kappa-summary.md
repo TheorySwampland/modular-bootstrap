@@ -22,12 +22,12 @@ The sufficient asymptotic range remains
 Thus the attainable supremum is at least \(\kappa_{\rm golden}\).
 This is not an impossibility bound, and the endpoint itself is not certified
 as attained. The distinction already appears in the
-[round-13 record](../kappa-upper-bound-2026-09-18/rounds/round-13.md);
+[round-13 record](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-18/rounds/round-13.md);
 all three new reports preserve it.
 
 ## Round 18: the full inverse retains a linear exponential cost
 
-The [round-18 analysis](packages/kappa_round18/analysis.md) constructs the
+The [round-18 analysis](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-19/packages/kappa_round18/analysis.md) constructs the
 even, all-spin thermal null vector
 \[
 V_J(E)=p(2\pi E)e^{-2\pi E},\qquad
@@ -68,7 +68,7 @@ The coefficients \(4\pi\) and \(8\pi\) are not claimed to be sharp.
 
 ## Comparison: no-Theta initialization and half-open cells
 
-The [comparison note](packages/no_theta_half_open_kappa/comparison.md)
+The [comparison note](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-19/packages/no_theta_half_open_kappa/comparison.md)
 examines repository commit
 [67b6f5bd](https://github.com/chimingchang/modular-bootstrap/commit/67b6f5bd1149bdbed1b7e11facae7907c9073142).
 It distinguishes the repository's original prescription, which supplies a
@@ -96,8 +96,8 @@ For half-open cells, the compact selector chooses nodes in
 It matches the original entire cell's moments, loses only \(1/16\) of the
 variation reserve, and adds no \(\eta^{-1}\) factor to the exterior estimate.
 This uses the existing
-[anchor-only initialization](../kappa-zero-2026-09-16/anchor-only-initialization.md)
-and [half-open-cell analysis](../kappa-zero-2026-09-16/half-open-cells.md).
+[anchor-only initialization](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-zero-2026-09-16/anchor-only-initialization.md)
+and [half-open-cell analysis](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-zero-2026-09-16/half-open-cells.md).
 
 The source therefore reports that the optimized, no-lattice, half-open
 variant retains every fixed \(\kappa<\kappa_{\rm golden}\), as well as the
@@ -115,7 +115,7 @@ when the cutoff grows with \(a\).
 
 ## Round 19: square-root growth of the short-cell degree
 
-The [round-19 analysis](packages/kappa_round19/analysis.md) keeps the shaped
+The [round-19 analysis](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/research/conjecture-d/kappa-upper-bound-2026-09-19/packages/kappa_round19/analysis.md) keeps the shaped
 domain for the initial gap opening and uses a rectangular band for each
 subsequent short cell:
 \[

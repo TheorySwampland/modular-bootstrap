@@ -4,7 +4,7 @@
 against the statements and applications in Sections 2--6. It checks the
 manuscript itself rather than treating the earlier source-audit verdicts or
 a successful compilation as a proof review. The exact pre-review text is
-recoverable from the [revision record](revisions/2026-09-26-assembled-proof-review/README.md).
+recoverable from the [revision record](https://github.com/chimingchang/modular-bootstrap/blob/cab0bd30072d431e98c73019602580531cd4713a/paper/revisions/2026-09-26-assembled-proof-review/README.md).
 
 After the local corrections below, this pass found no unresolved dependency,
 hypothesis or uniformity mismatch in the stated analytic theorem chain.
