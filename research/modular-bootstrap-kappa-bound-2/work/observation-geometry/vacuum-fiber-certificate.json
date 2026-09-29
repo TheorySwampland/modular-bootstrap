@@ -1,0 +1,51 @@
+{
+  "precision_bits": 2048,
+  "a": "30",
+  "gap": "6",
+  "fixed_integer_prefix_cutoff": "24",
+  "exact_full_S_sample_count": 146,
+  "distinct_height_count": 183,
+  "height_minimum": "1/2",
+  "nonanchor_height_minimum": "7/8",
+  "height_maximum": "2",
+  "thermal_cap": "[1.062158741350979422112997845207205030481142470e+164 +/- 3.49e+118]",
+  "base_neighborhood_radius": "[6.84615114324351955946496123058423744878058221e-59 +/- 2.59e-104]",
+  "adopted_radius": "6.84e-59",
+  "packet_scale": "1e-60",
+  "augmented_rhs_norm_upper": "6e-60",
+  "packet_energy_interval": [
+    120,
+    303
+  ],
+  "common_infinite_tail": "sum_{m>=1} 2^(-m) delta_(303+m,0), scaled by 1e-60",
+  "new_sample": [
+    "0",
+    "7/4"
+  ],
+  "polynomial_degree": 183,
+  "coefficient_l1_norm": "[1.486036849228513645064470134904849311721786079041786935 +/- 5.00e-55]",
+  "c0": "[0.01562639334406434789569439839428336283022171449496195196 +/- 2.26e-57]",
+  "d0": "[0.02349170003035706598616970582486122244791298978168533752 +/- 3.05e-57]",
+  "inverse_polynomial_value": "[-3.659584823455344914884052399218031727514244695378780776e-292 +/- 5.35e-348]",
+  "direct_polynomial_value": "[1.175139546362863979420280932954095305796496593788833070e-507 +/- 2.51e-562]",
+  "direct_over_inverted_ratio": "[6.700364714224772582185475031984822333786706530347823449e-602 +/- 3.69e-657]",
+  "packet_crossing_residual": "[1.430249586110959848520433788407594326075431334756603458e-479 +/- 2.49e-534]",
+  "packet_residual_lower": "1e-555",
+  "candidate_residual_difference": "[1.430249586110959848520433788407594326075431334756603458e-539 +/- 2.49e-594]",
+  "difference_lower": "1e-615",
+  "delayed_cutoff": 4100,
+  "kernel_prefactor": "[2.078804601550749749679840949287990334486632215279067999 +/- 1.40e-55]",
+  "at_least_one_candidate_correction_cost_lower": "[3.280030414524722026446965469799915772634321629360211441e+183 +/- 3.73e+128]",
+  "twice_canonical_cap": "[2.124317482701958844225995690414410060962284940e+164 +/- 6.97e+118]",
+  "base_source_hash": {
+    "primal.py": "7a087a8cafc007efa5af74aa96ed5fa250ac498880a15791870682c650b64c74",
+    "reserve.py": "9917b159628f4c614fe7311bf6932c14eea874eff41d27c6dcb7d9f346715f2c",
+    "pin20-active.csv": "64c13a99965d8504301f651bc15da458a0672e2dc3023a4122f3e9dbc4f2386a",
+    "pin20-sample.json": "657620e0e78c35042953f30e18bd5c361c15a63a2b0e984dffbf92407079d9ef",
+    "reserve-support.csv": "abb18bcce8eeae16df5bae8985c2e1416874a57b7267e4d3df5af392b1fa7bb3",
+    "frozen24-prefix.csv": "562257e31058b1d913cfe99a70c7c5e57f639b8dbb2291aeb8d90b589899b3cf",
+    "frozen24-tail.csv": "abf701942f7fb4fb0205b884ce53a451f38a63bdafa18eb93ea9ab0dea8ece8e"
+  },
+  "verifier_sha256": "450a05ebc112a0de9f77493e74320c2b50479a801f19aace689890e4c1d7c2eb",
+  "scope": "An explicit same-vacuum, same-thermal-value positive real pair at 146 fixed samples. Both retain the integer prefix through 24 and a positive infinite scalar tail. At least one admits no signed correction above 4100 with thermal total variation at most twice the canonical cap that restores the new sample. No full modularity, integer tail, all-stage feasibility, or kappa claim."
+}
