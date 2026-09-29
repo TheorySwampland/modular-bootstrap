@@ -1,0 +1,468 @@
+{
+  "A": 100,
+  "gap": 80.38,
+  "kappa": 0.4019,
+  "precision_digits": 100,
+  "grid": "broad",
+  "r_grid": [
+    ".1",
+    ".15",
+    ".2",
+    ".3",
+    ".4",
+    ".6",
+    ".8",
+    "1"
+  ],
+  "method": "Maximize normalized primary margin with sum(a_i K_i)=-1 and bounded vacuum-normalized signed coefficients.",
+  "scope": "Bounded numerical design only; no global positivity, HMR threshold claim, or improved kappa bound.",
+  "run": [
+    {
+      "basis": [
+        "m=2,r=0.1",
+        "m=2,r=0.15",
+        "m=2,r=0.2",
+        "m=2,r=0.3",
+        "m=2,r=0.4",
+        "m=2,r=0.6",
+        "m=2,r=0.8",
+        "m=2,r=1"
+      ],
+      "coefficient_bound": 10.0,
+      "sample_count": 1881,
+      "solver_success": true,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "matrix_zero_entry_count": 9815,
+      "max_min_margin": 5.8,
+      "vacuum_sum": -0.9999999999999982,
+      "vacuum_normalized_coefficient": [
+        -10.0,
+        -10.0,
+        -10.0,
+        5.8,
+        5.8,
+        5.8,
+        5.8,
+        5.8
+      ],
+      "minimum_float_score": 5.8,
+      "active_row_mp_check": [
+        {
+          "E": 80.38,
+          "J": 0,
+          "normalized_score": "5.8"
+        },
+        {
+          "E": 1200,
+          "J": 119,
+          "normalized_score": "5.8"
+        },
+        {
+          "E": 1200,
+          "J": 13,
+          "normalized_score": "5.8"
+        },
+        {
+          "E": 1200,
+          "J": 12,
+          "normalized_score": "5.8"
+        },
+        {
+          "E": 1200,
+          "J": 11,
+          "normalized_score": "5.8"
+        },
+        {
+          "E": 1200,
+          "J": 10,
+          "normalized_score": "5.8"
+        },
+        {
+          "E": 1200,
+          "J": 9,
+          "normalized_score": "5.8"
+        },
+        {
+          "E": 1200,
+          "J": 8,
+          "normalized_score": "5.8"
+        }
+      ],
+      "dual_row": [
+        {
+          "E": 80.38,
+          "J": 0,
+          "weight": 0.2,
+          "normalizer_column": 7
+        },
+        {
+          "E": 88.38,
+          "J": 19,
+          "weight": 0.2,
+          "normalizer_column": 6
+        },
+        {
+          "E": 800,
+          "J": 653,
+          "weight": 0.2,
+          "normalizer_column": 5
+        },
+        {
+          "E": 3500,
+          "J": 0,
+          "weight": 0.2,
+          "normalizer_column": 4
+        },
+        {
+          "E": 7500,
+          "J": 0,
+          "weight": 0.19999999999999996,
+          "normalizer_column": 3
+        }
+      ],
+      "heldout_count": 1997,
+      "heldout_minimum_float_score": -10.0,
+      "heldout_worst_mp_check": [
+        {
+          "E": 20000,
+          "J": 20000,
+          "normalized_score": "-10.0"
+        },
+        {
+          "E": 20000,
+          "J": 16499,
+          "normalized_score": "-10.0"
+        },
+        {
+          "E": 20000,
+          "J": 16500,
+          "normalized_score": "-10.0"
+        },
+        {
+          "E": 20000,
+          "J": 16501,
+          "normalized_score": "-10.0"
+        },
+        {
+          "E": 20000,
+          "J": 18999,
+          "normalized_score": "-10.0"
+        },
+        {
+          "E": 20000,
+          "J": 19000,
+          "normalized_score": "-10.0"
+        },
+        {
+          "E": 20000,
+          "J": 19001,
+          "normalized_score": "-10.0"
+        },
+        {
+          "E": 20000,
+          "J": 19627,
+          "normalized_score": "-10.0"
+        }
+      ],
+      "finite_sample_claim": "No rigorous feasibility or infeasibility certificate; double LP with selected 100-digit row checks."
+    },
+    {
+      "basis": [
+        "m=3,r=0.1",
+        "m=3,r=0.15",
+        "m=3,r=0.2",
+        "m=3,r=0.3",
+        "m=3,r=0.4",
+        "m=3,r=0.6",
+        "m=3,r=0.8",
+        "m=3,r=1"
+      ],
+      "coefficient_bound": 10.0,
+      "sample_count": 2022,
+      "solver_success": true,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "matrix_zero_entry_count": 10668,
+      "max_min_margin": 5.8,
+      "vacuum_sum": -0.9999999999999982,
+      "vacuum_normalized_coefficient": [
+        -10.0,
+        -10.0,
+        -10.0,
+        5.8,
+        5.8,
+        5.8,
+        5.8,
+        5.8
+      ],
+      "minimum_float_score": 5.8,
+      "active_row_mp_check": [
+        {
+          "E": 80.38,
+          "J": 0,
+          "normalized_score": "5.8"
+        },
+        {
+          "E": 1200,
+          "J": 1042,
+          "normalized_score": "5.8"
+        },
+        {
+          "E": 1200,
+          "J": 1041,
+          "normalized_score": "5.8"
+        },
+        {
+          "E": 1200,
+          "J": 1040,
+          "normalized_score": "5.8"
+        },
+        {
+          "E": 1200,
+          "J": 1039,
+          "normalized_score": "5.8"
+        },
+        {
+          "E": 1200,
+          "J": 1038,
+          "normalized_score": "5.8"
+        },
+        {
+          "E": 1200,
+          "J": 1037,
+          "normalized_score": "5.8"
+        },
+        {
+          "E": 1200,
+          "J": 991,
+          "normalized_score": "5.8"
+        }
+      ],
+      "dual_row": [
+        {
+          "E": 80.38,
+          "J": 0,
+          "weight": 0.2,
+          "normalizer_column": 7
+        },
+        {
+          "E": 88.38,
+          "J": 27,
+          "weight": 0.2,
+          "normalizer_column": 6
+        },
+        {
+          "E": 1200,
+          "J": 0,
+          "weight": 0.2,
+          "normalizer_column": 5
+        },
+        {
+          "E": 3500,
+          "J": 0,
+          "weight": 0.2,
+          "normalizer_column": 4
+        },
+        {
+          "E": 7500,
+          "J": 0,
+          "weight": 0.19999999999999996,
+          "normalizer_column": 3
+        }
+      ],
+      "heldout_count": 2160,
+      "heldout_minimum_float_score": -10.0,
+      "heldout_worst_mp_check": [
+        {
+          "E": 20000,
+          "J": 20000,
+          "normalized_score": "-10.0"
+        },
+        {
+          "E": 20000,
+          "J": 16500,
+          "normalized_score": "-10.0"
+        },
+        {
+          "E": 20000,
+          "J": 16501,
+          "normalized_score": "-10.0"
+        },
+        {
+          "E": 20000,
+          "J": 18999,
+          "normalized_score": "-10.0"
+        },
+        {
+          "E": 20000,
+          "J": 19000,
+          "normalized_score": "-10.0"
+        },
+        {
+          "E": 20000,
+          "J": 19001,
+          "normalized_score": "-10.0"
+        },
+        {
+          "E": 20000,
+          "J": 19625,
+          "normalized_score": "-10.0"
+        },
+        {
+          "E": 20000,
+          "J": 19626,
+          "normalized_score": "-10.0"
+        }
+      ],
+      "finite_sample_claim": "No rigorous feasibility or infeasibility certificate; double LP with selected 100-digit row checks."
+    },
+    {
+      "basis": [
+        "m=5,r=0.1",
+        "m=5,r=0.15",
+        "m=5,r=0.2",
+        "m=5,r=0.3",
+        "m=5,r=0.4",
+        "m=5,r=0.6",
+        "m=5,r=0.8",
+        "m=5,r=1"
+      ],
+      "coefficient_bound": 10.0,
+      "sample_count": 2378,
+      "solver_success": true,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "matrix_zero_entry_count": 12613,
+      "max_min_margin": 5.8,
+      "vacuum_sum": -0.9999999999999982,
+      "vacuum_normalized_coefficient": [
+        -10.0,
+        -10.0,
+        -10.0,
+        5.8,
+        5.8,
+        5.8,
+        5.8,
+        5.8
+      ],
+      "minimum_float_score": 5.8,
+      "active_row_mp_check": [
+        {
+          "E": 80.38,
+          "J": 0,
+          "normalized_score": "5.8"
+        },
+        {
+          "E": 1200,
+          "J": 899,
+          "normalized_score": "5.8"
+        },
+        {
+          "E": 1200,
+          "J": 900,
+          "normalized_score": "5.8"
+        },
+        {
+          "E": 1200,
+          "J": 901,
+          "normalized_score": "5.8"
+        },
+        {
+          "E": 1200,
+          "J": 1077,
+          "normalized_score": "5.8"
+        },
+        {
+          "E": 1200,
+          "J": 1078,
+          "normalized_score": "5.8"
+        },
+        {
+          "E": 1200,
+          "J": 1079,
+          "normalized_score": "5.8"
+        },
+        {
+          "E": 1200,
+          "J": 829,
+          "normalized_score": "5.8"
+        }
+      ],
+      "dual_row": [
+        {
+          "E": 80.38,
+          "J": 0,
+          "weight": 0.2,
+          "normalizer_column": 7
+        },
+        {
+          "E": 84.38,
+          "J": 47,
+          "weight": 0.2,
+          "normalizer_column": 6
+        },
+        {
+          "E": 800,
+          "J": 647,
+          "weight": 0.2,
+          "normalizer_column": 5
+        },
+        {
+          "E": 3500,
+          "J": 0,
+          "weight": 0.2,
+          "normalizer_column": 4
+        },
+        {
+          "E": 7500,
+          "J": 0,
+          "weight": 0.19999999999999996,
+          "normalizer_column": 3
+        }
+      ],
+      "heldout_count": 2566,
+      "heldout_minimum_float_score": -10.0,
+      "heldout_worst_mp_check": [
+        {
+          "E": 20000,
+          "J": 20000,
+          "normalized_score": "-10.0"
+        },
+        {
+          "E": 20000,
+          "J": 19636,
+          "normalized_score": "-10.0"
+        },
+        {
+          "E": 20000,
+          "J": 19635,
+          "normalized_score": "-10.0"
+        },
+        {
+          "E": 20000,
+          "J": 19633,
+          "normalized_score": "-10.0"
+        },
+        {
+          "E": 20000,
+          "J": 19632,
+          "normalized_score": "-10.0"
+        },
+        {
+          "E": 20000,
+          "J": 19631,
+          "normalized_score": "-10.0"
+        },
+        {
+          "E": 20000,
+          "J": 19630,
+          "normalized_score": "-10.0"
+        },
+        {
+          "E": 20000,
+          "J": 19629,
+          "normalized_score": "-10.0"
+        }
+      ],
+      "finite_sample_claim": "No rigorous feasibility or infeasibility certificate; double LP with selected 100-digit row checks."
+    }
+  ]
+}

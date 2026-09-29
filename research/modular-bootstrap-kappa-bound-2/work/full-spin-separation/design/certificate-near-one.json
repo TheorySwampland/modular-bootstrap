@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "precision_bit": 512,
+  "A": 100,
+  "grid": [
+    ".97",
+    ".975",
+    ".98",
+    ".985",
+    ".99",
+    ".995",
+    "1"
+  ],
+  "physical_support": [
+    {
+      "E": 1200,
+      "J": 901,
+      "positive_dual_weight_enclosure": "[1.126236514573362103159987525359833070500112955796976147173170840586873563055386373547157854697395288185817148386581553411516894016777269084690e-5 +/- 5.26e-147]"
+    },
+    {
+      "E": 2000,
+      "J": 19,
+      "positive_dual_weight_enclosure": "[0.1028230618273138102606233226619427318544143133030699397561087906710503802433016527203485155393942861311922757703931281200856344870583448410380793 +/- 4.53e-146]"
+    },
+    {
+      "E": 2000,
+      "J": 1997,
+      "positive_dual_weight_enclosure": "[0.00012229714636821901529731129009053850716473163759840294453929446324262612401675361659122604611310487551712718968612151425600964608344998529347246 +/- 2.52e-147]"
+    },
+    {
+      "E": 3500,
+      "J": 5,
+      "positive_dual_weight_enclosure": "[0.8477111201014490676224875265816169444007078824960584989932416041578174848765928973823396809191249428757802554433352894477851567287523415843809564 +/- 5.78e-146]"
+    },
+    {
+      "E": 3500,
+      "J": 3149,
+      "positive_dual_weight_enclosure": "[0.0492791142635136900736816985796134741215390702343858198766946690620832759581249748699550700524654204798809584441722037317523587988187840188745104 +/- 7.62e-146]"
+    },
+    {
+      "E": 5000,
+      "J": 1251,
+      "positive_dual_weight_enclosure": "[6.9117382531445243609777593548962152068919573254441803395184175003996177603224847701677062868668146489475422285339491524114565539296979431165731e-7 +/- 7.35e-150]"
+    },
+    {
+      "E": 7500,
+      "J": 7493,
+      "positive_dual_weight_enclosure": "[5.24531223841649544424432355472231639483120035968242499099580956503241005571352985530190937265850032826302267065379756714840246915188279278229394e-5 +/- 7.49e-149]"
+    }
+  ],
+  "normalization": "Each A_r(E,J)/K_r row is divided by its positive value at r=.97.",
+  "certified_equation": "The exact normalized matrix has a unique solution to M^T lambda=1, enclosed by Arb; every component is strictly positive.",
+  "consequence": "No real signed coefficient vector on these seven exact nodes has negative complete vacuum and nonnegative primary values at every displayed physical point, without any coefficient norm bound.",
+  "scope": "Only this finite node set at A=100. This is an obstruction to this functional grid, not a spectrum or a kappa bound."
+}

@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "precision_decimal_digit": 80,
+  "purpose": "Normalization and residue checks; global conclusions use analytical proofs.",
+  "chirped_angular_normalization": [
+    {
+      "spin": "0.37",
+      "relative_error": "2.1084395886461046448697148102540038e-81"
+    },
+    {
+      "spin": "1.2",
+      "relative_error": "4.2168791772922092897394296205080076e-81"
+    }
+  ],
+  "alternating_tail": [
+    {
+      "n": 8,
+      "frequency": "4.5846671754423562663371020330165432",
+      "scaled_density": "-1.0000046912021752662145607048149036",
+      "rigorous_envelope_error_bound": "0.0000046912021769596970760967462189291834"
+    },
+    {
+      "n": 9,
+      "frequency": "4.8001826521382934651181242619859742",
+      "scaled_density": "0.99999902479488404316228560161386558",
+      "rigorous_envelope_error_bound": "0.0000009752051206198541432511714809379521"
+    },
+    {
+      "n": 16,
+      "frequency": "6.0578883149043047510318104800080094",
+      "scaled_density": "-1.0000000000163598281592133794880657",
+      "rigorous_envelope_error_bound": "1.6359828159427457188754577724546738e-11"
+    },
+    {
+      "n": 17,
+      "frequency": "6.2128479391753276826739231169373386",
+      "scaled_density": "0.99999999999659912593292960113464504",
+      "rigorous_envelope_error_bound": "3.4008741620480068277106291953245576e-12"
+    }
+  ],
+  "coupled_residue": [
+    {
+      "sequence_index": 6,
+      "row_parameter": "13.25",
+      "spin": 1,
+      "direct_integral": "-1.2258046107639602754547381008816951e-19",
+      "exact_nearest_pole_contribution": "-1.2258046703332664756258970167399198e-19",
+      "leading_asymptotic": "-1.328698038682448923548797619223745e-19",
+      "relative_remainder": "0.00000004859608357013007089883204390230913"
+    },
+    {
+      "sequence_index": 8,
+      "row_parameter": "17.25",
+      "spin": 1,
+      "direct_integral": "-2.6125998087132475264292751522721238e-25",
+      "exact_nearest_pole_contribution": "-2.6125998065745431206302413026555765e-25",
+      "leading_asymptotic": "-2.7338484523179426599332696114031044e-25",
+      "relative_remainder": "0.00000000081861156095052783939617196996753193"
+    }
+  ]
+}

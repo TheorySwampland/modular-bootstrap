@@ -1,0 +1,497 @@
+{
+  "A": 100,
+  "gap": 80.38,
+  "kappa": 0.4019,
+  "precision_digits": 100,
+  "grid": "near",
+  "r_grid": [
+    ".97",
+    ".975",
+    ".98",
+    ".985",
+    ".99",
+    ".995",
+    "1"
+  ],
+  "method": "Maximize normalized primary margin with sum(a_i K_i)=-1 and bounded vacuum-normalized signed coefficients.",
+  "scope": "Bounded numerical design only; no global positivity, HMR threshold claim, or improved kappa bound.",
+  "run": [
+    {
+      "basis": [
+        "m=2,r=0.97",
+        "m=2,r=0.975",
+        "m=2,r=0.98",
+        "m=2,r=0.985",
+        "m=2,r=0.99",
+        "m=2,r=0.995",
+        "m=2,r=1"
+      ],
+      "coefficient_bound": 10.0,
+      "sample_count": 1371,
+      "solver_success": true,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "matrix_zero_entry_count": 168,
+      "max_min_margin": -0.9053580349446394,
+      "vacuum_sum": -0.9999999999999998,
+      "vacuum_normalized_coefficient": [
+        0.45860342017673444,
+        -0.5737521654341364,
+        -0.34400089851783594,
+        -0.49746638714387936,
+        0.7845086923526744,
+        -0.2076210635798708,
+        -0.6202715978536861
+      ],
+      "minimum_float_score": -0.9053580349446395,
+      "active_row_mp_check": [
+        {
+          "E": 3500,
+          "J": 3489,
+          "normalized_score": "-0.9053580349444025831969563"
+        },
+        {
+          "E": 1200,
+          "J": 601,
+          "normalized_score": "-0.9053580349445533716743672"
+        },
+        {
+          "E": 7500,
+          "J": 6751,
+          "normalized_score": "-0.9053580349451301162006708"
+        },
+        {
+          "E": 5000,
+          "J": 4501,
+          "normalized_score": "-0.9053580349446722646341395"
+        },
+        {
+          "E": 3500,
+          "J": 9,
+          "normalized_score": "-0.9053580349443650561617839"
+        },
+        {
+          "E": 2000,
+          "J": 21,
+          "normalized_score": "-0.9053580349440385707510615"
+        },
+        {
+          "E": 2000,
+          "J": 5,
+          "normalized_score": "-0.905358034944317119261801"
+        },
+        {
+          "E": 3500,
+          "J": 11,
+          "normalized_score": "-0.8924887059633305603882646"
+        }
+      ],
+      "dual_row": [
+        {
+          "E": 1200,
+          "J": 601,
+          "weight": 0.0019557670948936456,
+          "normalizer_column": 6
+        },
+        {
+          "E": 2000,
+          "J": 5,
+          "weight": 0.13336462929635015,
+          "normalizer_column": 5
+        },
+        {
+          "E": 2000,
+          "J": 21,
+          "weight": 0.08137166261875053,
+          "normalizer_column": 3
+        },
+        {
+          "E": 3500,
+          "J": 9,
+          "weight": 0.777226801258294,
+          "normalizer_column": 0
+        },
+        {
+          "E": 3500,
+          "J": 3489,
+          "weight": 0.004844156413051217,
+          "normalizer_column": 2
+        },
+        {
+          "E": 5000,
+          "J": 4501,
+          "weight": 0.0010581021336303086,
+          "normalizer_column": 1
+        },
+        {
+          "E": 7500,
+          "J": 6751,
+          "weight": 0.00017888118503006802,
+          "normalizer_column": 1
+        }
+      ],
+      "heldout_count": 1404,
+      "heldout_minimum_float_score": -1.1262982840025286,
+      "heldout_worst_mp_check": [
+        {
+          "E": 1600,
+          "J": 1597,
+          "normalized_score": "-1.126298284002555105964547"
+        },
+        {
+          "E": 4200,
+          "J": 3989,
+          "normalized_score": "-0.9894281430209538623687371"
+        },
+        {
+          "E": 2700,
+          "J": 5,
+          "normalized_score": "-0.9756878485849586281473079"
+        },
+        {
+          "E": 1600,
+          "J": 1319,
+          "normalized_score": "-0.9663015167175400271659365"
+        },
+        {
+          "E": 2700,
+          "J": 7,
+          "normalized_score": "-0.9650372706502322727976987"
+        },
+        {
+          "E": 1600,
+          "J": 601,
+          "normalized_score": "-0.9635674899485869824396776"
+        },
+        {
+          "E": 1600,
+          "J": 1599,
+          "normalized_score": "-0.9192895761139358610920897"
+        },
+        {
+          "E": 2700,
+          "J": 9,
+          "normalized_score": "-0.9190992159469596190495656"
+        }
+      ],
+      "finite_sample_claim": "No rigorous feasibility or infeasibility certificate; double LP with selected 100-digit row checks."
+    },
+    {
+      "basis": [
+        "m=3,r=0.97",
+        "m=3,r=0.975",
+        "m=3,r=0.98",
+        "m=3,r=0.985",
+        "m=3,r=0.99",
+        "m=3,r=0.995",
+        "m=3,r=1"
+      ],
+      "coefficient_bound": 10.0,
+      "sample_count": 1383,
+      "solver_success": true,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "matrix_zero_entry_count": 166,
+      "max_min_margin": -0.824130592684044,
+      "vacuum_sum": -1.0,
+      "vacuum_normalized_coefficient": [
+        0.07376449572378099,
+        -0.39476499796622405,
+        -0.3543104135119183,
+        -0.2508788076028272,
+        0.9889105494285504,
+        -0.4387180554594599,
+        -0.6240027706119019
+      ],
+      "minimum_float_score": -0.8241305926840446,
+      "active_row_mp_check": [
+        {
+          "E": 2000,
+          "J": 7,
+          "normalized_score": "-0.8241305926829836012918395"
+        },
+        {
+          "E": 3500,
+          "J": 3475,
+          "normalized_score": "-0.8241305926846255250886002"
+        },
+        {
+          "E": 2000,
+          "J": 1501,
+          "normalized_score": "-0.824130592684079029618018"
+        },
+        {
+          "E": 3500,
+          "J": 875,
+          "normalized_score": "-0.8241305926841818780821491"
+        },
+        {
+          "E": 1200,
+          "J": 1187,
+          "normalized_score": "-0.8241305926840558434479404"
+        },
+        {
+          "E": 2000,
+          "J": 1979,
+          "normalized_score": "-0.824130592684085784171321"
+        },
+        {
+          "E": 3500,
+          "J": 11,
+          "normalized_score": "-0.8241305926848676468375632"
+        },
+        {
+          "E": 2000,
+          "J": 9,
+          "normalized_score": "-0.8148663977102528209176845"
+        }
+      ],
+      "dual_row": [
+        {
+          "E": 1200,
+          "J": 1187,
+          "weight": 0.01254137235798046,
+          "normalizer_column": 6
+        },
+        {
+          "E": 2000,
+          "J": 7,
+          "weight": 0.3428042520948003,
+          "normalizer_column": 5
+        },
+        {
+          "E": 2000,
+          "J": 1501,
+          "weight": 0.0006150927876036209,
+          "normalizer_column": 6
+        },
+        {
+          "E": 2000,
+          "J": 1979,
+          "weight": 0.0029857127229535223,
+          "normalizer_column": 6
+        },
+        {
+          "E": 3500,
+          "J": 11,
+          "weight": 0.6234329772448586,
+          "normalizer_column": 0
+        },
+        {
+          "E": 3500,
+          "J": 875,
+          "weight": 0.011788762223001795,
+          "normalizer_column": 6
+        },
+        {
+          "E": 3500,
+          "J": 3475,
+          "weight": 0.0058318305688017345,
+          "normalizer_column": 1
+        }
+      ],
+      "heldout_count": 1400,
+      "heldout_minimum_float_score": -1.0267382691292322,
+      "heldout_worst_mp_check": [
+        {
+          "E": 1000,
+          "J": 951,
+          "normalized_score": "-1.026738269129238814404686"
+        },
+        {
+          "E": 2700,
+          "J": 7,
+          "normalized_score": "-0.9310581157404163894061897"
+        },
+        {
+          "E": 2700,
+          "J": 9,
+          "normalized_score": "-0.9290211315608965778048091"
+        },
+        {
+          "E": 2700,
+          "J": 11,
+          "normalized_score": "-0.9131968817169818656481422"
+        },
+        {
+          "E": 2700,
+          "J": 13,
+          "normalized_score": "-0.8636192267625675899098974"
+        },
+        {
+          "E": 1600,
+          "J": 1521,
+          "normalized_score": "-0.842785381460892781476139"
+        },
+        {
+          "E": 1600,
+          "J": 1593,
+          "normalized_score": "-0.8302223785346756195112124"
+        },
+        {
+          "E": 1000,
+          "J": 995,
+          "normalized_score": "-0.8263172693835916455628646"
+        }
+      ],
+      "finite_sample_claim": "No rigorous feasibility or infeasibility certificate; double LP with selected 100-digit row checks."
+    },
+    {
+      "basis": [
+        "m=5,r=0.97",
+        "m=5,r=0.975",
+        "m=5,r=0.98",
+        "m=5,r=0.985",
+        "m=5,r=0.99",
+        "m=5,r=0.995",
+        "m=5,r=1"
+      ],
+      "coefficient_bound": 10.0,
+      "sample_count": 1631,
+      "solver_success": true,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "matrix_zero_entry_count": 310,
+      "max_min_margin": -0.7381991777800103,
+      "vacuum_sum": -1.0000000000000004,
+      "vacuum_normalized_coefficient": [
+        -0.6312408560113623,
+        0.02304749819498296,
+        -0.06141555796770721,
+        0.4728734873245654,
+        -0.06938573635907366,
+        -0.03753711965315773,
+        -0.6963417155282478
+      ],
+      "minimum_float_score": -0.7381991778118298,
+      "active_row_mp_check": [
+        {
+          "E": 2000,
+          "J": 1979,
+          "normalized_score": "-0.7381991778118353096351026"
+        },
+        {
+          "E": 2000,
+          "J": 11,
+          "normalized_score": "-0.7381991777793188426224315"
+        },
+        {
+          "E": 800,
+          "J": 789,
+          "normalized_score": "-0.7381991777800284649146736"
+        },
+        {
+          "E": 2000,
+          "J": 499,
+          "normalized_score": "-0.7381991777800489127612181"
+        },
+        {
+          "E": 5000,
+          "J": 499,
+          "normalized_score": "-0.7381991777800686297006755"
+        },
+        {
+          "E": 3500,
+          "J": 11,
+          "normalized_score": "-0.7381991777797336249580805"
+        },
+        {
+          "E": 2000,
+          "J": 1499,
+          "normalized_score": "-0.7381991776381140636058024"
+        },
+        {
+          "E": 2000,
+          "J": 1981,
+          "normalized_score": "-0.7381392986133069953474738"
+        }
+      ],
+      "dual_row": [
+        {
+          "E": 800,
+          "J": 789,
+          "weight": 0.015418207608724609,
+          "normalizer_column": 0
+        },
+        {
+          "E": 2000,
+          "J": 11,
+          "weight": 0.49255585457158935,
+          "normalizer_column": 4
+        },
+        {
+          "E": 2000,
+          "J": 499,
+          "weight": 0.02440128789193117,
+          "normalizer_column": 6
+        },
+        {
+          "E": 2000,
+          "J": 1499,
+          "weight": 0.040156872868431094,
+          "normalizer_column": 6
+        },
+        {
+          "E": 2000,
+          "J": 1979,
+          "weight": 0.0034927556769213837,
+          "normalizer_column": 6
+        },
+        {
+          "E": 3500,
+          "J": 11,
+          "weight": 0.39831206267225083,
+          "normalizer_column": 0
+        },
+        {
+          "E": 5000,
+          "J": 499,
+          "weight": 0.025662958710151573,
+          "normalizer_column": 6
+        }
+      ],
+      "heldout_count": 1685,
+      "heldout_minimum_float_score": -1.2059040648840518,
+      "heldout_worst_mp_check": [
+        {
+          "E": 6300,
+          "J": 1101,
+          "normalized_score": "-1.2059040648846298832402"
+        },
+        {
+          "E": 12500,
+          "J": 7811,
+          "normalized_score": "-1.063310124263218710436898"
+        },
+        {
+          "E": 2700,
+          "J": 13,
+          "normalized_score": "-0.8713725581879627728796676"
+        },
+        {
+          "E": 2700,
+          "J": 11,
+          "normalized_score": "-0.8599400223502037930911618"
+        },
+        {
+          "E": 4200,
+          "J": 21,
+          "normalized_score": "-0.80410911287818201799515"
+        },
+        {
+          "E": 4200,
+          "J": 4179,
+          "normalized_score": "-0.7867184855065019485942822"
+        },
+        {
+          "E": 4200,
+          "J": 3989,
+          "normalized_score": "-0.7648784173161393487354299"
+        },
+        {
+          "E": 20000,
+          "J": 19419,
+          "normalized_score": "-0.7407656787637497505997251"
+        }
+      ],
+      "finite_sample_claim": "No rigorous feasibility or infeasibility certificate; double LP with selected 100-digit row checks."
+    }
+  ]
+}

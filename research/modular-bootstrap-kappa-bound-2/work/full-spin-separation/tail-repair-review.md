@@ -1,0 +1,13 @@
+# Independent review of thermal tail repair
+
+The root agent independently read [tail-repair.md](tail-repair.md) in full and checked its constants against the transported-kernel audit and the primary HMR formulas. **PASS**, with the published positive-real-kernel premise and sufficiently-large-charge threshold retained exactly as stated.
+
+The lower bound \(H_A(E)\ge C_{A,\beta}e^{-\beta E}\) follows by restricting each positive integral to a compact interval near \(z=1\). Complementary angular weights give twice the smaller integral, so the bound survives their individual zeros. Strict positivity and continuity cover the remaining compact energy interval. This is a fixed-charge bound; its constant is not uniform in charge.
+
+The ratio condition \(L<U\) is sufficient: the positive angular band margin controls the region where the thermal functional is negative, and \(L\) controls every possible negative angular coefficient above the thermal threshold. The finite angular exponential upper bound and the thermal lower bound make \(L\) finite. The spin window places every negative angular term above \(E\ge2m+1\), yielding the stated explicit tail estimate. Existence of the angular separator supplies no quantitative coefficient or band-margin bound, so it does not establish \(L<U\).
+
+For the high-energy asymptotic, the constant term of the regularized hypergeometric series in HMR equations (117), (118), and (123) gives \(R_d^\beta\sim-2X_d z^{-2}\) and \(R_d^{\widetilde\alpha}\sim X_d z^{-2}/(d+1)\). Reflection and the transported covariance give the positive endpoint constant in equation (9), including \(256^{-k}\). Substituting the modular-lambda endpoint and eta transformation leaves \(32\pi X_d(1-4\gamma d/(d+1))65536^{M_i}t^{-1}\,dt\). The exponent is \(-\pi(4A+2k+1)/t-2\pi Et\). The Bessel \(K_0\) or Gaussian saddle evaluation gives exactly the amplitude \((D_kE)^{-1/4}\) and exponent \(-2\pi\sqrt{D_kE}\), with \(D_k=8A+4k+2\). The integration Jacobian is essential to the extra two.
+
+The shared phase is \(2\pi(E-A-1/8)\). Thus \(E\in A+5/8+\mathbb Z\) kills the entire \(k=0\) channel and requires retaining \(D_1=8A+6\). Maximizing the leading logarithmic angular-to-thermal ratio gives \(E=\pi^2D_k/t_r^2\), as stated. This is a fixed-charge asymptotic diagnostic, not certified finite-energy quadrature and not a uniform large-charge estimate. No new upper bound follows without the global ratio comparison.
+
+Primary formula check: [Hartman, Mazáč, and Rastelli, equations (117), (118), and (123)](https://arxiv.org/html/1905.01319v2). Numerical design artifacts require their own verification and are not certified by this proof review.

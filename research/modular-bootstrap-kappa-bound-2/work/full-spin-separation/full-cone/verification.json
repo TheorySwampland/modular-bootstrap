@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "exact_constant_checks": true,
+  "A": 1,
+  "diagnostic": [
+    {
+      "large_endpoint": {
+        "r": 40.0,
+        "trace_ratio": 0.9999378399424714,
+        "fourth_moment_ratio": 1.0089105063581405,
+        "complete_endpoint_ratio": 1.2153588355054048
+      },
+      "small_endpoint": {
+        "r": 0.025,
+        "trace_ratio": 0.9999378399424714,
+        "fourth_moment_ratio": 1.0089105063581405,
+        "complete_endpoint_ratio": 1.8873324995278091
+      }
+    },
+    {
+      "large_endpoint": {
+        "r": 80.0,
+        "trace_ratio": 0.9999689126569733,
+        "fourth_moment_ratio": 1.0044496962737188,
+        "complete_endpoint_ratio": 1.1047688167756775
+      },
+      "small_endpoint": {
+        "r": 0.0125,
+        "trace_ratio": 0.9999689126569733,
+        "fourth_moment_ratio": 1.0044496962737188,
+        "complete_endpoint_ratio": 1.452489685757034
+      }
+    },
+    {
+      "large_endpoint": {
+        "r": 160.0,
+        "trace_ratio": 0.9999844563203268,
+        "fourth_moment_ratio": 1.0022236364740218,
+        "complete_endpoint_ratio": 1.0516433843541635
+      },
+      "small_endpoint": {
+        "r": 0.00625,
+        "trace_ratio": 0.9999844563203268,
+        "fourth_moment_ratio": 1.0022236364740218,
+        "complete_endpoint_ratio": 1.2273879511377928
+      }
+    }
+  ],
+  "scope": "Unrounded asymptotic weights; integer rounding is bounded analytically in the report. No exact representing measure is claimed."
+}
