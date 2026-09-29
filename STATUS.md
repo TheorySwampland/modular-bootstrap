@@ -36,7 +36,7 @@
 ### modular-bootstrap-conjecture-d-lean-3
 
 * `Program`: 形式化两类实参数 gap 谱族和平滑 BTZ 熵，分别对应参考论文 Theorem 2.2 与 Proposition 2.3。
-* `Status`: 已完成。对应 upstream `9116027bf2876591a0283459e8a1dd0d26270f43`，覆盖所有充分大的实数 `a` 与中心荷 `c = 12a + 1`；公开终点为 `GapFamily.gap_families` 和 `BTZEntropy.smoothBTZEntropy_fixedGap`，同时提供固定 cutoff 的一致强结论。2026-09-29，Lean `v4.35.0-rc3` 下正式与补充工程构建通过，54 次公理检查与 `lake check` 通过；两个公开目标通过 Comparator 比较及 NanoDa 检查。最终定理仅依赖 `propext`、`Classical.choice`、`Quot.sound`，无 `sorry` 或额外 CAS 公理。见[研究状态](research/modular-bootstrap-conjecture-d-lean-3/work/STATE.md)、[gap 谱族核验说明](research/modular-bootstrap-conjecture-d-lean-3/output/doc/human-review-gap-family.md)、[BTZ 熵核验说明](research/modular-bootstrap-conjecture-d-lean-3/output/doc/human-review-btz-entropy.md)及[核验记录](sidecar/modular-bootstrap-conjecture-d-lean-3-review.md)。
+* `Status`: 已完成。正式与补充工程已通过构建，公开目标已通过公理及内核核验。当前结果见[研究状态](research/modular-bootstrap-conjecture-d-lean-3/work/STATE.md)，交付入口见[项目说明](research/modular-bootstrap-conjecture-d-lean-3/output/README.md)，数学对应与范围见[复核报告](sidecar/modular-bootstrap-conjecture-d-lean-3-review.md)。
 
 ### modular-bootstrap-kappa-bound
 

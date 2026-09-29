@@ -21,8 +21,6 @@
 | 首能级 | gap 谱族存在性结论不要求任意预设首层自旋或重数。代码保留唯一、重数为一的标量首态，作为足够强的存在性见证。 |
 | 论文快照 | `input/source/paper/` 保存完整论文源码，共 17 个文件，包含 Appendix F。 |
 
-正式交付包含 1645 个 Lean 文件，补充工程包含 110 个证明模块与一个聚合入口。正式项目围绕 gap 谱族与平滑 BTZ 熵的实际证明依赖组织；补充工程保存主结论之外可独立复用的结果。交付范围由 [ENTRY.md][entry] 确定。
-
 数学说明集中于实参数公开声明及其关键构造；基础证明由机器检查支持，不声称逐行手工重推全部底层分析。
 
 ## 命题语义
@@ -94,11 +92,7 @@ Appendix F 的闭式 Euler 微分算子和通用系数递推没有另行证明�
 
 ## 机器核验
 
-正式与补充工程均通过当前工具链构建；三个审计入口共完成 54 次公理检查，公开终点仅依赖 `propext`、`Classical.choice`、`Quot.sound`。熵审计所需的 `BTZEntropy.Comparison.ReferenceMassDescendant` 另行构建。复现命令见 [output/README.md][output-readme] 和 [draft/README.md][supplement-readme]。
-
-`lake check` 检查两个正式默认库的声明及其依赖；[work/comparator/][comparator] 将两条公开定理与单独编译的目标模块比较，再由 Lean 内核和 NanoDa 检查证明。两种工具均在 macOS 本机非沙箱模式下实际运行通过。Comparator 的占位目标不进入正式证明；定义的数学含义仍由上述语义说明和人工核验文档说明。
-
-补充工程单向依赖正式工程，其 110 个证明模块及聚合入口已构建；本次 Comparator 与 `lake check` 的范围为正式项目，不把补充结果解释为两个主命题的额外前提。
+实际检查结果及覆盖范围统一见 [work/STATE.md][state]。正式工程的构建与公理审计命令见 [output/README.md][output-readme]，补充工程见 [draft/README.md][supplement-readme]，公开目标比较与独立内核核验见 [work/comparator/][comparator]。
 
 ## 结论边界
 
@@ -108,7 +102,6 @@ Appendix F 的闭式 Euler 微分算子和通用系数递推没有另行证明�
 * 一致性在固定的正紧能量比区间上、逐个有限展开阶数成立；不声称一个常数统一所有阶、渐近级数收敛或最终误差指数小。
 * 对象仍是 genus-one 环面谱及指定 character 后裔，不是完整 CFT、OPE 或高亏格构造。
 
-[entry]: ../research/modular-bootstrap-conjecture-d-lean-3/ENTRY.md
 [state]: ../research/modular-bootstrap-conjecture-d-lean-3/work/STATE.md
 [paper]: ../research/modular-bootstrap-conjecture-d-lean-3/input/source/paper/sections/02-setup.tex
 [entropy-paper]: ../research/modular-bootstrap-conjecture-d-lean-3/input/source/paper/sections/06-entropy.tex
