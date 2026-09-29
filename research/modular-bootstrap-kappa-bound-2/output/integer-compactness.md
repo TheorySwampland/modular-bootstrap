@@ -4,6 +4,8 @@ This is a direct construction criterion for the [full target spectrum class](../
 
 The criterion does **not** construct its finite approximants. It does not improve the current κ interval. The finite-central-charge attainment statement below does not imply attainment at the asymptotic endpoint κ₍*₎.
 
+A subsequent [local crossing criterion](../work/uniform-crossing-control/local-criterion.md), with [independent review](../work/uniform-crossing-control/review.md), strengthens the approximation requirement: one fixed thermal cap and crossing samples dense in any open patch of their common convergence region suffice. Analytic continuation and positivity recover all-temperature convergence of the limit. The globally dense hierarchy below remains valid and gives direct thermal control of the approximants themselves, which the local criterion need not provide.
+
 ## Definition
 
 Write E for the problem's shifted energy \(\widehat E\), never for cylinder energy. Fix \(a>0\), \(b>0\), and put

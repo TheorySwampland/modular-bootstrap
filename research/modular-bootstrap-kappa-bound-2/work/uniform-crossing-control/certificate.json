@@ -1,0 +1,72 @@
+{
+  "scope": "Conditional a priori interpolation budget only. No candidate spectrum is supplied or certified to satisfy the thermal cap and node residuals.",
+  "a": "30",
+  "gap": "6",
+  "kappa": "1/5",
+  "anchor_t": "2",
+  "thermal_s": "1/2",
+  "patch": {
+    "x": [
+      "-1/8",
+      "1/8"
+    ],
+    "y": [
+      "7/8",
+      "9/8"
+    ]
+  },
+  "ellipse_radius_each_coordinate": "2",
+  "precision_bits": 512,
+  "gap_q_interval": "[5.524024887044706309751454385292565041772043039285535196e-25 +/- 2.70e-81]",
+  "thermal_cap_interval": "[1.062158741350979422112997845207205030481142469653102089e+164 +/- 4.51e+109]",
+  "log10_thermal_cap_interval": "[164.0261894276125775661557387207033169533009499006760451 +/- 2.09e-54]",
+  "complex_crossing_bound_interval": "[1.410689347539764956918203334243257721440271938676722989e+160 +/- 3.90e+104]",
+  "log10_complex_crossing_bound_interval": "[160.1494313868917150114288410070093245997703664637985525 +/- 1.22e-53]",
+  "script_sha256": "f9ecd8e1124d0fa07f6da9ee87d320931dca847789f24df6a50afecd5303c821",
+  "case": [
+    {
+      "uniform_absolute_tolerance": "1e-0",
+      "degree_each_coordinate": 539,
+      "tensor_sample_count": 291600,
+      "sample_absolute_tolerance_exact": "1/2905210",
+      "sample_absolute_tolerance_interval": "[3.442091965813142595543867741058305595808908822425917576e-7 +/- 3.35e-62]",
+      "sample_error_budget_interval": "[0.4535573676110726726574198434810160729789015742427057452 +/- 6.01e-57]",
+      "interpolation_error_budget_interval": "[0.2660663571734725721206066015615166762839047050468671398 +/- 4.42e-56]",
+      "total_uniform_error_budget_interval": "[0.7196237247845452447780264450425327492628062792895728850 +/- 3.82e-56]",
+      "budget_proved_strictly_below_target": true
+    },
+    {
+      "uniform_absolute_tolerance": "1e-6",
+      "degree_each_coordinate": 559,
+      "tensor_sample_count": 313600,
+      "sample_absolute_tolerance_exact": "1/3124810000000",
+      "sample_absolute_tolerance_interval": "[3.200194571829967262009530179434909642506264380874357161e-13 +/- 8.47e-69]",
+      "sample_error_budget_interval": "[4.535573676110726726574198434810160729789015742427057452e-7 +/- 6.01e-63]",
+      "interpolation_error_budget_interval": "[2.537406512961126061636034026732603800620123911350890539e-7 +/- 2.52e-62]",
+      "total_uniform_error_budget_interval": "[7.072980189071852788210232461542764530409139653777947991e-7 +/- 1.92e-62]",
+      "budget_proved_strictly_below_target": true
+    },
+    {
+      "uniform_absolute_tolerance": "1e-18",
+      "degree_each_coordinate": 598,
+      "tensor_sample_count": 358801,
+      "sample_absolute_tolerance_exact": "1/3576040000000000000000000",
+      "sample_absolute_tolerance_interval": "[2.796389302133085759667117817474077471169226295007885818e-25 +/- 1.69e-80]",
+      "sample_error_budget_interval": "[4.535573676110726726574198434810160729789015742427057452e-19 +/- 6.01e-75]",
+      "interpolation_error_budget_interval": "[4.615515559564530233976318462250863013869318658818684596e-19 +/- 9.57e-75]",
+      "total_uniform_error_budget_interval": "[9.151089235675256960550516897061023743658334401245742048e-19 +/- 1.56e-74]",
+      "budget_proved_strictly_below_target": true
+    },
+    {
+      "uniform_absolute_tolerance": "1e-30",
+      "degree_each_coordinate": 638,
+      "tensor_sample_count": 408321,
+      "sample_absolute_tolerance_exact": "1/4070440000000000000000000000000000000",
+      "sample_absolute_tolerance_interval": "[2.456736863827989111742219514352256758483112390798046403e-37 +/- 1.55e-92]",
+      "sample_error_budget_interval": "[4.535573676110726726574198434810160729789015742427057452e-31 +/- 6.01e-87]",
+      "interpolation_error_budget_interval": "[4.197786947374452423879409672964232426119741520614010911e-31 +/- 3.19e-86]",
+      "total_uniform_error_budget_interval": "[8.733360623485179150453608107774393155908757263041068363e-31 +/- 3.79e-86]",
+      "budget_proved_strictly_below_target": true
+    }
+  ]
+}
