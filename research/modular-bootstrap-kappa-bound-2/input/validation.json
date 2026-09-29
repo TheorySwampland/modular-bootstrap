@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-09-29T07:44:20.237519+00:00",
+  "checked_at": "2026-09-29T08:00:47.542746+00:00",
   "design_only": true,
   "status": "passed",
   "template_generic_section": "byte-identical",
-  "problem": "complete U_c contract, all-spin gap, fixed-kappa quantifiers and endpoint distinction manually reviewed",
-  "authored_markdown_local_link_count": 46,
-  "upstream_file_count": 19,
+  "problem": "P(K) and kappa-star formula byte-identical to the authoritative goal; whole kappa interval, all sufficiently large real a, exact gap",
+  "authored_markdown_local_link_count": 63,
+  "upstream_file_count": 70,
   "arxiv_version_count": 3,
   "arxiv_extracted_file_count": 90,
   "arxiv_archive_member_identity": "passed",
@@ -14,5 +14,21 @@
   "work_and_output": "empty except .gitkeep",
   "remote_write": false,
   "mathematical_proof_revalidation": false,
-  "note": "Original source documents retain their original navigation; local-link checking covers the newly authored design documents. This validates input integrity and design completeness, not the research conjecture."
+  "note": "Checks cover the corrected design, newly imported upstream evidence and preservation of previously validated material. Original source navigation is retained; authored local links were checked. No research proof or program was executed.",
+  "review_revision": {
+    "template_common_text": "byte-identical",
+    "partial_outcome_menu_in_objective": false,
+    "research_started": false,
+    "mathematical_program_executed": false,
+    "previously_checked_source_material": "unchanged from 64f37d2bec21e47c8f99c6af25ac2f09896ab57f",
+    "authoritative_goal_sha256": "f1ed41e6aa813e4d9efd9e88bb9ba22eaffa556501301d963d02c7f3a0e35e61",
+    "quantifier_match": "passed",
+    "current_lower_bound": "0.142351 conditional on P1-P4",
+    "lower_bound_interval": "0 < kappa <= 0.142351",
+    "method_obstruction_not_universal_upper_bound": "scope checked against original report and review",
+    "upstream_source_zip_count": 15,
+    "upstream_source_zip_crc_and_sha256": "passed",
+    "latest_package_member_count": 29,
+    "latest_package_member_identity": "passed"
+  }
 }

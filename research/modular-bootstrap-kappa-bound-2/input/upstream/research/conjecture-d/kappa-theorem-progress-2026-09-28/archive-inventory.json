@@ -1,0 +1,81 @@
+{
+  "source": "https://chatgpt.com/share/6ab78f4c-5264-83e9-833c-565bbe6f2d7b",
+  "retrieved": "2026-09-28",
+  "archives": [
+    {
+      "name": "kappa_obstacle_barrier_20260928.zip",
+      "bytes": 579828,
+      "sha256": "ba19b5fe90d1e3d8dd13640a06fe1fd2e01781479c92352cb74ad8afbb134b1b"
+    },
+    {
+      "name": "kappa_global_envelope_20260928.zip",
+      "bytes": 460670,
+      "sha256": "e119ca3c6038c069bf58edc5bbd90ca3dcce009c8efcd963e027e99af4afbd3b"
+    },
+    {
+      "name": "kappa_fourier_edge_20260928.zip",
+      "bytes": 319440,
+      "sha256": "13c5180c3bcc4ec1ced9b10af734fb512f6582dfb5040b83a1a3d8036bf4b9e4"
+    },
+    {
+      "name": "kappa_cauchy_circle_20260928.zip",
+      "bytes": 197414,
+      "sha256": "a350f519551a437d51397d91eafd492e97f4f0868c225133eb6574239f07117e"
+    },
+    {
+      "name": "kappa_quantile_density_20260927.zip",
+      "bytes": 673721,
+      "sha256": "a716339807ebef208ffcb263eaeb091be04a66cba90124a0750c4a9f099d89c3"
+    },
+    {
+      "name": "kappa_chebyshev_bands_20260927.zip",
+      "bytes": 588838,
+      "sha256": "c8f0931d80f83dcabd7b3b5faf5531d6672e36a7841395e37e6091e756e8e8e6"
+    },
+    {
+      "name": "kappa_distributed_zeros_20260927.zip",
+      "bytes": 303215,
+      "sha256": "94f2c180e883c98421f4ab942aeb798e915011097f12d7b9ac2e5ead89859320"
+    },
+    {
+      "name": "kappa_tapered_compensation_20260927.zip",
+      "bytes": 125494,
+      "sha256": "167abe22ff272acaa56a8fd30165ba88b194f292f533e4910aaa9db05dd8f0d4"
+    },
+    {
+      "name": "kappa_slit_domain_20260927.zip",
+      "bytes": 57711,
+      "sha256": "c1e276f4e6d481b154a38a3d710ba55ed6565f4fc89bd123979f4122616efc70"
+    },
+    {
+      "name": "kappa_conformal_disk_20260927.zip",
+      "bytes": 55115,
+      "sha256": "06d9a98ac30bbdc6ceb7e210c30c1772fbeb4aff3598dd22ace1783ab58a1515"
+    },
+    {
+      "name": "kappa_gauged_boundary_20260927.zip",
+      "bytes": 51958,
+      "sha256": "d7d4ce15e0c3c6305ff6265baba354d772214e6fc0c84d49eefb85d014545834"
+    },
+    {
+      "name": "kappa_shifted_sqrt_20260926.zip",
+      "bytes": 32781,
+      "sha256": "10927a784488f024a4bf181ee3695ac998dcc88a734e501bdbcd0ba503e46cfb"
+    },
+    {
+      "name": "kappa_lower_lift_20260926.zip",
+      "bytes": 29240,
+      "sha256": "b82ec8259193d54c0ef22c0ecebf4ad3234b4ba2375f12b273b9ccd8a1b0f777"
+    },
+    {
+      "name": "kappa_star_20260926.zip",
+      "bytes": 35615,
+      "sha256": "12a2c646c6f22200d69f8cab33ed9e37898853edacfefdb53bcc12ac5c7e6de9"
+    },
+    {
+      "name": "kappa_research_20260926.zip",
+      "bytes": 27469,
+      "sha256": "d75fb6c95428e7deeedd9f780719e82a767d68c95c611eb119ac0a3772cb3f57"
+    }
+  ]
+}

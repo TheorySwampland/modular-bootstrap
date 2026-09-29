@@ -137,6 +137,372 @@
       "git_blob": "7497d6ac711ecfd4a43869b849b17a53c1e183eb",
       "sha256": "a39659d3091206b4e65ab9f69a25e3117540fab63905d3901c1a9a5de367dd23",
       "bytes": 12462
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-goal-2026-09-26.md",
+      "repository_path": "research/conjecture-d/kappa-theorem-goal-2026-09-26.md",
+      "git_blob": "b138957d624a4ca1fd13e31ca31d83aceab81fc9",
+      "sha256": "f1ed41e6aa813e4d9efd9e88bb9ba22eaffa556501301d963d02c7f3a0e35e61",
+      "bytes": 8056
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/README.md",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/README.md",
+      "git_blob": "c773dd751a5fa230789b6b4e0ebd7f8929e8970c",
+      "sha256": "3fe55cdeed5ddc651c6bb34c8019b3ec0097570384e8794e72c78797a5e8983b",
+      "bytes": 3912
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/review.md",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/review.md",
+      "git_blob": "b68eb82023a6c8175453a268656010549f5c2882",
+      "sha256": "c8c6a28c3461b509689d37fbf3e1fe5f1e6e58c4a885a165c78e9b8b37eb02d7",
+      "bytes": 11212
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/archive-inventory.json",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/archive-inventory.json",
+      "git_blob": "1073cdcc6939a5680a5c5783115ab0414c9a0ad0",
+      "sha256": "e6c37d75816b857de24be86758b8289afb9e371ee0c94f74febe185c9753578a",
+      "bytes": 2661
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/review-validation.json",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/review-validation.json",
+      "git_blob": "d898d9957d4f7456b11a96a291c36a3c6c5b117f",
+      "sha256": "75206d67476d458af7d76e81f960855e1b1bdeb63d5330b3db0f058d803b4537",
+      "bytes": 8594
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/integrity.json",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/integrity.json",
+      "git_blob": "422cb994330312e94f984363ba7eeeeee8898a54",
+      "sha256": "7b83f615648b636dc0d455aed40a3f39e7054a4052b4b09aa31a9a1fa756cd8d",
+      "bytes": 2950
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/extracted-files.json",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/extracted-files.json",
+      "git_blob": "1589489d3e0a7f244b81b627b7eeb14fffc349df",
+      "sha256": "3533806c35be94ae3bf56fbff4944163d33820cdfbe69bc89a0167d02dba7f64",
+      "bytes": 46687
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_cauchy_circle_20260928.zip",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_cauchy_circle_20260928.zip",
+      "git_blob": "65337b12d99e07e6e1ab091441eb2f6eaa20b138",
+      "sha256": "a350f519551a437d51397d91eafd492e97f4f0868c225133eb6574239f07117e",
+      "bytes": 197414
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_chebyshev_bands_20260927.zip",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_chebyshev_bands_20260927.zip",
+      "git_blob": "6411f0cd93f4a18930c36c9a7b6fdefeba4acf12",
+      "sha256": "c8f0931d80f83dcabd7b3b5faf5531d6672e36a7841395e37e6091e756e8e8e6",
+      "bytes": 588838
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_conformal_disk_20260927.zip",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_conformal_disk_20260927.zip",
+      "git_blob": "4901170ab0391257a83224cde3804d90218a4048",
+      "sha256": "06d9a98ac30bbdc6ceb7e210c30c1772fbeb4aff3598dd22ace1783ab58a1515",
+      "bytes": 55115
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_distributed_zeros_20260927.zip",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_distributed_zeros_20260927.zip",
+      "git_blob": "d23e67b5478180447e5acc6d3e8803409628c7c7",
+      "sha256": "94f2c180e883c98421f4ab942aeb798e915011097f12d7b9ac2e5ead89859320",
+      "bytes": 303215
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_fourier_edge_20260928.zip",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_fourier_edge_20260928.zip",
+      "git_blob": "f1e61101f5b7d4d785963e5c33ffdc3c5fde5f78",
+      "sha256": "13c5180c3bcc4ec1ced9b10af734fb512f6582dfb5040b83a1a3d8036bf4b9e4",
+      "bytes": 319440
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_gauged_boundary_20260927.zip",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_gauged_boundary_20260927.zip",
+      "git_blob": "224b5f61af3d32c63eeb22954c0699fd438d4f7f",
+      "sha256": "d7d4ce15e0c3c6305ff6265baba354d772214e6fc0c84d49eefb85d014545834",
+      "bytes": 51958
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_global_envelope_20260928.zip",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_global_envelope_20260928.zip",
+      "git_blob": "4baf974563bf01d9d4199cf431187fcb57f28013",
+      "sha256": "e119ca3c6038c069bf58edc5bbd90ca3dcce009c8efcd963e027e99af4afbd3b",
+      "bytes": 460670
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_lower_lift_20260926.zip",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_lower_lift_20260926.zip",
+      "git_blob": "df693720fabd28609656efb2459a8f58e921a754",
+      "sha256": "b82ec8259193d54c0ef22c0ecebf4ad3234b4ba2375f12b273b9ccd8a1b0f777",
+      "bytes": 29240
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_obstacle_barrier_20260928.zip",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_obstacle_barrier_20260928.zip",
+      "git_blob": "966e99fa8803052b31bc75b7bf1d99a60c069cf6",
+      "sha256": "ba19b5fe90d1e3d8dd13640a06fe1fd2e01781479c92352cb74ad8afbb134b1b",
+      "bytes": 579828
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_quantile_density_20260927.zip",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_quantile_density_20260927.zip",
+      "git_blob": "1abd8b3b131c259176f17d64abc1527963109370",
+      "sha256": "a716339807ebef208ffcb263eaeb091be04a66cba90124a0750c4a9f099d89c3",
+      "bytes": 673721
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_research_20260926.zip",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_research_20260926.zip",
+      "git_blob": "9f5a9cca44917b17c254a669a4bfcc94a2742159",
+      "sha256": "d75fb6c95428e7deeedd9f780719e82a767d68c95c611eb119ac0a3772cb3f57",
+      "bytes": 27469
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_shifted_sqrt_20260926.zip",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_shifted_sqrt_20260926.zip",
+      "git_blob": "efd458676265c11adce0f1958d05f6a5a1c1bc4f",
+      "sha256": "10927a784488f024a4bf181ee3695ac998dcc88a734e501bdbcd0ba503e46cfb",
+      "bytes": 32781
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_slit_domain_20260927.zip",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_slit_domain_20260927.zip",
+      "git_blob": "371dce4761900ed1fd24430a95cbd78e40498fb7",
+      "sha256": "c1e276f4e6d481b154a38a3d710ba55ed6565f4fc89bd123979f4122616efc70",
+      "bytes": 57711
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_star_20260926.zip",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_star_20260926.zip",
+      "git_blob": "9180c91cc1738e24c592b4108f8731d241293734",
+      "sha256": "12a2c646c6f22200d69f8cab33ed9e37898853edacfefdb53bcc12ac5c7e6de9",
+      "bytes": 35615
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_tapered_compensation_20260927.zip",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/archives/kappa_tapered_compensation_20260927.zip",
+      "git_blob": "d36801306f2aad05683a59d3543e13e73db6d05f",
+      "sha256": "167abe22ff272acaa56a8fd30165ba88b194f292f533e4910aaa9db05dd8f0d4",
+      "bytes": 125494
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/MANIFEST.sha256",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/MANIFEST.sha256",
+      "git_blob": "36aac88186e4c4b28f695f838e193e59ed8176b7",
+      "sha256": "9e09fb65e79ab0bb3d5329a9a683f06f4598984bd3d3ea2eb6cbb6c2c1014849",
+      "bytes": 2442
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/README.md",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/README.md",
+      "git_blob": "15eb019c1f30da4ebd72e44522596efbf5a779e4",
+      "sha256": "d0f07fec40e2c56b2cd13a3cdf23c64170c3efb12a0141578684717a5873c9e3",
+      "bytes": 3041
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/background_design_input.json",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/background_design_input.json",
+      "git_blob": "129a04da5646f8e64b2c346c85e863eedc96d213",
+      "sha256": "2a89e833e8cfba7b1cc044b1df101d57eebd355d8e9f3fd8e87dec13a9be36d0",
+      "bytes": 83483
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/certificate.json",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/certificate.json",
+      "git_blob": "d3930b349f4f7564941a85ef75731874dbda8ab1",
+      "sha256": "e6cd08134634584d6cd571bd4aee789ddf6aa66a4e6548eac358655acdc1057c",
+      "bytes": 1605425
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/certificate_recheck.json",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/certificate_recheck.json",
+      "git_blob": "1c958fc7b61687e1433a735499b3af0c8da4acc8",
+      "sha256": "ef9ab0aee7e7e4d86452947a98aaf157fbd7cb3e6738c155be8388c0aa4af8de",
+      "bytes": 803
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/check_saved_certificates.py",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/check_saved_certificates.py",
+      "git_blob": "8db6b178efed66af3c6278aaff070985376f06f7",
+      "sha256": "14b6cd4d14f249568438246698caaeeda4a14b1ef61bbdb913d7081f9ac83933",
+      "bytes": 7347
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/design_gauge.py",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/design_gauge.py",
+      "git_blob": "534cfa88404ac693dafcef451c099068f5b95f2f",
+      "sha256": "ed4a15b18100e6ae05345e4f2420e8a2761c677bb3aa78e2475a5500a1b9e75d",
+      "bytes": 3494
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/elliptic_series.py",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/elliptic_series.py",
+      "git_blob": "4a88410d5d0d99504e516b8c840e7c1d96c87250",
+      "sha256": "e48c0282271792ebacc15bdd2e8c1e8974185a6ed744cf51c510f171b014de50",
+      "bytes": 999
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/gauge_design.json",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/gauge_design.json",
+      "git_blob": "86b35c90fb427f06e045208591ba735f2bb0b320",
+      "sha256": "3851f38f469ba880e5cc5e3a7ef4340e94e4b52c8ab9302dab9c1f20ef846507",
+      "bytes": 1707
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/inputs/certificate.json",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/inputs/certificate.json",
+      "git_blob": "400eaad7967c9e7a0cc8a332d66e4b1415343274",
+      "sha256": "da14cdef102fc16356496fc0ebb5ed4a6908f9e75645aceb2fe0bd9b6855c226",
+      "bytes": 1124759
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/inputs/check_saved_certificates.py",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/inputs/check_saved_certificates.py",
+      "git_blob": "8db6b178efed66af3c6278aaff070985376f06f7",
+      "sha256": "14b6cd4d14f249568438246698caaeeda4a14b1ef61bbdb913d7081f9ac83933",
+      "bytes": 7347
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/inputs/global_model.md",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/inputs/global_model.md",
+      "git_blob": "4f67d07b8368ee77dddebaa6a2a6bd72a6f7646c",
+      "sha256": "117a27d487dba59fdab2cb6e857e32eb04d982b127c6f3efca31fb0e53f4a70b",
+      "bytes": 9457
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/inputs/global_model_validation.json",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/inputs/global_model_validation.json",
+      "git_blob": "d77cb3e414d2cfa8751b97c652b932abd3af869c",
+      "sha256": "fbebc29720128bd2fedbcf0a6989e517ee924aa84bcd9406d6960eb95178e12d",
+      "bytes": 5587
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/inputs/provenance.json",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/inputs/provenance.json",
+      "git_blob": "56b632080f95bd2e4ed6433107e7d513d26a494b",
+      "sha256": "534e3237ac1b95f3fe03f7bbb1eb73de2fcbe7f110973de1fe1a05f0d7ecc1e1",
+      "bytes": 10009
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/inputs/report.md",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/inputs/report.md",
+      "git_blob": "a65e536fb93c8162d8ad22cbec5c1213a0b5dcc0",
+      "sha256": "750c8745af28b5db31d8adcbb40bb4ef445b9f573700fba1394aa7f3dcda6f76",
+      "bytes": 26179
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/inputs/validation.json",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/inputs/validation.json",
+      "git_blob": "4fa6b2e0c233a7f0329d017c4d1ac8216ddd3cd0",
+      "sha256": "5e156e602885f92b63485aec643478067284f923f92c7067c9b593d4b7484879",
+      "bytes": 30884
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/inputs/verify.py",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/inputs/verify.py",
+      "git_blob": "ca839455f97271952508e8d63b88104470b80fed",
+      "sha256": "9176f553942caf658b816e3db2d5db8b8ef3c503b049aca0e17aa1e9a4b2b1ad",
+      "bytes": 17838
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/inputs/verify_global_model.py",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/inputs/verify_global_model.py",
+      "git_blob": "3623ca64247ae6baa12cdcc42d1d908d9f3d0dbf",
+      "sha256": "b30de169e8b7c26736524c2fa7ec08088bf73b32b472b6fccd21dd539e8d6804",
+      "bytes": 3687
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/interval_arithmetic.py",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/interval_arithmetic.py",
+      "git_blob": "af5844fc4794d51b2169ca04df9a2b71d3a17b6f",
+      "sha256": "c03a4d5daf229ee333543e70bf213c00a773eecf6f73ab8596e805b12a20eb2d",
+      "bytes": 4084
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/obstacle_barrier.md",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/obstacle_barrier.md",
+      "git_blob": "65f94c450cc9bc48ae3e1c0a282bc32ac714e443",
+      "sha256": "cc107e8d04d1e240f059680e3b65c9da7e8dc5a94c65f868173632b86e6722aa",
+      "bytes": 12462
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/obstacle_validation.json",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/obstacle_validation.json",
+      "git_blob": "702a206df9190a29d4103fbb5b54f7a03adbfd06",
+      "sha256": "0ec91836f0d59a34aaa70292256bea338104da1f0b2e33c47b0fcda190f62313",
+      "bytes": 7164
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/polynomial_tools.py",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/polynomial_tools.py",
+      "git_blob": "12f15a1f03b1935e69e32559ce7529dad001818b",
+      "sha256": "3ae1a1ed8ec634ebcb4d14fadab55353679cbde988b907c6de791c02a48ced42",
+      "bytes": 2764
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/prepare_background.py",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/prepare_background.py",
+      "git_blob": "87caadee1e61f4d19ccf4ecce525409056c8367b",
+      "sha256": "924b522dad8ee593047131b770c67c48e5277d2af5ee8bff1a6d462e36bb5646",
+      "bytes": 1047
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/proof-map.md",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/proof-map.md",
+      "git_blob": "cd47539e6ef85f8b2b42dee2ac7dd053c91140b4",
+      "sha256": "3b0a4ceee25855805784f5290e350b5e19b8d48a5ecdfaf116702eac25301462",
+      "bytes": 2834
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/provenance.json",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/provenance.json",
+      "git_blob": "2992154a28d4584673f98b998d5f8b70e257dd6a",
+      "sha256": "09a726a3be64a3ae6e2e749c84d56880968e45518b3bb087d21c4c5fa39a3349",
+      "bytes": 8560
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/report.md",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/report.md",
+      "git_blob": "d06b63c214e231abbac3f56641bb445096b06864",
+      "sha256": "1a04213178bf821feacb515f9dcfd742e4c0a9d92fa757a7a6cf6deadcfd9ea5",
+      "bytes": 19992
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/validation.json",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/validation.json",
+      "git_blob": "1d75df333f8e83f6bc5daf3062e989c350e46714",
+      "sha256": "774e95c142f23983cda446f428c42d889d9ee7d73fa86172fc713f3df0f248e3",
+      "bytes": 30897
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/verify.py",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/verify.py",
+      "git_blob": "3f7d95842b13fcc7e3aa3a7702d726f8b196a533",
+      "sha256": "1720ee6c06b4650a8407c1c59ca924fb54bbab6071a1179d871dacc9e2716d0d",
+      "bytes": 17859
+    },
+    {
+      "path": "upstream/research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/verify_obstacle_constants.py",
+      "repository_path": "research/conjecture-d/kappa-theorem-progress-2026-09-28/packages/kappa_obstacle_barrier_20260928/verify_obstacle_constants.py",
+      "git_blob": "3876486ef5d6efa7d8fbf813fc2a5f791155e82b",
+      "sha256": "8a383caa456ca47b9f9214e7bb4a50be0b5093aac38f9e9cf01ef37219269155",
+      "bytes": 3717
     }
-  ]
+  ],
+  "latest_remote_check": {
+    "commit": "736593ab602f7606e2eac210cb43065e301efa2e",
+    "checked_at": "2026-09-29T07:54:49.420442+00:00",
+    "unchanged_from_pinned_commit": [
+      "research/conjecture-d/kappa-theorem-goal-2026-09-26.md",
+      "research/conjecture-d/kappa-theorem-progress-2026-09-28"
+    ],
+    "note": "The precise goal and 2026-09-28 result were already present at the original pin. Reference working-tree HEAD was not advanced; these paths were compared against the available latest upstream Git object."
+  }
 }

@@ -1,0 +1,317 @@
+{
+  "passed": true,
+  "checks_total": 48,
+  "checks": [
+    {
+      "name": "obstacle root lower sign",
+      "passed": true
+    },
+    {
+      "name": "obstacle root upper sign",
+      "passed": true
+    },
+    {
+      "name": "conditional finite endpoint below method ceiling",
+      "passed": true
+    },
+    {
+      "name": "method ceiling below .15 even at four pi",
+      "passed": true
+    },
+    {
+      "name": "fixed q exceeds four pi",
+      "passed": true
+    },
+    {
+      "name": "q necessary for .15 is below four pi",
+      "passed": true
+    },
+    {
+      "name": "improvement between 57 and 59 percent",
+      "passed": true
+    },
+    {
+      "name": "K_envelope_q_current independent intervals overlap",
+      "passed": true
+    },
+    {
+      "name": "K_envelope_ideal_q_four_pi independent intervals overlap",
+      "passed": true
+    },
+    {
+      "name": "q_strictly_required_for_015 independent intervals overlap",
+      "passed": true
+    },
+    {
+      "name": "HMR vacuum root lower sign",
+      "passed": true
+    },
+    {
+      "name": "HMR vacuum root upper sign",
+      "passed": true
+    },
+    {
+      "name": "HMR coefficient range",
+      "passed": true
+    },
+    {
+      "name": "archive sha256 kappa_obstacle_barrier_20260928.zip",
+      "passed": true
+    },
+    {
+      "name": "archive sha256 kappa_global_envelope_20260928.zip",
+      "passed": true
+    },
+    {
+      "name": "archive sha256 kappa_fourier_edge_20260928.zip",
+      "passed": true
+    },
+    {
+      "name": "archive sha256 kappa_cauchy_circle_20260928.zip",
+      "passed": true
+    },
+    {
+      "name": "archive sha256 kappa_quantile_density_20260927.zip",
+      "passed": true
+    },
+    {
+      "name": "archive sha256 kappa_chebyshev_bands_20260927.zip",
+      "passed": true
+    },
+    {
+      "name": "archive sha256 kappa_distributed_zeros_20260927.zip",
+      "passed": true
+    },
+    {
+      "name": "archive sha256 kappa_tapered_compensation_20260927.zip",
+      "passed": true
+    },
+    {
+      "name": "archive sha256 kappa_slit_domain_20260927.zip",
+      "passed": true
+    },
+    {
+      "name": "archive sha256 kappa_conformal_disk_20260927.zip",
+      "passed": true
+    },
+    {
+      "name": "archive sha256 kappa_gauged_boundary_20260927.zip",
+      "passed": true
+    },
+    {
+      "name": "archive sha256 kappa_shifted_sqrt_20260926.zip",
+      "passed": true
+    },
+    {
+      "name": "archive sha256 kappa_lower_lift_20260926.zip",
+      "passed": true
+    },
+    {
+      "name": "archive sha256 kappa_star_20260926.zip",
+      "passed": true
+    },
+    {
+      "name": "archive sha256 kappa_research_20260926.zip",
+      "passed": true
+    },
+    {
+      "name": "source manifest kappa_cauchy_circle_20260928",
+      "passed": true
+    },
+    {
+      "name": "source manifest kappa_chebyshev_bands_20260927",
+      "passed": true
+    },
+    {
+      "name": "source manifest kappa_conformal_disk_20260927",
+      "passed": true
+    },
+    {
+      "name": "source manifest kappa_distributed_zeros_20260927",
+      "passed": true
+    },
+    {
+      "name": "source manifest kappa_fourier_edge_20260928",
+      "passed": true
+    },
+    {
+      "name": "source manifest kappa_gauged_boundary_20260927",
+      "passed": true
+    },
+    {
+      "name": "source manifest kappa_global_envelope_20260928",
+      "passed": true
+    },
+    {
+      "name": "source manifest kappa_lower_lift_20260926",
+      "passed": true
+    },
+    {
+      "name": "source manifest kappa_obstacle_barrier_20260928",
+      "passed": true
+    },
+    {
+      "name": "source manifest kappa_quantile_density_20260927",
+      "passed": true
+    },
+    {
+      "name": "source manifest kappa_research_20260926",
+      "passed": true
+    },
+    {
+      "name": "source manifest kappa_shifted_sqrt_20260926",
+      "passed": true
+    },
+    {
+      "name": "source manifest kappa_slit_domain_20260927",
+      "passed": true
+    },
+    {
+      "name": "source manifest kappa_star_20260926",
+      "passed": true
+    },
+    {
+      "name": "source manifest kappa_tapered_compensation_20260927",
+      "passed": true
+    },
+    {
+      "name": "byte-identical latest replay validation.json",
+      "passed": true
+    },
+    {
+      "name": "byte-identical latest replay certificate.json",
+      "passed": true
+    },
+    {
+      "name": "byte-identical latest replay certificate_recheck.json",
+      "passed": true
+    },
+    {
+      "name": "byte-identical latest replay obstacle_validation.json",
+      "passed": true
+    },
+    {
+      "name": "byte-identical HMR-stage replay",
+      "passed": true
+    }
+  ],
+  "package_manifests": [
+    {
+      "package": "kappa_cauchy_circle_20260928",
+      "manifest": "MANIFEST.sha256",
+      "entries": 21,
+      "passed": true
+    },
+    {
+      "package": "kappa_chebyshev_bands_20260927",
+      "manifest": "MANIFEST.sha256",
+      "entries": 19,
+      "passed": true
+    },
+    {
+      "package": "kappa_conformal_disk_20260927",
+      "manifest": "MANIFEST.sha256",
+      "entries": 12,
+      "passed": true
+    },
+    {
+      "package": "kappa_distributed_zeros_20260927",
+      "manifest": "MANIFEST.sha256",
+      "entries": 18,
+      "passed": true
+    },
+    {
+      "package": "kappa_fourier_edge_20260928",
+      "manifest": "MANIFEST.sha256",
+      "entries": 26,
+      "passed": true
+    },
+    {
+      "package": "kappa_gauged_boundary_20260927",
+      "manifest": "MANIFEST.sha256",
+      "entries": 11,
+      "passed": true
+    },
+    {
+      "package": "kappa_global_envelope_20260928",
+      "manifest": "MANIFEST.sha256",
+      "entries": 32,
+      "passed": true
+    },
+    {
+      "package": "kappa_lower_lift_20260926",
+      "manifest": "SHA256SUMS",
+      "entries": 6,
+      "passed": true
+    },
+    {
+      "package": "kappa_obstacle_barrier_20260928",
+      "manifest": "MANIFEST.sha256",
+      "entries": 28,
+      "passed": true
+    },
+    {
+      "package": "kappa_quantile_density_20260927",
+      "manifest": "MANIFEST.sha256",
+      "entries": 21,
+      "passed": true
+    },
+    {
+      "package": "kappa_research_20260926",
+      "manifest": "SHA256SUMS.txt",
+      "entries": 5,
+      "passed": true
+    },
+    {
+      "package": "kappa_shifted_sqrt_20260926",
+      "manifest": "MANIFEST.sha256",
+      "entries": 8,
+      "passed": true
+    },
+    {
+      "package": "kappa_slit_domain_20260927",
+      "manifest": "MANIFEST.sha256",
+      "entries": 12,
+      "passed": true
+    },
+    {
+      "package": "kappa_star_20260926",
+      "manifest": "checksums.sha256",
+      "entries": 6,
+      "passed": true
+    },
+    {
+      "package": "kappa_tapered_compensation_20260927",
+      "manifest": "MANIFEST.sha256",
+      "entries": 14,
+      "passed": true
+    }
+  ],
+  "independent_constants": {
+    "golden": {
+      "lower": "0.0901699437494742410229341718281905886015458990288143106772431135263023140945122485360360209469556872",
+      "upper": "0.0901699437494742410229341718281905886015458990288143106772431135263023140945122485360360209469556875"
+    },
+    "improvement_percent": {
+      "lower": "57.8696781662681407683855702293914758478018660272650745939216234453582660713667913091353263617820087700",
+      "upper": "57.8696781662681407683855702293914758478018660272650745939216234453582660713667913091353263617820093000"
+    },
+    "K_envelope_current": {
+      "lower": "0.1423516644467403558387285264034281535499879938295620394566072570217865952083447275617031079983170848",
+      "upper": "0.1423516644467403558387285264034281535499879938295620394566079693309443909729498088421241261857565544"
+    },
+    "K_envelope_ideal": {
+      "lower": "0.1423559551946693111549145202268862158523384716805876808242583579046336913851354334735270857181608969",
+      "upper": "0.1423559551946693111549145202268862158523384716805876808242590702352618300183452251365551448293076741"
+    },
+    "q_needed_for_015": {
+      "lower": "12.2419909575116101500326208929435998289947342264585706062237560339445243935625820497068010285351825430",
+      "upper": "12.2419909575116101500326208929435998289947342264585706062237866626073594214041808161843454751762360395"
+    },
+    "HMR_kappa_upper": {
+      "lower": "0.4112093761086792451496149767727717494296154337554742972667331247489253266728395750047687671803154339",
+      "upper": "0.4112093761086792451496149767727717507187810963876993584370357288119788023487773051812305130644464689"
+    }
+  },
+  "scope": "Independent constants, source integrity, and byte comparisons; no proof of foundational P1-P4, actual spectrum, finite a0, or global optimality."
+}

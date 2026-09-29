@@ -1,0 +1,1272 @@
+[
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/MANIFEST.sha256",
+    "bytes": 1844,
+    "sha256": "e4edd3b178b5b58b8686098608119cc784c02a5f06e031f01cb4407ea7c2dfef"
+  },
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/README.md",
+    "bytes": 2572,
+    "sha256": "e922fa534153ff7c14a4052754c98ebb968429be6e5f01dfcb8dbfdab4ea1c9e"
+  },
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/certificate.json",
+    "bytes": 469414,
+    "sha256": "2f14b84782f9e5dfb95c4d3b004e86a4303b4a96cd43ccedcd32ffc3488b654e"
+  },
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/certificate_recheck.json",
+    "bytes": 545,
+    "sha256": "a485ab14062f58bdc033ed120d117cd2cc817f0e945e8acbcbcc8ed5b52bb330"
+  },
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/check_saved_certificates.py",
+    "bytes": 5541,
+    "sha256": "61eff94347d106d037fd0c3fd4a9a20d24a33365cbf786d0c283dae1a99cecaf"
+  },
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/inputs/coefficient_certificate.json",
+    "bytes": 115021,
+    "sha256": "0c6eb5ea744d5de89bb4c43a2f1ab8f13590c57902ce16732d273ffb0f0db428"
+  },
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/inputs/previous_check_saved_certificates.py",
+    "bytes": 3694,
+    "sha256": "bf264b4ca3bd996cc7dd0f53315051773b294e88007a88329ae1e26b3315e3d2"
+  },
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/inputs/previous_verify.py",
+    "bytes": 10819,
+    "sha256": "ed364c6b85969680b8a2f5db4ed1f10e2e7fd93a5e6b8d992e7bf1752a96ac3e"
+  },
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/inputs/proof-map.md",
+    "bytes": 3133,
+    "sha256": "73f169d408e1001d09edb9bb7470686e502c367b508e658c1b41f63b175c27c0"
+  },
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/inputs/provenance.json",
+    "bytes": 7217,
+    "sha256": "2ce41ce79aa0e68657b31d81817cd575aa56a51e508063fc5b1d0402d0e2dcbc"
+  },
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/inputs/report.md",
+    "bytes": 29212,
+    "sha256": "ec20b523ee2ad9c8f56ad10d2bc2bbbd699ea7c2e143add4b9a02f168b5b7ed9"
+  },
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/inputs/validation.json",
+    "bytes": 22996,
+    "sha256": "2ac732028fbe3c4cf51ce2a030e8027caccae5aaf6518fea25d27241f6b84a67"
+  },
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/interval_arithmetic.py",
+    "bytes": 4084,
+    "sha256": "c03a4d5daf229ee333543e70bf213c00a773eecf6f73ab8596e805b12a20eb2d"
+  },
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/polynomial_tools.py",
+    "bytes": 2764,
+    "sha256": "3ae1a1ed8ec634ebcb4d14fadab55353679cbde988b907c6de791c02a48ced42"
+  },
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/prior_certificate_recheck.json",
+    "bytes": 440,
+    "sha256": "f82e01b3f19a46e9b317a5ff95190cecac8ff984c1c51ad47ba41fbafb11bd0d"
+  },
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/prior_coefficient_recheck.json",
+    "bytes": 115021,
+    "sha256": "0c6eb5ea744d5de89bb4c43a2f1ab8f13590c57902ce16732d273ffb0f0db428"
+  },
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/prior_recheck.json",
+    "bytes": 22996,
+    "sha256": "2ac732028fbe3c4cf51ce2a030e8027caccae5aaf6518fea25d27241f6b84a67"
+  },
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/proof-map.md",
+    "bytes": 3396,
+    "sha256": "f07eae0287bf28a9e9ad2b13d526d84b65676293aa91515ae1d52d68a0cd4eea"
+  },
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/provenance.json",
+    "bytes": 8307,
+    "sha256": "07c234bcf9b66c0c1c226680cd0dd10aa3c2957f5992718d699e40b2200add70"
+  },
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/report.md",
+    "bytes": 31014,
+    "sha256": "f265d444eb8479329d0dc4eefc3b22958477aa31d992e554877b9d9d2d577da0"
+  },
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/validation.json",
+    "bytes": 25871,
+    "sha256": "eca61252211a191fa5639b9b7dcf02ecf8e0dee637d6d4ce39f6000bda9e7157"
+  },
+  {
+    "path": "packages/kappa_cauchy_circle_20260928/verify.py",
+    "bytes": 15421,
+    "sha256": "b6ad4522ac19c7845d0e5275c3646ab83a579d8436a52ab4414f13e5a9b311a1"
+  },
+  {
+    "path": "packages/kappa_chebyshev_bands_20260927/MANIFEST.sha256",
+    "bytes": 1691,
+    "sha256": "1c36a058e60eedf187a3a11b246a6dc54758511d9e383183b069bd1f68bd4c9c"
+  },
+  {
+    "path": "packages/kappa_chebyshev_bands_20260927/README.md",
+    "bytes": 2558,
+    "sha256": "584be040a59722b358059858a986816b8bf40a9629400062ca79dd1238885862"
+  },
+  {
+    "path": "packages/kappa_chebyshev_bands_20260927/certificate_recheck.json",
+    "bytes": 333,
+    "sha256": "dc76a40adaaf6fc4c65b9c73e62e664bc0dfe3a2c4ef495b9b6ea662b4b37966"
+  },
+  {
+    "path": "packages/kappa_chebyshev_bands_20260927/check_saved_certificates.py",
+    "bytes": 3438,
+    "sha256": "f4cc8f75ea0cd758a4db5904dd06d109e90de07767651959646b49892b899a8f"
+  },
+  {
+    "path": "packages/kappa_chebyshev_bands_20260927/inputs/previous_polynomial_certificate.json",
+    "bytes": 500512,
+    "sha256": "5a180888cce00dc2efbb3255a7ffb9151f9931bc150c4b77e23cb7381a57d979"
+  },
+  {
+    "path": "packages/kappa_chebyshev_bands_20260927/inputs/previous_proof-map.md",
+    "bytes": 2829,
+    "sha256": "dfa6e970fc75d2c6809647749bdcda0c21465b22005580ea23ca67a93a54e556"
+  },
+  {
+    "path": "packages/kappa_chebyshev_bands_20260927/inputs/previous_provenance.json",
+    "bytes": 6884,
+    "sha256": "5196d76e03bfc7c716fa471328040ae8ccb69b0759c3921f4885092deacb5af8"
+  },
+  {
+    "path": "packages/kappa_chebyshev_bands_20260927/inputs/previous_report.md",
+    "bytes": 29413,
+    "sha256": "f58ea063be53d01eb0327ad01c1001ef95e90ff0fd830290caade5bf904bbdd4"
+  },
+  {
+    "path": "packages/kappa_chebyshev_bands_20260927/inputs/previous_validation.json",
+    "bytes": 41641,
+    "sha256": "9bd12417147156a22244eff31d9e33835aacf1a8af7100634c17e7ac91515a3a"
+  },
+  {
+    "path": "packages/kappa_chebyshev_bands_20260927/inputs/previous_verify.py",
+    "bytes": 14963,
+    "sha256": "735a791bbc1949653008d30370f52970883ec5534c6a9099fefb93d1797d2038"
+  },
+  {
+    "path": "packages/kappa_chebyshev_bands_20260927/interval_arithmetic.py",
+    "bytes": 4084,
+    "sha256": "c03a4d5daf229ee333543e70bf213c00a773eecf6f73ab8596e805b12a20eb2d"
+  },
+  {
+    "path": "packages/kappa_chebyshev_bands_20260927/polynomial_certificate.json",
+    "bytes": 1697849,
+    "sha256": "f6a18b598c9711a1a6a40085fcdb87a1e799154852a4e0e75292929fe3180818"
+  },
+  {
+    "path": "packages/kappa_chebyshev_bands_20260927/polynomial_tools.py",
+    "bytes": 2764,
+    "sha256": "3ae1a1ed8ec634ebcb4d14fadab55353679cbde988b907c6de791c02a48ced42"
+  },
+  {
+    "path": "packages/kappa_chebyshev_bands_20260927/prior_polynomial_recheck.json",
+    "bytes": 500512,
+    "sha256": "5a180888cce00dc2efbb3255a7ffb9151f9931bc150c4b77e23cb7381a57d979"
+  },
+  {
+    "path": "packages/kappa_chebyshev_bands_20260927/prior_recheck.json",
+    "bytes": 41641,
+    "sha256": "9bd12417147156a22244eff31d9e33835aacf1a8af7100634c17e7ac91515a3a"
+  },
+  {
+    "path": "packages/kappa_chebyshev_bands_20260927/proof-map.md",
+    "bytes": 2690,
+    "sha256": "33ee2201b85af2a5c32b927a5411229745a9e6c2d9c58f4d130ac49c2ae94761"
+  },
+  {
+    "path": "packages/kappa_chebyshev_bands_20260927/provenance.json",
+    "bytes": 6644,
+    "sha256": "62363df397af255a56737ef3e406f2cb22e06300f56c10a5076586c46973d4ed"
+  },
+  {
+    "path": "packages/kappa_chebyshev_bands_20260927/report.md",
+    "bytes": 32527,
+    "sha256": "1c4e9c23ccd0ddb16f9514ea7f36c433ce508904185bab24fb55e9d1d3531c3e"
+  },
+  {
+    "path": "packages/kappa_chebyshev_bands_20260927/validation.json",
+    "bytes": 49944,
+    "sha256": "151fac4d01e70fb62a2a240a9a71d5637eac8c4f5d1bc351ba53e28cc26c1777"
+  },
+  {
+    "path": "packages/kappa_chebyshev_bands_20260927/verify.py",
+    "bytes": 14869,
+    "sha256": "31a839e7acdac0852a94b090a0bb443b481a0c90fd82059af2be58fc0e4741aa"
+  },
+  {
+    "path": "packages/kappa_conformal_disk_20260927/MANIFEST.sha256",
+    "bytes": 1022,
+    "sha256": "43f9beaed49f0790e23f698d5a7e132ced69a85f73b7f6a8d5cf9fcf16b16251"
+  },
+  {
+    "path": "packages/kappa_conformal_disk_20260927/README.md",
+    "bytes": 1715,
+    "sha256": "99b6f35fc9592d8b006b7cfeffe6f4e267b8eaac7437edea664c770121076b5d"
+  },
+  {
+    "path": "packages/kappa_conformal_disk_20260927/inputs/previous_proof-map.md",
+    "bytes": 2616,
+    "sha256": "d47df928daed5d2c8a549a04eb0bbd6db32d366e7ab9c516765b1bde88d1c4ba"
+  },
+  {
+    "path": "packages/kappa_conformal_disk_20260927/inputs/previous_report.md",
+    "bytes": 26133,
+    "sha256": "9224347691016af00ce4572a3aacebd680580245cf7fb31a18b5db1136b4575a"
+  },
+  {
+    "path": "packages/kappa_conformal_disk_20260927/inputs/previous_validation.json",
+    "bytes": 20172,
+    "sha256": "48b1dbaedf53da7a1c0c65c224b9899a5901f5237db39890e153480a72c2f5dd"
+  },
+  {
+    "path": "packages/kappa_conformal_disk_20260927/inputs/previous_verify.py",
+    "bytes": 7138,
+    "sha256": "277372a77481e27ad39cd57f30936a7aad8931a34c7cd5109cdb6c749da720b0"
+  },
+  {
+    "path": "packages/kappa_conformal_disk_20260927/interval_arithmetic.py",
+    "bytes": 4084,
+    "sha256": "c03a4d5daf229ee333543e70bf213c00a773eecf6f73ab8596e805b12a20eb2d"
+  },
+  {
+    "path": "packages/kappa_conformal_disk_20260927/prior_recheck.json",
+    "bytes": 20172,
+    "sha256": "48b1dbaedf53da7a1c0c65c224b9899a5901f5237db39890e153480a72c2f5dd"
+  },
+  {
+    "path": "packages/kappa_conformal_disk_20260927/proof-map.md",
+    "bytes": 2514,
+    "sha256": "75db23704915fcee909c6e10a95d7b182c0be65f7cb038777762ebec9cfcf7f4"
+  },
+  {
+    "path": "packages/kappa_conformal_disk_20260927/provenance.json",
+    "bytes": 5601,
+    "sha256": "60f10aecb4dae4a41c1721c221b369418122c094eefbde31ec12548f7b6544e5"
+  },
+  {
+    "path": "packages/kappa_conformal_disk_20260927/report.md",
+    "bytes": 24604,
+    "sha256": "89fa2fde0f4db20a96960b20aafa5285f81fd4aab7ec902157d6ebddde295ec8"
+  },
+  {
+    "path": "packages/kappa_conformal_disk_20260927/validation.json",
+    "bytes": 23498,
+    "sha256": "2384323ab7ec9a26fb6c1f1b98d8778f22bd956b94cb3a3541835047154cac1d"
+  },
+  {
+    "path": "packages/kappa_conformal_disk_20260927/verify.py",
+    "bytes": 8993,
+    "sha256": "023ff700473b608175a069f7fbd1e5fb50360a0bcbdfb88f06ce4599ded401b5"
+  },
+  {
+    "path": "packages/kappa_distributed_zeros_20260927/MANIFEST.sha256",
+    "bytes": 1593,
+    "sha256": "00a3d503f5820415d382b8c12aef9758db3bc66a176b75f49fdb3e08b714c254"
+  },
+  {
+    "path": "packages/kappa_distributed_zeros_20260927/README.md",
+    "bytes": 1793,
+    "sha256": "9210ee2d1738c183828ab839069fbb119145020315674ab06eab778e12be9944"
+  },
+  {
+    "path": "packages/kappa_distributed_zeros_20260927/certificate_recheck.json",
+    "bytes": 333,
+    "sha256": "ddad44a46c4eb6639dec19a6983276e5ee9c71fe2bbe5d93805eaa60393f109a"
+  },
+  {
+    "path": "packages/kappa_distributed_zeros_20260927/check_saved_certificates.py",
+    "bytes": 3438,
+    "sha256": "f4cc8f75ea0cd758a4db5904dd06d109e90de07767651959646b49892b899a8f"
+  },
+  {
+    "path": "packages/kappa_distributed_zeros_20260927/inputs/previous_polynomial_certificate.json",
+    "bytes": 209220,
+    "sha256": "ebaa10314811f416a3c5f17b75339ccb6ebedaf0cb5ca988322a8ad2ee132ab4"
+  },
+  {
+    "path": "packages/kappa_distributed_zeros_20260927/inputs/previous_proof-map.md",
+    "bytes": 2717,
+    "sha256": "ece9cbdbc99cc10c02880fd06f79f3192f70f0b6a27f29181f056153eb411ea1"
+  },
+  {
+    "path": "packages/kappa_distributed_zeros_20260927/inputs/previous_report.md",
+    "bytes": 27845,
+    "sha256": "abfea0815db57acf5c8b06f2b3dfffb650980536ed390a95d19fc1d1d9a36a5e"
+  },
+  {
+    "path": "packages/kappa_distributed_zeros_20260927/inputs/previous_validation.json",
+    "bytes": 30462,
+    "sha256": "9982ddc93c51db2f9b4c9c318495a7738f24d2f05e1367cc0a205e736fe6cb0d"
+  },
+  {
+    "path": "packages/kappa_distributed_zeros_20260927/inputs/previous_verify.py",
+    "bytes": 14619,
+    "sha256": "43fd5d1d277161482d11fc3ab9bcd12f5c7bc2d211c3cbcc94549bed3ac4aa82"
+  },
+  {
+    "path": "packages/kappa_distributed_zeros_20260927/interval_arithmetic.py",
+    "bytes": 4084,
+    "sha256": "c03a4d5daf229ee333543e70bf213c00a773eecf6f73ab8596e805b12a20eb2d"
+  },
+  {
+    "path": "packages/kappa_distributed_zeros_20260927/polynomial_certificate.json",
+    "bytes": 500512,
+    "sha256": "5a180888cce00dc2efbb3255a7ffb9151f9931bc150c4b77e23cb7381a57d979"
+  },
+  {
+    "path": "packages/kappa_distributed_zeros_20260927/polynomial_tools.py",
+    "bytes": 2764,
+    "sha256": "3ae1a1ed8ec634ebcb4d14fadab55353679cbde988b907c6de791c02a48ced42"
+  },
+  {
+    "path": "packages/kappa_distributed_zeros_20260927/prior_polynomial_recheck.json",
+    "bytes": 209220,
+    "sha256": "ebaa10314811f416a3c5f17b75339ccb6ebedaf0cb5ca988322a8ad2ee132ab4"
+  },
+  {
+    "path": "packages/kappa_distributed_zeros_20260927/prior_recheck.json",
+    "bytes": 30462,
+    "sha256": "9982ddc93c51db2f9b4c9c318495a7738f24d2f05e1367cc0a205e736fe6cb0d"
+  },
+  {
+    "path": "packages/kappa_distributed_zeros_20260927/proof-map.md",
+    "bytes": 2829,
+    "sha256": "dfa6e970fc75d2c6809647749bdcda0c21465b22005580ea23ca67a93a54e556"
+  },
+  {
+    "path": "packages/kappa_distributed_zeros_20260927/provenance.json",
+    "bytes": 6884,
+    "sha256": "5196d76e03bfc7c716fa471328040ae8ccb69b0759c3921f4885092deacb5af8"
+  },
+  {
+    "path": "packages/kappa_distributed_zeros_20260927/report.md",
+    "bytes": 29413,
+    "sha256": "f58ea063be53d01eb0327ad01c1001ef95e90ff0fd830290caade5bf904bbdd4"
+  },
+  {
+    "path": "packages/kappa_distributed_zeros_20260927/validation.json",
+    "bytes": 41641,
+    "sha256": "9bd12417147156a22244eff31d9e33835aacf1a8af7100634c17e7ac91515a3a"
+  },
+  {
+    "path": "packages/kappa_distributed_zeros_20260927/verify.py",
+    "bytes": 14963,
+    "sha256": "735a791bbc1949653008d30370f52970883ec5534c6a9099fefb93d1797d2038"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/MANIFEST.sha256",
+    "bytes": 2227,
+    "sha256": "d2003c5f8dce69eb55b47164463c0a45f7d0a2bd26d8922558b139bf518d20ef"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/README.md",
+    "bytes": 1926,
+    "sha256": "5d0d16e45f2adb5c83b0cf9193570dd7b1371ecfe2057e85c8432179088280e8"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/certificate.json",
+    "bytes": 613118,
+    "sha256": "c8810a07435cef228adf85073b5447dd081ab608e96a07c66b69e227ae3f5b61"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/certificate_recheck.json",
+    "bytes": 705,
+    "sha256": "de1fee7181fdd09680a81c8d2d15bc97fd716463523ad94d4a5cf4e883e29088"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/check_saved_certificates.py",
+    "bytes": 6695,
+    "sha256": "d745e32bd62efcb2ce8ef095f05a141c9a80daa7d0406e52b7237ee64290ace3"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/design_gauge.py",
+    "bytes": 3494,
+    "sha256": "ed4a15b18100e6ae05345e4f2420e8a2761c677bb3aa78e2475a5500a1b9e75d"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/edge_analysis.md",
+    "bytes": 5933,
+    "sha256": "8adb42acc82bd0cb31fa2aefc0b48c4bbb6789d9f9f2e3f90c15692b43092aaa"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/edge_validation.json",
+    "bytes": 4971,
+    "sha256": "776689907da1984a161e0d207fa23e7f37139627e164f9a6303687b4d8b67f3f"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/gauge_design.json",
+    "bytes": 1707,
+    "sha256": "8fb8ddb48480c94c26e25dd368b31849ec4bcbb85a16e67e77fd8814501417f7"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/inputs/certificate.json",
+    "bytes": 469414,
+    "sha256": "2f14b84782f9e5dfb95c4d3b004e86a4303b4a96cd43ccedcd32ffc3488b654e"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/inputs/check_saved_certificates.py",
+    "bytes": 5541,
+    "sha256": "61eff94347d106d037fd0c3fd4a9a20d24a33365cbf786d0c283dae1a99cecaf"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/inputs/proof-map.md",
+    "bytes": 3396,
+    "sha256": "f07eae0287bf28a9e9ad2b13d526d84b65676293aa91515ae1d52d68a0cd4eea"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/inputs/provenance.json",
+    "bytes": 8307,
+    "sha256": "07c234bcf9b66c0c1c226680cd0dd10aa3c2957f5992718d699e40b2200add70"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/inputs/report.md",
+    "bytes": 31014,
+    "sha256": "f265d444eb8479329d0dc4eefc3b22958477aa31d992e554877b9d9d2d577da0"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/inputs/validation.json",
+    "bytes": 25871,
+    "sha256": "eca61252211a191fa5639b9b7dcf02ecf8e0dee637d6d4ce39f6000bda9e7157"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/inputs/verify.py",
+    "bytes": 15421,
+    "sha256": "b6ad4522ac19c7845d0e5275c3646ab83a579d8436a52ab4414f13e5a9b311a1"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/interval_arithmetic.py",
+    "bytes": 4084,
+    "sha256": "c03a4d5daf229ee333543e70bf213c00a773eecf6f73ab8596e805b12a20eb2d"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/polynomial_tools.py",
+    "bytes": 2764,
+    "sha256": "3ae1a1ed8ec634ebcb4d14fadab55353679cbde988b907c6de791c02a48ced42"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/prior_certificate_recheck.json",
+    "bytes": 469414,
+    "sha256": "2f14b84782f9e5dfb95c4d3b004e86a4303b4a96cd43ccedcd32ffc3488b654e"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/prior_checker_recheck.json",
+    "bytes": 545,
+    "sha256": "a485ab14062f58bdc033ed120d117cd2cc817f0e945e8acbcbcc8ed5b52bb330"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/prior_recheck.json",
+    "bytes": 25871,
+    "sha256": "eca61252211a191fa5639b9b7dcf02ecf8e0dee637d6d4ce39f6000bda9e7157"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/proof-map.md",
+    "bytes": 2812,
+    "sha256": "e81bd9aa1c4a10dc04c789926b76e158c01710ca647501312a8285fd58d4cc88"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/provenance.json",
+    "bytes": 7388,
+    "sha256": "f3ec1d984c6f78123beeccc190137eb5d52f6bd62e51bcef385ff350dbcbb025"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/report.md",
+    "bytes": 29109,
+    "sha256": "0e7a303deb7ea71f282ff9763a254cb41bfa4137b0588f44b47e144bf5dd3d0d"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/validation.json",
+    "bytes": 28657,
+    "sha256": "4a52656a8c7dd2515031dfa378ce54e9ba25814ea06ea371757642fc971e6e6d"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/verify.py",
+    "bytes": 16978,
+    "sha256": "f1b7c81abdc7c84df607b0cabbc5b8dee9af0721455cce05b85c99d0d540b774"
+  },
+  {
+    "path": "packages/kappa_fourier_edge_20260928/verify_edge.py",
+    "bytes": 3144,
+    "sha256": "86fcfcecf23d8de720a648c59a52b0a45dd3baa5b6bc10a03274dcaf2385d76b"
+  },
+  {
+    "path": "packages/kappa_gauged_boundary_20260927/MANIFEST.sha256",
+    "bytes": 924,
+    "sha256": "df8ec11a3efbac0a269f332f66132d1161e84ba8f29ebd71f22885fd539bcfbc"
+  },
+  {
+    "path": "packages/kappa_gauged_boundary_20260927/README.md",
+    "bytes": 1920,
+    "sha256": "9b4fcc3937eb175e0f3721853e26b56c33a2cc2642bd9ac4373218f265a1b537"
+  },
+  {
+    "path": "packages/kappa_gauged_boundary_20260927/inputs/previous_proof-map.md",
+    "bytes": 1911,
+    "sha256": "e8ceaa835ba07cecdfbfd8bc1cb4c565c4db2dff9b695202e7544dbf6a1bc768"
+  },
+  {
+    "path": "packages/kappa_gauged_boundary_20260927/inputs/previous_report.md",
+    "bytes": 27963,
+    "sha256": "c52b34712b7ab46128fb7443c077ba6da168cf5c48642f827efb29a7f3cdf4f6"
+  },
+  {
+    "path": "packages/kappa_gauged_boundary_20260927/inputs/previous_verify.py",
+    "bytes": 8313,
+    "sha256": "82c38b5e03da9693bd4237ee49d77068b3c6a6430246d7c38468e7ab653c226a"
+  },
+  {
+    "path": "packages/kappa_gauged_boundary_20260927/interval_arithmetic.py",
+    "bytes": 4084,
+    "sha256": "c03a4d5daf229ee333543e70bf213c00a773eecf6f73ab8596e805b12a20eb2d"
+  },
+  {
+    "path": "packages/kappa_gauged_boundary_20260927/prior_recheck.json",
+    "bytes": 20821,
+    "sha256": "ecc0114b43edadbece723144c201ae6096e1e04d736c3d87f257c9f4e8862604"
+  },
+  {
+    "path": "packages/kappa_gauged_boundary_20260927/proof-map.md",
+    "bytes": 2616,
+    "sha256": "d47df928daed5d2c8a549a04eb0bbd6db32d366e7ab9c516765b1bde88d1c4ba"
+  },
+  {
+    "path": "packages/kappa_gauged_boundary_20260927/provenance.json",
+    "bytes": 6904,
+    "sha256": "6f7f4559f09adf4bf8d9aaeb82b7bce229ddeeb14a26b0d04c0a33eb86bbb464"
+  },
+  {
+    "path": "packages/kappa_gauged_boundary_20260927/report.md",
+    "bytes": 26133,
+    "sha256": "9224347691016af00ce4572a3aacebd680580245cf7fb31a18b5db1136b4575a"
+  },
+  {
+    "path": "packages/kappa_gauged_boundary_20260927/validation.json",
+    "bytes": 20172,
+    "sha256": "48b1dbaedf53da7a1c0c65c224b9899a5901f5237db39890e153480a72c2f5dd"
+  },
+  {
+    "path": "packages/kappa_gauged_boundary_20260927/verify.py",
+    "bytes": 7138,
+    "sha256": "277372a77481e27ad39cd57f30936a7aad8931a34c7cd5109cdb6c749da720b0"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/MANIFEST.sha256",
+    "bytes": 2797,
+    "sha256": "e3b410210aa5b102910bf45d9e76c2eb9b4dfb06a68d4ddab50deae6192e7694"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/README.md",
+    "bytes": 3060,
+    "sha256": "4a77d7e1cc4e94f898a113f7897380a02bf6709b9e47acc42a7641eb1436134f"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/background_design_input.json",
+    "bytes": 83480,
+    "sha256": "0770b5aac2ccaf899bc2da6bf42c1e5d08a03e0f957f269f33a9004c126f9695"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/certificate.json",
+    "bytes": 1124759,
+    "sha256": "da14cdef102fc16356496fc0ebb5ed4a6908f9e75645aceb2fe0bd9b6855c226"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/certificate_recheck.json",
+    "bytes": 803,
+    "sha256": "a987a5d87acf3aa440f8eac94dac5ed5c63bb2a1ae46d357000a9f942c19141c"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/check_saved_certificates.py",
+    "bytes": 7347,
+    "sha256": "14b6cd4d14f249568438246698caaeeda4a14b1ef61bbdb913d7081f9ac83933"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/design_gauge.py",
+    "bytes": 3494,
+    "sha256": "ed4a15b18100e6ae05345e4f2420e8a2761c677bb3aa78e2475a5500a1b9e75d"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/elliptic_series.py",
+    "bytes": 926,
+    "sha256": "f2dedaf33bb891eeb32680ef52f92cf4cd628173b4e11c15bdf61e96cdd353be"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/gauge_design.json",
+    "bytes": 1707,
+    "sha256": "515deff309459f22f2bc1a99d6b894bd6258251c86ae7473e9d447f1a108688c"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/global_model.md",
+    "bytes": 9457,
+    "sha256": "117a27d487dba59fdab2cb6e857e32eb04d982b127c6f3efca31fb0e53f4a70b"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/global_model_validation.json",
+    "bytes": 5587,
+    "sha256": "fbebc29720128bd2fedbcf0a6989e517ee924aa84bcd9406d6960eb95178e12d"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/inputs/certificate.json",
+    "bytes": 613118,
+    "sha256": "c8810a07435cef228adf85073b5447dd081ab608e96a07c66b69e227ae3f5b61"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/inputs/check_saved_certificates.py",
+    "bytes": 6695,
+    "sha256": "d745e32bd62efcb2ce8ef095f05a141c9a80daa7d0406e52b7237ee64290ace3"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/inputs/edge_analysis.md",
+    "bytes": 5933,
+    "sha256": "8adb42acc82bd0cb31fa2aefc0b48c4bbb6789d9f9f2e3f90c15692b43092aaa"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/inputs/edge_validation.json",
+    "bytes": 4971,
+    "sha256": "776689907da1984a161e0d207fa23e7f37139627e164f9a6303687b4d8b67f3f"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/inputs/provenance.json",
+    "bytes": 7388,
+    "sha256": "f3ec1d984c6f78123beeccc190137eb5d52f6bd62e51bcef385ff350dbcbb025"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/inputs/report.md",
+    "bytes": 29109,
+    "sha256": "0e7a303deb7ea71f282ff9763a254cb41bfa4137b0588f44b47e144bf5dd3d0d"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/inputs/validation.json",
+    "bytes": 28657,
+    "sha256": "4a52656a8c7dd2515031dfa378ce54e9ba25814ea06ea371757642fc971e6e6d"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/inputs/verify.py",
+    "bytes": 16978,
+    "sha256": "f1b7c81abdc7c84df607b0cabbc5b8dee9af0721455cce05b85c99d0d540b774"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/inputs/verify_edge.py",
+    "bytes": 3144,
+    "sha256": "86fcfcecf23d8de720a648c59a52b0a45dd3baa5b6bc10a03274dcaf2385d76b"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/interval_arithmetic.py",
+    "bytes": 4084,
+    "sha256": "c03a4d5daf229ee333543e70bf213c00a773eecf6f73ab8596e805b12a20eb2d"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/polynomial_tools.py",
+    "bytes": 2764,
+    "sha256": "3ae1a1ed8ec634ebcb4d14fadab55353679cbde988b907c6de791c02a48ced42"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/prepare_background.py",
+    "bytes": 1047,
+    "sha256": "924b522dad8ee593047131b770c67c48e5277d2af5ee8bff1a6d462e36bb5646"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/prior_certificate_recheck.json",
+    "bytes": 613118,
+    "sha256": "c8810a07435cef228adf85073b5447dd081ab608e96a07c66b69e227ae3f5b61"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/prior_checker_recheck.json",
+    "bytes": 705,
+    "sha256": "de1fee7181fdd09680a81c8d2d15bc97fd716463523ad94d4a5cf4e883e29088"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/prior_edge_recheck.json",
+    "bytes": 4971,
+    "sha256": "776689907da1984a161e0d207fa23e7f37139627e164f9a6303687b4d8b67f3f"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/prior_validation_recheck.json",
+    "bytes": 28657,
+    "sha256": "4a52656a8c7dd2515031dfa378ce54e9ba25814ea06ea371757642fc971e6e6d"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/proof-map.md",
+    "bytes": 3237,
+    "sha256": "e36378985449190855604ff71ed3e79c5d34380aeeab7f3f341b72a69280c5ba"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/provenance.json",
+    "bytes": 10009,
+    "sha256": "534e3237ac1b95f3fe03f7bbb1eb73de2fcbe7f110973de1fe1a05f0d7ecc1e1"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/report.md",
+    "bytes": 26179,
+    "sha256": "750c8745af28b5db31d8adcbb40bb4ef445b9f573700fba1394aa7f3dcda6f76"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/validation.json",
+    "bytes": 30884,
+    "sha256": "5e156e602885f92b63485aec643478067284f923f92c7067c9b593d4b7484879"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/verify.py",
+    "bytes": 17838,
+    "sha256": "9176f553942caf658b816e3db2d5db8b8ef3c503b049aca0e17aa1e9a4b2b1ad"
+  },
+  {
+    "path": "packages/kappa_global_envelope_20260928/verify_global_model.py",
+    "bytes": 3687,
+    "sha256": "b30de169e8b7c26736524c2fa7ec08088bf73b32b472b6fccd21dd539e8d6804"
+  },
+  {
+    "path": "packages/kappa_lower_lift_20260926/README.md",
+    "bytes": 1514,
+    "sha256": "9eb486cc277271b9d8db21fed9ae300d91e4f4f436e812f46c9dc2bf414087ab"
+  },
+  {
+    "path": "packages/kappa_lower_lift_20260926/SHA256SUMS",
+    "bytes": 471,
+    "sha256": "3785a70dde542aff329988ed0041afe56700ce050c329db30d0a5f62d505a9a8"
+  },
+  {
+    "path": "packages/kappa_lower_lift_20260926/proof-map.md",
+    "bytes": 2930,
+    "sha256": "8546cbdc9f4e204f9a0a701afcd0caf7e79aacfd36a9fd40709838ddc7bff45b"
+  },
+  {
+    "path": "packages/kappa_lower_lift_20260926/provenance.json",
+    "bytes": 7021,
+    "sha256": "4bcd9d9023eab7624beaaeeb7746d335938c7b5f6b36cc8c19bd13d416fd3f24"
+  },
+  {
+    "path": "packages/kappa_lower_lift_20260926/report.md",
+    "bytes": 32400,
+    "sha256": "925ba7e1d53b5853a3f0dd54a88f8ef14cda83365dbc1b2382fd763b4f6cee4a"
+  },
+  {
+    "path": "packages/kappa_lower_lift_20260926/validation.json",
+    "bytes": 16008,
+    "sha256": "9140086589d219bd4dc9b4917a1472b7e1e7edef71b6678d4866678658b4ca55"
+  },
+  {
+    "path": "packages/kappa_lower_lift_20260926/verify.py",
+    "bytes": 10656,
+    "sha256": "3c163952c47f2886c8fce4d38b651218d3243a99e1662fed121a000329c5bd5a"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/MANIFEST.sha256",
+    "bytes": 2442,
+    "sha256": "9e09fb65e79ab0bb3d5329a9a683f06f4598984bd3d3ea2eb6cbb6c2c1014849"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/README.md",
+    "bytes": 3041,
+    "sha256": "d0f07fec40e2c56b2cd13a3cdf23c64170c3efb12a0141578684717a5873c9e3"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/background_design_input.json",
+    "bytes": 83483,
+    "sha256": "2a89e833e8cfba7b1cc044b1df101d57eebd355d8e9f3fd8e87dec13a9be36d0"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/certificate.json",
+    "bytes": 1605425,
+    "sha256": "e6cd08134634584d6cd571bd4aee789ddf6aa66a4e6548eac358655acdc1057c"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/certificate_recheck.json",
+    "bytes": 803,
+    "sha256": "ef9ab0aee7e7e4d86452947a98aaf157fbd7cb3e6738c155be8388c0aa4af8de"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/check_saved_certificates.py",
+    "bytes": 7347,
+    "sha256": "14b6cd4d14f249568438246698caaeeda4a14b1ef61bbdb913d7081f9ac83933"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/design_gauge.py",
+    "bytes": 3494,
+    "sha256": "ed4a15b18100e6ae05345e4f2420e8a2761c677bb3aa78e2475a5500a1b9e75d"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/elliptic_series.py",
+    "bytes": 999,
+    "sha256": "e48c0282271792ebacc15bdd2e8c1e8974185a6ed744cf51c510f171b014de50"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/gauge_design.json",
+    "bytes": 1707,
+    "sha256": "3851f38f469ba880e5cc5e3a7ef4340e94e4b52c8ab9302dab9c1f20ef846507"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/inputs/certificate.json",
+    "bytes": 1124759,
+    "sha256": "da14cdef102fc16356496fc0ebb5ed4a6908f9e75645aceb2fe0bd9b6855c226"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/inputs/check_saved_certificates.py",
+    "bytes": 7347,
+    "sha256": "14b6cd4d14f249568438246698caaeeda4a14b1ef61bbdb913d7081f9ac83933"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/inputs/global_model.md",
+    "bytes": 9457,
+    "sha256": "117a27d487dba59fdab2cb6e857e32eb04d982b127c6f3efca31fb0e53f4a70b"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/inputs/global_model_validation.json",
+    "bytes": 5587,
+    "sha256": "fbebc29720128bd2fedbcf0a6989e517ee924aa84bcd9406d6960eb95178e12d"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/inputs/provenance.json",
+    "bytes": 10009,
+    "sha256": "534e3237ac1b95f3fe03f7bbb1eb73de2fcbe7f110973de1fe1a05f0d7ecc1e1"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/inputs/report.md",
+    "bytes": 26179,
+    "sha256": "750c8745af28b5db31d8adcbb40bb4ef445b9f573700fba1394aa7f3dcda6f76"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/inputs/validation.json",
+    "bytes": 30884,
+    "sha256": "5e156e602885f92b63485aec643478067284f923f92c7067c9b593d4b7484879"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/inputs/verify.py",
+    "bytes": 17838,
+    "sha256": "9176f553942caf658b816e3db2d5db8b8ef3c503b049aca0e17aa1e9a4b2b1ad"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/inputs/verify_global_model.py",
+    "bytes": 3687,
+    "sha256": "b30de169e8b7c26736524c2fa7ec08088bf73b32b472b6fccd21dd539e8d6804"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/interval_arithmetic.py",
+    "bytes": 4084,
+    "sha256": "c03a4d5daf229ee333543e70bf213c00a773eecf6f73ab8596e805b12a20eb2d"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/obstacle_barrier.md",
+    "bytes": 12462,
+    "sha256": "cc107e8d04d1e240f059680e3b65c9da7e8dc5a94c65f868173632b86e6722aa"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/obstacle_validation.json",
+    "bytes": 7164,
+    "sha256": "0ec91836f0d59a34aaa70292256bea338104da1f0b2e33c47b0fcda190f62313"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/polynomial_tools.py",
+    "bytes": 2764,
+    "sha256": "3ae1a1ed8ec634ebcb4d14fadab55353679cbde988b907c6de791c02a48ced42"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/prepare_background.py",
+    "bytes": 1047,
+    "sha256": "924b522dad8ee593047131b770c67c48e5277d2af5ee8bff1a6d462e36bb5646"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/proof-map.md",
+    "bytes": 2834,
+    "sha256": "3b0a4ceee25855805784f5290e350b5e19b8d48a5ecdfaf116702eac25301462"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/provenance.json",
+    "bytes": 8560,
+    "sha256": "09a726a3be64a3ae6e2e749c84d56880968e45518b3bb087d21c4c5fa39a3349"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/report.md",
+    "bytes": 19992,
+    "sha256": "1a04213178bf821feacb515f9dcfd742e4c0a9d92fa757a7a6cf6deadcfd9ea5"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/validation.json",
+    "bytes": 30897,
+    "sha256": "774e95c142f23983cda446f428c42d889d9ee7d73fa86172fc713f3df0f248e3"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/verify.py",
+    "bytes": 17859,
+    "sha256": "1720ee6c06b4650a8407c1c59ca924fb54bbab6071a1179d871dacc9e2716d0d"
+  },
+  {
+    "path": "packages/kappa_obstacle_barrier_20260928/verify_obstacle_constants.py",
+    "bytes": 3717,
+    "sha256": "8a383caa456ca47b9f9214e7bb4a50be0b5093aac38f9e9cf01ef37219269155"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/MANIFEST.sha256",
+    "bytes": 1899,
+    "sha256": "4dfa3bba2906f4f719da4b5735288c814eee56df7e020f8efc1972683bc34d8e"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/README.md",
+    "bytes": 2481,
+    "sha256": "c0c51efd2b6663ebadcbd547ff7dd128fa2fce76ce787fc44bbea76f2978124b"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/check_saved_certificates.py",
+    "bytes": 3694,
+    "sha256": "bf264b4ca3bd996cc7dd0f53315051773b294e88007a88329ae1e26b3315e3d2"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/coefficient_certificate.json",
+    "bytes": 115021,
+    "sha256": "0c6eb5ea744d5de89bb4c43a2f1ab8f13590c57902ce16732d273ffb0f0db428"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/coefficient_recheck.json",
+    "bytes": 440,
+    "sha256": "f82e01b3f19a46e9b317a5ff95190cecac8ff984c1c51ad47ba41fbafb11bd0d"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/inputs/previous_check_saved_certificates.py",
+    "bytes": 3438,
+    "sha256": "f4cc8f75ea0cd758a4db5904dd06d109e90de07767651959646b49892b899a8f"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/inputs/previous_polynomial_certificate.json",
+    "bytes": 1697849,
+    "sha256": "f6a18b598c9711a1a6a40085fcdb87a1e799154852a4e0e75292929fe3180818"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/inputs/previous_proof-map.md",
+    "bytes": 2690,
+    "sha256": "33ee2201b85af2a5c32b927a5411229745a9e6c2d9c58f4d130ac49c2ae94761"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/inputs/previous_provenance.json",
+    "bytes": 6644,
+    "sha256": "62363df397af255a56737ef3e406f2cb22e06300f56c10a5076586c46973d4ed"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/inputs/previous_report.md",
+    "bytes": 32527,
+    "sha256": "1c4e9c23ccd0ddb16f9514ea7f36c433ce508904185bab24fb55e9d1d3531c3e"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/inputs/previous_validation.json",
+    "bytes": 49944,
+    "sha256": "151fac4d01e70fb62a2a240a9a71d5637eac8c4f5d1bc351ba53e28cc26c1777"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/inputs/previous_verify.py",
+    "bytes": 14869,
+    "sha256": "31a839e7acdac0852a94b090a0bb443b481a0c90fd82059af2be58fc0e4741aa"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/interval_arithmetic.py",
+    "bytes": 4084,
+    "sha256": "c03a4d5daf229ee333543e70bf213c00a773eecf6f73ab8596e805b12a20eb2d"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/polynomial_tools.py",
+    "bytes": 2764,
+    "sha256": "3ae1a1ed8ec634ebcb4d14fadab55353679cbde988b907c6de791c02a48ced42"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/prior_certificate_recheck.json",
+    "bytes": 333,
+    "sha256": "dc76a40adaaf6fc4c65b9c73e62e664bc0dfe3a2c4ef495b9b6ea662b4b37966"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/prior_polynomial_recheck.json",
+    "bytes": 1697849,
+    "sha256": "f6a18b598c9711a1a6a40085fcdb87a1e799154852a4e0e75292929fe3180818"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/prior_recheck.json",
+    "bytes": 49944,
+    "sha256": "151fac4d01e70fb62a2a240a9a71d5637eac8c4f5d1bc351ba53e28cc26c1777"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/proof-map.md",
+    "bytes": 3133,
+    "sha256": "73f169d408e1001d09edb9bb7470686e502c367b508e658c1b41f63b175c27c0"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/provenance.json",
+    "bytes": 7217,
+    "sha256": "2ce41ce79aa0e68657b31d81817cd575aa56a51e508063fc5b1d0402d0e2dcbc"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/report.md",
+    "bytes": 29212,
+    "sha256": "ec20b523ee2ad9c8f56ad10d2bc2bbbd699ea7c2e143add4b9a02f168b5b7ed9"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/validation.json",
+    "bytes": 22996,
+    "sha256": "2ac732028fbe3c4cf51ce2a030e8027caccae5aaf6518fea25d27241f6b84a67"
+  },
+  {
+    "path": "packages/kappa_quantile_density_20260927/verify.py",
+    "bytes": 10819,
+    "sha256": "ed364c6b85969680b8a2f5db4ed1f10e2e7fd93a5e6b8d992e7bf1752a96ac3e"
+  },
+  {
+    "path": "packages/kappa_research_20260926/README.md",
+    "bytes": 1980,
+    "sha256": "22ea58007d7c1c11f302415296988926ab39f37a766a8598fb59e4cc199a36eb"
+  },
+  {
+    "path": "packages/kappa_research_20260926/SHA256SUMS.txt",
+    "bytes": 399,
+    "sha256": "8dc9a6ea3bccfc0f8720e41b87c3f5c7e0b838f93423fa384af96990e9b05d9c"
+  },
+  {
+    "path": "packages/kappa_research_20260926/provenance.json",
+    "bytes": 4981,
+    "sha256": "65f8a588ce64d1d954d63fba140a21e93f825e64d02c215ee695c246bfc163f4"
+  },
+  {
+    "path": "packages/kappa_research_20260926/report.md",
+    "bytes": 36681,
+    "sha256": "e750f1f5e2d3bd364b3e1ec10322138c7a842c00725b3d3dbe3479fe7102986e"
+  },
+  {
+    "path": "packages/kappa_research_20260926/validation.json",
+    "bytes": 8636,
+    "sha256": "9f7d49487905625a0b8c79dc61535f04bc2ba0878233a1083671c2651e3bdadb"
+  },
+  {
+    "path": "packages/kappa_research_20260926/verify_bounds.py",
+    "bytes": 10547,
+    "sha256": "234cec1938fca6921f0b69c5e216946522f5e5961a37e168df25422d9ae764b8"
+  },
+  {
+    "path": "packages/kappa_shifted_sqrt_20260926/MANIFEST.sha256",
+    "bytes": 645,
+    "sha256": "9866ba19a01a573045a04b16e5ed27de9e2e6a423b07049765c90a72cdf71fc5"
+  },
+  {
+    "path": "packages/kappa_shifted_sqrt_20260926/README.md",
+    "bytes": 1266,
+    "sha256": "a08d71538ba415d169e08738d908a75bca3c7dc441354515642eb6a610601482"
+  },
+  {
+    "path": "packages/kappa_shifted_sqrt_20260926/interval_arithmetic.py",
+    "bytes": 4084,
+    "sha256": "c03a4d5daf229ee333543e70bf213c00a773eecf6f73ab8596e805b12a20eb2d"
+  },
+  {
+    "path": "packages/kappa_shifted_sqrt_20260926/prior_recheck.json",
+    "bytes": 16008,
+    "sha256": "9140086589d219bd4dc9b4917a1472b7e1e7edef71b6678d4866678658b4ca55"
+  },
+  {
+    "path": "packages/kappa_shifted_sqrt_20260926/proof-map.md",
+    "bytes": 1911,
+    "sha256": "e8ceaa835ba07cecdfbfd8bc1cb4c565c4db2dff9b695202e7544dbf6a1bc768"
+  },
+  {
+    "path": "packages/kappa_shifted_sqrt_20260926/provenance.json",
+    "bytes": 7382,
+    "sha256": "5fde6ce7211a460ae9e15cf3564e390f8712e54bb25db97b98f6e1ffc98f70e8"
+  },
+  {
+    "path": "packages/kappa_shifted_sqrt_20260926/report.md",
+    "bytes": 27963,
+    "sha256": "c52b34712b7ab46128fb7443c077ba6da168cf5c48642f827efb29a7f3cdf4f6"
+  },
+  {
+    "path": "packages/kappa_shifted_sqrt_20260926/validation.json",
+    "bytes": 20821,
+    "sha256": "ecc0114b43edadbece723144c201ae6096e1e04d736c3d87f257c9f4e8862604"
+  },
+  {
+    "path": "packages/kappa_shifted_sqrt_20260926/verify.py",
+    "bytes": 8313,
+    "sha256": "82c38b5e03da9693bd4237ee49d77068b3c6a6430246d7c38468e7ab653c226a"
+  },
+  {
+    "path": "packages/kappa_slit_domain_20260927/MANIFEST.sha256",
+    "bytes": 1022,
+    "sha256": "47f5a1fc4c27c4d2eb30c3a9f848b7d7fad2d81c45bd3c869e9db429becda518"
+  },
+  {
+    "path": "packages/kappa_slit_domain_20260927/README.md",
+    "bytes": 1264,
+    "sha256": "7f1144a2a1e2709a5d4cf71a8b62228028568634f9272cf08a72cebb3ba97173"
+  },
+  {
+    "path": "packages/kappa_slit_domain_20260927/inputs/previous_proof-map.md",
+    "bytes": 2514,
+    "sha256": "75db23704915fcee909c6e10a95d7b182c0be65f7cb038777762ebec9cfcf7f4"
+  },
+  {
+    "path": "packages/kappa_slit_domain_20260927/inputs/previous_report.md",
+    "bytes": 24604,
+    "sha256": "89fa2fde0f4db20a96960b20aafa5285f81fd4aab7ec902157d6ebddde295ec8"
+  },
+  {
+    "path": "packages/kappa_slit_domain_20260927/inputs/previous_validation.json",
+    "bytes": 23498,
+    "sha256": "2384323ab7ec9a26fb6c1f1b98d8778f22bd956b94cb3a3541835047154cac1d"
+  },
+  {
+    "path": "packages/kappa_slit_domain_20260927/inputs/previous_verify.py",
+    "bytes": 8993,
+    "sha256": "023ff700473b608175a069f7fbd1e5fb50360a0bcbdfb88f06ce4599ded401b5"
+  },
+  {
+    "path": "packages/kappa_slit_domain_20260927/interval_arithmetic.py",
+    "bytes": 4084,
+    "sha256": "c03a4d5daf229ee333543e70bf213c00a773eecf6f73ab8596e805b12a20eb2d"
+  },
+  {
+    "path": "packages/kappa_slit_domain_20260927/prior_recheck.json",
+    "bytes": 23498,
+    "sha256": "2384323ab7ec9a26fb6c1f1b98d8778f22bd956b94cb3a3541835047154cac1d"
+  },
+  {
+    "path": "packages/kappa_slit_domain_20260927/proof-map.md",
+    "bytes": 2411,
+    "sha256": "7e5bb0c265c272b023f49cdb0ce28267f18c18146f80d0885f56ca9efe78263d"
+  },
+  {
+    "path": "packages/kappa_slit_domain_20260927/provenance.json",
+    "bytes": 5487,
+    "sha256": "05b8d2ef2e079a0e4722a63dd10ef9493806b2505fb1cbe94a4f712854adab3e"
+  },
+  {
+    "path": "packages/kappa_slit_domain_20260927/report.md",
+    "bytes": 26511,
+    "sha256": "03952d8df9537e3a7607a825b09924eb4271a5e22fcc9e08bfc5a4c4666fc05d"
+  },
+  {
+    "path": "packages/kappa_slit_domain_20260927/validation.json",
+    "bytes": 24855,
+    "sha256": "11ea3f067b28f9b5501512b3c8209ca5720f4b51f580f9eb38161463fbdbcbec"
+  },
+  {
+    "path": "packages/kappa_slit_domain_20260927/verify.py",
+    "bytes": 8606,
+    "sha256": "92edfc8c241d230e2e646e84aed6172d20bbcf5200a78ee16879b4f47709ed40"
+  },
+  {
+    "path": "packages/kappa_star_20260926/README.md",
+    "bytes": 1955,
+    "sha256": "0a4ea08c11b37f4447dec199ab928860743cba3cfc87729b40e34f3d728aa508"
+  },
+  {
+    "path": "packages/kappa_star_20260926/checksums.sha256",
+    "bytes": 471,
+    "sha256": "fe32eab958d241f020612f2bd2082c2819d5b6509a836792ea187a3b2ce0e1d5"
+  },
+  {
+    "path": "packages/kappa_star_20260926/provenance.json",
+    "bytes": 4487,
+    "sha256": "9b371e8a9d0e6df760747ad929d3529cdd49c466a03066e0e680c24ee925c21a"
+  },
+  {
+    "path": "packages/kappa_star_20260926/report.en.md",
+    "bytes": 34169,
+    "sha256": "f8a72b56e8c4830fe9db9901e019647248d4c357ee2864a47722622e9712fdab"
+  },
+  {
+    "path": "packages/kappa_star_20260926/report.md",
+    "bytes": 23446,
+    "sha256": "923c39204590ca09365eb7b132e1efd5270b4fd6676c61797b033302aac5cafb"
+  },
+  {
+    "path": "packages/kappa_star_20260926/validation.json",
+    "bytes": 4878,
+    "sha256": "fdeb94071e45f1313a68e1fd8eebfe16b56c01ccac9e622457feebf4f9692fcc"
+  },
+  {
+    "path": "packages/kappa_star_20260926/verify.py",
+    "bytes": 8906,
+    "sha256": "bba911b1c69957489c0be060ada4ba7767705a3f2a5f151b59b963649b2de2c2"
+  },
+  {
+    "path": "packages/kappa_tapered_compensation_20260927/MANIFEST.sha256",
+    "bytes": 1214,
+    "sha256": "e7a9bc836811a6585bba1b68b6938f6845b6804ec58a2af8b98c8f4a7fb39df3"
+  },
+  {
+    "path": "packages/kappa_tapered_compensation_20260927/README.md",
+    "bytes": 1271,
+    "sha256": "2fb4c4874b18d559c4ca5f65f8d0fa2e60112bc8075619b1ed5a6431ed6d7268"
+  },
+  {
+    "path": "packages/kappa_tapered_compensation_20260927/inputs/previous_proof-map.md",
+    "bytes": 2411,
+    "sha256": "7e5bb0c265c272b023f49cdb0ce28267f18c18146f80d0885f56ca9efe78263d"
+  },
+  {
+    "path": "packages/kappa_tapered_compensation_20260927/inputs/previous_provenance.json",
+    "bytes": 5487,
+    "sha256": "05b8d2ef2e079a0e4722a63dd10ef9493806b2505fb1cbe94a4f712854adab3e"
+  },
+  {
+    "path": "packages/kappa_tapered_compensation_20260927/inputs/previous_report.md",
+    "bytes": 26511,
+    "sha256": "03952d8df9537e3a7607a825b09924eb4271a5e22fcc9e08bfc5a4c4666fc05d"
+  },
+  {
+    "path": "packages/kappa_tapered_compensation_20260927/inputs/previous_validation.json",
+    "bytes": 24855,
+    "sha256": "11ea3f067b28f9b5501512b3c8209ca5720f4b51f580f9eb38161463fbdbcbec"
+  },
+  {
+    "path": "packages/kappa_tapered_compensation_20260927/inputs/previous_verify.py",
+    "bytes": 8606,
+    "sha256": "92edfc8c241d230e2e646e84aed6172d20bbcf5200a78ee16879b4f47709ed40"
+  },
+  {
+    "path": "packages/kappa_tapered_compensation_20260927/interval_arithmetic.py",
+    "bytes": 4084,
+    "sha256": "c03a4d5daf229ee333543e70bf213c00a773eecf6f73ab8596e805b12a20eb2d"
+  },
+  {
+    "path": "packages/kappa_tapered_compensation_20260927/polynomial_certificate.json",
+    "bytes": 209220,
+    "sha256": "ebaa10314811f416a3c5f17b75339ccb6ebedaf0cb5ca988322a8ad2ee132ab4"
+  },
+  {
+    "path": "packages/kappa_tapered_compensation_20260927/prior_recheck.json",
+    "bytes": 24855,
+    "sha256": "11ea3f067b28f9b5501512b3c8209ca5720f4b51f580f9eb38161463fbdbcbec"
+  },
+  {
+    "path": "packages/kappa_tapered_compensation_20260927/proof-map.md",
+    "bytes": 2717,
+    "sha256": "ece9cbdbc99cc10c02880fd06f79f3192f70f0b6a27f29181f056153eb411ea1"
+  },
+  {
+    "path": "packages/kappa_tapered_compensation_20260927/provenance.json",
+    "bytes": 6493,
+    "sha256": "4f100c59fdd172f62178f094810f356c91bac008d8fa092cbb06a733071b27b4"
+  },
+  {
+    "path": "packages/kappa_tapered_compensation_20260927/report.md",
+    "bytes": 27845,
+    "sha256": "abfea0815db57acf5c8b06f2b3dfffb650980536ed390a95d19fc1d1d9a36a5e"
+  },
+  {
+    "path": "packages/kappa_tapered_compensation_20260927/validation.json",
+    "bytes": 30462,
+    "sha256": "9982ddc93c51db2f9b4c9c318495a7738f24d2f05e1367cc0a205e736fe6cb0d"
+  },
+  {
+    "path": "packages/kappa_tapered_compensation_20260927/verify.py",
+    "bytes": 14619,
+    "sha256": "43fd5d1d277161482d11fc3ab9bcd12f5c7bc2d211c3cbcc94549bed3ac4aa82"
+  }
+]

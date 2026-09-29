@@ -1,0 +1,119 @@
+{
+  "package_manifests": [
+    {
+      "package": "kappa_cauchy_circle_20260928",
+      "manifest": "MANIFEST.sha256",
+      "entries": 21,
+      "passed": true
+    },
+    {
+      "package": "kappa_chebyshev_bands_20260927",
+      "manifest": "MANIFEST.sha256",
+      "entries": 19,
+      "passed": true
+    },
+    {
+      "package": "kappa_conformal_disk_20260927",
+      "manifest": "MANIFEST.sha256",
+      "entries": 12,
+      "passed": true
+    },
+    {
+      "package": "kappa_distributed_zeros_20260927",
+      "manifest": "MANIFEST.sha256",
+      "entries": 18,
+      "passed": true
+    },
+    {
+      "package": "kappa_fourier_edge_20260928",
+      "manifest": "MANIFEST.sha256",
+      "entries": 26,
+      "passed": true
+    },
+    {
+      "package": "kappa_gauged_boundary_20260927",
+      "manifest": "MANIFEST.sha256",
+      "entries": 11,
+      "passed": true
+    },
+    {
+      "package": "kappa_global_envelope_20260928",
+      "manifest": "MANIFEST.sha256",
+      "entries": 32,
+      "passed": true
+    },
+    {
+      "package": "kappa_lower_lift_20260926",
+      "manifest": "SHA256SUMS",
+      "entries": 6,
+      "passed": true
+    },
+    {
+      "package": "kappa_obstacle_barrier_20260928",
+      "manifest": "MANIFEST.sha256",
+      "entries": 28,
+      "passed": true
+    },
+    {
+      "package": "kappa_quantile_density_20260927",
+      "manifest": "MANIFEST.sha256",
+      "entries": 21,
+      "passed": true
+    },
+    {
+      "package": "kappa_research_20260926",
+      "manifest": "SHA256SUMS.txt",
+      "entries": 5,
+      "passed": true
+    },
+    {
+      "package": "kappa_shifted_sqrt_20260926",
+      "manifest": "MANIFEST.sha256",
+      "entries": 8,
+      "passed": true
+    },
+    {
+      "package": "kappa_slit_domain_20260927",
+      "manifest": "MANIFEST.sha256",
+      "entries": 12,
+      "passed": true
+    },
+    {
+      "package": "kappa_star_20260926",
+      "manifest": "checksums.sha256",
+      "entries": 6,
+      "passed": true
+    },
+    {
+      "package": "kappa_tapered_compensation_20260927",
+      "manifest": "MANIFEST.sha256",
+      "entries": 14,
+      "passed": true
+    }
+  ],
+  "latest_replay_comparison": [
+    {
+      "file": "validation.json",
+      "byte_identical": true,
+      "sha256": "774e95c142f23983cda446f428c42d889d9ee7d73fa86172fc713f3df0f248e3"
+    },
+    {
+      "file": "certificate.json",
+      "byte_identical": true,
+      "sha256": "e6cd08134634584d6cd571bd4aee789ddf6aa66a4e6548eac358655acdc1057c"
+    },
+    {
+      "file": "certificate_recheck.json",
+      "byte_identical": true,
+      "sha256": "ef9ab0aee7e7e4d86452947a98aaf157fbd7cb3e6738c155be8388c0aa4af8de"
+    },
+    {
+      "file": "obstacle_validation.json",
+      "byte_identical": true,
+      "sha256": "0ec91836f0d59a34aaa70292256bea338104da1f0b2e33c47b0fcda190f62313"
+    }
+  ],
+  "source_manifest_entries": 239,
+  "all_original_manifests_passed": true,
+  "HMR_stage_replay_byte_identical": true
+}

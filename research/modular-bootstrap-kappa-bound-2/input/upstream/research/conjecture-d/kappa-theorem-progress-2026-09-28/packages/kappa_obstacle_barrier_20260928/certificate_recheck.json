@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "method": "Independent Fraction finite-Laurent algebra and 100-place source inclusion arithmetic.",
+  "zero_potential_coefficients_rechecked": 386,
+  "gauge_target_coefficients_rechecked": 41,
+  "source_B_coefficients_rechecked": 386,
+  "finite_circle_Fourier_coefficients_recomputed": 97,
+  "positive_density": true,
+  "proof_only_truncation_arithmetic_rechecked": true,
+  "separate_legacy_costs_preserved": true,
+  "source_whole_intervals": 624,
+  "circle_all_angles_l1_check": true,
+  "circle_bound_strictly_negative": true,
+  "scope": "Finite coefficient relations, density norm, source-box algebra, finite Laurent algebra and the all-angle coefficient l1 bound. Transcendental and infinite-tail enclosures are inherited from the main certificate; no foundational re-proof."
+}

@@ -1,0 +1,155 @@
+{
+  "date": "2026-09-28",
+  "repository": "chimingchang/modular-bootstrap",
+  "commit": "9116027bf2876591a0283459e8a1dd0d26270f43",
+  "scope": "Local research only; no repository/manuscript modifications; no use of unpinned main.",
+  "conditional_existence": {
+    "endpoint": "142351/1000000",
+    "previous_endpoint": "2847/20000",
+    "improvement": "1/1000000",
+    "quantifier": "For every fixed 0<kappa<=142351/1000000, every real a>=a0(kappa), c=12a+1, exact first shifted gap kappa*a.",
+    "assumptions": "Inherited P1-P4, explicitly retained. Not independently re-proved.",
+    "new_numeric_work": "Same construction mechanism; new fixed s,z,d and 40 rational gauge coefficients, all conditions rechecked."
+  },
+  "new_analytic_result": {
+    "name": "Superharmonic barrier for arbitrary finite real compensation supports",
+    "proof": "obstacle_barrier.md",
+    "scope": "Any regular finite outer domain compactly inside Omega_beta, any finite union of nondegenerate real compensation intervals, and any bounded-above harmonic function satisfying the stated pair of strict source and outer-rate inequalities.",
+    "q_fixed": "12.56656",
+    "envelope_cap": {
+      "lower": "0.14235166444674035583872852640342815354998799382956203945660725702178659520834248",
+      "upper": "0.14235166444674035583872852640342815354998799382956203945660796933094439097295218"
+    },
+    "not_a_universal_spectral_upper_bound": true,
+    "not_a_saturation_to_finite_bridge": true
+  },
+  "fresh_retrievals": [
+    {
+      "source": "Prior report",
+      "file_id": "file_0000000052c882068670ff62cbd4ecfc",
+      "read_scope": "Full 590 lines via Files: 1-340 and 341-590",
+      "saved": "inputs/report.md",
+      "sha256": "750c8745af28b5db31d8adcbb40bb4ef445b9f573700fba1394aa7f3dcda6f76"
+    },
+    {
+      "source": "Prior global model",
+      "file_id": "file_00000000f7048206959a94c3c75e0f61",
+      "read_scope": "Full 234 lines via Files",
+      "saved": "inputs/global_model.md",
+      "sha256": "117a27d487dba59fdab2cb6e857e32eb04d982b127c6f3efca31fb0e53f4a70b"
+    },
+    {
+      "source": "Prior provenance",
+      "file_id": "file_00000000c12082068403ad6c7ec423c7",
+      "read_scope": "Full 174 lines via Files",
+      "saved": "inputs/provenance.json",
+      "sha256": "534e3237ac1b95f3fe03f7bbb1eb73de2fcbe7f110973de1fe1a05f0d7ecc1e1"
+    },
+    {
+      "source": "R11",
+      "path": "research/conjecture-d/kappa-upper-bound-2026-09-18/packages/kappa_round17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/inputs/kappa_round12/inputs/kappa_round11/analysis.md",
+      "git_blob_sha": "852be21957ac90e0752c163d6cba5d5e2eb4de10",
+      "read_scope": "235-505 via GitHub.fetch_file at pinned commit"
+    },
+    {
+      "source": "NIST DLMF",
+      "urls": [
+        "https://dlmf.nist.gov/19.4",
+        "https://dlmf.nist.gov/19.5"
+      ],
+      "use": "Elliptic derivative/series conventions. The normal-jump and arbitrary-support barrier are derived here."
+    }
+  ],
+  "inherited_not_freshly_reaudited": "S2,D,S4,CG,PORT and their version ledger are preserved in inputs/provenance.json. This turn did not independently audit all foundations.",
+  "prior_replay": {
+    "main_checks": "61/61",
+    "validation_byte_identical": true,
+    "certificate_byte_identical": true,
+    "independent_checker": {
+      "passed": true,
+      "method": "Independent Fraction finite-Laurent algebra and 100-place source inclusion arithmetic.",
+      "zero_potential_coefficients_rechecked": 386,
+      "gauge_target_coefficients_rechecked": 41,
+      "source_B_coefficients_rechecked": 386,
+      "finite_circle_Fourier_coefficients_recomputed": 97,
+      "positive_density": true,
+      "proof_only_truncation_arithmetic_rechecked": true,
+      "separate_legacy_costs_preserved": true,
+      "source_whole_intervals": 357,
+      "circle_all_angles_l1_check": true,
+      "circle_bound_strictly_negative": true,
+      "scope": "Finite coefficient relations, density norm, source-box algebra, finite Laurent algebra and the all-angle coefficient l1 bound. Transcendental and infinite-tail enclosures are inherited from the main certificate; no foundational re-proof."
+    },
+    "model_checks": "11/11",
+    "model_byte_identical": true
+  },
+  "new_certificate": {
+    "main_checks": "61/61",
+    "source_whole_intervals": 624,
+    "background_degree": 385,
+    "gauge_degree": 40,
+    "circle_degree": 96,
+    "target_samples": 0,
+    "circle_samples": 0,
+    "method": "Whole-source inclusion, exact background/potential cancellation, all-angle Fourier l1 norm plus full infinite tails.",
+    "independent_checker": {
+      "passed": true,
+      "method": "Independent Fraction finite-Laurent algebra and 100-place source inclusion arithmetic.",
+      "zero_potential_coefficients_rechecked": 386,
+      "gauge_target_coefficients_rechecked": 41,
+      "source_B_coefficients_rechecked": 386,
+      "finite_circle_Fourier_coefficients_recomputed": 97,
+      "positive_density": true,
+      "proof_only_truncation_arithmetic_rechecked": true,
+      "separate_legacy_costs_preserved": true,
+      "source_whole_intervals": 624,
+      "circle_all_angles_l1_check": true,
+      "circle_bound_strictly_negative": true,
+      "scope": "Finite coefficient relations, density norm, source-box algebra, finite Laurent algebra and the all-angle coefficient l1 bound. Transcendental and infinite-tail enclosures are inherited from the main certificate; no foundational re-proof."
+    },
+    "obstacle_constant_checks": "14/14"
+  },
+  "arithmetic": {
+    "main": "Retained standard-library 80-place integer outward intervals",
+    "independent": "Retained independent 100-place Fraction interval/Laurent checker",
+    "module_sha256": "c03a4d5daf229ee333543e70bf213c00a773eecf6f73ab8596e805b12a20eb2d",
+    "precision_increased": false
+  },
+  "new_proofs": [
+    "Analytic integral representation of the saturated solution in the upper half-plane",
+    "Exact contact-set normal derivative with strict sign at and above the critical target start",
+    "Distributional superharmonic extension and least-majorant property",
+    "Harmonic-measure comparison for arbitrary finite real compensation supports and arbitrary finite regular outer domains",
+    "Explicit reduction of present finite-gauge inequalities to the new obstacle theorem",
+    "Quantitative necessary q target for 0.15 within the same envelope framework"
+  ],
+  "not_claimed": [
+    "Independent proof of P1-P4",
+    "Universal upper bound on kappa-star",
+    "Optimality over all torus spectra or all construction methods",
+    "Applicability to changed backgrounds or outer costs without a new comparison",
+    "Saturation-to-finite bridge",
+    "Existence at kappa=0.15",
+    "Numerical a0 or actual multiplier quantiles/MWK moments/primary spectrum"
+  ],
+  "exploration": "One new finite candidate was generated by the existing Decimal Fourier solver and fixed as rational strings. A source subdivision depth cap was increased because whole-box inclusion at the earlier depth was inconclusive; no point samples were used as the proof. An internal normal-derivative diagnostic was used only as a sanity check; all positive analytic claims follow from the displayed integral identities and maximum principle.",
+  "clean_archive_replay": {
+    "main_validation_byte_identical": true,
+    "full_certificate_byte_identical": true,
+    "independent_checker_byte_identical": true,
+    "obstacle_constants_byte_identical": true,
+    "manifest_passed": true,
+    "scope": "Clean extraction of deliverable archive; proofs remain mathematical arguments, not implied by arithmetic replay."
+  },
+  "artifact_sha256": {
+    "report.md": "1a04213178bf821feacb515f9dcfd742e4c0a9d92fa757a7a6cf6deadcfd9ea5",
+    "obstacle_barrier.md": "cc107e8d04d1e240f059680e3b65c9da7e8dc5a94c65f868173632b86e6722aa",
+    "verify.py": "1720ee6c06b4650a8407c1c59ca924fb54bbab6071a1179d871dacc9e2716d0d",
+    "certificate.json": "e6cd08134634584d6cd571bd4aee789ddf6aa66a4e6548eac358655acdc1057c",
+    "validation.json": "774e95c142f23983cda446f428c42d889d9ee7d73fa86172fc713f3df0f248e3",
+    "certificate_recheck.json": "ef9ab0aee7e7e4d86452947a98aaf157fbd7cb3e6738c155be8388c0aa4af8de",
+    "verify_obstacle_constants.py": "8a383caa456ca47b9f9214e7bb4a50be0b5093aac38f9e9cf01ef37219269155",
+    "obstacle_validation.json": "0ec91836f0d59a34aaa70292256bea338104da1f0b2e33c47b0fcda190f62313",
+    "check_saved_certificates.py": "14b6cd4d14f249568438246698caaeeda4a14b1ef61bbdb913d7081f9ac83933"
+  }
+}

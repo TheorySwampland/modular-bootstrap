@@ -2,7 +2,7 @@
 
 ## 谱类
 
-采用上游 [谱定义与 gap theorem](upstream/paper/sections/02-setup.tex) 的 genus-one 谱类 \(\mathcal U_c\)。左右中心荷为 \(c_L=c_R=c>1\)，总中心荷为 \(2c\)。令
+目标与量词以 [上游主问题记录](upstream/research/conjecture-d/kappa-theorem-goal-2026-09-26.md) 第 1 节为准。采用上游 [谱定义与 gap theorem](upstream/paper/sections/02-setup.tex) 的 genus-one 谱类 \(\mathcal U_c\)。左右中心荷为 \(c_L=c_R=c>1\)，总中心荷为 \(2c\)。令
 
 \[
 a=\frac{c-1}{12},\qquad \Delta=h+\bar h,\qquad J=h-\bar h,\qquad \widehat E=\Delta-a.
@@ -32,22 +32,35 @@ Z(\tau,\bar\tau)=|\chi_0(\tau)|^2+\sum_\alpha d_\alpha\chi_{h_\alpha}(\tau)\over
 
 ## 优化目标
 
-对非空非真空谱，令 \(\Delta_1(Z)=\inf_\alpha\Delta_\alpha\)，取遍所有自旋。局部有限性使实际谱的 gap 达到。研究完整谱类的渐近最大能力
+对非空非真空谱，令 \(\Delta_1(Z)=\inf_\alpha\Delta_\alpha\)，取遍所有自旋，\(\widehat E_1=\Delta_1-a\)。局部有限性使实际谱的 gap 达到。研究 Theorem 2.2(i) 的最优存在范围；以下定义逐字保留上游主问题的公式：
 
 \[
-\kappa_* =\sup\left(\{0\}\cup\left\{\kappa>0:\quad
-\exists c_n\to\infty,\ \exists Z_n\in\mathcal U_{c_n},\quad
-\forall n,\ \Delta_1(Z_n)\ge(1+\kappa)\frac{c_n-1}{12}\right\}\right).
+\begin{aligned}
+\mathcal P(K):\quad&
+\forall\kappa\in(0,K)\ \exists a_0(\kappa)>0\
+\forall a\in\mathbb R,\ a\ge a_0(\kappa),\\
+&\exists Z\in\mathcal U_{12a+1}
+\quad\text{such that}\quad \widehat E_1(Z)=\kappa a,\\
+\kappa_*:=\;&\sup\{K>0:\mathcal P(K)\}.
+\end{aligned}
 \]
 
-核心目标是确定 \(\kappa_*\)，并区分上确界与端点可达性。\(\kappa\) 先固定，再选择无界中心荷族。若最优值仅可逼近，须说明这一点；若证明最优参数本身有可行族，须给出其量词。只有 gap 比值的下极限结论时，应明确它如何为每个更小固定参数提供下界，而不能据此声称端点达到。
+核心目标是确定 \(\kappa_*\)，即上述整段存在命题所允许的最优区间端点。每个固定 \(0<\kappa<K\)，都必须在所有充分大的实数 \(a\) 上存在完整谱，且
 
-此优化范围是整个 \(\mathcal U_c\)，不是某个 MWK 构造输出类。允许新的构造、存在性论证、普适约束或其他适当方法。具体反例或谱族是证明可达性的手段之一。若得到对每个充分大实中心荷成立的更强结论，应保留，不降为仅子列结论。
+\[
+\widehat E_1(Z_{a,\kappa})=\kappa a,\qquad
+\Delta_1(Z_{a,\kappa})=(1+\kappa)a.
+\]
 
-## 结果边界
+## 量词与范围
 
-* 下界需要完整可容许谱族或相应存在性证明；固定 \(\delta\) 的 \(\Delta_1=a+\delta\) 族只有归一化 excess 趋零。
-* 普适上界必须覆盖整个 \(\mathcal U_c\)；某个算子、保护区域、估计范数、修补方法或构造子类的障碍仅在其适用范围成立。
-* 两端接近、某个指定 κ 的可行性和有限数值实验都不自动确定最优值。
+* 结论须覆盖整个 \(0<\kappa<K\)。单个较大的可行 κ 不能自动给出同样大的 K，因为没有预先假定可行参数集合无空洞。
+* 对每个固定 κ，涵盖所有充分大的实数 a；中心荷子列或仅整数 a 的族不满足本题量词。
+* Gap 为精确等式。仅有 gap 下界或渐近斜率，须额外证明如何得到所要求的精确 gap，才能用于本题的存在区间。
+* \(a_0(\kappa)\) 可以依赖 κ，构造与辅助参数也可依 κ 选择；不要求 κ 接近 K 时阈值一致有界，也不要求所有 κ 共用固定几何。
+* 优化对象是全部 \(\mathcal U_c\)，不限定 MWK、repair、anchor、cell、selector 或任何既有构造。具体谱族或反例是可用手段，方法选择保持开放。
+* 不要求首个 primary 为 scalar、重数为一或保留已有 near-gap／BTZ entropy 公式。固定 \(\delta\) 的 part (ii) 是另一个量词问题。
 
-这一定义保留旧 unit 的固定参数／无界族量词，并按 Owner 的要求把优化范围开放到全部上游可容许谱。旧 unit 中“围绕现有 MWK 机制”的路线限制不属于本题。
+\(\kappa_*\) 是区间端点的上确界；\(\kappa=\kappa_*\) 本身是否存在同样覆盖所有充分大实数 a 的精确 gap 族，须单独区分。某一方法的适用上限不等于 \(\kappa_*\) 的普适上界。
+
+旧 unit 的“某个中心荷子列上 gap 至少为目标值”的优化量不用于定义本题。其结果只有在保留原假设并完成量词与精确等式的衔接后，才能作为这里的存在下界；对所有可容许谱成立的上界则仍可使用。
