@@ -1,0 +1,13 @@
+# Global atom transport
+
+Allowing every integer atom to move gives a useful nonlinear alternative to permanent prefix freezing, but a common thermal cap alone does not make Newton or gradient minimization converge. This batch establishes three concrete facts for the actual vacuum-crossing map.
+
+* [Stationary rigidity](stationary.md): enough distinct free energy levels make every stationary point an exact root. There is an explicit finite-jet certificate and a full local-crossing version using superlinear distinct-level counts in each spin. Neither uses a matrix inverse bound.
+* [Boundary degeneration](boundary.md): a fully populated, pure, integer reservoir can move toward infinite energy while the thermal-coordinate gradient tends to zero and the actual vacuum residual stays nonzero. The sequence converges to a boundary state in thermal transport. Even the standard Polyak–Łojasiewicz inequality fails on this class, because a scalar unit insertion gives a strictly better admissible state.
+* [Collision and insertion](collision.md): for every fixed \(0<\kappa<1/2\) and every sufficiently large real \(a\), an actual full third-jet least-squares objective has a strict nonzero minimum in all its existing atom-energy coordinates. It contains many movable unit atoms in several spins. Newton and Levenberg–Marquardt stop there. A high-energy scalar unit insertion nevertheless decreases the loss at arbitrarily small thermal cost. In the coordinates \(q=e^{-2\pi E/3}\), its leading decrease is \(-36q^3\log^3(1/q)\), invisible to the first two derivatives at the empty slot.
+
+The stationary certificate therefore gives a meaningful endpoint test for an overcomplete transport method. The insertion calculation gives an actual nonlinear descent direction that a derivative-only method misses. The explicit degeneration and collision examples explain why neither result proves an all-accuracy construction.
+
+No exact positive modular real seed with a usable all-stage transport estimate is supplied here. The negative examples use actual vacuum residuals, not arbitrary test vectors, but they do not arise by rounding a proved exact positive modular seed. Controlling that special starting condition remains a substantive possibility. The strongest next step is a selection rule that combines atom insertion with motion and preserves enough independent levels to avoid the demonstrated degeneration, with a summable total thermal cost. The existing [conditional shadowing theorem](../transport-lift/shadowing.md) states what such a bound would finish; this batch does not assume its missing hypotheses.
+
+Independent review is recorded in [review.md](review.md). No \(\kappa\) existence interval or endpoint conclusion is obtained.
