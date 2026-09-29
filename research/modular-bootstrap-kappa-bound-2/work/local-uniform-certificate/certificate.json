@@ -1,0 +1,1823 @@
+{
+  "a": "30",
+  "kappa": "1/5",
+  "gap": "6",
+  "csv_sha256": "27ae8cd75a86f9764ffdc2a102d5da0ca5505f282252299b2861875457251f7f",
+  "script_sha256": "126475c106f4f5f7e892b2b001617d906d2a30c897754552e936fdd64c0de689",
+  "precision_bits": 256,
+  "degree": 32,
+  "tiles_x": 4,
+  "tiles_y": 16,
+  "patch": {
+    "x": [
+      "0",
+      "1/8"
+    ],
+    "y": [
+      "7/8",
+      "9/8"
+    ]
+  },
+  "normalization": "abs(R(z))/max(V_a(z),V_a(-1/z)); reduced vacuum V_a(z)=sqrt(Im z)*exp(2*pi*a*Im z)*abs(1-exp(2*pi*i*z))^2",
+  "threshold": "0.001",
+  "tile_count": 64,
+  "uniform_relative_upper_bound_interval": "[0.00070094309764915178192200863226776466 +/- 2.71e-39]",
+  "complete_patch": true,
+  "all_tiles_below_threshold": true,
+  "distinct_parity_rows": 122,
+  "signed_support_size": 236,
+  "tile": [
+    {
+      "ix": 0,
+      "iy": 0,
+      "x": [
+        "0",
+        "1/32"
+      ],
+      "y": [
+        "7/8",
+        "57/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "441/512",
+        "D": "463/512",
+        "Q": "21/512",
+        "d_prime": "118528/107405",
+        "Y": "457/512",
+        "inverse_upper": "512/441"
+      },
+      "vacuum_max_lower_interval": "[6.7140795288652967742468930886030067e+91 +/- 1.29e+56]",
+      "complex_C_bound_over_vacuum_floor_interval": "[3813.0671435829117521317217724337246 +/- 4.72e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[1.2003764554937764650452033390387617e-8 +/- 3.70e-43]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.7189052211878078821263670670776255e-8 +/- 3.02e-43]",
+      "normalized_C_remainder_interval": "[2.8409564074746606887368275019777749e-5 +/- 1.28e-40]",
+      "uniform_relative_R_upper_interval": "[2.6827159955106453926964197856755882e-5 +/- 2.76e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 1,
+      "iy": 0,
+      "x": [
+        "1/32",
+        "1/16"
+      ],
+      "y": [
+        "7/8",
+        "57/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "441/512",
+        "D": "463/512",
+        "Q": "37/512",
+        "d_prime": "118528/107869",
+        "Y": "457/512",
+        "inverse_upper": "112896/97301"
+      },
+      "vacuum_max_lower_interval": "[3.0814840594989475637832172690252236e+91 +/- 2.57e+56]",
+      "complex_C_bound_over_vacuum_floor_interval": "[7778.9465085570475721458695666403904 +/- 3.31e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[5.5041234734232113710884952243729464e-8 +/- 4.28e-43]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[8.0741869897708291728955876433582029e-8 +/- 4.63e-43]",
+      "normalized_C_remainder_interval": "[5.7957667921163496167554479588869143e-5 +/- 2.22e-40]",
+      "uniform_relative_R_upper_interval": "[5.4772548101113614812287762591713219e-5 +/- 2.89e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 2,
+      "iy": 0,
+      "x": [
+        "1/16",
+        "3/32"
+      ],
+      "y": [
+        "7/8",
+        "57/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "441/512",
+        "D": "463/512",
+        "Q": "53/512",
+        "d_prime": "118528/108589",
+        "Y": "457/512",
+        "inverse_upper": "12544/10845"
+      },
+      "vacuum_max_lower_interval": "[8.5218252984699094182317336990311039e+90 +/- 3.60e+55]",
+      "complex_C_bound_over_vacuum_floor_interval": "[21642.027798818787330045309722043189 +/- 1.24e-31]",
+      "normalized_C_node_magnitude_upper_interval": "[1.2515825594490850086109035135586003e-7 +/- 2.17e-42]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.9185377743698659341364089479605299e-7 +/- 2.73e-42]",
+      "normalized_C_remainder_interval": "[0.00016124567239596536256406686992975465 +/- 1.17e-39]",
+      "uniform_relative_R_upper_interval": "[0.00015235332428110949976414095795928371 +/- 2.77e-39]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 3,
+      "iy": 0,
+      "x": [
+        "3/32",
+        "1/8"
+      ],
+      "y": [
+        "7/8",
+        "57/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "441/512",
+        "D": "463/512",
+        "Q": "69/512",
+        "d_prime": "118528/109565",
+        "Y": "457/512",
+        "inverse_upper": "112896/98165"
+      },
+      "vacuum_max_lower_interval": "[1.4465101840289474147954359604483703e+90 +/- 1.17e+55]",
+      "complex_C_bound_over_vacuum_floor_interval": "[99635.924447412096195640628900361767 +/- 1.90e-31]",
+      "normalized_C_node_magnitude_upper_interval": "[2.3943669926988278936170066124138009e-7 +/- 1.56e-42]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[3.9196519370628519927390035247979371e-7 +/- 3.80e-42]",
+      "normalized_C_remainder_interval": "[0.00074234548544445705559581986740501051 +/- 2.56e-39]",
+      "uniform_relative_R_upper_interval": "[0.00070094309764915178192200863226776466 +/- 2.70e-39]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 0,
+      "iy": 1,
+      "x": [
+        "0",
+        "1/32"
+      ],
+      "y": [
+        "57/64",
+        "29/32"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "449/512",
+        "D": "471/512",
+        "Q": "21/512",
+        "d_prime": "40192/37047",
+        "Y": "465/512",
+        "inverse_upper": "512/449"
+      },
+      "vacuum_max_lower_interval": "[1.7543095404467790252195906283955782e+90 +/- 4.12e+54]",
+      "complex_C_bound_over_vacuum_floor_interval": "[2903.7240233219995386352396722780445 +/- 1.92e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[2.4644913591174938815039104857192288e-9 +/- 1.54e-46]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[3.9719525281930841243085604935167369e-9 +/- 2.59e-46]",
+      "normalized_C_remainder_interval": "[2.1634429866984483142459688129112456e-5 +/- 1.37e-40]",
+      "uniform_relative_R_upper_interval": "[2.0599144828865162304167405155035882e-5 +/- 2.35e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 1,
+      "iy": 1,
+      "x": [
+        "1/32",
+        "1/16"
+      ],
+      "y": [
+        "57/64",
+        "29/32"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "449/512",
+        "D": "471/512",
+        "Q": "37/512",
+        "d_prime": "120576/111605",
+        "Y": "465/512",
+        "inverse_upper": "114944/100861"
+      },
+      "vacuum_max_lower_interval": "[8.3751252345939098802056142190363255e+89 +/- 1.53e+54]",
+      "complex_C_bound_over_vacuum_floor_interval": "[5713.9394293741897814921927315550748 +/- 3.70e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[2.4766463449047688418356458038793833e-8 +/- 2.40e-43]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[2.7966184006169637310659111620572171e-8 +/- 3.13e-43]",
+      "normalized_C_remainder_interval": "[4.2572166244493348758609538760446570e-5 +/- 4.02e-40]",
+      "uniform_relative_R_upper_interval": "[4.0554117856900946885044485760965874e-5 +/- 2.87e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 2,
+      "iy": 1,
+      "x": [
+        "1/16",
+        "3/32"
+      ],
+      "y": [
+        "57/64",
+        "29/32"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "449/512",
+        "D": "471/512",
+        "Q": "53/512",
+        "d_prime": "120576/112325",
+        "Y": "465/512",
+        "inverse_upper": "114944/101165"
+      },
+      "vacuum_max_lower_interval": "[2.4707549435163446632670816757061656e+89 +/- 3.09e+54]",
+      "complex_C_bound_over_vacuum_floor_interval": "[15050.905435806115264905464966775227 +/- 8.25e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[8.6477547617214506396653210735589511e-8 +/- 3.81e-43]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.1015475615419259165376620178917540e-7 +/- 4.29e-43]",
+      "normalized_C_remainder_interval": "[0.00011213798400615241575915712838452478 +/- 4.37e-39]",
+      "uniform_relative_R_upper_interval": "[0.00010685704454615684409608781216891786 +/- 2.56e-39]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 3,
+      "iy": 1,
+      "x": [
+        "3/32",
+        "1/8"
+      ],
+      "y": [
+        "57/64",
+        "29/32"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "449/512",
+        "D": "471/512",
+        "Q": "69/512",
+        "d_prime": "40192/37767",
+        "Y": "465/512",
+        "inverse_upper": "114944/101725"
+      },
+      "vacuum_max_lower_interval": "[4.5812214567340899652113150743151176e+88 +/- 4.81e+53]",
+      "complex_C_bound_over_vacuum_floor_interval": "[63392.797525576253062725746873747996 +/- 4.52e-31]",
+      "normalized_C_node_magnitude_upper_interval": "[4.6727722580581928464462288973450971e-7 +/- 1.88e-42]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[4.8036550315911470990307295955775935e-7 +/- 3.32e-43]",
+      "normalized_C_remainder_interval": "[0.00047231314722877929406408776993861792 +/- 1.73e-39]",
+      "uniform_relative_R_upper_interval": "[0.00045008601486135273013919261289994963 +/- 3.83e-39]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 0,
+      "iy": 2,
+      "x": [
+        "0",
+        "1/32"
+      ],
+      "y": [
+        "29/32",
+        "59/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "457/512",
+        "D": "479/512",
+        "Q": "21/512",
+        "d_prime": "122624/114941",
+        "Y": "473/512",
+        "inverse_upper": "512/457"
+      },
+      "vacuum_max_lower_interval": "[5.1834593503674764030377911425357230e+88 +/- 3.97e+53]",
+      "complex_C_bound_over_vacuum_floor_interval": "[2242.1698687158898731908810834095248 +/- 1.76e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[3.6098255408770988382474003039860324e-9 +/- 1.36e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[4.6983292770199326249784814114551416e-9 +/- 1.10e-44]",
+      "normalized_C_remainder_interval": "[1.6705467318861856111816175903450883e-5 +/- 4.35e-40]",
+      "uniform_relative_R_upper_interval": "[1.6044152226797751586819819361615362e-5 +/- 1.68e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 1,
+      "iy": 2,
+      "x": [
+        "1/32",
+        "1/16"
+      ],
+      "y": [
+        "29/32",
+        "59/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "457/512",
+        "D": "479/512",
+        "Q": "37/512",
+        "d_prime": "122624/115405",
+        "Y": "473/512",
+        "inverse_upper": "116992/104485"
+      },
+      "vacuum_max_lower_interval": "[2.5673298817171385667239660698845370e+88 +/- 2.92e+53]",
+      "complex_C_bound_over_vacuum_floor_interval": "[4266.0194340968572342507683819139141 +/- 4.68e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[3.7270233509442218554795077497380704e-9 +/- 3.74e-45]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[5.8712717981507499052623700367423932e-9 +/- 4.37e-44]",
+      "normalized_C_remainder_interval": "[3.1784321621782014029106262191488699e-5 +/- 4.79e-40]",
+      "uniform_relative_R_upper_interval": "[3.0523138121055765969065337722896152e-5 +/- 2.53e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 2,
+      "iy": 2,
+      "x": [
+        "1/16",
+        "3/32"
+      ],
+      "y": [
+        "29/32",
+        "59/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "457/512",
+        "D": "479/512",
+        "Q": "53/512",
+        "d_prime": "122624/116125",
+        "Y": "473/512",
+        "inverse_upper": "116992/104789"
+      },
+      "vacuum_max_lower_interval": "[8.0452348350238512072552897133657155e+87 +/- 1.71e+52]",
+      "complex_C_bound_over_vacuum_floor_interval": "[10680.680491910883767397138088713738 +/- 4.72e-31]",
+      "normalized_C_node_magnitude_upper_interval": "[1.6342301685911031511130064881255627e-8 +/- 2.67e-43]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.8839511801543264641706747639060311e-8 +/- 2.52e-43]",
+      "normalized_C_remainder_interval": "[7.9577270834974078591146603887630534e-5 +/- 3.60e-40]",
+      "uniform_relative_R_upper_interval": "[7.6423665567127011898443014089659215e-5 +/- 3.91e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 3,
+      "iy": 2,
+      "x": [
+        "3/32",
+        "1/8"
+      ],
+      "y": [
+        "29/32",
+        "59/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "457/512",
+        "D": "479/512",
+        "Q": "69/512",
+        "d_prime": "122624/117101",
+        "Y": "473/512",
+        "inverse_upper": "116992/105349"
+      },
+      "vacuum_max_lower_interval": "[1.6201576050421553502697903304823193e+87 +/- 4.13e+52]",
+      "complex_C_bound_over_vacuum_floor_interval": "[41427.152960868223039303550256283766 +/- 3.03e-31]",
+      "normalized_C_node_magnitude_upper_interval": "[1.3078979830293499304296909785635933e-7 +/- 4.02e-42]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.3402675637995948390309013783977481e-7 +/- 1.39e-42]",
+      "normalized_C_remainder_interval": "[0.00030865634203604029893356226575586026 +/- 3.58e-39]",
+      "uniform_relative_R_upper_interval": "[0.00029648297852908477908899850284186606 +/- 4.80e-39]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 0,
+      "iy": 3,
+      "x": [
+        "0",
+        "1/32"
+      ],
+      "y": [
+        "59/64",
+        "15/16"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "465/512",
+        "D": "487/512",
+        "Q": "21/512",
+        "d_prime": "124672/118805",
+        "Y": "481/512",
+        "inverse_upper": "512/465"
+      },
+      "vacuum_max_lower_interval": "[1.7213518391860112434702000113576149e+87 +/- 1.41e+52]",
+      "complex_C_bound_over_vacuum_floor_interval": "[1753.9067229907159672733676450956428 +/- 2.95e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[5.0895406880109705009251402039047030e-9 +/- 2.34e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[6.8852967290344552697720320011244272e-9 +/- 1.51e-45]",
+      "normalized_C_remainder_interval": "[1.3067623399128883833239731528577527e-5 +/- 1.85e-40]",
+      "uniform_relative_R_upper_interval": "[1.2659338609725442645642549823789356e-5 +/- 4.45e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 1,
+      "iy": 3,
+      "x": [
+        "1/32",
+        "1/16"
+      ],
+      "y": [
+        "59/64",
+        "15/16"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "465/512",
+        "D": "487/512",
+        "Q": "37/512",
+        "d_prime": "124672/119269",
+        "Y": "481/512",
+        "inverse_upper": "119040/108173"
+      },
+      "vacuum_max_lower_interval": "[8.8240146465522964845065582415820076e+86 +/- 7.37e+50]",
+      "complex_C_bound_over_vacuum_floor_interval": "[3233.6267538339339770687440846575672 +/- 2.80e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[5.6472296424630846821679824290210529e-9 +/- 4.23e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[8.0770846452387930912900290506207178e-9 +/- 2.39e-44]",
+      "normalized_C_remainder_interval": "[2.4092396749808892436837733422648662e-5 +/- 1.21e-40]",
+      "uniform_relative_R_upper_interval": "[2.3335183449137114117125116810611634e-5 +/- 5.52e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 2,
+      "iy": 3,
+      "x": [
+        "1/16",
+        "3/32"
+      ],
+      "y": [
+        "59/64",
+        "15/16"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "465/512",
+        "D": "487/512",
+        "Q": "53/512",
+        "d_prime": "124672/119989",
+        "Y": "481/512",
+        "inverse_upper": "39680/36159"
+      },
+      "vacuum_max_lower_interval": "[2.9257964266375515116828862773275862e+86 +/- 4.32e+51]",
+      "complex_C_bound_over_vacuum_floor_interval": "[7722.5827878723012105923187472839795 +/- 2.34e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[6.9672172585812426607522422285178198e-9 +/- 2.82e-45]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.0217031319783558763852514031976666e-8 +/- 4.46e-44]",
+      "normalized_C_remainder_interval": "[5.7537725477459290702583780491977777e-5 +/- 1.59e-40]",
+      "uniform_relative_R_upper_interval": "[5.5720555736250807097785757451439731e-5 +/- 4.97e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 3,
+      "iy": 3,
+      "x": [
+        "3/32",
+        "1/8"
+      ],
+      "y": [
+        "59/64",
+        "15/16"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "465/512",
+        "D": "487/512",
+        "Q": "69/512",
+        "d_prime": "124672/120965",
+        "Y": "481/512",
+        "inverse_upper": "119040/109037"
+      },
+      "vacuum_max_lower_interval": "[6.3655003660132700759954671154926530e+85 +/- 2.54e+50]",
+      "complex_C_bound_over_vacuum_floor_interval": "[27750.545753362073495544231660773277 +/- 4.33e-31]",
+      "normalized_C_node_magnitude_upper_interval": "[1.0222797532337156520671622078438099e-7 +/- 2.50e-42]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.0436629029459679010875601881755710e-7 +/- 3.72e-43]",
+      "normalized_C_remainder_interval": "[0.00020675767774404640119928294167498706 +/- 1.42e-39]",
+      "uniform_relative_R_upper_interval": "[0.00020029331287685700453333814492328582 +/- 3.92e-39]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 0,
+      "iy": 4,
+      "x": [
+        "0",
+        "1/32"
+      ],
+      "y": [
+        "15/16",
+        "61/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "473/512",
+        "D": "495/512",
+        "Q": "21/512",
+        "d_prime": "14080/13637",
+        "Y": "489/512",
+        "inverse_upper": "512/473"
+      },
+      "vacuum_max_lower_interval": "[6.3881051108729696621236232190456771e+85 +/- 3.00e+50]",
+      "complex_C_bound_over_vacuum_floor_interval": "[1388.6594803321390305749942692158576 +/- 3.01e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[6.6245945235925398954029104387589842e-9 +/- 4.13e-45]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[8.1474870432670973241614270808203351e-9 +/- 9.29e-45]",
+      "normalized_C_remainder_interval": "[1.0346319379896961380355017402886283e-5 +/- 1.74e-40]",
+      "uniform_relative_R_upper_interval": "[1.0108871436463263824500191558121958e-5 +/- 3.51e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 1,
+      "iy": 4,
+      "x": [
+        "1/32",
+        "1/16"
+      ],
+      "y": [
+        "15/16",
+        "61/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "473/512",
+        "D": "495/512",
+        "Q": "37/512",
+        "d_prime": "126720/123197",
+        "Y": "489/512",
+        "inverse_upper": "11008/10175"
+      },
+      "vacuum_max_lower_interval": "[3.3817732197365834168628427188224733e+85 +/- 4.21e+50]",
+      "complex_C_bound_over_vacuum_floor_interval": "[2485.9163029035766211947578800873720 +/- 4.05e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[2.8370984496948066709176926396015906e-9 +/- 3.45e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[3.9050777825358921774940350878412261e-9 +/- 1.20e-45]",
+      "normalized_C_remainder_interval": "[1.8521519771990005829891248644049257e-5 +/- 3.42e-40]",
+      "uniform_relative_R_upper_interval": "[1.8086024178621134456484696435357905e-5 +/- 1.50e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 2,
+      "iy": 4,
+      "x": [
+        "1/16",
+        "3/32"
+      ],
+      "y": [
+        "15/16",
+        "61/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "473/512",
+        "D": "495/512",
+        "Q": "53/512",
+        "d_prime": "126720/123917",
+        "Y": "489/512",
+        "inverse_upper": "121088/112229"
+      },
+      "vacuum_max_lower_interval": "[1.1821709626283208921321983705164892e+85 +/- 2.27e+50]",
+      "complex_C_bound_over_vacuum_floor_interval": "[5681.5587795247347909539650986552579 +/- 2.49e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[3.4694320074296952060459566873829657e-9 +/- 2.30e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[6.0726473080377726338443511968101763e-9 +/- 1.43e-44]",
+      "normalized_C_remainder_interval": "[4.2330911603009214929893352826351359e-5 +/- 4.44e-40]",
+      "uniform_relative_R_upper_interval": "[4.1332802189988181796444614489012788e-5 +/- 5.08e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 3,
+      "iy": 4,
+      "x": [
+        "3/32",
+        "1/8"
+      ],
+      "y": [
+        "15/16",
+        "61/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "473/512",
+        "D": "495/512",
+        "Q": "69/512",
+        "d_prime": "14080/13877",
+        "Y": "489/512",
+        "inverse_upper": "2816/2623"
+      },
+      "vacuum_max_lower_interval": "[2.7651697227723347130042158592890488e+84 +/- 4.35e+49]",
+      "complex_C_bound_over_vacuum_floor_interval": "[19019.408896654510816026300214671618 +/- 3.39e-31]",
+      "normalized_C_node_magnitude_upper_interval": "[1.8688081454052570618582430112606094e-8 +/- 2.93e-43]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[3.6181931154399785740848162158873095e-8 +/- 2.30e-43]",
+      "normalized_C_remainder_interval": "[0.00014170563889037453246136233370506479 +/- 9.82e-40]",
+      "uniform_relative_R_upper_interval": "[0.00013837987626672067759572770985729488 +/- 4.30e-39]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 0,
+      "iy": 5,
+      "x": [
+        "0",
+        "1/32"
+      ],
+      "y": [
+        "61/64",
+        "31/32"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "481/512",
+        "D": "503/512",
+        "Q": "21/512",
+        "d_prime": "128768/126725",
+        "Y": "497/512",
+        "inverse_upper": "512/481"
+      },
+      "vacuum_max_lower_interval": "[2.6351311782997732093828059572769157e+84 +/- 3.18e+49]",
+      "complex_C_bound_over_vacuum_floor_interval": "[1111.9712258641360156096788264593953 +/- 2.15e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[1.5479123652704906063677190237582261e-9 +/- 1.61e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.8753801683875438091115989319621986e-9 +/- 2.24e-44]",
+      "normalized_C_remainder_interval": "[8.2848312397609354228502424542560825e-6 +/- 1.42e-41]",
+      "uniform_relative_R_upper_interval": "[8.1561991468686611022471104755778661e-6 +/- 4.28e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 1,
+      "iy": 5,
+      "x": [
+        "1/32",
+        "1/16"
+      ],
+      "y": [
+        "61/64",
+        "31/32"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "481/512",
+        "D": "503/512",
+        "Q": "37/512",
+        "d_prime": "128768/127189",
+        "Y": "497/512",
+        "inverse_upper": "123136/115741"
+      },
+      "vacuum_max_lower_interval": "[1.4376972378340628433065146741088608e+84 +/- 2.33e+49]",
+      "complex_C_bound_over_vacuum_floor_interval": "[1936.4240408253495171195573443738888 +/- 3.50e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[3.0182971414291385391876051553016327e-9 +/- 2.78e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[4.4635886760591517835709161253840333e-9 +/- 3.96e-44]",
+      "normalized_C_remainder_interval": "[1.4427483385990183928009549858971602e-5 +/- 1.48e-41]",
+      "uniform_relative_R_upper_interval": "[1.4204658014480366567762524953861915e-5 +/- 4.17e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 2,
+      "iy": 5,
+      "x": [
+        "1/16",
+        "3/32"
+      ],
+      "y": [
+        "61/64",
+        "31/32"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "481/512",
+        "D": "503/512",
+        "Q": "53/512",
+        "d_prime": "128768/127909",
+        "Y": "497/512",
+        "inverse_upper": "123136/116045"
+      },
+      "vacuum_max_lower_interval": "[5.2810533362862491981057769114956887e+83 +/- 3.21e+48]",
+      "complex_C_bound_over_vacuum_floor_interval": "[4247.9576802080155137677787348519160 +/- 2.07e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[1.8731959111390168725542386752295079e-9 +/- 8.07e-45]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[3.6078479767062093078350824519328879e-9 +/- 1.82e-44]",
+      "normalized_C_remainder_interval": "[3.1649751068711396409331103673964113e-5 +/- 1.57e-40]",
+      "uniform_relative_R_upper_interval": "[3.1154849668615511058318185850833562e-5 +/- 1.15e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 3,
+      "iy": 5,
+      "x": [
+        "3/32",
+        "1/8"
+      ],
+      "y": [
+        "61/64",
+        "31/32"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "481/512",
+        "D": "503/512",
+        "Q": "69/512",
+        "d_prime": "128768/128885",
+        "Y": "497/512",
+        "inverse_upper": "123136/116605"
+      },
+      "vacuum_max_lower_interval": "[1.3220924870390689218735978864254351e+83 +/- 4.65e+48]",
+      "complex_C_bound_over_vacuum_floor_interval": "[13314.713522518247232071262987415837 +/- 1.68e-31]",
+      "normalized_C_node_magnitude_upper_interval": "[4.0088853961757869022704239808693227e-8 +/- 4.46e-43]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[5.3666762123500536957857994341369392e-8 +/- 3.56e-43]",
+      "normalized_C_remainder_interval": "[9.9202346224473768711621038521944263e-5 +/- 3.37e-40]",
+      "uniform_relative_R_upper_interval": "[9.7692828474935683656681378714932310e-5 +/- 3.49e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 0,
+      "iy": 6,
+      "x": [
+        "0",
+        "1/32"
+      ],
+      "y": [
+        "31/32",
+        "63/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "489/512",
+        "D": "511/512",
+        "Q": "21/512",
+        "d_prime": "18688/18683",
+        "Y": "505/512",
+        "inverse_upper": "512/489"
+      },
+      "vacuum_max_lower_interval": "[1.2022154870168298676486668200430159e+83 +/- 7.12e+46]",
+      "complex_C_bound_over_vacuum_floor_interval": "[899.94460476796846178319592048572971 +/- 1.45e-33]",
+      "normalized_C_node_magnitude_upper_interval": "[2.1012624555949454998444993044217892e-10 +/- 1.73e-45]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[3.0302060161571301127452140102778864e-10 +/- 4.32e-45]",
+      "normalized_C_remainder_interval": "[6.7051098105905090405285054481456407e-6 +/- 5.23e-42]",
+      "uniform_relative_R_upper_interval": "[6.6528205460084596252039631988919432e-6 +/- 1.49e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 1,
+      "iy": 6,
+      "x": [
+        "1/32",
+        "1/16"
+      ],
+      "y": [
+        "31/32",
+        "63/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "489/512",
+        "D": "511/512",
+        "Q": "37/512",
+        "d_prime": "130816/131245",
+        "Y": "505/512",
+        "inverse_upper": "125184/119621"
+      },
+      "vacuum_max_lower_interval": "[6.7472346612023258016878944771742490e+82 +/- 4.76e+47]",
+      "complex_C_bound_over_vacuum_floor_interval": "[1527.2681354709422469196130336943792 +/- 2.82e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[6.8255713175545956321547157841132611e-10 +/- 4.75e-45]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.3249534287716855967602114676970023e-9 +/- 1.39e-44]",
+      "normalized_C_remainder_interval": "[1.1379034336439834884700276208627069e-5 +/- 2.14e-40]",
+      "uniform_relative_R_upper_interval": "[1.1291100191833484616659909846477563e-5 +/- 1.51e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 2,
+      "iy": 6,
+      "x": [
+        "1/16",
+        "3/32"
+      ],
+      "y": [
+        "31/32",
+        "63/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "489/512",
+        "D": "511/512",
+        "Q": "53/512",
+        "d_prime": "130816/131965",
+        "Y": "505/512",
+        "inverse_upper": "41728/39975"
+      },
+      "vacuum_max_lower_interval": "[2.5963703517215441999261980580666162e+82 +/- 1.15e+47]",
+      "complex_C_bound_over_vacuum_floor_interval": "[3225.6944879363467695530382190677720 +/- 3.73e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[5.3342431295741295618235383834222083e-9 +/- 1.46e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[7.6866281660209814664091572555275254e-9 +/- 2.52e-44]",
+      "normalized_C_remainder_interval": "[2.4033296763422688614972220503298730e-5 +/- 6.46e-41]",
+      "uniform_relative_R_upper_interval": "[2.3852423747841703537904263930435597e-5 +/- 1.15e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 3,
+      "iy": 6,
+      "x": [
+        "3/32",
+        "1/8"
+      ],
+      "y": [
+        "31/32",
+        "63/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "489/512",
+        "D": "511/512",
+        "Q": "69/512",
+        "d_prime": "130816/132941",
+        "Y": "505/512",
+        "inverse_upper": "125184/120485"
+      },
+      "vacuum_max_lower_interval": "[6.9279238539289832461304598690016434e+81 +/- 4.26e+46]",
+      "complex_C_bound_over_vacuum_floor_interval": "[9529.9799561710331418482406459247701 +/- 1.73e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[7.9591763131621475041341957646869720e-8 +/- 4.65e-43]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[8.3028145254068298854306099529373486e-8 +/- 2.05e-43]",
+      "normalized_C_remainder_interval": "[7.1003883750520893498124485060012118e-5 +/- 3.56e-40]",
+      "uniform_relative_R_upper_interval": "[7.0529358880417367306855996521399986e-5 +/- 3.01e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 0,
+      "iy": 7,
+      "x": [
+        "0",
+        "1/32"
+      ],
+      "y": [
+        "63/64",
+        "1"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "497/512",
+        "D": "519/512",
+        "Q": "21/512",
+        "d_prime": "44288/44967",
+        "Y": "513/512",
+        "inverse_upper": "512/497"
+      },
+      "vacuum_max_lower_interval": "[6.0376758699513803198150440617394836e+81 +/- 6.26e+45]",
+      "complex_C_bound_over_vacuum_floor_interval": "[759.88322689895561253597207351490412 +/- 4.64e-33]",
+      "normalized_C_node_magnitude_upper_interval": "[6.4849747192554976902239953523657247e-10 +/- 2.29e-45]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.0478056329000048512595699575962841e-9 +/- 1.88e-44]",
+      "normalized_C_remainder_interval": "[5.6615712262612254361508196109153638e-6 +/- 3.66e-41]",
+      "uniform_relative_R_upper_interval": "[5.6626190318941254410020791808729600e-6 +/- 4.76e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 1,
+      "iy": 7,
+      "x": [
+        "1/32",
+        "1/16"
+      ],
+      "y": [
+        "63/64",
+        "1"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "497/512",
+        "D": "519/512",
+        "Q": "37/512",
+        "d_prime": "132864/135365",
+        "Y": "513/512",
+        "inverse_upper": "127232/123565"
+      },
+      "vacuum_max_lower_interval": "[3.4796809834928039373343385188128315e+81 +/- 1.83e+46]",
+      "complex_C_bound_over_vacuum_floor_interval": "[1297.3156732061677750745449749794898 +/- 3.49e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[1.9335580667463727444289140010282404e-9 +/- 4.65e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[3.1999816399953070090004949466077254e-9 +/- 2.69e-44]",
+      "normalized_C_remainder_interval": "[9.6657549828750474384020639581940306e-6 +/- 3.85e-41]",
+      "uniform_relative_R_upper_interval": "[9.6689549645150427454110644531406383e-6 +/- 1.31e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 2,
+      "iy": 7,
+      "x": [
+        "1/16",
+        "3/32"
+      ],
+      "y": [
+        "63/64",
+        "1"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "497/512",
+        "D": "519/512",
+        "Q": "53/512",
+        "d_prime": "132864/136085",
+        "Y": "513/512",
+        "inverse_upper": "127232/123869"
+      },
+      "vacuum_max_lower_interval": "[1.3987474190833540233797968438662932e+81 +/- 4.34e+46]",
+      "complex_C_bound_over_vacuum_floor_interval": "[3017.9548523766805329442947485678122 +/- 8.44e-33]",
+      "normalized_C_node_magnitude_upper_interval": "[3.6052459578038042079287223646781749e-9 +/- 1.82e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[6.9108275010382380585505074294955284e-9 +/- 1.83e-44]",
+      "normalized_C_remainder_interval": "[2.2485515865509812034251501773057969e-5 +/- 1.49e-40]",
+      "uniform_relative_R_upper_interval": "[2.2492426693010850272310052280487464e-5 +/- 3.81e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 3,
+      "iy": 7,
+      "x": [
+        "3/32",
+        "1/8"
+      ],
+      "y": [
+        "63/64",
+        "1"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "497/512",
+        "D": "519/512",
+        "Q": "69/512",
+        "d_prime": "44288/45687",
+        "Y": "513/512",
+        "inverse_upper": "127232/124429"
+      },
+      "vacuum_max_lower_interval": "[3.9627959497234078445729737193152733e+80 +/- 3.02e+45]",
+      "complex_C_bound_over_vacuum_floor_interval": "[14447.939078805771805118000997332671 +/- 2.49e-31]",
+      "normalized_C_node_magnitude_upper_interval": "[4.4214748119777506724976627385752190e-9 +/- 2.67e-45]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[7.9585912353067063177004448419422254e-9 +/- 9.50e-45]",
+      "normalized_C_remainder_interval": "[0.00010764553456608781073330343512693548 +/- 3.58e-39]",
+      "uniform_relative_R_upper_interval": "[0.00010765349315732311743962113557177742 +/- 1.35e-39]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 0,
+      "iy": 8,
+      "x": [
+        "0",
+        "1/32"
+      ],
+      "y": [
+        "1",
+        "65/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "505/512",
+        "D": "527/512",
+        "Q": "21/512",
+        "d_prime": "134912/139085",
+        "Y": "521/512",
+        "inverse_upper": "512/505"
+      },
+      "vacuum_max_lower_interval": "[7.2603519506774265414337389691759405e+81 +/- 4.22e+44]",
+      "complex_C_bound_over_vacuum_floor_interval": "[411.59560136274778946627517418860643 +/- 1.46e-33]",
+      "normalized_C_node_magnitude_upper_interval": "[5.4933067188189390072119027002331400e-10 +/- 5.45e-46]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[9.0185123995936975174161012697324121e-10 +/- 2.55e-45]",
+      "normalized_C_remainder_interval": "[3.0666262012924834301045177443966748e-6 +/- 4.58e-41]",
+      "uniform_relative_R_upper_interval": "[3.0914002262066059272770418940373884e-6 +/- 4.00e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 1,
+      "iy": 8,
+      "x": [
+        "1/32",
+        "1/16"
+      ],
+      "y": [
+        "1",
+        "65/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "505/512",
+        "D": "527/512",
+        "Q": "37/512",
+        "d_prime": "134912/139549",
+        "Y": "521/512",
+        "inverse_upper": "129280/127573"
+      },
+      "vacuum_max_lower_interval": "[7.2603519506774265414337389691759405e+81 +/- 4.22e+44]",
+      "complex_C_bound_over_vacuum_floor_interval": "[737.59147346491930376150789987998337 +/- 2.46e-33]",
+      "normalized_C_node_magnitude_upper_interval": "[1.4122078477501293952230329537568899e-9 +/- 1.42e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[2.0941166992987835884982952038081422e-9 +/- 2.58e-44]",
+      "normalized_C_remainder_interval": "[5.4954847206541843992584042242168141e-6 +/- 3.40e-41]",
+      "uniform_relative_R_upper_interval": "[5.5403621972919064820556340845797798e-6 +/- 4.31e-43]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 2,
+      "iy": 8,
+      "x": [
+        "1/16",
+        "3/32"
+      ],
+      "y": [
+        "1",
+        "65/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "505/512",
+        "D": "527/512",
+        "Q": "53/512",
+        "d_prime": "134912/140269",
+        "Y": "521/512",
+        "inverse_upper": "129280/127877"
+      },
+      "vacuum_max_lower_interval": "[7.2603519506774265414337389691759405e+81 +/- 4.22e+44]",
+      "complex_C_bound_over_vacuum_floor_interval": "[1928.0453103448606464796863220816398 +/- 9.52e-33]",
+      "normalized_C_node_magnitude_upper_interval": "[5.1168893389589429790939741466376982e-9 +/- 2.89e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[6.7963899628469212379978500783100036e-9 +/- 4.30e-44]",
+      "normalized_C_remainder_interval": "[1.4365056979245399284956502333891688e-5 +/- 3.59e-40]",
+      "uniform_relative_R_upper_interval": "[1.4483698272913724928578034464090851e-5 +/- 4.00e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 3,
+      "iy": 8,
+      "x": [
+        "3/32",
+        "1/8"
+      ],
+      "y": [
+        "1",
+        "65/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "505/512",
+        "D": "527/512",
+        "Q": "69/512",
+        "d_prime": "134912/141245",
+        "Y": "521/512",
+        "inverse_upper": "129280/128437"
+      },
+      "vacuum_max_lower_interval": "[7.2603519506774265414337389691759405e+81 +/- 4.22e+44]",
+      "complex_C_bound_over_vacuum_floor_interval": "[7442.5597015518515974185673938208072 +/- 4.42e-33]",
+      "normalized_C_node_magnitude_upper_interval": "[1.1351220034909164144869973785369609e-8 +/- 4.54e-43]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.5047040696461975927965846069012986e-8 +/- 1.22e-43]",
+      "normalized_C_remainder_interval": "[5.5451390903829422573883588566041046e-5 +/- 4.14e-40]",
+      "uniform_relative_R_upper_interval": "[5.5898089886096811583078028078072828e-5 +/- 2.02e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 0,
+      "iy": 9,
+      "x": [
+        "0",
+        "1/32"
+      ],
+      "y": [
+        "65/64",
+        "33/32"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "513/512",
+        "D": "535/512",
+        "Q": "21/512",
+        "d_prime": "136960/143333",
+        "Y": "529/512",
+        "inverse_upper": "512/513"
+      },
+      "vacuum_max_lower_interval": "[1.3918074079271222441076279679304498e+83 +/- 4.73e+48]",
+      "complex_C_bound_over_vacuum_floor_interval": "[379.02095617096359657999262549164369 +/- 1.81e-33]",
+      "normalized_C_node_magnitude_upper_interval": "[1.5445175868579125443622962130440668e-10 +/- 4.35e-45]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[2.2494326103264294344661464714450226e-10 +/- 2.53e-45]",
+      "normalized_C_remainder_interval": "[2.8239261818748980505763934961828865e-6 +/- 5.00e-41]",
+      "uniform_relative_R_upper_interval": "[2.8679390251375198552465209032323474e-6 +/- 2.49e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 1,
+      "iy": 9,
+      "x": [
+        "1/32",
+        "1/16"
+      ],
+      "y": [
+        "65/64",
+        "33/32"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "513/512",
+        "D": "535/512",
+        "Q": "37/512",
+        "d_prime": "136960/143797",
+        "Y": "529/512",
+        "inverse_upper": "131328/131645"
+      },
+      "vacuum_max_lower_interval": "[1.3918074079271222441076279679304498e+83 +/- 4.73e+48]",
+      "complex_C_bound_over_vacuum_floor_interval": "[695.37901759308970831639747339759542 +/- 3.43e-33]",
+      "normalized_C_node_magnitude_upper_interval": "[8.7571984661106647808521763977393553e-10 +/- 1.44e-45]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.1997945570432869354913484284052341e-9 +/- 3.10e-44]",
+      "normalized_C_remainder_interval": "[5.1809774159870274984568169221102850e-6 +/- 1.16e-41]",
+      "uniform_relative_R_upper_interval": "[5.2625258347611605102257694744473349e-6 +/- 2.88e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 2,
+      "iy": 9,
+      "x": [
+        "1/16",
+        "3/32"
+      ],
+      "y": [
+        "65/64",
+        "33/32"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "513/512",
+        "D": "535/512",
+        "Q": "53/512",
+        "d_prime": "136960/144517",
+        "Y": "529/512",
+        "inverse_upper": "4864/4887"
+      },
+      "vacuum_max_lower_interval": "[1.3918074079271222441076279679304498e+83 +/- 4.73e+48]",
+      "complex_C_bound_over_vacuum_floor_interval": "[1835.6858283308799333024180654916442 +/- 4.51e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[8.1548839644708197351572938735013672e-10 +/- 1.62e-45]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.4612246425219989888994806358341113e-9 +/- 1.07e-44]",
+      "normalized_C_remainder_interval": "[1.3676925214610099295544758927014799e-5 +/- 8.08e-41]",
+      "uniform_relative_R_upper_interval": "[1.3890467093242502503109539563448980e-5 +/- 4.59e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 3,
+      "iy": 9,
+      "x": [
+        "3/32",
+        "1/8"
+      ],
+      "y": [
+        "65/64",
+        "33/32"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "513/512",
+        "D": "535/512",
+        "Q": "69/512",
+        "d_prime": "136960/145493",
+        "Y": "529/512",
+        "inverse_upper": "131328/132509"
+      },
+      "vacuum_max_lower_interval": "[1.3918074079271222441076279679304498e+83 +/- 4.73e+48]",
+      "complex_C_bound_over_vacuum_floor_interval": "[7003.0618191289243149015749418899501 +/- 2.77e-34]",
+      "normalized_C_node_magnitude_upper_interval": "[2.1103790096800105498960079133541029e-9 +/- 2.63e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[5.7367344341813560299561834280897607e-9 +/- 4.84e-44]",
+      "normalized_C_remainder_interval": "[5.2176876508660050592583231194987521e-5 +/- 3.23e-40]",
+      "uniform_relative_R_upper_interval": "[5.2991694255145325208654273805842620e-5 +/- 4.23e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 0,
+      "iy": 10,
+      "x": [
+        "0",
+        "1/32"
+      ],
+      "y": [
+        "33/32",
+        "67/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "521/512",
+        "D": "543/512",
+        "Q": "21/512",
+        "d_prime": "46336/49215",
+        "Y": "537/512",
+        "inverse_upper": "512/521"
+      },
+      "vacuum_max_lower_interval": "[2.6676876618406739919043280619015324e+84 +/- 3.06e+49]",
+      "complex_C_bound_over_vacuum_floor_interval": "[374.23840105491502694943482767727317 +/- 4.47e-33]",
+      "normalized_C_node_magnitude_upper_interval": "[1.0937366245352364440461930906342334e-9 +/- 1.67e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.1892845860792409831058656421622220e-9 +/- 7.02e-45]",
+      "normalized_C_remainder_interval": "[2.7882933695235477905678363716399160e-6 +/- 4.41e-41]",
+      "uniform_relative_R_upper_interval": "[2.8541124468632942772807914116476274e-6 +/- 1.02e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 1,
+      "iy": 10,
+      "x": [
+        "1/32",
+        "1/16"
+      ],
+      "y": [
+        "33/32",
+        "67/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "521/512",
+        "D": "543/512",
+        "Q": "37/512",
+        "d_prime": "139008/148109",
+        "Y": "537/512",
+        "inverse_upper": "133376/135781"
+      },
+      "vacuum_max_lower_interval": "[2.6676876618406739919043280619015324e+84 +/- 3.06e+49]",
+      "complex_C_bound_over_vacuum_floor_interval": "[680.32423812682825198839674391510749 +/- 4.14e-33]",
+      "normalized_C_node_magnitude_upper_interval": "[1.2934692235514104052175555693838096e-9 +/- 1.80e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[2.0467436229566939275139542284537958e-9 +/- 3.66e-44]",
+      "normalized_C_remainder_interval": "[5.0688105682047326265901084535949490e-6 +/- 8.90e-42]",
+      "uniform_relative_R_upper_interval": "[5.1883444941423071454462017646400701e-6 +/- 1.61e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 2,
+      "iy": 10,
+      "x": [
+        "1/16",
+        "3/32"
+      ],
+      "y": [
+        "33/32",
+        "67/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "521/512",
+        "D": "543/512",
+        "Q": "53/512",
+        "d_prime": "139008/148829",
+        "Y": "537/512",
+        "inverse_upper": "133376/136085"
+      },
+      "vacuum_max_lower_interval": "[2.6676876618406739919043280619015324e+84 +/- 3.06e+49]",
+      "complex_C_bound_over_vacuum_floor_interval": "[1769.5467990441451549285077268509074 +/- 2.92e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[1.0165121034177243842398951543219719e-9 +/- 3.47e-45]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.5695831867348402477384285259393185e-9 +/- 5.66e-45]",
+      "normalized_C_remainder_interval": "[1.3184151046306976340178457847616877e-5 +/- 1.21e-40]",
+      "uniform_relative_R_upper_interval": "[1.3491221862970261838099370791577804e-5 +/- 4.38e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 3,
+      "iy": 10,
+      "x": [
+        "3/32",
+        "1/8"
+      ],
+      "y": [
+        "33/32",
+        "67/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "521/512",
+        "D": "543/512",
+        "Q": "69/512",
+        "d_prime": "46336/49935",
+        "Y": "537/512",
+        "inverse_upper": "133376/136645"
+      },
+      "vacuum_max_lower_interval": "[2.6676876618406739919043280619015324e+84 +/- 3.06e+49]",
+      "complex_C_bound_over_vacuum_floor_interval": "[6615.6620692868730267452067053401518 +/- 4.58e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[9.1837499062208411341678555865354412e-9 +/- 2.45e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.1173418627883579645781691674962166e-8 +/- 4.77e-43]",
+      "normalized_C_remainder_interval": "[4.9290523449233718415686538110227524e-5 +/- 8.51e-41]",
+      "uniform_relative_R_upper_interval": "[5.0443972639420781086003124581507678e-5 +/- 3.87e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 0,
+      "iy": 11,
+      "x": [
+        "0",
+        "1/32"
+      ],
+      "y": [
+        "67/64",
+        "17/16"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "529/512",
+        "D": "551/512",
+        "Q": "21/512",
+        "d_prime": "141056/152021",
+        "Y": "545/512",
+        "inverse_upper": "512/529"
+      },
+      "vacuum_max_lower_interval": "[5.1124381172017064336150130352161083e+85 +/- 3.70e+50]",
+      "complex_C_bound_over_vacuum_floor_interval": "[369.68441279982412176056187325925337 +/- 2.34e-33]",
+      "normalized_C_node_magnitude_upper_interval": "[1.5012343671573665184417967372452094e-9 +/- 8.42e-45]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[2.1715602691137492650975546315540318e-9 +/- 3.34e-45]",
+      "normalized_C_remainder_interval": "[2.7543635129915484917205711696986360e-6 +/- 2.78e-41]",
+      "uniform_relative_R_upper_interval": "[2.8413713169433566364963242997644230e-6 +/- 3.27e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 1,
+      "iy": 11,
+      "x": [
+        "1/32",
+        "1/16"
+      ],
+      "y": [
+        "67/64",
+        "17/16"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "529/512",
+        "D": "551/512",
+        "Q": "37/512",
+        "d_prime": "141056/152485",
+        "Y": "545/512",
+        "inverse_upper": "135424/139981"
+      },
+      "vacuum_max_lower_interval": "[5.1124381172017064336150130352161083e+85 +/- 3.70e+50]",
+      "complex_C_bound_over_vacuum_floor_interval": "[666.02171399909269429318799267239344 +/- 1.80e-33]",
+      "normalized_C_node_magnitude_upper_interval": "[1.0015415174111210646102014375174580e-9 +/- 3.01e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.5494398565560529389140267999982107e-9 +/- 1.23e-44]",
+      "normalized_C_remainder_interval": "[4.9622484594515911809592544486551988e-6 +/- 8.68e-43]",
+      "uniform_relative_R_upper_interval": "[5.1165657607666369020256896441411257e-6 +/- 2.80e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 2,
+      "iy": 11,
+      "x": [
+        "1/16",
+        "3/32"
+      ],
+      "y": [
+        "67/64",
+        "17/16"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "529/512",
+        "D": "551/512",
+        "Q": "53/512",
+        "d_prime": "141056/153205",
+        "Y": "545/512",
+        "inverse_upper": "135424/140285"
+      },
+      "vacuum_max_lower_interval": "[5.1124381172017064336150130352161083e+85 +/- 3.70e+50]",
+      "complex_C_bound_over_vacuum_floor_interval": "[1707.5158832537960141100156944398952 +/- 1.57e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[9.3962511737418702925761158635764825e-10 +/- 1.42e-45]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.3602044144216236775364183458822773e-9 +/- 2.75e-44]",
+      "normalized_C_remainder_interval": "[1.2721984708709985122904298413097077e-5 +/- 4.92e-40]",
+      "uniform_relative_R_upper_interval": "[1.3114923746994271499056843001333615e-5 +/- 3.08e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 3,
+      "iy": 11,
+      "x": [
+        "3/32",
+        "1/8"
+      ],
+      "y": [
+        "67/64",
+        "17/16"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "529/512",
+        "D": "551/512",
+        "Q": "69/512",
+        "d_prime": "141056/154181",
+        "Y": "545/512",
+        "inverse_upper": "135424/140845"
+      },
+      "vacuum_max_lower_interval": "[5.1124381172017064336150130352161083e+85 +/- 3.70e+50]",
+      "complex_C_bound_over_vacuum_floor_interval": "[6259.5391560524658722293202996017939 +/- 2.72e-33]",
+      "normalized_C_node_magnitude_upper_interval": "[4.4551343387817294208472210587779986e-9 +/- 1.05e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[5.3882064903747683045068273108190578e-9 +/- 2.30e-44]",
+      "normalized_C_remainder_interval": "[4.6637200981769456507484021034850135e-5 +/- 3.20e-40]",
+      "uniform_relative_R_upper_interval": "[4.8078080468871895394467329936695629e-5 +/- 5.69e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 0,
+      "iy": 12,
+      "x": [
+        "0",
+        "1/32"
+      ],
+      "y": [
+        "17/16",
+        "69/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "537/512",
+        "D": "559/512",
+        "Q": "21/512",
+        "d_prime": "143104/156461",
+        "Y": "553/512",
+        "inverse_upper": "512/537"
+      },
+      "vacuum_max_lower_interval": "[9.7962775784597672045836059179208738e+86 +/- 2.37e+51]",
+      "complex_C_bound_over_vacuum_floor_interval": "[365.27908430812391537687413237424687 +/- 2.13e-33]",
+      "normalized_C_node_magnitude_upper_interval": "[5.6136569636820048104944383992727034e-9 +/- 1.99e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[6.1476044300154224975451923296865161e-9 +/- 3.46e-44]",
+      "normalized_C_remainder_interval": "[2.7215412580082112206285754768121754e-6 +/- 2.20e-41]",
+      "uniform_relative_R_upper_interval": "[2.8322356744181539356292878115421775e-6 +/- 2.09e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 1,
+      "iy": 12,
+      "x": [
+        "1/32",
+        "1/16"
+      ],
+      "y": [
+        "17/16",
+        "69/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "537/512",
+        "D": "559/512",
+        "Q": "37/512",
+        "d_prime": "143104/156925",
+        "Y": "553/512",
+        "inverse_upper": "137472/144245"
+      },
+      "vacuum_max_lower_interval": "[9.7962775784597672045836059179208738e+86 +/- 2.37e+51]",
+      "complex_C_bound_over_vacuum_floor_interval": "[652.35833173202643666134815670509156 +/- 5.52e-34]",
+      "normalized_C_node_magnitude_upper_interval": "[2.7598805465338830248614109301235836e-9 +/- 2.09e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[3.4126354882549288397500855120168371e-9 +/- 1.34e-44]",
+      "normalized_C_remainder_interval": "[4.8604483286442342151801895849786070e-6 +/- 5.18e-42]",
+      "uniform_relative_R_upper_interval": "[5.0502829438223311113510338134672493e-6 +/- 2.73e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 2,
+      "iy": 12,
+      "x": [
+        "1/16",
+        "3/32"
+      ],
+      "y": [
+        "17/16",
+        "69/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "537/512",
+        "D": "559/512",
+        "Q": "53/512",
+        "d_prime": "143104/157645",
+        "Y": "553/512",
+        "inverse_upper": "45824/48183"
+      },
+      "vacuum_max_lower_interval": "[9.7962775784597672045836059179208738e+86 +/- 2.37e+51]",
+      "complex_C_bound_over_vacuum_floor_interval": "[1649.2063223493582025533502402684993 +/- 2.87e-33]",
+      "normalized_C_node_magnitude_upper_interval": "[1.2958918201306666216967075071465602e-9 +/- 3.49e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.6965169792994580402735710254841836e-9 +/- 1.64e-44]",
+      "normalized_C_remainder_interval": "[1.2287544625620232541511582138154650e-5 +/- 4.59e-40]",
+      "uniform_relative_R_upper_interval": "[1.2760262966533982558484317492352470e-5 +/- 1.41e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 3,
+      "iy": 12,
+      "x": [
+        "3/32",
+        "1/8"
+      ],
+      "y": [
+        "17/16",
+        "69/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "537/512",
+        "D": "559/512",
+        "Q": "69/512",
+        "d_prime": "143104/158621",
+        "Y": "553/512",
+        "inverse_upper": "137472/145109"
+      },
+      "vacuum_max_lower_interval": "[9.7962775784597672045836059179208738e+86 +/- 2.37e+51]",
+      "complex_C_bound_over_vacuum_floor_interval": "[5931.4844955271130991726077208339982 +/- 2.50e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[2.6848561280442470689460791837593227e-9 +/- 1.29e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[5.1923632212563571879583815564093016e-9 +/- 3.00e-44]",
+      "normalized_C_remainder_interval": "[4.4193003293328829848562238520637141e-5 +/- 3.55e-40]",
+      "uniform_relative_R_upper_interval": "[4.5892223342327619329589906192143141e-5 +/- 2.56e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 0,
+      "iy": 13,
+      "x": [
+        "0",
+        "1/32"
+      ],
+      "y": [
+        "69/64",
+        "35/32"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "545/512",
+        "D": "567/512",
+        "Q": "21/512",
+        "d_prime": "2304/2555",
+        "Y": "561/512",
+        "inverse_upper": "512/545"
+      },
+      "vacuum_max_lower_interval": "[1.8768801578323387651679275658748493e+88 +/- 2.04e+53]",
+      "complex_C_bound_over_vacuum_floor_interval": "[361.01466368244366493220909217395697 +/- 4.37e-33]",
+      "normalized_C_node_magnitude_upper_interval": "[7.4302467875061840856394286697845119e-10 +/- 4.63e-45]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.0666509681677236191742664346538660e-9 +/- 3.96e-45]",
+      "normalized_C_remainder_interval": "[2.6897688484373961756543002439585103e-6 +/- 3.26e-41]",
+      "uniform_relative_R_upper_interval": "[2.8141431254143644004686891135400661e-6 +/- 2.06e-42]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 1,
+      "iy": 13,
+      "x": [
+        "1/32",
+        "1/16"
+      ],
+      "y": [
+        "69/64",
+        "35/32"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "545/512",
+        "D": "567/512",
+        "Q": "37/512",
+        "d_prime": "145152/161429",
+        "Y": "561/512",
+        "inverse_upper": "139520/148573"
+      },
+      "vacuum_max_lower_interval": "[1.8768801578323387651679275658748493e+88 +/- 2.04e+53]",
+      "complex_C_bound_over_vacuum_floor_interval": "[639.29323910496903968544565390424751 +/- 2.24e-33]",
+      "normalized_C_node_magnitude_upper_interval": "[7.4013207677660688633981685345266357e-10 +/- 2.37e-45]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[9.4786568242318021774647249296734354e-10 +/- 1.01e-45]",
+      "normalized_C_remainder_interval": "[4.7631058030200678086686555587071740e-6 +/- 4.89e-42]",
+      "uniform_relative_R_upper_interval": "[4.9823665860829825884202081471081365e-6 +/- 3.76e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 2,
+      "iy": 13,
+      "x": [
+        "1/16",
+        "3/32"
+      ],
+      "y": [
+        "69/64",
+        "35/32"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "545/512",
+        "D": "567/512",
+        "Q": "53/512",
+        "d_prime": "145152/162149",
+        "Y": "561/512",
+        "inverse_upper": "139520/148877"
+      },
+      "vacuum_max_lower_interval": "[1.8768801578323387651679275658748493e+88 +/- 2.04e+53]",
+      "complex_C_bound_over_vacuum_floor_interval": "[1594.3211352396631148479092291334858 +/- 3.31e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[2.6945787160471786803644727875995607e-9 +/- 4.32e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[2.7832535662724256350837770951582859e-9 +/- 2.57e-44]",
+      "normalized_C_remainder_interval": "[1.1878618115482204518079081394772871e-5 +/- 4.08e-40]",
+      "uniform_relative_R_upper_interval": "[1.2425866980862625327389328261029349e-5 +/- 1.56e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 3,
+      "iy": 13,
+      "x": [
+        "3/32",
+        "1/8"
+      ],
+      "y": [
+        "69/64",
+        "35/32"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "545/512",
+        "D": "567/512",
+        "Q": "69/512",
+        "d_prime": "16128/18125",
+        "Y": "561/512",
+        "inverse_upper": "139520/149437"
+      },
+      "vacuum_max_lower_interval": "[1.8768801578323387651679275658748493e+88 +/- 2.04e+53]",
+      "complex_C_bound_over_vacuum_floor_interval": "[5628.7138050497884184280202345177261 +/- 2.08e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[7.4638332204702806673610141453694303e-9 +/- 8.07e-45]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[9.3023971803680207294542106936463677e-9 +/- 1.78e-44]",
+      "normalized_C_remainder_interval": "[4.1937185861541244524926097948236213e-5 +/- 3.41e-41]",
+      "uniform_relative_R_upper_interval": "[4.3868687474441640977183505739982457e-5 +/- 4.36e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 0,
+      "iy": 14,
+      "x": [
+        "0",
+        "1/32"
+      ],
+      "y": [
+        "35/32",
+        "71/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "553/512",
+        "D": "575/512",
+        "Q": "21/512",
+        "d_prime": "147200/165533",
+        "Y": "569/512",
+        "inverse_upper": "512/553"
+      },
+      "vacuum_max_lower_interval": "[3.5954792800453697966496134538816796e+89 +/- 1.69e+54]",
+      "complex_C_bound_over_vacuum_floor_interval": "[356.88411403451110878930059845494882 +/- 3.79e-33]",
+      "normalized_C_node_magnitude_upper_interval": "[1.2235681831370111612491602318835893e-9 +/- 2.84e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.6616051996991753231008271610969494e-9 +/- 3.47e-45]",
+      "normalized_C_remainder_interval": "[2.6589938553758793234027966741841198e-6 +/- 2.22e-41]",
+      "uniform_relative_R_upper_interval": "[2.8023851757036688462499072324851520e-6 +/- 3.85e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 1,
+      "iy": 14,
+      "x": [
+        "1/32",
+        "1/16"
+      ],
+      "y": [
+        "35/32",
+        "71/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "553/512",
+        "D": "575/512",
+        "Q": "37/512",
+        "d_prime": "147200/165997",
+        "Y": "569/512",
+        "inverse_upper": "141568/152965"
+      },
+      "vacuum_max_lower_interval": "[3.5954792800453697966496134538816796e+89 +/- 1.69e+54]",
+      "complex_C_bound_over_vacuum_floor_interval": "[626.78906248486078763335596052152860 +/- 3.66e-33]",
+      "normalized_C_node_magnitude_upper_interval": "[7.4090240591407103154980516110118691e-10 +/- 3.13e-46]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.3675659173477357569369258345844324e-9 +/- 4.23e-44]",
+      "normalized_C_remainder_interval": "[4.6699424273137806924682554641479894e-6 +/- 2.47e-41]",
+      "uniform_relative_R_upper_interval": "[4.9201447049876162719621708517050415e-6 +/- 3.63e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 2,
+      "iy": 14,
+      "x": [
+        "1/16",
+        "3/32"
+      ],
+      "y": [
+        "35/32",
+        "71/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "553/512",
+        "D": "575/512",
+        "Q": "53/512",
+        "d_prime": "147200/166717",
+        "Y": "569/512",
+        "inverse_upper": "141568/153269"
+      },
+      "vacuum_max_lower_interval": "[3.5954792800453697966496134538816796e+89 +/- 1.69e+54]",
+      "complex_C_bound_over_vacuum_floor_interval": "[1542.5924593909987761035799245497748 +/- 3.08e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[3.2850012515607768259290054748712669e-9 +/- 2.45e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[4.9856719376546103636347656836648782e-9 +/- 1.78e-44]",
+      "normalized_C_remainder_interval": "[1.1493209446899583757695406113190761e-5 +/- 4.39e-40]",
+      "uniform_relative_R_upper_interval": "[1.2110689274065988755611233084732500e-5 +/- 4.69e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 3,
+      "iy": 14,
+      "x": [
+        "3/32",
+        "1/8"
+      ],
+      "y": [
+        "35/32",
+        "71/64"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "553/512",
+        "D": "575/512",
+        "Q": "69/512",
+        "d_prime": "6400/7291",
+        "Y": "569/512",
+        "inverse_upper": "141568/153829"
+      },
+      "vacuum_max_lower_interval": "[3.5954792800453697966496134538816796e+89 +/- 1.69e+54]",
+      "complex_C_bound_over_vacuum_floor_interval": "[5348.7700463282216556523920177975162 +/- 2.38e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[6.5453167283815628187992653246298644e-9 +/- 2.25e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.1102994168312156321524561605891007e-8 +/- 4.76e-43]",
+      "normalized_C_remainder_interval": "[3.9851442324580413517746269835513206e-5 +/- 3.51e-40]",
+      "uniform_relative_R_upper_interval": "[4.1985972149475861423573935883681725e-5 +/- 2.60e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 0,
+      "iy": 15,
+      "x": [
+        "0",
+        "1/32"
+      ],
+      "y": [
+        "71/64",
+        "9/8"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "561/512",
+        "D": "583/512",
+        "Q": "21/512",
+        "d_prime": "149248/170165",
+        "Y": "577/512",
+        "inverse_upper": "512/561"
+      },
+      "vacuum_max_lower_interval": "[6.8869038217176189466720298378481476e+90 +/- 1.94e+55]",
+      "complex_C_bound_over_vacuum_floor_interval": "[352.88086798947070766342106149206590 +/- 5.48e-34]",
+      "normalized_C_node_magnitude_upper_interval": "[5.6086918782783918881053268458728127e-10 +/- 1.28e-45]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[9.2295579985901926057439664872187984e-10 +/- 3.53e-45]",
+      "normalized_C_remainder_interval": "[2.6291673480679892574505587033336304e-6 +/- 1.69e-41]",
+      "uniform_relative_R_upper_interval": "[2.7896320334969143192182272738268859e-6 +/- 2.69e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 1,
+      "iy": 15,
+      "x": [
+        "1/32",
+        "1/16"
+      ],
+      "y": [
+        "71/64",
+        "9/8"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "561/512",
+        "D": "583/512",
+        "Q": "37/512",
+        "d_prime": "149248/170629",
+        "Y": "577/512",
+        "inverse_upper": "13056/14311"
+      },
+      "vacuum_max_lower_interval": "[6.8869038217176189466720298378481476e+90 +/- 1.94e+55]",
+      "complex_C_bound_over_vacuum_floor_interval": "[614.81139460200046916279687746483223 +/- 2.34e-33]",
+      "normalized_C_node_magnitude_upper_interval": "[1.1593274584085440191520296932937083e-9 +/- 5.16e-45]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.9905274229576485344535600078296175e-9 +/- 3.12e-44]",
+      "normalized_C_remainder_interval": "[4.5807018473893438962310319950046557e-6 +/- 3.84e-41]",
+      "uniform_relative_R_upper_interval": "[4.8606792814824929131984666654929692e-6 +/- 2.03e-41]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 2,
+      "iy": 15,
+      "x": [
+        "1/16",
+        "3/32"
+      ],
+      "y": [
+        "71/64",
+        "9/8"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "561/512",
+        "D": "583/512",
+        "Q": "53/512",
+        "d_prime": "2816/3233",
+        "Y": "577/512",
+        "inverse_upper": "47872/52575"
+      },
+      "vacuum_max_lower_interval": "[6.8869038217176189466720298378481476e+90 +/- 1.94e+55]",
+      "complex_C_bound_over_vacuum_floor_interval": "[1493.7780794791206013831592361949786 +/- 3.30e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[7.4160016806866767722261261388634081e-9 +/- 3.78e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[1.2827309458089855913127736655397338e-8 +/- 2.81e-43]",
+      "normalized_C_remainder_interval": "[1.1129513975077275942140513928197165e-5 +/- 4.13e-40]",
+      "uniform_relative_R_upper_interval": "[1.1818237620884675659167904931365005e-5 +/- 4.15e-40]",
+      "passes_threshold": true
+    },
+    {
+      "ix": 3,
+      "iy": 15,
+      "x": [
+        "3/32",
+        "1/8"
+      ],
+      "y": [
+        "71/64",
+        "9/8"
+      ],
+      "ellipse": {
+        "rho": "2",
+        "d": "561/512",
+        "D": "583/512",
+        "Q": "69/512",
+        "d_prime": "149248/172325",
+        "Y": "577/512",
+        "inverse_upper": "143616/158285"
+      },
+      "vacuum_max_lower_interval": "[6.8869038217176189466720298378481476e+90 +/- 1.94e+55]",
+      "complex_C_bound_over_vacuum_floor_interval": "[5089.4790802621953701682938767742273 +/- 3.40e-32]",
+      "normalized_C_node_magnitude_upper_interval": "[2.8351691717696230929631644912253983e-8 +/- 1.43e-44]",
+      "normalized_C_interpolant_coefficient_l1_interval": "[4.0891655574926035730421199366689094e-8 +/- 2.05e-43]",
+      "normalized_C_remainder_interval": "[3.7919574083851243333282276069925929e-5 +/- 1.14e-40]",
+      "uniform_relative_R_upper_interval": "[4.0263154112021781477714583898001321e-5 +/- 1.83e-40]",
+      "passes_threshold": true
+    }
+  ]
+}

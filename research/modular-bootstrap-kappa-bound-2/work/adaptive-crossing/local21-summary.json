@@ -1,0 +1,33 @@
+{
+  "a": 30,
+  "kappa": "1/5",
+  "gap": 6,
+  "success": true,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "row_count": 21,
+  "column_count": 17712,
+  "reference": "spin",
+  "objective": "mass",
+  "equilibration_floor": 0.0001,
+  "elapsed_seconds": 0.06879837499582209,
+  "active_count": 21,
+  "active_energy_min": 32.25,
+  "active_energy_max": 120.0,
+  "active_spin_max": 12,
+  "equilibrated_residual_max": 1.765920742968774e-10,
+  "dense_holdout_worst": {
+    "x": "27/320",
+    "y": "1581/1600",
+    "vacuum_relative_log10": -0.5884612192559143
+  },
+  "dense_holdout_count": 800,
+  "refinement": {
+    "precision_bits": 8192,
+    "all_refined_weights_certifiably_positive": true,
+    "integer_csv_sha256": "da9b76681e50c4014abeb05d58a8988bfee57226d05b81bf0708e19de48b6144",
+    "fitted_absolute_log10_max": -44.62214690175451,
+    "support_size": 41,
+    "multiplicity_digits_max": 328
+  },
+  "authoritative_certificate": "local21-certificate.json"
+}

@@ -1,0 +1,219 @@
+{
+  "a": "30",
+  "kappa": "1/5",
+  "exact_gap": "6",
+  "sample_count": 21,
+  "sample_manifest_sha256": "9c745394582a657792363e168a6468307cfb54f69e47de71a499bc147cd0c5ee",
+  "integer_csv_sha256": "da9b76681e50c4014abeb05d58a8988bfee57226d05b81bf0708e19de48b6144",
+  "all_multiplicities_positive_integer": true,
+  "pure_support": true,
+  "distinct_parity_pairs": true,
+  "parity_restricted": true,
+  "unit_scalar_pin": true,
+  "certificate_precision_bits": 8192,
+  "threshold": "1e-44",
+  "all_sample_absolute_residual_below_threshold": true,
+  "largest_sample_absolute_log10_upper": -44.62214690175451,
+  "sample": [
+    {
+      "x": "0",
+      "y": "7/8",
+      "residual_interval": "[-2.02606996959597267707114523308e-78 +/- 4.26e-108]",
+      "vacuum_relative_interval": "[-5.26119118753385221339624074487e-172 +/- 3.25e-202]",
+      "absolute_log10_upper": -77.6933455605134,
+      "vacuum_relative_log10_upper": -171.27891591599752
+    },
+    {
+      "x": "1/32",
+      "y": "7/8",
+      "residual_interval": "[-1.94732361973880928706223282728e-78 +/- 4.94e-108]",
+      "vacuum_relative_interval": "[-6.65748272448701579547574711469e-172 +/- 1.19e-202]",
+      "absolute_log10_upper": -77.71056186841439,
+      "vacuum_relative_log10_upper": -171.17668995183902
+    },
+    {
+      "x": "1/16",
+      "y": "7/8",
+      "residual_interval": "[-1.75239414028059517972273748737e-78 +/- 4.99e-108]",
+      "vacuum_relative_interval": "[-1.36148675455450634220429863328e-171 +/- 2.16e-201]",
+      "absolute_log10_upper": -77.75636820770116,
+      "vacuum_relative_log10_upper": -170.86598657940803
+    },
+    {
+      "x": "3/32",
+      "y": "7/8",
+      "residual_interval": "[-1.52200452101519426804356523833e-78 +/- 3.97e-108]",
+      "vacuum_relative_interval": "[-4.58133573603098323030444166377e-171 +/- 1.83e-201]",
+      "absolute_log10_upper": -77.8175840575201,
+      "vacuum_relative_log10_upper": -170.33900788046518
+    },
+    {
+      "x": "1/8",
+      "y": "7/8",
+      "residual_interval": "[-1.29516769706802805394513445489e-78 +/- 1.49e-108]",
+      "vacuum_relative_interval": "[-2.52368292393287107427510586620e-170 +/- 3.47e-200]",
+      "absolute_log10_upper": -77.88767399591006,
+      "vacuum_relative_log10_upper": -169.59796521085283
+    },
+    {
+      "x": "0",
+      "y": "15/16",
+      "residual_interval": "[-6.47091196430320588250123309552e-84 +/- 3.04e-114]",
+      "vacuum_relative_interval": "[-3.00560629191428687255518224632e-171 +/- 2.85e-201]",
+      "absolute_log10_upper": -83.18903450864285,
+      "vacuum_relative_log10_upper": -170.5220679087948
+    },
+    {
+      "x": "1/32",
+      "y": "15/16",
+      "residual_interval": "[-6.26318385694258239552783554575e-84 +/- 1.69e-114]",
+      "vacuum_relative_interval": "[-3.63830241021984489216205236188e-171 +/- 1.76e-201]",
+      "absolute_log10_upper": -83.20320483931519,
+      "vacuum_relative_log10_upper": -170.43910120586864
+    },
+    {
+      "x": "1/16",
+      "y": "15/16",
+      "residual_interval": "[-5.72577668291188237377984904061e-84 +/- 4.46e-114]",
+      "vacuum_relative_interval": "[-6.48725503472310557311469978828e-171 +/- 1.67e-201]",
+      "absolute_log10_upper": -83.24216559436374,
+      "vacuum_relative_log10_upper": -170.18793902823043
+    },
+    {
+      "x": "3/32",
+      "y": "15/16",
+      "residual_interval": "[-5.02926036872160239499781728054e-84 +/- 2.98e-114]",
+      "vacuum_relative_interval": "[-1.71797762475796456036209442896e-170 +/- 2.12e-200]",
+      "absolute_log10_upper": -83.29849588003388,
+      "vacuum_relative_log10_upper": -169.76498249679548
+    },
+    {
+      "x": "1/8",
+      "y": "15/16",
+      "residual_interval": "[-4.26521896204541001219829813900e-84 +/- 1.65e-115]",
+      "vacuum_relative_interval": "[-6.69382611231870604900469903421e-170 +/- 9.61e-201]",
+      "absolute_log10_upper": -83.37005866870112,
+      "vacuum_relative_log10_upper": -169.17432557363963
+    },
+    {
+      "x": "0",
+      "y": "17/16",
+      "residual_interval": "[3.07438110060017843761650922004e-84 +/- 2.62e-114]",
+      "vacuum_relative_interval": "[3.13831562649897074746493188221e-171 +/- 1.50e-201]",
+      "absolute_log10_upper": -83.51224229831026,
+      "vacuum_relative_log10_upper": -170.50330338071285
+    },
+    {
+      "x": "1/32",
+      "y": "17/16",
+      "residual_interval": "[3.53352587014999833281676342902e-84 +/- 1.33e-115]",
+      "vacuum_relative_interval": "[3.60683350428200489090445757688e-171 +/- 4.40e-201]",
+      "absolute_log10_upper": -83.45179172471936,
+      "vacuum_relative_log10_upper": -170.442873904768
+    },
+    {
+      "x": "1/16",
+      "y": "17/16",
+      "residual_interval": "[5.38211840960614017407048569889e-84 +/- 4.89e-114]",
+      "vacuum_relative_interval": "[5.49298726373079248745529353551e-171 +/- 2.15e-201]",
+      "absolute_log10_upper": -83.26904675174639,
+      "vacuum_relative_log10_upper": -170.26019140795077
+    },
+    {
+      "x": "3/32",
+      "y": "17/16",
+      "residual_interval": "[1.09377869609522884378067334800e-83 +/- 8.62e-114]",
+      "vacuum_relative_interval": "[1.11604926910286047477658261224e-170 +/- 7.29e-201]",
+      "absolute_log10_upper": -82.96107053978236,
+      "vacuum_relative_log10_upper": -169.9523166326142
+    },
+    {
+      "x": "1/8",
+      "y": "17/16",
+      "residual_interval": "[2.97097667886653561278100261231e-83 +/- 1.33e-113]",
+      "vacuum_relative_interval": "[3.03051666507009435204510295963e-170 +/- 2.91e-201]",
+      "absolute_log10_upper": -82.52710075724357,
+      "vacuum_relative_log10_upper": -169.51848332342493
+    },
+    {
+      "x": "0",
+      "y": "9/8",
+      "residual_interval": "[1.21669550931905082597842776626e-79 +/- 3.26e-109]",
+      "vacuum_relative_interval": "[9.22447428555107316133274883812e-172 +/- 4.82e-202]",
+      "absolute_log10_upper": -78.91481809487445,
+      "vacuum_relative_log10_upper": -171.0350583754551
+    },
+    {
+      "x": "1/32",
+      "y": "9/8",
+      "residual_interval": "[1.36478600521302922264296233160e-79 +/- 1.17e-109]",
+      "vacuum_relative_interval": "[1.03468950900963482575411420170e-171 +/- 4.32e-201]",
+      "absolute_log10_upper": -78.86493543949565,
+      "vacuum_relative_log10_upper": -170.98518995431715
+    },
+    {
+      "x": "1/16",
+      "y": "9/8",
+      "residual_interval": "[1.93299793293843895985951836648e-79 +/- 4.65e-109]",
+      "vacuum_relative_interval": "[1.46532757311931783809172564254e-171 +/- 4.49e-201]",
+      "absolute_log10_upper": -78.7137686103863,
+      "vacuum_relative_log10_upper": -170.83406527817982
+    },
+    {
+      "x": "3/32",
+      "y": "9/8",
+      "residual_interval": "[3.48703113053509256066041302392e-79 +/- 7.91e-110]",
+      "vacuum_relative_interval": "[2.64296074514762289107650524881e-171 +/- 3.75e-201]",
+      "absolute_log10_upper": -78.45754417543468,
+      "vacuum_relative_log10_upper": -170.57790928722486
+    },
+    {
+      "x": "1/8",
+      "y": "9/8",
+      "residual_interval": "[8.07472762183310578215552653417e-79 +/- 7.19e-110]",
+      "vacuum_relative_interval": "[6.11886225484895360943151210655e-171 +/- 2.66e-201]",
+      "absolute_log10_upper": -78.09287211844949,
+      "vacuum_relative_log10_upper": -170.21332932334076
+    },
+    {
+      "x": "0",
+      "y": "2",
+      "residual_interval": "[2.38700373328281240444996189869e-45 +/- 4.40e-75]",
+      "vacuum_relative_interval": "[3.17818130343690983284325326279e-209 +/- 4.38e-241]",
+      "absolute_log10_upper": -44.62214690175451,
+      "vacuum_relative_log10_upper": -208.4978213315351
+    }
+  ],
+  "thermal_cap": {
+    "s": "1/2",
+    "t": "2",
+    "eta": "0",
+    "formula": "M=sqrt(t)*(V(it)-V(i/t))/(1-t*exp(-2*pi*(t-1/t)*gap))",
+    "primary_thermal_sum_interval": "[1.062158741350979422112997258468072908992e+164 +/- 1.03e+123]",
+    "cap_interval": "[1.062158741350979422112997845207205030481e+164 +/- 1.43e+124]",
+    "ratio_interval": "[0.9999999999999999999999994475975112955294 +/- 3.10e-41]",
+    "strict_margin_interval": "[5.867391321214891527273130030664624201997e+139 +/- 6.03e+98]",
+    "certified_primary_thermal_sum_below_cap": true
+  },
+  "holdout_precision_bits": 512,
+  "independent_holdout_count": 1600,
+  "independent_holdout_worst_relative": {
+    "x": "31/512",
+    "y": "2031/2048",
+    "residual_interval": "[-4.48311970072173150144238119195e+81 +/- 1.22e+51]",
+    "vacuum_relative_interval": "[-0.257516599979935572015992730972 +/- 2.89e-31]",
+    "absolute_log10_upper": 81.65158033482138,
+    "vacuum_relative_log10_upper": -0.5891947703225214
+  },
+  "independent_holdout_max_relative_upper_enclosure": "[0.2575165999799355720159927309722890000010 +/- 1.60e-41]",
+  "independent_holdout_largest_absolute_log10_upper": 90.59449245177585,
+  "certified_nonzero_holdout": {
+    "x": "1/512",
+    "y": "1801/2048",
+    "residual_interval": "[3.93090412768315581594463126427e+90 +/- 4.18e+60]",
+    "vacuum_relative_interval": "[0.00300622000854014874194113665347 +/- 4.83e-34]",
+    "absolute_log10_upper": 90.59449245177585,
+    "vacuum_relative_log10_upper": -2.5219792389857902
+  },
+  "scope": "Finite sample certificate. Independent grid is diagnostic, not uniform control. No modular spectrum or kappa bound follows."
+}
