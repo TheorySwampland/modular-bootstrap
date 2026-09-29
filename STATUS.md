@@ -41,12 +41,7 @@
 ### modular-bootstrap-kappa-bound
 
 * `Program`: Atlas Batch 3.0；研究既有模修补机制的 κ 范围与限制。
-* `Status`: 已完成。阶段成果已在 `a8130c4` 收尾，最优 κ 尚未解决。见[结果报告](research/modular-bootstrap-kappa-bound/output/RESULT.md)；后续由 `modular-bootstrap-kappa-bound-2` 接续。
-
-### modular-bootstrap-kappa-bound-2
-
-* `Program`: Atlas Batch 3.1；研究 Theorem 2.2(i) 的最优存在范围，重点推进构造无关的 κ 上界。
-* `Status`: 启动材料已准备，待启动。见[研究入口](research/modular-bootstrap-kappa-bound-2/ENTRY.md)。
+* `Status`: 已完成。阶段成果已在 `a8130c4` 收尾，最优 κ 尚未解决。见[结果报告](research/modular-bootstrap-kappa-bound/output/RESULT.md)；后续任务待重新设计。
 
 ## Documentation
 
