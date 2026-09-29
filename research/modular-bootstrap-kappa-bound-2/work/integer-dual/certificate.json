@@ -1,0 +1,20 @@
+{
+  "precision_bits": 256,
+  "script_sha256": "2d465221e843bb1c6df6fd0c3bc693dd3f934127d21f2877f160c50c98b0911f",
+  "gap": "1",
+  "integer_prefix_strict_cutoff": "21/20",
+  "component_tolerance": "1/10000",
+  "thermal_samples": [
+    "2i",
+    "4i"
+  ],
+  "source_measure": "(3/2) delta_(E=1,J=0)",
+  "monotonicity_sufficient_parameter_interval": "[8.06995175703045992392050339243466239529815194941211220688338e-5 +/- 1.26e-65]",
+  "unit_u2_interval": "[0.0305519227990977650203862064443008129278938264961759137076361 +/- 4.63e-62]",
+  "ratio_at_gap_interval": "[3.40207026688766402789382794192238496269578160197416778479500 +/- 2.88e-60]",
+  "ratio_increment_interval": "[0.277747782013605850276204702472555798765219221214252796065171 +/- 1.18e-61]",
+  "count_at_least_two_margin_interval": "[0.00629682964087397478607656406924459319648902972915367587437371 +/- 2.11e-63]",
+  "count_at_most_one_margin_interval": "[0.00377488259196003337359506808365579159232008948387511672069059 +/- 3.46e-63]",
+  "no_integer_prefix_positive_real_tail_solution": true,
+  "scope": "Actual thermal crossing kernels and a fractional atomic source; this source is not the prescribed Virasoro vacuum. No kappa exclusion is claimed."
+}
