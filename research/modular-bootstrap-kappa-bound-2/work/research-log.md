@@ -17,4 +17,40 @@ Parallel ownership:
 
 Each route must distinguish a theorem, a conditional reduction, a failed method, and an unverified candidate. Subagents write only in their assigned path; the root integrates and commits explicitly selected files. Other research units are read-only. No agent reads AGENTS2.md or modifies AGENTS.md.
 
-The direct limit route has a candidate two-temperature coercive estimate for every positive gap. An independent route found the same estimate. A full proof and independent review are being prepared; this does not yet prove existence of the required approximants or improve κ.
+## First proof batch
+
+The direct limit route is proved and independently reviewed. [Integer compactness](../output/integer-compactness.md) gives an exact finite-approximation criterion, closedness of the feasible parameter graph, finite-a maximal-gap attainment, and the rational-to-real-a transfer. [Finite grid](finite-grid.md) makes each approximation stage a bounded integer linear problem with certified coefficient margins. No stage has yet been solved in this exact hierarchy.
+
+[Closed crossing duality](convex-formulation/duality.md) proves complete finite-evaluation separation for the positive-real-measure relaxation, while proving that the integer crossing image is genuinely nonconvex with precisely that relaxed closed convex hull. It also proves finite-variation modular rigidity: any nontrivial exact spectral change between positive-gap solutions requires infinite total addition and deletion.
+
+The independent construction scan ruled out positive theta addition, simple central-charge reinterpretation, products, permutation orbifolds, and standalone positive Hecke covers under their explicitly stated assumptions. None is a universal κ obstruction.
+
+[Fixed finite jets](universal-obstruction/finite-jet-barrier.md) are exactly feasible with all required integrality and gap data for any fixed κ<1 once a is large enough depending on derivative order. Two independent reviews passed. Root replayed the three 300-digit numerical illustrations at a=30 and a=30.125, N=2,3, κ=1/2; the saved records reproduced. These finite spectra fail full S invariance.
+
+The [moment ceiling](direct-primal-route/moment-ceiling.md) then proved that this stronger isolated-S-vacuum matching approach cannot work at all orders at fixed a: a degree-O(a/√κ) polynomial explicitly detects the forbidden low-energy mass. This closes that prospective extension, rather than leaving it as an unspecified numerical-conditioning issue. Further constant optimization on this failed surrogate is not a main priority.
+
+For the actual finite crossing hierarchy, [thermal escape](direct-primal-route/thermal-escape.md) proves that samples near height T force energy range at least aT²+O(T) and total multiplicity at least exp(4πaT+O(log T)), at fixed a,b. Thus a new construction must grow its energy range with the constraint set. Root and an independent reviewer checked both obstruction proofs.
+
+The [literature audit](universal-obstruction/literature-audit.md) found no applicable stronger κ bound or strict twist-gap no-go. A new derivative estimate verifies the low-temperature family hypothesis of the existing Pal–Qiao large-c theorem for any actual fixed-κ target family, but that theorem still requires spins much larger than a³.
+
+## Commit
+
+Only named, finished files were staged; work in other research units was left untouched.
+
+| Commit | Batch |
+| --- | --- |
+| `404ee5f` | Initial task and ownership record |
+| `3c7ec8f` | Theta, product, orbifold, and cover obstruction |
+| `1df8db7` | Closed crossing cone and infinite spectral surgery requirement |
+| `3d9d941` | Fixed finite-jet integer construction, two reviews, executable illustration |
+| `68fea67` | Twist literature audit and uniform thermal family estimate |
+| `e99616b` | Compactness, independent review, finite grid equivalence |
+| `46d4678` | Thermal escape and quantitative isolated-vacuum moment ceiling |
+
+## Next investigation
+
+The actual κ interval and its asymptotic endpoint remain unresolved. All new structural theorems are independent of upstream P1–P4; none supplies a new actual infinite spectrum.
+
+The next direct test solves selected **full off-axis crossing evaluations**, with a pinned gap atom and integer spin, at fixed a=30 and 30.125 and κ=1/5. A delegated diagnostic under `work/direct-primal-numerics/` is exploring positive real-weight feasibility using Cardy-scaled columns and temperature-scaled rows. It must report the relaxation honestly: a restricted-grid failure is not an exclusion, and real weights or finitely many small residuals do not constitute the target integer spectrum. Its purpose is to test the actual crossing combinations after ruling out the stronger isolated-vacuum moment target.
+
+A successful new existence route must control every stage at each fixed sufficiently large a with one threshold depending only on κ, allow the invariant part of the primary transform to vary, retain the unit atom at κa, and meet the forced high-energy range. Closedness permits dense-a constructions; it does not repair a sparse central-charge sequence or nonuniform stage thresholds.

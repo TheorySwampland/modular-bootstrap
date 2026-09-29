@@ -1,0 +1,52 @@
+# Research result
+
+The optimization problem remains open. No new admissible infinite spectrum, larger existence interval, or sharper universal κ bound has been proved in this unit. The current inherited statements remain
+
+\[
+\kappa_*\ge0.142351\quad\text{under P1–P4},\qquad
+\kappa_*\le0.411209376108679245\ldots
+\]
+
+The lower statement includes its displayed feasible value and has the full real-a and exact-gap quantifiers. The upper statement retains the published HMR functional theorem and the old unit's spectrum-class transfer. Neither determines κ₍*₎ or its attainability. See the [reference assessment](../input/reference-assessment.md) and [prior assessment](../input/prior-assessment.md) for the exact assumptions and evidence. The harmonic-envelope ceiling near 0.142356 constrains the old sufficient criterion only.
+
+## New direct route
+
+[Integer spectrum compactness](integer-compactness.md) proves a construction criterion without a modular completion or repair operator. At fixed a>0 and b>0, a target spectrum with exact shifted gap b exists if and only if finite integer spectra with a retained atom at b solve increasingly many full S-crossing samples with errors tending to zero. Positive gap and the thermal crossing samples supply all needed tail bounds automatically; integrality and the exact first level survive the limit.
+
+The same theorem proves closedness of the feasible \((a,b)\) locus, attainment of the largest positive gap at each finite a where such spectra exist, and a useful density reduction: existence for every sufficiently large rational a at a fixed κ extends to all sufficiently large real a. A sparse central-charge sequence is insufficient. Finite-a attainment does not give asymptotic endpoint attainment when the existence threshold depends on κ.
+
+The [independent review](../work/compactness-review.md) found no gap in the limiting and parameter arguments. The [finite grid criterion](../work/finite-grid.md) makes the reduction entirely finite at each stage: explicit cutoff, mesh, multiplicity cap, and rational coefficient margins give a bounded-integer linear feasibility problem. Exact existence is equivalent to feasibility of every stage. No stage has yet been solved in this formulation. The unsolved constructive step is to produce all stages at each fixed sufficiently large a. Letting a increase with the stage does not prove this criterion.
+
+The complementary [crossing-cone theorem](../work/convex-formulation/duality.md), with [independent review](../work/convex-formulation/review.md), proves that the positive-real-measure relaxation has a closed crossing image and a complete finite-evaluation separating-functional alternative. The integer crossing image is closed but genuinely nonconvex; its closed convex hull is exactly the relaxed cone. Linear inequalities therefore cannot detect the additional integrality obstruction. The same note proves that a nontrivial modular change between two positive-gap spectra requires infinitely many removals and additions by total multiplicity. Finite spectral surgery cannot adjust the exact gap while preserving full modularity.
+
+## Finite derivative barrier
+
+The [finite-jet theorem](../work/universal-obstruction/finite-jet-barrier.md) gives a sharp warning about that order of quantifiers. For every fixed derivative order N and every fixed \(0<\kappa<1\), finite spectra with exact gap κa, positive integer multiplicities, integer spins, uncensored support, and all S-crossing derivatives through order N equal to zero exist for every sufficiently large real a. The threshold may depend on N. These spectra fail full S invariance and are not target objects.
+
+The proof matches the positive S-transform of the vacuum by finite cubature, rounds the large multiplicities to integers, and corrects the tiny error by moving energies at fixed spin. [Independent review](../work/new-construction/finite-jet-review.md) checks the uniform inverse-function argument and all target properties retained by this partial construction. A [reproducible calculation](../work/universal-obstruction/check_finite_jet.py) and [saved output](../work/universal-obstruction/finite-jet-check.json) illustrate N=2,3 at a=30 and 30.125 with κ=1/2. The numerical errors are not rigorous certificates; the existence statement rests on the analytic proof.
+
+The [isolated-vacuum moment ceiling](../work/direct-primal-route/moment-ceiling.md) shows why this particular construction cannot be extended to all orders at fixed a. An explicit nonnegative-on-support polynomial of degree less than \((8\pi/\sqrt\kappa)a+1\) has negative expectation in the isolated S-vacuum target. Beyond that order, even positive real measures with the desired gap cannot match all of its moments. Full modular crossing constrains only particular combinations of moments, so this ceiling does not bound κ for the actual problem.
+
+The [thermal escape estimate](../work/direct-primal-route/thermal-escape.md) supplies a separate necessary cost for the actual finite crossing hierarchy. At fixed a,b>0, bounded residuals at i(T−1) and iT force the maximum energy to grow at least as aT²+O(T) and the total multiplicity at least as \(\exp(4\pi aT+O(\log T))\). Additional thermal samples localize most hot thermal mass near E=aT². A fixed energy range around E=a cannot cover this limit.
+
+## Construction failure
+
+The [theta analysis](../work/new-construction/theta-obstruction.md) and [product and cover analysis](../work/new-construction/product-cover-obstruction.md) test genuinely different construction mechanisms before any optimization of κ.
+
+| Mechanism | Exact obstruction |
+| --- | --- |
+| Positive vacuum-free modular theta addition | A nonzero positive discrete uncensored addition must contain a scalar at shifted energy zero. |
+| Reinterpret a fixed partition function at larger c | The old vacuum becomes censored or threshold data, and does not supply the new vacuum. |
+| Ordinary product | A relative stress tensor is a forbidden \((2,0)\) primary. |
+| Permutation orbifold | The invariant level-four vacuum sector retains a forbidden chiral primary. |
+| Standalone positive Hecke cover of a pure seed | The mandatory \((2,0)\) stress-tensor state of the new vacuum module is missing. |
+
+These are limitations of specified mechanisms, not bounds on the full spectrum class.
+
+## Universal obstruction audit
+
+The [lightcone and rational-cusp audit](../work/universal-obstruction/literature-audit.md) separates a twist accumulation theorem from a strict twist-gap exclusion. The valid accumulation statements allow the pure boundary to be approached at arbitrarily high spin. A new direct self-dual derivative estimate shows that the required proportional gap automatically supplies the low-temperature family bound in Pal–Qiao's large-central-charge theorem; its spin regime remains much larger than a³. Proposed stronger exclusions require unresolved control in exponentially shrinking twist windows; the newer claimed no-go examined in the note has explicit sign and projector errors. This audit supplies no new universal dimension-gap bound.
+
+## Continuation
+
+The most direct new route is the fixed-a integer feasibility criterion. Its central requirement is uniform control as the full modular constraint set grows. The finite-jet theorem shows why excellent finite-order matches, including exact integer matches, cannot be extrapolated without that control. The moment ceiling rules out extending the stronger isolated-vacuum matching target. Further construction must solve the actual crossing combinations, permit the invariant part of the primary transform to change, and reach the energy ranges forced by the thermal escape estimate. The [research log](../work/research-log.md) records ownership and the commit sequence.
