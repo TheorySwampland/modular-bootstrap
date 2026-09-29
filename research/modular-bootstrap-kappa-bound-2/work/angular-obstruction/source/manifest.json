@@ -1,0 +1,12 @@
+{
+  "source": [
+    {
+      "file": "bosw-1906.04184v2.html",
+      "url": "https://arxiv.org/html/1906.04184v2",
+      "retrieved": "2026-09-29",
+      "method": "HTTPS curl; appendixC and original numbered formula read from exact HTML",
+      "bytes": 670673,
+      "sha256": "16a23132987f84131a223f43d8226d89719984f376d4253a25fcdfd9484ace91"
+    }
+  ]
+}

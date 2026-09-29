@@ -1,0 +1,59 @@
+{
+  "symbolic": {
+    "derivative_kernel": true,
+    "vacuum_correction_annihilated": true,
+    "polynomial_tail_degree_checked": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "vacuum_asymptotic": [
+    {
+      "A": "1",
+      "u": "0.08",
+      "lambda": "4*pi^2",
+      "K2_over_negative_leading": "1.0243659402943504",
+      "precision_decimal": 315
+    },
+    {
+      "A": "1",
+      "u": "0.04",
+      "lambda": "4*pi^2",
+      "K2_over_negative_leading": "1.01217083493487158",
+      "precision_decimal": 529
+    },
+    {
+      "A": "1",
+      "u": "0.02",
+      "lambda": "4*pi^2",
+      "K2_over_negative_leading": "1.00608234917065951",
+      "precision_decimal": 958
+    }
+  ],
+  "negative_tail": [
+    {
+      "N": 101,
+      "epsilon": "0.1",
+      "u": "pi",
+      "v": "2*pi",
+      "coefficient_over_negative_leading": "0.98617479016654917"
+    },
+    {
+      "N": 1001,
+      "epsilon": "0.1",
+      "u": "pi",
+      "v": "2*pi",
+      "coefficient_over_negative_leading": "0.998748515459922839"
+    },
+    {
+      "N": 10001,
+      "epsilon": "0.1",
+      "u": "pi",
+      "v": "2*pi",
+      "coefficient_over_negative_leading": "0.999876189096299348"
+    }
+  ]
+}
