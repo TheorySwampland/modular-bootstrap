@@ -1,0 +1,56 @@
+[
+  {
+    "a": "30",
+    "gap": "6",
+    "precision_bits": 4096,
+    "integer_csv_sha256": "0356787d4dc4c39b148526dd4be806c5e11467a972add1baf0033efc7783122e",
+    "no_positive_extension_with_support_E_ge_gap": true,
+    "check": [
+      {
+        "thermal_height": 3,
+        "residual_interval": "[-7.78124759549328758477128841244073258964456841038642541819868e-36 +/- 3.58e-96]",
+        "q_gap_interval": "[6.56263018563968031169520606540e-44 +/- 1.58e-74]",
+        "strictly_negative_residual": true,
+        "q_gap_lt_one": true,
+        "required_removed_P_one_over_t_lower_interval": "[1.34775161816675333966773620226872190633051708737651007333832e-35 +/- 2.62e-95]",
+        "required_removed_fraction_of_current_P_one_over_t_lower_interval": "[1.16076664852833227613283439082900390701891123758279862713443e-281 +/- 2.64e-341]"
+      },
+      {
+        "thermal_height": 5,
+        "residual_interval": "[-1.04290864814047284850311019626436443820118159115141940736451e+417 +/- 2.26e+357]",
+        "q_gap_interval": "[1.29089828267433276416589206669e-78 +/- 2.87e-109]",
+        "strictly_negative_residual": true,
+        "q_gap_lt_one": true,
+        "required_removed_P_one_over_t_lower_interval": "[2.33201463156450693081240574272976681136178001969247354856229e+417 +/- 1.24e+357]",
+        "required_removed_fraction_of_current_P_one_over_t_lower_interval": "[0.999999955929815692134020255208777745111532929107012109680799 +/- 2.77e-62]"
+      }
+    ]
+  },
+  {
+    "a": "241/8",
+    "gap": "241/40",
+    "precision_bits": 4096,
+    "integer_csv_sha256": "dbb8dd721d5ade4eac86b73fe735c88e8f73cde14a0f71ee79a9fd2bed9a4f78",
+    "no_positive_extension_with_support_E_ge_gap": true,
+    "check": [
+      {
+        "thermal_height": 3,
+        "residual_interval": "[-1.14366985975924261597939614304300513155463985792089001667361e-35 +/- 3.68e-95]",
+        "q_gap_interval": "[4.31679161688095158767446732067e-44 +/- 4.46e-74]",
+        "strictly_negative_residual": true,
+        "q_gap_lt_one": true,
+        "required_removed_P_one_over_t_lower_interval": "[1.98089430418818081322465623945946853313045550428682264880389e-35 +/- 1.66e-96]",
+        "required_removed_fraction_of_current_P_one_over_t_lower_interval": "[1.61701518119914039761949082390419613220412537342362858102603e-282 +/- 2.53e-342]"
+      },
+      {
+        "thermal_height": 5,
+        "residual_interval": "[-5.02316106911475173352901773634916581873505507520719369792997e+418 +/- 1.28e+358]",
+        "q_gap_interval": "[6.07353723171303175006208800778e-79 +/- 4.06e-109]",
+        "strictly_negative_residual": true,
+        "q_gap_lt_one": true,
+        "required_removed_P_one_over_t_lower_interval": "[1.12321296124711042353967157618091421559165352280130049112759e+419 +/- 4.87e+358]",
+        "required_removed_fraction_of_current_P_one_over_t_lower_interval": "[0.999999953560827472762266352583342491286743692234749496021754 +/- 4.54e-61]"
+      }
+    ]
+  }
+]
