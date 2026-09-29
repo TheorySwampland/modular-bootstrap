@@ -1,0 +1,51 @@
+{
+  "algebra": {
+    "cusp_matrix": true,
+    "reflected_residue_projection": true,
+    "tail_table_rank": 2,
+    "tail_table_column_mean": [
+      0,
+      0
+    ]
+  },
+  "vacuum_asymptotic": [
+    {
+      "u": "0.08",
+      "A": "1",
+      "lambda": "4*pi^2",
+      "actual_over_negative_leading": "1.05496077378157089",
+      "decimal_precision": 315
+    },
+    {
+      "u": "0.04",
+      "A": "1",
+      "lambda": "4*pi^2",
+      "actual_over_negative_leading": "1.02741895237849838",
+      "decimal_precision": 529
+    },
+    {
+      "u": "0.02",
+      "A": "1",
+      "lambda": "4*pi^2",
+      "actual_over_negative_leading": "1.01369394293681927",
+      "decimal_precision": 958
+    }
+  ],
+  "negative_tail": [
+    {
+      "N": 101,
+      "epsilon": "0.1",
+      "actual_over_negative_leading": "0.972203945860122831"
+    },
+    {
+      "N": 1001,
+      "epsilon": "0.1",
+      "actual_over_negative_leading": "0.997891516488181909"
+    },
+    {
+      "N": 10001,
+      "epsilon": "0.1",
+      "actual_over_negative_leading": "0.999795998272607808"
+    }
+  ]
+}

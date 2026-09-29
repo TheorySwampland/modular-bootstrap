@@ -1,0 +1,17 @@
+{
+  "pair_cancels_parity": true,
+  "conjugate_second_derivative": true,
+  "hermite_leading_degree_checked": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "two_pi_threshold_exact": "4*log(2)/(15*pi)",
+  "quadratic_primary_and_vacuum_symbols": true,
+  "quadratic_scalar_normalization": true,
+  "proof_scope": "Symbolic verification supplements the analytic all-degree proof."
+}

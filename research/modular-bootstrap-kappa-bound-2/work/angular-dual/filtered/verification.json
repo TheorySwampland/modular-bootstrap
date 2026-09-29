@@ -1,0 +1,178 @@
+{
+  "symbolic": {
+    "radial_polynomial_from_derivative": true,
+    "symmetric_scalar_formula": true,
+    "physical_null_spin": [
+      0,
+      1
+    ],
+    "diagonal_bell_even_degree_checked": [
+      2,
+      4,
+      6,
+      8
+    ]
+  },
+  "asymptotic": [
+    {
+      "name": "single_asymmetric",
+      "pair_in_pi_units": [
+        [
+          "1",
+          "1",
+          "2"
+        ]
+      ],
+      "spin": 1,
+      "degree": 2,
+      "sample": [
+        {
+          "T": 10,
+          "ratio_to_negative_leading": "1.1052133170839133406",
+          "negative": true
+        },
+        {
+          "T": 100,
+          "ratio_to_negative_leading": "1.0116831179511199252",
+          "negative": true
+        },
+        {
+          "T": 1000,
+          "ratio_to_negative_leading": "1.0011799296575392784",
+          "negative": true
+        }
+      ]
+    },
+    {
+      "name": "single_symmetric",
+      "pair_in_pi_units": [
+        [
+          "1",
+          "2",
+          "2"
+        ]
+      ],
+      "spin": 0,
+      "degree": 1,
+      "sample": [
+        {
+          "T": 10,
+          "ratio_to_negative_leading": "1.6124030364087691141",
+          "negative": true
+        },
+        {
+          "T": 100,
+          "ratio_to_negative_leading": "1.0612403036408769114",
+          "negative": true
+        },
+        {
+          "T": 1000,
+          "ratio_to_negative_leading": "1.0061240303640876911",
+          "negative": true
+        }
+      ]
+    },
+    {
+      "name": "asymmetric_and_symmetric_rate_tie",
+      "pair_in_pi_units": [
+        [
+          "1",
+          "1",
+          "2"
+        ],
+        [
+          "7",
+          "4/3",
+          "4/3"
+        ]
+      ],
+      "spin": 1,
+      "degree": 2,
+      "sample": [
+        {
+          "T": 10,
+          "ratio_to_negative_leading": "-0.70897168088866339043",
+          "negative": false
+        },
+        {
+          "T": 100,
+          "ratio_to_negative_leading": "0.85358824579206804866",
+          "negative": true
+        },
+        {
+          "T": 1000,
+          "ratio_to_negative_leading": "0.98560367871801614874",
+          "negative": true
+        }
+      ]
+    },
+    {
+      "name": "symmetric_minimizer",
+      "pair_in_pi_units": [
+        [
+          "1",
+          "1",
+          "2"
+        ],
+        [
+          "3",
+          "3",
+          "3"
+        ]
+      ],
+      "spin": 0,
+      "degree": 1,
+      "sample": [
+        {
+          "T": 10,
+          "ratio_to_negative_leading": "3.0967017994087870239",
+          "negative": true
+        },
+        {
+          "T": 100,
+          "ratio_to_negative_leading": "1.2096701799709326136",
+          "negative": true
+        },
+        {
+          "T": 1000,
+          "ratio_to_negative_leading": "1.0209670179970932614",
+          "negative": true
+        }
+      ]
+    },
+    {
+      "name": "hot_with_cold_symmetric_repair",
+      "pair_in_pi_units": [
+        [
+          "1",
+          "1",
+          "2"
+        ],
+        [
+          "100",
+          "1/4",
+          "1/4"
+        ]
+      ],
+      "spin": 1,
+      "degree": 2,
+      "sample": [
+        {
+          "T": 10,
+          "ratio_to_negative_leading": "1.1052133170839133406",
+          "negative": true
+        },
+        {
+          "T": 100,
+          "ratio_to_negative_leading": "1.0116831179511199252",
+          "negative": true
+        },
+        {
+          "T": 1000,
+          "ratio_to_negative_leading": "1.0011799296575392784",
+          "negative": true
+        }
+      ]
+    }
+  ]
+}
