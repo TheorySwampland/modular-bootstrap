@@ -1,13 +1,13 @@
 # Research result
 
-The optimization problem remains open. No new admissible infinite spectrum, larger existence interval, or sharper universal κ bound has been proved in this unit. The current inherited statements remain
+The optimal value and endpoint attainability remain open. An independently reconstructed and reviewed functional argument establishes the sharper universal necessary bound \(\kappa_*\le0.402044\), retaining the explicitly stated published HMR kernel-positivity result. No new admissible infinite spectrum or larger existence interval has been constructed. The current statements are
 
 \[
 \kappa_*\ge0.142351\quad\text{under P1–P4},\qquad
-\kappa_*\le0.411209376108679245\ldots
+\kappa_*\le0.402044.
 \]
 
-The lower statement includes its displayed feasible value and has the full real-a and exact-gap quantifiers. The upper statement retains the published HMR functional theorem and the old unit's spectrum-class transfer. Neither determines κ₍*₎ or its attainability. See the [reference assessment](../input/reference-assessment.md) and [prior assessment](../input/prior-assessment.md) for the exact assumptions and evidence. The harmonic-envelope ceiling near 0.142356 constrains the old sufficient criterion only.
+The lower statement includes its displayed feasible value and has the full real-a and exact-gap quantifiers. The new [upper-bound proof](../work/upper-bound-audit/REPORT.md) and [independent integration review](../work/upper-bound-audit/integration-review.md) improve the inherited HMR coefficient 0.411209376108679245…. They establish \(\Delta_1<0.116837c\) for every sufficiently large real c in a larger positive thermal class, which transfers to the displayed κ bound. No numerical sufficient charge threshold is evaluated, and equality at the κ endpoint is not excluded. See the [reference assessment](../input/reference-assessment.md) and [prior assessment](../input/prior-assessment.md) for the inherited assumptions. The harmonic-envelope ceiling near 0.142356 constrains the old sufficient criterion only.
 
 ## New direct route
 
@@ -40,6 +40,12 @@ The same verifier proves \(|R(1/2+6i/5)|>10^{115}\) for both candidates. They th
 
 The [positive-tail test](../work/infinite-primal-mechanism/tail-completion.md) further proves that neither candidate can be completed by retaining its atoms and adding positive states. At the unfitted point 5i, both have strictly negative thermal crossing residuals. An exact repair must remove more than 99.99999% of their current primary thermal weight at inverse temperature 1/5; this fraction concerns thermal weight, not the number of levels. The [Arb certificate](../work/infinite-primal-mechanism/tail-completion-certificate.json) was independently replayed. Later finite candidates must be allowed to revise existing atoms substantially.
 
+The subsequent [adaptive search](../work/adaptive-crossing/README.md) does revise the spectrum. Its final candidate at a=30 has 236 signed-spin support points and fits 121 full crossing equations with certified absolute residual below \(1.2\times10^{-32}\). It also satisfies the exact one-temperature cap used in the local criterion. On 1,600 separate rational test points in \([0,1/8]\times[7/8,9/8]\), its maximum vacuum-relative error is below \(2.8\times10^{-9}\), improving from about 0.258 in the first local fit. The [independent complex-arithmetic review](../work/adaptive-crossing/review.md) confirms these claims. The same test grid has absolute errors above \(10^{83}\), so this is still not a modular spectrum.
+
+The unit gap atom is resolved in the fitted equations, but its relative contribution near the self-dual point is only of order \(10^{-98}\). Current holdout errors are much larger. These diagnostics therefore do not establish that the prescribed gap survives an all-accuracy construction.
+
+A [candidate-specific interpolation certificate](../work/local-uniform-certificate/README.md) further proves relative error below 0.000701 at **every point** of that closed rectangle. It uses 64 tiles, exact integer data, analytic tail bounds, and interval Chebyshev coefficients. [Independent review and a higher-precision replay](../work/local-uniform-certificate/review.md) passed. This closes the between-sample uncertainty for one finite relative tolerance; it leaves the required all-accuracy limit unresolved.
+
 ## Finite derivative barrier
 
 The [finite-jet theorem](../work/universal-obstruction/finite-jet-barrier.md) gives a sharp warning about that order of quantifiers. For every fixed derivative order N and every fixed \(0<\kappa<1\), finite spectra with exact gap κa, positive integer multiplicities, integer spins, uncensored support, and all S-crossing derivatives through order N equal to zero exist for every sufficiently large real a. The threshold may depend on N. These spectra fail full S invariance and are not target objects.
@@ -69,6 +75,10 @@ The [compact tangent argument](../work/infinite-primal-mechanism/compact-tangent
 ## Universal obstruction audit
 
 The [lightcone and rational-cusp audit](../work/universal-obstruction/literature-audit.md) separates a twist accumulation theorem from a strict twist-gap exclusion. The valid accumulation statements allow the pure boundary to be approached at arbitrarily high spin. A new direct self-dual derivative estimate shows that the required proportional gap automatically supplies the low-temperature family bound in Pal–Qiao's large-central-charge theorem; its spin regime remains much larger than a³. Proposed stronger exclusions require unresolved control in exponentially shrinking twist windows; the newer claimed no-go examined in the note has explicit sign and projector errors. This audit supplies no new universal dimension-gap bound.
+
+The separate [functional audit](../work/upper-bound-audit/REPORT.md) completes the previously unverified 0.116837c argument. It independently reconstructs the uniform Barnes-kernel estimate, spectral swapping, full continuous primary and vacuum contour covers, the mixed real inequality, and the passage through endpoint layers to positivity at every primary dimension. The real inequality has an exact rational Bernstein certificate; the primary and vacuum covers contain 122,562 and 4,115 verified rectangles. The rounded strength boxes and scalar cycle margins were replayed. Root review and a separate integration review checked that these components supply one threshold valid for all real dimensions and all sufficiently large real charges.
+
+The remaining external analytic input is HMR's exact positive-real-kernel theorem, explicitly stated in the proof. The new proof does not depend on inaccessible upstream attachments or on a finite dimension scan. Its bound is universal for the target class; its applicability does not require P1–P4.
 
 ## Continuation
 

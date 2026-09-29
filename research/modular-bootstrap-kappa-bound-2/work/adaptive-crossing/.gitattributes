@@ -1,0 +1,2 @@
+# Preserve the certified CSV bytes and their standard CRLF record terminators.
+*-integer.csv whitespace=cr-at-eol

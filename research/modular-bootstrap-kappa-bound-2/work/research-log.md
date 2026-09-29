@@ -51,8 +51,13 @@ Only named, finished files were staged; work in other research units was left un
 | `8530bf6` | Integrated result and continuation record |
 | `d2f1c26` | Optional moment-depth side result; surrogate route closed |
 | `650d94e` | Explicit finite integer crossing candidates and interval-certified unsampled failure |
+| `6a28d94` | Certified finite progress and unresolved full crossing requirement |
+| `3e7e3d8` | Positive-tail completion and energy-motion inverse obstruction |
+| `917a09c` | Local crossing equivalence with one thermal cap and explicit interpolation budget |
+| `a182fb4` | Adaptive integer crossing, exact thermal cap, and continuous local relative-error certificate |
+| `310fb87` | Independently reconstructed universal upper bound κ₍*₎≤0.402044 |
 
-## Next investigation
+## First numerical investigation
 
 The actual κ interval and its asymptotic endpoint remain unresolved. All new structural theorems are independent of upstream P1–P4; none supplies a new actual infinite spectrum.
 
@@ -63,3 +68,45 @@ Root read all three scripts and independently replayed the strengthened certific
 The next step is to expand and control the **actual crossing** sample set at fixed a, particularly its unsampled off-axis failures, while keeping integer coefficients and absolute-error certificates. A bounded-grid LP failure alone would not exclude the full class. The proved finite-grid hierarchy supplies the exact mathematical standard; the current sparse search is not an implementation or solution of every stage of that hierarchy. Adaptive constraints, thermal tail bounds, and a uniform interpolation bound are concrete possibilities to investigate. Merely repeating the same fitted observations at higher precision no longer addresses the remaining obstacle.
 
 A successful new existence route must control every stage at each fixed sufficiently large a with one threshold depending only on κ, allow the invariant part of the primary transform to vary, retain the unit atom at κa, and meet the forced high-energy range. Closedness permits dense-a constructions; it does not repair a sparse central-charge sequence or nonuniform stage thresholds.
+
+## Local criterion and continuation audit
+
+The [local crossing criterion](uniform-crossing-control/local-criterion.md) removes the need to approach the cusp in the finite-stage construction. One fixed positive thermal cap at s<1, a retained exact gap, and crossing errors tending to zero on a dense subset of a fixed open patch suffice. Compactness first gives a limit above s. Local crossing and real analyticity yield an imaginary-axis identity, and a self-contained positive Laplace continuation lemma then proves convergence at every positive temperature. Full modularity follows by real analyticity on the upper half-plane. The original unbounded-anchor proof remains valid; its stronger all-temperature control of the approximants is not necessary for this local criterion.
+
+All mixed crossing derivatives at the self-dual point give an equivalent criterion under the same fixed cap. This identifies exactly what fixed-order feasibility leaves unresolved: a threshold in a and a thermal bound that are uniform over all derivative orders.
+
+The [interpolation theorem](uniform-crossing-control/interpolation.md) gives a sufficient Chebyshev node count of order \((a+\log(1/\varepsilon))^2\) for absolute uniform error ε on the patch. Root read the full proof and replayed the [Arb budget](uniform-crossing-control/certificate.json): at a=30,b=6, a conservative degree 598 in each variable gives a conditional total bound below 10⁻¹⁸, using 358,801 node values. This is an a priori certificate, not a feasible spectrum. An independent review also checked the local criterion, positive Laplace lemma, mixed derivative corollary, interpolation proof, and arithmetic.
+
+The [positive-tail audit](infinite-primal-mechanism/tail-completion.md) shows that the original two 18-point witnesses cannot be prefixes of an exact spectrum. Their residual at 5i is negative, and any repair must remove more than 99.99999% of their primary thermal weight at inverse temperature 1/5. The signed-repair inequality and [Arb certificate](infinite-primal-mechanism/tail-completion-certificate.json) passed independent review and root replay. This forces substantial revision of existing atoms in any continuation of those candidates.
+
+The [compact tangent theorem](infinite-primal-mechanism/compact-tangent.md) proves that arbitrary-residual right inverses for bounded energy motion cannot stay bounded as independent observations increase. Uniform thermal caps at arbitrarily small temperatures give superpolynomial inverse growth even for changing integer candidates. A sequence satisfying only the new local criterion need not have these stronger caps; it receives only the corresponding fixed-power bound. The theorem leaves open residual-specific analytic correction and does not exclude exact spectra.
+
+## Adaptive local calculation
+
+The [adaptive batch](adaptive-crossing/README.md) first extended the wide sample set to 65 equations, then moved to the compact patch suggested by the local criterion. A high-precision invertible basis transformation overcame dropped numerical directions in ordinary linear programming. Every original equation was retained; no singular direction was discarded. Positive real weights were solved with Arb, rounded to actual integers, and reevaluated from exact rational samples and integer CSVs.
+
+At a=30 and κ=1/5, the final candidate has 121 bulk rows plus the unit gap pin, representing 236 signed-spin support points. It fits 121 full S equations with certified absolute residual below 1.2×10⁻³² and directly satisfies the thermal cap P(1/2)<M₃₀,₆,₂(0). A separate 1,600-point rational grid has maximum vacuum-relative residual below 2.8×10⁻⁹, compared with 0.258 for the first 21-equation local fit. Its maximum absolute grid error remains about 4.2×10⁸³. The exact data, sample manifest, certificates, separate implementation review, and compressed reproducible history are retained in the owned directory.
+
+No all-accuracy conclusion follows. The local unit pin contributes only about 10⁻⁹⁸ relative to the vacuum near i, far below the current unfitted errors. Bulk energies extend down to 23.25, still far above the prescribed pin at 6. The fitted equations resolve the pin, but the holdout accuracy does not meaningfully distinguish the chosen gap. Integer-rounding errors also worsen as the bulk reaches lower energies; fixed-grid nearest-integer rounding alone is not a proof of feasibility at arbitrarily small tolerance.
+
+The [uniform local certificate](local-uniform-certificate/README.md) subsequently bounds the same relative residual below 0.000701 on the entire closed rectangle. Its 64 tiles use degree-32 tensor interpolation, the actual finite spectrum for complex bounds, and an Arb coefficient norm. The proof avoids assuming that the maximum-vacuum denominator is analytic: a constant positive vacuum lower bound is used on each tile. An independent 384-bit replay and root mathematical review passed; both script and CSV hashes are recorded. This proves one continuous local bound, while the absolute-error and all-accuracy requirements remain unresolved.
+
+Root independently replayed the final 121-equation certificate and verified the compressed search history against all 125 saved file hashes without extraction. The final sample, cap, and holdout numbers reproduced.
+
+Root also replayed the final 64-tile uniform verifier; every tile passed and the bound 0.000700943097649151781922… reproduced. Canonical CSV record endings and archived primary-source whitespace are preserved byte-for-byte through narrowly scoped Git attributes, keeping every certificate and provenance hash intact.
+
+## Stronger universal bound
+
+The [upper-bound audit](upper-bound-audit/REPORT.md) established κ₍*₎≤0.402044, improving the inherited 0.411209376108679245… necessary bound. It reconstructs the upstream claim Δ₁<0.116837c for all sufficiently large real c and a larger positive thermal spectrum class. The exact HMR functional pair and published positive-real-kernel inequality remain explicit analytic inputs; the new degree-growing contour and full sign argument are independently reconstructed.
+
+Completed components include a uniform Barnes proof covering the five hypergeometric functions and their conditional tails; exact transported covariance and fixed-charge absolute swapping; a complete 122,562-rectangle primary contour cover; a complete 4,115-rectangle vacuum cover with separate coefficient and geometric checks; and a nine-cell exact rational Bernstein proof of the mixed real inequality. The pinned round-21 scalar, root, rounding, and cycle checker was actually replayed. The source manifest distinguishes downloaded upstream material from locally generated output.
+
+The [integration review](upper-bound-audit/integration-review.md) passed the full all-dimension argument, rather than inferring it from component certificates. Angular damping supplies monotonicity of the entire relevant primary saddle branch. Fixed endpoint layers and a positive donor cycle cover the transitions; complementary exact real-integral channels cover the unbounded dimension range. All contours and widths are fixed before taking c large, so finitely many thresholds give one common threshold. Root independently read and checked the assembled proof, Barnes lemma, swapping argument, and published HMR positivity statements, and replayed the independent exact real certificate.
+
+The κ transfer uses c=12a+1 and Δ₁=(1+κ)a. Every fixed κ>0.402044 is excluded at sufficiently large real a. Equality is not excluded because its requested dimension is 0.116837(c−1), below the excluded 0.116837c threshold. No numerical sufficient c threshold, larger existence interval, optimal κ value, or endpoint construction is claimed.
+
+## Next investigation
+
+The current necessary upper bound is 0.402044; the inherited lower statement remains 0.142351 under P1–P4. The main unresolved construction problem is all-accuracy integer feasibility at each fixed sufficiently large a with a threshold independent of accuracy. The local criterion permits one fixed patch and one thermal cap, and the latest candidate supplies a rigorous continuous bound at one relative tolerance. Further precision on the same finite fitted nodes does not resolve the remaining bulk residual or its negligible sensitivity to the gap pin.
+
+A concrete next step is to develop residual-specific analytic correction or a controlled sequence of reoptimized spectra with continuous energy motion, preserving integer multiplicities, exact gap, and the fixed cap. The fixed energy grid and simple integer rounding need not persist in such a construction. Neither local sample success nor the new upper functional determines κ₍*₎, and the active research objective remains unresolved.
