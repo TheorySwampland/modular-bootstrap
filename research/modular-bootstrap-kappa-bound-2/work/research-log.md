@@ -29,6 +29,8 @@ The independent construction scan ruled out positive theta addition, simple cent
 
 The [moment ceiling](direct-primal-route/moment-ceiling.md) then proved that this stronger isolated-S-vacuum matching approach cannot work at all orders at fixed a: a degree-O(a/√κ) polynomial explicitly detects the forbidden low-energy mass. This closes that prospective extension, rather than leaving it as an unspecified numerical-conditioning issue. Further constant optimization on this failed surrogate is not a main priority.
 
+Two reviewed side results preserve what the surrogate taught us: [near-one ceiling](direct-primal-route/near-one-ceiling.md) and [diagonal feasible depth](direct-primal-route/diagonal-feasible-depth.md) locate its required moment depth at order a for fixed κ, with matching order \((1-\kappa)^2a\) near κ=1. They remain optional background; no further effort on that surrogate is currently assigned.
+
 For the actual finite crossing hierarchy, [thermal escape](direct-primal-route/thermal-escape.md) proves that samples near height T force energy range at least aT²+O(T) and total multiplicity at least exp(4πaT+O(log T)), at fixed a,b. Thus a new construction must grow its energy range with the constraint set. Root and an independent reviewer checked both obstruction proofs.
 
 The [literature audit](universal-obstruction/literature-audit.md) found no applicable stronger κ bound or strict twist-gap no-go. A new derivative estimate verifies the low-temperature family hypothesis of the existing Pal–Qiao large-c theorem for any actual fixed-κ target family, but that theorem still requires spins much larger than a³.
