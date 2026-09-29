@@ -1,0 +1,9 @@
+# Independent transverse Poisson review
+
+Date: 2026-09-29. Reviewer: root, independent of the author. Status: PASS for the statements and scope in [the proof](transverse-poisson.md).
+
+The orthogonal change of momentum gives exactly \(J=uv\) and \(E=(u^2+v^2)/2\). Applying one-dimensional Poisson summation to the partial Fourier transform gives the factor \(y\), with dual samples \(ny\). The zero sample vanishes from T-nullness. Integrating the stated Gaussian envelope and using \(n^2\ge1+3(n-1)\) gives the displayed row bound. Every point on a row above \(y^2/2\ge b\) is an admissible integer-spin label, so positivity bounds each summand by the row sum. The negative-mass inequality follows without assuming positivity.
+
+For the stronger nonnegative-seed result, the marginal is a nonzero nonnegative Schwartz function, vanishes at zero, and satisfies the required Gaussian estimate. The row bound gives the polynomial-times-Gaussian Fourier estimate globally after enlarging its constant on a compact interval. The reviewer inspected Proposition 3.4 of [the archived publisher source](source/README.md), including its Fourier normalization. Its degree-one critical conclusion, combined with the sharper polynomial-free marginal bound, forces a constant Gaussian; vanishing at zero then forces zero. This verifies both the strict and critical uncertainty cases. Nonnegativity of the seed cannot be dropped when converting a zero marginal into a zero seed.
+
+The root replay of `verify_transverse.py` at 180 digits completed successfully and matched `transverse-verification.json` byte for byte. Its explicit tail estimates are normalization diagnostics; the proof supplies the unrestricted theorem. Modular swapping and complex-vacuum continuation remain separate hypotheses of any application. The result excludes a functional family and changes no κ bound.

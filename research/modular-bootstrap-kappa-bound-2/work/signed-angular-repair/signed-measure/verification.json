@@ -1,0 +1,97 @@
+{
+  "passed": true,
+  "precision": 80,
+  "symbolic_vacuum_leading_coefficient": "12*pi**2*A**2",
+  "vacuum": [
+    {
+      "A": "1.0",
+      "asymptotic_ratio": [
+        {
+          "r": "100.0",
+          "ratio": "1.1610535192212130015"
+        },
+        {
+          "r": "1000.0",
+          "ratio": "1.0149054914327542833"
+        },
+        {
+          "r": "10000.0",
+          "ratio": "1.0014792599604354969"
+        }
+      ]
+    },
+    {
+      "A": "1.7",
+      "asymptotic_ratio": [
+        {
+          "r": "100.0",
+          "ratio": "1.2893177481490462895"
+        },
+        {
+          "r": "1000.0",
+          "ratio": "1.0253518146057645779"
+        },
+        {
+          "r": "10000.0",
+          "ratio": "1.0025029019338380432"
+        }
+      ]
+    },
+    {
+      "A": "3.0",
+      "asymptotic_ratio": [
+        {
+          "r": "100.0",
+          "ratio": "1.5728032211589166265"
+        },
+        {
+          "r": "1000.0",
+          "ratio": "1.0451403936189544058"
+        },
+        {
+          "r": "10000.0",
+          "ratio": "1.0044132122558269071"
+        }
+      ]
+    }
+  ],
+  "uniform_tail_examples": [
+    {
+      "r": "0.1",
+      "E": "500.0",
+      "checked_spin": [
+        0,
+        1,
+        -1,
+        2,
+        200,
+        500
+      ]
+    },
+    {
+      "r": "0.4",
+      "E": "500.0",
+      "checked_spin": [
+        0,
+        1,
+        -1,
+        2,
+        200,
+        500
+      ]
+    },
+    {
+      "r": "1.0",
+      "E": "500.0",
+      "checked_spin": [
+        0,
+        1,
+        -1,
+        2,
+        200,
+        500
+      ]
+    }
+  ],
+  "scope": "Formula and asymptotic checks; the report proves the representation and compactness statements."
+}

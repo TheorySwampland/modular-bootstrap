@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "precision_decimal_digits": 180,
+  "seed": "exp(-pi*t*(u^2+v^2))*sin(pi*u*v)^4",
+  "check": [
+    {
+      "t": "0.7",
+      "y": "4.0",
+      "energy_floor": "8.0",
+      "row_sum": "-1.25160074397844896e-15",
+      "poisson_rhs": "-1.25160074397844896e-15",
+      "universal_row_bound": "5.00640297591379584e-15",
+      "scalar_over_row_bound": "4654965650.24",
+      "negative_mass_over_scalar": "3.28545672735",
+      "first_negative_spin": 1,
+      "row_cutoff": 95,
+      "absolute_row_tail_bound": "1.422217e-124"
+    },
+    {
+      "t": "0.7",
+      "y": "6.0",
+      "energy_floor": "18.0",
+      "row_sum": "-1.48692176280117032e-34",
+      "poisson_rhs": "-1.48692176280117032e-34",
+      "universal_row_bound": "5.94768705120468129e-34",
+      "scalar_over_row_bound": "2.18229989162e+24",
+      "negative_mass_over_scalar": "4.8587335876",
+      "first_negative_spin": 1,
+      "row_cutoff": 154,
+      "absolute_row_tail_bound": "7.8431468e-149"
+    },
+    {
+      "t": "1.0",
+      "y": "4.0",
+      "energy_floor": "8.0",
+      "row_sum": "-2.95806923192357131e-22",
+      "poisson_rhs": "-2.95806923192357131e-22",
+      "universal_row_bound": "1.18322769276942852e-21",
+      "scalar_over_row_bound": "2.03400294371e+15",
+      "negative_mass_over_scalar": "2.89450698318",
+      "first_negative_spin": 1,
+      "row_cutoff": 86,
+      "absolute_row_tail_bound": "7.2889848e-132"
+    },
+    {
+      "t": "1.0",
+      "y": "6.0",
+      "energy_floor": "18.0",
+      "row_sum": "-2.28861382145169602e-49",
+      "poisson_rhs": "-2.28861382145169602e-49",
+      "universal_row_bound": "9.15445528580678409e-49",
+      "scalar_over_row_bound": "9.16817206612e+36",
+      "negative_mass_over_scalar": "4.3416407869",
+      "first_negative_spin": 1,
+      "row_cutoff": 143,
+      "absolute_row_tail_bound": "4.7044078e-166"
+    },
+    {
+      "t": "2.0",
+      "y": "4.0",
+      "energy_floor": "8.0",
+      "row_sum": "-3.09365353772439142e-44",
+      "poisson_rhs": "-3.09365353772439142e-44",
+      "universal_row_bound": "1.23746141511609312e-43",
+      "scalar_over_row_bound": "1.24212390533e+36",
+      "negative_mass_over_scalar": "2.00451333941",
+      "first_negative_spin": 1,
+      "row_cutoff": 84,
+      "absolute_row_tail_bound": "1.4535376e-157"
+    },
+    {
+      "t": "2.0",
+      "y": "6.0",
+      "energy_floor": "18.0",
+      "row_sum": "-1.2345502742293557e-98",
+      "poisson_rhs": "-1.2345502742293557e-98",
+      "universal_row_bound": "4.93820109691742279e-98",
+      "scalar_over_row_bound": "4.70336809775e+83",
+      "negative_mass_over_scalar": "3.00000071813",
+      "first_negative_spin": 1,
+      "row_cutoff": 147,
+      "absolute_row_tail_bound": "1.3508922e-218"
+    }
+  ],
+  "scope": "Tail-controlled normalization and negative-mass diagnostics. The analytic report proves the general Poisson and Hardy conclusions."
+}

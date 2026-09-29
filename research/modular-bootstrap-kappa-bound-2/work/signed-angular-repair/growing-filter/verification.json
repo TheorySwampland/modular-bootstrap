@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "precision_decimal_digits": 160,
+  "conditional_ratio_sample": [
+    {
+      "A": 1,
+      "t": 100,
+      "j": "0.01",
+      "ratio": "0.139140264177172669",
+      "proved_lower_bound": "0.0779272728272019498"
+    },
+    {
+      "A": 1,
+      "t": 100,
+      "j": "1",
+      "ratio": "118.1767890882544",
+      "proved_lower_bound": "7.79272728272019498"
+    },
+    {
+      "A": 1,
+      "t": 20,
+      "j": "0.1",
+      "ratio": "18.2092905231055599",
+      "proved_lower_bound": "3.89636364136009749"
+    },
+    {
+      "A": 2,
+      "t": 10,
+      "j": "3",
+      "ratio": "354357891.372214271",
+      "proved_lower_bound": "233.781818481605849"
+    }
+  ],
+  "growing_degree_vacuum_sample": [
+    {
+      "A": 1,
+      "L_over_pi": "0.5",
+      "degree_parameter_n": 1,
+      "vacuum": "1.35215975602506141e+22",
+      "analytic_lower_bound": "159308042.043124333",
+      "log10_vacuum_over_bound": "13.928790306"
+    },
+    {
+      "A": 1,
+      "L_over_pi": "0.5",
+      "degree_parameter_n": 2,
+      "vacuum": "4.55089577672234548e+22",
+      "analytic_lower_bound": "62348.3340502712035",
+      "log10_vacuum_over_bound": "17.8632720359"
+    },
+    {
+      "A": 1,
+      "L_over_pi": "0.5",
+      "degree_parameter_n": 8,
+      "vacuum": "1.05561504612742339e+23",
+      "analytic_lower_bound": "1.55150853274414485e-28",
+      "log10_vacuum_over_bound": "50.8327514034"
+    },
+    {
+      "A": 1,
+      "L_over_pi": "0.5",
+      "degree_parameter_n": 32,
+      "vacuum": "42409306456.2721779",
+      "analytic_lower_bound": "8.19995826601412382e-217",
+      "log10_vacuum_over_bound": "226.713649528"
+    },
+    {
+      "A": 2,
+      "L_over_pi": "0.75",
+      "degree_parameter_n": 8,
+      "vacuum": "2.61664383332278391e+54",
+      "analytic_lower_bound": "0.34856891502721073",
+      "log10_vacuum_over_bound": "54.8754559577"
+    },
+    {
+      "A": 2,
+      "L_over_pi": "0.75",
+      "degree_parameter_n": 32,
+      "vacuum": "2.1526129060929038e+60",
+      "analytic_lower_bound": "1.49741130899271314e-172",
+      "log10_vacuum_over_bound": "232.157624831"
+    }
+  ],
+  "scope": "Analytic proof covers every degree and all stated real parameters; these finite diagnostics check density and Fourier normalization."
+}
