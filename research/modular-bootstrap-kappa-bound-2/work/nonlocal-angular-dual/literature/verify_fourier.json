@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "precision_decimal_digits": 80,
+  "fourier_integral_relative_error": "2.6560599e-82",
+  "vacuum_four_point_relative_error_max": "5.3613186e-79",
+  "checks": [
+    "two-dimensional Gaussian Fourier normalization at complex temperatures",
+    "four-term Virasoro vacuum including A below, at and above one",
+    "shifted energy and integer spin momentum map"
+  ],
+  "scope": "Normalization only; no positivity or new gap certificate is asserted."
+}

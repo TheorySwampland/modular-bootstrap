@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "precision": 70,
+  "quadrature": [
+    {"E": "7.0", "J": 0, "relative_error": "4.4868529e-44"},
+    {"E": "7.0", "J": 1, "relative_error": "5.1217957e-44"},
+    {"E": "7.0", "J": 3, "relative_error": "2.1403609e-44"}
+  ],
+  "tail": [
+    {"E": "10000.0", "scalar_ratio": "1.189184246979297", "spin_one_ratio": "1.189183255680017"},
+    {"E": "1000000.0", "scalar_ratio": "1.019107154318524", "spin_one_ratio": "1.019107154218593"},
+    {"E": "100000000.0", "scalar_ratio": "1.001912333353211", "spin_one_ratio": "1.001912333353201"}
+  ],
+  "crossed_spin_rescaling": true
+}

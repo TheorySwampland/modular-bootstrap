@@ -1,0 +1,178 @@
+{
+  "status": "PASS",
+  "precision_decimal_digits": 65,
+  "symbolic_identity_checks": 3,
+  "rational_certificate_checks": 8,
+  "analytic_threshold": 160,
+  "analytic_primary_lower_bound": "exp(-pi*E)/(2000*E**2), plus the nonnegative direct term",
+  "fourier_check": [
+    {
+      "spin": "0",
+      "absolute_error": "0.0"
+    },
+    {
+      "spin": "1",
+      "absolute_error": "7.0747493e-74"
+    },
+    {
+      "spin": "-1",
+      "absolute_error": "7.0747493e-74"
+    },
+    {
+      "spin": "2",
+      "absolute_error": "1.4836825e-67"
+    },
+    {
+      "spin": "3",
+      "absolute_error": "5.9347298e-67"
+    },
+    {
+      "spin": "8",
+      "absolute_error": "3.5373746e-74"
+    },
+    {
+      "spin": "17",
+      "absolute_error": "3.0067684e-73"
+    },
+    {
+      "spin": "1.3",
+      "absolute_error": "0.0"
+    }
+  ],
+  "uniform_tail_sample": [
+    {
+      "energy": 160,
+      "spin": 0,
+      "scaled_half_cusp": "0.142725146084303019",
+      "asymptotic_ratio": "0.996059412395971549"
+    },
+    {
+      "energy": 160,
+      "spin": 1,
+      "scaled_half_cusp": "0.142725145755856649",
+      "asymptotic_ratio": "0.996059410103788939"
+    },
+    {
+      "energy": 160,
+      "spin": 80,
+      "scaled_half_cusp": "0.14272304415758066",
+      "asymptotic_ratio": "0.996044743334818612"
+    },
+    {
+      "energy": 160,
+      "spin": 159,
+      "scaled_half_cusp": "0.142716844660183495",
+      "asymptotic_ratio": "0.996001477884377782"
+    },
+    {
+      "energy": 160,
+      "spin": 160,
+      "scaled_half_cusp": "0.142716739937294226",
+      "asymptotic_ratio": "0.996000747037554984"
+    },
+    {
+      "energy": 640,
+      "spin": 0,
+      "scaled_half_cusp": "0.143147603974708746",
+      "asymptotic_ratio": "0.999007688643179044"
+    },
+    {
+      "energy": 640,
+      "spin": 1,
+      "scaled_half_cusp": "0.143147603973414555",
+      "asymptotic_ratio": "0.999007688634147058"
+    },
+    {
+      "energy": 640,
+      "spin": 320,
+      "scaled_half_cusp": "0.143147471450024827",
+      "asymptotic_ratio": "0.999006763771406874"
+    },
+    {
+      "energy": 640,
+      "spin": 639,
+      "scaled_half_cusp": "0.143147075537375976",
+      "asymptotic_ratio": "0.99900400075079562"
+    },
+    {
+      "energy": 640,
+      "spin": 640,
+      "scaled_half_cusp": "0.143147073882156585",
+      "asymptotic_ratio": "0.999003989199244271"
+    },
+    {
+      "energy": 2560,
+      "spin": 0,
+      "scaled_half_cusp": "0.143254180403309862",
+      "asymptotic_ratio": "0.999751471065268741"
+    },
+    {
+      "energy": 2560,
+      "spin": 1,
+      "scaled_half_cusp": "0.143254180403304795",
+      "asymptotic_ratio": "0.999751471065233381"
+    },
+    {
+      "energy": 2560,
+      "spin": 1280,
+      "scaled_half_cusp": "0.143254172102065159",
+      "asymptotic_ratio": "0.999751413132009271"
+    },
+    {
+      "energy": 2560,
+      "spin": 2559,
+      "scaled_half_cusp": "0.143254147224291574",
+      "asymptotic_ratio": "0.999751239513405829"
+    },
+    {
+      "energy": 2560,
+      "spin": 2560,
+      "scaled_half_cusp": "0.143254147198355295",
+      "asymptotic_ratio": "0.999751239332400061"
+    }
+  ],
+  "vacuum_sample": [
+    {
+      "A": 10,
+      "scaled_vacuum": "0.374394998720012134",
+      "asymptotic_ratio": "0.871346933696113902"
+    },
+    {
+      "A": 100,
+      "scaled_vacuum": "0.412147769715430018",
+      "asymptotic_ratio": "0.959210717555015693"
+    },
+    {
+      "A": 1000,
+      "scaled_vacuum": "0.424123869226647965",
+      "asymptotic_ratio": "0.987083252237412073"
+    }
+  ],
+  "five_atom_sample": [
+    {
+      "energy": 2,
+      "spin": 0,
+      "scaled_crossed_kernel": "0.326259428943527587"
+    },
+    {
+      "energy": 2,
+      "spin": 1,
+      "scaled_crossed_kernel": "0.328093875257650611"
+    },
+    {
+      "energy": 2,
+      "spin": 2,
+      "scaled_crossed_kernel": "0.34640946060931581"
+    },
+    {
+      "energy": 10,
+      "spin": 9,
+      "scaled_crossed_kernel": "0.353553383928874727"
+    },
+    {
+      "energy": 10,
+      "spin": 10,
+      "scaled_crossed_kernel": "0.353553382355674309"
+    }
+  ]
+}

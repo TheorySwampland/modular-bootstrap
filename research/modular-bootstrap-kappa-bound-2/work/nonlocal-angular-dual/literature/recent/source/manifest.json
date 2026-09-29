@@ -1,0 +1,30 @@
+[
+  {
+    "file": "geometry-2308.11692v2.html",
+    "url": "https://arxiv.org/html/2308.11692v2",
+    "sha256": "a2a574392a2b5850b4ec484842a6629a8eb6aefc1a1d8cdf0abe293515db6343",
+    "bytes": 688773,
+    "retrieved": "2026-09-29"
+  },
+  {
+    "file": "scalar-2208.02259v2.html",
+    "url": "https://arxiv.org/html/2208.02259v2",
+    "sha256": "143493c0f02c08f086a0a4dbb9718ecc6362c58fdf3ac75faab993b8ad68b123",
+    "bytes": 837108,
+    "retrieved": "2026-09-29"
+  },
+  {
+    "file": "integrality-2308.08725v1.html",
+    "url": "https://arxiv.org/html/2308.08725v1",
+    "sha256": "2a1f9b6eb081d1b2418369d4a9bfbde0dd59d48ab37d492f3bcd717ea0b3c4b8",
+    "bytes": 320476,
+    "retrieved": "2026-09-29"
+  },
+  {
+    "file": "descending-2604.01275v1.html",
+    "url": "https://arxiv.org/html/2604.01275v1",
+    "sha256": "625adaf96f8a9d6a89f8d44f1b6f06b09d4daf6146c69f1014f5eb4b4893fc60",
+    "bytes": 676419,
+    "retrieved": "2026-09-29"
+  }
+]

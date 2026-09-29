@@ -1,0 +1,16 @@
+[
+  {
+    "file": "free-2006.04839v2.html",
+    "url": "https://arxiv.org/html/2006.04839v2",
+    "retrieved_utc": "2026-09-29T11:23:43.707630+00:00",
+    "bytes": 1347257,
+    "sha256": "a4e24e5b148248ec70f6fb260d3e64d582d761b1dca5d46f4957f457090e92b4"
+  },
+  {
+    "file": "packing-2006.02560v2.html",
+    "url": "https://arxiv.org/html/2006.02560v2",
+    "retrieved_utc": "2026-09-29T11:23:45.216867+00:00",
+    "bytes": 2847129,
+    "sha256": "1adfc4199167ca84ee5e7f454f5e839146a37cb9fdc13acc651731d3d6770256"
+  }
+]
