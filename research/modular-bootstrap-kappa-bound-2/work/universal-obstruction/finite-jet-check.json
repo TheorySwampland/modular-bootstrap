@@ -1,0 +1,53 @@
+[
+  {
+    "a": "30",
+    "N": 2,
+    "kappa": "0.5",
+    "bulk_node_count": 9,
+    "constraint_count": 6,
+    "minimum_real_probability": "0.0205394416959",
+    "minimum_bulk_energy": "22.4306024339",
+    "gap_energy": "15.0",
+    "rounding_error_log10": "-144.357521534",
+    "corrected_error_log10": "-299.896656385",
+    "maximum_normalized_crossing_derivative_log10": "-298.24320651",
+    "maximum_shift_log10": "-143.601091461",
+    "minimum_multiplicity_digit_count": 142,
+    "precision_digits": 300,
+    "spin_definition": "x = y + J with stored integer J; energy repair shifts both by t/2"
+  },
+  {
+    "a": "30.125",
+    "N": 2,
+    "kappa": "0.5",
+    "bulk_node_count": 9,
+    "constraint_count": 6,
+    "minimum_real_probability": "0.0208016780927",
+    "minimum_bulk_energy": "22.5398492482",
+    "gap_energy": "15.0625",
+    "rounding_error_log10": "-144.230534204",
+    "corrected_error_log10": "-299.767989776",
+    "maximum_normalized_crossing_derivative_log10": "-297.471246285",
+    "maximum_shift_log10": "-143.473044748",
+    "minimum_multiplicity_digit_count": 143,
+    "precision_digits": 300,
+    "spin_definition": "x = y + J with stored integer J; energy repair shifts both by t/2"
+  },
+  {
+    "a": "30.125",
+    "N": 3,
+    "kappa": "0.5",
+    "bulk_node_count": 16,
+    "constraint_count": 10,
+    "minimum_real_probability": "0.000601054312657",
+    "minimum_bulk_energy": "19.9019258928",
+    "gap_energy": "15.0625",
+    "rounding_error_log10": "-137.235227329",
+    "corrected_error_log10": "-299.163916105",
+    "maximum_normalized_crossing_derivative_log10": "-295.096654196",
+    "maximum_shift_log10": "-134.848799472",
+    "minimum_multiplicity_digit_count": 134,
+    "precision_digits": 300,
+    "spin_definition": "x = y + J with stored integer J; energy repair shifts both by t/2"
+  }
+]
