@@ -1,0 +1,39 @@
+{
+  "precision_bits": 1024,
+  "functional_sha256": "cde0ac522ae84b167a7dbde6148beefc6c7e35ee9834086ff12990544466d472",
+  "source_sha256": "95e47308dc673d13a800cfb2e9f2212d33b490720a12a266bda503ea10102de2",
+  "input_sha256": {
+    "stage04-sample.json": "93fad5488ee45e72cfe2e48cdd9d66dc833ba6830720b75ed692507c84104e77",
+    "stage03-prefix.csv": "735a45eb3b63632dfc694d64877c066027825b846e1079705df1a786d1a58fec",
+    "stage03-tail.csv": "2d485c971343fd104bd35e3715a034d6365597330b7b88916e7595956734a56d"
+  },
+  "sample_count": 151,
+  "grouped_exponential_count": 190,
+  "functional_source": "[0.75011665920211242108124634473527245058624803078186429863636232220 +/- 2.51e-66]",
+  "anchor_constant": "[-0.0046725576404076487072625933966699045271483580815191139057691153933 +/- 2.99e-68]",
+  "new_row_coefficient": "[792330187769.27350851293750323422636266807940791985224444328153767 +/- 2.77e-54]",
+  "required_new_increment": "[2.3787923615612234876776975277662535592517679984324654516164162697e-12 +/- 4.60e-77]",
+  "scan": {
+    "point_count": 3783,
+    "stationary_bracket_count": 71,
+    "refined_bracket_count": 12,
+    "witness": {
+      "energy": "32387181728157/1099511627776",
+      "abs_spin": 0,
+      "kind": "rational_near_stationary_point",
+      "functional_enclosure": "[40884730395294796818730181708852619823656.951291409925652450417096 +/- 4.23e-25]",
+      "strict_tail": true,
+      "source_difference": "[40884730395294796818730181708852619823656.201174750723540029335849 +/- 2.33e-25]"
+    },
+    "direction_disproved": true
+  },
+  "exterior_cutoff": "128",
+  "exterior_upper": "[-0.0046725576404076487072625933966699045271483580811521812573705359336 +/- 4.50e-68]",
+  "old_tail_dependency": "Capacity conversion uses the hashed, previously certified exact old-tail enclosure; this program does not reconstruct its feasibility proof.",
+  "scope": "Rigorous finite lower witnesses and all-spin exterior bound; no global upper unless global.proved is true.",
+  "global": {
+    "proved": false,
+    "reason": "strict atom already disproves this functional"
+  },
+  "elapsed_seconds": 0.8825862500088988
+}
