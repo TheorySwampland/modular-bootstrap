@@ -36,7 +36,7 @@ F(t)=t^{-1}F(1/t)\longrightarrow0
 
 Any one positive spectral term instead gives \(\liminf_{t\downarrow0}F(t)\ge d_\alpha>0\), a contradiction. Local finiteness makes the minimum attained; uncensored support makes it nonnegative. The zero-energy state is necessarily the scalar \(h=\bar h=a/2\). If its total multiplicity is \(m\), the same argument yields \(F(t)\sim m/t\) as \(t\downarrow0\).
 
-This is a general obstruction to positive, separately modular-invariant additions. Its full treatment belongs to the parallel homogeneous-addition analysis. The applications below explain what the obstruction means for theta constructions.
+This is a general obstruction to positive, separately modular-invariant additions. Its full treatment is in the [crossing and rigidity analysis](../convex-formulation/duality.md). The applications below explain what the obstruction means for theta constructions.
 
 ## Narain origin
 
