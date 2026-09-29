@@ -1,6 +1,8 @@
 # Research status
 
-Research is continuing. Owner challenged the earlier stop on 2026-09-22. The previous interpretation of the fallback deliverable as sufficient grounds to terminate was premature: the optimal κ remains open, no explicit resource limit was reached, and the spatial relative-error routes had not been investigated. The prior completion audit is retained as a record of that decision, not as the current completion status.
+Batch 3.0 is complete as a research run; the optimal κ remains unresolved. The final Gram and weighted-optimizer notes are indexed in the [unit guide](../README.md) and summarized with their scope in the [result report](../output/RESULT.md). Batch 3.1 will investigate κ upper bounds beyond the current counterexample construction.
+
+Owner challenged an earlier stop on 2026-09-22. At that time, interpreting the fallback deliverable as sufficient grounds to terminate was premature: the optimal κ remained open, no explicit resource limit had been reached, and the spatial relative-error routes had not been investigated. The earlier completion audit records that decision, not resolution of the research target.
 
 ## Scope
 

@@ -2,7 +2,7 @@
 
 本单元的文档导航如下。
 
-2026-09-23 的阶段结果见 [结果报告](output/RESULT.md)。在列明的 canonical 分析前提下，新证明给出完整／偶对称逆与 spinning Schur 逆的精确指数率 8π、统一多项式外部范数修补的必要系数 q ≥ 4π，以及实际删隙源逆能量的精确指数率。真正最优 κ 和端点可达性仍未确定；研究正在继续处理空间相对误差，状态见 [工作记录](work/STATUS.md)。
+Batch 3.0 已完成，2026-09-23 的阶段结果见 [结果报告](output/RESULT.md)。在列明的 canonical 分析前提下，新证明给出完整／偶对称逆与 spinning Schur 逆的精确指数率 8π、统一多项式外部范数修补的必要系数 q ≥ 4π，以及实际删隙源逆能量的精确指数率。真正最优 κ 和端点可达性仍未确定，状态见 [工作记录](work/STATUS.md)。Batch 3.1 将跳出当前反例构造，继续研究 κ 的上界。
 
 继续研究已得到完整 S/T 相对修补的精确对偶、可与临界权重配对的热核见证，以及包含阈值和远尾的空间壳层判据。壳层必要条件已扩展到位置和形状可随尺度变化的有限个正负区段：在列明的几何及能量预算下，成功输出的净能量密度必须具有趋于无穷的变号复杂度。允许越来越多次振荡的完整构造仍未解决。这些结果没有改变目前的 κ 可行区间。
 
@@ -144,9 +144,16 @@ Gram 约化给出显式物理矩匹配剖面，并保持约 a/16 个矩的指数
 | [output/moving-shell-moment.md](output/moving-shell-moment.md) | 移动与合并壳层形状的统一障碍，以及变号复杂度的必要增长 |
 | [output/finite-crossing-limit.md](output/finite-crossing-limit.md) | 固定有限模取值约束的大尺度限制与极限次序 |
 | [output/finite-shell-moment.md](output/finite-shell-moment.md) | 显式有符号壳层插值、精确矩匹配及下一见证障碍 |
+| [output/fixed-spin-gram.md](output/fixed-spin-gram.md) | 单个固定非零输出自旋、正 Taylor 阶的增长 Gram 下界及归一化子空间逼近 |
+| [work/joint-spin-gram.md](work/joint-spin-gram.md) | 两个固定输出自旋的联合 Gram 估计，阶数取 floor(a^(1/3)) |
+| [work/weighted-residual-probe.md](work/weighted-residual-probe.md) | 普通标量加权优化器的有符号固定热残差 |
+| [work/augmented-weighted-optimizer.md](work/augmented-weighted-optimizer.md) | 含平方根矩的标量优化器交替结构及源量级热残差 |
+| [work/nonzero-weighted-optimizer.md](work/nonzero-weighted-optimizer.md) | 非零输入自旋行 0 < \(\lvert J\rvert\) ≤ 2a/25 的完整交替结构 |
+| [work/subturning-thermal-derivative.md](work/subturning-thermal-derivative.md) | 热窗整延拓的高阶导数正性及单独保留的物理截断缺陷 |
+| [work/far-spin-thermal-residual.md](work/far-spin-thermal-residual.md) | 远输入自旋行 2a/25 ≤ \(\lvert J\rvert\) ≤ a/10 的直接热配对上界 |
 | [work/STATUS.md](work/STATUS.md) | 持久状态、复核及后续研究入口 |
 
-任务登记、启动提示词和运行记录由 [research-task 控制平面](https://github.com/ACACIA0047/research-task/blob/main/log/modular-bootstrap-kappa-bound.md)管理。
+任务登记、启动提示词和运行记录由 [research-task 控制平面](https://github.com/ACACIA0047/research-task/blob/main/log/atlas-batch-3.0.md)管理。
 
 ## 目录
 
