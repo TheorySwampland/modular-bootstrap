@@ -1,0 +1,147 @@
+{
+  "certified_holdout_failure": {
+    "x": "1/2",
+    "y": "6/5",
+    "real_residual_interval": "[3.7973202254361860243752586762842781637783700994887e+115 +/- 2.92e+65]",
+    "absolute_residual_gt_1e115": true
+  },
+  "a": "30",
+  "kappa": "1/5",
+  "gap": "6",
+  "precision_bits": 4096,
+  "integer_csv_sha256": "0356787d4dc4c39b148526dd4be806c5e11467a972add1baf0033efc7783122e",
+  "all_states_positive_integer_pure": true,
+  "exact_finite_gap": true,
+  "finite_primary_support_size": 36,
+  "maximum_absolute_residual_upper_enclosure": "[7.0055904932077450964179215472654815813261798128683e-19 +/- 1.02e-69]",
+  "all_18_samples_abs_residual_lt_1e_minus_18": true,
+  "sample": [
+    {
+      "x": "0",
+      "y": "27/25",
+      "real_residual_interval": "[-2.8827431387164036125716689034785532413964991482510e-96 +/- 1.43e-146]",
+      "imaginary_residual_exact": "0 by equal +/- spin multiplicities",
+      "absolute_residual_lt_1e_minus_18": true
+    },
+    {
+      "x": "0",
+      "y": "6/5",
+      "real_residual_interval": "[-8.1627867485624729610249706842248700122117473441945e-87 +/- 2.78e-138]",
+      "imaginary_residual_exact": "0 by equal +/- spin multiplicities",
+      "absolute_residual_lt_1e_minus_18": true
+    },
+    {
+      "x": "0",
+      "y": "29/20",
+      "real_residual_interval": "[-3.7449732755458998428604956757549829109376432494460e-72 +/- 3.88e-122]",
+      "imaginary_residual_exact": "0 by equal +/- spin multiplicities",
+      "absolute_residual_lt_1e_minus_18": true
+    },
+    {
+      "x": "0",
+      "y": "9/5",
+      "real_residual_interval": "[-1.7780506763109834220307230072816640882986002737608e-58 +/- 4.30e-108]",
+      "imaginary_residual_exact": "0 by equal +/- spin multiplicities",
+      "absolute_residual_lt_1e_minus_18": true
+    },
+    {
+      "x": "0",
+      "y": "23/10",
+      "real_residual_interval": "[-3.6218998839219929839737854771991393267475264106668e-46 +/- 3.91e-96]",
+      "imaginary_residual_exact": "0 by equal +/- spin multiplicities",
+      "absolute_residual_lt_1e_minus_18": true
+    },
+    {
+      "x": "0",
+      "y": "3",
+      "real_residual_interval": "[-7.7812475954932875847712884124407325896445684103864e-36 +/- 2.55e-86]",
+      "imaginary_residual_exact": "0 by equal +/- spin multiplicities",
+      "absolute_residual_lt_1e_minus_18": true
+    },
+    {
+      "x": "0",
+      "y": "21/5",
+      "real_residual_interval": "[-3.8315541293456616249659354830986434255428859433047e-26 +/- 3.69e-77]",
+      "imaginary_residual_exact": "0 by equal +/- spin multiplicities",
+      "absolute_residual_lt_1e_minus_18": true
+    },
+    {
+      "x": "0",
+      "y": "6",
+      "real_residual_interval": "[-7.0055904932077450964179215472654815813261798128683e-19 +/- 1.02e-69]",
+      "imaginary_residual_exact": "0 by equal +/- spin multiplicities",
+      "absolute_residual_lt_1e_minus_18": true
+    },
+    {
+      "x": "1/8",
+      "y": "6/5",
+      "real_residual_interval": "[-5.8447567679485630125262479118899989795343646726983e-86 +/- 3.13e-137]",
+      "imaginary_residual_exact": "0 by equal +/- spin multiplicities",
+      "absolute_residual_lt_1e_minus_18": true
+    },
+    {
+      "x": "1/4",
+      "y": "6/5",
+      "real_residual_interval": "[1.5493966399056167465077916814566034456564429720136e-83 +/- 2.43e-133]",
+      "imaginary_residual_exact": "0 by equal +/- spin multiplicities",
+      "absolute_residual_lt_1e_minus_18": true
+    },
+    {
+      "x": "1/8",
+      "y": "9/5",
+      "real_residual_interval": "[1.1195383270529535122633914614677470496388484158428e-58 +/- 4.38e-108]",
+      "imaginary_residual_exact": "0 by equal +/- spin multiplicities",
+      "absolute_residual_lt_1e_minus_18": true
+    },
+    {
+      "x": "1/4",
+      "y": "9/5",
+      "real_residual_interval": "[1.8649874429487866077037263353998676015658695177434e-57 +/- 3.40e-108]",
+      "imaginary_residual_exact": "0 by equal +/- spin multiplicities",
+      "absolute_residual_lt_1e_minus_18": true
+    },
+    {
+      "x": "1/8",
+      "y": "5/2",
+      "real_residual_interval": "[7.0862720888465679630233354201529489666506832169966e-43 +/- 2.40e-93]",
+      "imaginary_residual_exact": "0 by equal +/- spin multiplicities",
+      "absolute_residual_lt_1e_minus_18": true
+    },
+    {
+      "x": "1/4",
+      "y": "5/2",
+      "real_residual_interval": "[1.7584595910358570133282104626268654250138423017371e-42 +/- 1.74e-92]",
+      "imaginary_residual_exact": "0 by equal +/- spin multiplicities",
+      "absolute_residual_lt_1e_minus_18": true
+    },
+    {
+      "x": "1/8",
+      "y": "7/2",
+      "real_residual_interval": "[3.3110246560411978910296255097119265497883006104348e-31 +/- 1.86e-81]",
+      "imaginary_residual_exact": "0 by equal +/- spin multiplicities",
+      "absolute_residual_lt_1e_minus_18": true
+    },
+    {
+      "x": "1/4",
+      "y": "7/2",
+      "real_residual_interval": "[2.9998203284087365764047250465436364066502885394732e-31 +/- 3.23e-81]",
+      "imaginary_residual_exact": "0 by equal +/- spin multiplicities",
+      "absolute_residual_lt_1e_minus_18": true
+    },
+    {
+      "x": "3/8",
+      "y": "5/2",
+      "real_residual_interval": "[-9.7208702958129875942673472569845157136381849005579e-42 +/- 3.05e-92]",
+      "imaginary_residual_exact": "0 by equal +/- spin multiplicities",
+      "absolute_residual_lt_1e_minus_18": true
+    },
+    {
+      "x": "1/2",
+      "y": "7/2",
+      "real_residual_interval": "[1.2033531403960376512734651475301449718678545919885e-30 +/- 8.05e-81]",
+      "imaginary_residual_exact": "0 by equal +/- spin multiplicities",
+      "absolute_residual_lt_1e_minus_18": true
+    }
+  ],
+  "scope": "Finite sample certificate only. This finite spectrum fails full modular invariance; see independent holdout residuals."
+}
