@@ -42,14 +42,37 @@ The proof extracts integer Fourier columns into the finite section space. Intege
 
 Neither rational energies nor finite modular image is assumed. A positive gap is unnecessary. Integrality and finite rank are material hypotheses. In particular, no nonzero overall rescaling of a finite-rank real scalar-free example can make all its coefficients integers.
 
+## Integer third-unit grid
+
+A subsequent result removes finite rank for the specific energy grid used by the real construction. Every homogeneous pure atomic kernel with integer spin, signed integer coefficients, all-temperature absolute convergence, and
+
+\[
+E\in\frac1{12}+\frac13\mathbb Z
+\]
+
+is
+
+\[
+F(\tau)=C\sqrt{\operatorname{Im}\tau}\,|\eta(\tau)|^2,
+\qquad C\in\mathbb Z.
+\]
+
+Consequently its scalar sector vanishes only when the whole kernel is zero. The exact offset \(1/12\) is material; this is not a theorem for every finite phase set or phase offset.
+
+[The descent proof](descent.md) shows that every kernel on this grid is an entire function of the two eta-integral coordinates after division by the eta factors. This uses separate \(T^6\) invariance, the once-punctured-torus covering, and removal of the lattice punctures. [The arithmetic proof](elliptic.md) then applies Bost's formal-germ algebraization theorem to entire columns. An integral column becomes algebraic over an elliptic function field, hence periodic under a finite-index lattice; its entireness forces it to be constant. No finite-rank or growth-order hypothesis is used.
+
+This excludes every integral rescaling and every prospective integer completion within the entire elliptic construction, including infinite orbit mixtures. [Finite integer jets remain freely realizable](jet.md), but any increasingly integral family with a fixed nonzero scalar-free leading coefficient must lose local uniform boundedness in the entire elliptic variables.
+
 ## Remaining question
 
-The reviewed results above do not classify integer atomic directions of infinite rank. The explicit infinite-rank example has a noninteger coefficient after its leading coefficient is normalized to one; that check alone does not exclude every possible rescaling or every infinite orbit mixture. The positive target problem is more restrictive still and remains open.
+The reviewed results do not classify unrestricted integer atomic directions of infinite rank. The elliptic argument settles the displayed grid and its entire-kernel representation; other phase sets and aperiodic spectra remain outside it. The positive target problem is more restrictive still and remains open.
 
-The natural next arithmetic question is whether infinitely many orbit coefficients can enforce integral finite jets while preserving entire convergence. Any further result on that question must use additional arithmetic information; the real construction rules out a proof based only on the analytic and support properties listed above.
+The real construction rules out scalar determination based only on atomicity, chiral holomorphy, purity, and a thermal cap. The new arithmetic theorem explains precisely why its finite-jet integer interpolation cannot converge to a nonzero entire integer kernel.
 
 ## Verification
 
 [The independent review](review.md) checks the full sixfold construction, the infinite-rank argument, the all-\(M\) exact-gap family, and the complete integer finite-rank proof. [The source audit](source.md) records the precise arithmetic hypotheses and primary references. The review also preserves a separate hyperbolic-triangle construction, which is not needed for the elementary example.
+
+The stronger elliptic arithmetic theorem has its own [primary-source audit](elliptic-source.md) and [independent full-proof review](elliptic-review.md). The descent note records its separate group-theoretic and analytic review.
 
 The result is analytic. Exact symbolic checks support the orbit coefficients and low-order interpolation identities; the displayed arguments cover all degrees and all temperatures. No numerical modular residual or finite jet is substituted for full modular invariance.
