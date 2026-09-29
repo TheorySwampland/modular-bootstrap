@@ -40,8 +40,13 @@
 
 ### modular-bootstrap-kappa-bound
 
-* `Program`: 基于已完成的反例族，研究固定 κ 的可达范围与最优上界；不开展 Lean 形式化。
-* `Status`: 进行中（2026-09-22 23:27 核验，goal 为 active）。已得到完整／偶对称／Schur 逆的精确指数率、全 S/T 相对修补对偶、增长阶物理矩匹配与壳层障碍等阶段成果；最优 κ 与端点可达性仍未解决。包含 shaped 构造且接受其定量分析前提时，现有区间为 `(5√5−11)/2 ≤ κ* ≤ 0.411209376108679245…`；下端是上确界下界，不表示端点已实现。不引入该构造前提时，Lean 成果仍给出某个固定 `M > 100` 的正下界 `1/M`。见[结果报告](research/modular-bootstrap-kappa-bound/output/RESULT.md)及[研究状态](research/modular-bootstrap-kappa-bound/work/STATUS.md)。
+* `Program`: Atlas Batch 3.0；研究既有模修补机制的 κ 范围与限制。
+* `Status`: 已完成。阶段成果已在 `a8130c4` 收尾，最优 κ 尚未解决。见[结果报告](research/modular-bootstrap-kappa-bound/output/RESULT.md)；后续由 `modular-bootstrap-kappa-bound-2` 接续。
+
+### modular-bootstrap-kappa-bound-2
+
+* `Program`: Atlas Batch 3.1；研究 Theorem 2.2(i) 的最优存在范围，重点推进构造无关的 κ 上界。
+* `Status`: 启动材料已准备，待启动。见[研究入口](research/modular-bootstrap-kappa-bound-2/ENTRY.md)。
 
 ## Documentation
 
