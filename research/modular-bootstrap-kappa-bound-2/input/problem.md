@@ -8,7 +8,7 @@
 a=\frac{c-1}{12},\qquad \Delta=h+\bar h,\qquad J=h-\bar h,\qquad \widehat E=\Delta-a.
 \]
 
-这里 \(\widehat E\) 对应旧 unit 的 \(E\)；上游论文的圆柱能量另记 \(E_{\mathrm{cyl}}=\Delta-c/12=\widehat E-1/12\)。这些有限中心荷平移不能混用。
+圆柱能量另记 \(E_{\mathrm{cyl}}=\Delta-c/12=\widehat E-1/12\)。这些有限中心荷平移不能混用。
 
 对 \(q=e^{2\pi i\tau}\)，固定 Virasoro 特征标
 
@@ -32,7 +32,7 @@ Z(\tau,\bar\tau)=|\chi_0(\tau)|^2+\sum_\alpha d_\alpha\chi_{h_\alpha}(\tau)\over
 
 ## 优化目标
 
-对非空非真空谱，令 \(\Delta_1(Z)=\inf_\alpha\Delta_\alpha\)，取遍所有自旋，\(\widehat E_1=\Delta_1-a\)。局部有限性使实际谱的 gap 达到。研究 Theorem 2.2(i) 的最优存在范围；以下定义逐字保留上游主问题的公式：
+对非空非真空谱，令 \(\Delta_1(Z)=\inf_\alpha\Delta_\alpha\)，取遍所有自旋，\(\widehat E_1=\Delta_1-a\)。局部有限性使实际谱的 gap 达到。研究 Theorem 2.2(i) 的最优存在范围，定义
 
 \[
 \begin{aligned}
@@ -62,5 +62,3 @@ Z(\tau,\bar\tau)=|\chi_0(\tau)|^2+\sum_\alpha d_\alpha\chi_{h_\alpha}(\tau)\over
 * 不要求首个 primary 为 scalar、重数为一或保留已有 near-gap／BTZ entropy 公式。固定 \(\delta\) 的 part (ii) 是另一个量词问题。
 
 \(\kappa_*\) 是区间端点的上确界；\(\kappa=\kappa_*\) 本身是否存在同样覆盖所有充分大实数 a 的精确 gap 族，须单独区分。某一方法的适用上限不等于 \(\kappa_*\) 的普适上界。
-
-旧 unit 的“某个中心荷子列上 gap 至少为目标值”的优化量不用于定义本题。其结果只有在保留原假设并完成量词与精确等式的衔接后，才能作为这里的存在下界；对所有可容许谱成立的上界则仍可使用。
