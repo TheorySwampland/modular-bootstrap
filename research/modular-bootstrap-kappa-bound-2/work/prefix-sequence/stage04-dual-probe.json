@@ -1,0 +1,35 @@
+{
+  "precision_bits": 768,
+  "source_functional": "[0.139858292499681506361968534075133794005250485 +/- 3.55e-46]",
+  "probe_atom_count": 2304,
+  "strictly_positive_count": 76,
+  "positive_quarter_grid_count": 36,
+  "positive_off_grid_count": 40,
+  "representative": [
+    {
+      "kind": "quarter-grid",
+      "energy": "147/4",
+      "abs_spin": 19,
+      "cardy_scaled_generator": "[3.76525995497807004446564744712601223473537969e-15 +/- 3.07e-60]"
+    },
+    {
+      "kind": "off-quarter-grid",
+      "energy": "225/8",
+      "abs_spin": 0,
+      "cardy_scaled_generator": "[0.277183181920521079655941414866078297348174536 +/- 4.95e-46]"
+    }
+  ],
+  "conclusion": "This exact rational candidate functional has a positive source but also certified positive generators in the permitted strict tail. It is not a separating functional for the continuum; positive quarter-grid generators also invalidate it for the exact finite grid.",
+  "scope": "Failure of this candidate dual only. No positive primal extension and no continuum exclusion are inferred.",
+  "hash": {
+    "dual_probe.py": "12a4e47527031238c355eb970175685e233b5aca9d6f68a90a43c6e20f781d02",
+    "sequence.py": "f1b4b9c6277dcb1704221272fcf72d6361c29c09fd6f80e8791e044f0942184e",
+    "stage04-diagnostic.json": "62ca9bc9df3c39358b61a2fcce7500d3a82c23acf6c5b23901a3310656a0cdbb",
+    "stage04-sample.json": "93fad5488ee45e72cfe2e48cdd9d66dc833ba6830720b75ed692507c84104e77",
+    "stage03-prefix.csv": "735a45eb3b63632dfc694d64877c066027825b846e1079705df1a786d1a58fec",
+    "stage03-tail.csv": "2d485c971343fd104bd35e3715a034d6365597330b7b88916e7595956734a56d",
+    "stage03-certificate.json": "52ae7348eb7ca323e14c8d8d0a21629303f75377d3cc46f944786c726511a9a6",
+    "stage04-dual.csv": "5e4793a65f6b0468d3bdaa2af40a9e2b7d9ef985930d328c455c1f798fd3aad0",
+    "primal.py": "7a087a8cafc007efa5af74aa96ed5fa250ac498880a15791870682c650b64c74"
+  }
+}

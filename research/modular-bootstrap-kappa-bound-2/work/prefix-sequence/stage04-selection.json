@@ -1,0 +1,13 @@
+{
+  "pool_level": 4,
+  "pool_size": 225,
+  "unfitted_pool_size": 214,
+  "worst": {
+    "x": "5/64",
+    "y": "1",
+    "residual_interval": "[-5.477562093843359627872880661359811103049e+70 +/- 3.70e+30]",
+    "relative_interval": "[-7.541147445250602947659563104585408764841e-12 +/- 9.98e-53]",
+    "relative_absolute_log10_upper": -11.122562567760685
+  },
+  "normalized_inherited_residual": "[-2.378792361561223487677697527766253559252e-12 +/- 2.33e-52]"
+}

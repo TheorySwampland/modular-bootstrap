@@ -1,0 +1,13 @@
+{
+  "stage": 2,
+  "cutoff": 26,
+  "sample_count": 149,
+  "column_count": 16761,
+  "success": true,
+  "status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "precondition_coefficient_max": 9.993623925202035,
+  "elapsed_seconds": 20.098905582999578,
+  "active_count": 149,
+  "certified": true
+}
