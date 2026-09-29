@@ -1,0 +1,2 @@
+# Preserve certificate-bound CSV record endings.
+*.csv whitespace=cr-at-eol

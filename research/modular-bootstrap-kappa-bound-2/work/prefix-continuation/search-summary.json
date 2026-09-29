@@ -1,0 +1,19 @@
+{
+  "prefix_sha256": "562257e31058b1d913cfe99a70c7c5e57f639b8dbb2291aeb8d90b589899b3cf",
+  "strict_tail_cutoff": "24",
+  "sample_count": 147,
+  "column_count": 16571,
+  "precondition_coefficient_max": 6.360919856843766,
+  "trials": [
+    {
+      "method": "highs-ds",
+      "success": true,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "elapsed_seconds": 18.81726749999507,
+      "active_count": 147,
+      "certificate_passed": true
+    }
+  ],
+  "scope": "Finite-grid solver failure is not continuum infeasibility."
+}
