@@ -1,0 +1,14 @@
+{
+  "scope": "Conditional first-jet pin signal and bulk-only correction obstruction.",
+  "a": "30",
+  "gap": "6",
+  "thermal_s": "1/2",
+  "bulk_change_minimum_energy": "134",
+  "absolute_unit_pin_first_jet": "[3.155341144008311996768851066620429706785998499489574310e-15 +/- 1.84e-70]",
+  "pin_jet_relative_to_exp_2pi_a": "[4.329772621696316679684810484797182711531254614053454800e-97 +/- 4.90e-152]",
+  "gap_displacement_first_jet_derivative": "[1.929263433919917482815156221601904817642963858564935153e-14 +/- 1.92e-69]",
+  "two_bulk_thermal_cap_jet_bound": "[5.337777973018434505863054035759028538392212034585137065e-16 +/- 4.71e-71]",
+  "pin_signal_proved_larger_than_bulk_bound": true,
+  "precision_bits": 512,
+  "script_sha256": "36e4c4f847d1a9c720037ab86a5e46620e7d0c084e1a5472310ef2768400c650"
+}

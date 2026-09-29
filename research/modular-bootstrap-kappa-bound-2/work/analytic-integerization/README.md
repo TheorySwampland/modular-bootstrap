@@ -1,0 +1,13 @@
+# Analytic integerization assessment
+
+The useful constructive result is an [explicit infinite-band linear response](band-lift.md). A weighted summable coefficient array can be implemented by real energy shifts of a specified positive integer reservoir, with an exact thermal movement cost and a finite bound on the integer ceiling overhead. The reservoir may have divergent hotter thermal sums, so the result accommodates the one-cap hierarchy's freedom to let hot mass escape.
+
+This does not yet produce a nonlinear all-stage construction. The direct lift of an ordinary weight-rounding error has a logarithmic singularity at the cold boundary and fails the response's coefficient condition. Correcting only crossing allows an S-invariant addition to the lift; constructing that addition with the required coefficient budget, and preserving a suitable class after nonlinear energy shifts, are the specific unresolved steps. The saved finite real-weight LP candidates do not supply these premises.
+
+The accompanying [rounding estimate](rounding.md) supplies structured input for such a correction: spinwise unit-mass barycenter rounding preserves the thermal cap and has an explicit quadratic analytic error, with exact central-moment formulas. Its fixed-seed obstruction concerns primary-transform approximation only. An integer limit can differ from a real seed by a nonzero modular contribution, so that obstruction does not exclude crossing-only correction.
+
+The [analytic obstruction](obstruction.md) rules out a generic substitute: a common thermal extension bound prevents uniformly bounded exact correction of an unrestricted analytic residual ball, even if equality is requested on a smaller domain and the candidate changes with the target. Its bad analytic targets eventually leave the thermally bounded physical residual family. Thus it supplies no exclusion of the actual rounding residuals and no κ bound.
+
+The [gap calculation](gap-sensitivity.md) isolates the unit-pin signal and a restricted bulk-only correction threshold. At \(a=30,b=6\), its first thermal crossing jet is about \(3.15534\times10^{-15}\), or \(4.32977\times10^{-97}\) relative to \(e^{2\pi a}\). With the \(s=1/2\) cap from anchor \(t=2\), modifying only energies at or above 134 cannot cancel this jet. The [Arb certificate](gap-signal.json) checks that conditional comparison.
+
+The [independent review](review.md) records the proof checks and distinguishes primary-transform, crossing-only, linear-response, and nonlinear-construction claims. None of these results supplies every-accuracy integer feasibility at fixed \(a\), and the known existence interval is unchanged.
