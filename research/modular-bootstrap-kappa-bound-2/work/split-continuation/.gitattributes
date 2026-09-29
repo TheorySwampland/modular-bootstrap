@@ -1,0 +1,2 @@
+# Preserve the certified CSV bytes and their standard CRLF record terminators.
+split-center.csv whitespace=cr-at-eol
