@@ -1,0 +1,11 @@
+{
+  "success": false,
+  "message": "(HiGHS Status 0: Not Set)",
+  "tail_cutoff": "24",
+  "prefix_kind": "old-low",
+  "prefix_row_count": 7,
+  "sample_count": 146,
+  "column_count": 16571,
+  "precondition_coefficient_max": 2.3991561938850037,
+  "elapsed_seconds": 15.163993082998786
+}

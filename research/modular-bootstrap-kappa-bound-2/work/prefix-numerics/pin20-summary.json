@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "tail_cutoff": "20",
+  "prefix_kind": "pin",
+  "prefix_row_count": 1,
+  "sample_count": 146,
+  "column_count": 16935,
+  "precondition_coefficient_max": 19.567550814288435,
+  "elapsed_seconds": 15.651663124997867,
+  "active_count": 146,
+  "positive_real_tail_certified": true,
+  "certificate_sha256": "519703bf251f4996950c2eca2ca044834d75139c79f9cb4aaef92b3af53c8860"
+}

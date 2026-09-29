@@ -1,0 +1,11 @@
+{
+  "success": false,
+  "message": "The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Infeasible)",
+  "tail_cutoff": "25",
+  "prefix_kind": "old-low",
+  "prefix_row_count": 10,
+  "sample_count": 146,
+  "column_count": 16470,
+  "precondition_coefficient_max": 8.9136281881984,
+  "elapsed_seconds": 15.680458332994021
+}

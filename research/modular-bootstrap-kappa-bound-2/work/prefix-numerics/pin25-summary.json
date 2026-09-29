@@ -1,0 +1,11 @@
+{
+  "success": false,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "tail_cutoff": "25",
+  "prefix_kind": "pin",
+  "prefix_row_count": 1,
+  "sample_count": 146,
+  "column_count": 16470,
+  "precondition_coefficient_max": 5.491354721480254,
+  "elapsed_seconds": 15.260484790996998
+}
