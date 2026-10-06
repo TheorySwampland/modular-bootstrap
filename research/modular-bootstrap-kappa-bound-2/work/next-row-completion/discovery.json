@@ -1,0 +1,376 @@
+{
+  "stop": "time budget",
+  "precision_bits": 768,
+  "capacity_from_6007_baseline": "[0.00363986763061841605778600915884939391559843843 +/- 2.63e-48]",
+  "mixing_fraction": "[0.990000000000000000000000000000000000000000000 +/- 3e-50]",
+  "active_columns": 449,
+  "pivot_history": [
+    {
+      "pivot": 1,
+      "remaining_deficit_fraction": 0.00042461144770837615,
+      "edge_gain": 0.00042461144770837615,
+      "reduced_cost": 0.00042461144770837615,
+      "feasible_step": 1.0,
+      "elapsed_seconds": 23.423873624997213
+    },
+    {
+      "pivot": 6,
+      "remaining_deficit_fraction": 0.0010251158154277527,
+      "edge_gain": 9.851876671932622e-05,
+      "reduced_cost": 9.851876671932622e-05,
+      "feasible_step": 1.0,
+      "elapsed_seconds": 24.188149707988487
+    },
+    {
+      "pivot": 11,
+      "remaining_deficit_fraction": 0.0012875698686016775,
+      "edge_gain": 3.2540888410746936e-05,
+      "reduced_cost": 3.2540888410746936e-05,
+      "feasible_step": 1.0,
+      "elapsed_seconds": 25.299489666998852
+    },
+    {
+      "pivot": 16,
+      "remaining_deficit_fraction": 0.0013377375553716468,
+      "edge_gain": 5.737685726548049e-06,
+      "reduced_cost": 5.737685726548049e-06,
+      "feasible_step": 1.0,
+      "elapsed_seconds": 26.08514304200071
+    },
+    {
+      "pivot": 21,
+      "remaining_deficit_fraction": 0.0013456089993954877,
+      "edge_gain": 5.696848894547041e-07,
+      "reduced_cost": 1.4460910333657812e-06,
+      "feasible_step": 0.39394815147201406,
+      "elapsed_seconds": 34.87536533299135
+    },
+    {
+      "pivot": 26,
+      "remaining_deficit_fraction": 0.001364834003182485,
+      "edge_gain": 6.258384539851646e-06,
+      "reduced_cost": 1.4691233568402733e-05,
+      "feasible_step": 0.42599448921102906,
+      "elapsed_seconds": 36.588244667000254
+    },
+    {
+      "pivot": 31,
+      "remaining_deficit_fraction": 0.0013832154336959088,
+      "edge_gain": 3.368201195485698e-07,
+      "reduced_cost": 4.00172295462415e-07,
+      "feasible_step": 0.8416877514205743,
+      "elapsed_seconds": 37.97993545798818
+    },
+    {
+      "pivot": 36,
+      "remaining_deficit_fraction": 0.001386656434601393,
+      "edge_gain": 2.948318684736935e-07,
+      "reduced_cost": 4.11757585879323e-06,
+      "feasible_step": 0.07160326332399426,
+      "elapsed_seconds": 46.06877999998687
+    },
+    {
+      "pivot": 41,
+      "remaining_deficit_fraction": 0.0014263464124696246,
+      "edge_gain": 1.1555085453857281e-05,
+      "reduced_cost": 4.076595677220529e-05,
+      "feasible_step": 0.2834493869094144,
+      "elapsed_seconds": 47.796078791987384
+    },
+    {
+      "pivot": 46,
+      "remaining_deficit_fraction": 0.001465014115582875,
+      "edge_gain": 8.440982058755674e-06,
+      "reduced_cost": 1.649419474380875e-05,
+      "feasible_step": 0.5117547227896091,
+      "elapsed_seconds": 49.22672274999786
+    },
+    {
+      "pivot": 51,
+      "remaining_deficit_fraction": 0.0015440262649215565,
+      "edge_gain": 1.7017353979656787e-06,
+      "reduced_cost": 1.7017353979656787e-06,
+      "feasible_step": 1.0,
+      "elapsed_seconds": 57.85820491699269
+    },
+    {
+      "pivot": 56,
+      "remaining_deficit_fraction": 0.0016897376971415667,
+      "edge_gain": 5.6125758510593855e-05,
+      "reduced_cost": 8.838218299421866e-05,
+      "feasible_step": 0.6350347616358968,
+      "elapsed_seconds": 59.61080629199569
+    },
+    {
+      "pivot": 61,
+      "remaining_deficit_fraction": 0.001797104552420742,
+      "edge_gain": 7.558161214721332e-06,
+      "reduced_cost": 1.580635264873646e-05,
+      "feasible_step": 0.47817237680860686,
+      "elapsed_seconds": 61.36784558299405
+    },
+    {
+      "pivot": 66,
+      "remaining_deficit_fraction": 0.0018141115330083091,
+      "edge_gain": 5.381253120185329e-07,
+      "reduced_cost": 5.381253120185329e-07,
+      "feasible_step": 1.0,
+      "elapsed_seconds": 69.99741033298778
+    },
+    {
+      "pivot": 71,
+      "remaining_deficit_fraction": 0.0018176494620536997,
+      "edge_gain": 3.125074436697851e-07,
+      "reduced_cost": 1.1071740435378699e-06,
+      "feasible_step": 0.2822568371194804,
+      "elapsed_seconds": 71.77244616700045
+    },
+    {
+      "pivot": 76,
+      "remaining_deficit_fraction": 0.001822738677648377,
+      "edge_gain": 3.950542804484785e-07,
+      "reduced_cost": 1.0290336555801498e-06,
+      "feasible_step": 0.38390802701759474,
+      "elapsed_seconds": 73.2230438330007
+    },
+    {
+      "pivot": 81,
+      "remaining_deficit_fraction": 0.002210831484437289,
+      "edge_gain": 3.904713871108589e-05,
+      "reduced_cost": 3.904713871108589e-05,
+      "feasible_step": 1.0,
+      "elapsed_seconds": 81.53509233299701
+    },
+    {
+      "pivot": 86,
+      "remaining_deficit_fraction": 0.002385807850421774,
+      "edge_gain": 1.315012512441228e-05,
+      "reduced_cost": 2.3626807172281397e-05,
+      "feasible_step": 0.5565764780879832,
+      "elapsed_seconds": 83.33135962499364
+    },
+    {
+      "pivot": 91,
+      "remaining_deficit_fraction": 0.0025087136643966914,
+      "edge_gain": 2.3503326110266326e-05,
+      "reduced_cost": 2.5092353511442182e-05,
+      "feasible_step": 0.9366728433643637,
+      "elapsed_seconds": 85.10697479199735
+    },
+    {
+      "pivot": 96,
+      "remaining_deficit_fraction": 0.0025214745653187928,
+      "edge_gain": 2.920675958664135e-06,
+      "reduced_cost": 4.9459123132647e-06,
+      "feasible_step": 0.5905231984867629,
+      "elapsed_seconds": 86.87257662499906
+    },
+    {
+      "pivot": 101,
+      "remaining_deficit_fraction": 0.002551558157992252,
+      "edge_gain": 9.470724718052186e-06,
+      "reduced_cost": 1.981284860936841e-05,
+      "feasible_step": 0.4780092406083393,
+      "elapsed_seconds": 95.98980599999777
+    },
+    {
+      "pivot": 106,
+      "remaining_deficit_fraction": 0.0026385652842310526,
+      "edge_gain": 6.170215736740258e-05,
+      "reduced_cost": 6.170215736740258e-05,
+      "feasible_step": 1.0,
+      "elapsed_seconds": 96.8086400829925
+    },
+    {
+      "pivot": 111,
+      "remaining_deficit_fraction": 0.0027199247251169806,
+      "edge_gain": 4.2388376736197666e-05,
+      "reduced_cost": 9.897827912485787e-05,
+      "feasible_step": 0.42825938287658155,
+      "elapsed_seconds": 98.28960991698841
+    },
+    {
+      "pivot": 116,
+      "remaining_deficit_fraction": 0.002755168528720038,
+      "edge_gain": 2.7404025434218233e-06,
+      "reduced_cost": 0.00048274842178918894,
+      "feasible_step": 0.005676668052616706,
+      "elapsed_seconds": 106.91664054199646
+    },
+    {
+      "pivot": 121,
+      "remaining_deficit_fraction": 0.0029006105644927747,
+      "edge_gain": 2.0835980847103373e-05,
+      "reduced_cost": 2.0835980847103373e-05,
+      "feasible_step": 1.0,
+      "elapsed_seconds": 108.38868962498964
+    },
+    {
+      "pivot": 126,
+      "remaining_deficit_fraction": 0.0031111416265849636,
+      "edge_gain": 8.087763246404878e-05,
+      "reduced_cost": 8.087763246404878e-05,
+      "feasible_step": 1.0,
+      "elapsed_seconds": 109.87584070798766
+    },
+    {
+      "pivot": 131,
+      "remaining_deficit_fraction": 0.0031934666079209,
+      "edge_gain": 6.050191824056377e-06,
+      "reduced_cost": 7.87807583319745e-06,
+      "feasible_step": 0.7679783683423627,
+      "elapsed_seconds": 118.94720312498976
+    },
+    {
+      "pivot": 136,
+      "remaining_deficit_fraction": 0.003208955362562465,
+      "edge_gain": 3.900386737587464e-06,
+      "reduced_cost": 4.9662815526510424e-06,
+      "feasible_step": 0.785373663622717,
+      "elapsed_seconds": 120.09247054198931
+    },
+    {
+      "pivot": 141,
+      "remaining_deficit_fraction": 0.0032123122758973667,
+      "edge_gain": 2.930160232380276e-07,
+      "reduced_cost": 6.212851434364678e-07,
+      "feasible_step": 0.4716288910713206,
+      "elapsed_seconds": 121.55972733299132
+    },
+    {
+      "pivot": 146,
+      "remaining_deficit_fraction": 0.0032157556831025943,
+      "edge_gain": 1.410377635199383e-07,
+      "reduced_cost": 1.8991332549520537e-07,
+      "feasible_step": 0.7426427985091493,
+      "elapsed_seconds": 129.9084412499942
+    },
+    {
+      "pivot": 151,
+      "remaining_deficit_fraction": 0.003216001545119073,
+      "edge_gain": 2.4410936819270373e-09,
+      "reduced_cost": 3.655572430420649e-08,
+      "feasible_step": 0.06677733045618081,
+      "elapsed_seconds": 130.7292935000005
+    },
+    {
+      "pivot": 156,
+      "remaining_deficit_fraction": 0.0032424135208029546,
+      "edge_gain": 8.850858424621998e-06,
+      "reduced_cost": 6.5900811392398764e-06,
+      "feasible_step": 1.3430575796587063,
+      "elapsed_seconds": 132.52351583298878
+    },
+    {
+      "pivot": 161,
+      "remaining_deficit_fraction": 0.003254035669445323,
+      "edge_gain": 1.1947398717868005e-06,
+      "reduced_cost": 3.0191164360794346e-05,
+      "feasible_step": 0.03957250066639584,
+      "elapsed_seconds": 141.4600819999905
+    },
+    {
+      "pivot": 166,
+      "remaining_deficit_fraction": 0.003303319977300324,
+      "edge_gain": 9.69248826003963e-07,
+      "reduced_cost": 9.69248826003963e-07,
+      "feasible_step": 1.0,
+      "elapsed_seconds": 142.6041033329966
+    },
+    {
+      "pivot": 171,
+      "remaining_deficit_fraction": 0.0033232072204093023,
+      "edge_gain": 4.875709393798611e-06,
+      "reduced_cost": 4.875709393798611e-06,
+      "feasible_step": 1.0,
+      "elapsed_seconds": 144.0390550000011
+    },
+    {
+      "pivot": 176,
+      "remaining_deficit_fraction": 0.0033234092371627042,
+      "edge_gain": 3.1363173164285455e-08,
+      "reduced_cost": 7.089765290626135e-07,
+      "feasible_step": 0.04423725169823725,
+      "elapsed_seconds": 145.14960179199988
+    },
+    {
+      "pivot": 181,
+      "remaining_deficit_fraction": 0.003399800116765284,
+      "edge_gain": 8.112957506524844e-06,
+      "reduced_cost": 1.7813977698087465e-05,
+      "feasible_step": 0.4554264995737512,
+      "elapsed_seconds": 153.89655633299844
+    },
+    {
+      "pivot": 186,
+      "remaining_deficit_fraction": 0.0034498344115168776,
+      "edge_gain": 2.3770061832388514e-06,
+      "reduced_cost": 6.543602619231236e-05,
+      "feasible_step": 0.03632564997533591,
+      "elapsed_seconds": 155.37346324999817
+    },
+    {
+      "pivot": 191,
+      "remaining_deficit_fraction": 0.0035260068616161885,
+      "edge_gain": 5.858255084486648e-06,
+      "reduced_cost": 4.719636031138241e-05,
+      "feasible_step": 0.12412514536791103,
+      "elapsed_seconds": 157.20090120799432
+    },
+    {
+      "pivot": 196,
+      "remaining_deficit_fraction": 0.003626379335761812,
+      "edge_gain": 1.4769130711146165e-05,
+      "reduced_cost": 8.994173664240312e-06,
+      "feasible_step": 1.6420775562591532,
+      "elapsed_seconds": 166.5297499169974
+    },
+    {
+      "pivot": 201,
+      "remaining_deficit_fraction": 0.0036390421338052675,
+      "edge_gain": 4.237840550159504e-07,
+      "reduced_cost": 7.81769330975085e-07,
+      "feasible_step": 0.5420832440272033,
+      "elapsed_seconds": 167.39713183300046
+    },
+    {
+      "pivot": 206,
+      "remaining_deficit_fraction": 0.003639867384712689,
+      "edge_gain": 8.445940700853618e-11,
+      "reduced_cost": 8.445940700853618e-11,
+      "feasible_step": 1.0,
+      "elapsed_seconds": 167.59180166698934
+    },
+    {
+      "pivot": 211,
+      "remaining_deficit_fraction": 0.0036398676109586935,
+      "edge_gain": 1.1411423427991337e-11,
+      "reduced_cost": 1.1411423427991337e-11,
+      "feasible_step": 1.0,
+      "elapsed_seconds": 175.41488958300033
+    },
+    {
+      "pivot": 216,
+      "remaining_deficit_fraction": 0.0036398676264959885,
+      "edge_gain": 1.167092553677258e-12,
+      "reduced_cost": 1.167092553677258e-12,
+      "feasible_step": 1.0,
+      "elapsed_seconds": 175.60556737499428
+    },
+    {
+      "pivot": 221,
+      "remaining_deficit_fraction": 0.0036398676293881616,
+      "edge_gain": 3.6771968748484806e-13,
+      "reduced_cost": 3.6771968748484806e-13,
+      "feasible_step": 1.0,
+      "elapsed_seconds": 175.7955427919951
+    }
+  ],
+  "elapsed_seconds": 183.4969695829932,
+  "scope": "Discovery only. Midpoint tableau and heuristic pricing do not certify LP optimality or exact feasibility.",
+  "hash": {
+    "gain.py": "1630f4d39b3ff2636257dd019898d481d62a4b029eb6aac851372f71285aa45f",
+    "active.csv": "343a7e96b66ea170a1d5c5ea934e779997a78586d8e176a6c302a75c48899324",
+    "../continuum-capacity/partial-certificate.json": "d731aba48c6ad1a59e5a36cd5f10c67b5bb5741f00ab597fbece077d3cbfa312"
+  }
+}

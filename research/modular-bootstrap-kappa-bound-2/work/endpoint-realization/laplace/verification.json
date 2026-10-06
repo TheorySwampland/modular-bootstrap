@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "precision_digit": 100,
+  "loop": "Based at r=.8, then .2+i, one circle of radius .2 around i, and return; RL flips, Rb does not.",
+  "example": [
+    {
+      "example": 0,
+      "atom_count": 1,
+      "trace_identity_relative_error": "8.92958899439e-103",
+      "monodromy_absolute_error": "1.09875802079e-103",
+      "finite_inversion_identity_error": "5.66580761467e-103",
+      "320_term_reconstruction_error": "4.68167984282e-97"
+    },
+    {
+      "example": 1,
+      "atom_count": 3,
+      "trace_identity_relative_error": "6.39261286952e-102",
+      "monodromy_absolute_error": "0.0",
+      "finite_inversion_identity_error": "4.76244746368e-102",
+      "320_term_reconstruction_error": "6.24228276406e-97"
+    },
+    {
+      "example": 2,
+      "atom_count": 2,
+      "trace_identity_relative_error": "0.0",
+      "monodromy_absolute_error": "0.0",
+      "finite_inversion_identity_error": "0.0",
+      "320_term_reconstruction_error": "0.0"
+    }
+  ],
+  "scope": "Audits exact formula and branch tracking on atomic signed examples. The entire-transform nullspace theorem is proved analytically in REPORT.md."
+}
