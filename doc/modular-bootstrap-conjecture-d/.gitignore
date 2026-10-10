@@ -1,25 +1,29 @@
-.venv/
-__pycache__/
-blueprint/src/.aux/
-blueprint/src/*.aux
-blueprint/src/*.log
+# Build output
 blueprint/src/*.out
-blueprint/src/*.toc
-blueprint/src/*.paux
+output/pdf/*.pdf
+work/build-smoke-zh/
+work/build-smoke/
+
+# LaTeX output
+blueprint/src/*.aux
 blueprint/src/*.bbl
-blueprint/src/*.blg
 blueprint/src/*.bcf
-blueprint/src/*.run.xml
+blueprint/src/*.blg
 blueprint/src/*.fdb_latexmk
 blueprint/src/*.fls
+blueprint/src/*.run.xml
 blueprint/src/*.synctex.gz
-blueprint/web/
-blueprint/print/
-output/pdf/*.pdf
+blueprint/src/*.toc
 output/pdf/*.synctex.gz
-work/render/
-work/build-smoke/
-work/build-smoke-zh/
-work/browser-*/
-work/*-dom.html
+
+# Temporary file
+blueprint/src/*.log
 work/*.log
+
+# Project artifact
+blueprint/print/
+blueprint/src/*.paux
+blueprint/web/
+work/*-dom.html
+work/browser-*/
+work/render/
