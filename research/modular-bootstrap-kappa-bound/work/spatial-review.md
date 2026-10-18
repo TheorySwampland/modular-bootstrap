@@ -1,6 +1,6 @@
 # Independent spatial review
 
-Date: 2026-09-22. Reviewed the complete current [spatial construction note](spatial-construction.md), including its adjacent-window extension, against the [sharp window theorem](../output/inverse-rate.md), its [independent review](inverse-review.md), the inherited [round-11 exterior estimate](../input/source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/inputs/kappa_round12/inputs/kappa_round11/analysis.md), and the [round-13 critical comparison](../input/source/round-19/inputs/round13/analysis.md). A second independent review checked the adjacent-window and signed-moment arguments.
+Date: 2026-09-22. Reviewed the complete current [spatial construction note](spatial-construction.md), including its adjacent-window extension, against the [sharp window theorem](../output/inverse-rate.md), its [independent review](inverse-review.md), the inherited [round-11 exterior estimate](../input/source/round-11/analysis.md), and the [round-13 critical comparison](../input/source/round-13/analysis.md). A second independent review checked the adjacent-window and signed-moment arguments.
 
 The exact shell criterion, source-energy transfer, remote-tail estimate, and full nonnegative-shell obstruction pass review under their listed canonical operator premises. The obstruction applies uniformly to profiles depending arbitrarily on a. It is restricted to compact seeds and the specified pointwise shell reserve; it gives neither a universal κ bound nor an obstruction to signed shell control.
 

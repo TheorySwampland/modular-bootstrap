@@ -70,15 +70,15 @@ k(L)=\left\lceil6\sqrt{a(L+2)}\right\rceil,
 
 | 材料 | 作用 |
 | --- | --- |
-| [第 11 轮](source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/inputs/kappa_round12/inputs/kappa_round11/analysis.md) | 改变保护区域、重建逆与 anchor，黄金比例充分端点的来源 |
-| [第 13 轮](source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/analysis.md) | 最佳明确可行值、有限参数链与临界正性估计 |
-| [第 16 轮](source/round-17/inputs/kappa_round16/analysis.md)、[第 17 轮](source/round-17/analysis.md)、[第 18 轮](source/round-18/analysis.md) | scalar、Schur 与全自旋逆的结构及必要成本 |
+| [第 11 轮](source/round-11/analysis.md) | 改变保护区域、重建逆与 anchor，黄金比例充分端点的来源 |
+| [第 13 轮](source/round-13/analysis.md) | 最佳明确可行值、有限参数链与临界正性估计 |
+| [第 16 轮](source/round-16/analysis.md)、[第 17 轮](source/round-17/analysis.md)、[第 18 轮](source/round-18/analysis.md) | scalar、Schur 与全自旋逆的结构及必要成本 |
 | [构造比较](source/comparison/comparison.md) | 无 Θ、半开 cell 与精确首标量 |
 | [第 19 轮](source/round-19/analysis.md) | 后续短 cell 的完整修补与矩次数改进 |
 
 ## 原始推导索引
 
-第 17 轮包递归保留了第 5–16 轮及其程序和证书，目录关系保持原样；外层包名作了便于阅读的整理。第 1–4、18、19 轮及构造比较另列。
+上游第 17 轮包递归保留了第 5–16 轮及其程序和证书；本地已展平为同级的 `source/round-05/` 至 `source/round-16/`，见 [布局说明](source-layout.md)。外层包名作了便于阅读的整理。第 1–4、18、19 轮及构造比较另列。
 
 | 轮次 | 推导 | 主要报告内容 |
 | --- | --- | --- |
@@ -86,18 +86,18 @@ k(L)=\left\lceil6\sqrt{a(L+2)}\right\rceil,
 | 2 | [原始分析](source/round-02/kappa_analysis.md) | 负质量估计与辅助参数 |
 | 3 | [原始分析](source/round-03/analysis.md) | 全空间逆和 anchor 的定量改进 |
 | 4 | [原始分析](source/round-04/analysis.md) | 修补预算与充分条件 |
-| 5 | [原始分析](source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/inputs/kappa_round12/inputs/kappa_round11/inputs/kappa_round10/inputs/kappa_round9/inputs/kappa_round8/inputs/round7/inputs/round6/inputs/round5/analysis.md) | 延迟初始 cutoff |
-| 6 | [原始分析](source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/inputs/kappa_round12/inputs/kappa_round11/inputs/kappa_round10/inputs/kappa_round9/inputs/kappa_round8/inputs/round7/inputs/round6/analysis.md) | 初始阶段参数与可行范围 |
-| 7 | [原始分析](source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/inputs/kappa_round12/inputs/kappa_round11/inputs/kappa_round10/inputs/kappa_round9/inputs/kappa_round8/inputs/round7/analysis.md) | 初始行的低阶矩匹配 |
-| 8 | [原始分析](source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/inputs/kappa_round12/inputs/kappa_round11/inputs/kappa_round10/inputs/kappa_round9/inputs/kappa_round8/analysis.md) | 初始修补估计 |
-| 9 | [原始分析](source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/inputs/kappa_round12/inputs/kappa_round11/inputs/kappa_round10/inputs/kappa_round9/analysis.md) | 保留多项式前因子 |
-| 10 | [原始分析](source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/inputs/kappa_round12/inputs/kappa_round11/inputs/kappa_round10/analysis.md) | 目标依赖的重建与加权修补 |
-| 11 | [原始分析](source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/inputs/kappa_round12/inputs/kappa_round11/analysis.md) | 等真空指数保护区及黄金比例端点 |
-| 12 | [原始分析](source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/inputs/kappa_round12/analysis.md) | 逼近既有端点的有限参数 |
-| 13 | [原始分析](source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/analysis.md) | 临界正性及最佳明确可行值 |
-| 14 | [原始分析](source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/analysis.md) | scalar kernel 的 Mellin 结构 |
-| 15 | [原始分析](source/round-17/inputs/kappa_round16/inputs/kappa_round15/analysis.md) | Hankel、负本征函数及 Schur 分解 |
-| 16 | [原始分析](source/round-17/inputs/kappa_round16/analysis.md) | scalar inverse 的 √B 对数增长 |
+| 5 | [原始分析](source/round-05/analysis.md) | 延迟初始 cutoff |
+| 6 | [原始分析](source/round-06/analysis.md) | 初始阶段参数与可行范围 |
+| 7 | [原始分析](source/round-07/analysis.md) | 初始行的低阶矩匹配 |
+| 8 | [原始分析](source/round-08/analysis.md) | 初始修补估计 |
+| 9 | [原始分析](source/round-09/analysis.md) | 保留多项式前因子 |
+| 10 | [原始分析](source/round-10/analysis.md) | 目标依赖的重建与加权修补 |
+| 11 | [原始分析](source/round-11/analysis.md) | 等真空指数保护区及黄金比例端点 |
+| 12 | [原始分析](source/round-12/analysis.md) | 逼近既有端点的有限参数 |
+| 13 | [原始分析](source/round-13/analysis.md) | 临界正性及最佳明确可行值 |
+| 14 | [原始分析](source/round-14/analysis.md) | scalar kernel 的 Mellin 结构 |
+| 15 | [原始分析](source/round-15/analysis.md) | Hankel、负本征函数及 Schur 分解 |
+| 16 | [原始分析](source/round-16/analysis.md) | scalar inverse 的 √B 对数增长 |
 | 17 | [原始分析](source/round-17/analysis.md) | cuspidal Gram 项与 scalar range leakage |
 | 18 | [原始分析](source/round-18/analysis.md) | 全自旋逆的线性指数成本 |
 | 19 | [原始分析](source/round-19/analysis.md) | 后续短 cell 的平方根矩次数 |

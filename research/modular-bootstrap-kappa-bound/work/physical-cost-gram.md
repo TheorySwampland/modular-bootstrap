@@ -218,7 +218,7 @@ Let \(q^{(1)}_{a,J}\) be the exact denominator-one ordinary vacuum numerator, an
 
 For the scalar row the lower limit is understood as the ordinary improper integral at zero. Let \(W_{N,a}^{(1)}\) be its dual norm with the same shell denominator as W, and let \(b_i^{(1)}=\mathcal L_a^{(1)}(f_i)\).
 
-The exact source in (18) has the elementary positive formula from [round 11, §6](../input/source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/inputs/kappa_round12/inputs/kappa_round11/analysis.md),
+The exact source in (18) has the elementary positive formula from [round 11, §6](../input/source/round-11/analysis.md),
 
 \[
 q^{(1)}_{a,J}(E)=2\mathfrak d_a(E+J)\mathfrak d_a(E-J),

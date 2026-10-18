@@ -25,7 +25,7 @@ A_a=\pi(\sqrt a+\sqrt{a-2}),\qquad
 
 The reciprocal formula for \(A_a'\) avoids subtracting nearby square roots. It gives \(A_aA_a'=2\pi^2\) and \(A_a+A_a'=2\pi\sqrt a\) exactly.
 
-Equation (1) is the explicit numerator formula in [round 13, equation (2.1)](../input/source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/analysis.md), and its hyperbolic-product version appears in [round 11, §6](../input/source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/inputs/kappa_round12/inputs/kappa_round11/analysis.md). The four vacuum seeds \((-a,0),(1-a,1),(1-a,-1),(2-a,0)\) have signs \(+,-,-,+\). Their denominator-one chiral products factor into the two differences in (1); the common kernel coefficient is two. The mixed terms are the two separate null subtractions, not an extra degeneracy.
+Equation (1) is the explicit numerator formula in [round 13, equation (2.1)](../input/source/round-13/analysis.md), and its hyperbolic-product version appears in [round 11, §6](../input/source/round-11/analysis.md). The four vacuum seeds \((-a,0),(1-a,1),(1-a,-1),(2-a,0)\) have signs \(+,-,-,+\). Their denominator-one chiral products factor into the two differences in (1); the common kernel coefficient is two. The mixed terms are the two separate null subtractions, not an extra degeneracy.
 
 This q is a numerator with respect to the reference measure:
 

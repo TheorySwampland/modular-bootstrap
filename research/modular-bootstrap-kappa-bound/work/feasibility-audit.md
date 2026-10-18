@@ -4,8 +4,8 @@ This audit reads the unit's [entry](../ENTRY.md) and [problem statement](../inpu
 
 ## Source
 
-* [Round 11](../input/source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/inputs/kappa_round12/inputs/kappa_round11/analysis.md), particularly §2–5 for the changed compression and anchor, §7–9 for the complete error and tail, and §10 for the golden optimization.
-* [Round 13](../input/source/round-19/inputs/round13/analysis.md), particularly (3.3), (4.5), (5.2), and §6–7. This is the preserved round-13 copy supplied by round 19.
+* [Round 11](../input/source/round-11/analysis.md), particularly §2–5 for the changed compression and anchor, §7–9 for the complete error and tail, and §10 for the golden optimization.
+* [Round 13](../input/source/round-13/analysis.md), particularly (3.3), (4.5), (5.2), and §6–7. This is the preserved round-13 copy supplied by round 19.
 * [No-lattice and half-open comparison](../input/source/comparison/comparison.md), particularly §2–6.
 * [Lean-2 statement](../../modular-bootstrap-conjecture-d-lean-2/input/statement.md), [Contract.lean](../../modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Contract.lean), [foundation](../../modular-bootstrap-conjecture-d-lean-2/input/foundation.md), and [half-open supplement](../../modular-bootstrap-conjecture-d-lean-2/input/source/repair/half-open-cells.md). The last Git change to the inspected `Contract.lean` is `292a8a58b1942d7a0dc9cc4dd31f7ec5bea79808`.
 

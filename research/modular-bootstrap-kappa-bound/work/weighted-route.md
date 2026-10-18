@@ -4,7 +4,7 @@
 
 ## 来源与适用范围
 
-主要输入是 [第 10 轮](../input/source/round-19/inputs/round10/analysis.md)、[第 11 轮](../input/source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/inputs/kappa_round12/inputs/kappa_round11/analysis.md)、[第 12 轮](../input/source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/inputs/kappa_round12/analysis.md)和[第 18 轮](../input/source/round-18/analysis.md)。它们的 canonical completion、全自旋核界、正 Gram 压缩及阈值和 anchor 恒等式仍是明确的分析依赖。
+主要输入是 [第 10 轮](../input/source/round-10/analysis.md)、[第 11 轮](../input/source/round-11/analysis.md)、[第 12 轮](../input/source/round-12/analysis.md)和[第 18 轮](../input/source/round-18/analysis.md)。它们的 canonical completion、全自旋核界、正 Gram 压缩及阈值和 anchor 恒等式仍是明确的分析依赖。
 
 写
 

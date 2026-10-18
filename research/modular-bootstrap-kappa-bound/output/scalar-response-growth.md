@@ -21,7 +21,7 @@ P_C=\begin{pmatrix}B_C&K_C\\K_C^*&D_C\end{pmatrix}.
 \]
 The notation \(B_C\) here means the corrected scalar compression. It is neither the full rank-removed operator \(P_C-12|g_C\rangle\langle g_C|\) nor an uncorrected cosine kernel.
 
-The additional inherited scalar premise is precisely [round 16, statement (0.1), Section 1 and equation (2.1)](../input/source/round-17/inputs/kappa_round16/analysis.md): on \(L^2((0,\infty),dE/E)\), the actual corrected scalar kernel has a bounded selfadjoint unitary realization \(\mathsf K\), and
+The additional inherited scalar premise is precisely [round 16, statement (0.1), Section 1 and equation (2.1)](../input/source/round-16/analysis.md): on \(L^2((0,\infty),dE/E)\), the actual corrected scalar kernel has a bounded selfadjoint unitary realization \(\mathsf K\), and
 \[
 B_C=I+\chi_C\mathsf K\chi_C,
 \qquad \chi_C=\mathbf1_{(0,C]}.

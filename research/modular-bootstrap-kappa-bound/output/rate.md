@@ -4,7 +4,7 @@
 
 Use the [problem's conventions](../input/statement.md): c is the one-sided central charge, a = (c − 1)/12, E = Δ − a, integer spin J, b = κa with fixed κ > 0. The full admissible spectrum requirements are not replaced by the estimates in this document. We distinguish an actual weighted source norm, a sufficient error envelope, and the eventual spectrum.
 
-The construction input is the shaped repair of [round 11](../input/source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/inputs/kappa_round12/inputs/kappa_round11/analysis.md), with the critical vacuum comparison of [round 13](../input/source/round-19/inputs/round13/analysis.md). Their canonical modular completion, Gram positivity, inverse/anchor identities, vacuum formulas, and signed prescribed-count quadrature remain explicit analytic dependencies. This unit rederived the rate calculations below. Replaying their finite arithmetic does not verify those analytic inputs.
+The construction input is the shaped repair of [round 11](../input/source/round-11/analysis.md), with the critical vacuum comparison of [round 13](../input/source/round-13/analysis.md). Their canonical modular completion, Gram positivity, inverse/anchor identities, vacuum formulas, and signed prescribed-count quadrature remain explicit analytic dependencies. This unit rederived the rate calculations below. Replaying their finite arithmetic does not verify those analytic inputs.
 
 ## Full source extremum
 

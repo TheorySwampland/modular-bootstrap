@@ -113,7 +113,7 @@ MWK 的阈值是 \(-6\)，anchor 的阈值是 1，所以基准阈值恰为零。
 取固定 \(0<\kappa<\beta\)，\(b=\kappa a\)、\(B=\beta a\)，记 \(D_p(a)=D_{a,B,p}(\nu_b^{\rm fix})\)。保留以下前提：
 
 * canonical 核、Gram、逆和完整单 cell 修补的分析输入，以及相应的全自旋尾部界。
-* [第 13 轮](../input/source/round-19/inputs/round13/analysis.md)的临界正矩、整数质量与 prescribed-count 求积，以及保护调度和热模极限定理；初始总误差预算按原证明包含基准缺陷和后续修补。
+* [第 13 轮](../input/source/round-13/analysis.md)的临界正矩、整数质量与 prescribed-count 求积，以及保护调度和热模极限定理；初始总误差预算按原证明包含基准缺陷和后续修补。
 * [HMR 普适上界](universal-bound.md)所援引的解析泛函定理及其迁移，常数记为 \(K_{\rm HMR}\)。
 
 则

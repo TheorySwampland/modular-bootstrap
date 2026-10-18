@@ -1,6 +1,6 @@
 # Spatial shell control
 
-This route allows a nonzero correction inside a bounded exterior shell and controls the remote tail by the quadratic energy of the complete seed. It uses the inherited canonical completion, positive compression, ordinary-measure smoothing, and exterior energy estimate from [round 11](../input/source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/inputs/kappa_round12/inputs/kappa_round11/analysis.md), together with the source rate proved in [the sharp theorem](../output/inverse-rate.md). It applies the previously read Markdown skill.
+This route allows a nonzero correction inside a bounded exterior shell and controls the remote tail by the quadratic energy of the complete seed. It uses the inherited canonical completion, positive compression, ordinary-measure smoothing, and exterior energy estimate from [round 11](../input/source/round-11/analysis.md), together with the source rate proved in [the sharp theorem](../output/inverse-rate.md). It applies the previously read Markdown skill.
 
 No improved κ is proved here. The new result is an exact spatial feasibility criterion, including its threshold and remote-tail obligations. A positive shell bump cheaply cancels one thermal obstruction, but adjacent windows exclude every nonnegative shell profile within the reserve at the stated benchmark. Signed profiles remain unresolved. The independent [review](spatial-review.md) checks the complete criterion and this obstruction.
 

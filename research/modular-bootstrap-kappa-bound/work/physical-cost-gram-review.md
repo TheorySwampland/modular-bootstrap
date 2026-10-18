@@ -81,7 +81,7 @@ P\le4M_{N,a}\|k\|_1,\qquad
 
 ## 分母一源与统一余项
 
-独立核对[原始分母一公式](../input/source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/inputs/kappa_round12/inputs/kappa_round11/analysis.md)中所有因子，式 (18a) 的
+独立核对[原始分母一公式](../input/source/round-11/analysis.md)中所有因子，式 (18a) 的
 \[
 q^{(1)}_{a,J}=2\mathfrak d_a(E+J)\mathfrak d_a(E-J),
 \qquad \alpha_a\alpha_a'=2\pi^2

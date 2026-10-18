@@ -139,7 +139,7 @@ The explicit kernel constant is
 D_0=345895983.
 \]
 
-It comes from [round 11, §1, equation (1.3)](../input/source/round-17/inputs/kappa_round16/inputs/kappa_round15/inputs/kappa_round14/inputs/kappa_round13/inputs/kappa_round12/inputs/kappa_round11/analysis.md), for the canonical kernel \(\mathcal R=Q+12g\otimes g\), including its rank term. Symmetry and that bound imply, when \(e,E\ge C\ge2\),
+It comes from [round 11, §1, equation (1.3)](../input/source/round-11/analysis.md), for the canonical kernel \(\mathcal R=Q+12g\otimes g\), including its rank term. Symmetry and that bound imply, when \(e,E\ge C\ge2\),
 
 \[
 |\mathcal R_{jJ}(e,E)|

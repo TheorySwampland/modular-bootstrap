@@ -4,19 +4,20 @@
 
 ## 来源
 
-原始研究包来自 [chimingchang/modular-bootstrap 的固定版本](https://github.com/chimingchang/modular-bootstrap/tree/767637797221ca96991928428677631e68b2ffaf)，提交 `767637797221ca96991928428677631e68b2ffaf`。2026-09-22 从本地 reference checkout 导入，文件内容未改写。
+原始研究包来自 [chimingchang/modular-bootstrap 的固定版本](https://github.com/chimingchang/modular-bootstrap/tree/767637797221ca96991928428677631e68b2ffaf)，提交 `767637797221ca96991928428677631e68b2ffaf`。2026-09-22 从本地 reference checkout 导入；2026-10-18 把上游的递归嵌套展平为同级轮次目录，并为此改写了少量回放路径，见 [布局说明](source-layout.md)。
 
 | 本地位置 | 上游位置，相对于仓库根目录 | 内容 |
 | --- | --- | --- |
 | `source/round-01/` | `research/conjecture-d/kappa-upper-bound-2026-09-18/packages/kappa-analysis/` | 第 1 轮推导和证书 |
 | `source/round-02/` | 同日期目录下 `packages/kappa_research/` | 第 2 轮 |
 | `source/round-03/`、`source/round-04/` | 同日期目录下 `packages/kappa_round3/`、`packages/kappa_round4/` | 第 3–4 轮 |
-| `source/round-17/` | 同日期目录下 `packages/kappa_round17/` | 第 17 轮及递归保留的第 5–16 轮依赖 |
-| `source/round-18/`、`source/round-19/` | `research/conjecture-d/kappa-upper-bound-2026-09-19/packages/kappa_round18/`、`packages/kappa_round19/` | 第 18–19 轮及各自的重跑依赖 |
+| `source/round-05/` 至 `source/round-16/` | 同日期目录下 `packages/kappa_round17/` 内逐层嵌套的 `inputs/` | 第 5–16 轮，从第 17 轮的递归依赖中展平 |
+| `source/round-17/` | 同日期目录下 `packages/kappa_round17/` | 第 17 轮 |
+| `source/round-18/`、`source/round-19/` | `research/conjecture-d/kappa-upper-bound-2026-09-19/packages/kappa_round18/`、`packages/kappa_round19/` | 第 18–19 轮；重跑依赖与已有轮次相同，已去重 |
 | `source/comparison/` | 同日期目录下 `packages/no_theta_half_open_kappa/` | 无 Θ／半开 cell 的移植论证 |
 | `source/reference/` | 保留下面所述文件的上游相对路径 | κ 研究引用的早期定量输入 |
 
-研究包保留分析、程序、证书、已有计算记录和内部依赖目录；其中三个嵌入 ZIP 也原样保留，它们没有 PDF。未重复复制外层下载 ZIP、网页存档或整段对话；主要数学推导和程序已在本地展开。各轮正文中的历史上游路径由本说明和 [manifest.json](manifest.json)对应到当前本地位置。
+研究包保留分析、程序、证书和已有计算记录；内部依赖目录和三个嵌入 ZIP 的内容与展平后的轮次目录逐字节相同，已去重，见 [布局说明](source-layout.md)。未重复复制外层下载 ZIP、网页存档或整段对话；主要数学推导和程序已在本地展开。各轮正文中的历史上游路径由本说明和 [manifest.json](manifest.json)对应到当前本地位置。
 
 `source/reference/` 包含 `research/conjecture-d/exact-levels/2026-09-14-first-three/parameters/frozen/` 的完整 12 文件集合，以及 `2026-09-15-parameter-selection/theory/auxiliary-bounds.md`。其中包括 central term、全空间逆、anchor、真空、完整修补、调度和整数选择的定量论证，以及早期参数证书。它们的历史适用范围保持原样。
 
@@ -44,6 +45,6 @@
 
 早期定量文档保留了若干原作者工作区中的历史名称，例如 `kernel-effectivity.md`、`central-b-independent-review.md` 和 `../../../conjectures/conjecture-d-review.tex`。前两个未在当前上游 checkout 中以独立同名文档提供；旧 review 的共同基础可从上表的完整证明 TeX 和 lean-2 进入，但不据此声称历史版本逐字相同。若研究依赖其中特定常数的未展开论证，应定位其来源或补足所需推导。历史路径与校验元数据均保留，避免把缺失原件误认为已复核的依赖。
 
-本地导入检查覆盖文件与上游字节一致、内部嵌入 ZIP 可读及启动文档链接有效；没有重跑全部历史数值证书或重新证明其分析前提。`manifest.json` 给出每个导入文件的上游路径、Git blob、字节数和 SHA-256；其中 `path` 相对于本目录，`shared_input_reference.repository_path` 相对于研究仓库根目录。
+本地导入检查覆盖文件与上游字节一致、内部嵌入 ZIP 可读及启动文档链接有效；展平后重跑了第 4–19 轮和构造比较的验证程序，第 1–3 轮未重跑，结果见布局说明；没有重新证明其分析前提。`manifest.json` 给出每个导入文件的上游路径、Git blob、字节数和 SHA-256，本地改写的文件另记 `local_sha256`，去重的副本记于 `deduplicated_files`；其中 `path` 相对于本目录，`shared_input_reference.repository_path` 相对于研究仓库根目录。
 
 重跑输入程序前先检查其参数和写入行为；需要生成新结果时，在本单元的 `work/` 复制所需包或指定新的输出位置，保留原始输入便于比较。

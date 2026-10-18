@@ -3,7 +3,7 @@
 On 2026-09-22, uv 0.11.24 and Python 3.14.6 replayed three preserved certificates without modifying the inputs. All commands exited zero. Run from the repository root:
 
 ```sh
-uv run --no-project python -B research/modular-bootstrap-kappa-bound/input/source/round-19/inputs/round13/verify_round13.py --verify
+uv run --no-project python -B research/modular-bootstrap-kappa-bound/input/source/round-13/verify_round13.py --verify
 uv run --no-project python -B research/modular-bootstrap-kappa-bound/input/source/round-18/verify_round18.py --verify
 uv run --no-project python -B research/modular-bootstrap-kappa-bound/input/source/round-19/verify_round19.py --verify
 ```
