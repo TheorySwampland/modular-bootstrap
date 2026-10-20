@@ -1,0 +1,166 @@
+{
+  "status": "NUMERICAL_CANDIDATE_ONLY",
+  "shape": [
+    {
+      "J": 18000,
+      "B": 18000,
+      "n": "12864369/100000000000"
+    },
+    {
+      "J": 20000,
+      "B": 13000,
+      "n": "110186511/1000000000000"
+    },
+    {
+      "J": 21000,
+      "B": 13000,
+      "n": "83092763/1000000000000"
+    },
+    {
+      "J": 22000,
+      "B": 9000,
+      "n": "27925911/500000000000"
+    },
+    {
+      "J": 23000,
+      "B": 500,
+      "n": "29470299/1000000000000"
+    },
+    {
+      "J": 23000,
+      "B": 1000,
+      "n": "4060659/200000000000"
+    },
+    {
+      "J": 23000,
+      "B": 1500,
+      "n": "17342839/1000000000000"
+    },
+    {
+      "J": 23000,
+      "B": 2500,
+      "n": "2072883/40000000000"
+    },
+    {
+      "J": 23000,
+      "B": 4000,
+      "n": "60477633/1000000000000"
+    },
+    {
+      "J": 23000,
+      "B": 6000,
+      "n": "102403839/1000000000000"
+    },
+    {
+      "J": 23000,
+      "B": 9000,
+      "n": "111981647/1000000000000"
+    }
+  ],
+  "unscaled_candidate": {
+    "v": 0.8956062499999999,
+    "mu_reflect": 0.1165285563314491,
+    "vacuum_nome": 0.13768357344868948,
+    "feasible": true,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "shape": [
+      [
+        18000,
+        18000,
+        0.000139880445197383
+      ],
+      [
+        20000,
+        13000,
+        0.0001198110706984173
+      ],
+      [
+        21000,
+        13000,
+        9.035074108809466e-05
+      ],
+      [
+        22000,
+        9000,
+        6.07303614929725e-05
+      ],
+      [
+        23000,
+        500,
+        3.2044468090910475e-05
+      ],
+      [
+        23000,
+        1000,
+        2.2076745258772334e-05
+      ],
+      [
+        23000,
+        1500,
+        1.885770015338803e-05
+      ],
+      [
+        23000,
+        2500,
+        5.634862466643008e-05
+      ],
+      [
+        23000,
+        4000,
+        6.576022744918584e-05
+      ],
+      [
+        23000,
+        6000,
+        0.0001113485981741033
+      ],
+      [
+        23000,
+        9000,
+        0.00012176300761550185
+      ]
+    ],
+    "total_strength": 0.0008389719898851593,
+    "primary_maximum_sampled": 1.990000000000002,
+    "vacuum_maximum_sampled": 0.9118316065431373,
+    "real_minimum_sampled": 0.1195317691218225,
+    "saddle_residual": 0.0
+  },
+  "unscaled_optimized_primary_maximum": {
+    "value": 2.109454902549211,
+    "r": 0.006804467816103832,
+    "v": 0.9992651236493095
+  },
+  "weight_scale_before_round_down": 0.9196688668980646,
+  "v": 0.8947740574789379,
+  "mu_reflect": 0.11664081413150339,
+  "vacuum_nome": 0.1372231287739944,
+  "primary_optimized_cost_estimate": 1.94,
+  "primary_damping_margin_estimate": 0.06000000000000005,
+  "real_minimum_estimate": 0.19023220369766747,
+  "real_minimum_z": 0.10371361871128684,
+  "vacuum_cost_estimate": 0.845647868757843,
+  "vacuum_cost_location": [
+    0.1377231287739944,
+    0.9998982271801578
+  ],
+  "sampled_primary_domain": {
+    "r": [
+      0.0001,
+      0.0078125
+    ],
+    "radial_count": 601,
+    "v": [
+      0,
+      1
+    ],
+    "angular_count": 861
+  },
+  "sampled_vacuum_radial_domain": [
+    0.1367231287739944,
+    0.1377231287739944
+  ],
+  "real_sample_count": 100001,
+  "independent_strength_perturbation": 0.001,
+  "notes": "Dense finite sampling and local optimization only; no continuous certificate or infinite-tail bound. Weights individually rounded down to denominator1e12 after uniform contraction."
+}

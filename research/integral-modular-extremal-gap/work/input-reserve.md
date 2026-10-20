@@ -2,6 +2,8 @@
 
 An admissible real spectrum with a proportional shifted gap supplies a quantitative finite-band moment reserve of its own. The result below applies separately to every spin $|J|\le a/2$, through polynomial degree $\lfloor2a/5\rfloor$, even when the input is purely discrete. It also yields the ordinary polynomial variation inequality used for integer quadrature. Thus a lack of continuous input density does not by itself prevent all finite initialization. The unresolved step is controlling the *complete modular response* of the resulting long-cell integer replacements.
 
+The later [correlated design](input-response.md) uses this reserve to move actual quantile atoms while matching half-thermal moments, with a smaller response cost. The [narrower row reserve](boost-initialization.md) gives a different finite block ending near $4a/3$. The complete initialization remains open.
+
 The [entry](../ENTRY.md) was reread in full for this continuation. The positive periodized S-vacuum reference and its normalization are those of [relative crossing](relative-crossing.md) and [the reference reserve](moment-reserve.md). This note derives its estimates for the **actual input's** moments. It does not revisit the accepted [small-gap lift](vacuum-lift.md), and it does not claim a high-gap integral completion.
 
 ## Statement

@@ -1,0 +1,62 @@
+{
+  "complete": true,
+  "mode": "vacuum",
+  "shape": [
+    {
+      "J": 23904,
+      "B": 6935,
+      "n": "263952/1000000000"
+    },
+    {
+      "J": 17958,
+      "B": 17189,
+      "n": "225789/1000000000"
+    },
+    {
+      "J": 23705,
+      "B": 2835,
+      "n": "150458/1000000000"
+    },
+    {
+      "J": 21795,
+      "B": 12059,
+      "n": "267097/1000000000"
+    },
+    {
+      "J": 22798,
+      "B": 674,
+      "n": "33849/1000000000"
+    }
+  ],
+  "strength_relative_uncertainty": "1/1000",
+  "radial_domain": [
+    "1373/10000",
+    "1377/10000"
+  ],
+  "angular_cosine_domain": [
+    "-1",
+    "1"
+  ],
+  "bound": "1",
+  "prefix_bound": null,
+  "prefix_domain": null,
+  "tried": 229101,
+  "passed": 114551,
+  "pending": 0,
+  "pending_rectangle": [],
+  "maximum_upper": "[0.99999857155700532875316812314453882612647057440 +/- 5.88e-50]",
+  "maximum_rectangle": [
+    "1407387/10240000",
+    "351847/2560000",
+    "65531/65536",
+    "131063/131072"
+  ],
+  "rectangle_sha256": "f6c39a433f468b63b5deaa4bf228e7e0619c7149015f644d5262685784bd9663",
+  "source_sha256": "a98c023a8722071359ba22fcb80065136bc043c54879aa8414a415a003fb7c0a",
+  "driver_sha256": "845848245d22a012a072c63ec245cc22d6504403b2a54e47dc126a86e51f1b42",
+  "shape_sha256": "0aa27db056639e36a688fdecddd309bdeb43bdefed6ea1147194f02a90abc065",
+  "precision_bits": 160,
+  "series_degree": 48,
+  "Cauchy_radius": "1/20",
+  "seconds": 36.952258500037715
+}

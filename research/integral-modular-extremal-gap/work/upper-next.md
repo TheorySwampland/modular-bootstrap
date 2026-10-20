@@ -2,6 +2,8 @@
 
 Date: 2026-10-20. Status: a new complete interval cover and full-box scalar certificate have passed; the cover geometry and mathematical scope received an independent child review. The final analytic transfer below is derived here, retaining the published HMR positive-kernel premise of the accepted [upper-bound audit](../../modular-bootstrap-kappa-bound-2/work/upper-bound-audit/REPORT.md).
 
+The later [five-shape theorem](upper-shape.md) improves this bound to $0.11657991$. The certificate below remains valid for its original family.
+
 The new universal bound is
 
 \[

@@ -3,10 +3,10 @@
 The sharp constant $\gamma_{\mathbb Z}$ is not determined. The current bracket, using the accepted source results and the new analytic deductions in this unit, is
 
 $$
-\boxed{\frac{1.142351}{12}\le\gamma_{\mathbb Z}\le\gamma_{\mathbb R}\le0.11674782.}
+\boxed{\frac{1.142351}{12}\le\gamma_{\mathbb Z}\le\gamma_{\mathbb R}\le0.11657991.}
 $$
 
-The lower endpoint is $0.095195916666\ldots$. A new shaped-inverse and normalized-anchor argument closes the previously conditional initialization premise. The upper bound improves the accepted $0.116837$ by $8.918\times10^{-5}$ and retains its published HMR kernel premise. The new analytic deductions have complete recorded derivations but await independent review. Neither a matching extremal sequence nor equality of the integral and real slopes has been proved.
+The lower endpoint is $0.095195916666\ldots$. A new shaped-inverse and normalized-anchor argument closes the previously conditional initialization premise. A new five-shape functional improves the accepted upper bound $0.116837$ by $0.00025709$ and retains its published HMR kernel premise. The new analytic deductions have complete recorded derivations but await independent review. Neither a matching extremal sequence nor equality of the integral and real slopes has been proved.
 
 ## Baseline
 
@@ -35,17 +35,23 @@ The remaining exterior loss is $e^{O_M(a/\log a)}=e^{o(a)}$. It is absorbed by t
 
 The tail theorem then completes the initialized continuum to the required exact integral spectrum. This proves a numerical lower bound on the full requested class. It gives no effective charge threshold and does not approach the upper endpoint closely enough to determine the sharp slope. The new analytic bridge is recorded as a deduction from accepted inputs, pending separate independent review.
 
+The [energy sharpness theorem](../work/shaped-sharpness.md) shows that $4\pi$ is the optimal common directional coefficient for the actual correcting seed's energy norm over all bounded normalized input domains. A zero-band anchor is orthogonal in that energy and cannot cancel the cost. This does not prove sharpness of the physical exterior response on the fixed initialization chart. The note gives a source-dependent convex quadratic criterion that retains cancellations across energies and spins; no feasible compensator beyond the current lower interval is supplied.
+
 ## Improved universal upper bound
 
-The [new exclusion theorem](../work/upper-next.md) proves that every admissible spectrum at every sufficiently large real charge satisfies
+The [new exclusion theorem](../work/upper-shape.md) proves that every admissible spectrum at every sufficiently large real charge satisfies
 
 $$
-\Delta_1<\frac{11674782}{10^8}c.
+\Delta_1<\frac{11657991}{10^8}c.
 $$
 
-The new [primary angular certificate](../work/upper-primary-165.json) improves the full-domain bound from $1.9$ to $1.65$. All 819,423 rational rectangles passed with none pending; a separate exact partition check verified coverage. The unchanged Fourier-tail enclosure handles the infinite series. This stronger estimate permits a larger multiplier scale. The [scalar interval certificate](../work/upper-next.json), produced by [this script](../work/upper-next.py), checks the full rounded-strength boxes, primary and vacuum signs, endpoint-cycle margins, damping, and continuous real-vacuum enclosure. The real-piece derivative bound is adjusted to the new scale; the accepted vacuum angular, real-domain, Barnes, and swapping inputs retain their stated scopes. The proof includes the complete vacuum and all real primary dimensions, including the unbounded high-dimension region.
+The change is a different five-shape multiplier. New continuous-domain certificates cover the [primary contour](../work/upper-shape-primary.json), [vacuum contour](../work/upper-shape-vacuum.json), and [mixed-real expression](../work/upper-shape-real.json). They accepted 2,703,677 rational rectangles, 114,551 rational rectangles, and 102 real intervals respectively, with zero pending regions. The angular bounds retain the exact infinite Fourier tails. A sum-of-squares denominator enclosure resolves the narrowest new factor without dropping its Cauchy tail; the completed primary record retains both producer versions and their hashes.
 
-The preceding [scalar-only improvement](../work/upper-improvement.md) established $0.11683581$. The stronger angular estimate gives the additional reduction $0.00008799$. Sampled angular extrema are stored separately and are not used as proofs.
+The [scalar certificate](../work/upper-shape-scalar.json) passed over all rounded-strength boxes at 130 decimal digits. The real derivative estimate is now $M^+\ge r+z/480$. Every endpoint donor margin exceeds $2.6\times10^{-8}$, and the complete-vacuum saddle rate exceeds $0.086$ while its negative real contribution has rate below $0.07$. The accepted Barnes and swapping results apply to the new finite multipliers. The proof includes the complete vacuum and every real primary dimension, including the unbounded high-dimension region.
+
+At a fixed proposed vacuum saddle, the stationary, angular, and real inequalities are linear in the positive measure on shape parameters. This gives a useful variational search formulation. A generic cusp calculation also explains why sufficiently small three-scale endpoint cycles have positive total gain. These observations guide further searches; neither certifies optimality of the shape family. Sampled LP candidates that missed a narrow angular peak are retained as exploration records and are excluded from the proof.
+
+The preceding [scalar-only improvement](../work/upper-improvement.md) established $0.11683581$, and the [stronger angular estimate for the old family](../work/upper-next.md) established $0.11674782$. The new shape improves the latter by $0.00016791$.
 
 Integrality is not needed for this exclusion, so it applies to $\gamma_{\mathbb R}$ as well. No effective charge threshold or matching construction is supplied. The improvement is a bound on the requested full class, not only on the sufficient range of the source construction.
 
@@ -127,9 +133,13 @@ The vacuum becomes a compact signed polar measure. A canonical vacuum at charge 
 
 Pointwise positivity is unnecessary for the accepted moment recursion. The [eventual tail theorem](../work/boost-tail-reserve.md) proves that for every fixed $A>ae^{2T}$, the full signed correction restoring the vacuum has a positive reserve against every nonnegative polynomial of degree $O(a+E)$ on all sufficiently high unit cells, uniformly in spin, including spin-edge cells. The larger vacuum's exponential rate exceeds that of the boosted old source, and the polynomial localization cost cannot resolve the exponentially thin negative edge layer. The theorem also supplies the movable integer-mass endpoint and a compatible tail-error envelope. Adding the positive boosted input only improves the reserve.
 
-The remaining issue is finite initialization between the desired gap and the eventual tail threshold. That threshold may grow when the charge change shrinks, and a new finite repair may push it farther out. Neither a gap-preserving initialization at sublinear charge cost nor a matching extremal construction is established.
+The [quantitative startup theorem](../work/boost-initialization.md) now shows that a logarithmic margin $A-ae^{2T}=D\log a$ supplies the raw moment reserve on every cell above any fixed proportional gap. Keeping the increasing Cardy weight inside the polynomial estimate is essential. The obstruction is therefore the complete response of finite initialization, for which the note specifies the exact normalized error budget. A distant continuous anchor does not enlarge the protecting cutoff: only prescribed integer atoms need protection. A gap-preserving initialization at sublinear charge cost is still missing.
 
-The [actual-input reserve theorem](../work/input-reserve.md) supplies part of that initialization: every admissible real spectrum with a proportional shifted gap has a quantitatively interior thermal moment vector on $a\le E\le9a$, separately in every spin row $|J|\le a/2$, through degree $\lfloor2a/5\rfloor$. It also gives an ordinary polynomial variation reserve for the input measure and a joint energy/spin version through bidegree $\lfloor a/5\rfloor$. No continuous input density is assumed. The missing estimate is the complete modular response of these long-band integer designs, including the inverse and threshold anchor; the note specifies a sufficient kernel approximation inequality without asserting it.
+The [actual-input reserve theorem](../work/input-reserve.md) supplies part of that initialization: every admissible real spectrum with a proportional shifted gap has a quantitatively interior thermal moment vector on $a\le E\le9a$, separately in every spin row $|J|\le a/2$, through degree $\lfloor2a/5\rfloor$. It also gives an ordinary polynomial variation reserve and a joint energy/spin version through bidegree $\lfloor a/5\rfloor$. A [narrower row theorem](../work/boost-initialization.md) moves the upper cutoff arbitrarily close to $4a/3$, at the expense of a smaller linear degree and spin range, and remains valid after exponentially narrow Lorentz smoothing. Neither assertion assumes a positive continuous density in the original input.
+
+The [correlated integer-design theorem](../work/input-response.md) starts from the actual quantile atoms and moves them by exponentially small amounts. It permits arbitrary real row masses, rounds each count to the nearest integer, and exactly matches half-thermal polynomial moments through degree $\lfloor a/5\rfloor$. Its aggregate transport cost after separating the bounded mass defects has rate $11.7910702831\ldots$, replacing the earlier total-mass loss. The full inverse, direct anchor, and threshold contribution of those defects remain in the response estimate; a required numerical bound on their growth is still unproved.
+
+The [deflation theorem](../work/deflation.md) removes the inverse loss if the design matches its finitely many near-null eigenfunctions and one threshold-response function. The number of additional constraints is at most $O(a^2)$, but the available polynomial reserve does not establish a reserve for those functions. The same note proves a raw-kernel approximation obstruction, which rules out the earlier mass-times-uniform-polynomial estimate at its proposed degree. It does not rule out cancellation in the complete response or correlated designs.
 
 ## Remaining objective
 
