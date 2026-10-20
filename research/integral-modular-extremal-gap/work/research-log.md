@@ -670,3 +670,91 @@ $$
 $$
 
 The sharp slope remains unresolved. The same-charge construction, fixed-tail finite initialization, anisotropic actual-source criterion, infinite-cusp local interpolation, and wider-window energy reduction are the constructive continuation points. Their recorded gaps concern the complete source, usable capacity onset, or global companion positivity; none is silently promoted to an exact integral spectrum. The new analytic deductions await separate independent review.
+
+## 2026-10-20: exact edge completion and a uniform onset
+
+The [new completion](gap-preserving-smoothing.md) removes the infinite edge defect exactly. Matching row mass and first energy moment lets the second input derivative of the canonical kernel control the entire induced density by $C\varepsilon E^2$. The summed error is thermally convergent, has no threshold atom, and is absorbed by the exponential positive edge reserve. Complete bounded-band repair then clears a smaller gap or prescribes the actual positive boosted prefix. In the latter case the actual input cancels from the source, leaving the canonical boost difference and the small edge response.
+
+The [charge-adapted kernel](onset-comparison.md) is an infinite convolution of uniform laws with widths $Da/(N+n)^2$, $N=\lceil Da/T\rceil$. Its variance is of order $T^3/a$. Its square-root Fourier decay dominates the actual spectral block bound, giving a polynomial residual constant at most $\operatorname{poly}(a,T^{-1})e^{Ca/T}$, uniformly over admissible inputs with a fixed proportional gap. Exact edge completion and gap repair retain positive-tail onset $O(a/T^2)$. All remaining negativity is confined to a uniform finite intermediate band.
+
+Weighted curvature at the actual correction nodes improves the conditional nonlinear criterion to
+
+$$
+\frac12k(\lambda,\theta)<\pi\theta\sqrt{2\kappa},
+\qquad
+k(\lambda,\theta)=4\pi\sqrt\lambda
+\left(\sqrt{4\lambda+\theta^2}-\theta\right).
+$$
+
+If usable capacities begin at the shaped cutoff itself, this becomes
+$\kappa<(1+2\sqrt2)\theta^2/8$. Higher fixed edge-moment order permits $\theta$ arbitrarily close to one. The coefficient $0.478553\ldots$ covers the presently allowed real-gap range, but the required near-gap capacities and the complete initialization source remain unproved.
+
+The same note gives an actual-source obstruction: a nonnegligible low cumulative-floor error can exceed the full raw movement capacity of a late-only correction chart. Root's [boosted-prefix ceiling](boost-prefix.md) is stronger for an immutable actual prefix. Exact differentiation of the four boosted vacuum atoms gives
+
+$$
+\Delta W_a\ge3\pi^2a^2m_2W_a.
+$$
+
+An actual-input thermal tail bound shows that a positive canonical completion agreeing with the boost through $E\le ba$, for fixed $b>1$, must have
+
+$$
+m_2\le C_{\kappa,b}a^{-2}
+\exp\!\left[-2\pi(\sqrt b-1)^2a
++4\pi(e^T-1)\sqrt b\,a\right].
+$$
+
+Thus $T\to0$ and $m_2=e^{-o(a)}$ preclude extending that unchanged prefix to the late positivity onset. This does not exclude reweighting in the earlier finite band. Root read the complete new construction and onset notes; no old computation was rerun.
+
+## 2026-10-20: a complete wide-window obstruction and a rational successor
+
+The [local zero theorem](wide-zero.md) proves that all window zeros in $|E-B|\le2B/3$ are real, simple, above $B$, and have uniformly positive parameter velocities. A Bessel Weyl quotient has a strictly larger imaginary derivative than the rational perturbation throughout that disk. Its real monotonicity and Riccati identity give simplicity and velocity. A polynomially separated Bernstein ellipse then bounds the logarithmic derivative polynomially after all interior poles are subtracted. The entire window also has nonreal zeros outside this disk, so global real-rootedness is explicitly excluded.
+
+The [meromorphic application](wide-meromorphic.md) now controls the full actual wider transport, including every relevant pole, the analytic remainder, the signed MWK source, and the unit atom. The poles contribute with one parity sign; the analytic remainder has a strictly smaller exponential rate. The actual first derivative-window pairing therefore has exact rate $\Phi_\beta(\kappa)$, giving complete root-energy lower rate
+
+$$
+8.32211508423\ldots>7.53982236861\ldots .
+$$
+
+This closes the earlier cancellation gap and rejects the specific degree-$.18a$ weighted Legendre compensator on $[.23a,.28a]$. Root's [target-band inequality](transport-band.md) separately proves that moving a fixed polynomial target interval cannot attenuate its isolated pole enough: the actual amplitude constraint leaves an excess greater than $.41964$. A full all-band exclusion is not asserted.
+
+There is also a new explicit rational transport. Dividing the actual window weight by the product of its first $\lfloor.23a\rfloor$ turning-point factors exactly cancels those pole directions and the original window. Its box margin is greater than $.0403a$. The remaining-pole response has an exact product ratio and an explicit limiting potential. Its complete inverse energy and threshold anchor have not been bounded below the required cap. Root read both new proofs and their scope; no numerical pilot or independent review was added.
+
+## 2026-10-20: global cusp and scalar obstructions
+
+The [global cusp analysis](cusp-globalization.md) first proves a polynomially weighted $L^2$ tail bound and all-temperature convergence for finite physical seeds. That bound does not imply positivity. Exact mean coefficients of $1/|\zeta(1+2ir)|^2$ are obtained on the boundary line by mean-square Dirichlet approximation. For every nonzero finite positive atomic seed, fresh-prime ratios propagate a positive logarithmic Poisson coefficient densely along the spin-one rapidity axis. Its pure-cusp continuous companion is therefore essentially unbounded below on every open interval.
+
+A compact $L^2$ correction seed has bounded induced Eisenstein response and cannot cancel those spikes outside its support. Hence a locally bounded canonical density cannot globalize the finite-window Neumann interpolation by finitely many such stages. Finite compact scalar completions also cannot cancel the spikes. Coordinated infinite or non-$L^2$ corrections are not excluded.
+
+The scalar analysis gives a separate exact obstruction. For a smooth vacuum-free modular function with no scalar threshold, the stated $C^1$ origin regularity, and an integrable second scalar cumulative primitive, Mellin scattering reconstructs an ordinary continuous density. It excludes scalar atoms. Consequently an already modular cell rounding with matched mass and first moment and summable mass-weighted squared cell lengths cannot replace a continuous scalar row by integer atoms. General node motion is outside this restriction. Root read the proof and corrected one omitted plus sign in its displayed Abel asymptotic.
+
+## 2026-10-20: two-harmonic bound and matched ideal dual
+
+The [two-harmonic positive arc](arc-two-harmonic.md) proves
+
+$$
+\gamma_{\mathbb Z}\le\gamma_{\mathbb R}
+\le\mu(8971/10000)
+=0.11632637249961993203469110717706085\ldots
+<0.11632638.
+$$
+
+Its external field has a negative second harmonic. A quartic equilibrium density remains positive; its angular maximum moves away from zero. An exact envelope derivative controls every primary radius despite the negative coefficient. The vacuum estimate discards that harmonic only where its contribution has the correct sign. The full modular correction, positive endpoint removal, negative-vacuum ray, scalar primary margin, and HMR mixing condition are retained.
+
+The new [256-bit scalar record](arc-two-harmonic-scalar.json) is `PASS`, with primary net cost below $1.994954$, vacuum raw cost below $1.968009$, and negative-vacuum gap above $.00600553$. Its own run took about $.002$ seconds and used rational infinite-series majorants. No angular grid, shape quadrature, or old certificate replay enters the proof. Strict compact support permits finite positive rational approximation and the retained all-dimension exclusion. The published HMR positive-kernel premise remains an accepted input.
+
+The [equilibrium-variation note](arc-variation.md) separately solves an ideal conformal primary problem by matching a positive half-angle equilibrium arc with an explicit continuous angular dual. The whole-radius Poisson lemma and global shape price give matching inequalities. Its [directed scalar record](arc-variation-scalar.json), status `PASS_IDEAL_MODEL_ONLY`, encloses the ideal threshold
+
+$$
+\mu_{\rm ideal}=0.11631462121087598273746967337365669\ldots .
+$$
+
+This ideal problem omits the modular corrections and other contour requirements. Its threshold is not used as a spectral bound or as a floor for the full modular method. The separate small floating search is preserved only as a diagnostic. The ideal scalar run took about $.229$ seconds.
+
+Root read the complete actual and ideal proofs, both scalar producers, and both executed records. The actual bound improves the preceding stated coefficient by $.00005423$ and the accepted source coefficient by $.00051062$. All numerical jobs are terminal. The current physical bracket is
+
+$$
+\frac{1.142351}{12}\le\gamma_{\mathbb Z}
+\le\gamma_{\mathbb R}<0.11632638.
+$$
+
+The sharp constant remains unresolved, and the goal remains active. The next constructive tasks are the complete energy of the rational pole-canceling transport and positive finite-band preconditioning before the uniform tail onset. Any cusp continuation must overcome the new global sign obstruction. The ideal upper-model solution identifies a different remaining modular comparison, but does not supply a matching spectrum. The new analytic deductions await separate independent review.
