@@ -116,6 +116,8 @@ $$
 
 More generally, take two independent thermal crossing functionals with responses $F(E)$ and $G(E)$. The response $F(E)+E G'(E)+(E^2-J^2)G''(E)$ is valid and has the same two-endpoint positivity reduction. Different HMR shape families can therefore provide the two responses and a separate tail donor. This independent-pair optimization is outside the single-seed polynomial restriction in the next section.
 
+The successor [independent-pair analysis](spin-functional.md) proves an exact Fourier vacuum identity with its positive nonconstant angular weight. For a fixed finite collection of strictly feasible HMR shapes, integer-spin positivity below every reflected gap forces an exponential loss in the positive vacuum action. This rules out an improvement that retains the largest constituent vacuum rate, including any finite-order saddle cancellation. Exponentially accurate charge-dependent cancellation and families outside the stated reflected-contour class remain open.
+
 ## Edge constraint on a fixed Laplacian filter
 
 The following conditional statement concerns the asymptotic mechanism of a proposed filter, not every possible spin-dependent functional. Suppose a seed response has a differentiable exponential asymptotic

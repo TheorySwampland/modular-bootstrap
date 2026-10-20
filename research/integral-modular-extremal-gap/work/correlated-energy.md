@@ -23,7 +23,7 @@ $$
 
 The sufficient initialization cap is $4\pi\sqrt\beta=7.539822369\ldots$. Thus this entire ordinary Legendre transport family cannot establish the proposed $\kappa=.15$ initialization through that energy criterion. It is not an obstruction to other bounded compensators or to a sharper physical exterior estimate.
 
-The same witness does **not** exclude the full compensation box. Its target capacity has an exponent larger than the source overlap by $0.470753221\ldots$. A compensator adapted to this witness can therefore cancel it with an exponentially small fraction of the box. The remaining problem is simultaneous control of the other near-null directions.
+The same witness does **not** exclude the full compensation box. Its target capacity has an exponent larger than the source overlap by $0.470753221\ldots$. A compensator adapted to this witness can therefore cancel it with an exponentially small fraction of the box. The subsequent [switching-weight transport](window-transport.md) gives an explicit all-spin realization for the full MWK source and unit atom, with linearly many rowwise weighted moments and certified box slack. The remaining problem is simultaneous control of the other near-null directions.
 
 ## Exact all-spin test
 
