@@ -1818,3 +1818,30 @@ The all-cell homotopy supplies a concrete conditional integerization mechanism, 
 The fixed signed-law cubic candidate is excluded, and the positive-average theorem closes every fixed odd multiplier near \(1/12\). The upper branch is pursuing a separate larger-support average relevant to the present upper coefficient; that continuation is not part of the theorem just recorded. The full sharp determination and equality of integral and real slopes remain open.
 
 Root read every new analytic note and the new Arb producer/result for integration. Existing worker checks were reused. Root checked delimiters and local links only for the new cutoff note and the four notes with no prior such record. The new Arb contour certificate and the upper branch's fresh rational scalar checks passed; no old numerical certificate or parameter scan was replayed. The analytic deductions await separate independent review.
+
+## 2026-10-20: the fixed signed-law obstruction reaches one eighth
+
+The larger-support continuation is now closed. The [one-eighth Gamma obstruction](eighth-gamma-obstruction.md) proves that for the same fixed signed law with \(\epsilon=.01\), every fixed nonzero real odd polynomial has, for every sufficiently large real \(c\), either a negative complete-vacuum action or a negative actual primary action at some \(\Delta>c/8\). Consequently the family cannot supply a positive-vacuum, nonnegative-primary certificate when \(\limsup\Delta_*(c)/c<1/8\); the exact halfline beginning at \(c/8\) is also excluded. This reaches \(7/60\) and the currently competitive range near \(.1163\), beyond the scope of the preceding small-support theorem.
+
+The exact positive average has weight \((\Delta-c/8)^{ac-1}\), with
+
+\[
+h=\frac{\pi^2}{6},\qquad
+a=\frac{\beta_v}{12}-\frac h{\beta_v}>0,\qquad
+q=a+\frac{1-z_v}{2}\in(.584,.587).
+\]
+
+The [new envelope proof](eighth-gamma-envelope.md) keeps the inverse-temperature term in the radial optimization. For the full real eta maximum \(K(H)\), its exact derivative gives
+
+\[
+K(h\cos^2\theta)+q\log\sec\theta-K(h)
+\le \sqrt{q^2+h/3}\log\sec\theta.
+\]
+
+The coefficient is below \(.945\), whereas the signed-source damping supplies \(0.49(z_v+1)>.98\). The modular eta-height estimate controls the hot region while retaining its inverse-temperature term. Two elementary interval comparisons cover the intermediate region; the cold region uses a quadratic eta-product difference near zero angle and a product bound at larger angle. The resulting total phase excess is at most \(-\theta^2/100\) near zero, at most \(-11/20000\) outside that neighborhood, and at most \(-|t|/200\) for \(|t|\ge z_v+1\).
+
+The smaller \(q\) requires a new amplitude estimate. Splitting off \(8\) units of the central-charge exponent leaves the hot power \(x^{8q-11/2}\), integrable because its exponent is greater than \(-1\). A trial lower bound for the rotated maximum cancels the remaining angular power. This proves a uniform normalized carrier bound \(C\sqrt c\,e^{-c\ell(t)}\) on the entire inverse contour, including its unbounded tail. The positive average's actual leading sign is \(p(-z_v)\), opposite to the complete vacuum. Even-order polynomial zeros retain opposite Gaussian signs; odd-order zeros admit a nearby fixed positive Gamma shape with a negative average.
+
+The new proof does not locate the negative primary, decide the reflected point-primary sign, or exclude other fixed laws, charge-dependent multipliers, or growing degree. It does close the entire fixed-polynomial continuation of this specified law in the threshold range relevant to improving the physical upper bound. The bracket for \(\gamma_{\mathbb Z}\) remains unchanged.
+
+Only the two new proofs and their explicit scalar comparisons were checked in this continuation. Root read both proofs for integration and reused the worker's successful formatting and local-link check. The added result and log passages passed delimiter, local-link, and whitespace checks. No earlier certificate was replayed. These analytic deductions await separate independent review.
