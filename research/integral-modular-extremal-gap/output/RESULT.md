@@ -1,12 +1,12 @@
 # Research result
 
-The sharp constant $\gamma_{\mathbb Z}$ is not determined. The current bracket, using the accepted source theorem and the improved upper bound derived in this unit, is
+The sharp constant $\gamma_{\mathbb Z}$ is not determined. The current bracket, using the accepted source results and the new analytic deductions in this unit, is
 
 $$
-\boxed{\frac1{12}<\gamma_{\mathbb Z}\le\gamma_{\mathbb R}\le0.11674782.}
+\boxed{\frac{1.142351}{12}\le\gamma_{\mathbb Z}\le\gamma_{\mathbb R}\le0.11674782.}
 $$
 
-The upper bound improves the accepted $0.116837$ by $8.918\times10^{-5}$ and retains its published HMR kernel premise. An exact signed-vacuum completion gives rational-to-integer transfer in a fixed small-gap interval, without improving the known lower slope. The boost construction now has the moment reserve needed for eventual tail integerization; connecting it to the desired gap remains unproved. New analytic deductions have recorded derivations; only the new angular cover received a separate geometry check, not a review of every new proof.
+The lower endpoint is $0.095195916666\ldots$. A new shaped-inverse and normalized-anchor argument closes the previously conditional initialization premise. The upper bound improves the accepted $0.116837$ by $8.918\times10^{-5}$ and retains its published HMR kernel premise. The new analytic deductions have complete recorded derivations but await independent review. Neither a matching extremal sequence nor equality of the integral and real slopes has been proved.
 
 ## Baseline
 
@@ -16,14 +16,24 @@ The adopted [source theorem](../input/paper/sections/02-setup.tex) gives $\Delta
 
 The cited [upper-bound report](../../modular-bootstrap-kappa-bound-2/work/upper-bound-audit/REPORT.md) proves $\Delta_1<0.116837c$ at every sufficiently large real charge in a larger positive thermal class. Its published HMR kernel-positivity input is explicitly retained. Since that theorem does not require integral multiplicities, it applies to both classes in the displayed bracket.
 
-The earlier quantitative construction gives the additional **conditional** bound
+The earlier quantitative construction supplied the conditional bound
 
 $$
 \gamma_{\mathbb Z}\ge\frac{1.142351}{12}
 =0.09519591666\ldots
 $$
 
-originally under its P1–P4 analytic and integer-design premises; see the cited [reference assessment](../../modular-bootstrap-kappa-bound-2/input/reference-assessment.md). The [new tail-transfer theorem](../work/quantitative-lower.md) removes the separate integer-design and numerical tail-constant assumptions using the accepted v2 paper. The quantitative shaped initialization still remains a premise, so this number has not become an unconditional lower bound. The number $0.142351$ is a feasible shifted-gap parameter under those premises, not a universal upper bound or the solution of this problem. The harmonic-envelope ceiling near $0.142356$ only limits that sufficient criterion.
+under its P1–P4 analytic and integer-design premises; see the cited [reference assessment](../../modular-bootstrap-kappa-bound-2/input/reference-assessment.md). The [tail-transfer theorem](../work/quantitative-lower.md) removes the separate integer-design and numerical tail-constant assumptions using the accepted v2 paper. The new theorem below supplies the remaining shaped initialization, so this lower bound no longer carries that additional unproved premise. The number $0.142351$ is a sufficient construction parameter, not a universal upper bound or the sharp answer. The harmonic-envelope ceiling near $0.142356$ only limits that sufficient criterion.
+
+## Quantitative integral construction
+
+The [shaped-inverse theorem](../work/shaped-inverse.md) proves that for every fixed $0<\kappa\le0.142351$ and every sufficiently large real $a$, an admissible integral spectrum has exact first shifted energy $\kappa a$. The first primary is a unit scalar and every other primary lies strictly above it. Local finiteness, all-temperature convergence, the unique vacuum, integer spins and exact modularity are retained.
+
+The [directional propagation lemma](../work/shaped-propagation.md) recovers any coefficient $q>4\pi$ from the accepted inverse's unspecified finite constants. It first takes a thin complex ellipse and then a sufficiently long fixed observation interval. A scalar differential identity handles the square-root term without doubling the exponential cost. The anchor is normalized over the complete observation set; a positive quadratic-form identity controls its full exterior density, including its direct seed. Its normalization factors cancel in the complete nonraw input column.
+
+The remaining exterior loss is $e^{O_M(a/\log a)}=e^{o(a)}$. It is absorbed by the retained finite initialization certificate's strict margin, whose nonraw rate is below $-2.3994\times10^{-9}$. All finite multiplier parameters and numerical inclusion certificates remain unchanged. The actual anchor changes to a new fixed remote support; the proof does not assert these estimates for the upstream anchor fixed at $M=10^{16}$. Its support does not create extra protected atoms.
+
+The tail theorem then completes the initialized continuum to the required exact integral spectrum. This proves a numerical lower bound on the full requested class. It gives no effective charge threshold and does not approach the upper endpoint closely enough to determine the sharp slope. The new analytic bridge is recorded as a deduction from accepted inputs, pending separate independent review.
 
 ## Improved universal upper bound
 
@@ -99,7 +109,9 @@ $$
 
 At every sufficiently large real $a$, an exactly modular function has polar part $V_A-MV_a$, exactly one scalar at shifted energy $B$, and a positive integer locally finite remainder strictly above $B$. It is thermally summable at every positive temperature. The proof compares the two positive leading reference densities uniformly up to the spin edges and carries the signed source through the accepted infinite recursion; its additional cost is only $\log(1+M)=o(a)$ in the initialization estimates.
 
-Adding this function to $M$ times a rational admissible spectrum with common denominator $M$ cancels the old vacuum and gives one new vacuum. In the small-gap interval, a suitable choice of $B$ preserves the original gap at charge cost $o(a)$, hence preserves the leading slope. The bridge itself has a signed polar part and is not an admissible partition function before cancellation. The source already realizes integral spectra in this interval, so this closure result does not improve the lower bound. The gap-preserving completion at extremal slopes and common-denominator control for arbitrary real spectra remain unproved.
+Adding this function to $M$ times a rational admissible spectrum with common denominator $M$ cancels the old vacuum and gives one new vacuum. A suitable choice of $B$ preserves the original gap at charge cost $o(a)$, hence preserves the leading slope. The bridge itself has a signed polar part and is not an admissible partition function before cancellation.
+
+The [quantitative extension](../work/quantitative-lift.md) now permits every fixed $0<\kappa\le0.142351$. The shaped initialization is linear in the signed canonical source, and all its error estimates gain only $\log(1+M)=o(a)$. The reference comparison removes any growing $M$ loss from the tail. Integral spectra are already constructed throughout this range, so the closure property does not further improve the lower endpoint. Gap-preserving completion at extremal slopes and common-denominator control for arbitrary real spectra remain unproved.
 
 ## Exact smoothing and its remaining gap
 
@@ -123,4 +135,4 @@ The [actual-input reserve theorem](../work/input-reserve.md) supplies part of th
 
 The required matching upper bound and exact spectral sequence remain missing. The integral-versus-real slope question is also unresolved. Finite data at increasing charge, relative residuals, and obstructions to one repair norm do not close either question.
 
-The constructive next target is a finite initialization that preserves a higher input gap and joins the proved tail regime. The quantitative shaped-inverse estimate is also the remaining condition for the numerical lower benchmark. An all-accuracy integral hierarchy in one bounded charge window would suffice for a new lower sequence. On the upper side, the new angular certificate has already improved the exclusion; optimizing the multiplier shapes is more promising than only tuning the last decimal of the present parameters. The [research log](../work/research-log.md) records the current batch and its continuation state.
+The constructive next target is a finite initialization that preserves a higher input gap and joins the proved tail regime. The numerical lower benchmark is now established from the accepted inputs, but its harmonic-envelope mechanism has a ceiling close to its attained parameter. A further substantial lower improvement therefore needs a different use of the input measure or a different initialization. An all-accuracy integral hierarchy in one bounded charge window would also suffice for a new lower sequence. On the upper side, optimizing the multiplier shapes targets stronger universal exclusions. The [research log](../work/research-log.md) records the current batch and its continuation state.

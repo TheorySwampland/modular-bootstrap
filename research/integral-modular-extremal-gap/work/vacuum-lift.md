@@ -2,6 +2,8 @@
 
 This note constructs the signed-vacuum bridge proposed in [the construction analysis](construction-route.md), for a nonempty fixed small-$\kappa$ interval. The proof extends the accepted source paper's recursive construction to a two-vacuum polar source. It produces an exact modular function with a positive integral uncensored remainder, rather than a finite-stage sign estimate or an approximate crossing solution. Its gap range is still governed by the source construction's sufficient estimates; no improvement of $\gamma_{\mathbb Z}$ or equality with $\gamma_{\mathbb R}$ follows.
 
+The later [quantitative lift](quantitative-lift.md) extends the range to every fixed $0<\kappa\le0.142351$ using the new shaped initialization. The comparison and sublinear charge cost proved below remain unchanged.
+
 The [entry](../ENTRY.md) was reread in full for this continuation on 2026-10-20. The imported analytic results are the accepted paper's [local repair](../input/paper/sections/03-local-repair.tex), [integer recursion](../input/paper/sections/04-construction.tex), [global consistency](../input/paper/sections/05-global-consistency.tex), and [Appendix D](../input/paper/appendices/D-global-estimates.tex). References below use the source equation labels so that each transferred estimate is identifiable.
 
 ## Completion theorem

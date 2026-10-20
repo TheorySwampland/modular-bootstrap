@@ -68,3 +68,26 @@ A fresh cross-field search examined [finite-rank Lee–Yang/Fourier-quasicrystal
 The main quantitative progress is the new upper bound. The construction results narrow the unresolved step to finite initialization, rather than leaving spin-edge pointwise positivity as a necessary obstacle. The lower slope is unchanged, and neither an extremal sequence nor equality of the integral and real asymptotic slopes has been proved.
 
 Root integration checked the altered proof interfaces, the raw energy and scaled spin coordinates in the input reserve, and the distinction between a finite moment representation and a modular completion. The input-reserve exponent margins passed an exact rational Taylor check; ten local Markdown link sets and the batch whitespace check passed. The accepted continuous-domain proofs and already passed new angular/scalar certificates were not rerun. These checks do not constitute an independent review of the analytic construction deductions.
+
+## 2026-10-20: quantitative initialization closure
+
+The preceding batch was committed and synchronized as `e2c7612`. The entry was reread in full after continuation and again after context restoration. The new work targeted the remaining shaped initialization, the full response of integer designs, and a different upper-functional shape family. The main sharp objective remains unchanged.
+
+The [shaped-inverse theorem](shaped-inverse.md), with the [directional propagation lemma](shaped-propagation.md), closes the quantitative premise left in the earlier lower-bound interface. For every $q>4\pi$, a sufficiently thin complex ellipse followed by a sufficiently long fixed observation interval suppresses the accepted inverse's unspecified finite exponential constant. The scalar differential operator $2E\partial_E-1$ removes the square-root term before complex polynomial propagation, so it introduces only polynomial losses and does not double the directional coefficient.
+
+The new threshold anchor uses every old spin row over its full observation interval. Its normalization is positive by the scalar response at the origin. A Schur-complement energy identity controls the full completed anchor, including the direct seed density. A local analytic approximation turns exterior integral control into a uniform all-spin pointwise estimate with loss $e^{O_M(B/\log B)}$. The normalized input response and the completed anchor have reciprocal normalization factors, which cancel in their product. The argument never reapplies a worst inverse norm after that cancellation.
+
+The actual anchor differs from the upstream fixed-$10^{16}$ anchor, but the shaped band and exact ordinary-measure identities are unchanged. Its observation parameter is chosen once, before the large-charge limit. The new loss is $e^{o(a)}$, which fits inside the retained finite initialization certificate's strictly negative rates. In particular, its complete nonraw rate is less than $-2.3994\times10^{-9}$. The finite multiplier, gauge, and inclusion certificates are unchanged and were not rerun.
+
+Combining this initialization with the accepted source's canonical estimates and the [previous tail-transfer theorem](quantitative-lower.md) proves exact integral spectra with shifted gap $\kappa a$ for every fixed $0<\kappa\le0.142351$ and all sufficiently large real $a$. Hence the lower bound is now
+
+$$
+ \gamma_{\mathbb Z}\ge\frac{1.142351}{12}
+ =0.095195916666\ldots.
+$$
+
+The earlier additional shaped-initialization premise has been discharged by a new derivation. The proof remains relative to the explicitly accepted v2 source; the new analytic bridge has not received a separate independent review, and it gives no effective charge threshold. This is a numerical lower bound on the full integral class, not only on a finite approximation.
+
+The [quantitative signed lift](quantitative-lift.md) extends the earlier closure theorem to the same range $\kappa\le0.142351$. All signed-source initialization costs gain only $\log(1+m)=o(a)$, while the reference remains between one half and one times the new vacuum reference. Thus the infinite tail has no growing amplification loss. The result preserves rational-input gaps in this range at sublinear charge cost, but does not supply common-denominator control for arbitrary real spectra or equality of the two asymptotic slopes.
+
+Root integration read the new propagation and complete-anchor arguments, checked the changed scalar and support interfaces, and derived the signed-source corollary. No separate foundation audit was added. The upper bound at this batch remains $0.11674782$ while the new shape certificate is in progress. The sharp constant and a matching spectral sequence remain unresolved.
