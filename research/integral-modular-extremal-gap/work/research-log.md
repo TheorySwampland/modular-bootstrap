@@ -592,3 +592,81 @@ $$
 $$
 
 The sharp slope and equality of the integral and real slopes remain unresolved. The new analytic deductions await separate independent review; the next constructive target is the finite low-energy source relative to its own correction frame.
+
+## 2026-10-20: compact smoothing at the original charge
+
+The preceding batch was committed and synchronized as `ac4fa42`. The new [Gevrey boost argument](gevrey-boost.md) changes the order of operations: subtract the canonical vacuum completion before applying the compact Lorentz average. An explicit radius-one Narain theta subtraction removes the residual scalar threshold and makes the difference square-integrable on the modular surface.
+
+At imaginary boost time, absolute thermal bounds give an $L^2$ norm at most $Cq^{-M}e^{C_a/q}$, where $q=\cos(2\theta)$ and $|\theta|<\pi/4$. Optimizing near that strip boundary bounds each automorphic spectral block by $\operatorname{poly}(R)e^{-\pi R/2+C_a\sqrt R}$. An explicit compact positive bump of Gevrey order $3/2$ has Fourier decay $e^{-c(TR)^{2/3}}$ and suppresses the remaining root-frequency growth.
+
+The [row inversion theorem](cusp-localization.md) compensates the exact $e^{\pi r/2}$ normalization of Maass and Eisenstein Fourier coefficients. It includes both cusp parities, repeated eigenvalues, finite exceptional modes, the continuous spectral origin, and the scalar Mellin inversion. Direct compact-boost formulas fix the scalar threshold and low-energy behavior. The actual smoothed residual has nonzero-row rapidity numerators bounded by $C(1+E)$ and scalar ordinary density bounded by $C(1+E)^{-1/2}$.
+
+Consequently $R_a+\mathcal L_w(\nu-R_a)$ is an exact signed canonical background at the original charge, with the original MWK tail plus a polynomial remainder. It does not need the earlier charge increase $A>ae^{2T}$. Positivity and gap are separate: the high-spin edge replacement and finite prefix still have to change that signed measure. The fixed-input polynomial constant can grow as $\operatorname{poly}(T^{-1})e^{C_a/T^2}$, so narrowing the boost does not prove uniform initialization smallness.
+
+Root derived the complex-boost and Gevrey argument and read the full spectral inversion proof. Primary references supply the spectral conventions and standard special-function estimates; the cancellation and physical-measure identification are recorded derivations. No new numerical computation was needed.
+
+## 2026-10-20: an actual prefix with fixed rounded tail
+
+The [canonical initialization theorem](canonical-initialization.md) replaces each exceptional finite row prefix by a positive multiple of the actual admissible input on that row. The multiple preserves the signed background's total prefix mass. This gives a positive approximate spectrum with the original gap and a compact, row-mass-zero initialization discrepancy.
+
+A centered actual-input Gram matrix corrects a chosen finite physical family. Its exact source energy is $b^{\mathsf T}G^{-1}b$; a Christoffel leverage bound controls positivity. The remaining all-order source is at most the unmatched original source plus $\sqrt{\tau-\operatorname{tr}G}\sqrt{b^{\mathsf T}G^{-1}b}$. A transport formula for the compact discrepancy retains cancellations that total variation would lose.
+
+All these finite corrections preserve each row's mass. Their cumulative-floor quantizations therefore have precisely the same tail nodes and fractional phases. The tail frame can be fixed before the finite correction, removing a dependence that obscured earlier initialization estimates. The actual Gram conditioning and source energy can still deteriorate with the matched dimension.
+
+The same-charge polynomial residual permits $\gamma/\sqrt2<\beta<5\gamma/7$. Matching only mass and first energy at high-spin edges then gives a summable full source in the fixed polynomial space $\mathcal H_8^*$. A positive approximate canonical background retaining the original input gap follows. The note states the complete nonlinear continuation inequality; it has not been proved for these backgrounds. Root read the full derivation and incorporated the now-proved Gevrey prerequisite without changing that unresolved status.
+
+## 2026-10-20: an anisotropic source and capacity comparison
+
+The [anisotropic trace theorem](source-frame.md) retains the complete chiral Cardy action in the derivative weight. From the accepted shaped inverse, the squared continuous observation constant outside $\Omega_{\kappa A}$ has exponent
+
+$$
+k(\kappa,\theta)
+=4\pi\sqrt\kappa\bigl(\sqrt{4\kappa+\theta^2}-\theta\bigr).
+$$
+
+The differentiated reproducer gives a uniform complex-energy radius $R<\theta^2A/4$. High-order local interpolation transfers the continuous observation exponent to actual integer-node clusters, assuming their movement capacities dominate the weighted cells throughout the shaped exterior. This uses fixed interpolation order, chosen after the parameters; no angular or physical derivative order enters the frame loss.
+
+Actual cumulative-floor rounding has dual norm at most $e^{-\pi\theta\sqrt{2\kappa}A+o(A)}$. Under the uniform cluster hypothesis, pure rounding lies inside the simultaneous nonlinear radius when $\kappa<(1+4\sqrt2)\theta^2/32$. This is compatible with the limiting same-charge edge reserve near the established lower parameter. It is not a new lower bound: eventual fixed-charge density does not supply clusters beginning at $\kappa A$, and the full finite initialization and edge source still have to fit the same radius.
+
+A separate finite-source interpolation estimate retains the actual CDF coefficients and raw cluster capacities. It bounds the linear control norm by $D+\sqrt K\,\epsilon$, with $D^2=\sum |b_k|^2/A_k$, and states a sufficient nonlinear condition for this actual source. The fixed tail phases from canonical initialization make those capacities stable during centered finite reweighting. Root read the complete proof, including the upper-frame bound and all stated conditional hypotheses. No numerical calculation was added.
+
+## 2026-10-20: local synthesis by infinitely many cusp modes
+
+The final part of [cusp localization](cusp-localization.md) gives a concrete mechanism outside the finite cusp exclusion. A physical atom's canonical completion has an explicit pure-cusp component with spectral coefficient $\overline{\rho_n(j)}\pi\cos(r_nv)/(r_n\sinh\pi r_n)$. Its inverse measure retains that atom. Removing the Eisenstein component adds only a locally $H^s$, $s<1/2$, density on every nonzero-spin row, and the scalar row is identically zero.
+
+On sufficiently short windows in finitely many rows, the induced kernel has operator norm below one. A Hilbert–Schmidt Neumann equation therefore prescribes any finite signed target measure exactly on those windows, including positive integral atoms. Small atomic moves have a locally Hölder-continuous companion for every exponent below $1/2$. The outside continuum can have either sign and the scalar continuum is untouched; neither global positivity nor a complete integral spectrum is constructed.
+
+## 2026-10-20: the wider transport's actual meromorphic remainder
+
+The [wide energy theorem](wide-energy.md), with its [full overlap derivation](wide-window-overlap.md), reduces every genuine compressed-window test of the wider weighted transport to a one-dimensional Legendre remainder. All source rows, the MWK remainder, and the unit atom are retained. The complete normalized kernel-replacement error has exponent below $6.571$, leaving a strict margin below the energy cap $7.539822\ldots$.
+
+The target interval has exact mirror coordinates $t(\kappa)=-21/5$ and $t(\beta)=21/5$. The finite-parameter denominator has actual simple zeros $E_m(B)=B+j_{34,m}^2/(16\pi^2B)+O(B^{-2})$, so their scaled poles are only $O(a^{-2})$ beyond that mirror. The exact Legendre simple-pole formula shows no exponential attenuation after source extrapolation.
+
+A nearby genuine-window parameter can make one ratio residue nonzero with the expected exponential size. Its isolated contribution has normalized rate $8.322115\ldots$. More structurally, the first parameter-logarithmic derivative has residues $-40+O(a^{-2})$ at every fixed turning-point zero, so any fixed finite collection contributes with one parity sign. The other poles and analytic remainder may still cancel these contributions. No full energy lower bound or higher-gap initializer follows. Root read both proofs; no numerical pilot or additional review was run.
+
+## 2026-10-20: a stronger universal upper bound from an arc
+
+The [positive arc theorem](angular-contact.md) proves
+
+$$
+\gamma_{\mathbb Z}\le\gamma_{\mathbb R}
+\le0.11638060126284143032178686505968149\ldots<0.11638061.
+$$
+
+It pushes the explicit gapped cosine equilibrium density through $j(pe^{i\theta})$. The exact potential inequality and monotonicity of its Poisson convolution control every primary radius and angle. Removing $0\le\theta<10^{-8}$ gives compact positive-width shape support. The exact stationary strength is bounded without evaluating a quadrature.
+
+The complete modular correction uses the first four positive $j$ coefficients and rational infinite-series bounds. A separate modular transformation and Poisson estimate prove the full vacuum angular inequality, discarding the negative weight term directly with the retained mass. An endpoint shape envelope controls the entire negative-vacuum interval. The selected exact parameters are $v=8967/10000$, arc parameter $321/100$, and relative nome radius $999/1000$.
+
+The new [256-bit scalar certificate](angular-contact-arc-scalar.json) is `PASS`: primary net angular bound $<1.983570$, vacuum raw angular bound $<1.633516$, negative-vacuum gap $>0.00873354$, and scalar primary margin $>0.1095$. The driver ran once in about $0.0024$ seconds. Its angular domains and infinite Fourier tails are analytic; no angular grid or finite root quadrature appears in the proof.
+
+Strictness permits finite positive rational atomic approximations with nearby simple stationary roots. The retained enlarged sufficient theorem supplies integer ceiling powers and the complete three-scale exclusion, including every real primary dimension. The limiting coefficient gives the bound above. No effective charge threshold or explicit finite approximant is asserted. The published HMR positivity premise remains an accepted input.
+
+Before the arc proof closed, a bounded 146-column contact-guided search found a separate 29-atom candidate with coefficient $0.116408310939\ldots$. Its scalar certificate passed, but its primary cover reached its configured 600000-rectangle limit after approximately $426.6$ seconds, leaving 27 pending rectangles and 299987 accepted leaves. That incomplete stream and its metadata are preserved. It was not extended, no vacuum cover was launched, and this fallback is not used in the stronger bound. All computations are terminal.
+
+Root read the complete new geometry and upper-bound notes, scalar producer, and PASS record. The new bound improves the preceding stated coefficient by $0.00003994$ and the accepted source coefficient by $0.00045639$. It remains approximately $0.00007875$ above the established multiplier-method floor. The physical lower endpoint is unchanged:
+
+$$
+\frac{1.142351}{12}\le\gamma_{\mathbb Z}\le\gamma_{\mathbb R}<0.11638061.
+$$
+
+The sharp slope remains unresolved. The same-charge construction, fixed-tail finite initialization, anisotropic actual-source criterion, infinite-cusp local interpolation, and wider-window energy reduction are the constructive continuation points. Their recorded gaps concern the complete source, usable capacity onset, or global companion positivity; none is silently promoted to an exact integral spectrum. The new analytic deductions await separate independent review.
