@@ -3,10 +3,10 @@
 The sharp constant $\gamma_{\mathbb Z}$ is not determined. The current bracket, using the accepted source theorem and the improved upper bound derived in this unit, is
 
 $$
-\boxed{\frac1{12}<\gamma_{\mathbb Z}\le\gamma_{\mathbb R}\le0.11683581.}
+\boxed{\frac1{12}<\gamma_{\mathbb Z}\le\gamma_{\mathbb R}\le0.11674782.}
 $$
 
-The upper bound improves the accepted $0.116837$ by $1.19\times10^{-6}$ and retains its published HMR kernel premise. An exact signed-vacuum completion also gives rational-to-integer transfer in a fixed small-gap interval, without improving the known lower slope. The new analytic deductions have recorded derivations and have not received a separate independent proof review.
+The upper bound improves the accepted $0.116837$ by $8.918\times10^{-5}$ and retains its published HMR kernel premise. An exact signed-vacuum completion gives rational-to-integer transfer in a fixed small-gap interval, without improving the known lower slope. The boost construction now has the moment reserve needed for eventual tail integerization; connecting it to the desired gap remains unproved. New analytic deductions have recorded derivations; only the new angular cover received a separate geometry check, not a review of every new proof.
 
 ## Baseline
 
@@ -23,17 +23,19 @@ $$
 =0.09519591666\ldots
 $$
 
-under its P1–P4 analytic and integer-design premises; see the cited [reference assessment](../../modular-bootstrap-kappa-bound-2/input/reference-assessment.md). The number $0.142351$ is a feasible shifted-gap parameter under those premises, not a universal upper bound or the solution of this problem. The harmonic-envelope ceiling near $0.142356$ only limits that sufficient criterion.
+originally under its P1–P4 analytic and integer-design premises; see the cited [reference assessment](../../modular-bootstrap-kappa-bound-2/input/reference-assessment.md). The [new tail-transfer theorem](../work/quantitative-lower.md) removes the separate integer-design and numerical tail-constant assumptions using the accepted v2 paper. The quantitative shaped initialization still remains a premise, so this number has not become an unconditional lower bound. The number $0.142351$ is a feasible shifted-gap parameter under those premises, not a universal upper bound or the solution of this problem. The harmonic-envelope ceiling near $0.142356$ only limits that sufficient criterion.
 
 ## Improved universal upper bound
 
-The [new exclusion theorem](../work/upper-improvement.md) proves that every admissible spectrum at every sufficiently large real charge satisfies
+The [new exclusion theorem](../work/upper-next.md) proves that every admissible spectrum at every sufficiently large real charge satisfies
 
 $$
-\Delta_1<\frac{11683581}{10^8}c.
+\Delta_1<\frac{11674782}{10^8}c.
 $$
 
-New rational scales and contour parameters retain the accepted multiplier family. The [executed interval certificate](../work/upper-improvement.json), produced by [this script](../work/upper-improvement.py), checks the full rounded-strength boxes, primary and vacuum signs, endpoint-cycle margins, damping, and real-vacuum enclosure. The unchanged global angular, real-domain, Barnes, and swapping proofs apply after the changed scalar interfaces are checked. The proof includes the complete vacuum and all real primary dimensions, including the unbounded high-dimension region.
+The new [primary angular certificate](../work/upper-primary-165.json) improves the full-domain bound from $1.9$ to $1.65$. All 819,423 rational rectangles passed with none pending; a separate exact partition check verified coverage. The unchanged Fourier-tail enclosure handles the infinite series. This stronger estimate permits a larger multiplier scale. The [scalar interval certificate](../work/upper-next.json), produced by [this script](../work/upper-next.py), checks the full rounded-strength boxes, primary and vacuum signs, endpoint-cycle margins, damping, and continuous real-vacuum enclosure. The real-piece derivative bound is adjusted to the new scale; the accepted vacuum angular, real-domain, Barnes, and swapping inputs retain their stated scopes. The proof includes the complete vacuum and all real primary dimensions, including the unbounded high-dimension region.
+
+The preceding [scalar-only improvement](../work/upper-improvement.md) established $0.11683581$. The stronger angular estimate gives the additional reduction $0.00008799$. Sampled angular extrema are stored separately and are not used as proofs.
 
 Integrality is not needed for this exclusion, so it applies to $\gamma_{\mathbb R}$ as well. No effective charge threshold or matching construction is supplied. The improvement is a bound on the requested full class, not only on the sufficient range of the source construction.
 
@@ -109,10 +111,16 @@ $$
 
 over bounded $|t|\le T$ preserves integer spin and uncensored primary support and loses at most a factor $e^{-2T}$ in the shifted gap. With positive gap and a density in $t$, it creates continuous positive spin-row measures. Modularity follows from the hyperbolic wave equation for the full reduced character sum, including its transformed vacuum.
 
-The vacuum becomes a compact signed polar measure. A canonical vacuum at charge $a+o(a)$ dominates its leading S-density outside a thin spin-edge region, but the desired correction has negative leading density at the edges. The smoothed primary reserve might compensate this; uniform edge control and convergent integerization have not been established. Thus smoothing is an exact modular operation, not a proof of $\gamma_{\mathbb Z}=\gamma_{\mathbb R}$.
+The vacuum becomes a compact signed polar measure. A canonical vacuum at charge $a+o(a)$ dominates its leading S-density outside a thin spin-edge region, but the desired correction has negative leading density at the edges. The [edge analysis](../work/edge-transfer.md) shows that pointwise compensation would need growing-twist information with one-sided exponential accuracy; fixed-twist asymptotics do not supply it.
+
+Pointwise positivity is unnecessary for the accepted moment recursion. The [eventual tail theorem](../work/boost-tail-reserve.md) proves that for every fixed $A>ae^{2T}$, the full signed correction restoring the vacuum has a positive reserve against every nonnegative polynomial of degree $O(a+E)$ on all sufficiently high unit cells, uniformly in spin, including spin-edge cells. The larger vacuum's exponential rate exceeds that of the boosted old source, and the polynomial localization cost cannot resolve the exponentially thin negative edge layer. The theorem also supplies the movable integer-mass endpoint and a compatible tail-error envelope. Adding the positive boosted input only improves the reserve.
+
+The remaining issue is finite initialization between the desired gap and the eventual tail threshold. That threshold may grow when the charge change shrinks, and a new finite repair may push it farther out. Neither a gap-preserving initialization at sublinear charge cost nor a matching extremal construction is established.
+
+The [actual-input reserve theorem](../work/input-reserve.md) supplies part of that initialization: every admissible real spectrum with a proportional shifted gap has a quantitatively interior thermal moment vector on $a\le E\le9a$, separately in every spin row $|J|\le a/2$, through degree $\lfloor2a/5\rfloor$. It also gives an ordinary polynomial variation reserve for the input measure and a joint energy/spin version through bidegree $\lfloor a/5\rfloor$. No continuous input density is assumed. The missing estimate is the complete modular response of these long-band integer designs, including the inverse and threshold anchor; the note specifies a sufficient kernel approximation inequality without asserting it.
 
 ## Remaining objective
 
 The required matching upper bound and exact spectral sequence remain missing. The integral-versus-real slope question is also unresolved. Finite data at increasing charge, relative residuals, and obstructions to one repair norm do not close either question.
 
-The constructive next target is a completion that preserves a higher input gap, either by using the actual smoothed spectrum to control spin edges or by extending the initial-cell estimates beyond the small-gap region. An all-accuracy integral hierarchy in one bounded charge window would also suffice for a new lower sequence. On the upper side, the current family now approaches its inherited damping limit; further scalar optimization gives diminishing returns, so a new multiplier or stronger global certificate is the useful target. The [research log](../work/research-log.md) records the current batch and its continuation state.
+The constructive next target is a finite initialization that preserves a higher input gap and joins the proved tail regime. The quantitative shaped-inverse estimate is also the remaining condition for the numerical lower benchmark. An all-accuracy integral hierarchy in one bounded charge window would suffice for a new lower sequence. On the upper side, the new angular certificate has already improved the exclusion; optimizing the multiplier shapes is more promising than only tuning the last decimal of the present parameters. The [research log](../work/research-log.md) records the current batch and its continuation state.

@@ -1,0 +1,34 @@
+{
+  "complete": true,
+  "radial_domain": [
+    "0",
+    "1/128"
+  ],
+  "angular_cosine_domain": [
+    "-1",
+    "1"
+  ],
+  "strength_box": "independent [0.999 n_l, 1.001 n_l]",
+  "bound": "33/20",
+  "inherited_prefix": {
+    "domain": "(0,1/10000]",
+    "bound": "29/2500"
+  },
+  "inherited_angular_reflection": "S(r,-v)=(1-v)/(1+v) S(r,v)",
+  "tried": 1638845,
+  "passed": 819423,
+  "pending": 0,
+  "pending_rectangle": [],
+  "maximum_upper": "[1.6499999944087584629911692641900965454 +/- 1.67e-40]",
+  "maximum_rectangle": [
+    "3596847/524288000",
+    "35969087/5242880000",
+    "130143/131072",
+    "4067/4096"
+  ],
+  "rectangle_sha256": "215b22ad5520a4922b2c4b699a745a342a896eb3779274f20aa797445c9106ba",
+  "source_sha256": "0141cff05f398aed1b33cd6f3e0d9d4a9eba2154581215e501095b9a2f8f3233",
+  "precision_bits": 128,
+  "series_degree": 24,
+  "seconds": 63.47298504196806
+}

@@ -1,0 +1,51 @@
+{
+  "status": "NUMERICAL_EXPLORATION_ONLY",
+  "date": "2026-10-20",
+  "source": "../../modular-bootstrap-kappa-bound-2/work/upper-bound-audit/primary/certificate.py",
+  "source_sha256": "0141cff05f398aed1b33cd6f3e0d9d4a9eba2154581215e501095b9a2f8f3233",
+  "source_access": "Read-only import with sys.dont_write_bytecode=True; no source-unit writes.",
+  "angular_domain": {
+    "r": [0, 0.0078125],
+    "v": [-1, 1],
+    "strength_factor": [0.999, 1.001],
+    "independent_strength": true
+  },
+  "method": "Degree-24 source coefficient polynomial evaluated in floating point. Independent strength maximum is sum(n_l*G_l + 0.001*n_l*abs(G_l)). Differential evolution was supplemented by an 801-by-6001 grid, angular spacing 1e-5 above v=0.95, and 70 separated Nelder-Mead starts. The positive maximum is attained on v>=0 by the exact angle-reflection relation. This search is not a global certificate and does not certify the infinite coefficient tail.",
+  "angular_candidate_maximum": {
+    "value": 1.6217958050337695,
+    "r": 0.006882553421195422,
+    "v": 0.9931832319703678,
+    "source_arb_point_upper_including_tail": "1.6217958051412804183442532710842314085"
+  },
+  "other_angular_local_maximum": [
+    {
+      "value": 1.6208042572793881,
+      "r": 0.00687253313,
+      "v": 0.9851447444
+    },
+    {
+      "value": 1.618073934461162,
+      "r": 0.00659354822,
+      "v": 0.911624404
+    }
+  ],
+  "angular_implication": {
+    "candidate_damping_scale_ceiling": 1.25796195603,
+    "certified_C_1_65_would_allow_scale_below": 1.2360348193009985,
+    "certified_C_1_63_would_allow_scale_below": 1.2515038425599292,
+    "contour_restriction": "The candidate maximum lies below r=0.00705 and r=0.0071, so either tightened domain retains the same candidate maximum. A contour-only numerical gain requires rmax below approximately 0.00688255."
+  },
+  "real_P_candidate_minimum": {
+    "independent_strength_box": {
+      "value": 0.36673380064623196,
+      "z": 0.10691105604503197,
+      "positive_scale_ceiling": 1.579114756196485,
+      "quarter_scale_ceiling": 1.1843360671473637
+    },
+    "central_strength": {
+      "value": 0.36736643421202,
+      "z": 0.10691105604367289
+    },
+    "method": "Direct rational shape logarithmic derivative in floating point, minimizing the six independent linear strength terms pointwise, followed by differential evolution. Numerical only."
+  }
+}

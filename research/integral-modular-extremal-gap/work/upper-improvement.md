@@ -18,6 +18,8 @@ More precisely, there is a finite \(C_1\) such that every real \(c\ge C_1\) and 
 
 The improvement over \(0.116837\) is \(1.19\times10^{-6}\). It comes from new rational scalar parameters inside the already certified multiplier family. It is not a numerical search result promoted to an upper bound: the argument below verifies the changed interfaces and transfers the accepted proof over the entire primary-dimension half-line. No matching construction is supplied, and the sharp value of \(\gamma_{\mathbb Z}\) remains undetermined.
 
+The subsequent [stronger angular certificate](upper-next.md) improves this bound further to \(0.11674782\). This note preserves the earlier scalar-only derivation.
+
 ## Parameter
 
 Keep the accepted six triples \((J_l,B_l,n_l)\):
