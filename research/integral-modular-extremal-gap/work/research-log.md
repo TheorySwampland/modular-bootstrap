@@ -880,3 +880,72 @@ $$
 The sharp constant, a matching exact integral sequence, and equality of the integral and real slopes remain unresolved. This batch closes the complete prefix-resolvent calculation and introduces a fully atomic homogeneous mechanism. The next constructive comparisons concern a nonprefix or globally optimized finite initializer, full angular positive capacity under a changing tail, and simultaneous sign and arithmetic control beyond the new homogeneous family. The new analytic deductions await separate independent review. The exploration goal remains active.
 
 All thirteen changed files passed the targeted local-link, whitespace, display-delimiter, Python syntax and diagnostic-record checks. The first ad hoc validation invocation misparsed added blank lines and two mathematical expressions as file issues; correcting the checker resolved those reports without changing the files. No previous certificate was replayed, and every research worker has finished this batch.
+
+## 2026-10-20: coupled integer tail with polynomial variation
+
+The [coupled-tail theorem](coupled-integer-tail.md) strengthens the previous signed atomic construction in an arithmetic direction. Two same-charge finite initializations satisfying the accepted reserve can share their exponentially large integer packets in every tail cell. Equal integer masses are obtained by paired movable endpoints. A signed-moment decomposition then uses one identical common unit-node design and two small residual designs. A fallback to independent designs remains polynomially bounded when the common packet is not yet affordable.
+
+The normalized cell reserve is polynomial in cell position and moment degree at fixed charge. This uses the action variation within one cell, which is bounded by $O(\sqrt a)$, instead of comparing different spin rows by a crude Cardy bound. The complete difference repair splits into a physical raw kernel and a moment-suppressed inverse/anchor term. Splitting the input cells at energy proportional to $\sqrt e$ closes the polynomial difference estimate at output energy $e$; using the raw estimate at every earlier cell would not close it.
+
+The resulting homogeneous difference is nonzero, purely atomic, has integer weights, no threshold or vacuum, uncensored support and polynomial total variation after summing all spins. Its negative atoms are dominated at their exact locations by the jointly constructed positive base. Actual examples use protected scalar multiplicities one and two at the same $b=\kappa a$ in the established initialization range. They give any prescribed absolute gap as $a$ increases, with no improvement of the proportional gap.
+
+The theorem retains finite initialization as a premise. It does not remove a full unwanted low prefix, act on an independently supplied spectrum, or furnish a higher-gap positive initializer. A separate primitive-weight estimate shows why bounded Fourier-comb coefficients cannot provide the same integer mechanism. Root read the new proof and the relevant accepted repair and integer-design interfaces. The final note makes the nominal schedule, union collars, common cutoff and noncircular polynomial induction explicit.
+
+## 2026-10-20: positive real resolvent and an actual Padé transport
+
+The [resolvent theorem](resolvent-orthogonality.md) proves that all actual positive-real window-zero residues have exactly one sign change. An explicit rational velocity function has uniformly bounded derivative, so the residue sequence factors as $(p-q_a)h_a(p)$ with strictly positive bounded weights. The full genus-zero logarithmic derivative is therefore one positive Stieltjes transform times a linear factor, plus finite rational terms. The infinite real spectrum is retained and no entire remainder is omitted.
+
+A weighted Frobenius–Padé system has a unique denominator whose zeros lie to the right of the physical target. Its error has an exact positive-square integral representation for the actual noncompact, infinite-mass discrete measure. The existing ordinary Legendre transport implements this weighted system at degree $m+O(1)$, with $m$ further error coefficients removed. The finite proof is supplied directly; compact fixed-measure asymptotic theorems are not applied to the varying discrete measure.
+
+The companion [transport theorem](frobenius-transport.md) proves box feasibility at $m=\lfloor a/5\rfloor$, with strict margin greater than $.00022a$. A rational Chebyshev competitor controls the entire derivative error. Including all spins, the actual MWK source, unit atom, fixed low block and physical-kernel replacement gives the complete normalized derivative-pairing upper rate
+
+$$
+7.74572221647\ldots .
+$$
+
+This remains above the cap $7.53982236861\ldots$ and is not an upper bound for the full inverse energy or anchor. Sharper denominator-root potentials could permit more degree, and the positive quadratic error offers a separate quantitative target. The continuous Taylor–Padé proxy's rate $7.5146\ldots$ is explicitly separated from the actual construction. Root read both proofs and checked the cited primary-source scope. No numerical scan or older certificate was run.
+
+## 2026-10-20: simultaneous actual radial frame and source
+
+The [actual radial sampling theorem](actual-radial-sampling.md) combines the exact weighted Bernstein identity with the fixed-charge shrinking-twist-window theorem of Pal, Qiao and van Rees. Actual high-spin nodes occur in intervals of width $X^{-\gamma}$, $\gamma<1/4$, with enough multiplicity and cone slack to supply the normalized movement weights. This uses growing spins and does not assert a dense scalar row or a charge-uniform onset.
+
+The resulting tail frame has only a finite-dimensional kernel. Reconstruction of the completed radial tests into $L^2$, and Fourier antisymmetry, show that a nonzero completed derivative cannot vanish on an entire tail. Finitely many admissible spare-node shifts therefore separate the kernel. They can have arbitrarily small source cost, although their inverse constant can deteriorate.
+
+Independent row phases in integer rounding give a complete radial CDF source with squared norm at most $1/(2g)+1/(8g^2)$ for some realization. The cluster reserve holds for every phase, so the bounded source and full radial frame exist simultaneously for the same rounded input. No boost or polar restoration is used.
+
+The note gives an explicit $C^{1,1/2}$ nonlinear chart and a sufficient inequality comparing the actual source with the inverse and Hölder constants. That inequality remains unproved. A late normalized reserve has an exponentially large inverse lower bound, so qualitative finiteness cannot supply it. Full angular crossing also remains outside this radial theorem. Root read the complete argument and corrected the external attribution to Pal–Qiao–van Rees.
+
+## 2026-10-20: positive capacity and a compact negative part
+
+For each fixed target $100\le A<ae^{2T_*}$, the [positive-capacity note](positive-capacity.md) constructs a bounded signed multiplier of the actual boost. It represents the full canonical crossing budget, equals one on a prescribed finite prefix, is positive eventually and decays uniformly across spins. A compact-moment-cone argument supplies the previously unstated upper bound on the chosen edge replacement. All possible negativity is confined to a compact annulus.
+
+A common positive envelope is equivalent to a one-sided comparison between positive test mass on that annulus and the positive part of the signed representative, with an error controlled by the test's weighted negative part. This is the remaining uniform inequality; the existence of a bounded signed representative does not prove it.
+
+For every fixed finite angular family, a compact actual Gram correction gives exact positive calibration at relative cost $O(m_2)$ for sufficiently small width. At fixed admissible width, finite cone separation also gives positive compact-density realizations, without a common bound. The near-identity width threshold must deteriorate along a rich family exhaustion: otherwise a canonical limit would retain a uniform positive fraction of a nontrivial boost, contradicting its hot growth. The original atomic input can also be the singular limit of finite smooth calibrations. Root read the complete note; no all-family positive estimate is claimed.
+
+## 2026-10-20: nonlocal positive-kernel restriction
+
+The [spin-preserving classification](spin-preserving-preconditioner.md) treats a Feller Markov kernel on all real momentum space, with exact quadratic-spin preservation, separate parity and Fourier commutation. The quadratic commutator gives dilation covariance, and hyperbolic coordinates reduce the kernel to a positive one-dimensional wave equation. Its solutions are translation/reflection mixtures. Feller continuity across the null cone identifies one common even boost law. Protecting a positive gap forces compact support, and compatible canonical vacuum fixation forces the identity on physical even tests.
+
+The [spin-jump theorem](spin-jump-preconditioner.md) covers finitely many smooth invertible jumps satisfying the explicit Schwartz-domain condition. Their finite Fresnel sums are entire in reciprocal modular time; integer-time commutation extends to continuous time and forces exact spin preservation. A second version assumes a bistochastic kernel and forward and reverse exponential moments. Neither result covers every positive operator. Arithmetic Hecke-type selections defined only on the physical spin rows and kernels outside the stated domains or moment hypotheses remain open. Root read both complete proofs; these are method restrictions, with no new spectral bound.
+
+## 2026-10-20: exact finite-family positive witness
+
+The [Gaussian parity theorem](gaussian-parity-envelope.md) constructs a positive finite primary witness for every fixed finite thermal/parity evaluation and derivative space. Centered Laplace moments converge to positive Gaussian quadrature blocks; the exact finite interpolation system then has positive weights at $E=a/t^2+O(\sqrt a)$, using only spins zero and one. The complete vacuum null factors and self-dual temperatures are retained. Injectivity makes the vacuum action strictly negative for every nonzero cone-positive kernel above $\kappa a$, $\kappa<1$.
+
+Thus the exact parity coupling ratio satisfies $q_a(\kappa a)/R_a<1$, even with arbitrary charge-dependent coefficients and exponentially precise cancellations. This closes the fixed Gaussian family's previously undecided exponentially balanced window.
+
+The [rational-cusp theorem](rational-cusp-witness.md) extends the nonpositive-vacuum conclusion to a fixed finite network of rational cusp evaluations, including exchanges between distinct residue characters. Positive finite residue vectors, uniform lifting to a common modulus and a matrix $I+O(e^{-ca})$ give exact moments at $E=a/t^2\ge a$. Its integer spins remain in a fixed finite range. Sine equations are included by spin symmetry.
+
+These witnesses match only their specified finite equations. They are neither full modular spectra nor integral spectral constructions. Moving or coalescing temperatures, growing family size, degree or cusp denominator, and non-evaluation contour families remain outside the stated results. Root read both notes and checked their elementary primary references. No new upper search was run.
+
+The current physical bracket remains
+
+$$
+\frac{1.142351}{12}\le\gamma_{\mathbb Z}
+\le\gamma_{\mathbb R}<0.11631756.
+$$
+
+This batch makes concrete progress on integer coupling, the actual whole-spectrum compensator and radial source control. It does not determine the sharp constant or prove equality of the integral and real slopes. The most direct next tasks are compatible Padé denominator/error estimates and full inverse control, positive finite-band initialization or exact-support surgery beyond the old reserve range, and the all-angular one-sided capacity estimate. All new analytic deductions await separate independent review. The exploration goal remains active.
+
+The nine new notes and two updated records passed the applicable targeted local-link, whitespace and display-delimiter checks. Previously passed checks on three frozen notes were reused; the other new-note markup and root's changed links were checked directly. No old numerical certificate was replayed. All research workers have frozen this batch.
