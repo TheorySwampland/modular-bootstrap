@@ -1,6 +1,6 @@
 # Quantitative endpoint control for a fixed repair family
 
-The actual compact-band source of a near-null and threshold feature cannot have an arbitrarily long string of small endpoint derivatives: derivatives through order $O(C)$ control its coefficients with an $e^{O(C)}$ loss. This gives a quantitative input to a distant-reservoir analysis. It does not yet give a quantitative local Gram bound for the feature values at the distant reservoir.
+The actual compact-band source of a near-null and threshold feature cannot have an arbitrarily long string of small endpoint derivatives: derivatives through order $O(C)$ control its coefficients with an $e^{O(C)}$ loss. This gives a quantitative input to a distant-reservoir analysis. The later [finite-window observation theorem](endpoint-gram.md) combines it with endpoint localization to obtain a lower function and derivative Gram $\exp[-O(C\log(CR))]$ for every $R\ge A(C+2)^P$ at integer cutoff.
 
 The [entry](../ENTRY.md) was read in full. The source and threshold notation is from [feature compatibility](feature-compatibility.md), and the finite integer design is [augmented reserve](augmented-reserve.md). All limits below distinguish a fixed family from growing cutoff. The derivation is new and has not received separate independent review.
 
@@ -140,9 +140,9 @@ $$
 \tag{12}
 $$
 
-The accompanying [endpoint analysis](endpoint-reserve.md) proves that output rows $0$ and $1$ already distinguish the full source family modulo row constants. This makes the row selection in [feature compatibility](feature-compatibility.md) explicit for the actual kernel. It does not yet quantify the lower Gram on a distant finite real interval.
+The accompanying [endpoint analysis](endpoint-reserve.md) proves that output rows $0$ and $1$ already distinguish the full source family modulo row constants. This makes the row selection in [feature compatibility](feature-compatibility.md) explicit for the actual kernel. The resulting endpoint jets are converted to a quantitative lower Gram on a distant finite real interval in [finite-window observation](endpoint-gram.md).
 
-The distinction matters. A nonzero endpoint jet gives a nonzero algebraic oscillatory term after frequency localization. To obtain a reserve for the actual input, one still needs a uniform lower bound for the complete unfiltered feature family on the chosen real interval. The lower-frequency continuum, the remainder after the endpoint expansion, and conditioning among the nearby endpoint frequencies must all be included. A formal leading term alone does not prove that lower bound.
+The distinction matters. A nonzero endpoint jet gives a nonzero algebraic oscillatory term after frequency localization. A formal leading term alone does not prove a lower bound for the complete unfiltered feature family. The [finite-window proof](endpoint-gram.md) includes the exterior convolution tail and the endpoint-expansion remainder, and isolates one positive carrier so that only a single Laurent polynomial needs conditioning. Passing its Lebesgue Gram bound to a finite reserve for the actual modular input still requires the thermal comparison and tail estimates.
 
 ## Exact correlation for a narrow rounding cell
 
@@ -198,6 +198,6 @@ and the small Hilbert norm of $P_Ch$ does not by itself control it in a poorly c
 
 ## Rate that is still needed
 
-An endpoint Gram estimate with inverse cost $R^{O(C)}$ would improve the ineffective nondecay subsequence and would be valuable even at fixed $C$. Its logarithmic cost is nevertheless $O(C\log R)$, which is too large by itself for the current cascade budget proportional to $C$ when $R$ grows polynomially with $C$.
+The [finite-window theorem](endpoint-gram.md) replaces the ineffective nondecay subsequence by every $R\ge A(C+2)^P$ at integer $C$, with inverse Gram cost $\exp[O(C\log(CR))]$. Its logarithmic cost is too large by itself for the current cascade budget proportional to $C$ when $R$ grows polynomially with $C$.
 
-Closing that budget requires a bound on the actual correlated target in the Gram metric, or a cancellation estimate for the complete repaired response. The endpoint jet bound (2), explicit row selection, and narrow-cell identity (14) supply concrete ingredients, but no sufficient uniform cascade rate or first usable reservoir bound is proved in this note.
+Closing that budget requires a bound on the actual correlated target in the Gram metric, or a cancellation estimate for the complete repaired response. The endpoint jet bound (2), explicit row selection, narrow-cell identity (14), and the source-dependent endpoint seminorm retained in [finite-window observation](endpoint-gram.md), equation (35), supply concrete ingredients. The first Lebesgue observation radius is now polynomially bounded; a sufficient uniform cascade rate and its full actual-input reservoir estimates remain unproved.

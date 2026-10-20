@@ -42,6 +42,8 @@ Here $F_B$ is the compressed all-spin Bessel window from [correlated-energy.md](
 
 Equation (4) removes the exact inverse-energy test used against the ordinary transport. It does not bound the full inverse energy or the threshold-anchor term. The new weighted moments also do not imply vanishing ordinary row masses or the scalar square-root moment, so the arithmetic cancellations established for the ordinary transport do not carry over.
 
+The subsequent [growing genuine-window transport](window-energy.md) replaces these polynomial tests by $\lfloor\log(a)/100\rfloor+1$ actual near-null windows, restores every ordinary half-energy moment up to any fixed order, and retains a certified box margin above $0.468a$. The complementary inverse energy and threshold remain open.
+
 ## Actual dual weight
 
 Use the fixed-order window $v_B$ and the exact all-spin null vector
