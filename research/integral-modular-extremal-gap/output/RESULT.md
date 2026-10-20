@@ -3,10 +3,10 @@
 The sharp constant $\gamma_{\mathbb Z}$ is not determined. The current bracket, using the accepted source results and the new analytic deductions in this unit, is
 
 $$
-\boxed{\frac{1.142351}{12}\le\gamma_{\mathbb Z}\le\gamma_{\mathbb R}\le0.11657991.}
+\boxed{\frac{1.142351}{12}\le\gamma_{\mathbb Z}\le\gamma_{\mathbb R}<0.11648080.}
 $$
 
-The lower endpoint is $0.095195916666\ldots$. A new shaped-inverse and normalized-anchor argument closes the previously conditional initialization premise. A new five-shape functional improves the accepted upper bound $0.116837$ by $0.00025709$ and retains its published HMR kernel premise. The new analytic deductions have complete recorded derivations but await independent review. Neither a matching extremal sequence nor equality of the integral and real slopes has been proved.
+The lower endpoint is $0.095195916666\ldots$. A new shaped-inverse and normalized-anchor argument closes the previously conditional initialization premise. A new fifteen-shape measure and finite-functional limiting argument improve the accepted upper bound $0.116837$ by $0.00035620$ at the stated precision, retaining its published HMR kernel premise. The new analytic deductions have complete recorded derivations but await independent review. Neither a matching extremal sequence nor equality of the integral and real slopes has been proved.
 
 ## Baseline
 
@@ -43,19 +43,25 @@ The corresponding [source-energy dual](../work/source-energy-dual.md) is attaine
 
 ## Improved universal upper bound
 
-The [new exclusion theorem](../work/upper-shape.md) proves that every admissible spectrum at every sufficiently large real charge satisfies
+The [new measure theorem](../work/upper-measure.md) and its completed certificates prove
 
 $$
-\Delta_1<\frac{11657991}{10^8}c.
+\gamma_{\mathbb Z}\le\gamma_{\mathbb R}\le\mu(v_*)<0.11648080,
+\qquad
+\mu(v_*)=\frac1{12}\left[1+\frac{K(1-v_*)^2}{K(v_*)^2}\right].
 $$
 
-The change is a different five-shape multiplier. New continuous-domain certificates cover the [primary contour](../work/upper-shape-primary.json), [vacuum contour](../work/upper-shape-vacuum.json), and [mixed-real expression](../work/upper-shape-real.json). They accepted 2,703,677 rational rectangles, 114,551 rational rectangles, and 102 real intervals respectively, with zero pending regions. The angular bounds retain the exact infinite Fourier tails. A sum-of-squares denominator enclosure resolves the narrowest new factor without dropping its Cauchy tail; the completed primary record retains both producer versions and their hashes.
+Here $v_*$ is the exact vacuum root of the new rational fifteen-atom shape measure. The [elliptic-ratio certificate](../work/upper-measure-limit.json) places $\mu(v_*)$ between $0.11648079842159410620548856$ and $0.11648079842159410620602935$. For every $\varepsilon>0$, a finite rational shape family followed by integer ceiling powers excludes $\Delta_1\ge[\mu(v_*)+\varepsilon]c$ at all sufficiently large real charges. No infinite multiplier is used. A separately certified fixed three-scale family excludes $\Delta_1\ge0.11648086c$; the slightly stronger limiting coefficient is not attributed to that single family.
 
-The [scalar certificate](../work/upper-shape-scalar.json) passed over all rounded-strength boxes at 130 decimal digits. The real derivative estimate is now $M^+\ge r+z/480$. Every endpoint donor margin exceeds $2.6\times10^{-8}$, and the complete-vacuum saddle rate exceeds $0.086$ while its negative real contribution has rate below $0.07$. The accepted Barnes and swapping results apply to the new finite multipliers. The proof includes the complete vacuum and every real primary dimension, including the unbounded high-dimension region.
+New continuous-domain certificates cover the [primary contour](../work/upper-measure-primary-fast3.json), [vacuum contour](../work/upper-measure-vacuum.json), and [mixed-real expression](../work/upper-measure-real.json). They accepted 6,705,556 rational rectangles, 118,048 rational rectangles, and 148 real intervals respectively, with zero pending regions. The primary cover's largest upper endpoint is below $2.043999992151<2.044$. Every angular leaf retains the exact infinite Fourier tail. A centered polynomial enclosure preserves cancellation inside the finite Fourier numerator; the positive sum-of-squares denominator and independent strength boxes are unchanged. Only pending rectangles were resumed. The final metadata retains the entire producer and subcover chain, and the large original stream is preserved as [ordered byte parts with exact hashes](../work/upper-measure-primary.rectangle.index.json).
 
-At a fixed proposed vacuum saddle, the stationary, angular, and real inequalities are linear in the positive measure on shape parameters. This gives a useful variational search formulation. A generic cusp calculation also explains why sufficiently small three-scale endpoint cycles have positive total gain. These observations guide further searches; neither certifies optimality of the shape family. Sampled LP candidates that missed a narrow angular peak are retained as exploration records and are excluded from the proof.
+The [scalar certificate](../work/upper-measure-scalar.json) passed over all rounded-strength boxes at 130 decimal digits. The real derivative estimate is $M^+\ge r+z/1200$. Every endpoint donor margin exceeds $2.6727\times10^{-8}$, the complete-vacuum saddle rate exceeds $0.0877984$, and its negative real contribution has rate below $0.068311$. The accepted Barnes and swapping results apply to the new finite multipliers. The proof includes the complete vacuum and every real primary dimension, including the unbounded high-dimension region.
 
-The preceding [scalar-only improvement](../work/upper-improvement.md) established $0.11683581$, and the [stronger angular estimate for the old family](../work/upper-next.md) established $0.11674782$. The new shape improves the latter by $0.00016791$.
+At a fixed proposed vacuum saddle, the stationary, angular, and real inequalities are linear in the positive shape measure. The strict-measure theorem proves that positive measures on compact positive-width shape sets can be approximated by finite rational atomic measures while preserving every strict constraint. Upper semicontinuity handles the complex logarithmic zeros; a generic positive three-scale cycle completes the finite exclusion. This identifies the closure of this sufficient functional family, not the sharp spectral constant.
+
+The same note proves that finite sampled angular duals can fail globally because a shape matching a sampled complex zero has logarithmic cost $-\infty$. Continuous pricing therefore needs more than an ordinary finite-grid dual. Separate [continuum trials](../work/upper-measure-continuum.md) give explicit segment and circle formulas but no better feasible bound. Unsuccessful sampled candidates remain exploration records and are excluded from the proof.
+
+The preceding [five-shape theorem](../work/upper-shape.md) established $0.11657991$. The new bound improves that coefficient by $0.00009911$. Earlier steps established [the scalar improvement](../work/upper-improvement.md) $0.11683581$ and [the stronger angular estimate for the old family](../work/upper-next.md) $0.11674782$.
 
 Integrality is not needed for this exclusion, so it applies to $\gamma_{\mathbb R}$ as well. No effective charge threshold or matching construction is supplied. The improvement is a bound on the requested full class, not only on the sufficient range of the source construction.
 

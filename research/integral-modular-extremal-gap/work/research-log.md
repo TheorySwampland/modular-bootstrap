@@ -152,3 +152,33 @@ The resulting compact direct spectral distribution would itself be modular. Its 
 The distant integer-design theorem therefore matches any fixed near-null and threshold-response target, including a preceding lower-band defect, while choosing each reservoir row count to be a nearest integer. No ordinary row-mass moments are imposed. The same exponentially small individual node-motion bound survives. The number of extra rows and the first reservoir energy remain uncontrolled, and no complete-response convergence estimate for an infinite cascade follows. The main numerical bracket is unchanged by this theorem.
 
 Root and construction derived the differential and compact-distribution bridge together, read the resulting proof, and updated the affected result and reserve interfaces. This is a new analytic deduction pending independent review, not a claim to have completed integralization of an arbitrary real modular spectrum.
+
+## 2026-10-20: positive-measure upper bound
+
+The finite-row compatibility batch was committed and synchronized as `2b59c36`. The new [fifteen-atom measure](upper-measure.md) has now completed every continuous-domain certificate. It proves
+
+$$
+\gamma_{\mathbb Z}\le\gamma_{\mathbb R}\le\mu(v_*)<0.11648080,
+$$
+
+where the certified elliptic-ratio interval is
+
+$$
+0.11648079842159410620548856
+<\mu(v_*)<
+0.11648079842159410620602935.
+$$
+
+The displayed rational upper coefficient improves the preceding $0.11657991$ by $0.00009911$, and the accepted $0.116837$ benchmark by $0.00035620$. It retains the same published HMR kernel-positivity premise. The lower endpoint remains $1.142351/12$; no matching extremal sequence or sharp value is supplied.
+
+The [strict-measure theorem](upper-measure.md) proves that every strictly feasible positive measure on a compact positive-width shape set is approximable by finite rational atomic measures without losing its full angular, real or vacuum constraints. The logarithmic angular kernel is upper semicontinuous, including value $-\infty$ at a complex shape zero, so weak convergence and compactness preserve uniform strict upper margins. The simple vacuum root persists. A positive three-scale endpoint cycle then supplies finite excluding functionals for every coefficient above $\mu(v_*)$. This is a closure theorem for a sufficient functional family, not an optimality theorem for modular spectra.
+
+The [terminal primary metadata](upper-measure-primary-fast3.json) records 13,411,111 visited nodes and 6,705,556 accepted rational rectangles, with zero pending regions and largest upper endpoint below $2.043999992151<511/250$. The vacuum cover accepted 118,048 rectangles, and the mixed-real cover accepted 148 closed intervals with $P>1/50$, also with zero pending regions. Every angular leaf retains the infinite Fourier tail and independent $0.1\%$ strength box.
+
+The original primary producer reached 12 million nodes with 23 pending rectangles. Its 5,999,989 accepted leaves were preserved. Three continuations handled only the saved pending sets, using a midpoint mean-value enclosure of the finite Fourier numerator that retains cancellations before interval multiplication. The infinite tails, positive real denominator, logarithm estimate and strict target were unchanged. A further radial-derivative enclosure was explored on a few pending boxes but was not needed for the completed cover. All provenance and segment hashes are retained. The original 194,069,407-byte gzip stream is stored as four ordered byte parts; its [index](upper-measure-primary.rectangle.index.json) preserves both the compressed and decompressed hashes.
+
+The fixed three-scale [scalar certificate](upper-measure-scalar.json) passed at 130 decimal digits, enclosing every rounded-strength box. It gives the separate concrete threshold $0.11648086$, endpoint donor margins above $2.6727\times10^{-8}$, positive vacuum phase above $0.0877984$, and negative real-vacuum phase below $0.068311$. The limiting threshold uses successively closer finite scales and mixing parameters, not a claim that this single fixed family excludes exactly at $\mu(v_*)$. The full proof covers the complete vacuum and every real primary dimension, including the unbounded high-primary region, with no effective charge threshold.
+
+The measure formulation also exposes a finite-grid dual obstruction: an atom matching a sampled complex zero has angular cost $-\infty$. A finite dual supported at such samples cannot price the full continuous shape domain. The [continuum trial](upper-measure-continuum.md) records explicit uniform-segment, arcsine and circle potentials; none supplied a stronger feasible bound. These unsuccessful candidates and the exploratory search remain separate from the completed certificates.
+
+Root integration read the new proof and changed numerical interfaces, inspected the terminal certificate records and archive index, and updated the main result. Previously accepted continuous covers were not replayed, and no optional independent audit was added. The sharp problem remains open. The most useful construction target is now quantitative control of the enlarged-row distant designs and their complete infinite correction, or a source-energy compensator beyond the present envelope ceiling. The upper side retains the continuous positive-measure problem and the independent spin-dependent functional route.

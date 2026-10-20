@@ -1,0 +1,49 @@
+{
+  "status": "Four pending-rectangle probes only; no cover was run",
+  "prior_metadata": "upper-measure-primary.json",
+  "prior_metadata_sha256": "8428da65a5a442c89b37f77c71bc076d402411f6415551d30650622be18d843c",
+  "prior_tried": 6000000,
+  "driver": "upper-measure-cover-fast.py",
+  "driver_sha256": "4b4648625305dd3125c221cf29375fe3343ceb31f14557b6e67056d22b9e43d0",
+  "final_driver_sha256": "c355419930f29ed17f381382d64199027e65bc561f3144a9d1cb47238f36e944",
+  "post_probe_change": "Metadata-only change: inherited segment paths are filenames relative to the metadata directory, with same-directory continuation required. Numerical enclosure unchanged; probes not repeated.",
+  "bound": "511/250",
+  "result": [
+    {
+      "pending_index": -1,
+      "rectangle": ["145243003/20971520000", "7262181/1048576000", "524203/524288", "4193625/4194304"],
+      "legacy_upper": "[2.0747694398341065368207744291952250014154909378 +/- 1.49e-47]",
+      "centered_upper": "[1.9737217047959995074113106133566752227755800332 +/- 4.20e-47]",
+      "legacy_pass": false,
+      "centered_pass": true,
+      "seconds": 0.0061139160534366965
+    },
+    {
+      "pending_index": -2,
+      "rectangle": ["72621193/10485760000", "145243003/20971520000", "524203/524288", "2096813/2097152"],
+      "legacy_upper": "[2.0777291589233633890217445740286658017018760694 +/- 8.44e-48]",
+      "centered_upper": "[1.9765477354046230459731678561150865139691900386 +/- 3.94e-47]",
+      "legacy_pass": false,
+      "centered_pass": true,
+      "seconds": 0.0061823750147596
+    },
+    {
+      "pending_index": -5,
+      "rectangle": ["2269393/327680000", "9078189/1310720000", "65525/65536", "262101/262144"],
+      "legacy_upper": "[3.6215435528438371048711498968565720475541537917 +/- 4.44e-47]",
+      "centered_upper": "[2.0689548599981470423341712689242211293167820552 +/- 1.41e-47]",
+      "legacy_pass": false,
+      "centered_pass": false,
+      "seconds": 0.007703792012762278
+    },
+    {
+      "pending_index": -10,
+      "rectangle": ["14149/2048000", "142107/20480000", "2047/2048", "4095/4096"],
+      "legacy_upper": "[52.604040040957476102637045855730899485403833114 +/- 4.85e-47]",
+      "centered_upper": "[9.5388689870703790924459826927393474788077428055 +/- 1.09e-47]",
+      "legacy_pass": false,
+      "centered_pass": false,
+      "seconds": 0.006264458992518485
+    }
+  ]
+}

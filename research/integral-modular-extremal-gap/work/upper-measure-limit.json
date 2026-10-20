@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "scope": "Certify the reflected elliptic ratio from the already proved base root bracket.\n\nThis is a new consequence of the strict-measure closure theorem. It does not\nrerun the scalar root certificate or any continuous-domain cover.",
+  "vacuum_root_bracket": [
+    "0.8959596816542273554987466975567573025935482452385608787061580205586672403701568696198",
+    "0.8959596816542273555027466975567573025935482452385608787061580205586672403701568696198"
+  ],
+  "limiting_coefficient": [
+    "0.116480798421594106205488563665773252746371543",
+    "0.116480798421594106206029347998422322198661326"
+  ],
+  "rational_upper": "145601/1250000",
+  "rational_upper_decimal": "0.11648080",
+  "margin": [
+    "0.000000001578405893793970652001577677801338674",
+    "0.000000001578405893794511436334226747253628457"
+  ],
+  "interval_decimal_precision": 130,
+  "AGM_steps": 24,
+  "scalar_certificate_sha256": "f01ddd036eab944892b931a4a64da6c7f93ee9fcd15cd8609d35e4c50095efb4",
+  "shape_sha256": "851f69f7277963d1f12489e863be9df207ec7f990a4f01640547570e5c6c6833",
+  "theorem_dependency": "upper-measure.md: strict-measure closure and finite endpoint-cycle lemma",
+  "global_cover_required": [
+    "upper-measure-primary.json",
+    "upper-measure-vacuum.json",
+    "upper-measure-real.json"
+  ],
+  "new_global_cover_performed": false,
+  "inherited_positive_HMR_kernel_theorem": true
+}

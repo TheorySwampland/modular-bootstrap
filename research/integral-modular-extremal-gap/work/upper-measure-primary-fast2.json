@@ -1,0 +1,214 @@
+{
+  "mode": "primary",
+  "shape": [
+    {
+      "J": 14000,
+      "B": 18000,
+      "n": "552333/50000000000"
+    },
+    {
+      "J": 15000,
+      "B": 18000,
+      "n": "7971567/1000000000000"
+    },
+    {
+      "J": 17958,
+      "B": 17189,
+      "n": "200102013/1000000000000"
+    },
+    {
+      "J": 20000,
+      "B": 13000,
+      "n": "5377423/40000000000"
+    },
+    {
+      "J": 21795,
+      "B": 12059,
+      "n": "10264147/125000000000"
+    },
+    {
+      "J": 22000,
+      "B": 9000,
+      "n": "3189011/62500000000"
+    },
+    {
+      "J": 22798,
+      "B": 674,
+      "n": "8864519/500000000000"
+    },
+    {
+      "J": 23000,
+      "B": 500,
+      "n": "550751/25000000000"
+    },
+    {
+      "J": 23000,
+      "B": 1500,
+      "n": "1064291/25000000000"
+    },
+    {
+      "J": 23000,
+      "B": 2500,
+      "n": "12882629/250000000000"
+    },
+    {
+      "J": 23000,
+      "B": 4000,
+      "n": "2965943/40000000000"
+    },
+    {
+      "J": 23000,
+      "B": 6000,
+      "n": "118846359/1000000000000"
+    },
+    {
+      "J": 23000,
+      "B": 9000,
+      "n": "147262249/1000000000000"
+    },
+    {
+      "J": 22221,
+      "B": 2985,
+      "n": "1877651/1000000000000"
+    },
+    {
+      "J": 22166,
+      "B": 200,
+      "n": "10399/8000000000"
+    }
+  ],
+  "strength_relative_uncertainty": "1/1000",
+  "radial_domain": [
+    "0",
+    "1/128"
+  ],
+  "angular_cosine_domain": [
+    "-1",
+    "1"
+  ],
+  "bound": "511/250",
+  "prefix_bound": "0.015837551168246477573120500892400741577148437500",
+  "prefix_domain": [
+    "0",
+    "1/10000"
+  ],
+  "shape_sha256": "851f69f7277963d1f12489e863be9df207ec7f990a4f01640547570e5c6c6833",
+  "precision_bits": 160,
+  "series_degree": 24,
+  "Cauchy_radius": "1/1000",
+  "complete": false,
+  "tried": 13300000,
+  "passed": 6649995,
+  "pending": 11,
+  "pending_rectangle": [
+    [
+      "1/10000",
+      "1/128",
+      "0",
+      "1/4"
+    ],
+    [
+      "1/10000",
+      "1/128",
+      "1/4",
+      "3/8"
+    ],
+    [
+      "1/10000",
+      "1/128",
+      "3/8",
+      "13/32"
+    ],
+    [
+      "1/10000",
+      "633/160000",
+      "13/32",
+      "7/16"
+    ],
+    [
+      "633/160000",
+      "1883/320000",
+      "13/32",
+      "27/64"
+    ],
+    [
+      "1883/320000",
+      "4383/640000",
+      "13/32",
+      "53/128"
+    ],
+    [
+      "4383/640000",
+      "9383/1280000",
+      "13/32",
+      "209/512"
+    ],
+    [
+      "4383/640000",
+      "18149/2560000",
+      "209/512",
+      "419/1024"
+    ],
+    [
+      "4383/640000",
+      "140873/20480000",
+      "419/1024",
+      "1677/4096"
+    ],
+    [
+      "140873/20480000",
+      "14149/2048000",
+      "419/1024",
+      "3353/8192"
+    ],
+    [
+      "140873/20480000",
+      "282363/40960000",
+      "3353/8192",
+      "1677/4096"
+    ]
+  ],
+  "maximum_upper": "[2.0439999921509141082921504951093401705720076410 +/- 1.95e-47]",
+  "maximum_rectangle": [
+    "36271417/5242880000",
+    "290171953/41943040000",
+    "4193743/4194304",
+    "262109/262144"
+  ],
+  "rectangle_sha256": "041bae2fff1506bd502282d892b5c03c292b24ce160aaaf78e31fd2bda8c5646",
+  "source_sha256": "a98c023a8722071359ba22fcb80065136bc043c54879aa8414a415a003fb7c0a",
+  "driver_sha256": "c355419930f29ed17f381382d64199027e65bc561f3144a9d1cb47238f36e944",
+  "base_driver_sha256": "352d2d1a707d5d2a29fc7365856a3d68c6203bee7304749d53099a31b84b8666",
+  "producer_history": [
+    "352d2d1a707d5d2a29fc7365856a3d68c6203bee7304749d53099a31b84b8666",
+    "352d2d1a707d5d2a29fc7365856a3d68c6203bee7304749d53099a31b84b8666",
+    "c355419930f29ed17f381382d64199027e65bc561f3144a9d1cb47238f36e944"
+  ],
+  "prior_cover_segment": [
+    {
+      "metadata_path": "upper-measure-primary.json",
+      "metadata_sha256": "11845e687e8d3a713cb9669aa5caf9505c330c4c00c793afb5e47da5f686c34d",
+      "rectangle_path": "upper-measure-primary.rectangle.jsonl.gz",
+      "rectangle_sha256": "ddfa91453012a2a84f785a17ccf5f89d390621bc3f28bbc916a439ebc7aa7c73",
+      "driver_sha256": "352d2d1a707d5d2a29fc7365856a3d68c6203bee7304749d53099a31b84b8666",
+      "scope": "Previously accepted leaves only; bounds not replayed."
+    },
+    {
+      "metadata_path": "upper-measure-primary-fast.json",
+      "metadata_sha256": "d97ce2044064b4d1564283b1eae904c45ecff4cca41374399bc0d87ded2f5b98",
+      "rectangle_path": "upper-measure-primary-fast.rectangle.jsonl.gz",
+      "rectangle_sha256": "e6b751fc31bc0daa9689ab04c53a35be569ae70a346fe230159dc45fa96b6ec5",
+      "driver_sha256": "c355419930f29ed17f381382d64199027e65bc561f3144a9d1cb47238f36e944",
+      "scope": "Previously accepted leaves only; bounds not replayed."
+    }
+  ],
+  "prior_cover_segment_path_base": "metadata_directory",
+  "segment_tried": 1000000,
+  "segment_passed": 500006,
+  "segment_centered_passed": 500006,
+  "segment_legacy_passed": 0,
+  "radial_balance": "1/16",
+  "real_denominator": "sum of squares with separate E4 and D Cauchy tails",
+  "finite_numerator": "pathwise bivariate midpoint mean-value enclosure; original tail retained",
+  "seconds": 1937.6229134168825
+}

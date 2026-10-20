@@ -1,0 +1,32 @@
+{
+  "format": "ordered byte parts of one gzip stream; concatenate before decompression",
+  "original_path": "upper-measure-primary.rectangle.jsonl.gz",
+  "original_bytes": 194069407,
+  "compressed_sha256": "2dd5197ab171c8fea3421ddd4d16bc4108ddf1f67e7e694893d6cd7d8abdf496",
+  "uncompressed_sha256": "ddfa91453012a2a84f785a17ccf5f89d390621bc3f28bbc916a439ebc7aa7c73",
+  "leaf_count": 5999989,
+  "metadata_path": "upper-measure-primary.json",
+  "metadata_sha256": "11845e687e8d3a713cb9669aa5caf9505c330c4c00c793afb5e47da5f686c34d",
+  "part": [
+    {
+      "path": "upper-measure-primary.rectangle.jsonl.gz.part001",
+      "bytes": 50331648,
+      "sha256": "7d71479518cc794d149454638d514590bb9a8b3f64ad32f04bcf218bf35d994e"
+    },
+    {
+      "path": "upper-measure-primary.rectangle.jsonl.gz.part002",
+      "bytes": 50331648,
+      "sha256": "ab6b6c99a1e5967ddd34fa7d00cceb525c9892120bb1a9d8c8eeaf3d55c6ff3b"
+    },
+    {
+      "path": "upper-measure-primary.rectangle.jsonl.gz.part003",
+      "bytes": 50331648,
+      "sha256": "fe8af0355c0e29b9f0c2c0886efc73fb9c0764cc25053c1d24381ece83e2ec91"
+    },
+    {
+      "path": "upper-measure-primary.rectangle.jsonl.gz.part004",
+      "bytes": 43074463,
+      "sha256": "be8b0b3624e1c02f947a5b67ef0ba3f4b8e14647a05e9e7e62d11d52100666f4"
+    }
+  ]
+}

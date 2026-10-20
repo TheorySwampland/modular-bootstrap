@@ -1,0 +1,74 @@
+[
+  {
+    "status": "NUMERICAL_ONLY",
+    "family": "uniform circle",
+    "success": false,
+    "message": "Positive directional derivative for linesearch",
+    "C": 29999.99968887435,
+    "R": 5000.000000014716,
+    "mass": 0.0003801868421624296,
+    "v": 0.9001452372705444,
+    "mu": 0.11591136048970863,
+    "min_constraint": -19.149288337189603,
+    "jv": 23887.338918592373,
+    "x": [
+      1.199999987554974,
+      0.5000000000014716,
+      0.9001452372705444
+    ]
+  },
+  {
+    "status": "NUMERICAL_ONLY",
+    "family": "uniform circle",
+    "success": false,
+    "message": "Positive directional derivative for linesearch",
+    "C": 25000.0,
+    "R": 2000.0,
+    "mass": 0.00013360661185494684,
+    "v": 0.895,
+    "mu": 0.11661036249797979,
+    "min_constraint": -22.675534988739706,
+    "jv": 21559.358815518073,
+    "x": [
+      1.0,
+      0.2,
+      0.895
+    ]
+  },
+  {
+    "status": "NUMERICAL_ONLY",
+    "family": "uniform circle",
+    "success": false,
+    "message": "Positive directional derivative for linesearch",
+    "C": 40000.0,
+    "R": 10000.0,
+    "mass": 0.0012105267540006058,
+    "v": 0.905,
+    "mu": 0.1152413692122536,
+    "min_constraint": -39.09538049002029,
+    "jv": 26446.59837071311,
+    "x": [
+      1.6,
+      1.0,
+      0.905
+    ]
+  },
+  {
+    "status": "NUMERICAL_ONLY",
+    "family": "uniform circle",
+    "success": false,
+    "message": "Positive directional derivative for linesearch",
+    "C": 34999.970261570204,
+    "R": 3000.0179416471833,
+    "mass": 0.00030140228678655564,
+    "v": 0.89,
+    "mu": 0.11727976461944872,
+    "min_constraint": -51.43929832878684,
+    "jv": 19608.2407329002,
+    "x": [
+      1.399998810462808,
+      0.30000179416471834,
+      0.89
+    ]
+  }
+]
