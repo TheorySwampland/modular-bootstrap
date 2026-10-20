@@ -166,6 +166,8 @@ P_\nu(1-v)=\frac{2-3v+\pi^2/[2K(v)^2]-72vN}{1-v}.
 
 Thus \(N>0\) and real positivity force \(v<v_{\rm real}\), where \(3v_{\rm real}-2=\pi^2/[2K(v_{\rm real})^2]\). This is a floor for the stated sufficient proof class, not a spectral lower bound. It leaves the established upper bound unchanged. The companion [angular potential note](measure-dual-potential.md) supplies a continuous circle-dual ansatz and its verification conditions without an optimality claim.
 
+The later [direct real-phase replacement theorem](real-phase-relaxation.md) removes the whole \(P_\nu>0\) condition. It uses the exact nonnegative sign of the first real contribution, a weaker scalar condition for the negative primary phase, the existing direct negative-vacuum envelope, and a one-sided endpoint-layer estimate. Its enlarged proof class is not subject to the \(P\)-positive floor above. No new feasible multiplier or improved numerical bound is asserted in that follow-up.
+
 ## Finite-dual obstruction
 
 Continuous shape optimization has a singularity that is invisible in a fixed dictionary. Let \(y_0=(r_0,x_0)\) be an interior angular point, with nonreal nome argument \(q_0\), and suppose

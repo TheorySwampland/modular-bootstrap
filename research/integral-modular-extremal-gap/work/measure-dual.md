@@ -1,6 +1,8 @@
 # Measure dual and universal real barrier
 
-Date: 2026-10-20. Status: a universal one-point dual certificate proves a floor for the positive-shape measure proof class. A separate logarithmic-potential construction supplies a continuous angular dual ansatz, without a claim of optimality or dual attainment. The established spectral upper bound remains \(\gamma_{\mathbb Z}\le\gamma_{\mathbb R}<0.11648080\).
+Date: 2026-10-20. Status: a universal one-point dual certificate proves a floor for the explicitly \(P\)-positive shape-measure class defined below. A separate logarithmic-potential construction supplies a continuous angular dual ansatz, without a claim of optimality or dual attainment. The established spectral upper bound remains \(\gamma_{\mathbb Z}\le\gamma_{\mathbb R}<0.11648080\).
+
+The subsequent [direct real-phase replacement](real-phase-relaxation.md) removes the condition \(P_\nu>0\) from the exclusion theorem by retaining exact signs and controlling only the negative real phase. Therefore the floor proved here is not a floor for that enlarged positive-measure class. The one-point dual certificate and its narrower scope remain valid.
 
 ## Universal barrier
 
