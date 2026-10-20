@@ -11,6 +11,8 @@ $$
 
 For the fixed modified source, inner cutoff \(C=.281a\), final cutoff \(B=.36a\), and cosine degree \(N=\lceil35B\rceil\), this error has upper root-energy rate \(6.91800681059\ldots\), below the required cap \(7.53982236861\ldots\). The remaining collar energy is therefore equivalent, at the required exponential scale, to one explicit finite Schur contraction. No bound below the cap is proved for that contraction here.
 
+The later [actual collar obstruction](pade-collar-obstruction.md) proves that this particular contraction has square-root lower rate at least \(7.8814\), above the cap. The relative approximation and equivalence below remain valid; they now transfer an actual failure for this fixed source.
+
 The [entry](../ENTRY.md) was read in full. The inputs are the exact block identity in [shaped cutoff flow](shaped-cutoff-flow.md), the [relative cosine model](relative-cosine-model.md), and the [complete interior source bound](interior-source-bound.md). The source is the fixed large-multiplicity source of [scalar multiplicity cancellation](scalar-multiplicity-cancellation.md); neither its multiplicity nor its compensator is changed. The stability estimate is a new deduction, and only this new note was edited in this batch.
 
 ## Exact block and perturbed block

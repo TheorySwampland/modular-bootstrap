@@ -317,3 +317,5 @@ Thus a strict root-energy bound below \(4\pi\sqrt\beta\) for the last integral i
 The screened source \(h_t\) is not the original density \(w_a\), and the box bound in (4) has not been proved for it. Positivity of the quadratic form also does not make the screened kernel entrywise positive. Neither fact permits applying the preceding absolute-envelope argument directly to the integral in (26).
 
 This leaves a concrete all-mode obligation on a smaller interval of cutoff values. It does not settle the final inverse norm, its augmented threshold coordinate, a new positive initializer, or the sharp integral primary gap.
+
+The later [actual collar obstruction](pade-collar-obstruction.md) combines this strict interior upper bound with the radial-window lower theorem. For this fixed source, the integral in (26) has square-root lower rate at least \(7.8814\), above the desired cap. The interior bound remains valid, and the failure is localized in the screened outer collar.

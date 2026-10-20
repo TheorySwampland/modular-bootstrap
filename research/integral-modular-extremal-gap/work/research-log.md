@@ -2769,3 +2769,33 @@ The principal change in direction is the actual failure of the current Padé sou
 Other useful interfaces survive: the growing scalar Eisenstein window has a strict complete-form bound; the modular angular adjoint covers a full root disk; actual centroid capacity is reduced to weighted moment matrices; and the common angular reservoir has ample leading capacity but lacks exponential matching. Signed mean and exact angular-moment theorems identify costs that a new repair must retain.
 
 Root read each new derivation once for integration and reused the workers' minimal checks. Three missing mathematical plus signs in new displays were corrected during integration, without changing their intended formulas or constants. Root added the full-spin multiplicity theorem, successor status links, and the integrated result and log. New-note format and local-link checks were used; no independent proof review or old certificate replay was commissioned. The new analytic deductions await separate independent review.
+
+## 2026-10-21: location of the Padé failure
+
+The [collar obstruction](pade-collar-obstruction.md) propagates the actual radial lower bound through the already established operator identities. The complete inner norm at $.281a$ has rate below $7.531$, so the screened outer collar retains lower rate at least $7.8814$. The relative finite Schur error has rate below $6.919$, hence its actual finite contraction has square-root lower rate at least $7.8814$, or squared rate at least $15.7628$.
+
+The full source Hilbert norm has upper rate $T_*=4\pi\sqrt{.28}$. At spectral threshold $e^{-2.46a}$, the complementary inverse norm has rate at most $T_*+1.23=7.8794983\ldots$, strictly smaller than the obstruction. The finite $O(a^2)$-dimensional block below that threshold therefore retains the failure. A source-coupled actual eigenvector has eigenvalue rate at most $-2(7.8814-T_*)<-2.4638$. Energy-orthogonal projection also places a large component outside the controlled angular span.
+
+These are statements about the complete operator and the actual source, not test-class counterexamples. A successful deformation must cancel a response of rate at least $7.8814$ in the inverse metric; this does not imply a comparable ordinary mass or pointwise reserve cost. The exact collar and finite-matrix formulations remain useful coordinates for a new compensator.
+
+## 2026-10-21: degree retuning obstruction
+
+The [actual transport tradeoff](transport-degree-tradeoff.md) derives a necessary target-box inequality from a positive, atom-free spin-one endpoint integral. Root location first places every admitted linear Padé degree inside the coupled-potential range. The actual coupled law then gives $\lambda+2\rho<.232$. Compatibility with the derivative cap additionally requires $\lambda>.220$ and $\rho<.005093$.
+
+The [radial degree theorem](radial-degree-obstruction.md) excludes that entire remaining range, including sublinear turning multiplicity. The complete first unreproduced coefficient has rate greater than $7.875$; the endpoint polynomial estimate loses less than $.157$, while the actual-column replacement stays below $6.91$. Both the original and modified source have a real-interval lower rate greater than $7.71$, above the cap. All fixed linear degree retunings retaining the actual box and exact orthogonality budget therefore fail. A successor needs a different denominator or projection mechanism, source modification, or geometry.
+
+## 2026-10-21: complete theta matching
+
+The [complete contact theorem](complete-theta-contact.md) constructs a strictly positive measure for the full odd theta product through a Fredholm equation with norm below $1/180$. Its weighted line curvature exceeds $49A/50$, proving the entire reference-circle obstacle. The [calibration theorem](full-modular-calibration.md) proves the exact reciprocity derivative $c'=-M'n$, the strict monotonicity $(\kappa-M-48c)'>1$, and a unique mass-canceling $m_*\in(.305,.315)$ throughout the specified $(t,\kappa)$ rectangle. Thus the limiting contact primal and the continuous root-disk dual have the same primary threshold.
+
+Root's [complete radial comparison](complete-theta-radius.md) closes the remaining radius gap for that limiting measure. The alternating higher odd-factor cut charges have a strictly positive sum; Green's formula yields an exact complete-background Poisson inequality. Every factor increases with radius. The complete root-map third moment gives outer cost below $1/60$, and an odd Fourier divisor-sum inequality covers the reflected contour. The strict primary threshold therefore holds throughout $0<r\le1/128$. No old producer was rerun; the new coarse bounds use exact rational arithmetic.
+
+This does not yet give a new physical exclusion. The positive central cut and inward displacement must preserve the integrated stationary reward and strict damping, and the vacuum and real-phase conditions must hold at the matched threshold. Its scalar value has not been evaluated. The physical bracket remains $1.142351/12\le\gamma_{\mathbb Z}\le\gamma_{\mathbb R}<.11631552$.
+
+## 2026-10-21: twenty-sixth-batch pause
+
+Owner requested continued work until the weekly quota reached about one percent, followed by finishing the current natural batch, pausing the goal and checking all subagents. The quota reached one percent while this batch was being integrated. No further branch was opened.
+
+All four worker derivations were read once for integration, and their existing minimal checks were reused. Root added the collar localization and complete radial comparison, updated the result and continuation state, and checked only new formatting and links. The analytic deductions remain pending independent review. This batch closes with the two active research parents and their helpers finished; the remaining team is completed or interrupted, with no active computation reported.
+
+The most direct continuation on the upper side is the complete contact measure's physical transfer and scalar threshold. On the constructive side, the now-excluded two-degree Padé family should be replaced rather than estimated again. The actual small-spectral block and signed sample covariance give precise coordinates for designing its replacement; the input-centroid capacity and flexible angular-reservoir routes remain distinct alternatives.
