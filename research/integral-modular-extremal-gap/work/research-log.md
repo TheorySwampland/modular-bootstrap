@@ -1182,3 +1182,146 @@ This batch proves actual energy normalization and a nearby-window continuum esti
 The most direct next tasks are the actual spin-resolved inverse and anchor for the Padé source, original-base capacity for the synthesized integer packets, and the two signs of the dressed Gaussian–eta family. The source-aware rounding route now has a precise inverse-weighted covariance and reserve-bias target. All new analytic deductions await separate independent review. The exploration goal remains active.
 
 All nine new analytic notes and the three updated records passed their applicable targeted checks. Worker checks on five frozen notes were reused; root checked the other four notes' markup and whitespace, the new and changed local links, and the tracked diff. The two new symbolic identities passed once. No old certificate or numerical parameter scan was replayed. Every research worker has frozen this batch.
+
+## 2026-10-20: actual energy of a lower macroscopic window
+
+The preceding batch is classified as **progress**: it established actual derivative normalization, a nearby-window continuum, an integral prefix correction on an auxiliary base, and an admissible upper-functional transfer. The sharp physical slope remained undetermined. Lacia reread the entry in full and reactivated the six research directions, concentrating on the missing angular energy, original-base capacity, source covariance after finite initialization, and the new functional's signs.
+
+The [macroscopic energy theorem](macroscopic-window-energy.md) proves
+
+$$
+Q_{\beta a}(G_{\gamma,a})
+=\exp[-8\pi\gamma a+O(\log a)]
+$$
+
+uniformly for $\gamma$ in every compact subset of $(0,\beta)$. The proof uses positivity on both sides of a shaped row boundary, followed by local analytic approximation and a polynomial endpoint estimate. Boundary offsets from integer spins of size $O(\sqrt a)$ form a fine mesh of a fixed energy interval. Their oscillatory phases cannot all vanish, giving a matching lower bound without a sharp local inverse estimate.
+
+For $\kappa=.15$, $\beta=.36$ and the target $[.23a,.28a]$, every individual window with $\gamma\in[.15,.28]$ has actual normalized response at most rate $7.5134926554$, below the cap $7.5398223686$. This holds for every full-box compensator. At $\gamma=.24$, the low source exceeds the entire target capacity and therefore survives every such compensator, but its rate $6.7138061666$ is too small to violate the cap. The exact rational inequalities, rather than the displayed decimals, prove the strict comparisons. A source-only cap violation requires $\gamma>.300537$, above the target. The remaining larger-scale test requires its actual signed projection.
+
+The complete source, low block, unit atom and positive anchor coordinate remain present. An individual observable bound does not control the inverse Gram of a family or the whole energy. Root read the new proof; no previous certificate or scan was replayed.
+
+## 2026-10-20: canonical charge change beyond a common boost
+
+The [charge-direction theorem](canonical-charge-direction.md) excludes a common finite signed boost kernel from sending $v_a$ to any nonzero multiple of $v_A$ when $A>a$. The scalar imaginary trace is a two-atom rapidity measure. Its first Fourier zero is not a zero of the new-charge trace, giving both nonexistence and a positive total-variation separation. Compact distribution kernels and bounded compatible multipliers are excluded by the same zero. The compatibility of the polar continuation is explicit.
+
+Actual hot radial crossing tests separately prove that $b_A$ and $b_A-b_a$ are unbounded in the canonical sampling norm $\mathcal N_a(f)=\int|f|\,d|\xi_a|$. Their budget-to-norm ratio grows like $\exp[2\pi(A-a)/y]$ as $y\downarrow0$. Thus an upward charge shift cannot be justified by a small bounded perturbation of the existing mixed-polar construction, and no canonical new-charge measure is dominated by a fixed multiple of the old canonical magnitude.
+
+These are restrictions on the chosen operator and norm. The same tests are nonnegative on the physical positive-gap support and have positive new-charge budgets, so they do not obstruct a general positive canonical capacity construction. Such a construction must allow enough thermal growth and a primary transformation beyond common rapidity convolution. Root read the complete scoped note and reused its targeted whitespace check.
+
+## 2026-10-20: actual signs for positive dilation and the signed source
+
+The [positive-dilation theorem](positive-dilation-obstruction.md) analyzes the dressed Gaussian–eta integral for a fixed compact nonzero nonnegative dilation law and every nonzero fixed odd differential polynomial. Its unique vacuum saddle satisfies $1<z_v<\pi/3$ and $\beta_v>2\pi$. The eta reflection identifies a primary at
+
+$$
+\gamma_{\mathrm{ref}}
+=\frac{1+(\beta_v/2\pi)^2}{12}>\frac16
+$$
+
+whose action has the opposite sign to the complete vacuum. The primary-to-vacuum ratio is a negative positive-prefactor multiple of $\exp(-c\beta_v/6)$. Its small magnitude does not remove the exact sign violation.
+
+This is an actual asymptotic sign theorem. A positive exponential tilt gives a centered Gaussian limit, while strict phase concavity and both thermal endpoint estimates justify the full integral. The vacuum amplitude retains the two null factors. If the odd multiplier vanishes to even order at the vacuum saddle, its local Gaussian derivative changes both signs together and the opposition persists. An odd-order zero forces a negative primary at a nearby fixed slope. Thus no fixed positive dilation law and fixed odd multiplier produce a useful whole-tail-positive functional at a threshold slope at or below $1/6$. Signed laws and charge-dependent families remain outside the theorem.
+
+The [signed-source calculation](source-dilation-tilt.md) treats the actual shell from the cited source separately. For small fixed source parameter, its real dressed-vacuum saddle lies in the transition interval and has positive curvature. Its temperature is $\log(1/\epsilon)+\log\log(1/\epsilon)+O(1)$. At the resonant frequency $2\pi/B$, however, the negative shell dominates the distant positive shell in the tilted characteristic modulus. That modulus is at least $\exp(c\kappa/B^2)>1$, so the tilted measure is not a probability law.
+
+Positive curvature at the saddle therefore does not license the positive-law proof for this source. The eta carrier might still damp the signed transform; its combined sign remains open. Root read both notes in full and reused their new-note format and link checks. No numerical scan or physical bound changed.
+
+## 2026-10-20: exact original-base envelope and persistent moment defect
+
+The [original-capacity theorem](original-capacity.md) uses the whole actual canonical prefix between $\delta a$ and $\kappa a$. Its cell masses attain the canonical action at every interior macroscopic energy and spin. For the optimistic absolute-column coefficient $4\pi$ and cutoff $B=ba$, the exact envelope rate is
+
+$$
+4\pi M_{\delta,\kappa}(b),\qquad
+M_{\delta,\kappa}(b)
+=\max_{\delta/2\le x\le\kappa}
+\left[
+\sqrt x+\sqrt{(b-x)(b-\max\{0,\delta-x\})}
+\right].
+$$
+
+For $\delta>1/8$, $M_{\delta,\kappa}(b)-\sqrt b$ is strictly increasing for $b\ge\kappa$. The proof retains the nonscalar stationary branch; enlarging the cutoff increases the complete-column cost faster than its new boundary reserve. Thus the smallest cutoff is optimal even before taking a fixed available coefficient $q>4\pi$. A constrained cubic classifies the scalar and nonscalar maxima. At $\delta=.142351,\ \kappa=.15$, the worst source approaches the lower energy endpoint with $|J|/a\simeq.064137$ and leaves an exponent deficit about $.331564$.
+
+This is a sharp statement about the positive envelope, including the complete inverse and direct normalized anchor. It is not a necessary cost for the actual signed repair. Any original-base proof using this comparison needs an exponential saving over the envelope, or sufficiently precise output localization; polynomial reserve refinements and a larger cutoff do not supply it.
+
+A separate theorem excludes exact preservation of the original tail-cell moments. Assume bounded cell width, absolute packet variation summable against every Boltzmann weight, and moment order satisfying $\liminf m_C\log m_C/L_C>0$. Taylor cancellation then makes the homogeneous scalar Laplace transform analytic in a disk about zero. Exact positive-gap modularity makes that transform exponentially flat, hence identically zero, contradicting a nonempty deleted low prefix with only negative masses.
+
+This remains an obstruction after arbitrary changes in finitely many cells. More quantitatively, successful surgery must have divergent exponentially weighted sums of the retained moment defects at every radius in that analytic disk. The accepted coupled construction avoids the restriction by matching its evolving continuum functionals, whose difference moments do not vanish. It does not preserve the original cell moments. Root read the complete note and reused its whitespace check; a concrete scope wording correction retained the negative-prefix hypothesis. No independent recheck of unchanged results was added.
+
+## 2026-10-20: genuine angular null window and the same Padé compensation
+
+The [angular window](angular-null-window.md) comes from a compact radial Bessel seed in rotated momentum coordinates:
+
+$$
+E=(u^2+v^2)/2,\qquad J=uv,\qquad
+G_B=u^2v^2\partial_u^4\partial_v^4h_B,\qquad
+V_B=G_B-\mathcal FG_B.
+$$
+
+Both coordinate marginals of $G_B$ vanish by integration by parts. Thus both $G_B$ and its Fourier transform vanish on $J=0$, while $V_B$ is separately even, spin-even and Fourier odd. Its restriction is genuinely angular.
+
+The accepted compact-column completion has a tempered momentum lift, including its modular constant and threshold atom. Exact physical modularity makes that lift annihilate every Fourier-odd polynomial Gaussian. Hermite density yields its Fourier invariance, giving the full corrected-kernel null identity for Schwartz tests. A weighted smooth approximation of the $C^{23}$ angular seed then proves the identity for this actual window. This supplies the domain argument; Fourier oddness alone was not treated as sufficient.
+
+The explicit differential formula has a factor $J^2$ throughout and fixed Bessel orders only. Its exterior has amplitude $\operatorname{poly}(B)e^{-4\pi B}$ and sufficient polynomial decay at every spin edge. Pairing the discarded tail with the positive form gives the energy upper bound. At fixed $(E,J)=(2,1)$ the interior leading polynomial is nonzero, so its Hilbert norm is at least $cB$. The accepted shaped inverse rate supplies the matching lower bound:
+
+$$
+Q_{\Omega_B}(\mathbf1_{\Omega_B}V_B)
+=\exp[-8\pi B+o(B)].
+$$
+
+The untransported source has a nonvanishing central-spin Gaussian average, with actual unit-energy response rate $8.3221150842$. The signs of its two polynomial Gaussian moments are opposite near the endpoint, so their Fourier-odd difference does not cancel. This diagnostic includes all source spins, the full MWK remainder and the scalar unit atom.
+
+An early suggestion that scalar-row vanishing might evade the current compensator was corrected during the derivation: that compensator is defined in every source spin row. The [angular module theorem](angular-module-transport.md) proves the positive result. In the existing two-component Bessel basis, the new angular coefficient row has $t^8U_J$ polynomial of degree at most $43$. The already available turning-point factors and spare orthogonality remove it with exactly the same Padé error; no new compensator, denominator degree or box loss is needed.
+
+More generally, a coefficient row $U_J=t^{-r}T_J$ is covered if $r\le K$ and $\deg T_J-r\le K+33$, with the stated size bounds. Genuine nullness, exterior decay and energy normalization remain separate requirements. For the explicit angular window all of them are proved, giving
+
+$$
+\limsup_{a\to\infty}\frac1a\log
+\frac{|\langle G_a^{\rm ang},h_a^{\rm B}\rangle|}
+{\sqrt{Q(G_a^{\rm ang})}}
+\le7.53921761558\ldots
+<7.53982236861\ldots .
+$$
+
+The full low block, unit atom, MWK remainder and actual-kernel replacement are retained. This extends the existing compensator to a genuine angular direction; it does not control growing combinations, the complete inverse or the source-dependent threshold anchor. Root read both new notes, reused their targeted checks, and requested one concrete missing plus sign in the displayed derivative recurrence be restored. The worker's new symbolic recurrence check also passed once.
+
+## 2026-10-20: actual covariance through nonlinear physical initialization
+
+The [initialized-covariance theorem](initialized-covariance.md) starts with one actual positive canonical input of gap at least $\kappa a$. It freezes whole unit cells meeting a band near energy $a$, uses their raw movement capacity, and randomizes the remaining original cells independently. The correcting Gram is deterministic. The existing quantitative reserve theorem applies to every such unit representative and solves all physical jets through a degree proportional to $a$.
+
+The new all-angular trace estimate controls both the first and second energy derivatives uniformly. The complete nonlinear source after this solve has the exact form
+
+$$
+r=Pb+e,\qquad
+\|e\|_{\mathcal H_8^*}\le e^{-3\pi\kappa a},
+\qquad R_0r=R_0Pb=R_0e=0.
+$$
+
+Here $P$ is the fixed linear Schur residualization for the actual reserve. The potentially large number of bulk units cancels against their small whitened curvature; the Taylor remainder itself depends on squared displacement and has no multiplicity factor. These estimates hold uniformly over every original-cell realization, rather than only in expectation.
+
+The linear initialized covariance is exactly $PCP^*$, with the original cell covariance and deterministic reserve bias retained. The full observation chart changes by an explicitly exponentially small operator norm. For any finite future physical list, the actual moved inverse-Schur mean-square correction cost lies between
+
+$$
+\frac{(\sqrt{\mathcal D_{\rm lin}}-q_a\Lambda)_+}{1+t}
+\quad\text{and}\quad
+\frac{\sqrt{\mathcal D_{\rm lin}}+q_a\Lambda}{1-t},
+\qquad
+t=c_*\varepsilon\Lambda<1,
+$$
+
+after taking its square root. The comparison uses the actual moving Gram; it does not replace a random inverse by an inverse expectation.
+
+An optional independent PQR tail reserve can be kept in the same coordinates. A one-sided Sobolev estimate makes its normalized observation map bounded in the all-angular trace norm. A common reduction of its scales preserves its radial lower frame throughout the finite initialization. That radial lower bound does not become an angular frame.
+
+The remaining target is the actual all-order size of $\mathcal D_{\rm lin}$ and the inverse comparison $\Lambda$. A large oblique projection or inverse Gram can amplify the small trace-norm remainder. Thus the result proves quantitative covariance after finite physical initialization, not exact all-order canonical integerization. Root read the complete proof and reused its whitespace check.
+
+The physical bracket is unchanged:
+
+$$
+\frac{1.142351}{12}\le\gamma_{\mathbb Z}
+\le\gamma_{\mathbb R}<0.11631756.
+$$
+
+This batch extends actual energy control to a genuine angular direction and a lower macroscopic window interval, and carries actual rounding covariance through a nonlinear physical solve. It also quantifies the original-base envelope deficit, proves the need for persistent tail moment feedback, and settles the sign failure of the fixed positive-dilation branch. None supplies the complete higher-gap initialization or matching universal bound.
+
+The next quantitative target is a source-specific estimate for growing angular and radial combinations, including their energy Gram and the threshold coordinate. For rounding, it is the future inverse-Schur covariance after the new initialization. The signed Gaussian–eta branch remains open, but any sign proof must control the signed transform together with its carrier. Original-base packet synthesis needs signed or localized savings over the optimized envelope and cannot freeze all original tail moments. All new analytic deductions await separate independent review. The exploration goal remains active.
+
+All eight new notes and both updated records passed their applicable targeted checks. Existing worker checks were reused; root checked the three notes without prior markup checks, the changed records' math delimiters, all new and changed local links, and whitespace. The new symbolic angular recurrence passed once. No old numerical certificate or parameter scan was replayed. Every worker has frozen this batch, with no continuing computation.
