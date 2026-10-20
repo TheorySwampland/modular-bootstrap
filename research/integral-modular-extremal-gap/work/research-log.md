@@ -2010,3 +2010,289 @@ Positive initialization at the original gap is now solved for every scalar-blind
 For coherent original-base surgery, the forced negative budget and its finite macroscopic location are quantitative, while the full-spin cap explains why unsigned response size at reserve scale is insufficient. The upper route has a complete-vacuum polynomial generator and an exact whole-halfline positivity condition, with no feasible improved certificate. The sharp slope, a matching sequence and equality of integral and real slopes remain unresolved.
 
 Root read the new proofs for integration and the archived upper pilot producer and failure record. Existing worker checks were reused; root supplied missing delimiter and local-link checks for the new weighted-cell and Narain notes and checked the added summary passages. The archived upper solve was not rerun, and no previous numerical certificate or parameter scan was replayed. These analytic deductions await separate independent review.
+
+## 2026-10-20: complete finite matrix and critical propagation
+
+The [polynomial response model](polynomial-response-model.md) preserves the full continued arithmetic matrix, every active spin row, and the scalar square-root rank coordinate. Total cosine degree $N$ gives an explicitly symmetric polynomial kernel with ordinary-measure source error, including atoms and the scalar origin. For $N=\lceil tB\rceil$, its operator error has rate
+
+$$
+I(t)=2t\log\frac{t}{4\pi e}.
+$$
+
+The finite Galerkin space contains the complete truncated range. Its omitted coupling has norm $O(e^{-I(t)B})$, so its positive Schur correction has norm $O(e^{-2I(t)B})$. This quadratic loss permits $N=\lceil41B\rceil$, since $I(41)>4\pi$, even though the full smallest-eigenvalue scale is $e^{-8\pi B}$.
+
+For the actual signed source, the finite vector depends only on ordinary moments through degree $N$ on every row and its scalar square-root moment. If $F_B(\nu)=\|P_B^{-1/2}R\nu\|$, and $\mathcal E_{B,N}^2=\mathbf b^*M^{-1}\mathbf b$ is the exact finite compression, then
+
+$$
+\max(0,\mathcal E_{B,N}-\epsilon)
+\le F_B(\nu)
+\le(1-\vartheta)^{-1/2}\mathcal E_{B,N}+\epsilon,
+$$
+
+where $\vartheta\to0$ exponentially and, at $B=.36a$, the actual source error has root-energy rate at most
+
+$$
+4\pi\sqrt{.28}-.36\,[I(41)-4\pi]
+=5.78458008824\ldots.
+$$
+
+A second truncation $N'=\lceil46B\rceil$ satisfies $I(46)>8\pi$ and encloses the exact finite matrix by explicit positive polynomial matrices with exponentially vanishing relative error. Their entries use elementary reference moments and the full specified arithmetic zeta values. Thus the required strict full inverse bound is equivalent to the finite positive contraction's strict rate bound. No estimate of that contraction is supplied; the existing rational transport reproduces different weighted coordinates.
+
+The [critical propagation theorem](critical-response-propagation.md) proves the exact directional coefficient $4\pi$, with a fixed polynomial prefactor and no inverse exponential prefactor. On a nonzero row, $H(z)=(Rf)_J(\tau_J+z^2)$ is entire of type $4\pi\sqrt B$. Multiplication by $e^{i4\pi\sqrt Bz}$ and division by a sufficiently high power of $z+i\sqrt{B+1}$ permits a direct half-plane maximum-modulus argument from the polynomial exterior energy bound.
+
+For the scalar row, the operator $\mathcal A=2E\partial_E-1$ kills the rank term exactly. Its exterior derivative bound follows from Taylor approximation and Markov's inequality; critical propagation applies to $\mathcal A(Rf)_0$. An exact integral reconstructs the full square-root branch without a divergent endpoint. The final bound retains the scalar rank term and both banks of its cut.
+
+This gives explicit small-eigenvector jets and an exponentially small layer next to the shaped boundary. It does not place the entire small spectral block in the transported rational span. A space of dimension about $.65B$ made from a high sinc power times polynomials satisfies the same critical type, scalar origin condition and exterior smallness, while weighted equioscillation obstructs the current numerator degree on a retained source interval. A second analytic example hides a unit scalar square-root coefficient behind an exponentially small full exterior sum. Neither example is asserted to be an actual response or eigenvector; they specify why further operator-source information is necessary.
+
+## 2026-10-20: angular bandwidth and a fixed radial endpoint interval
+
+The [larger angular Gram theorem](large-angular-gram.md) changes the growing window normalization to the shell $R_*=M\log B$ and common order $\nu=8M+32$. Positive gamma-integral bounds for $I_\nu$ and its adjacent difference work even when $M^2/B$ grows. Actual integer-spin interpolation has condition cost $e^{O(M)}$, which is sufficient at the exponential scale. Hence for
+
+$$
+\sqrt B\le M,\qquad M\log B=o(B),
+$$
+
+the complete energy Gram obeys
+
+$$
+e^{-8\pi B-o(B)}I\le G_{B,M}\le e^{-8\pi B+o(B)}I.
+$$
+
+The exact Bessel module still fits the unchanged turning-point budget and has subexponential coefficient cost. Every signed or complex combination therefore retains full source rate $R_{\rm P}=7.53921761558\ldots<4\pi\sqrt{.36}$. Projection of these vectors into the actual block $\Pi_a=\mathbf1_{(0,e^{-a}]}(P_{\Omega_{.36a}})$ preserves independence and the same energy and source rates. The concrete choice $M\asymp a^{2/3}$ now includes and exceeds the raw source's $\sqrt a$ angular bandwidth. It does not exhaust the $O(a^2)$-dimensional small spectral block.
+
+The [fixed radial interval](fixed-radial-window.md) upgrades the previous shrinking endpoint neighborhood to an explicit constant width $\delta_0>0$. A balanced two-component Bessel system has coefficient growth at most $10^{14}e^{8|\Delta|}$ on a fixed macroscopic parameter disk. The existing $K=\lfloor10^{-4}a\rfloor$ exactly reproduced Taylor coefficients pay for the displacement $\Delta=4\pi(\gamma-\beta)a$. The chosen $\delta_0$ is extremely small, but independent of charge.
+
+Writing $\eta=4\pi\sqrt\beta-R_{\rm P}>0$, the unchanged compensator has complete source rate at most $R_{\rm P}+\eta/4$ uniformly for $\beta-\delta_0\le\gamma\le\beta$. The normalization includes the endpoint; the discarded physical tail and actual-weight replacement retain their separate strict margins. Combining with the existing macroscopic Gram gives the same rate for unrestricted combinations on the prescribed $N=o(a^{2/5})$ grids in every fixed compact interval inside $[\beta-\delta_0,\beta)$.
+
+The [signed radial phase](radial-signed-phase.md) provides a different representation for the middle interval. The full window and its Hankel companion have a strictly positive exact Wronskian. Their increasing phase places every real zero at $\pi(j-\tfrac12)$, and the true ratio residue is a positive amplitude times
+
+$$
+\frac{\sin(\theta_\gamma-\theta_\beta)}{\theta_\beta'}.
+$$
+
+After the existing turning-point cancellation, Poisson summation gives an absolutely convergent fixed-charge series of paired Hankel integrals. Each pair vanishes at $\gamma=\beta$ before estimating it. The large-charge phase includes the actual Padé logarithmic derivative, the Legendre decay, the turning factor and the full signed source coefficient. No uniform alias estimate or exponential cancellation bound for the remaining interval is proved.
+
+## 2026-10-20: the scalar cut in complete response interpolation
+
+The [scalar branch interpolation](scalar-branch-interpolation.md) factors the original window as a fixed finite exceptional polynomial times the product over its real zeros,
+
+$$
+\Pi_B(E)=\prod_{n\ge1}(1-E/E_n).
+$$
+
+The exact response interpolation then has only polynomial finite coordinates. A fixed regularization degree, for example $L=70$, makes its real-zero series absolutely convergent and removes the outer contour at the critical type.
+
+For the scalar square root, the negative cut contributes the positive measure
+
+$$
+d\mu_B(t)=\frac{\sqrt t}{\pi\Pi_B(-t)}\,dt,\qquad
+G_B(E)=\int_0^\infty\frac{d\mu_B(t)}{E+t},\qquad
+S_B(E)=\Pi_B(E)G_B(E).
+$$
+
+If the finite polynomial coordinates are reproduced, the full response pairing is exactly its physical-sample sum minus
+
+$$
+12M(f)\,s_B(\nu),\qquad
+s_B(\nu)=\int S_B(E)\,d\nu_0(E).
+$$
+
+Polynomial division removes the regularization-dependent cut terms, so this scalar coordinate is independent of $L$. It is not the ordinary square-root moment. The finite zero factors can be incorporated algebraically into a transport denominator, without asserting the amplitude box or any source rate for an arbitrary modification.
+
+The zero asymptotics give $\sum E_n^{-1}=2\pi+O(B^{-1})$ and $\sum E_n^{-2}=O(B^{-1})$. Uniform negative-axis product bounds control every fixed moment of $\mu_B$, including its inverse first moment. The measures converge in the needed weighted $L^1$ sense to
+
+$$
+\frac1\pi\sqrt t\,e^{-2\pi t}\,dt.
+$$
+
+For fixed positive $E$,
+
+$$
+S_B(E)\longrightarrow
+\frac{e^{-2\pi E}}{\pi\sqrt2}
+-\sqrt E\,\operatorname{erfc}\sqrt{2\pi E}.
+$$
+
+At macroscopic $E=ax<B=\beta a$, its product action is $4\pi(\sqrt{\beta(\beta-x)}-\beta)$ and $G_B(ax)\sim m_\infty/(ax)$. This identifies the exact scalar correction and its scale. The signed physical-sample contraction still requires a new estimate.
+
+## 2026-10-20: integer collapse in the actual sampled source range
+
+The [source-range theorem](source-range-collapse.md) completes the physical test space in the actual centroid observation seminorm
+
+$$
+\|f\|_{\rm obs}^2=\sum_i s_i^2|\partial_E f(m_i,J_i)|^2.
+$$
+
+No ambient lower frame or bounded ambient upper observation operator is assumed. The source's squared dual norm is the increasing limit of the actual finite Gram costs. A target inconsistent with a finite null direction has infinite cost; taking a pseudoinverse does not erase it.
+
+The positive actual Peano operator $\mathcal C_2$ satisfies $b\otimes b\le B_2\mathcal C_2$, where $b=Q_c-\nu$ is the exact centroid discrepancy. Its relative inverse-Gram trace gives
+
+$$
+\beta^2:=\|b\|_{\rm obs,*}^2\le B_2T_2(0).
+$$
+
+Finite $\beta$ and the local curvature cost $\kappa(r)$ with $2\beta\le r\le1$ and $\beta\kappa(r)<1/4$ yield an exact positive canonical integer endpoint with total scaled motion at most $2\beta$.
+
+For a full path, translated Peano leverages give $\Xi(r)=\sqrt{B_2T_2(r)}$ and a third-derivative trace retaining the per-cell factors $s_i^2B_{3,i}$. The sufficient conditions are
+
+$$
+2\Xi(r)\le r\le1,\qquad
+\sqrt{T_3(r)}+\kappa(r)r<\frac12.
+$$
+
+A contraction at every time and comparison by the integrable actual force produce an absolutely continuous canonical collapse. This avoids an unsupported regularity claim for a varying ambient inverse and needs no fourth derivative. After a common time change, every finite actual angular Schur velocity cost is at most $16B_2T_2(r)$. The needed relative traces are not established for arbitrary canonical input.
+
+A correlated radius average of Narain measures also collapses exactly to a single integral Narain spectrum while remaining modular. All lattice labels share the same radius motion, and differentiation gives
+
+$$
+\sum_{n,w}\left[(E^2-J^2)f''(E,J)+Ef'(E,J)\right]=0.
+$$
+
+This is exact source cancellation without a full frame, not a finite-$\ell^2$ bounded-scale control. Using it inside a canonical spectrum requires a dominated high Narain block and tracks its low scalar part explicitly. It does not remove that scalar part or integerize the rest of the measure.
+
+## 2026-10-20: a rank-one scalar defect and radius compatibility
+
+The [scalar radius reduction](scalar-radius-lift.md) strengthens the positive-capacity result at the original gap. The homogeneous measure $C=E^{-1/2}dE$ has no threshold atom. Combining Narain observation, scalar analytic propagation and the constant-function modular identity gives a linear capacity bound with just the low scalar functional $\kappa_0=1_{(0,g)}C$.
+
+Thus the full canonical solution can be written
+
+$$
+\widehat\eta+c\kappa_0,\qquad
+r\omega_A\le\widehat\eta\le(r+M)\omega_A,
+$$
+
+with no threshold defect. Subtracting $cC$ produces the exactly canonical, gapped candidate
+
+$$
+\widehat\eta-c\,1_{[g,\infty)}C.
+$$
+
+All nonzero-spin rows remain positive. If $c\le0$, so does the scalar row. For $c>0$, the only remaining condition is $d\widehat\eta_0/dE\ge cE^{-1/2}$. Adding the same homogeneous $C$ before subtraction leaves this final candidate unchanged.
+
+The note also gives exact compatibility for a signed radius lift. On an isolated primitive-energy interval, the low scalar density determines its primitive measure by finite Möbius inversion and determines the threshold coefficient by its total mass. Its first radius moment is likewise fixed by that low trace, so a positive rank-one radius coefficient cannot be freely balanced.
+
+For a dilated signed profile $a_L(R)=L^{-1}q(R/L)$ with first moment $\int s q(s)\,ds=0$, Poisson summation makes the complete exterior scalar response smaller than every fixed inverse power of $L$; the nonzero-spin and momentum parts are exponentially small relative to the envelope. A separate zeroth moment can prescribe the threshold. The associated low scalar packet concentrates at energy $L^{-2}$ and has rapidly decaying higher moments. These are lifts of their corresponding compatible traces, not a construction for an arbitrary capacity-selected defect. A canonical solution with that trace and reserve, or the explicit scalar density inequality above, remains to be proved at a useful proportional gap.
+
+## 2026-10-20: finite-annulus positivity and signed detector limits
+
+The [annulus completion theorem](annulus-positive-completion.md) retains the full screened Schur operator $S=I+K_D$ on $X=\Omega_C\setminus\Omega_D$. If $\zeta$ is its threshold covector, the minimum-energy unit anchor is built from $h=S^{-1}\zeta$, with normalization $\gamma=\langle\zeta,h\rangle$. Its complete annulus response is $\zeta/\gamma$, including the direct seed.
+
+Threshold-free responses are exactly $h^\perp$, because
+
+$$
+T=S-\frac{\zeta\otimes\zeta}{\gamma}\ge0,\qquad
+\ker T=\mathbb Rh,\qquad\operatorname{Ran}T=h^\perp.
+$$
+
+If $h$ has both signs, every actual annulus field can be raised pointwise to any prescribed floor. An explicit nonnegative response gives energy at most
+
+$$
+\frac{\|(\text{floor}-r_0)_+\|^2}{\alpha\chi},
+\qquad S\ge\alpha I,\qquad
+\chi=\frac{\min(\|h_+\|^2,\|h_-\|^2)}{\|h\|^2}.
+$$
+
+An obstacle problem characterizes the least energy. If $h$ has one sign, the corresponding sign of $\langle h,r_0-\text{floor}\rangle$ is necessary and sufficient, including equality. For the coherently cleared actual source, $\langle h,r_0\rangle$ equals minus the threshold of its larger-band ordinary inverse. The sign balance, useful asymptotic cost, initial exterior reserve and sufficient cell floor are still unproved.
+
+The [signed thermal test theorem](thermal-test-cancellation.md) closes a possible detector shortcut. In a fixed separated finite collection of tilted thermal tests, positivity at each test's own integer-spin canonical saddle forces its negative coefficient's vacuum cost to be exponentially dominated by the positive costs. This remains valid for arbitrary charge-dependent magnitudes and signs. A growing family is also excluded when its separation and size obey $c_*ad_a^2-\log n_a\to+\infty$. Coalescence on the complementary scale is necessary to escape this argument, not sufficient for success.
+
+At one fixed common rational-cusp temperature, angular positivity forces a nonnegative finite Fourier polynomial and bounds every cusp coefficient by its ordinary-cusp coefficient. The smaller nonzero-cusp vacuum exponents cannot cancel that ordinary leading term. A finite family consisting only of nonzero cusp characters has zero spin average, so global positivity makes it identically zero. The theorem does not cover unrestricted signed mixed-temperature cusp families or growing derivative families obtained by thermal coalescence.
+
+## 2026-10-20: an actual primary obstruction for translated Laguerre generators
+
+The [translated vacuum calculation](translated-laguerre-vacuum.md) studies the exact generator
+
+$$
+Q_A(u)=(b-u)C_A(u)^2L_N(u-\tau A)^2,\qquad
+P_A=TQ_A-Q_A,\qquad N/A\to\rho>0.
+$$
+
+The full positive vacuum weight retains its three exact null zeros and complete second difference. Its two possible saddle locations solve
+
+$$
+x^2-(\tau+1+4\rho)x+\tau=0.
+$$
+
+The lower saddle dominates exactly for fixed $\tau>1$. For fixed $\tau<1$, the upper saddle gives a Rayleigh limit above $A$. At $\tau=1$, both full amplitudes remain; their explicit ratio still makes the Rayleigh limit exceed $A$.
+
+The [actual primary calculation](translated-laguerre-primary.md) closes the apparently favorable case. For $\tau\ge1$ and $\limsup b/A<1$,
+
+$$
+P_A\!\left(A+\frac{4N}{\tau+1}\right)<0
+$$
+
+for every sufficiently large $A$. A two-variable generating-function integral has one globally dominant nondegenerate coefficient saddle. At the reflected energy its centered second cumulant is negative, so the six exact null zeros produce a leading negative sixth moment. The direct term $-Q_A$ is exponentially smaller, including when the reflected point lies in the Laguerre oscillatory band. The sign persists uniformly for $\tau_A\to1$.
+
+A separate [fixed-band obstruction](laguerre-band-obstruction.md) allows arbitrary coefficient cancellation and positive semidefinite mixtures in $\operatorname{span}\{L_n,\ldots,L_{n+J}\}$ for fixed $J$ and $n/A$ in a positive compact interval. Exact finite-jet normalization and uniform tail localization give complete vacuum Rayleigh quotient $A+4n+O(\sqrt A)$. These results rule out the specified functional families, not the physical spectrum class or the unrestricted positive semidefinite hierarchy. No numerical search was run in this batch.
+
+## 2026-10-20: scalar cancellation by an allowed integer gap multiplicity
+
+The [integer multiplicity theorem](scalar-multiplicity-cancellation.md) uses the original problem's freedom to choose the gap state's positive integer multiplicity. Multiply the actual transport denominator by $E\mathcal P_\Lambda$ and increase its projection degree by 140. After factoring $v_B=C_BEH_B\Pi_B$, the new residual denominator has the form
+
+$$
+P_a(E)=\mathcal P_\Lambda(E)^2W_a(E),
+$$
+
+where every root of $W_a$ lies at or above $B$. Thus $P_a$ is positive on the retained source and target, and nonnegative on the negative cut. The raw transport reproduces all 70 finite interpolation coordinates; the fixed augmentation preserves its established exponential box and derivative-window budgets.
+
+Polynomial division gives the exact scalar residual
+
+$$
+r_a(E)=\frac{\Pi_B(E)}{P_a(E)}
+\int_0^\infty P_a(-u)\left[
+\frac1{E+u}-\mathsf P_n\!\left(\frac1{E+u}\right)(E)
+\right]d\mu_B(u).
+$$
+
+The ordinary Legendre residual in brackets is strictly positive: the pole lies to the left of the source point, and that point lies to the left of the target interval. Its exact Christoffel–Darboux numerator is $P_{n+1}(v)Q_n(q)-P_n(v)Q_{n+1}(q)>0$ for $1<v<q$. Hence $r_a(E)>0$ on $\epsilon_0a\le E\le g$.
+
+Choose
+
+$$
+M_*=\frac{\int_{\epsilon_0a<E\le g}r_a(E)\,d\mu^{\rm MWK}_0(E)}{r_a(g)},
+\qquad M=\text{nearest positive integer to }M_*.
+$$
+
+The retained source's exact scalar coordinate then has absolute value at most $r_a(g)/2$. Positive integral comparison, the increasing endpoint source phase and a unit-length interval below $g$ prove
+
+$$
+M_*=\exp[(4\pi\sqrt\kappa+o(1))a].
+$$
+
+The Legendre decay on the negative cut absorbs the growing product $W_a(-u)$ uniformly, so only fixed moments of $\mu_B$ are needed. The explicit endpoint residual rate is
+
+$$
+R_{\rm cut}
+=f_\beta(\kappa)+.2271\log\frac{\beta}{\beta-\kappa}
++.2272\,[h(\kappa)-h(0)]
+=-1.150644651957\ldots,
+$$
+
+where $f_\beta(x)=4\pi(\sqrt{\beta(\beta-x)}-\beta)$ and $h(x)=\operatorname{arcosh}((.255-x)/.025)$. The full augmented scalar coefficient is recovered from the two branch banks at $E=-1$. Its accepted bound with $q_*=4\pi+10^{-6}$ gives rounded scalar cost at most
+
+$$
+q_*\beta+R_{\rm cut}
+=3.373249129213\ldots
+<4\pi\sqrt\beta.
+$$
+
+This includes the threshold coordinate in the normalized complete response. The low source block is still separate, with rate below $5$; the actual-to-raw error remains below $6.869$, and the fixed anchor term below $4.524$. The new $M\delta_g$ fits the same leading Cardy envelope and must be kept as part of the leading source, not treated as the previous unit-atom remainder.
+
+The retained raw interpolation now has vanishing finite coordinates and a scalar term below the cap. Its signed infinite physical-sample sum is not bounded. Thus the scalar obstacle is removed for this variant without claiming a full inverse bound, positive initialization or improved gap.
+
+## 2026-10-20: twenty-second-batch continuation
+
+The physical bracket remains
+
+$$
+\frac{1.142351}{12}\le\gamma_{\mathbb Z}
+\le\gamma_{\mathbb R}<.11631756.
+$$
+
+There are now two complete finite-or-sampled formulations of the full inverse problem: a positive matrix contraction in ordinary actual source moments, and a physical-sample expansion whose finite and scalar coordinates can be controlled by the modified integer-multiplicity transport. The remaining source contractions require genuine signed correlation estimates. Exact critical propagation and the larger angular span do not by themselves provide them. The fixed radial endpoint interval leaves a middle macroscopic interval and arbitrary combinations unresolved.
+
+On the separate positivity route, full capacity is reduced to a threshold-free rank-one scalar defect and one explicit exterior scalar inequality. On the integrality route, actual source and curvature inverse-Gram costs replace the ambient onto-frame hypothesis. Neither route yet supplies the useful quantitative hypotheses for the other. Finite-annulus signed completion and exact correlated Narain collapse are additional mechanisms with their remaining threshold, reserve and compatibility requirements stated.
+
+The upper exploration excludes the translated growing Laguerre rank-one family by an actual negative primary value, while leaving the unrestricted positive semidefinite hierarchy open. The sharp slope, a matching admissible sequence and equality of the integral and real slopes remain unresolved.
+
+Root read the new derivations for integration and reused the workers' targeted checks. New-file delimiter, tag and local-link checks were supplied where missing, and the added summary passages were checked. Three concrete missing plus signs in newly written displays were corrected. No old numerical certificate, archived solver failure or parameter scan was replayed, and no additional independent mathematical review was commissioned. The new analytic deductions await separate review.
