@@ -949,3 +949,102 @@ $$
 This batch makes concrete progress on integer coupling, the actual whole-spectrum compensator and radial source control. It does not determine the sharp constant or prove equality of the integral and real slopes. The most direct next tasks are compatible Padé denominator/error estimates and full inverse control, positive finite-band initialization or exact-support surgery beyond the old reserve range, and the all-angular one-sided capacity estimate. All new analytic deductions await separate independent review. The exploration goal remains active.
 
 The nine new notes and two updated records passed the applicable targeted local-link, whitespace and display-delimiter checks. Previously passed checks on three frozen notes were reused; the other new-note markup and root's changed links were checked directly. No old numerical certificate was replayed. All research workers have frozen this batch.
+
+## 2026-10-20: actual Padé error below the pairing benchmark
+
+This continuation treated the previous batch as substantive progress and concentrated the quantitative lower route on the two outstanding Padé estimates. They now fit at $m=\lfloor .227a\rfloor$, with the actual infinite discrete measure retained.
+
+The new [sampling theorem](resolvent-sampling.md) proves a uniform norm comparison for every polynomial of the required growing degree. The actual square-root window poles have bounded lattice discrepancy and uniform separation; the latter uses the explicit coefficient phase, including its apparent quotient exception. A normal-family and Jensen argument gives a uniform band-limited sampling inequality despite the finite initial hole. Rational functions with the reference denominator have exponentially small Fourier tails, so the comparison transfers to their exact point values.
+
+A stronger version uses an orthonormal rational basis with arbitrary lower imaginary poles. Exponentially weighted Fourier convolution gives a uniform tail bound for every varying denominator whose real roots are at or below the target endpoint. This includes the actual interpolation polynomial $W$ and the full positive quadratic-error denominator. No limiting continuous approximation of the discrete measure is assumed.
+
+The [denominator theorem](pade-root-potential.md) brackets the actual Padé roots between two positive orthogonality problems on the same discrete support. A Möbius substitution removes the degree dependence from the upper reference weight. Sampling gives the required Bernstein–Markov inequality, hence its arcsine zero limit and actual root-potential lower bound
+
+$$
+G_+(4.2,-1)=.254126630557\ldots .
+$$
+
+The corresponding box margin at degree $.227a$ is at least $.000892060869\ldots a+o(a)$. The transformed support endpoint and the entire infinite atom tail remain explicit.
+
+Independently, the [square-error theorem](pade-error-rate.md) improves the exact positive error integral. Its finite trial polynomial is governed by the Green potential of the actual target error zeros. A monotone-weight comparison to Jacobi zeros, two exact finite-degree root moments and a Hermite remainder of known sign give their average Green lower bound $g_*=1.72444376355\ldots$. Thus the endpoint error has rate at most $-2(.227)g_*$. Including the full source, low block, unit atom and physical-kernel replacement gives
+
+$$
+\limsup\frac1a\log\!\left(
+e^{4\pi\beta a}|\langle\dot G,h\rangle|
+\right)
+\le7.5392176156\ldots
+<4\pi\sqrt\beta=7.5398223686\ldots .
+$$
+
+The new [rational interval checker](pade-error-check.py) passed. This is an upper bound for the exponentially rescaled actual pairing, not for the exact unit-energy quotient: the inherited derivative-window energy estimate is only an upper bound. The note makes this normalization limitation explicit and writes the complete inverse-plus-anchor problem as a Hilbert-valued projection error and an exact dual supremum. Uniform physical-kernel replacement is already subcritical, but a reverse comparison from window coefficients to energy and a completeness result remain missing. Higher fixed-denominator window derivatives have simultaneous simple-pole numerators, which suggests a block approximation problem; repeated poles are not intrinsically required.
+
+No higher-gap initializer follows yet. Root wrote the sampling argument and read the new root and error deductions; these are research derivations pending separate independent review.
+
+## 2026-10-20: prescribed integer packet and negative-companion cost
+
+The [prescribed-tail theorem](prescribed-tail.md) resolves exact negative-atom overlap in the future canonical tail under a cell-capacity hypothesis. Subtracting the requested integral packet from the current moment functional leaves the signed-functional unit-node theorem applicable when the original variation reserve exceeds its mass. The combined cell still matches every moment and its integer mass; its full inverse and direct anchor repair therefore has exactly the original summable budget.
+
+For a packet count bounded by $e^{sa+o(a)}\operatorname{poly}(E)$, a charge-uniform sufficient onset is $E\ge\lambda a$ with $s<2\pi\sqrt{2\lambda}$. The stronger row-dependent action criterion identifies a central-spin cone immediately above the desired gap at the original prefix exponent. The old fixed-charge polynomial difference theorem supplies no bound on the charge dependence of its coefficient, so that hypothesis remains explicit.
+
+A separate aggregate obstruction uses homogeneous modularity and the sign of $(E-\kappa a)e^{-\beta E}$. If the correction deletes the whole prefix below $\kappa a$, has lowest energy $\delta a$, and postpones all additional negative atoms until $\lambda a>\kappa a$, its variation exponent must satisfy
+
+$$
+s-\sigma\ge2\pi(\lambda-\kappa)\sqrt{\delta/\lambda}.
+$$
+
+For the actual canonical prefix, a scalar cell just below the cutoff gives $\sigma=4\pi\sqrt\kappa$. At source-scale cost, negative companions therefore cannot skip any fixed interval above the new gap. Postponing them until the generic all-row sufficient onset has an additional quantified cost; favorable central-spin placement remains consistent with the bound. The finite interval of positivity and the complete response exponent are still the constructive obstruction. Root read the note; no changed gap slope is claimed.
+
+## 2026-10-20: full angular corridor obstruction
+
+The [corridor barrier](corridor-frame-barrier.md) constructs exact separately even Fourier-odd Gaussian packets, concentrated in both momentum coordinates near a growing radius. Their scalar-row trace norm grows polynomially, whereas every derivative observation on an eventual proper high-spin cone is exponentially small, even with arbitrary thermally summable weights. Finite physical tests approximate these packets with a common Gaussian majorant.
+
+Consequently the genuine near-edge Pal–Qiao–van Rees reserve cannot frame the full discrete-spin trace norm. Arbitrary finite bulk initialization and deletion of a fixed finite jet space do not remove the obstruction. This is not an ambient function that vanishes on all physical spin rows: the scalar trace is explicitly nonzero.
+
+The same trace norm gives a deterministic all-angular bounded-CDF source estimate. A radial companion calculation quantifies the inverse loss after deleting low Laguerre jets and retaining finitely many earlier energy observations. Neither argument proves that the actual source excites its badly observed directions. A source-aware estimate or unbounded bulk reserve is therefore still possible. Root read the new note; the already proved radial frame is unaffected.
+
+## 2026-10-20: arithmetic rational-cover restriction
+
+The [rational-cover theorem](rational-cover-preconditioner.md) derives a Hecke normal form from universal modular preservation, rather than assuming that form. Smooth quotient bump functions separate distinct rational evaluation cosets, forcing every finite constant-coefficient operator to contain complete double cosets. The canonical upper-triangular spectral extension is positive precisely when its reduced Hecke coefficients are nonnegative. Comparing its mass on spin one and spin zero then forces any Markov extension to be the identity.
+
+The complete spin-one null terms independently rule out changing a chosen seed's canonical charge, even with signed coefficients and an added thermally absolute cone-supported homogeneous correction. Any change left in that case is supplied entirely by the separate homogeneous correction.
+
+The companion [normalization theorem](hecke-markov-normalization.md) tests all fixed spin-dependent probabilities on the two prime Hecke branches. An Eisenstein eigenfunction's scalar and first two nonzero coefficients determine probabilities that depend incompatibly on its spectral parameter. Thus no such fixed Markov rule preserves every smooth modular function. The Eisenstein diagnostics are not members of the physical spectral class; the note does not assert failure on every individual admissible seed.
+
+Energy-dependent weights, extra branches and seed-dependent nonlinear redistribution remain outside these statements. Both notes passed their targeted checks and were frozen; root read them without commissioning an additional independent review.
+
+## 2026-10-20: growing integer-spin certificate and radial dual
+
+The upper route moved to a genuinely growing polynomial space. The [integer-spin hierarchy](integer-spin-hierarchy.md) imposes Gaussian Fourier oddness and the complete vacuum by exact coefficient equations. It combines exact half-line sum-of-squares certificates for finitely many integer-spin rows with an Archimedean two-variable certificate on the compactified continuous tail, including the boundary at infinite energy. Every feasible point is a whole-energy, whole-spin certificate.
+
+The hierarchy captures every polynomial functional whose leading angular homogeneous form is strictly positive, at some finite row cutoff and tail degree; no charge-uniform degree bound or completeness for a vanishing leading form is claimed. One elementary central-factorial seed was investigated symbolically. Its Fourier projection fails on an explicit unbounded sequence $J\asymp\sqrt E$. The [script](angular-factorial-probe.py) and [record](angular-factorial-probe.json) preserve that failed pilot, not a sampled positivity certificate.
+
+The [radial companion](growing-jet-variational.md) gives the exact growing-order primal and matching moment dual, with explicit complete-vacuum moments and a checked conic interior condition. Dropping only the Fourier constraint yields a sharp sign threshold at the smallest Gaussian-quadrature node. Its continuum logarithmic-energy problem is solved by an explicit elliptic endpoint curve and positive equilibrium density.
+
+The smallest actual zero still requires an edge transfer argument; weak zero-measure convergence is insufficient. Even a successful transfer would describe only the raw moment relaxation, not the constrained modular functional. No stronger upper coefficient was constructed. The new files passed their targeted checks; old upper certificates were not rerun.
+
+## 2026-10-20: one-sided atomic sampling and analytic saturation
+
+The [new sampling theorem](one-sided-sampling.md) gives a genuine all-family inequality for the actual input:
+
+$$
+\nu(f_-)\le C
+\left(\int|q_a||f|\,d\beta\right)^{1/2}
+\left(\int Hf_-\,d\beta\right)^{1/2}.
+$$
+
+The fixed-cutoff canonical completion is cleared of its low band and threshold, retaining the direct anchor. It represents every physical point evaluation by the positive exterior and yields a uniform local analytic radius. Analytic propagation transfers almost the full canonical tail exponent back to spin edges. The boost has a strictly larger lower exponent, so a one-sided negative-peak estimate decays faster than the actual input's cell counting rate. This justifies the entire atomic sum over all energies and spins, rather than using local convergence alone. A sufficiently slow strictly decaying envelope $H$ is allowed.
+
+The estimate remains Hölder. It does not imply the linear capacity inequality. If no common positive envelope exists, the normalized capacity witnesses have a nonzero rowwise analytic subsequential limit, nonnegative on the boosted support and zero at every original input level. At least one fixed row contains infinitely many double zeros. Its normalization survives on the compact negative annulus.
+
+Positive canonical-weighted mass may escape to infinity, so the proof does not identify a limiting signed budget or evaluate the limiting function at the polar vacuum. The saturation pattern itself remains possible within the present argument; gap or charge slack has not been shown to exclude it. Constants are fixed-input constants, without charge-uniform control. Root read the new argument, and the worker froze the file after its targeted whitespace check.
+
+The physical bracket remains
+
+$$
+\frac{1.142351}{12}\le\gamma_{\mathbb Z}
+\le\gamma_{\mathbb R}<0.11631756.
+$$
+
+This batch supplies compatible actual Padé box and rescaled-pairing estimates, a uniform discrete sampling bridge, exact prescribed-node capacity with a negative-companion delay bound, and a new all-angular Hölder estimate. It also identifies the bulk-observation obstruction and a concrete growing upper-certificate problem. The sharp slope and equality of the integral and real slopes remain unresolved. The most direct continuation is the complete Padé inverse and anchor in their actual norm, followed by a row-dependent finite-capacity initialization or exclusion of the analytic saturation pattern. All new analytic deductions await separate independent review. The exploration goal remains active.
+
+The ten new analytic notes, two new scripts, one symbolic-pilot record and two updated records passed their applicable targeted checks. Worker checks on frozen files were reused. Root checked its new sampling note and the one-sided note's markup and links, the changed record links, and the tracked whitespace diff; no previous numerical certificate was replayed. The new exact rational constant check passed once, and the failed symbolic pilot remains clearly marked as such. All research workers have frozen this batch.

@@ -1,0 +1,97 @@
+{
+  "family": "anti-Fourier projection of (2*pi*E)*C_m(J)",
+  "records": [
+    {
+      "order": 2,
+      "all_central_factorial_leading_coefficients_positive": false,
+      "leading_signs": {
+        "2": 1,
+        "1": -1,
+        "0": 1
+      },
+      "numerical_positive_vacuum_polynomial_roots": [
+        0.3783735807284432
+      ],
+      "g_over_largest_vacuum_root": 2.2136324741273263,
+      "status": "symbolic Fourier identity exact; root locations exploratory",
+      "largest_positive_coefficient_root_in_energy": 0.8375800456523194,
+      "global_primary_cone_certified": false
+    },
+    {
+      "order": 3,
+      "all_central_factorial_leading_coefficients_positive": false,
+      "leading_signs": {
+        "3": 1,
+        "2": -1,
+        "1": 1,
+        "0": -1
+      },
+      "numerical_positive_vacuum_polynomial_roots": [],
+      "g_over_largest_vacuum_root": null,
+      "status": "symbolic Fourier identity exact; root locations exploratory",
+      "largest_positive_coefficient_root_in_energy": 1.0345071300973196,
+      "global_primary_cone_certified": false
+    },
+    {
+      "order": 4,
+      "all_central_factorial_leading_coefficients_positive": false,
+      "leading_signs": {
+        "4": 1,
+        "3": -1,
+        "2": 1,
+        "1": -1,
+        "0": 1
+      },
+      "numerical_positive_vacuum_polynomial_roots": [
+        1.2531861656812746
+      ],
+      "g_over_largest_vacuum_root": 1.0795020351550666,
+      "status": "symbolic Fourier identity exact; root locations exploratory",
+      "largest_positive_coefficient_root_in_energy": 1.3528170162811104,
+      "global_primary_cone_certified": false
+    },
+    {
+      "order": 6,
+      "all_central_factorial_leading_coefficients_positive": false,
+      "leading_signs": {
+        "6": 1,
+        "5": -1,
+        "4": 1,
+        "3": -1,
+        "2": 1,
+        "1": -1,
+        "0": 1
+      },
+      "numerical_positive_vacuum_polynomial_roots": [
+        2.1822974857403525
+      ],
+      "g_over_largest_vacuum_root": 0.9652657702199006,
+      "status": "symbolic Fourier identity exact; root locations exploratory",
+      "largest_positive_coefficient_root_in_energy": 2.106497063422114,
+      "global_primary_cone_certified": false
+    },
+    {
+      "order": 8,
+      "all_central_factorial_leading_coefficients_positive": false,
+      "leading_signs": {
+        "8": 1,
+        "7": -1,
+        "6": 1,
+        "5": -1,
+        "4": 1,
+        "3": -1,
+        "2": 1,
+        "1": -1,
+        "0": 1
+      },
+      "numerical_positive_vacuum_polynomial_roots": [
+        3.126231072609609
+      ],
+      "g_over_largest_vacuum_root": 1.0476698697928388,
+      "status": "symbolic Fourier identity exact; root locations exploratory",
+      "largest_positive_coefficient_root_in_energy": 3.2752581007832364,
+      "global_primary_cone_certified": false
+    }
+  ],
+  "spectral_bound_claimed": false
+}
