@@ -48,9 +48,21 @@ Here $F$ is the reduced character sum and $\widehat V_a$ its reduced vacuum. The
 
 ## Growing derivative order
 
-The [Gaussian cubature theorem](../work/upper-bound.md) gives a complementary exact result: for every fixed $0<\kappa<1$ and every sufficiently large real $a$, finite positive integer spectra with exact shifted gap $\kappa a$ can satisfy every full two-variable S-crossing derivative through every order $N\le(\log a)/40$. The threshold in $a$ is uniform across that range. Integer spins, uncensored support and the exact gap are retained. These spectra still fail full modular invariance.
+The strongest new result is the [linear-order theorem](../work/linear-jet.md): at every sufficiently large real $a$, finite positive integer spectra with exact shifted gap $a/2$ satisfy every full two-variable S-crossing derivative of total order at most
 
-This improves the earlier fixed-order obstruction, whose charge threshold could depend arbitrarily on the chosen order. It does not establish feasibility at unbounded derivative order at one fixed charge.
+$$
+N=\lfloor a/50\rfloor=\left\lfloor\frac{c-1}{600}\right\rfloor.
+$$
+
+The unit vacuum, integer spins, uncensored support, exact unit scalar at the gap, and a finite cutoff $E\le4a$ are all retained. There are $O(a^2)$ distinct primary weight pairs. The functions are exactly $T$ invariant and have gap slope tending to $1/8$, but they are not fully $S$ invariant. Thus these linearly many derivative orders, even with exact integrality, fail to exclude a slope above the rigorous universal bound.
+
+The same spectra also have relative crossing error at most $e^{-a/100}$ on the fixed patch $|x|,|y-1|\le10^{-5}$. Thus exact linear-order derivatives and exponentially accurate crossing on a whole patch can hold simultaneously at this excluded slope.
+
+More generally, for each fixed $0<\kappa<1$, some $\epsilon(\kappa)>0$ allows the same construction with exact shifted gap $\kappa a$ and every derivative order $N\le\epsilon(\kappa)a$. An upper bound improving on slope $1/6$ using only the full self-dual jet must therefore use derivative order at least proportional to central charge. No optimal proportionality constant is claimed.
+
+The proof first bounds the periodized S-vacuum error on a fixed **complex** temperature neighborhood. The [positive moment reserve](../work/moment-reserve.md) then corrects a linearly growing moment family while preserving positive Gaussian anchors. Positive quadrature makes the remaining spectrum finite; integer rounding followed by exponentially small energy shifts restores the moments exactly. The [constant checker](../work/verify-constant.py), run with `uv`, verifies the strict numerical margins using rational arithmetic and elementary Taylor bounds; it does not verify the analytic proof.
+
+The earlier [Gaussian cubature theorem](../work/upper-bound.md) proves the weaker explicit range $N\le(\log a)/40$ by a different argument. Both extend the inherited fixed-order obstruction. Neither establishes feasibility at unbounded derivative order at one fixed charge, as an exact modular construction would require.
 
 ## Charge-changing operation
 

@@ -10,6 +10,8 @@ The accepted universal upper bound remains
 
 This follows directly from the [accepted upper-bound report](../../modular-bootstrap-kappa-bound-2/work/upper-bound-audit/REPORT.md), including its stated HMR positive-kernel premise. Nothing below improves that number. Instead, the result below extends the earlier [fixed finite-jet barrier](../../modular-bootstrap-kappa-bound-2/work/universal-obstruction/finite-jet-barrier.md) to an explicit derivative order growing logarithmically with central charge. It applies to the full two-variable jet, retains exact integer multiplicities and spins, and gives one charge threshold uniform over the stated range of derivative orders.
 
+The subsequent [linear-order construction](linear-jet.md) strengthens this derivative range to $N\le\epsilon(\kappa)a$, with the explicit range $N\le a/50$ at $\kappa=1/2$. The Gaussian argument here is retained as a separate, simpler quantitative mechanism.
+
 ## Statement
 
 Write \(a=(c-1)/12\), and let \(0<\kappa<1\) be fixed. There is \(a_0(\kappa)\) such that, for every real \(a\ge a_0(\kappa)\) and every integer
