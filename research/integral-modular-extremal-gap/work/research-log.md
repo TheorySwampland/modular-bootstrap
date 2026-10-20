@@ -2477,3 +2477,186 @@ The upper construction improves the previous stated coefficient by $.00000068$. 
 The next lower-side target is the actual complete-source correlation: the screened outer collar for the modified large-atom source, or the finite positive-matrix contraction in its ordinary moments. The original unit-atom Padé source has a substantially improved controlled-family margin, but its middle radial transfer still includes the entire wave. Natural sample square norms and isolated arithmetic terms do not remove these missing correlations. On the positive completion route, nonmonotone use of existing annulus mass remains available after the monotone cost obstruction. On the integrality route, the new canonical family supplies a concrete local model, while an arbitrary near-optimal input estimate remains missing.
 
 Root read the new derivations for integration and reused the workers' targeted checks. Missing new-file delimiter, tag, link and whitespace checks were supplied for the scalar correction, canonical family and two Padé notes. Concrete missing plus signs in newly written displays were corrected. The summary additions received a targeted formatting and link check. No old certificate, archived solver failure or parameter scan was replayed. The new analytic deductions await separate independent review.
+
+## 2026-10-21: modified source module and actual collar
+
+The [augmented source module](augmented-source-module.md) connects the large-integer-atom scalar-cut construction to the genuine Bessel module. Multiplying its denominator by the fixed factor $E\mathcal P_\Lambda$ and increasing the projection degree by $140$ preserves the exact module residual. The existing positive Padé square error therefore gives the full modified-source derivative rate $R_{\rm Sz}<7.521824$, including the allowed Cardy-size multiplicity, complete MWK source and retained low block. The growing angular span, its projection to the small spectral block, and every shrinking radial neighborhood inherit that rate. This does not give a fixed radial interval or the full inverse.
+
+The [collar conditioning theorem](collar-conditioning.md) proves the sharp exponent
+
+$$
+\log\|S_{C,B}^{-1}\|
+=8\pi\sqrt{B(B-C)}+o(B),
+\qquad C/B\in(0,1)\ \text{fixed},
+$$
+
+for the actual Schur complement on $\Omega_B\setminus\Omega_C$. Its exact screened-source pairing separates the global null overlap from a controlled interior remainder. Taking $C=.28a$, below which the complete modified source is supported, gives interior rate $7.513492655368<R_{\rm Sz}$. A Chebyshev comparison for the actual angular collar Gram then transfers $R_{\rm Sz}$ to the entire growing angular collar span. The complement of that span remains uncontrolled.
+
+The [relative collar stability theorem](relative-collar-stability.md) proves that the finite cosine model survives inner elimination without a smallest-eigenvalue penalty. If its relative form error is $\epsilon$ and its source error is $\eta$, the screened source error is bounded in the exact Schur dual norm by
+
+$$
+\frac{\eta+\epsilon F_C}{\sqrt{1-\epsilon^2}},
+\qquad
+(1-\epsilon)S\le S_N\le(1+\epsilon)S.
+$$
+
+For the existing modified source with $C=.281a$ and $N=\lceil35B\rceil$, this error has rate at most $6.91800681059$, strictly below $7.53982236862$. The remaining finite Schur contraction is equivalent to the complete-source cap, but its required strict bound is not proved.
+
+## 2026-10-21: exterior sample and diagonal obstruction
+
+The [shifted response interpolation](shifted-response-sampling.md) replaces the row denominator by $\Pi_J(E)=\Pi_B(E-J^2/(4B))$. Every resulting node lies strictly outside the shaped band. The complete kernel has an exact interpolation identity, retaining its arithmetic part, all finite coordinates and the scalar branch cut. A directly defined raw rational transport reproduces the finite coordinates. It is distinct from the earlier actual-window transport.
+
+The [shifted box theorem](shifted-transport-box.md) proves that this new transport has a uniform all-spin margin. The shifted canonical phase gain dominates the loss in the shifted Padé root potential:
+
+$$
+\eta_j(.227,.2272)\ge\eta_0(.227,.2272)+12j^2,
+\qquad
+\eta_0(.227,.2272)>.0004693.
+$$
+
+It follows that $|w_J|\le e^{-.0004a}H_{a,J}$ for all sufficiently large $a$, uniformly on every used row. Keeping the original scalar denominator preserves its multiplicity choice and retained low cutoff; the omitted low source is still present.
+
+For the actual raw scalar source, a positive comparison between the cut residual and each right-pole residual proves $M_*-M_\lambda>0$. A uniformly occupied fixed interval of the cut measure strengthens this to the entire infinite sequence:
+
+$$
+M-M_\lambda
+=\exp[(4\pi\sqrt\kappa+o(1))a],
+\qquad \lambda>B.
+$$
+
+Thus the cut-cancelling integer multiplicity does not reduce the leading exponent of any nonzero individual sample coefficient. Its remaining sign is exactly $(-1)^N\operatorname{sgn}(P(\lambda)/\Pi_B'(\lambda))$. This is a statement about the directly defined raw transport, not a sign transfer to the older actual-window coefficients.
+
+The supporting [uniform derivative theorem](window-derivative-bound.md) bounds $|\Pi_B'(E_n)|$ by a fixed polynomial in $B,p_n$ times $e^{-4\pi B}$, for all indices simultaneously. It uses the exact normalized product and bounded discrepancy $u_n=n+O(1)$, with no zero-separation or exceptional-factor lower assumption. Combining it with actual discrete rational sampling and an exact exterior Christoffel constraint gives the [diagonal cost obstruction](diagonal-sampling-obstruction.md):
+
+$$
+\liminf a^{-1}\log\left(\sum_k\frac{|d_k|^2}{w_k}\right)^{1/2}
+\ge 7.89759675383\ldots>7.53982236861\ldots.
+$$
+
+The scalar contribution alone defeats that natural diagonal Bessel criterion. This is not a lower bound for the actual inverse energy. A successful estimate must retain the signed correlations of the physical sample responses or change the transport/source.
+
+## 2026-10-21: paired radial evolution
+
+The [paired radial equation](radial-paired-evolution.md) evolves the actual two-component Bessel branch with a regularized divided-difference operator. Its projected error starts with exactly the actual Padé error and receives one scalar boundary forcing coefficient. The polynomial block is not invariant: a nonzero two-step degree-raising cycle creates that coefficient.
+
+The unchanged Taylor module in fact reproduces through order $K+1$. The first turning injection, at order $K+2$, is an explicit divided difference at $p_0$, with the previously derived positive orthogonal-polynomial square. Its scale coefficient has rate $10^{-4}\log((\beta-\gamma)/\beta)$. An equivalent paired Padé representation puts the actual error inside the finite-cut density while retaining the entire projection residual. Neither formulation bounds that entire term or the later boundary forcing. No new macroscopic interval or complete-energy rate is claimed from these identities.
+
+## 2026-10-21: actual annulus reservoir
+
+The [annulus reservoir theorem](annulus-reservoir-geometry.md) uses the known small-band initializer with its complete remote anchor. Its exterior error rate can be made arbitrarily close to $R_0=4\pi\sqrt{.15(1+.15)}=5.21920570077\ldots$. Therefore every compact physical interior region of shaped radius greater than $.1725a$ retains its canonical density. All fixed tilted-window saddles lie in that actual positive reservoir.
+
+The full annulus has a strict surplus for each individual fixed tilted test, including after a fixed canonical floor is reserved. Those inequalities do not construct a common removal measure. A donor pool confined near the original scalar saddle is insufficient: unless the demand is already suppressed by at least $e^{-.09756484191\ldots a}$ relative to canonical order, it cannot support a threshold-free repair below the final energy cap, even with arbitrary further positive additions. The moving nonzero-spin reservoirs are outside that restriction.
+
+The [one-sided removal theorem](annulus-one-sided-removal.md) gives a different actual-response obstruction. Two exact Bessel windows have an increasing ratio, so a suitable linear combination pairs with lower additions and upper removals with the same sign. For demand rate $s$ and a local removal cap of rate $H$, it forces root-energy rate at least
+
+$$
+\min\{s,2s-H\}+4\pi\sqrt{\beta(\beta-\kappa)}.
+$$
+
+A spread or separated demand retains the stronger first term $s$. At canonical order both give $8.32211508423\ldots$, above the reserve cap. The contact estimate allows a further exponent loss when removal is concentrated in an exponentially short interval. The actual zero threshold is essential in both arguments.
+
+The [scalar redistribution](scalar-annulus-redistribution.md) constructs an explicit escape from the one-sided sign pattern for the actual initializer deficit. It fills that deficit, removes a fraction of the positive scalar reservoir at $x_1=.36/1.36$, and adds a fraction at $x_2=.30$. Both exact window moments at cutoffs $.36a$ and $.40a$ vanish. The deletion fraction has upper rate $-.11848193156+\eta$, and the upper addition fraction has upper rate $-.12595644478+\eta$, where $\eta>0$ is the freely chosen small initializer loss. The scalar floor holds throughout the enlarged band. Ordinary inversion and a complete remote anchor realize this prescribed response with zero threshold; the first vanished moment controls the anchor's additional energy cost. The full signed inverse energy, spinning deficits and new exterior positivity remain unresolved.
+
+The final addition records a conditional obstruction for that explicit response. If its actual deficit mass and its mass within $g+o(a)$ have the same rate $s$, a small fixed tilted window forces inverse root-energy rate at least $s+4\pi\sqrt{\beta(\beta-\kappa)}$, despite both exact radial cancellations. The upper positive lobe contributes with the deficit's sign. The proof retains the inverse threshold term and extends to the complete remote anchor. The present deficit upper bound does not establish this lower-mass hypothesis.
+
+## 2026-10-21: primary caustic of a scalar-null family
+
+The [smooth-null primary theorem](smooth-null-primary-caustic.md) rejects both exact vacuum-null branches of the preceding smooth root family for every sufficiently large fixed $s$. A full Cartesian contour estimate isolates a nondegenerate Airy caustic at the actual drifting center $v=Ay_A$, with $3/2<\lim y_A<2$. Its coefficient is positive and does not vanish under the scalar-null equation. On a negative Airy interval of width comparable to $A^{1/3}$, the transform dominates the direct compensating term by an exponential factor and the complete primary response is negative.
+
+The former positive-vacuum result remains valid; it cannot provide an upper-gap functional in this parameter regime. Arbitrary positive semidefinite mixtures, other root distributions and joint limits with varying $s$ remain outside the obstruction.
+
+## 2026-10-21: actual coupled Padé limit
+
+The [coupled potential theorem](pade-coupled-potential.md) determines both actual empirical zero limits. For the target interval $F=[-1,1]$ and spectral half-line $E=[4.2,\infty)$, they satisfy
+
+$$
+\nu=\mathcal B_E\tau,\qquad
+\tau=\frac34\omega_F+\frac14\mathcal B_F\nu,
+\qquad
+\tau=\frac34\sum_{k\ge0}4^{-k}(\mathcal B_F\mathcal B_E)^k\omega_F.
+$$
+
+The forward relation follows from an exact continuous constrained norm, the actual varying-denominator sampling comparison and a positive integral-ratio bound. It gives a finite-charge formula for the normalized actual denominator potential with $O(1)$ error. The reverse relation follows from reciprocal-polynomial Bernstein–Szegő phases, finite pole insertion/deletion and Christoffel interlacing; its actual cumulative-distribution error is $O(1/m)$. The resulting contraction has factor $1/4$ and prevents spectral mass from escaping to infinity.
+
+This also determines the actual off-spectrum logarithmic derivative and exact endpoint Padé error exponent. For the original unit-atom source and its original module, the genuine derivative quotient has an actual limit
+
+$$
+R_{\rm act}=8.32211508423\ldots-.454\int G\,d\tau,
+\qquad
+7.51716<R_{\rm act}<7.519653.
+$$
+
+The new [96-bit Arb certificate](pade-coupled-bound.py) uses a positive lower Darboux sum and midpoint remainders with explicit second-derivative bounds. Its upper source rate is below $7.5196522208378$, leaving margin greater than $.02016$. No older certificate was repeated.
+
+The root's [module corollary](augmented-source-module.md#coupled-potential-improvement) carries this upper rate to the large-integer-atom modified source: the same positive endpoint comparison and full multiplicity bound apply, while all replacement errors are smaller. It gives an upper bound, not the original source's exact signed limit. Since the collar interior subtraction at $C=.28a$ has rate $7.513492655368<7.51716$, the entire stated growing angular collar span inherits the same improved upper rate. No full collar or middle-radial conclusion is added.
+
+## 2026-10-21: homogeneous scalar ceiling
+
+The [scalar-gap theorem](scalar-gap-obstruction.md) proves that a nonzero nonnegative scalar row of a positive-gap, zero-threshold homogeneous modular correction must have scalar gap below $g_*=.0840221347457977$. Arbitrary signed angular rows are permitted. Boundedness of the modular function and scalar positivity give scalar cumulative growth $O(\sqrt E)$, which justifies the convergent radius-theta identity and its differentiated sum rule. Its one sign change and the complete radius identity exclude both gaps above $g_*$ and equality.
+
+An independent complete-column calculation retains the direct term, every scalar threshold coefficient and the added constant direction. The deterministic correction $S_g=C-\operatorname{Repair}_g[C|_{(0,g]}]$ has scalar density at least $\tfrac12E^{-1/2}$ above some $L_g\le e^{C'g}$, but must have finite negative scalar mass between $g$ and that tail. For $g\ge.283601853927\ldots$,
+
+$$
+\|S_{g,0}^-\|_{\rm TV}
+\ge\frac{\pi}{6\sqrt2}
+\frac{e^{2\sqrt2\pi\sqrt g}-1}{2\sqrt2\pi\sqrt g}.
+$$
+
+This is only exponential in $\sqrt g$; it is not an exponential-in-charge obstruction to canonical reserve. The route now explicitly requires absorbing signed scalar response as well as angular response. The capacity coefficient-to-reserve ratio remains unbounded. The homogeneous ceiling does not apply directly to a canonical polar vacuum, whose scalar pairing generally diverges.
+
+## 2026-10-21: quantitative arbitrary-input packet bridge
+
+The [convex packet bridge](convex-packet-bridge.md) begins with an arbitrary real canonical input $\nu$ and a constructed integer reference $Q_0$. Literal singleton unit cells extracted from $(1-t)\nu+tQ_0$ supply actual controls and make $T_3=0$. Every actual centroid has gap at least $g-tL_*(g)$, and its source obeys the universal bound $B_2\le B_{\rm hi}(g)+tC_{\rm low}(g)$ without assuming finite ordinary variance.
+
+Repeated equal-scale atoms allow a large Hilbert control radius while their individual physical movements remain tiny. Local polynomial interpolation bounds curvature directly in the observed norm. Including the required dilution rate $4\pi\sqrt\kappa$, the actual packet survival, the realized full frame and the nonlinear movement budget yields
+
+$$
+\sqrt b\left(2-\sqrt{4b+\theta^2}\right)
+>\sqrt\kappa\left(2-\frac{\theta}{\sqrt2}\right).
+$$
+
+Its exact optimum is $\kappa_{\rm bridge}=.072234674613026\ldots$, at $b=.248464232247812\ldots$, $\theta=.411146729600347\ldots$. Even this best envelope falls below the established integral construction parameter $.142351$. It is a limit of the proved bridge estimates, not a spectral no-go.
+
+At fixed charge, the bridge has a separate actual obstruction: a nonintegral input's physical Jensen source approaches a positive limit as $t\downarrow0$, while bounded movements of atoms extracted only from $tQ_0$ have effect $O(t)$. The reference-only dual cost is at least $ct^{-1/2}$. Additional input control capacity or a better full-angular source estimate is needed for a slope transfer.
+
+## 2026-10-21: full modular equilibrium
+
+The [exact theta background](theta-background-field.md) removes a loss in the earlier sufficient primary estimate. In the complete phase, the multiplier's discriminant contribution cancels the corresponding base term exactly. The remaining first theta factor is the exact field $D_a(\phi)=\log[(1+a)/|1+ae^{i\phi/2}|]$. A Green representation of its negative-radius Riesz measure proves the Poisson comparison for every inner radius; monotonicity and an explicit third coefficient moment cover the outer radial interval.
+
+The [full equilibrium construction](full-modular-equilibrium.md) then solves for a positive density compensating every root-map harmonic. Its linear equation has analytic-norm contraction below $.000976$. The solution is positive and decreasing, and the complete field is globally convex in the line coordinate. A finite polynomial Neumann sum encloses the infinite solution with norm error below $2.141071\times10^{-13}$, using exact positive modular-series tail bounds.
+
+The sole directed parameter choice was
+
+$$
+v=\frac{89718}{100000},\qquad
+m=\frac{7789}{25000},\qquad
+\rho=\frac{999999}{1000000},\qquad
+\varepsilon=10^{-20}.
+$$
+
+Its new [256-bit record](full-modular-equilibrium-scalar.json), generated once by [the self-contained producer](full-modular-equilibrium-scalar.py), has status `PASS`. The complete direct primary budget is below $1.998684986171$, the full vacuum raw angular cost is below $1.654770888026$, and the entire negative-vacuum gap exceeds $.01793502681835$. The scalar negative-primary margin exceeds $.1094751467951$, and the mixing parameter is below $1/85$.
+
+The exact stationary strength, fixed central cut, positive support width, and all strict real-phase conditions are retained. Finite positive rational approximation preserves the complete direct-phase inequalities and a nearby independent strength box. The accepted HMR two-channel and three-strength construction covers the low-primary interval, endpoint layers and entire unbounded high-primary region, with the full vacuum combination and fixed-charge swapping. Retaining the published positive-kernel premise gives
+
+$$
+\gamma_{\mathbb Z}\le\gamma_{\mathbb R}
+\le\mu\left(\frac{89718}{100000}\right)
+=.11631551898674606755499\ldots<.11631552.
+$$
+
+No angular grid, shape quadrature, parameter scan or older certificate execution was used. The construction is feasible, not proved optimal.
+
+## 2026-10-21: twenty-fourth-batch continuation
+
+The current bracket is
+
+$$
+\boxed{\frac{1.142351}{12}\le\gamma_{\mathbb Z}
+\le\gamma_{\mathbb R}<.11631552.}
+$$
+
+The upper endpoint improves by $.00000136$ at the stated precision. The lower endpoint, matching-sequence requirement and integral-versus-real comparison remain unresolved.
+
+The new actual coupled denominator potential supplies a concrete input to the signed radial problem, and its improved endpoint rate transfers to the modified source and growing collar family. The most direct remaining lower-side questions are the entire paired wave, the complementary collar contraction and the signed physical sample covariance. The diagonal sample norm and the present arbitrary-input reference bridge now have explicit quantitative obstructions. The annulus route must use more than two radial moments or a narrow scalar donor, while the capacity route must pay for signed scalar compensation.
+
+Root read each new derivation once for integration and reused the workers' targeted checks. The primary calculation's ambiguous folded-angle notation was corrected before its final integration; its record and producer were unchanged. The root added only the coupled-potential corollary for the modified module and the integrated summaries. Missing new-file delimiter, duplicate-tag, local-link and whitespace checks were supplied for the module, scalar obstruction, convex bridge and three shifted-sampling notes; the summary additions received a local-link check. No independent proof review or old certificate replay was commissioned. The new deductions await separate independent review.
