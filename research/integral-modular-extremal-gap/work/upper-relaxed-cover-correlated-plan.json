@@ -1,0 +1,42 @@
+{
+  "status": "Exploratory preparation and pending-cell probes only; correlated derivatives were not used for an accepted certificate leaf.",
+  "driver": "upper-relaxed-cover-correlated.py",
+  "driver_sha256": "620df0aac9c4a2953082433fa75bc2d17f5321d69403ed040c97185cd6a6463c",
+  "syntax_check": "AST parse passed without importing or executing numerical code",
+  "proposed_local_benchmark": [
+    "Wait for the current segment to terminate and use its actual pending metadata.",
+    "Probe two or three pending rectangles near the near-real ridge, comparing centered, total-radial, and total-bivariate bounds and elapsed time.",
+    "Inspect the full summed radial and angular derivative intervals to determine which width dominates; only then consider changing the split aspect ratio.",
+    "If the correlated enclosure certifies larger pending rectangles at useful cost, start a new pending-only segment; leave all accepted streams intact."
+  ],
+  "reported_search_location_not_verified_here": [
+    {
+      "r": "0.006827160023016283",
+      "x": "0.9999636957644824",
+      "reported_net": "1.97074531"
+    },
+    {
+      "r": "0.00682682919",
+      "x": "0.99963028110"
+    },
+    {
+      "r": "0.00682604479",
+      "x": "0.99903440711"
+    },
+    {
+      "r": "0.00681826318",
+      "x": "0.99470487917",
+      "reported_net": "1.975145"
+    }
+  ],
+  "optional_probe_arguments": "--resume-from <terminal-segment.json> --probe-indices=-1,-3 --correlation both",
+  "optional_continuation_arguments": "--resume-from <terminal-segment.json> --output <new-segment.json> --limit 300000 --correlation both",
+  "graceful_stop": "SIGINT, SIGTERM, or SIGUSR1 sets a request flag; the driver completes the current rectangle and writes its pending stack. An optional --stop-file has the same effect. No signal was sent.",
+  "proof_summary": "For H=sum u_i[p(r)L(A_i,1-v)-48], sum the exact weighted radial and angular derivatives as intervals before taking absolute bounds. H is then bounded by its midpoint upper value plus radial and angular radii times the corresponding absolute gradient bounds. A radial-only alternative retains the existing angular interval. Infinite Fourier derivative errors are retained through Er=16/rmin(P0T3+P3T0+T0T3) and Ev=16/3(P0T4+P4T0+T0T4), and separate E4/Delta derivative tails propagate through the positive real denominator. The removable angular derivative function H2(z) is enclosed by monotone endpoints and an explicitly bounded Taylor series near zero. Derivative methods require a positive full logarithm argument; otherwise existing centered/legacy bounds and subdivision remain available.",
+  "executed_probe": [
+    "upper-relaxed-primary-probe.json",
+    "upper-relaxed-vacuum-probe.json",
+    "upper-relaxed-vacuum-probe-wide.json"
+  ],
+  "observed_outcome": "The primary pending probes declined at the full logarithm-argument positivity gate. Vacuum derivatives improved some bounds but did not certify the larger boxes missed by the centered bound, so all live continuations kept correlation disabled."
+}

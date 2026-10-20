@@ -1,0 +1,823 @@
+{
+  "format": "relaxed-vacuum-cheap-raw-cover-v1",
+  "complete": true,
+  "mode": "vacuum",
+  "shape": [
+    {
+      "J": "12000",
+      "B": "20000",
+      "n": "55819867/1000000000000"
+    },
+    {
+      "J": "13000",
+      "B": "18000",
+      "n": "26907043/1000000000000"
+    },
+    {
+      "J": "13000",
+      "B": "20000",
+      "n": "846047/250000000000"
+    },
+    {
+      "J": "16000",
+      "B": "18000",
+      "n": "89376619/500000000000"
+    },
+    {
+      "J": "16511",
+      "B": "15118",
+      "n": "50393403/1000000000000"
+    },
+    {
+      "J": "17603",
+      "B": "14172",
+      "n": "34744649/1000000000000"
+    },
+    {
+      "J": "18000",
+      "B": "13000",
+      "n": "6766589/1000000000000"
+    },
+    {
+      "J": "19658",
+      "B": "10386",
+      "n": "26594897/1000000000000"
+    },
+    {
+      "J": "20000",
+      "B": "13000",
+      "n": "11836359/62500000000"
+    },
+    {
+      "J": "20116",
+      "B": "9599",
+      "n": "2097307/250000000000"
+    },
+    {
+      "J": "21029",
+      "B": "7269",
+      "n": "897859/125000000000"
+    },
+    {
+      "J": "21166",
+      "B": "6780",
+      "n": "659861/100000000000"
+    },
+    {
+      "J": "21296",
+      "B": "6371",
+      "n": "1879371/1000000000000"
+    },
+    {
+      "J": "21673",
+      "B": "4660",
+      "n": "712181/500000000000"
+    },
+    {
+      "J": "21795",
+      "B": "12059",
+      "n": "5011047/125000000000"
+    },
+    {
+      "J": "21882",
+      "B": "3224",
+      "n": "149811/200000000000"
+    },
+    {
+      "J": "22000",
+      "B": "9000",
+      "n": "85538701/500000000000"
+    },
+    {
+      "J": "22221",
+      "B": "2985",
+      "n": "216981/125000000000"
+    },
+    {
+      "J": "22250",
+      "B": "50",
+      "n": "14841/62500000000"
+    },
+    {
+      "J": "22375",
+      "B": "200",
+      "n": "859489/1000000000000"
+    },
+    {
+      "J": "22500",
+      "B": "200",
+      "n": "6209391/1000000000000"
+    },
+    {
+      "J": "22798",
+      "B": "674",
+      "n": "738353/20000000000"
+    },
+    {
+      "J": "23000",
+      "B": "1500",
+      "n": "27247499/500000000000"
+    },
+    {
+      "J": "23000",
+      "B": "2500",
+      "n": "63679029/1000000000000"
+    },
+    {
+      "J": "23000",
+      "B": "4000",
+      "n": "91594739/1000000000000"
+    },
+    {
+      "J": "23000",
+      "B": "6000",
+      "n": "20346751/125000000000"
+    }
+  ],
+  "bound_type": "raw_sum_u_times_G",
+  "bound": "2",
+  "inherited_bound": "2",
+  "segment_bound": "2",
+  "target_change": "unchanged",
+  "strength_relative_uncertainty": "1/1000",
+  "radial_domain": [
+    "345322019/2500000000",
+    "1381288077/10000000000"
+  ],
+  "previous_radial_domain": [
+    "3453/25000",
+    "6907/50000"
+  ],
+  "angular_cosine_domain": [
+    "-1",
+    "1"
+  ],
+  "explicit_cosine_cover": [
+    "0",
+    "1"
+  ],
+  "reflection": "S(-v)=((1-v)/(1+v))*S(v)",
+  "prefix_domain": null,
+  "prefix_bound": null,
+  "tried": 1084066,
+  "passed": 542015,
+  "pending": 0,
+  "pending_rectangle": [],
+  "count_scope": "All retained proof records, including accepted records outside a restricted domain.",
+  "maximum_upper": "[1.9999873186891630858280362513282996561819716645 +/- 4.58e-47]",
+  "maximum_rectangle": [
+    "90576891/655360000",
+    "45288447/327680000",
+    "2097149/2097152",
+    "1048575/1048576"
+  ],
+  "maximum_scope": "All retained accepted proof records; its rectangle can lie outside the restricted domain.",
+  "domain_restriction": {
+    "applied": true,
+    "previous_radial_domain": [
+      "3453/25000",
+      "6907/50000"
+    ],
+    "new_radial_domain": [
+      "345322019/2500000000",
+      "1381288077/10000000000"
+    ],
+    "original_pending_rectangle": [
+      [
+        "3453/25000",
+        "6907/50000",
+        "0",
+        "1/2"
+      ],
+      [
+        "3453/25000",
+        "6907/50000",
+        "1/2",
+        "3/4"
+      ],
+      [
+        "3453/25000",
+        "6907/50000",
+        "3/4",
+        "7/8"
+      ],
+      [
+        "3453/25000",
+        "6907/50000",
+        "7/8",
+        "15/16"
+      ],
+      [
+        "3453/25000",
+        "6907/50000",
+        "15/16",
+        "31/32"
+      ],
+      [
+        "3453/25000",
+        "6907/50000",
+        "31/32",
+        "63/64"
+      ],
+      [
+        "3453/25000",
+        "13813/100000",
+        "63/64",
+        "1"
+      ],
+      [
+        "13813/100000",
+        "6907/50000",
+        "63/64",
+        "127/128"
+      ],
+      [
+        "13813/100000",
+        "27627/200000",
+        "127/128",
+        "1"
+      ],
+      [
+        "27627/200000",
+        "6907/50000",
+        "127/128",
+        "255/256"
+      ],
+      [
+        "27627/200000",
+        "11051/80000",
+        "255/256",
+        "1"
+      ],
+      [
+        "11051/80000",
+        "6907/50000",
+        "255/256",
+        "511/512"
+      ],
+      [
+        "11051/80000",
+        "110511/800000",
+        "511/512",
+        "1"
+      ],
+      [
+        "110511/800000",
+        "6907/50000",
+        "511/512",
+        "1023/1024"
+      ],
+      [
+        "110511/800000",
+        "221023/1600000",
+        "1023/1024",
+        "1"
+      ],
+      [
+        "221023/1600000",
+        "6907/50000",
+        "1023/1024",
+        "2047/2048"
+      ],
+      [
+        "221023/1600000",
+        "442047/3200000",
+        "2047/2048",
+        "4095/4096"
+      ],
+      [
+        "221023/1600000",
+        "884093/6400000",
+        "4095/4096",
+        "8191/8192"
+      ],
+      [
+        "221023/1600000",
+        "353637/2560000",
+        "8191/8192",
+        "1"
+      ],
+      [
+        "353637/2560000",
+        "884093/6400000",
+        "8191/8192",
+        "16383/16384"
+      ],
+      [
+        "353637/2560000",
+        "3536371/25600000",
+        "16383/16384",
+        "1"
+      ],
+      [
+        "3536371/25600000",
+        "884093/6400000",
+        "16383/16384",
+        "32767/32768"
+      ],
+      [
+        "3536371/25600000",
+        "7072743/51200000",
+        "32767/32768",
+        "65535/65536"
+      ],
+      [
+        "3536371/25600000",
+        "7072743/51200000",
+        "65535/65536",
+        "1"
+      ]
+    ],
+    "original_pending_sha256": "b1b579b6b63940586e78a9be733a4575a7c1b82b4b47895900746ab472bbd0b1",
+    "pending_hash_encoding": "UTF-8 json.dumps(list,separators=(comma,colon)), without trailing newline",
+    "discarded_empty_intersection": [
+      {
+        "original_index": 7,
+        "rectangle": [
+          "13813/100000",
+          "6907/50000",
+          "63/64",
+          "127/128"
+        ],
+        "intersection": "empty",
+        "candidate_endpoints": [
+          "13813/100000",
+          "1381288077/10000000000"
+        ]
+      },
+      {
+        "original_index": 8,
+        "rectangle": [
+          "13813/100000",
+          "27627/200000",
+          "127/128",
+          "1"
+        ],
+        "intersection": "empty",
+        "candidate_endpoints": [
+          "13813/100000",
+          "1381288077/10000000000"
+        ]
+      },
+      {
+        "original_index": 9,
+        "rectangle": [
+          "27627/200000",
+          "6907/50000",
+          "127/128",
+          "255/256"
+        ],
+        "intersection": "empty",
+        "candidate_endpoints": [
+          "27627/200000",
+          "1381288077/10000000000"
+        ]
+      },
+      {
+        "original_index": 10,
+        "rectangle": [
+          "27627/200000",
+          "11051/80000",
+          "255/256",
+          "1"
+        ],
+        "intersection": "empty",
+        "candidate_endpoints": [
+          "27627/200000",
+          "1381288077/10000000000"
+        ]
+      },
+      {
+        "original_index": 11,
+        "rectangle": [
+          "11051/80000",
+          "6907/50000",
+          "255/256",
+          "511/512"
+        ],
+        "intersection": "empty",
+        "candidate_endpoints": [
+          "11051/80000",
+          "1381288077/10000000000"
+        ]
+      },
+      {
+        "original_index": 12,
+        "rectangle": [
+          "11051/80000",
+          "110511/800000",
+          "511/512",
+          "1"
+        ],
+        "intersection": "empty",
+        "candidate_endpoints": [
+          "11051/80000",
+          "1381288077/10000000000"
+        ]
+      },
+      {
+        "original_index": 13,
+        "rectangle": [
+          "110511/800000",
+          "6907/50000",
+          "511/512",
+          "1023/1024"
+        ],
+        "intersection": "empty",
+        "candidate_endpoints": [
+          "110511/800000",
+          "1381288077/10000000000"
+        ]
+      },
+      {
+        "original_index": 14,
+        "rectangle": [
+          "110511/800000",
+          "221023/1600000",
+          "1023/1024",
+          "1"
+        ],
+        "intersection": "empty",
+        "candidate_endpoints": [
+          "110511/800000",
+          "1381288077/10000000000"
+        ]
+      },
+      {
+        "original_index": 15,
+        "rectangle": [
+          "221023/1600000",
+          "6907/50000",
+          "1023/1024",
+          "2047/2048"
+        ],
+        "intersection": "empty",
+        "candidate_endpoints": [
+          "221023/1600000",
+          "1381288077/10000000000"
+        ]
+      },
+      {
+        "original_index": 16,
+        "rectangle": [
+          "221023/1600000",
+          "442047/3200000",
+          "2047/2048",
+          "4095/4096"
+        ],
+        "intersection": "empty",
+        "candidate_endpoints": [
+          "221023/1600000",
+          "1381288077/10000000000"
+        ]
+      },
+      {
+        "original_index": 17,
+        "rectangle": [
+          "221023/1600000",
+          "884093/6400000",
+          "4095/4096",
+          "8191/8192"
+        ],
+        "intersection": "empty",
+        "candidate_endpoints": [
+          "221023/1600000",
+          "1381288077/10000000000"
+        ]
+      },
+      {
+        "original_index": 18,
+        "rectangle": [
+          "221023/1600000",
+          "353637/2560000",
+          "8191/8192",
+          "1"
+        ],
+        "intersection": "empty",
+        "candidate_endpoints": [
+          "221023/1600000",
+          "1381288077/10000000000"
+        ]
+      },
+      {
+        "original_index": 19,
+        "rectangle": [
+          "353637/2560000",
+          "884093/6400000",
+          "8191/8192",
+          "16383/16384"
+        ],
+        "intersection": "empty",
+        "candidate_endpoints": [
+          "353637/2560000",
+          "1381288077/10000000000"
+        ]
+      },
+      {
+        "original_index": 20,
+        "rectangle": [
+          "353637/2560000",
+          "3536371/25600000",
+          "16383/16384",
+          "1"
+        ],
+        "intersection": "empty",
+        "candidate_endpoints": [
+          "353637/2560000",
+          "1381288077/10000000000"
+        ]
+      },
+      {
+        "original_index": 21,
+        "rectangle": [
+          "3536371/25600000",
+          "884093/6400000",
+          "16383/16384",
+          "32767/32768"
+        ],
+        "intersection": "empty",
+        "candidate_endpoints": [
+          "3536371/25600000",
+          "1381288077/10000000000"
+        ]
+      },
+      {
+        "original_index": 22,
+        "rectangle": [
+          "3536371/25600000",
+          "7072743/51200000",
+          "32767/32768",
+          "65535/65536"
+        ],
+        "intersection": "empty",
+        "candidate_endpoints": [
+          "3536371/25600000",
+          "1381288077/10000000000"
+        ]
+      },
+      {
+        "original_index": 23,
+        "rectangle": [
+          "3536371/25600000",
+          "7072743/51200000",
+          "65535/65536",
+          "1"
+        ],
+        "intersection": "empty",
+        "candidate_endpoints": [
+          "3536371/25600000",
+          "1381288077/10000000000"
+        ]
+      }
+    ],
+    "clipped_pending_root": [
+      {
+        "original_index": 0,
+        "original_rectangle": [
+          "3453/25000",
+          "6907/50000",
+          "0",
+          "1/2"
+        ],
+        "clipped_rectangle": [
+          "345322019/2500000000",
+          "1381288077/10000000000",
+          "0",
+          "1/2"
+        ]
+      },
+      {
+        "original_index": 1,
+        "original_rectangle": [
+          "3453/25000",
+          "6907/50000",
+          "1/2",
+          "3/4"
+        ],
+        "clipped_rectangle": [
+          "345322019/2500000000",
+          "1381288077/10000000000",
+          "1/2",
+          "3/4"
+        ]
+      },
+      {
+        "original_index": 2,
+        "original_rectangle": [
+          "3453/25000",
+          "6907/50000",
+          "3/4",
+          "7/8"
+        ],
+        "clipped_rectangle": [
+          "345322019/2500000000",
+          "1381288077/10000000000",
+          "3/4",
+          "7/8"
+        ]
+      },
+      {
+        "original_index": 3,
+        "original_rectangle": [
+          "3453/25000",
+          "6907/50000",
+          "7/8",
+          "15/16"
+        ],
+        "clipped_rectangle": [
+          "345322019/2500000000",
+          "1381288077/10000000000",
+          "7/8",
+          "15/16"
+        ]
+      },
+      {
+        "original_index": 4,
+        "original_rectangle": [
+          "3453/25000",
+          "6907/50000",
+          "15/16",
+          "31/32"
+        ],
+        "clipped_rectangle": [
+          "345322019/2500000000",
+          "1381288077/10000000000",
+          "15/16",
+          "31/32"
+        ]
+      },
+      {
+        "original_index": 5,
+        "original_rectangle": [
+          "3453/25000",
+          "6907/50000",
+          "31/32",
+          "63/64"
+        ],
+        "clipped_rectangle": [
+          "345322019/2500000000",
+          "1381288077/10000000000",
+          "31/32",
+          "63/64"
+        ]
+      },
+      {
+        "original_index": 6,
+        "original_rectangle": [
+          "3453/25000",
+          "13813/100000",
+          "63/64",
+          "1"
+        ],
+        "clipped_rectangle": [
+          "345322019/2500000000",
+          "1381288077/10000000000",
+          "63/64",
+          "1"
+        ]
+      }
+    ],
+    "accepted_stream_action": "unchanged; prior bounds are used only on their intersection with the new domain",
+    "coverage": "prior accepted union pending covered the old domain; their restrictions cover the new domain"
+  },
+  "rectangle_sha256": "ace20edf3c8450e94a495885686e2b763e7035b8c167d7e93259fef869e22815",
+  "source_sha256": "a98c023a8722071359ba22fcb80065136bc043c54879aa8414a415a003fb7c0a",
+  "driver_sha256": "536ab53ce8cc6fe4cd938788644570a292348735f610f26041047f413d5ab843",
+  "vacuum_driver_sha256": "fb091ea5a91ab9d4fdc590950bf771685b08a5627c54dd9d5d45a421e4643130",
+  "restricted_driver_sha256": "8d261c28f41653fb81be3d499c53f87d1616187bd37d8e53553e8e34de9cd9a3",
+  "correlated_driver_sha256": "620df0aac9c4a2953082433fa75bc2d17f5321d69403ed040c97185cd6a6463c",
+  "relaxed_driver_sha256": "b852a33f929abc5f06f5af6563f392d3f0d7170b66ed4d6e0791b27bcbc5131a",
+  "centered_driver_sha256": "c355419930f29ed17f381382d64199027e65bc561f3144a9d1cb47238f36e944",
+  "base_driver_sha256": "352d2d1a707d5d2a29fc7365856a3d68c6203bee7304749d53099a31b84b8666",
+  "shape_sha256": "e471086ac4d5002c68f555e6cf4f98aad91c2e50cf410ed2f708bdc1e01236f5",
+  "shape_path": "upper-relaxed-candidate-26.json",
+  "coefficient_sha256": "7ca7afaf5b8d774fb754216c6f44580c1dc1dc4daab61300e5234dc22dd54fb9",
+  "precision_bits": 160,
+  "series_degree": 48,
+  "Cauchy_radius": "1/20",
+  "producer_history": [
+    "352d2d1a707d5d2a29fc7365856a3d68c6203bee7304749d53099a31b84b8666",
+    "fb091ea5a91ab9d4fdc590950bf771685b08a5627c54dd9d5d45a421e4643130",
+    "8d261c28f41653fb81be3d499c53f87d1616187bd37d8e53553e8e34de9cd9a3"
+  ],
+  "prior_cover_segment": [
+    {
+      "metadata_path": "upper-relaxed-vacuum.json",
+      "metadata_sha256": "2a9ecb6b71d428076c0c054624e9844051cf8287b2925ae7bac6ec122e6f3fc0",
+      "rectangle_path": "upper-relaxed-vacuum.rectangle.jsonl.gz",
+      "rectangle_sha256": "1db5948e540cbd02067f00e10b2d1c362e8949ea3a8460584f44f4105be16de3",
+      "driver_sha256": "352d2d1a707d5d2a29fc7365856a3d68c6203bee7304749d53099a31b84b8666",
+      "bound_type": "raw_sum_u_times_G",
+      "mode": "vacuum",
+      "bound_proved": "3/2",
+      "reused_at_bound": "2",
+      "scope": "Previously accepted raw vacuum leaves only; no bound replay."
+    },
+    {
+      "metadata_path": "upper-relaxed-vacuum-2.json",
+      "metadata_sha256": "a8f3479bf357a142c5edf91a1c09c6086e73020ef13a4bbe03e062d35f250791",
+      "rectangle_path": "upper-relaxed-vacuum-2.rectangle.jsonl.gz",
+      "rectangle_sha256": "ecf8dbf44c20569f0a1305db1edfbb7c5dfcff28136c5a0f9af9e483eb357151",
+      "driver_sha256": "fb091ea5a91ab9d4fdc590950bf771685b08a5627c54dd9d5d45a421e4643130",
+      "bound_type": "raw_sum_u_times_G",
+      "mode": "vacuum",
+      "bound_proved": "2",
+      "reused_at_bound": "2",
+      "prior_radial_domain": [
+        "69/500",
+        "1383/10000"
+      ],
+      "used_on_radial_domain": [
+        "3453/25000",
+        "6907/50000"
+      ],
+      "scope": "Accepted raw vacuum stream retained unchanged; bounds valid on intersections; no replay."
+    },
+    {
+      "metadata_path": "upper-relaxed-vacuum-restricted.json",
+      "metadata_sha256": "0bda02e2cf5eba72e2bacb9539bf789b90fd99244aa94265f7a430d690c6ade5",
+      "rectangle_path": "upper-relaxed-vacuum-restricted.rectangle.jsonl.gz",
+      "rectangle_sha256": "d48c6b21b0cbc7084e929c45d1fdab73d0f9752f4e1a6be309562e24f2637d06",
+      "driver_sha256": "8d261c28f41653fb81be3d499c53f87d1616187bd37d8e53553e8e34de9cd9a3",
+      "bound_type": "raw_sum_u_times_G",
+      "mode": "vacuum",
+      "bound_proved": "2",
+      "reused_at_bound": "2",
+      "prior_radial_domain": [
+        "3453/25000",
+        "6907/50000"
+      ],
+      "used_on_radial_domain": [
+        "345322019/2500000000",
+        "1381288077/10000000000"
+      ],
+      "scope": "Accepted raw vacuum stream retained unchanged; bounds valid on intersections; no replay."
+    }
+  ],
+  "prior_cover_segment_path_base": "metadata_directory",
+  "segment_initial_rectangle": [
+    [
+      "345322019/2500000000",
+      "1381288077/10000000000",
+      "0",
+      "1/2"
+    ],
+    [
+      "345322019/2500000000",
+      "1381288077/10000000000",
+      "1/2",
+      "3/4"
+    ],
+    [
+      "345322019/2500000000",
+      "1381288077/10000000000",
+      "3/4",
+      "7/8"
+    ],
+    [
+      "345322019/2500000000",
+      "1381288077/10000000000",
+      "7/8",
+      "15/16"
+    ],
+    [
+      "345322019/2500000000",
+      "1381288077/10000000000",
+      "15/16",
+      "31/32"
+    ],
+    [
+      "345322019/2500000000",
+      "1381288077/10000000000",
+      "31/32",
+      "63/64"
+    ],
+    [
+      "345322019/2500000000",
+      "1381288077/10000000000",
+      "63/64",
+      "1"
+    ]
+  ],
+  "segment_tried": 105,
+  "segment_passed": 56,
+  "segment_method_count": {
+    "legacy": 47,
+    "centered": 9,
+    "total_radial": 0,
+    "total_bivariate": 0
+  },
+  "radial_balance": "1/100000000",
+  "correlation": "none",
+  "evaluation_order": [
+    "legacy",
+    "centered"
+  ],
+  "real_denominator": "sum of squares with separate E4 and Delta Cauchy tails",
+  "finite_numerator": "cheap accepted legacy first; centered fallback; optional total weighted derivative mean value",
+  "legacy_evaluation_path": "Certificate.radial/angular/evaluate, with unchanged separate-tail SOS denominator",
+  "stop_requested": false,
+  "stop_signal": null,
+  "stop_reason": "complete",
+  "seconds": 1892.2012324169627
+}

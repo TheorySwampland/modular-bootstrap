@@ -1,0 +1,44 @@
+{
+  "probe_only": true,
+  "scope": "Two subrectangles of an existing pending root; no accepted leaf replay",
+  "driver_sha256": "536ab53ce8cc6fe4cd938788644570a292348735f610f26041047f413d5ab843",
+  "parent_metadata_sha256": "0bda02e2cf5eba72e2bacb9539bf789b90fd99244aa94265f7a430d690c6ade5",
+  "result": [
+    {
+      "rectangle": [
+        "345322019/2500000000",
+        "1381288077/10000000000",
+        "16777215/16777216",
+        "1"
+      ],
+      "original_cached_raw": {
+        "upper": "[0.96638022538096338405405429763281358379005882421 +/- 4.89e-48]",
+        "pass_bound_2": true,
+        "seconds": 0.010096750047523528
+      },
+      "centered_raw": {
+        "upper": "[0.87011956138231862656444879040000103566933156218 +/- 3.60e-48]",
+        "pass_bound_2": true,
+        "seconds": 0.02748133399290964
+      }
+    },
+    {
+      "rectangle": [
+        "345322019/2500000000",
+        "1381288077/10000000000",
+        "8388607/8388608",
+        "1"
+      ],
+      "original_cached_raw": {
+        "upper": "[1.4483820866977272703826988339926440914246676959 +/- 2.74e-47]",
+        "pass_bound_2": true,
+        "seconds": 0.00031575001776218414
+      },
+      "centered_raw": {
+        "upper": "[1.2620059847343330329507424438423021856201082809 +/- 9.91e-48]",
+        "pass_bound_2": true,
+        "seconds": 0.0008728750399313867
+      }
+    }
+  ]
+}

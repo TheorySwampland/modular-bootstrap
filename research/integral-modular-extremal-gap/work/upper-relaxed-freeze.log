@@ -1,0 +1,8 @@
+{"origin_iteration": 4, "pruning_cutoff": 0, "support": 26, "slope": 0.11642054266346576, "primary": 1.975145016757575, "vacuum": 0.9355973805332644, "feasible": true}
+{"origin_iteration": 4, "pruning_cutoff": 1e-08, "support": 26, "slope": 0.11642054266346576, "primary": 1.975145016757575, "vacuum": 0.9355973805332644, "feasible": true}
+{"origin_iteration": 4, "pruning_cutoff": 5e-08, "support": 26, "slope": 0.11642054266346576, "primary": 1.975145016757575, "vacuum": 0.9355973805332644, "feasible": true}
+{"origin_iteration": 4, "pruning_cutoff": 1e-07, "support": 26, "slope": 0.11642054266346576, "primary": 1.975145016757575, "vacuum": 0.9355973805332644, "feasible": true}
+{"origin_iteration": 3, "pruning_cutoff": 0, "support": 26, "slope": 0.11641965986356288, "primary": 1.985090901795909, "vacuum": 0.9390050787314008, "feasible": true}
+{"origin_iteration": 3, "pruning_cutoff": 1e-08, "support": 26, "slope": 0.11641965986356288, "primary": 1.985090901795909, "vacuum": 0.9390050787314008, "feasible": true}
+{"origin_iteration": 3, "pruning_cutoff": 5e-08, "support": 26, "slope": 0.11641965986356288, "primary": 1.985090901795909, "vacuum": 0.9390050787314008, "feasible": true}
+{"origin_iteration": 3, "pruning_cutoff": 1e-07, "support": 26, "slope": 0.11641965986356288, "primary": 1.985090901795909, "vacuum": 0.9390050787314008, "feasible": true}

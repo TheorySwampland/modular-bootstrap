@@ -298,3 +298,26 @@ This explicit finite-family construction nevertheless fails the actual energy cr
 When the smallest selected scale is below $.36$, an unlisted scale arbitrarily close to $.36$ sees a transported overlap exponentially larger than its direct low-source overlap. Energy Cauchy–Schwarz gives root rate strictly above $8.322115084238\ldots$. The singleton scale $.36$ instead falls under the previous lower-window argument and retains that same non-strict lower rate. Both exceed the sufficient cap. This conclusion concerns the explicit fixed Gram construction, not every compensator with those finite cancellations. Growth in the number of scales or changes to the profile with charge still require new uniform estimates.
 
 Root read the new derivation. It uses the preceding exact constant certificate and no additional numerical assumptions or heavy computation. The sharp spectral objective remains open.
+
+## 2026-10-20: certified upper bound in the enlarged class
+
+The macroscopic-window batch was committed and synchronized as `660f8c4`. The [enlarged upper search](upper-relaxed.md) now has a complete certificate and proves
+
+$$
+\gamma_{\mathbb Z}\le\gamma_{\mathbb R}\le
+0.1164205426634657176865\ldots<0.11642055.
+$$
+
+The final exact input has twenty-six positive rational atoms and SHA-256 `e471086ac4d5002c68f555e6cf4f98aad91c2e50cf410ed2f708bdc1e01236f5`. Its total mass is $0.001228637502$. Searches on the full and reduced primary radius, an expanded small-$J$ dictionary, narrow shapes down to $B=50$, failed continuous challenges, and unsuccessful pruning are preserved separately. Only the frozen rational input enters the certificate.
+
+The 256-bit Arb scalar calculation encloses the vacuum root, reflected coefficient, both nomes, mixing value and contour height. The whole negative-vacuum phase is covered by six accepted real cells with zero pending cells and a strict gap above $0.01356762$. The new analytic envelope uses exact endpoint maxima of each real shape polynomial and a monotone elliptic correction. The scalar primary margin exceeds $0.1095272$. The exact diagnostic $P_\nu(1-v)<-0.15826242$ proves that this input lies outside the old whole-real-positive class.
+
+The primary angular certificate is complete after four pending-only segments: 2,753,033 visited nodes and 1,376,517 accepted rectangles, with zero pending rectangles. It proves the independent-strength net bound $\sum_lu_l(G_l-48)<399/200$ for all $0<r\le6841133/10^9$ and all angles. Its largest upper endpoint is below $1.994999991104$. Centered numerator evaluation retains the exact infinite Fourier tail and the separate-tail positive real denominator.
+
+The vacuum calculation initially used the wider interval $[.138,.1383]$ and raw threshold $3/2$. Its pending-only continuation used the weaker sufficient threshold $2$, preserving all earlier stronger leaves. The expensive remaining radial region was unnecessary: the limiting theorem needs only a strict neighborhood of the certified nome. Two exact restrictions of the pending stack give the final interval $[.1381288076,.1381288077]$, which strictly contains $0.1381288076547125269896\ldots$. Every earlier stream remains intact, and prior bounds are used on their intersections with the smaller domain.
+
+The final vacuum segment required 105 new nodes and 56 accepted rectangles, with zero pending rectangles. Forty-seven leaves used the original cached raw enclosure and nine used the centered fallback; no correlated derivative enclosure entered the proof. The complete archived vacuum chain contains 542,015 accepted records, including records outside the final domain, so that cumulative number is not presented as a partition count of the final neighborhood. Both angular certificates cover independent strength variations of $0.1\%$. Their sufficient damping margins are $1/200$ and $48(.999N)>0.0589$.
+
+The strict vacuum neighborhood may be narrow because no effective charge threshold is claimed. Sufficiently small fixed positive scale separations and eventual ceiling errors lie inside it. The complete negative-vacuum envelope and scalar conditions persist on a possibly smaller strength neighborhood within the certified angular box. The real-phase replacement, local three-scale donor cycle, both complementary channels and accepted swapping theorem then exclude every real primary dimension above the target, including the unbounded region. Taking the limiting coefficient gives the new bound under the retained HMR premises.
+
+Root read the new analytic interface, scalar record, enclosure implementations and their changed continuation paths, final zero-pending records, and full-dimension argument. Source versions, exact rational restrictions, stronger and weaker thresholds, stream ancestry and reproduction commands are preserved. Old accepted bounds were not replayed. All cover processes have stopped; the new analytic deductions remain pending independent review. The sharp constant, matching spectral sequence and equality of integral and real slopes remain unresolved.
