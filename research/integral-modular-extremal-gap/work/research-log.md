@@ -758,3 +758,66 @@ $$
 $$
 
 The sharp constant remains unresolved, and the goal remains active. The next constructive tasks are the complete energy of the rational pole-canceling transport and positive finite-band preconditioning before the uniform tail onset. Any cusp continuation must overcome the new global sign obstruction. The ideal upper-model solution identifies a different remaining modular comparison, but does not supply a matching spectrum. The new analytic deductions await separate independent review.
+
+## 2026-10-20: the half-angle equilibrium in the full modular theorem
+
+The [half-angle construction](half-angle.md) now includes the complete modular correction, a fixed radial offset, and a positive central cut. It proves
+
+$$
+\gamma_{\mathbb Z}\le\gamma_{\mathbb R}
+\le\mu(179433/200000)
+=0.1163175542180640336907874\ldots<0.11631756.
+$$
+
+The explicit elliptic density decreases away from its center, so the cut preserves the whole-radius primary inequality. The [new vacuum proof](half-angle-vacuum.md) uses the periodic curvature inequality for $1-\cos(\theta/2)$ and the exact radial Poisson derivative. It controls the simultaneous change of radius and angle. An averaged logarithmic root distance replaces the deteriorating minimum-distance bound in the negative-vacuum comparison.
+
+The new [256-bit scalar record](half-angle-scalar.json) is `PASS`, with primary net cost below $1.998916$, vacuum raw cost below $1.646236$, and negative-vacuum phase gap above $.01796304$. The stationary Poisson integral uses an exact finite-radius third-kind elliptic integral. The full infinite-series corrections have rational geometric majorants. The successful computation took about $.0014$ seconds; one earlier failed parameter instance is retained separately. No angular grid, shape quadrature, old certificate replay, or explicit finite quadrature at the small cut is used. Strict compact support supplies finite positive rational approximations and the retained all-dimension exclusion theorem.
+
+Root read the two complete analytic proofs, scalar producer, and executed record. The result retains the published HMR kernel premise and has no effective charge threshold. It improves the preceding stated coefficient by $.00000882$ and the accepted source coefficient by $.00051944$. The ideal matched value $.11631462121087598\ldots$ remains a separate ideal-model result, not a physical bound or a floor for the full method. The sharp spectral constant remains unresolved.
+
+## 2026-10-20: actual thermal reserve and distributed preconditioning
+
+The [thermal-mean note](thermal-mean-rounding.md) gives the actual unit-cell quantization a positive bounded Peano kernel. It proves a common-sign third-jet defect for every nontrivial cell above $7/(4\pi)$, so freezing that rounding cannot produce modularity.
+
+There is nevertheless an automatic finite correction. The actual input's normalized primary thermal law in $((E-a)/\sqrt a,J/\sqrt a)$ converges to the centered Gaussian with covariance $\pi^{-1}I_2$. Exact first-moment normalization and an exponential tilt exclude hidden mass escape on the cold side. The same limit holds for the integer nodes. Their actual derivative Gram on a fixed box near the self-dual saddle is at least $c_de^{-4\pi\sqrt a}$ at each fixed degree, whereas the actual source is at most $\operatorname{poly}_d(a)e^{-2\pi g}$. A finite nonlinear correction therefore solves every chosen fixed full jet block at the same charge and original gap. This independently recovers a finite-block property already implied by the earlier linear-order movable-cascade theorem; the new result is the Gaussian law and the actual reserve in the narrower $O(\sqrt a)$ band. It gives neither all-order modularity nor asymptotic integrality transfer.
+
+The [annular preconditioning theorem](annular-preconditioning.md) shows that canonical restoration cannot preserve any fixed annulus $La\le E\le Ua$, $1\le L<U$, when a vanishing boost has subexponential variance. Exact convexity gives a thermal excess at least $2\pi^2a^2m_2W_a(y)/y^2$, while the actual input's mass outside the saddle annulus has exponentially small weight. The required variance bound has exponent $-\pi(\sqrt U-\sqrt L)^2/(\sqrt U+\sqrt L)$. At each fixed charge, hot asymptotics further exclude retaining any fixed positive fraction of a nontrivial boost globally.
+
+A positive thinning construction uses precisely that annular reserve. It restores any fixed set of radial temperatures, retaining $1-O(a^2m_2)$ of the actual measure when $T\le1/a$ and $a^2m_2\to0$. Root's extension spaces temperatures in a fixed compact subset of $(0,1)$ and chooses disjoint annuli of width $O(a/k)$ around their saddles. The normalized off-diagonal row sum is at most $Ce^{-ca/k^2}$, with no factor $k$. Thus $k\le c_*\sqrt a$ exact radial equations can be restored with the same relative cost. Full angular data and the unbounded-tail restoration remain separate. Root read the complete proofs; no numerical experiment was needed.
+
+## 2026-10-20: explicit infinite scalar and Eisenstein synthesis
+
+The [infinite scalar note](infinite-spectrum.md) gives a convergent finite-part square-divisor operator on tempered combined discrepancies. Its multiplier $2^{ir}\zeta(2ir)$ conjugates scalar scattering to reflection. The counterterm and endpoint term are part of the limit; the raw Cardy pieces are never transformed independently.
+
+A subtracted Narain theta kernel is Schwartz in log radius and realizes every even tempered primitive-radius distribution as a modular Eisenstein correction. The induced nonzero-spin row is a finite divisor-translate sum. The scalar row and its threshold obey a full thermal identity, preventing a hidden threshold assumption. Separately, every finite-energy compression of the scattering involution has norm strictly below one: compactness plus analytic continuation excludes a compactly supported eigenvector. This supplies an explicit extension for arbitrary admissible low-energy scalar data.
+
+The extension has a smooth tail and does not itself solve atomicity or positivity. The candidate-level interface now fixes the Eisenstein correction from the actual scalar atoms and asks for one compatible infinite cusp expansion on all nonzero rows, with local finiteness, integer physical multiplicities, gap, and joint thermal convergence imposed on the resulting measures. No admissible new spectrum is supplied. Root read the full note and the author corrected omitted additive signs in two displayed formulas.
+
+## 2026-10-20: rational obstruction and complete finite augmentation
+
+The [complete rational energy calculation](rational-energy.md) rejects the previously proposed turning-point denominator. Two fixed-energy zeros near the scalar origin have opposite residues, but their weighted sum is strictly negative. The [origin-contour theorem](rational-pole.md) controls every other pole and the entire remainder on a larger ellipse. The full actual source, including all spins, the MWK remainder, and the unit atom, therefore has root-energy lower rate $8.23785928593\ldots>7.53982236861\ldots$. The normalized anchor has a nonnegative orthogonal contribution and cannot remove the obstruction.
+
+Root proposed separating the fixed low-energy source, whose full column cost is below the available energy cap, and then cancelling all finite exceptional zeros together. The completed candidate does this. The Bessel quotient has a strictly positive Pick kernel, while its rational zero equation has a degree-33 Bezoutian. Common polynomial zeros are explicitly excluded. The confluent rank bound gives at most 66 nonreal zeros, including multiplicity. Their entire conjugate product and the two exact origin factors increase the denominator degree by at most 68.
+
+The actual transport integrates only over $E>2$; the remaining low block is retained in the full source and has complete root-norm rate below $4.524$. Factor ratios cost only polynomial factors, so the corrected transport retains the established amplitude margin greater than $.0403a$. It cancels every finite nonreal and origin pole, as well as the original linear turning-point family. No iteration through isolated complex pairs is required.
+
+The infinite real resolvent and normalized anchor remain unbounded from above at the required rate. The far-real-pole response scale $8.15605023122\ldots$ is above the cap, but it is not a lower bound for their aggregate: distant velocities can have either sign and must be combined with the entire remainder. The corrected candidate is preserved with that precise gap. No higher construction parameter or spectral lower bound is claimed.
+
+Root read the complete energy note and origin-contour companion, including the global finite-pole count and the corrected source definition. The authors fixed the omitted additive sign in the actual-overlap error formula. No previous numerical certificate was rerun.
+
+## 2026-10-20: a global operator alternative
+
+The [global preconditioner note](global-preconditioner.md) records why leading positive-temperature pressure alone does not distinguish positive proportional gaps; this reuses the established thermal positivity argument. It then specifies a different construction problem: a positive Markov kernel supported on the modular spin congruence, commuting with the Fourier and phase operators, and admitting an analytic polar action that fixes the four signed vacuum evaluations. Such a kernel would provide a canonical positive background directly, subject to its gap and thermal-reserve conditions.
+
+A positive rank-one kernel built from an even self-dual lattice comb commutes with the modular generators as a distribution, but has neither the Markov nor polar-domain property. It prevents an unsupported classification of all positive commutants as boost mixtures. No nontrivial kernel meeting the full interface is constructed, and exact integral design would remain necessary even if one were found. Root read the complete note.
+
+The current bracket is
+
+$$
+\frac{1.142351}{12}\le\gamma_{\mathbb Z}
+\le\gamma_{\mathbb R}<0.11631756.
+$$
+
+The sharp constant and equality of the integral and real slopes remain unresolved. This batch advances the actual upper bound, positive distributed calibration, the actual fixed-block integer repair, and the precise exceptional-pole correction. The next main comparisons concern the complete real resolvent, positive canonical restoration with a changing unbounded tail, and all-order control of the actual source. The new analytic deductions await separate independent review.
+
+All thirteen changed files passed the local link and whitespace checks. The new upper record is `PASS` and its producer hash matches the preserved script. No numerical process remains running.
