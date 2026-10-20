@@ -440,3 +440,76 @@ The true-window pilot first tested six cases at $a=40,80$ with scales in $[.3,.3
 One focused scaling calculation retained the degree ratio $38/160$ and used $a=320$, degree $76$, and 300-digit arithmetic. It finished in about 449 seconds on one CPU and gave positive surplus, $a^{-1}\log(C_{\bar h}/|I|)=-0.2052818362$, and score $7.5810342074$. The linear-system residual is about $1.81\times10^{-238}$, its entropy-weighted target-node residual about $2.82\times10^{-167}$, and the source-point coefficient cancellation consumes about 68 decimal digits. Full working-precision coefficients and exact reproduction arguments are preserved.
 
 These residuals measure the interpolation solve only. Floating Gauss nodes and finite quadrature do not certify either continuous weighted integral. The two positive scores, although above the asymptotic cap, do not remove the polynomial energy factors or prove a limiting exponent. The next focused step is a uniform asymptotic filter estimate together with the recorded continuous certificate, or a larger-support primal construction. Root inspected the terminal scaling record; no numerical job remains active, and no replay was added.
+
+## 2026-10-20: uniform spin reserve and the complete trace quotient
+
+The preceding continuum-window batch was committed and synchronized as `65dfc2e`. The ninth continuation reread the entry and treated the earlier turn as substantive progress. The new [uniform-row theorem](uniform-row.md) removes the nonuniform onset in the fixed-spin density estimate. It extracts a row on the shifted angular line with unequal positive chiral temperatures $p,q$. The common factor $e^{\pi(p-q)J}$ must be retained in both reference and error. At the exact row saddle, their exponential separation is
+
+$$
+\frac{3\pi a}{4}(p^{-1}+q^{-1})-4\pi a(p+q)>c\sqrt X
+$$
+
+uniformly on every closed cone $|J|/X\le\theta<1$. Positive Chernoff estimates then prove uniform proportional-window Cardy mass, without assuming that the original input has a density.
+
+For any fixed boost width $T>0$, the source of an output near the spin edge lies in the strict cone $|J|/e\le\operatorname{sech}(2T)<1$. The positive boosted density consequently has the uniform lower rate $2\pi\sqrt a\,e^T(\sqrt{E+J}+\sqrt{E-J})$, with arbitrarily small error in units of $\sqrt E$, on every integer row and arbitrarily close to its edge. The provisional restriction $T>0.308176\ldots$ from an unshifted absolute estimate was removed before integration; no fixed boost-width loss remains. The onset threshold still depends on the input and on $T$.
+
+The companion [trace-quotient theorem](trace-quotient.md) proves the full all-angular source condition. Differentiating the canonical $Q$-completion identity removes both the continued arithmetic term and the input-independent scalar threshold coefficient. The exact reproducer gives
+
+$$
+\|f_E\|_\infty\le\frac{4\pi^4}{3}\sqrt{B(f)/42},
+\qquad
+\|f_{EE}\|_\infty\le\frac{32\pi^8}{135}\sqrt{2B(f)/35},
+$$
+
+where $B(f)=\sum_J\int_{|J|}^\infty(1+E)^8|f_E|^2dE$. This norm removes precisely the physical row-trace nulls. Compactness in that norm and a half-strip zero-count argument give a finite frame constant whenever the distinct-node mesh exponent exceeds $\sqrt2\pi$ and each cell has adequate aggregate movement weight. The proof has no angular or radial truncation.
+
+The actual bounded-CDF rounding source obeys
+
+$$
+|\sigma(f)|^2\le
+\left[\frac1{3(1+g)^6}-\frac1{7(1+g)^7}\right]B(f).
+$$
+
+For boosted quantiles, the uniform all-spin density supplies the frame assumptions. Near the spin edge, a cell of width $h=e^{-c\sqrt E}$ contains enough nodes in its upper half that their combined squared movement slack dominates the weighted Lebesgue cell mass. No lower bound on an individual first quantile's slack is assumed. This proves a finite full-source norm on explicit actual nodes at every fixed $a\ge4$ and every fixed $T>0$.
+
+Normalizing the usable node weights within each cell gives both frame bounds. The adjoint derivative operator has a right inverse of norm at most $\sqrt K$. The uniform curvature bound gives a quadratic nonlinear remainder at most $L\|u\|_2^2/8$, where $L=(32\pi^8/135)\sqrt{2/35}$. A contraction therefore solves all physical equations simultaneously whenever the actual defect has dual norm at most $r/(2\sqrt K)$, with $r=\min(1/2,1/(L\sqrt K))$. Integer counts, gap, uncensored support and thermal convergence are preserved; analytic uniqueness turns vanishing full crossing germ into exact modularity. The radius is positive but non-effective, and the actual defect has not been shown to meet it.
+
+The [polar trace theorem](polar-trace.md) identifies a stronger limitation on using this chart for vacuum restoration. Odd Laguerre physical tests satisfy $B(f_n)\le8\pi4^9(n+10)^{10}$, while $f_n(-b)=\exp[4\sqrt{\pi bn}+O_b(\log n)]$. For $A>ae^{2T}$, the canonical-minus-boosted vacuum has a uniquely leading atom at $-A$ and is unbounded in the quotient dual. Bounded-CDF rounding error and every continuous physical initialization cannot cancel that divergence. Canonical restoration in this regime must change the infinite background or use a different norm. The transformed-vacuum rounding defect remains continuous by exact cancellation against its own modular primary input.
+
+Root read the complete four analytic derivations, including the shifted contour, the node frame, the local contraction and the polar test. No old certificate or numerical job was needed. The new deductions remain pending independent review. The principal spectral bracket and the integral-versus-real question are unchanged.
+
+## 2026-10-20: actual physical means and correlated cell rounding
+
+The [physical rounding theorem](physical-rounding.md) changes the unit-cell coordinate from energy to $u(E)=(1-4\pi E)e^{-2\pi E}$. Its mean preserves the first physical crossing coefficient exactly and differs from the centroid by at most a variance-order amount. On $E\ge2/\pi$, the third coefficient is a strictly convex function of $u$, so every nontrivial cell has the same negative third-coefficient error. Frozen physical-mean prefixes therefore retain the exponential tail obstruction at the next coefficient.
+
+For two ordered cells in one row, matching both coefficients is possible exactly when their summed Jensen defect does not exceed the convex spread available before either node hits its outside endpoint. This gives an explicit necessary and sufficient margin condition. With a comparable ordinary density in the $u$ coordinate, pairing cells a fixed number of indices apart supplies that margin while keeping every node within its original cell.
+
+The complete inverse-plus-anchor response has an exact Peano representation: the pair error is the Jensen defect times the difference of two probability averages of $F''/G''$, where $G$ is the third coefficient as a function of the first. The resulting block bound gains the inverse square of the density. It controls the whole signed exterior response, including the anchor, without replacing it by finitely many selected features.
+
+The fifth physical coefficient forces exponential growth of the derivative of this curvature ratio at generic fixed input points. Separately, a compact signed energy measure annihilating every odd radial physical coefficient has an entire Laplace transform satisfying $L(y)=y^{-1}L(1/y)$, hence is zero by Liouville's theorem. Compactness then gives a finite positive residual floor for replacing a fixed nonintegral block by a fixed number of confined unit nodes. Infinite local moment matching inside each frozen block is excluded; coordination across blocks or an evolving input is not.
+
+Root read the full derivation. These are constructive finite-block statements and precise local obstructions, not an infinite integerization theorem. No numerical computation was required, and no independent review was added.
+
+## 2026-10-20: two-harmonic angular pricing and positive mass
+
+The new [angular equilibrium theorem](angular-equilibrium.md) improves the necessary floor for the enlarged positive-shape multiplier class to
+
+$$
+\inf\mu\ge0.11603952442390553587357316379850371447\ldots>0.11603952.
+$$
+
+The positive weight is $(1-\cos\phi)^{-1}+(11/16)\cos\phi+(3/16)\cos2\phi$. Its exact dual cost is $17L/30$. Full modular bounds for the first two logarithmic Fourier moments hold both inside and outside the image curve of the small nome circle. Exact positive-coefficient majorants retain the entire $j$-series, show the favorable sign $h_t-E_2(t)>2t$, and give a global mass coefficient greater than $1/500$ for $v\ge899/1000$.
+
+The [concentration theorem](angular-equilibrium-concentration.md) adds a positive localized Poisson weight with width parameters $h=1/8$, $\rho=7/8$, and $\sigma=63/64$. The difference of its two Poisson averages cancels the singular normalization logarithm. A full modular distortion bound, extended to the interior by the harmonic maximum principle, proves total shape mass $N>1/32000$ uniformly over all compact supports, even as they vary toward the real axis or infinity.
+
+Together these give $\kappa(v)b_v+1/16000000<(17/15)L(v)$. The new standalone 256-bit [scalar driver](angular-equilibrium-scalar.py) ran once and produced its [PASS record](angular-equilibrium-scalar.json), enclosing the unique critical root and the displayed coefficient. Its rational constants include all infinite-series and concentration errors. Root read the proof notes, source and output; no earlier certificate or cover was replayed. This is a method floor only, leaving about $0.00038102$ between it and the achieved upper coefficient. It proves neither a physical lower bound nor sharpness of the multiplier family. The analytic deductions remain pending independent review.
+
+## 2026-10-20: the window pilot's adjacent-order cancellation
+
+The [window filter analysis](window-filter.md), with its [normalization derivation](window-filter-normalization.md), identifies the cancellation missed by separate-order saddle estimates. At three target points of the saved $a=320$ pilot, the two normalized order sums have a common much larger rate; subtracting them gains between $0.4615a$ and $0.4963a$ in the logarithm. At the source endpoint the gain is only about $0.00390a$. An $O(1/a)$ replacement of their separate normalizations is therefore insufficient.
+
+An exact double-contour representation retains both denominators, packages the coefficients into one polynomial, and factors the adjacent-order determinant by a Christoffel–Darboux identity. Its absolute coefficient cost is uniformly comparable to $a^{-3}e^{4\pi B_0}\|P\|_{e^{4\pi h},1}$. Fixed-polynomial powers now supply a scalable family with explicit finite phase and norm formulas. The joint stationary equations force the second contour variable to be $\pm1$; a conditional positive-saddle expansion retains the determinant zero and has prefactor $a^{-2}$.
+
+A different common-filter construction imposes the origin zero only after summation. Its positive-Laurent repeated-root branch has complete contour dominance but cannot improve the source-to-target exponential separation of the largest single window, and is rigorously ruled out for the current band. Larger roots and complex-root polynomials remain possible. No specific exact family has yet passed the full source-versus-capacity inequalities.
+
+The new [diagnostic script](window-filter-diagnostic.py) reevaluated only the saved full-precision coefficients; it did not repeat interpolation or scan another charge. The [record](window-filter-diagnostic.json) confirms the quoted cancellation, agreement of two evaluation orders below $5\times10^{-135}$ relative error, and a negative Newton log-gap diagnostic incompatible with a positive-real-root model if certified. This is high-precision floating arithmetic, not an interval or asymptotic certificate. Root read the two proof notes, driver and output. No computation remains active and the spectral bracket is unchanged.

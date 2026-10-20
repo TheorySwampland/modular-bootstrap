@@ -1,0 +1,57 @@
+{
+  "scope": "High-precision reevaluation of saved coefficients, without another interpolation solve. No interval enclosure, asymptotic certificate, or root-location certificate.",
+  "input_file": "window-continuum-pilot-scaling.json",
+  "a": "320",
+  "degree": 76,
+  "precision_digits": 300,
+  "newton_log_gap_min": "-0.0006281459961290036231147693561891403728286",
+  "newton_log_gap_max": "-0.0003189627908951463037374935736065400631851",
+  "newton_log_gap_all_negative": true,
+  "energy": [
+    {
+      "x": ".15",
+      "log_abs_F32_over_T_over_a": "2.732416211060270399170303976329415253491",
+      "log_abs_F33_over_T_over_a": "2.733473809110577050455374884920708768345",
+      "log_abs_V_over_T_over_a": "2.729574178340146846134377515459335282468",
+      "cross_order_gain_over_a": "0.003899630770430204320997369461373485877128",
+      "F32_cancellation_digits": "68.20714558791357659849392168364860827226",
+      "F33_cancellation_digits": "68.16746779861941283689623808442187700597",
+      "V_cancellation_digits": "68.04968933364172490579272688045073668639",
+      "relative_difference_of_two_evaluations": "4.367351156729420659130194042864630987486e-234",
+      "source_point_residual": "3.50258889003421397478092619759850577913e-233"
+    },
+    {
+      "x": ".26",
+      "log_abs_F32_over_T_over_a": "1.416409570493551695061018849181290015897",
+      "log_abs_F33_over_T_over_a": "1.416409570493551695061018849181290015897",
+      "log_abs_V_over_T_over_a": "0.954865888287031615486273840390820274334",
+      "cross_order_gain_over_a": "0.4615436822065200795747450087904697415634",
+      "F32_cancellation_digits": "103.3402119832831725203328697719275841958",
+      "F33_cancellation_digits": "103.6172869377747955764566342330675927475",
+      "V_cancellation_digits": "167.4335828306712551867811762061106162281",
+      "relative_difference_of_two_evaluations": "4.776567723164604827594694498837323175155e-135"
+    },
+    {
+      "x": ".265",
+      "log_abs_F32_over_T_over_a": "1.384664250256902192649601910056879600977",
+      "log_abs_F33_over_T_over_a": "1.384664250256902192649601910056879600977",
+      "log_abs_V_over_T_over_a": "0.9064261429549786259733939439386681570857",
+      "cross_order_gain_over_a": "0.4782381073019235666762079661182114438918",
+      "F32_cancellation_digits": "99.3202350151825638534039184330353689777",
+      "F33_cancellation_digits": "99.60913608122046403328613699677737272424",
+      "V_cancellation_digits": "165.7584033964223450852978448855287442945",
+      "relative_difference_of_two_evaluations": "1.333407200052813130983954200634841225133e-136"
+    },
+    {
+      "x": ".27",
+      "log_abs_F32_over_T_over_a": "1.352988520062888550396313678235065082768",
+      "log_abs_F33_over_T_over_a": "1.352988520062888550396313678235065082768",
+      "log_abs_V_over_T_over_a": "0.8567548779102208073199149293116993794357",
+      "cross_order_gain_over_a": "0.4962336421526677430763987489233657033327",
+      "F32_cancellation_digits": "95.05142115772391836764067112531866792068",
+      "F33_cancellation_digits": "95.35278378010596571398441168340973128355",
+      "V_cancellation_digits": "164.0157765635258475026457634778138236895",
+      "relative_difference_of_two_evaluations": "2.219843290215804278834406931094223484495e-138"
+    }
+  ]
+}
