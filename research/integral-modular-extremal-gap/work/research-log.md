@@ -1325,3 +1325,287 @@ This batch extends actual energy control to a genuine angular direction and a lo
 The next quantitative target is a source-specific estimate for growing angular and radial combinations, including their energy Gram and the threshold coordinate. For rounding, it is the future inverse-Schur covariance after the new initialization. The signed Gaussian–eta branch remains open, but any sign proof must control the signed transform together with its carrier. Original-base packet synthesis needs signed or localized savings over the optimized envelope and cannot freeze all original tail moments. All new analytic deductions await separate independent review. The exploration goal remains active.
 
 All eight new notes and both updated records passed their applicable targeted checks. Existing worker checks were reused; root checked the three notes without prior markup checks, the changed records' math delimiters, all new and changed local links, and whitespace. The new symbolic angular recurrence passed once. No old numerical certificate or parameter scan was replayed. Every worker has frozen this batch, with no continuing computation.
+
+## 2026-10-20: growing angular energy and conditional threshold reduction
+
+The nineteenth batch began by rereading the complete entry and classifying the preceding batch as progress, with no physical bound improvement. The six existing routes continued on actual source estimates and the remaining finite initialization. Existing numerical certificates and unchanged calculations were not replayed.
+
+The [growing angular Gram theorem](growing-angular-gram.md) constructs genuine full-kernel null vectors by applying harmonic creation operators of degree \(4m\) to a radial Bessel seed of order \(\nu=8M+32\), for \(1\le m\le M\). The explicit normalization uses a shell at \(R_*=10^4(M+1)^2\). A uniform difference estimate for adjacent modified Bessel functions gives
+
+$$
+2^{-L}\left(1-\frac{\partial_E}{2\pi}\right)^L
+\frac{f_{\nu,B}-Hf_{\nu,B}}{d_\nu}
+=e^{-2\pi E}\left[
+L+1-4\pi E+
+O\!\left(\frac{(\nu+L+E+1)^3}{B}\right)
+\right].
+$$
+
+The estimate is uniform under \((\nu+L+E+1)^2/B\le\epsilon_0\). On the chosen shell its relative error is \(O(M^4/B)\). Actual integer-spin nodes satisfy \(J/E=\cos(2\theta_J)\); their angular Voronoi cells are bounded by a constant times the true reference weights. A trigonometric derivative estimate gives a sampled Gram lower bound for \(E\ge64\pi^2M^2\). This retains all row weights and their integrable edge singularities.
+
+Consequently every combination has Hilbert norm at least \(e^{-O(M^2)}\) times its coefficient norm. The full corrected null identity and exterior Bessel tails give the matching energy upper bound, while the accepted inverse rate gives its lower bound. For every \(M\to\infty\), \(M=o(B^{1/4})\), all eigenvalues of the actual energy Gram are
+
+$$
+\exp[-8\pi B+o(B)].
+$$
+
+The explicit choice \(M=\lfloor B^{1/5}\rfloor\) is permitted. This is a simultaneous Gram statement, not a collection of diagonal estimates.
+
+The [growing source theorem](growing-angular-source.md) uses exact adjacent-order recurrences to place every mode in the existing Bessel module. A common pole order \(12M\), polynomial degree at most \(22M+32\), and coefficient cost \(e^{O(M\log B)}\) fit the unchanged turning-point budget \(K=\lfloor10^{-4}a\rfloor\). The same rowwise Padé identity therefore controls every source coordinate uniformly. The full signed MWK measure, all source spins, unit atom, low block and actual-kernel error are retained. Contracting with the actual Gram proves
+
+$$
+\limsup_{a\to\infty}\frac1a
+\log\sqrt{\mathsf I_a^*\mathsf E_B^{-1}\mathsf I_a}
+\le7.53921761558\ldots
+<7.53982236861\ldots .
+$$
+
+Thus the unchanged compensator controls this entire growing angular projection. Its energy-orthogonal complement is still unbounded by the present argument.
+
+Root's [threshold-source reduction](threshold-source-reduction.md) removes one separate obligation from that same candidate. The single normalized Bessel difference
+\(U_B=(f_{32,B}-Hf_{32,B})/d_{32}\)
+is Hankel odd and has \(U_B(0)=1\). It is not in the scalar Hilbert space, but finite-measure completion and weighted odd-Laguerre approximation give its exact threshold identity. For
+\(v=P_{\Omega_B}^{-1}(R\nu)_{\Omega_B}\),
+
+$$
+z_\nu
+=-\int U_B\,d\nu
+-\int_{\Omega_B^c}U_B R(\nu-v\,d\omega)\,d\omega.
+$$
+
+On successive exterior shells, positivity gives
+\(\|Rv\|_{L^2(L<E<2L)}\le C L^{3/2}\sqrt{Q(v)}\).
+The actual all-spin mass bound and the order-32 Bessel tail then yield
+
+$$
+|z_\nu|
+\le\left|\int U_B\,d\nu\right|
++\operatorname{poly}(B)e^{-4\pi B}
+ \left(\|\nu\|_{\mathrm{TV}}+\sqrt{Q(v)}\right).
+$$
+
+This uses the inverse-only energy, so no small feedback coefficient or absorption step is needed. The interior \(U_B\) coefficient row has degree \(33\) in the same two-Bessel module. The existing transport bounds its actual source pairing at rate \(R_{\mathrm P}-4\pi\beta\), with \(R_{\mathrm P}=7.53921761558\ldots\); its low block is directly below \(5\) after rescaling.
+
+For every fixed \(q>4\pi\), choose the normalized remote anchor with its fixed multiplier \(M(q)\). The complete source energy then obeys
+
+$$
+\limsup\frac1a\log\sqrt{\mathcal J_{a,q}}
+\le
+\max\left\{
+\limsup\frac1a\log\sqrt{Q(v_a)},R_{\mathrm P}
+\right\}
++(q-4\pi)\beta.
+$$
+
+Thus any strict full inverse-only margin below the cap implies a strict complete margin by choosing \(q\) and then its fixed anchor. The anchor is not an independent missing source estimate for this compensator. Conversely, complete energy control trivially implies inverse-only control. The same physical window proves \(Q(\theta)\ge\operatorname{poly}_M(B)^{-1}e^{8\pi B}\) for every fixed-\(M\) unit anchor in this family; its large normalization is offset by source correlations, not removed.
+
+The helper's [generic response estimate](generic-response-projection.md) supplies a complementary interface. On the actual augmented unit-energy sphere, replacing the transported weight by its raw Bessel value costs rate below \(6.869\). A direct zero-free ellipse estimate for the remaining rational residual still has best majorant \(8.32211508423\ldots\), above the cap. This is a limitation of that coefficient-majorant argument; it is not an actual inverse-energy obstruction. Pole-residue correlations or a different approximation remain possible. The critical Cauchy-space sampling-null direction from the preceding batch was not silently removed.
+
+Root read the complete new proofs to integrate their conclusions. Their existing worker format and link checks were reused. The new threshold note passed its own delimiter, local-link and whitespace check. One missing plus sign in its main displayed inequality was corrected before that check. No additional independent mathematical review was commissioned.
+
+## 2026-10-20: surviving actual cell after physical initialization
+
+The [residual-cell theorem](residual-cell-direction.md) starts with the same actual canonical input and original unit cells as the preceding covariance initialization. It retains the raw near-\(a\) bulk and every available bounded-scale tail unit.
+
+For a specified non-Dirac cell with distinct atoms \(x,y\) of probabilities \(p,q>0\), finite odd-Laguerre Hermite interpolation constructs a physical radial test \(f\) with \(f(x)-f(y)=1\) and zero derivative at every fixed bulk node. Independence of these finite interpolation functionals follows because a compact radial distribution annihilating all Fourier-odd tests would be Fourier fixed, hence both compactly supported and entire, and therefore zero.
+
+If all later correcting reservoirs lie above \(R\), uniform thermal control of the actual nodes gives
+
+$$
+\sum_{\mathrm{tail}}s_i^2|f'(E_i)|^2
+\le C_{f,\beta}(1+R)^{2D}e^{-(4\pi-\beta)R}.
+$$
+
+The old Schur projection converges to \(f\), while the actual cell variance stays at least \(pq/4\). Hence the projected covariance cost diverges at the reciprocal exponential rate. Large tail multiplicities are already included in the thermal bound. Separated positive-probability subevents give the corresponding linear statement for a continuous cell.
+
+A separate nonlinear argument fixes every other cell outcome and compares the two actual initialized branches. Interpolation at both limiting bulk-only configurations yields a test whose residual difference tends to one and whose actual moved bulk and tail derivative response tends to zero. At least one branch, and the weighted paired average, has the same exponentially diverging correction cost. This statement does not pass through an uncontrolled inverse comparison of the small trace-norm remainder.
+
+The same note also treats the existing normalized-tail onset without sending it to infinity. A compact radial annulus packet, modulated at frequency \(O(a^{3/2}/\delta)\), and its Fourier-odd projection separate an actual cell's two energies. Repeated integration by parts makes its response on the raw near-\(a\) bulk exponentially small. Plancherel gives explicit bounds
+\(\mathsf S_{\rm all}(f)\le C_\kappa a^7\delta^{-3}\)
+and
+\(\|f\|_8\le C_\kappa a^{25/2}\delta^{-15/2}\).
+The complete projected covariance-to-response ratio is at least
+
+$$
+c_\kappa pq\,\frac{\delta^3}{a^7},
+$$
+
+when the stated exponential initialization errors are small relative to these actual probabilities and separation. The note retains the exact nonlinear remainder and moving-chart terms. For polynomially bounded \(p,q,\delta\), the remaining correction cost is polynomially significant even though the initialization remainder is exponentially small.
+
+These conclusions restrict independent-cell continuation with a fixed finite bulk and receding reservoirs. They do not exclude coordinated cell choices, repair using all earlier cells, an expanding bulk, or a useful polynomial upper bound. The all-order source-to-radius estimate remains missing. Root read the complete note and reused its whitespace check; no old computation was rerun.
+
+## 2026-10-20: coherent clearing with a shared threshold anchor
+
+The [shared-anchor theorem](shared-anchor-cancellation.md) gives an exact cancellation before an absolute prefix estimate is taken. Fix the final band \(D\) and its complete unit threshold anchor \(\mathcal A_D\), and use that same anchor for each earlier local repair \(\mathcal T_C^D\), with \(C\subset D\). If \(\mathcal Q_D=I-\mathcal T_D r_D\) is the final clearing projection, ordinary-measure inverse uniqueness gives
+
+$$
+\mathcal Q_D\mathcal T_C^D=0.
+$$
+
+Every direct anchor term is included. Therefore, even when each local residual depends on the entire evolving continuum history,
+
+$$
+\mathcal Q_D\left(F_0+\sum_i\mathcal T_{C_i}^D\nu_i\right)
+=\mathcal Q_DF_0.
+$$
+
+The finite shared-anchor policy is available in the original positive construction: its extra fixed exponential cost is absorbed by increasing the already free short-cell degree multiplier. It does not retrofit arbitrary previously completed tail nodes. With prescribed new band measure \(\sigma\), the final candidate is exactly
+\(\mathcal Q_DF_0+\mathcal T_D\sigma\),
+independently of all earlier integer atomic designs.
+
+This cancels the finite integerization history with zero error. It does not prove positivity of the coherent cleared initializer, control the exact negative companions on the original base, or by itself save the previously quantified exponent deficit \(0.331564\). That remaining signed continuum estimate is now isolated from the already canceled discrete history. Root read the complete note and reused its targeted whitespace check.
+
+## 2026-10-20: positive moment capacity of a macroscopic block
+
+The [macroscopic evacuation theorem](macroscopic-evacuation.md) works with the actual scalar atoms of an accepted canonical integer spectrum on \([\delta a,Ha]\). Their preserved cell masses have the canonical action \(4\pi\sqrt{E/a}\,a\). If a positive replacement supported above \(\kappa a\) matches square-root moments through degree \(k_a\), then
+
+$$
+\limsup_{a\to\infty}\frac{k_a}{a}
+\le4\pi(\sqrt H-\sqrt\kappa).
+$$
+
+The separating polynomial is
+\((u/\sqrt a-\sqrt\kappa)(\sqrt H-u/\sqrt a)^{2n}\).
+It is nonnegative on the proposed new support. Above the degree threshold, its old canonical integral is negative because the dominant weighted cell lies below \(\kappa a\). This is an exact positive-moment obstruction, including positive real replacements and support above \(Ha\), not a failure of an inverse estimate.
+
+A second positive polynomial shows that pooling an entire shaped annulus does not increase the leading capacity of an \(o(a)\) collar near its inner boundary when sufficiently many moments are retained. The collar's forced packet mass remains at most \(\exp[4\pi\sqrt\kappa\,a+o(a)]\), uniformly over its physical spin rows. The larger outer mass is separated by the polynomial and cannot be treated as available capacity at an inner node.
+
+For \(\delta=.142351,\ \kappa=.15,\ H=.1725\), the evacuation degree ceiling is \(0.3522712896\ldots a\). The complete-column absolute Bernstein certificate at cutoff \(Ha\) is incompatible with this ceiling even under the best possible total-variation correlation. Deleting the actual prefix forces residual variation rate at least \(\sigma=4\pi\sqrt\kappa\). With \(C_{\rm cap}=4\pi(\sqrt H-\sqrt\kappa)\), the most favorable normalized certificate has exponent at least
+
+$$
+G(\theta)-C_{\rm cap}(1+\theta),
+$$
+
+where \(G\) is the explicit complete-column ellipse action with optimistic coefficient \(4\pi\). Five elementary ranges give \(G(\theta)/(1+\theta)>.360>.353>C_{\rm cap}\). The estimate includes both the inverse and direct threshold anchor. Its rigorous ellipse domain is \(0<\theta<\operatorname{arcosh}(c/d)\), so that the scalar input square root stays on the proved principal sheet. Larger-sheet estimates are not assumed.
+
+The positive degree ceiling is an actual measure obstruction. The later exponent comparison is only an obstruction to that fixed-block absolute certificate; it is not a lower bound for a signed completed column. A different block plan, actual signed cancellation, or a different approximation estimate remains possible. Root read the original derivation and the changed correlated-variation comparison. A concrete missing plus sign in the ellipse parameterization was restored by the helper before its final markup check.
+
+## 2026-10-20: capacity with the target thermal envelope
+
+The [target-charge envelope theorem](charge-envelope-capacity.md) changes the sampling norm from the old canonical charge \(a\) to a signed canonical representative at \(A>a\). Filling its compact support holes by a positive measure gives an equivalent norm with full support on the allowed cone; its eventual positive tail retains charge \(A\).
+
+Derivative propagation gives decay at every strict rate below \(2\pi\sqrt A\). Consequently the original actual input, its boosts with \(|t|<\tfrac12\log(A/a)\), and each fixed Lorentz-generator derivative are compact sampling functionals. An even boost within that strict window has the complete angular source estimate
+
+$$
+|b_{\widetilde w}(f)-b_a(f)|
+\le C_{A,t_0}m_2(\widetilde w)\mathcal N_A(f).
+$$
+
+This controls the smoothing source uniformly over finite physical tests. It does not make \(b_A-b_a\) small.
+
+If bounded positive capacity at \(A\) fails, normalize the bad tests to have unit positive pairing with the compact negative part of the signed representative. Their negative envelope mass tends to zero, and they have a nonzero analytic limit \(F\ge0\) on the whole allowed cone. A smaller boost of the actual input detects every such limit with a uniformly positive budget. The infinite sum defining that boost budget is only asserted to be smooth; analyticity is used on one original atom's orbit, not assumed for the entire sum.
+
+A common-prefix family of lower-charge signed representatives makes every budget at \(s<A\) compact. Explicit domination through the thin spin-edge replacement permits the left Abel limit
+
+$$
+\lim_{s\uparrow A}b_s^{\rm ext}(F)
+=\int F\,d\xi_A
+=\ell-e_\infty\le0,
+$$
+
+where \(\ell\) is the limiting target budget and \(e_\infty\ge0\) is the escaped positive target-weighted mass. If this is strictly negative, the same \(F\) excludes every positive canonical spectrum with the prescribed gap for all \(s<A\) sufficiently close to \(A\). That interval need not reach the original input charge \(a\).
+
+If the displayed value is zero, both losses vanish. Scheffé convergence on the positive tail and compact convergence on the negative band then give convergence in the complete envelope norm to an attained nonnegative zero-budget test. The smaller-boost witness remains positive in this case, but that fact alone does not contradict the target zero budget.
+
+The exact remaining capacity condition is a linear modulus. For tests normalized by negative-band pairing \(L(f)=1\), with positive-tail pairing \(P(f)\le2\), one needs
+
+$$
+(1-P(f))_+
+\le C\int f_-\,d\omega_A
+$$
+
+when the right side is sufficiently small. The note proves that this is necessary and sufficient for bounded positive canonical capacity. Replacing the signed representative by \(\xi_A-r\omega_A\), \(0<r<1\), gives the corresponding condition for a canonical density bounded above and below by positive multiples of \(\omega_A\). Neither version is established. Root read the full note and reused its whitespace check; no generic finite feasibility statement was substituted for the missing quantitative condition.
+
+## 2026-10-20: global eta damping and the actual signed-family sign
+
+The [local carrier theorem](eta-carrier-resonance.md) first resolves the explicit resonance left in the preceding batch. For the signed source law with fixed sufficiently small \(\epsilon\), the complete vacuum's Mellin carrier has an analytic saddle exponent \(k\), with \(k''(z_v)=1/\kappa_v\) and \(\kappa_v\asymp\epsilon\log(1/\epsilon)\). Uniform complex steepest descent on \(|\zeta-z_v|\le\rho\epsilon\) yields the actual carrier asymptotic. Its damping dominates the negative-shell loss and gives joint rate at most
+
+$$
+-\frac{t^2}{8\kappa_v}
+\qquad(|t|\le\rho\epsilon).
+$$
+
+This covers the problematic fixed resonance \(t=2\pi/B\), not only frequencies of order \(c^{-1/2}\). The note itself remains explicitly local.
+
+The new [eta angular envelope](eta-angular-envelope.md) supplies a global estimate:
+
+$$
+\left|\prod_{n\ge1}(1-e^{-n\beta})\right|^2
+<\frac{|\beta|}{\operatorname{Re}\beta}
+\qquad(\operatorname{Re}\beta>0).
+$$
+
+Its constant is sharp along the positive cold ray. The proof reduces an arbitrary point by the eta modular transformation, estimates the product on the standard fundamental domain, and treats the remaining inversion case with elementary strict inequalities. Applying the same bound at \(4\pi^2/\beta\) supplies a complementary global hot-region estimate.
+
+The [actual signed-family theorem](signed-eta-sign.md) fixes \(\epsilon=1/100\), \(B=10^6\), \(Q=e^{-3750}\), and \(U=201/200\). It proves
+
+$$
+1.0037<z_v<1.0038,\qquad9<\beta_v<10
+$$
+
+for the unique vacuum saddle in that interval. The negative shell's tilted density is bounded by \(49/50\) times an explicit gamma density. Its Fourier loss is
+
+$$
+D_\Gamma(t)
+=\frac{t\theta}{2}
++\frac{\alpha}{2}\log\cos\theta,\qquad
+\theta=\arctan(t/\alpha),\quad\alpha=z_v+1.
+$$
+
+Rotating the carrier's beta contour by \(-\theta\) and using the global eta estimate gives strict joint damping in three complete angular sectors. The near-zero sector has a negative quadratic rate; the middle sector has a fixed negative margin; the large sector has rate at most \(-D_\Gamma/500\). The prefactors have only polynomial frequency growth, while \(D_\Gamma\) grows linearly at infinity. The exact inverse-transform contour and all its tails are therefore controlled.
+
+Including the full vacuum null factor, the resulting asymptotic is
+
+$$
+\frac{V_{c,p}}{2\pi^{c/2}}
+=\frac{a_v(\beta_v)p(z_v)}
+       {\sqrt{1+m''(z_v)\kappa_v}}
+e^{c[m(z_v)+k_v]}(1+o(1)).
+$$
+
+Thus the actual complete vacuum sign is the sign of \(p(z_v)\), for every fixed polynomial nonzero there.
+
+A second tilt gives a separate actual primary sign. At \(z_t=-U\), the positive remote density is at least \(e^{1250}/2\), while the entire negative shell has tilted mass below \(5000\). The elementary interval Fourier bound
+\(\int_B^{B+1}(1-\cos tu)\,du\ge\min(t^2,1)/30\)
+gives global damping for the signed transform itself. The positive primary carrier has uniformly bounded normalized derivative \(L^1\) norms, supplying integrable frequency decay. Its actual saddle at
+
+$$
+\beta_t=2\pi e^{-2m'(U)},\qquad
+\gamma_t=\frac{\mathcal A(\beta_t)+U}{2\beta_t}>1
+$$
+
+then gives the sign of \(F_{c,p}(\gamma_t c)\) as the sign of \(p(-U)\). This slope is extremely large but finite and fixed before \(c\to\infty\); no effective onset or uniform positive halfline is claimed.
+
+For the original cubic \(p_0(z)=2z(1-z^2)\), these actual signs are
+
+$$
+V_{c,p_0}<0,\qquad
+F_{c,p_0}(\gamma_t c)>0.
+$$
+
+Reversing the overall sign therefore also fails whole-primary-halfline positivity whenever the proposed threshold slope is below \(\gamma_t\), including every target at or below \(1/6\). This is a complete restriction on the specified original law and polynomial, not on every signed law.
+
+There is a constructive successor. For \(r=2009/2000=1.0045\), the shifted odd cubic
+\(p_r(z)=2z(r^2-z^2)\)
+has both a positive complete vacuum and a positive action at the same explicit high-energy slope, because \(z_v<r<U\). The full crossing identity and absolute spectral interchange remain valid. Positivity throughout the required primary halfline is still unproved; these two sign evaluations are not a new physical bound.
+
+Root read all three new proofs. The worker corrected the concrete missing plus sign in the local carrier expansion and ran one fresh exact rational/Taylor check for the global scalar margins, which passed. Its local-link, delimiter and whitespace checks also passed; an initial naive delimiter counter was corrected to distinguish the LaTeX `\\[4pt]` line break from a display delimiter. No content defect or old numerical scan was involved.
+
+## 2026-10-20: nineteenth-batch continuation
+
+The physical bracket remains
+
+$$
+\frac{1.142351}{12}\le\gamma_{\mathbb Z}
+\le\gamma_{\mathbb R}<0.11631756.
+$$
+
+The batch proves growing angular source control in the actual energy Gram and reduces the threshold coordinate to a strict full inverse-only bound. It also identifies surviving actual-cell costs, exact shared-anchor cancellation, a new macroscopic positive-moment restriction, and the critical target-charge capacity alternative. The upper route now has a globally justified sign failure for its original signed cubic and an explicit shifted candidate with the two evaluated signs corrected.
+
+The most direct quantitative lower target is the full inverse-only complement of the controlled angular span, including growing radial combinations or angular order proportional to charge. A strict margin there would close the threshold anchor by the new reduction. The general critical Cauchy-space identification remains invalid without resolving its sample-null component; the direct ellipse majorant is also insufficient. Original-base surgery can instead estimate the coherent cleared initializer after exact shared-anchor cancellation, with actual signed-column cancellation rather than an absolute prefix bound.
+
+For integerization, the next step must exploit joint choices or additional movable cells to control the remaining inverse-Schur cost, while retaining the actual nonlinear chart. Moving every later reservoir away from a fixed bulk is now excluded under the stated hypotheses. For the new charge envelope, the precise task is its finite-band linear capacity modulus or the attained zero-budget alternative. For the shifted cubic, it is the complete primary halfline, especially the reflected and intermediate saddle regimes, rather than another vacuum-only calculation.
+
+Matching universal exclusion and an exact admissible extremal sequence are still absent, and equality of the integral and real slopes remains unproved. All new analytic deductions await separate independent review. The exploration goal remains active.
+
+All eleven new notes were read for integration. Existing worker checks were reused; root checked the new threshold note, the three other notes without recorded delimiter/link checks, and only the added content in the two result records. Their new and changed local links and math delimiters passed. One fresh exact scalar check supports the signed-family contour margins. The workers have frozen the batch, with no continuing computation; no old certificate or parameter scan was replayed.
