@@ -821,3 +821,62 @@ $$
 The sharp constant and equality of the integral and real slopes remain unresolved. This batch advances the actual upper bound, positive distributed calibration, the actual fixed-block integer repair, and the precise exceptional-pole correction. The next main comparisons concern the complete real resolvent, positive canonical restoration with a changing unbounded tail, and all-order control of the actual source. The new analytic deductions await separate independent review.
 
 All thirteen changed files passed the local link and whitespace checks. The new upper record is `PASS` and its producer hash matches the preserved script. No numerical process remains running.
+
+## 2026-10-20: the complete infinite real resolvent
+
+The [global real-zero theorem](real-zero.md) closes the missing aggregate comparison for the corrected rational prefix. The Bessel window has an entire genus-zero product. Its parameter derivative has a normally convergent regularized pole expansion, and the exact rational Legendre projection removes every regularizing constant and every captured pole. There is no entire remainder.
+
+The proof controls all positive real-zero velocities and counts, including arbitrarily distant zeros. Beyond $E=3B$, the velocities are negative and their projected contributions have a common positive sign. A fixed distant pole has a strictly larger exponential rate than the entire bounded signed part. An absolute summable bound then controls the whole infinite tail, and its limiting rate is attained.
+
+The [complete actual-energy calculation](real-resolvent.md) transfers this sign and rate to the full MWK source, all spins, the unit atom, the fixed small source, and the actual kernel. The normalized derivative-window pairing has exact rate $8.15605023122\ldots$, and the complete root energy is at least that rate. The anchor adds a nonnegative term. This rejects the corrected prefix construction against the available cap $7.53982236861\ldots$. It supersedes the previous batch's explicitly unresolved aggregate status; it does not exclude arbitrary compensators or change the spectral lower bound.
+
+There is a concrete admissible successor outside that sign argument. Capturing the additional real-zero indices $a\le n\le1.01a$ keeps box margin greater than $.01916a$ and lowers the complete derivative-test absolute envelope by at least $.008a$. Its signed aggregate and full inverse energy remain open. The note formulates root selection as a density allocation with $0\le\chi\le1$, retaining source and target potential constraints.
+
+One bounded [LP pilot](real-allocation-pilot.json), with its [producer](real-allocation-pilot.py), tested four prescribed initial prefixes and 150 additional allocation cells. Its sampled maxima range from $7.954498879867$ to $8.121052460334$, above the energy cap. The record separately gives the slightly smaller far-tail rates. The allocations have no continuous supremum certificate, full source/target certificate, or signed aggregate calculation. No optimality or impossibility conclusion is drawn from them. Root read both analytic proofs and the diagnostic producer; no old certificate was replayed.
+
+## 2026-10-20: full-crossing restriction on positive preconditioning
+
+The [tail preconditioning note](tail-preconditioning.md) proves that every vacuum-free modular primary measure of finite total variation is zero. Independent-temperature continuation gives a Fourier-invariant finite momentum lift. Its Fourier transform is a bounded continuous density, whereas integer spin supports it on a null union of hyperbolas. This forces zero. An exact canonical reference ratio whose entire remaining discrepancy is integrable must consequently reproduce that reference globally, including its low band and threshold. A viable positive correction must retain a nonintegrable tail, even if it is small relative to Cardy growth.
+
+The actual boosted density has a uniform bulk angular entropy governed by $B=ae^{2T_*}$. Comparing narrow angular counting regions shows that an energy-only positive multiplier can reach a canonical target only at $A=B$. This statement allows arbitrary measurable multipliers and does not assume thinning. The boost's extreme polar coefficient is at most $1/2$, so genuine thinning cannot reach $A\ge B$; energy-only thinning cannot reach any canonical charge. The matched-charge exception with added mass remains open and has sublinear charge cost when $T_*\to0$.
+
+For general spin-dependent reweighting under a thermally admissible envelope, the note gives an exact necessary and sufficient capacity inequality for every finite real combination of angular crossing kernels. Weak-* compactness turns those finite constraints into full modularity if all inequalities hold. No actual envelope is proved feasible. This identifies the remaining positive comparison without replacing it by a signed norm estimate.
+
+The [local preconditioner theorem](local-preconditioner.md) solves a separate operator class. Fourier commutation forces every $C^3$ coefficient of a local second-order generator to be a degree-at-most-two polynomial. Phase commutation and positivity then give $L=c\mathcal B^2+\beta\mathcal B$. A differentiable analytic polar action fixing the vacuum forces both constants to vanish. The classification includes compatible conservative Doob transforms; boost diffusion also fails the analytic Gaussian domain directly. A compact, possibly signed or distributional, common-rapidity convolution fixing the vacuum has trivial separately even compression. General nonlocal kernels are not classified. Root read both complete notes.
+
+## 2026-10-20: actual pair source and an exact radial identity
+
+The [thermal pair obstruction](thermal-pair-obstruction.md) retains the actual positive Peano source of thermal-mean rounding. Initially coincident pairs preserving their first thermal moment have only quadratic third-jet response. Correcting defect $b>0$ above energy $L$ requires physical $\ell^2$ displacement at least $\sqrt b\,e^{\pi L}/\operatorname{poly}(L)$. A low actual cell of variance $e^{-o(a)}$ yields the corresponding exponential large-charge obstruction. The existence of such a cell is an explicit input condition, not a consequence asserted from modularity. Separated pairs retain a linear response, and general Newton shifts or other norms remain open.
+
+The companion [radial Bernstein identity](radial-bernstein.md) proves $\int E^3|f''|^2=4\pi^2\int E^3|f'|^2$ for every finite odd radial combination. A tail mesh below $1/2$ gives a uniform sampling estimate with a compact-prefix observation, subject to movement capacity. The possible finite-dimensional kernel is not removed. Summing the available CDF bounds over all spins is logarithmically divergent in this norm, so it does not supply a new full source theorem. Root read both proofs and restored a missing additive sign in the displayed sampling estimate.
+
+## 2026-10-20: fixed angular degree and a parity sector
+
+The [integer-spin quadrature theorem](spin-integer-obstruction.md) makes the complete vacuum angular measure an exact positive quadrature on at most $d+1$ allowed integer spins for every fixed degree $d$ in $J^2$. It holds uniformly throughout $E\ge\kappa a$ once $a$ is sufficiently large. The proof keeps both null factors, establishes a uniform Gaussian moment limit even for unbounded $E/a$, rounds fixed positive quadrature nodes to integer spins, and solves the nearby Vandermonde system. The functional coefficients may depend arbitrarily on $a,E$. No growing-degree bound follows; explicit degree-$O(E)$ examples violate the angular implication.
+
+The [parity construction](parity-functional.md) instead uses the cusp-$1/2$ crossing equation. Its response $F(E)+(-1)^JG(E)$ has exact exterior cone $F\ge|G|$ and a complete vacuum identity with the parity null sum retained. The strict inequality $\inf_{E\ge g}F(E)/|G(E)|>-V_F/V_G$ is necessary and sufficient for a favorable coupling. The reflected-contour analysis limits a possible gain to an exponentially small relative window under its stated regular finite-family assumptions; it does not determine the window's sign or exclude exponential tuning.
+
+A separate Weil identity prohibits simultaneous global $S$ oddness and $T$ invariance, but the note explicitly retains representations in the physical $T$ quotient and coupled sectors. Root read both notes. No upper-bound scan or new numerical certificate was run, and the coefficient $.11631756$ is unchanged.
+
+## 2026-10-20: arbitrary-gap atomic homogeneous construction
+
+The [atomic scattering note](atomic-scattering.md) supplies an infinite-dimensional family of actual vacuum-free modular spectra with any prescribed finite positive gap. Every spin is integral, every atom is uncensored, the scalar threshold is absent, and the measure is purely atomic and locally finite across all rows. Its complete total variation below energy $H$ is $O(H\log^2 H)$ at fixed construction parameters, so it has absolute thermal convergence. The coefficients are signed real algebraic numbers.
+
+The construction begins with a finite Fourier-fixed periodic vector, a prescribed initial zero block, and one reciprocal-square moment condition. The fixed eigenspace has quadratically growing dimension while the zero block costs only linearly many constraints. Möbius inversion gives an infinite radius measure and a normally convergent subtracted Narain theta series. Poisson summation produces exact scalar weights $a_n+(T/n)(\varphi*a)_n$ at $E=n^2/(2T^2)$. The reciprocal light towers and remaining continuum cancel inside convergent thermal sums, including the threshold. The nonzero-spin atoms are explicit and inherit the same gap.
+
+The map is injective, and the finite parameter dimensions are unbounded. Repeated nonzero scalar coefficients along suitable prime multiples show that the second cumulative primitive is not integrable. This identifies the failed hypothesis of the earlier scalar atom obstruction and also distinguishes polynomial variation growth from finite total mass.
+
+Root supplied a narrow arithmetic limitation. At square modulus, a rational Fourier-fixed vector is invariant under every unit action by cyclotomic Galois conjugation. Its expansion in divisibility indicators pairs each divisor with its complement. Vanishing through the square-root index forces every coefficient to vanish. The scalar-weight formula is triangular, so for $g>1/2$ no common nonzero normalization can make every scalar weight rational or integral. This does not classify general integral homogeneous spectra.
+
+The result establishes simultaneous atomicity and full spin compatibility, but its signs are unavoidable and a positive continuum cannot absorb its negative atoms. No admissible positive integral spectrum is obtained. Root read the complete proof, including convergence, exact scalar cancellation, total variation, nontriviality and the arithmetic limitation. The elementary source references for the reciprocal-square identity and primes in a progression were checked.
+
+The current physical bracket remains
+
+$$
+\frac{1.142351}{12}\le\gamma_{\mathbb Z}
+\le\gamma_{\mathbb R}<0.11631756.
+$$
+
+The sharp constant, a matching exact integral sequence, and equality of the integral and real slopes remain unresolved. This batch closes the complete prefix-resolvent calculation and introduces a fully atomic homogeneous mechanism. The next constructive comparisons concern a nonprefix or globally optimized finite initializer, full angular positive capacity under a changing tail, and simultaneous sign and arithmetic control beyond the new homogeneous family. The new analytic deductions await separate independent review. The exploration goal remains active.
+
+All thirteen changed files passed the targeted local-link, whitespace, display-delimiter, Python syntax and diagnostic-record checks. The first ad hoc validation invocation misparsed added blank lines and two mathematical expressions as file issues; correcting the checker resolved those reports without changing the files. No previous certificate was replayed, and every research worker has finished this batch.
