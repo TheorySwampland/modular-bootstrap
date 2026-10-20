@@ -1,6 +1,6 @@
-# Removing the mass compatibility condition by adding finitely many rows
+# Removing the mass compatibility condition on two fixed rows
 
-For the full near-null eigenfunction extensions together with the threshold feature, derivative independence is automatic after enlarging the reservoir to a suitable finite set of spin rows. The enlargement depends on the fixed cutoff and finite feature family. No uniform bound on its size is obtained. Independence on the original band rows alone is not asserted.
+For the full near-null eigenfunction extensions together with the threshold feature, derivative independence holds on the two fixed output spin rows $J=0,1$ whenever $C\ge2$. These rows already belong to the original band. The proof in [endpoint reserve](endpoint-reserve.md) strengthens the global and finite-row argument retained below. The endpoint derivatives also admit the uniform bound in [quantitative reservoir](quantitative-reservoir.md), although the first successful distant-reservoir energy is still uncontrolled.
 
 Consequently the exact finite integer-design theorem in [augmented reserve](augmented-reserve.md), equation (33), applies to these deflation and threshold moments without a row-mass compatibility condition. Ordinary row masses are not among the moments matched by this corollary; their nearest-integer rounding errors are absorbed in the nonconstant feature targets.
 
@@ -28,7 +28,7 @@ This includes the scalar rank term in $R$. The change of parameter $h=(P_C-I)^{-
 
 **Theorem.** If $F_{h,\alpha;J}$ is constant in $E$ on every physical integer-spin row, then $h=0$ and $\alpha=0$. There is therefore a finite set of rows $\mathcal J_C$ such that the derivatives of all the features in (1) are linearly independent on $\mathcal J_C$.
 
-The finite set may be chosen to contain every original band row. It may require additional rows with $|J|\ge C$.
+**Two-row strengthening for $C\ge2$.** It suffices in the theorem to assume that $F_{h,\alpha;0}$ and $F_{h,\alpha;1}$ are constant on their respective physical rows. Thus one may take $\mathcal J_C=\{0,1\}$, independently of $C$, $\eta$, and the feature dimension. By analyticity the same conclusion follows from constancy on any nonempty open interval of each row. The proof is [endpoint reserve](endpoint-reserve.md): the separated $m=1$ upper frequencies recover the symmetric source combinations on row zero and the antisymmetric combinations on row one. The general proof below also covers $0<C<2$; there it selects a finite row set without a bound on its size.
 
 ## Threshold identity on a bounded function space
 
@@ -205,14 +205,14 @@ The parameter space $\mathcal D\oplus\mathbb R$ is finite-dimensional. Let $K_N$
 
 Their dimensions cannot decrease infinitely often. If no $K_N$ were zero, the sequence would eventually stabilize at a nonzero space, contradicting the zero intersection. Therefore some finite $N$ has $K_N=0$. Increasing $N$ includes all original band rows and proves the finite-row assertion. By analyticity, independence holds on any nonempty open energy interval in each selected physical row, including remote reservoir intervals.
 
-Apply [augmented reserve](augmented-reserve.md) to this fixed enlarged row set and to the full family (1). Its derivative matrix now has no row-constant relation. The exact finite integer design can therefore match an arbitrary fixed prescribed vector of these moments, including a preceding lower-band defect, while rounding the reservoir row masses to nearest integers. No separate mass equation is imposed or required. The previously proved individual movement bound remains
+For $C\ge2$, the two-row strengthening replaces this selection by the explicit set $\{0,1\}$; no enlargement is needed. Apply [augmented reserve](augmented-reserve.md) to these two rows and to the full family (1). Its derivative matrix has no row-constant relation. The exact finite integer design can therefore match an arbitrary fixed prescribed vector of these moments, including a preceding lower-band defect, while rounding the reservoir row masses to nearest integers. No separate mass equation is imposed or required. The previously proved individual movement bound remains
 
 $$
 \max_i|\Delta E_i|\le e^{-4\pi\sqrt a R+o(R)}
 \tag{19}
 $$
 
-along a sufficiently distant sequence at fixed $a,C,\eta$ and fixed enlarged row set.
+along a sufficiently distant sequence at fixed $a,C,\eta$. For $0<C<2$, the same conclusion follows on the finite row set supplied by the general argument.
 
 ## Original-row characterization and remaining limit
 
@@ -242,6 +242,6 @@ $$
 
 contradicting $c_0-z_0=0$.
 
-Taking $\eta$ below a positive compressed Rayleigh minimum on $K+\operatorname{span}\{s\}$ would exclude (21), but that choice might make the near-null space empty and provides no useful uniform estimate. The finite-row enlargement above instead works at the originally chosen fixed $\eta$.
+For $C\ge2$, the two-row theorem proves that the intersection in (21) is trivial at the originally chosen fixed $\eta$, since the original band contains both observed rows. Thus no auxiliary choice of $\eta$ is needed to remove this relation. The characterization (20)–(21) remains useful independently of the endpoint proof.
 
-Neither the enlarged row count nor the first successful reservoir energy is controlled uniformly as $C$ grows. The complete response and convergence of the infinite integral-spectrum construction remain separate tasks.
+The row count is now two for every $C\ge2$. The [quantitative endpoint-jet bound](quantitative-reservoir.md) controls source derivatives through order $O(C)$ with loss $e^{O(C)}$, and [endpoint reserve](endpoint-reserve.md) converts them to separated frequency endpoint coefficients. A uniform lower bound for the feature Gram matrix on a specified distant real interval, and hence the first successful reservoir energy, has not been obtained. The complete response and convergence of the infinite integral-spectrum construction remain separate tasks.
