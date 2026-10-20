@@ -343,3 +343,76 @@ If a finite exponential polynomial vanishes on all left weights, multiplying by 
 This excludes finite unions of chiral arithmetic progressions with arbitrary real spacings, tensor square-root grids, and rationally spaced radial square-root shells subject to integer spin. It is distinct from the earlier finite linear-frequency momentum-annihilator theorem. A shared perturbed tensor grid with $x_n^2=n+\delta_n$ and $|\delta_n|<1/4$ requires $\delta_m=\delta_n$ for occupied pairs; an injective perturbation leaves only spin zero, while finitely many perturbation values again give the excluded arithmetic support. Irregular coupled nodes with infinitely many repeated values, and arbitrary irrational radial spacings, remain outside these exclusions.
 
 Root read the complete new support proof. It establishes a restriction on candidate constructions, not a new gap bound, and remains pending independent review. No numerical process or old certificate was needed.
+
+## 2026-10-20: physical source cost of correlated rounding
+
+The support and Gaussian-kernel batch was committed and synchronized as `7a4f10a`. The new [complete-column identity](correlated-reservoir.md) proves that the exterior repair, including the actual direct threshold anchor, has first physical radial response exactly opposite to its input. With $\psi(E)=(1-4\pi E)e^{-2\pi E}$ and $b=\int\psi\,d\delta$, this gives
+
+$$
+\|\mathcal T_C\delta\|_\beta
+\ge \frac{|b|}{4\pi C-1}e^{(2\pi-\beta)C},
+\qquad 0<\beta<2\pi,
+$$
+
+for every sufficiently large protecting cutoff. The bound retains all actual source correlation and signed cancellations. It does not use a worst inverse singular value.
+
+The complete column is analytic in input energy in the thermal measure norm away from the scalar origin and spin edge. The proof uses the finite-measure identity for the inverse density rather than an invalid scalar $L^2\to L^1$ embedding. Differentiating the physical identity forces the same exponential lower bound for the column curvature, with numerator $|\psi''(E)|$.
+
+Unit-mass centroid quadrature does give the exact full-response upper estimate $\frac12\sum_i V_i\sup_{I_i}\|\partial_E^2K_C\|_\beta$. An ordinary density lower bound $m$ on an interval of length $L$ reduces it to $L/(8m)$ times the curvature bound. This is a valid correlated gain at a fixed stage. The physical lower bound explains why its curvature cannot stay uniformly mild as a fixed low-energy cell is protected farther and farther outward.
+
+For a positive modular input with shifted gap $g>5/(4\pi)$, the function $\psi$ is strictly concave on the entire primary support. Rounding every consecutive unit-mass cell to its centroid preserves the gap, integrality and thermal convergence, but every nonpoint cell gives a strictly positive first radial defect. Their sum is a fixed $b>0$ whenever the input has nonintegral multiplicities. Every exactly modular completion of these frozen prefixes therefore has a full signed tail with the displayed growing thermal norm. Under the aggregate Cardy envelope, its coefficient satisfies $\log D_C\ge2\pi C-O(\sqrt C+\log C)$.
+
+An evolving prefix must instead make each fixed physical defect decay at the temperature-dependent exponential rate recorded in the note. Permanently moving earlier integer nodes and rounding an evolving corrected measure remain viable mechanisms; finite nonphysical feature matching alone does not supply that decay. Root read the complete new derivation. No numerical computation or old-certificate replay was needed, and the new result remains pending independent review.
+
+## 2026-10-20: a global floor for the enlarged angular method
+
+The [global primary-angular dual](upper-global.md) supplies a necessary condition for every nonzero compact positive shape measure, with unrestricted real $J$ and $B>0$. It uses stationarity and the weak primary angular inequality alone; neither $P$-positivity nor a vacuum condition enters. Every feasible candidate has
+
+$$
+\mu(v)>0.11503853318673867387868310979254677436\ldots,
+$$
+
+and the infimum over feasible-candidate limits is at least that number. This is a method floor, not a lower bound on $\gamma_{\mathbb Z}$ or $\gamma_{\mathbb R}$. The physical upper certificate remains unchanged at $0.11642055$.
+
+The witness integrates the angular inequality against the finite positive density proportional to $(1-\cos(\phi/2))/(1-\cos\phi)$. Its exact total cost is $L=r/[\pi(1+r)^2]$. After angular normalization, the two logarithmic terms must remain together: their separated source measure has infinite mass at zero, but their difference has a finite ordinary integral. This avoids the earlier finite-logarithmic-source obstruction.
+
+For $W_a(q)=D(q)^2(j(q)-a)(j(q)-\bar a)$, a boundary identity expresses that integral as minus its real logarithmic radial derivative plus the Poisson contributions of all interior zeros. Positivity of the full $qj(q)$ coefficients gives a uniform majorant on $|q|\le1/20000$, proves univalence there, and bounds the remaining analytic function below by $3341/3401$. Exterior and interior shapes then satisfy the same global pricing inequality; no cusp substitution or finite shape grid is used.
+
+Combining pricing and stationarity gives
+
+$$
+\kappa(v)b_v+
+\bigl[\kappa(v)+2(h_t-E_2(t))-48L(v)\bigr]N
+\le2L(v).
+$$
+
+For $.9\le v<1$, the mass coefficient is strictly larger than $13/20$. Since $N>0$, necessity is the strict scalar inequality $\kappa(v)b_v<2L(v)$. Its left side increases and its right side decreases. The unique equality root is enclosed between $.9064542698934443329312335009705685379353$ and $.9064542698934443329312335009705685379354$.
+
+The new 256-bit [scalar driver](upper-global-scalar.py) and [PASS record](upper-global-scalar.json) certify those endpoint signs, the nome range, the rational series constants and the reflected coefficient. They import no old angular cover or shape-search output. Root read the full proof, driver and record; the producing task ran the certificate once, and no replay or additional independent review was added. The new analytic necessity theorem remains pending independent review. More flexible renormalized boundary weights may improve its floor; a matching feasible measure and the sharp spectral constant remain open.
+
+The ancillary [continuum-family analysis](upper-global-continuum.md) gives an exact local curvature formula for a real-pole potential and proves a uniform cost greater than $56/25$ for $v\ge0.894$. This excludes the useful differentiable circle and Cauchy-line limits, including compact approximations whose first two derivatives converge away from the potential boundary. A vertical arcsine potential changes the local response, but its formally optimal thin-segment limit has a neighboring angular cost asymptotic to a positive constant divided by the segment scale. Nondegenerate arcsine parameters and other singular regimes are not excluded. Root read the complete ancillary derivation; its sharper decimal threshold remains exploratory.
+
+## 2026-10-20: all radial orders in a finite angular band
+
+The new [spinning innovation theorem](spinning-innovation.md) extends the radial source estimate to every fixed angular degree $2d$, with no cutoff on radial Laguerre order. A degree-$2\ell$ harmonic coefficient is a radial Fourier eigenfunction in dimension $4\ell+2$. Plancherel gives an exact weighted second-derivative identity, and Hardy inequalities identify the harmonic norm with the monomial-in-spin coefficient norm. A Vandermonde matrix on $d+1$ fixed integer rows then supplies the tail sampling estimate. Compactness and the same strip zero-count threshold $c>\sqrt2\pi$ give a finite frame constant independent of radial order.
+
+The actual cumulative-rounding source is summed over every spin row. Its row primitives vanish below the physical edge, so distributional integration by parts retains possible edge atoms without an extra omitted boundary term. The elementary bound $\sum_{|J|\le E}|J|^j|H_J(E)|\le(2E+1)E^j$ gives the source factor
+
+$$
+C_H(g_*)=\frac4{g_*}+\frac2{g_*^2}+\frac1{3g_*^3}.
+$$
+
+The resulting all-radial source energy is finite in each fixed angular band. Compact nonnegative-energy defects, including a threshold atom, also have finite norm. Negative-energy polar sources are not covered.
+
+For the actual input at fixed $a\ge4$, the row extractor in the variable-temperature modular identity has modulus one. Its fixed-row reference saddle and proportional-window mass estimate therefore apply to every fixed integer $J$, without the unrelated near-$a$ reserve restriction $|J|\le a/2$. After any fixed positive Lorentz smoothing, the ordinary density on each such row has $\sqrt E$ exponent $4\pi\sqrt a\,e^T$. Any finite set of rows meets the mesh and movement-weight hypotheses at a sufficiently high common threshold. Those thresholds and the frame constant need not be uniform in $d$.
+
+There is a precise obstruction to uniform ambient constants. The Fourier-odd function
+
+$$
+F_{\rm null}(E,J)=e^{-2\pi E}\sin(2\pi J)
++2^{-1/2}e^{-\pi E}\sin(\pi J)
+$$
+
+and its energy derivative vanish identically on every integer-spin row. Angular projection preserves Fourier parity and retains a fixed nonzero low harmonic, while its derivative samples decay exponentially. Finite Hermite approximation puts these projections in the relevant completion of the physical test space. Even using all nodes, the best ambient constants therefore satisfy $\liminf d^{-1}\log K_d\ge2\operatorname{arsinh}(1)$. The actual integer-row source annihilates the same trace null, so the conclusion does not disprove an all-angular source inequality. It identifies the required quotient and the cancellation that a separate ambient norm estimate loses.
+
+Root read the complete new argument, including all-row source summation, availability at a fixed charge, and the trace-null approximation. No old certificate was rerun. Canonical-vacuum restoration, effective Newton smallness, and nonlinear convergence remain unproved; the spectral bracket is unchanged. The new analytic deductions remain pending independent review.
