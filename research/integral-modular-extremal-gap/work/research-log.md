@@ -321,3 +321,25 @@ The final vacuum segment required 105 new nodes and 56 accepted rectangles, with
 The strict vacuum neighborhood may be narrow because no effective charge threshold is claimed. Sufficiently small fixed positive scale separations and eventual ceiling errors lie inside it. The complete negative-vacuum envelope and scalar conditions persist on a possibly smaller strength neighborhood within the certified angular box. The real-phase replacement, local three-scale donor cycle, both complementary channels and accepted swapping theorem then exclude every real primary dimension above the target, including the unbounded region. Taking the limiting coefficient gives the new bound under the retained HMR premises.
 
 Root read the new analytic interface, scalar record, enclosure implementations and their changed continuation paths, final zero-pending records, and full-dimension argument. Source versions, exact rational restrictions, stronger and weaker thresholds, stream ancestry and reproduction commands are preserved. Old accepted bounds were not replayed. All cover processes have stopped; the new analytic deductions remain pending independent review. The sharp constant, matching spectral sequence and equality of integral and real slopes remain unresolved.
+
+## 2026-10-20: Gaussian composition and a failed external claim
+
+The enlarged upper certificate was committed and synchronized as `249e4d1`. A fresh literature search found [Tierz, arXiv:2512.00361v1](https://arxiv.org/html/2512.00361v1), which claims a BTZ no-go result. The new [kernel calculation](gauss-kernel.md) records three exact failures in that proposed derivation before any numerical argument is used: the stated cusp formula has a pole at a parameter where the integral is absolutely bounded by one; the stated width-three finite sum has modulus $\sqrt3$, not $3$; and $ST^nS$ has only a boundary fixed point.
+
+For the normalization $\chi_p(\tau)=e^{2\pi i\tau p^2}/\eta(\tau)$, ordinary $S$ and $T^n$ composition gives
+
+$$
+K_n(p,q)=\sqrt{\frac2n}\,e^{i\pi/4-\pi in/12}
+\left[e^{-2\pi i(p-q)^2/n}+e^{-2\pi i(p+q)^2/n}\right],
+\qquad n>0.
+$$
+
+The calculation uses an explicit Gaussian regulator. Its analytic continuation to the two vacuum momenta stays entire and introduces no extra Mordell remainder. This fixes the relevant ordinary Virasoro kernel without making a claim about other character theories or every possible no-go argument. The external proof cannot replace the current bound or contradict the accepted construction on the strength of its stated identities. No existing certificate was rerun, and the spectral bracket is unchanged.
+
+The [chiral arithmetic obstruction](fourier-interpolation.md) independently rules out the standard square-root interpolation supports. The reduced Gaussian partition function extends holomorphically to two independent upper-half-plane variables. Physical modular covariance extends there by analytic uniqueness, and a right low-temperature limit extracts the full left vacuum because every nonvacuum right weight is positive.
+
+If a finite exponential polynomial vanishes on all left weights, multiplying by $e^{2\pi ih}-1$ adds both vacuum weights to its zero set. The resulting finite translation relation conjugates to a relation among $\mathsf S\mathsf T_b\mathsf S$ images. After right-vacuum extraction, each distinct nonzero real shift has a unique boundary pole at $z=1/b$, with size $y^{-1/2}e^{\pi a/(b^2y)}$, while every other term stays bounded. No finite nontrivial relation is possible. The argument also applies to right weights and positive real multiplicities.
+
+This excludes finite unions of chiral arithmetic progressions with arbitrary real spacings, tensor square-root grids, and rationally spaced radial square-root shells subject to integer spin. It is distinct from the earlier finite linear-frequency momentum-annihilator theorem. A shared perturbed tensor grid with $x_n^2=n+\delta_n$ and $|\delta_n|<1/4$ requires $\delta_m=\delta_n$ for occupied pairs; an injective perturbation leaves only spin zero, while finitely many perturbation values again give the excluded arithmetic support. Irregular coupled nodes with infinitely many repeated values, and arbitrary irrational radial spacings, remain outside these exclusions.
+
+Root read the complete new support proof. It establishes a restriction on candidate constructions, not a new gap bound, and remains pending independent review. No numerical process or old certificate was needed.
