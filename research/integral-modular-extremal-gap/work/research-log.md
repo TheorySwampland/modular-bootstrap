@@ -1609,3 +1609,212 @@ For integerization, the next step must exploit joint choices or additional movab
 Matching universal exclusion and an exact admissible extremal sequence are still absent, and equality of the integral and real slopes remains unproved. All new analytic deductions await separate independent review. The exploration goal remains active.
 
 All eleven new notes were read for integration. Existing worker checks were reused; root checked the new threshold note, the three other notes without recorded delimiter/link checks, and only the added content in the two result records. Their new and changed local links and math delimiters passed. One fresh exact scalar check supports the signed-family contour margins. The workers have frozen the batch, with no continuing computation; no old certificate or parameter scan was replayed.
+
+## 2026-10-20: exact shaped-cutoff flow
+
+The new [cutoff-flow theorem](shaped-cutoff-flow.md) replaces a selected-mode estimate by an exact representation of the full inverse-only source energy. Its useful geometric identity is
+
+\[
+\tau_J(b)=b+\frac{J^2}{4b},\qquad
+\frac{d\tau_J(b)}{\sqrt{\tau_J(b)^2-J^2}}=\frac{db}{b},
+\qquad |J|<2b.
+\]
+
+Thus the moving shaped boundary carries the same logarithmic measure on every active integer row. A new row starts with zero measure; its apparent energy-edge singularity cancels exactly against the boundary velocity.
+
+For the actual full kernel, let
+
+\[
+K_b(x,y)=R(x,y)-\langle R_{\Omega_b,x},P_b^{-1}R_{\Omega_b,y}\rangle,
+\quad h_b=K_b\nu,
+\quad F_b^2=\langle R\nu,P_b^{-1}R\nu\rangle_{\Omega_b}.
+\]
+
+The source \(\nu\) is held fixed throughout the cutoff evolution and may lie outside an intermediate band. The exact finite-shell Schur complement is \(I+K_b|_{S\times S}>0\). Its block inverse proves
+
+\[
+\partial_bK_b(x,y)
+=-\frac1b\sum_{|J|<2b}K_b(x,x_J(b))K_b(x_J(b),y),
+\]
+
+\[
+\boxed{F_B^2=\int_0^B\sum_{|J|<2b}|h_b(x_J(b))|^2\,\frac{db}{b}.}
+\]
+
+Here \(x_J(b)=(\tau_J(b),J)\). The scalar kernel bound gives \(F_b^2=O(b)\) at zero, so there is no missing initial energy. No Hilbert norm is assigned to an atomic source. The identity includes all arithmetic, angular and scalar-rank contributions.
+
+The ordinary-measure threshold response obeys
+
+\[
+\partial_bz_b=-\frac1b\sum_{|J|<2b}\zeta_b(x_J(b))h_b(x_J(b)).
+\]
+
+The integral converges, but \(\zeta_b(x_0(b))\to-1\), so the threshold coefficient is not in the boundary \(L^2(db/b)\) space at zero. The existing unit-origin window reduction remains necessary for the useful asymptotic anchor estimate; an unrestricted Cauchy–Schwarz shortcut would be invalid.
+
+For an initial continuum \(\rho\), moving-band clearing instead evolves its remaining numerator \(r_b\) by the same signed equation \(\partial_br_b=-\sum_JK_br_b/b\), with \(r_0=\rho\) and threshold derivative of the opposite sign. With a shared final anchor, the complete cleared exterior is \(r_b+z_b\mathcal A_D^{\rm num}\), including the direct anchor density. Positivity of the operator does not make this flow entrywise positive. The full source-specific upper bound for the boundary integral remains open.
+
+## 2026-10-20: a joint radial and angular span
+
+The [joint Gram theorem](radial-angular-gram.md) adds growing radial excitation to every angular block. For fixed \(0<\eta<1/4\), take
+
+\[
+M=\lfloor B^\eta\rfloor,\qquad N\to\infty,\qquad N=o(\log B).
+\]
+
+The family has \((M+1)(N+1)\) genuine full-kernel null traces, including purely radial vectors. Harmonic creation \(H_{4m}(a^\dagger)\) and even powers of the radial creator preserve Fourier oddness; the angular-zero block has an exact origin subtraction before invoking the null identity.
+
+An exact normal-order formula expresses every radial profile through the previously controlled Bessel jets. On an actual integer-spin shell \(E\asymp M^2\), normalized radial profiles differ from the selected monomials by \(B^{-\delta+o(1)}\). Their polynomial Gram has lower bound \(e^{-CN}=B^{-o(1)}\), so this error is smaller than its least singular scale. Combining that comparison with the actual angular sampling theorem and the sharp shaped inverse proves
+
+\[
+e^{-8\pi B-o(B)}\|c\|^2
+\le c^*\mathsf E_Bc
+\le e^{-8\pi B+o(B)}\|c\|^2.
+\]
+
+The complete source estimate for the unchanged compensator transfers through an explicit two-Bessel module with pole order \(12D\), coefficient degree at most \(22D+32\), and coefficient cost \(e^{O(D\log B)}\), where \(D=M+N+2\). Its full projection on this actual Gram has root-energy rate at most \(7.53921761558\ldots\), below \(7.53982236861\ldots\). Growing radial order here remains sublogarithmic; the result is not a completeness theorem for the full inverse complement.
+
+## 2026-10-20: actual macroscopic cancellation on a parabolic contour
+
+The [radial ratio theorem](radial-ratio-residue.md) derives an exact residue expansion for \(\widetilde v_{\gamma a}/\widetilde v_{\beta a}\), with no entire remainder. One constant subtraction makes the series absolutely convergent, and the actual projected series is also absolutely convergent. Residues obey a uniform envelope of order
+
+\[
+a^{-1}e^{4\pi(\beta-\gamma)a}\sqrt{1+p_{j,a}},
+\]
+
+but change sign infinitely often. A finite polynomial cannot turn them into a positive resolvent measure. The exact signed ratio therefore requires its own contour estimate.
+
+The [new contour source theorem](radial-contour-source.md) supplies one for
+
+\[
+\zeta(y)=\frac72-\frac{y^2}{5}+iy,
+\qquad x(y)=\frac{137}{400}-\frac{y^2}{200}+\frac{iy}{40}.
+\]
+
+This contour separates the target from the positive poles. A resultant modulo \(3\) proves that its normalized denominator characteristic avoids all exceptional zeros on the complete unbounded curve. The smaller numerator Bessel type gives exponential decay at both ends. Exact Christoffel–Darboux projection, comparison with the actual upper Padé roots, and their established discrete root limit retain the full signed compensator.
+
+The new [Arb computation](radial-contour-bound.py), with its [saved result](radial-contour-bound.json), uses \(96\)-bit balls, a signed upper Darboux rule with \(512\) subintervals, and \(4000\) closed intervals covering \(0\le y\le20\). It bounds the compact exponent by \(7.534335749881\); an analytic decreasing tail starts with upper bound \(7.421101175237\). Every interval is compared with the rational claimed bound \(7.536\).
+
+After the two actual-to-raw replacements, both below rate \(6.869\), and the retained low block below rate \(5\), the actual energy theorem gives
+
+\[
+\limsup_{a\to\infty}\frac1a\log
+\sup_{\gamma\in[.28,.3006]}
+\frac{|\langle G_{\gamma,a},h_a^{\rm B}\rangle|}
+{\sqrt{Q_B(G_{\gamma,a})}}
+\le7.536<4\pi\sqrt{.36}.
+\]
+
+Every source spin row, the full MWK remainder, the unit atom, and physical-edge integrability are retained. At \(\gamma=.3006\), the raw source rate is \(7.54066003447\ldots\), strictly above the cap. Thus the new theorem proves actual compensator cancellation for an otherwise cap-violating macroscopic window. It does not estimate arbitrary combinations of the continuum, or fixed scales throughout \((.3006,.36)\). The prior shrinking window near \(.36\) remains a separate result.
+
+## 2026-10-20: coupled collapse of every unit cell
+
+The [cell-collapse theorem](cell-collapse-homotopy.md) gives an all-angular mechanism that uses every original cell simultaneously. For actual unit cells with centroid \(m_i\), centered variable \(Z_i\), variance \(v_i\), and fixed admissible translation scales \(s_i\), set
+
+\[
+Y_i(t,E)=m_i+(1-t)Z_i+s_i u_i(t).
+\]
+
+Let \(V=\sum_i v_i\), \(M=\sum_i s_i^2v_i\), and suppose the actual centroid derivative operator has a bounded right inverse of norm at most \(\sqrt K\) on the complete physical trace quotient. If \(L\) is the uniform second-derivative constant, sufficient conditions are
+
+\[
+r=\sqrt KLV\le1,\qquad
+\sqrt KL(\sqrt M+s_*^2r)<\frac12.
+\]
+
+The collapse source has norm at most \(L(1-t)V\), since its first centered cell moment is zero. Its moving derivative operator stays within the stated right-inverse margin. The resulting coupled differential equation preserves the exact physical source at zero throughout, and has total scaled path length at most \(r\). At \(t=1\), all cells are unit atoms. Positivity, integer spins, the canonical vacuum, the gap lower bound, and thermal tightness are retained.
+
+Every finite full-angular future Schur velocity is bounded by \(4KL^2(1-t)^2V^2\), independently of the feature count. This is a source and Gram evaluated along the same actual positive path. It does not use independent rounding followed by a later fixed reservoir.
+
+A conditional corollary starts with an actual positive canonical density satisfying a uniform all-row Cardy lower bound from the proportional gap. It gives
+
+\[
+V_A\le e^{-q\sqrt{2\kappa}A+o(A)},\qquad
+K_A\le e^{k(\kappa,\theta)A+o(A)},
+\]
+
+\[
+k(\kappa,\theta)=4\pi\sqrt\kappa
+\bigl(\sqrt{4\kappa+\theta^2}-\theta\bigr),
+\qquad 2\pi\theta<q.
+\]
+
+The required comparison holds in the limiting range \(\kappa<(1+2\sqrt2)/8\) if the density is available for every fixed \(q<2\pi\). This explicitly assumes a canonical density from the desired gap; the available eventual or changed-vacuum density does not establish that input. No new spectral existence bound follows.
+
+The companion [dependent purification](dependent-cell-purification.md) gives a separate finite-family construction. For \(m\) selected full-angular features, correlated kernel pushing leaves at most \(m\) mixed actual cells, preserves their original marginals in expectation, and preserves the selected moments pathwise before the final sampling. The selected covariance is exactly the expected exceptional-cell covariance. A deterministic continuous-hull argument improves the count to \(m-1\). Fluctuation of the conditional mean for omitted features remains uncontrolled.
+
+## 2026-10-20: critical charge contact and three-row observation
+
+The [critical contact theorem](critical-charge-contact.md) analyzes the attained zero-budget limit of the preceding capacity reduction. Its exact canonical charge curve has the form \(b_s(F)=P(s)+H(s)\). The leading full four-vacuum product has every charge derivative nonnegative; its contribution is \(P\). The denominator-\(m\ge2\) remainder and fixed complete repair give \(H\), holomorphic through the target charge \(A\).
+
+The one-sided derivative at \(A\) lies in \(\mathbb R\cup\{+\infty\}\). It is finite exactly when the first critical leading-tail moment \(\int S Fp_A\,d\omega\) is finite. A positive or infinite derivative at the attained zero makes the budget negative immediately below \(A\), excluding positive prescribed-gap canonical spectra there. A surviving endpoint may still have a finite first moment and nonpositive derivative. If the derivative is zero, even a divergent second moment permits positive double contact on the left. An explicit three-radial-test example illustrates double contact for a large gap; it is not claimed compatible with the actual input gap.
+
+Individual subcritical polar evaluations also become compact. The proof uses the uncorrected entire kernel \(Q\), a fixed complete low-band repair, and its full threshold anchor. It continues each row into
+
+\[
+\operatorname{Re}z>|j|-A+\frac{(\operatorname{Im}z)^2}{4A},
+\]
+
+avoiding the optional scalar square root in the corrected kernel \(R\). All smaller-boost vacuum points lie strictly inside these domains. The positive actual-input witness then forces a normalized nearly nonnegative capacity test to have a fixed positive trace on at least one of the physical rows \(J=0,\pm1\), on any fixed allowed interval. Scalar blindness alone is not excluded. Neither this observation nor the critical-moment condition proves the linear capacity modulus.
+
+## 2026-10-20: both signs beyond every finite reservoir
+
+The [eventual domination theorem](eventual-domination.md) applies to a real homogeneous modular correction with zero threshold, positive energy gap and absolute thermal convergence. Its scalar energy pushforward \(\mu\) obeys
+
+\[
+L(\beta)=\frac{2\pi}{\beta}L(4\pi^2/\beta).
+\]
+
+All fixed derivatives of \(L\) are exponentially flat at zero. If one Jordan part were compactly supported in \([d,R]\), monotone convergence would give equality of every moment of the two parts, bounded by \(MR^n\). The other part would then also be supported in \([d,R]\), and polynomial density would force \(\mu=0\). A nonzero scalar correction therefore has both signs at arbitrarily high energies.
+
+The actual coherent gap deletion removes the old protected unit atom, so its scalar difference is nonzero even if the initial continuum has small signed spin-edge collars. No complete anchor or compensator can confine all decreases to a finite reservoir and make the correction nonnegative afterward. Distinct scalar anchor profiles likewise cannot eventually dominate one another. This concerns their difference, not positivity of the total corrected spectrum, and supplies no quantitative lower size for its distant decreases. A two-temperature crossing test gives a local boundary-column version.
+
+## 2026-10-20: a negative primary and a positive-average obstruction
+
+The [shifted-cubic calculation](shifted-cubic-primary.md) first closes the previous candidate \(r=1.0045\). At the fixed tilt \(u_*=251/250=1.004\), the remote signed-law density is at least \(e^{250}/2\), which yields strict global damping. The actual primary at
+
+\[
+\beta_*=2\pi e^{-2m'(u_*)},\qquad
+\gamma_*=\frac{\mathcal A(\beta_*)+u_*}{2\beta_*}>1
+\]
+
+has sign \(p_r(-u_*)<0\). This slope is finite and fixed before \(c\to\infty\), although extremely large. Continuous remote tilts give the necessary condition \(p(u)\le0\) for every \(u>u_d=1.00375+10^{-6}\log600000\). The refined vacuum bracket is \(1.00373<z_v<1.00374\), leaving a narrow shifted-cubic interval below \(u_d<1.003764\) before the next argument.
+
+The [reflected resonance](reflected-eta-resonance.md) explains why the earlier point-primary contour cannot simply be reused. At the actual reflected slope and fixed frequency \(t_B=2\pi/10^6\), the joint signed transform and eta carrier has positive exponential modulus increment greater than \(.03t_B^2\). The remote shell is almost exactly resonant, while the reflected carrier's inverse curvature is too small. This is an actual carrier estimate with controlled local deformation, but it does not decide the oscillatory primary integral's sign.
+
+The [Gamma-average obstruction](gamma-average-obstruction.md) uses a different carrier. For positive fixed \(a,g\), the identity
+
+\[
+\int_{gc}^\infty(\Delta-gc)^{ac-1}F_{c,p}(\Delta)\,d\Delta
+=\Gamma(ac)2\pi^{c/2}\int p(\partial_s)
+[e^s\beta^{-ac}\mathcal D(\beta)^{2(c-1)}e^{-gc\beta}]\,d\nu_c(s)
+\]
+
+is exact and absolutely convergent. A negative value forces an actual negative primary above \(gc\). After modular transformation, the carrier has the cold phase
+
+\[
+q\log\frac\beta{2\pi}-\frac\beta{12}-\frac h\beta+2L(\beta),
+\qquad g=\frac1{12}+\frac h{4\pi^2}.
+\]
+
+The [global gamma envelope](gamma-eta-envelope.md) proves complete frequency damping for \(3/4<q<31/40\), \(0\le h\le1/2500\), and the actual negative-shell parameter. Its proof uses a modular eta-height bound for the hot part, six exact rational exponential comparisons in the intermediate part, and a quadratic eta-product estimate on the cold part. The rotating amplitude is controlled after splitting off a fixed part of the charge exponent; this includes the unbounded frequency tail.
+
+For the fixed law with \(\epsilon=.01\), choose \(g_*=1/12+10^{-5}\), and a positive gamma shape that keeps the real saddle at \(-z_v\). The actual average's sign is \(p(-z_v)\), opposite the complete vacuum for any odd polynomial nonzero there. Even-order zeros preserve opposite Gaussian signs; odd-order zeros are defeated by a small fixed variation of the positive gamma shape. Therefore every fixed nonzero odd polynomial for this specified law fails to have a positive vacuum and nonnegative action on \(\Delta\ge g_*c\) for all large real \(c\).
+
+This excludes the remaining fixed shifted-cubic window for thresholds below \(g_*\), but not every threshold below \(1/6\), other signed laws, or charge-dependent multipliers. The average does not locate its negative primary. Since \(g_*\) is below the already established physical lower bound, this is a method clarification, not a competitive spectral upper bound. A continuation toward the relevant \(.1163\) threshold requires a larger-support gamma envelope or a different functional architecture.
+
+## 2026-10-20: twentieth-batch continuation
+
+The physical bracket remains
+
+\[
+\frac{1.142351}{12}\le\gamma_{\mathbb Z}
+\le\gamma_{\mathbb R}<0.11631756.
+\]
+
+This batch adds a full cutoff-flow identity, a growing joint radial-angular energy Gram, and actual compensator cancellation past the raw-source cap threshold. The direct quantitative target remains the full source energy, including the unproved macroscopic interval and combinations. The threshold coordinate has already been conditionally reduced to that estimate.
+
+The all-cell homotopy supplies a concrete conditional integerization mechanism, but its positive canonical initializer or actual variance-frame input remains missing. Critical capacity contact is constrained further without being excluded. Original-base clearing must control infinitely many signed exterior changes against a positive reserve; eventual monotone improvement is unavailable.
+
+The fixed signed-law cubic candidate is excluded, and the positive-average theorem closes every fixed odd multiplier near \(1/12\). The upper branch is pursuing a separate larger-support average relevant to the present upper coefficient; that continuation is not part of the theorem just recorded. The full sharp determination and equality of integral and real slopes remain open.
+
+Root read every new analytic note and the new Arb producer/result for integration. Existing worker checks were reused. Root checked delimiters and local links only for the new cutoff note and the four notes with no prior such record. The new Arb contour certificate and the upper branch's fresh rational scalar checks passed; no old numerical certificate or parameter scan was replayed. The analytic deductions await separate independent review.

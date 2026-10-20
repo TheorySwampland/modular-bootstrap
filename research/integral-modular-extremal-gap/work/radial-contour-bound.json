@@ -1,0 +1,19 @@
+{
+  "precision_bits": 96,
+  "theta_upper_darboux_intervals": 512,
+  "y_intervals": 4000,
+  "y_range": [
+    0,
+    20
+  ],
+  "compact_upper": "[7.534335749880732804393000217 +/- 3.76e-28]",
+  "maximizing_y_interval": [
+    4.57,
+    4.575
+  ],
+  "tail_upper": "[7.421101175236478748062514556 +/- 1.78e-28]",
+  "gamma_upper": "1503/5000",
+  "claimed_rate_upper": "7.536",
+  "cap_lower": "[7.539822368615503772310344119 +/- 4.06e-28]",
+  "passed": true
+}
