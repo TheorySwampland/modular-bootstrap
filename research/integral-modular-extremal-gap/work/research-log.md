@@ -528,3 +528,67 @@ The remaining continuous coefficient must obey $R_J^{\rm sp}(t)=\tau_{it}(|J|)A(
 When the reference measures on nonzero rows are locally smooth and the selected cusp family is finite, taking atomic parts rigorously forces the divisor towers $E_J=\tfrac12[(J/d)^2e^u+d^2e^{-u}]$ from every row-one rapidity atom. The continuous part separately forces the reference rows to satisfy the same divisor relation up to the selected finite cusp correction. A proposed scalar light-atom exclusion needs a further inversion step that is not justified here. The natural scalar theta kernel is rapidly decreasing, but only exponentially in rapidity; its pairing with either raw Cardy component diverges. Its action is well defined only on the combined bounded-CDF residual. The note retains the exact tower constraint and explains why separating this scalar pairing into positive atoms and a smooth subtraction would be invalid.
 
 Root read the full initial derivation and the focused addendum. The primary-source Fourier normalizations are cited in the note. No new numerical computation or independent review was added. The phase compatibility equation, scalar identity and convergence remain unsolved; the main spectral bracket is unchanged.
+
+## 2026-10-20: global polynomial angular pricing
+
+The preceding batch was committed and synchronized as `15874eb`. The new [variational angular theorem](angular-variational.md) replaces separate harmonic penalties by the maximum of one harmonic polynomial. It proves global pricing for every shape, including the interior of the modular image curve, while retaining the complete modular series. The resulting kernel positivity and pricing ceiling are two ordinary polynomial inequalities on the full interval $[-1,1]$.
+
+Two small exploratory LPs at degrees 12 and 24 supplied rationalized candidates. The selected degree-24 witness has angular cost ratio $0.462822114479722\ldots$ and complete modular penalty below $0.003150521$. Its [new certificate](angular-variational-certificate-24.json) is `PASS`: 14 exact Bernstein intervals prove kernel positivity, 11 prove the pricing ceiling, and 256-bit scalar intervals prove the positive mass coefficient and critical root. There are no pending intervals. The certificate retains a conservative common rational-floor field from the degree-12 witness; its actual degree-24 root enclosure proves the stronger result
+
+$$
+\inf\mu\ge0.11630185114931976782573772148994937115\ldots>0.11630185.
+$$
+
+This is a floor for the enlarged positive-shape multiplier method. The certified physical upper coefficient remains $0.1164205426634657\ldots$, leaving approximately $0.00011869$ between the method floor and achieved coefficient. It is not a physical spectral lower bound or a proof that the multiplier method is optimal.
+
+The companion [variational structure](angular-variational-structure.md) gives finite-degree dual optimality conditions, proves that regular pricing and kernel contact sets are disjoint, and supplies an attained ideal positive-measure relaxation. That relaxation does not establish approximation by finite polynomials with the full modular error. Root read both proof notes, the search and certificate producers, and the selected complete certificate. The producing agent ran the new certificates; no earlier angular cover or passed certificate was replayed.
+
+## 2026-10-20: saddle branch and wider compensation
+
+The [quadratic filter geometry](window-saddle-geometry.md) supplies a rigorous pruning criterion for actual dominant positive saddles. If every active conjugate quadratic has source logarithmic slope in $[0,2]$, its tangent is a global lower support with nonpositive normalized intercept. A source reaching the energy cap then leaves scalar target capacity with a strictly larger rate, by more than $0.254a$. An exact auxiliary-angle identity and conservative full-product-contour inequalities identify the dominance requirements. An unsuccessful bounded phase LP is recorded only as a diagnostic; it is not used to exclude the remaining parameter class.
+
+The constructive [wider-band transport](window-saddle.md) changes the compensator support to $[.23a,.28a]$. The same actual-window weighted Legendre formula now matches $\lfloor.18a\rfloor+1$ weighted moments in every source row, includes the full MWK clearing source and unit atom, and cancels the actual $\beta$-window projection exactly. Its amplitude is at most a polynomial times $e^{-.04255148258\ldots a}H_a$. The new exact-rational [constant checker](window-saddle-check.py) passed, including the strict margin $>.0425a$ and saddle-branch surplus.
+
+This increases the available linear weighted-moment degree from $.10a$ to $.18a$ while retaining a positive amplitude reserve. The full inverse energy, arithmetic contribution and threshold anchor remain uncontrolled. No higher-gap initialization or asymptotic separator is proved. Root read the complete notes and checker; no additional charge sweep or old calculation was run.
+
+## 2026-10-20: finite cusp incompatibility of the canonical reference
+
+The [MWK reference theorem](hyperbola-reference.md) resolves one previously open interface in the finite cusp phase ansatz. At a fixed prime spin $p$, the reference difference between row $p$ and the two rapidity translates of row one is asymptotic to
+
+$$
+-\frac{k_-^2}{2}(1-p^{-2})e^{-u}
+\exp(k_+e^{u/2}),
+\qquad k_\pm=\pi\sqrt{2p}\bigl(\sqrt a\pm\sqrt{a-2}\bigr).
+$$
+
+The leading diagonal vacuum terms cancel in this difference. The two mixed null seeds leave the displayed nonzero term, and the entire higher-denominator remainder has a strictly smaller exponential rate. A finite cusp cosine correction cannot reproduce it, regardless of how its finite size depends on charge. The obstruction survives every finite sum of compact uncensored seed repairs.
+
+Thus the finite cusp phase construction with the canonical MWK reference is excluded before scalar inversion. An infinite cusp extension may change the atomic decomposition and remains open; the invalid positive scalar-tower separation is not used. Root read the complete derivation. No computation or independent review was needed, and the physical spectral bracket remains unchanged.
+
+## 2026-10-20: canonical positive background in the trace dual
+
+The [infinite edge construction](canonical-background.md) supplies the noncompact background change required by the polar trace obstruction. For the accepted estimate range $a\ge100$, restore the canonical charge $A>ae^{2T}$ at the signed modular level. Write $\gamma=2\pi\sqrt A$, choose $\max(2\pi e^T\sqrt a,\gamma/\sqrt2)<\beta<\gamma$, and put $\Delta=\gamma-\beta$.
+
+In every sufficiently high row, the possibly negative edge lies inside a band of width $h_j=H_Ne^{-\Delta\sqrt{2j}}$. A polynomial moment inequality gives an interior positive moment vector. Smooth positive replacement matching square-root moments through degree $2N$ retains an explicit baseline density and therefore energy moments through degree $N$. Its total variation is bounded by $C_Nj^{-1/2}e^{(\beta-\Delta/2)\sqrt{2j}}$. The exact leading exponent $\gamma$ is retained consistently in both lower and upper estimates.
+
+Choose $(N+3/2)\Delta>\beta$ and $s>2N+4$. The differentiated canonical reproducer bounds the $(N+1)$st energy derivative by the full physical trace norm $B_s^{1/2}$, independently of crossing order. Taylor cancellation then bounds the infinite edge defect by a convergent tail of $j^{-1/2}e^{-[(N+3/2)\Delta-\beta]\sqrt{2j}}$. That norm tends to zero as the starting spin increases. The positive replacement retains ordinary density exponent $S_*=(\gamma+\beta)/\sqrt2>2\sqrt2\pi$, supplying the all-row mesh and movement reserve.
+
+A finite positive initialization imposes the desired gap and removes scalar threshold mass. Its finite source is continuous but uncontrolled in size. The resulting background has canonical polar data, positivity and all-temperature convergence, with its full modular defect now in the physical trace dual. This bypasses the previous membership obstruction by changing infinitely much primary background; it does not prove exact modularity. The positive-gap antichain lemma also rules out replacing this redistribution by an additive nonnegative same-vacuum modular reserve.
+
+Root read the complete proof and requested two scope corrections: use the accepted $a\ge100$ global-estimate range, and state the stronger density inequality needed to choose $\sqrt2\pi<c<S_*/2$. Both are incorporated. No numerical calculation was required. The source-dependent comparison with the local correction radius, including the finite prefix as the boost narrows, remains unproved.
+
+## 2026-10-20: a finite full-order frame certificate
+
+The [quantitative trace theorem](quantitative-trace.md) replaces the non-effective polynomial-weight frame constant by a finite integral-operator certificate. On a finite energy band it estimates the least singular value of the fixed-point residual and actual node samples, with explicit canonical-kernel denominator tails and approximation errors. Compactness and analytic uniqueness prove a positive bound at sufficiently large cutoff. Dovetailing cutoff and resolution gives a terminating search when actual finite node data and macro-mesh bounds are certified. This controls the whole physical trace space, not only a finite jet Gram.
+
+The resulting bound supplies an explicit sufficient Newton radius. Unit-mass centroid rounding has full physical source norm at most $L_s/2$ times the total cell variance; the high-energy variance has an explicit exponentially decaying bound, leaving finite cell data. Conversely, if the normalized usable cells begin at $L_0$, the first physical thermal jet forces $K\ge c_s e^{4\pi L_0}/(1+L_0)^{s+3}$. An increasingly remote reservoir cannot absorb a fixed low-energy defect at small cost merely because its raw multiplicity is large.
+
+The reproducer also controls every fixed energy derivative in a sufficiently strong polynomial norm. With the exponential weight $(1+E)^s e^{\rho\sqrt E}$, all derivative orders are bounded. One-sided local interpolation improves the weighted cell-error estimate, proving a qualitative all-order frame whenever $c>\sqrt2\pi$ and $2c+\rho<S$, where $S$ is the density exponent. The finite certificate is proved for polynomial weights and the smaller direct exponential range; its extension to the larger range needs an additional output buffer and is explicitly left open.
+
+Root read the complete proof and the final weighted-norm extension. No numerical operator certificate was computed, because the needed actual canonical background and source comparison are not yet supplied. The principal bracket remains
+
+$$
+\frac{1.142351}{12}\le\gamma_{\mathbb Z}\le\gamma_{\mathbb R}<0.11642055.
+$$
+
+The sharp slope and equality of the integral and real slopes remain unresolved. The new analytic deductions await separate independent review; the next constructive target is the finite low-energy source relative to its own correction frame.
