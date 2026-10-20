@@ -2296,3 +2296,184 @@ On the separate positivity route, full capacity is reduced to a threshold-free r
 The upper exploration excludes the translated growing Laguerre rank-one family by an actual negative primary value, while leaving the unrestricted positive semidefinite hierarchy open. The sharp slope, a matching admissible sequence and equality of the integral and real slopes remain unresolved.
 
 Root read the new derivations for integration and reused the workers' targeted checks. New-file delimiter, tag and local-link checks were supplied where missing, and the added summary passages were checked. Three concrete missing plus signs in newly written displays were corrected. No old numerical certificate, archived solver failure or parameter scan was replayed, and no additional independent mathematical review was commissioned. The new analytic deductions await separate review.
+
+## 2026-10-21: complete-source interior and relative finite model
+
+The twenty-third batch continued the seven complementary branches after rereading the entry. The lower construction target remains $\kappa=.15$, with final shaped cutoff $B=.36a$ and cap $4\pi\sqrt{.36}=7.53982236862\ldots$.
+
+The [interior source bound](interior-source-bound.md) applies to the actual modified source of [scalar multiplicity cancellation](scalar-multiplicity-cancellation.md), including its Cardy-sized integer gap multiplicity. On a smaller shaped domain $\Omega_{ba}$ containing its support, critical propagation and the full source envelope give
+
+$$
+\limsup_{a\to\infty}a^{-1}\log \mathcal F_{ba}(\nu_a)
+\le4\pi\max\{F_b(.15),F_b(.23)\},
+\qquad
+F_b(x)=\sqrt x+\sqrt{b(b-x)}.
+$$
+
+The spin optimization, MWK remainder and scalar origin are included. At $b=.281$ the rate is at most $7.53096693650$, leaving strict margin $.00885543$. The estimate remains strict for $.28\le b<.281508910279\ldots$. The exact cutoff flow now isolates the remaining task:
+
+$$
+\mathcal F_{.36a}(\nu_a)^2
+=\mathcal F_{.281a}(\nu_a)^2+
+\int_{.281a}^{.36a}
+\sum_{|J|<2t}|K_t\nu_a(\tau_J(t),J)|^2\,\frac{dt}{t}.
+$$
+
+The screened collar response is not bounded by the original compensator box. No positivity of individual kernel entries is assumed.
+
+The [relative cosine model](relative-cosine-model.md) removes the smallest-eigenvalue loss from the previous finite approximation. Using $f=Pf-Rf$, actual propagation gives high-moment bounds directly in $\sqrt{Q(f)}$. Total cosine degree $N=\lceil35B\rceil$ then yields
+
+$$
+(1-\epsilon)P\le P_N\le(1+\epsilon)P,
+\qquad
+\epsilon\le e^{-1.7026670164B+o(B)}.
+$$
+
+All arithmetic and scalar rank terms are retained exactly. For the modified source at $B=.36a$, the additive inverse root-energy approximation error has rate $-5.8636780916$. The finite matrix dimension is at most $18.144a^2+O(a)$. This improves the exact finite reduction; it does not yet bound the matrix source contraction.
+
+The [denominator-separation obstruction](kernel-denominator-separation.md) is an actual-kernel result. A fixed Fourier-odd Laguerre trace restricted to $\Omega_B$ has energy at most $\operatorname{poly}(B)e^{-4\pi B}$, while its complete $R-R_1$ response at a fixed scalar energy stays nonzero. A separate comparison for the higher denominators therefore needs at least $e^{2\pi B}/\operatorname{poly}(B)$. Smaller exponential type and ordinary dilation contraction cannot supply a polynomial actual-energy comparison.
+
+## 2026-10-21: physical sample norm
+
+The new sampling branch proved two complementary identities. The [physical Bessel estimate](physical-sample-bessel.md) gives, for $p>3$, $|J|\le\eta B<B$, and exterior nodes $E_n\ge\tau_J$,
+
+$$
+\sum_{J,n}
+\left(\frac B{E_n}\right)^p
+\frac{E_{n+1}-E_n}{\sqrt{E_n^2-J^2}}
+|(Rf)_J(E_n)|^2
+\le CB^5Q_B(f).
+$$
+
+The proof uses continuous exterior energy observation, the actual zero spacings and local polynomial approximation. On a fixed macroscopic node block the dual weighted square norm and absolute coefficient sum differ only by powers of $B$. Thus this estimate alone does not add an exponential Padé gain. Interior nonscalar samples and the full infinite signed coefficient sum remain separate.
+
+For scalar atomic samples, [arithmetic cosine sampling](arithmetic-cosine-sampling.md) subtracts the scalar rank term explicitly and writes the remaining map as
+
+$$
+(Tu)(t)=\sum_{m\ge1}\frac{\varphi(m)}m\,u(t/m),
+\qquad
+(T^{-1}h)(t)=\sum_{m\ge1}b_mh(t/m),
+\qquad
+b_m=\frac1m\prod_{p\mid m}(1-p).
+$$
+
+Both maps are bounded independently of the upper endpoint in the weighted output norm with density $t^{-2r}dt/t$, $1<r<2$. The full arithmetic sum does not automatically create exponential attenuation in that norm. This does not identify that norm with inverse energy or settle cross-row cancellations.
+
+## 2026-10-21: actual positive correction and annulus cost
+
+The [scalar positive correction](scalar-positive-correction.md) solves a low scalar integral equation and tunes a positive seed just above the new gap so its total seed mass is exactly zero. The homogeneous correction has scalar density at least $\tfrac34E^{-1/2}dE$ above $\delta\le10^{-3}$ and angular numerator at most $8B_0\delta^{3/2}E$ in absolute value, where $B_0=4\pi^4/3$. A fixed complete repair clears its angular leakage below the original gap. Consequently the capacity output with coefficient $c>0$ and reserve $r>0$ becomes positive for
+
+$$
+0<\delta<
+\min\left\{10^{-3},\,g/2,\,
+\left(\frac{3r}{8cK_{A,g,L}}\right)^{2/3}\right\}.
+$$
+
+The original nonzero-spin gaps are preserved. A genuine modular counterexample shows that scalar positivity cannot be inferred from an arbitrary capacity representation; a radial crossing test supplies a nonzero fixed-gap correction cost. The construction gives quantitative small-gap positivity, not a proportional large-charge scalar gap.
+
+The [annulus threshold budget](annulus-threshold-budget.md) identifies the actual threshold mode with the larger band's threshold column. Unit-origin Bessel windows approximate it in Schur energy. At $(\kappa,\beta)=(.15,.36)$, the smallest Schur eigenvalue has upper exponential rate $-1.88495559$, and positive-cone coercivity, hence the existing $\alpha\chi$, has upper rate $-6.91036135$.
+
+For the enlarged old clearing source, an allowed large integer multiplicity and a fixed positive canonical floor, the full signed window pairing has favorable rate $4.26897488425$. Including the canonical $+6$ threshold normalization, its actual null budget has that sign if its inverse-only rate is strictly below $8.79286830542$. General propagation reaches equality. This source is different from the rationally compensated source; the latter's inner-band or Padé bounds are not substituted.
+
+The [monotone annulus theorem](annulus-monotone-cost.md) concerns actual everywhere nonnegative changes of the complete annulus numerator. A local mass at scaled point $(\lambda,\xi)$ forces the full propagation action $4\pi\sqrt{\beta^2-\beta\lambda+\xi^2/4}$. A canonical-order scalar deficit near the inner boundary, times $e^{-\delta a}$, forces root-energy rate at least $8.32211508-\delta$. A strict cap margin therefore requires $\delta>.78229272$. The current initializer's actual deficit is not established; a correction that reduces existing positive density is outside this monotone obstruction.
+
+The [thermal degree obstruction](thermal-degree-obstruction.md) uses an exact positive representation of the complete vacuum cost. Scalar self-dual jets of degree $o(a)$ cannot improve the cold exponent. An explicit interval at $\kappa=.15$ gives the necessary degree $N\ge(1.90733118-o(1))a$ for reaching canonical reserve. General angular jets and linear or larger degrees remain open.
+
+## 2026-10-21: an actual canonical source family
+
+The [canonical source family](canonical-source-family.md) makes the source-range hypotheses quantitative on actual nonintegral discrete spectra. During a successful accepted integer-tail construction, a prescribed integer packet of mass $m<\mathfrak b-\tfrac12$ can be subtracted from a design functional with polynomial reserve $\mathfrak b$; the residual still admits a unit-weight design. Restoring the packet keeps all matched moments. Sub-Cardy packets therefore plant a literal full derivative frame in the high tail without assuming a framed endpoint in advance.
+
+Move one isolated pilot atom and use that reserve frame to correct its entire crossing defect. This produces exact integer canonical spectra $Q(\pm\varepsilon)$ with unchanged gap. Their half-mixture has two genuine half-weight pilot atoms. Sorting the actual unit cells, including all crossings and coincidences, gives
+
+$$
+\sum_i\operatorname{Var}(\mu_i)
++\sum_i(m_i-x_i)^2\le C_A\varepsilon^2.
+$$
+
+The actual centroid frame is stable, and the source and curvature bounds are
+
+$$
+\beta=\Theta_A(\varepsilon^2),\qquad
+B_2T_2=\Theta_A(\varepsilon^4),\qquad
+T_3=O_A(\varepsilon^4),\qquad
+r=O_A(\varepsilon^2).
+$$
+
+A physical concavity test proves the source is nonzero and its quadratic order is sharp. The complete source-range collapse applies, with every finite actual angular correction cost $O_A(\varepsilon^4)$. The constants are finite at fixed charge in the existing initialization regime; this is not a transfer theorem for arbitrary near-optimal real input.
+
+## 2026-10-21: scalar vacuum-null cone
+
+The [scalar vacuum-null cone](scalar-vacuum-null-cone.md) imposes only the complete vacuum equality on a Fourier projection generator. Two positive semidefinite blocks represent every generator nonpositive on the primary half-line; two more blocks express the projected polynomial's entire primary sign. The generator cone decomposes into isotropic squares and balanced rank-one pairs. This removes the earlier unnecessary three individual vacuum zeros but does not prove feasibility of the full physical system.
+
+The [smooth null root family](smooth-null-root-family.md) has two exact finite-charge null branches and a proved global concentration regime with positive projected vacuum. Its whole-primary sign remains unresolved. It supplies no additional gap bound.
+
+## 2026-10-21: improved actual Padé margin
+
+The [new zero comparison](pade-szego-rate.md) sharpens the error of the original actual Padé denominator without changing its compensator. Its target weight has logarithmic derivative at most $C_0+(m+1)/(p_0-x)$, with $p_0=21/5$. Comparison with $(p_0-x)^{-r}$, $r=m+O(1)$, and one endpoint Christoffel transform reduces the actual zero sum to the explicit Bernstein–Szegő polynomial
+
+$$
+\operatorname{Re}\left[e^{in\theta}(1-qe^{-i\theta})^r\right],
+\qquad q=p_0-\sqrt{p_0^2-1}.
+$$
+
+Its monotone phase has derivative $n-r/2+(r/2)P_q(\theta)$. Thus the comparison zero measure tends to three quarters arcsine plus one quarter Poisson-weighted arcsine. Its logarithmic gain satisfies $g_{\rm Sz}=1.7627563765\ldots$, yielding
+
+$$
+R_{\rm Sz}
+=4\pi\left[\sqrt{.15}+\sqrt{.36(.36-.15)}\right]
+-2(.227)g_{\rm Sz}
+<7.521824.
+$$
+
+The [new constant certificate](pade-szego-bound.py) used 96-bit Arb arithmetic, 4096 midpoint cells and an explicit second-derivative remainder. It proves the strict margin $4\pi\sqrt{.36}-R_{\rm Sz}>.01799$. No earlier numerical certificate was replayed.
+
+This bounds the complete derivative-source observable for the original unit-atom source and its original module augmentation. The full signed MWK measure, all spin rows and retained small-source errors are included. The established growing angular span and its small-spectral projection inherit $R_{\rm Sz}$ directly, as does every shrinking radial neighborhood of $\beta$. Reusing the fixed-interval recipe with the new margin defines a positive width $\delta_{\rm Sz}$ and gives rate $R_{\rm Sz}+\eta_{\rm Sz}/4<7.526324$ on that interval and its accepted growing macroscopic grid spans. Neither the full inverse nor the modified large-integer-atom source receives these bounds automatically.
+
+The companion [radial transfer cut](radial-transfer-cut.md) retains the exact paired finite-cut contribution, whose projected divided difference involves the actual Padé square error and a positive target orthogonal-polynomial square. A nonpolynomial entire wave remains. It has infinitely many genuine residues at the base spectral zeros after multiplication by the logarithmic derivative, so projection cannot discard it. Separate polynomial approximation of the normalized backward coefficient in the current module fails with a strict exponential margin on $.3006<\gamma\le.3598$. This does not rule out paired cancellation in the complete source and gives no energy lower bound for that source.
+
+## 2026-10-21: compensated physical upper bound
+
+The [compensated half-angle theorem](half-angle-compensation.md) produces the batch's change to the physical bracket. The positive equilibrium density for
+
+$$
+V_h(\phi)=Q[1-\cos(\phi/2)-h(1-\cos\phi)]
+$$
+
+remains decreasing on its support. Its cosine contribution absorbs the exact first angular harmonic of the complete modular correction, including both discriminant and root-map terms. A direct radial comparison controls the whole primary disk; the remaining modular series starts at the second nome power. The modified field also has a favorable sign in the complete vacuum comparison.
+
+The sole new directed instance is
+
+$$
+v=\frac{89717}{100000},\qquad
+m=\frac{7789}{25000},\qquad
+h=\frac{11}{40000},\qquad
+\rho=\frac{999999}{1000000},\qquad
+\varepsilon=10^{-20}.
+$$
+
+Its [256-bit scalar record](half-angle-compensation-scalar.json), generated by the [new producer](half-angle-compensation-scalar.py), has status `PASS`. The full primary net angular cost is below $1.999603308131$; the vacuum raw cost is below $1.648575644028$; the entire negative-vacuum gap exceeds $.0179559007967$; and the scalar negative-primary margin exceeds $.109476201738$. Exact rational majorants retain every infinite modular series tail. No parameter scan, angular grid or shape quadrature was used.
+
+Strict full inequalities survive finite positive rational approximation and a nearby independent strength box. The accepted HMR two-channel construction and three-scale donor argument cover the low-primary region, every endpoint layer and the entire unbounded high-primary half-line. The complete vacuum null combination and fixed-charge swapping remain explicit. Retaining the published positive-kernel premise gives
+
+$$
+\gamma_{\mathbb Z}\le\gamma_{\mathbb R}
+\le\mu\left(\frac{89717}{100000}\right)
+=.11631687581776559769487\ldots<.11631688.
+$$
+
+An effective charge threshold and a single finite rational approximant attaining the limiting coefficient are not asserted. The new proof supplies finite families arbitrarily close to that coefficient.
+
+## 2026-10-21: twenty-third-batch continuation
+
+The current bracket is
+
+$$
+\boxed{\frac{1.142351}{12}\le\gamma_{\mathbb Z}
+\le\gamma_{\mathbb R}<.11631688.}
+$$
+
+The upper construction improves the previous stated coefficient by $.00000068$. The lower endpoint is unchanged. The sharp value, a matching integral sequence and equality of the real and integral slopes remain unresolved.
+
+The next lower-side target is the actual complete-source correlation: the screened outer collar for the modified large-atom source, or the finite positive-matrix contraction in its ordinary moments. The original unit-atom Padé source has a substantially improved controlled-family margin, but its middle radial transfer still includes the entire wave. Natural sample square norms and isolated arithmetic terms do not remove these missing correlations. On the positive completion route, nonmonotone use of existing annulus mass remains available after the monotone cost obstruction. On the integrality route, the new canonical family supplies a concrete local model, while an arbitrary near-optimal input estimate remains missing.
+
+Root read the new derivations for integration and reused the workers' targeted checks. Missing new-file delimiter, tag, link and whitespace checks were supplied for the scalar correction, canonical family and two Padé notes. Concrete missing plus signs in newly written displays were corrected. The summary additions received a targeted formatting and link check. No old certificate, archived solver failure or parameter scan was replayed. The new analytic deductions await separate independent review.
