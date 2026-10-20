@@ -38,7 +38,7 @@ R_0-2(.227)g_*
 \tag{3}
 $$
 
-The same actual compensator is admissible: [pade-root-potential.md](pade-root-potential.md), using the discrete norm comparison in [resolvent-sampling.md](resolvent-sampling.md), proves a box margin greater than \(0.0008\) at this degree. Thus the box bound and (3) hold simultaneously for the complete source. The normalization in (3) is the explicit factor \(e^{4\pi\beta a}\). The inherited upper bound on \(Q(\dot G)\) does not by itself identify this with normalization by the exact energy norm. No upper bound on the complete inverse energy or the threshold-anchor coordinate is proved.
+The same actual compensator is admissible: [pade-root-potential.md](pade-root-potential.md), using the discrete norm comparison in [resolvent-sampling.md](resolvent-sampling.md), proves a box margin greater than \(0.0008\) at this degree. Thus the box bound and (3) hold simultaneously for the complete source. The normalization in (3) is the explicit factor \(e^{4\pi\beta a}\). The subsequent [derivative-energy theorem](derivative-window-energy.md) proves \(Q(\dot G)=e^{-8\pi\beta a+o(a)}\), so (3) now also bounds the actual unit-energy derivative quotient. That matching denominator estimate is an additional result; it does not follow from the previously available upper energy bound alone. No upper bound on the complete inverse energy or the threshold-anchor coordinate is proved.
 
 The [entry](../ENTRY.md) was read in full. The exact weighted Padé construction and positivity are supplied by [resolvent-orthogonality.md](resolvent-orthogonality.md). The strict constant comparisons are checked with rational intervals in [pade-error-check.py](pade-error-check.py).
 

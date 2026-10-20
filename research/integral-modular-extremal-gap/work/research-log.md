@@ -1048,3 +1048,137 @@ $$
 This batch supplies compatible actual Padé box and rescaled-pairing estimates, a uniform discrete sampling bridge, exact prescribed-node capacity with a negative-companion delay bound, and a new all-angular Hölder estimate. It also identifies the bulk-observation obstruction and a concrete growing upper-certificate problem. The sharp slope and equality of the integral and real slopes remain unresolved. The most direct continuation is the complete Padé inverse and anchor in their actual norm, followed by a row-dependent finite-capacity initialization or exclusion of the analytic saturation pattern. All new analytic deductions await separate independent review. The exploration goal remains active.
 
 The ten new analytic notes, two new scripts, one symbolic-pilot record and two updated records passed their applicable targeted checks. Worker checks on frozen files were reused. Root checked its new sampling note and the one-sided note's markup and links, the changed record links, and the tracked whitespace diff; no previous numerical certificate was replayed. The new exact rational constant check passed once, and the failed symbolic pilot remains clearly marked as such. All research workers have frozen this batch.
+
+## 2026-10-20: exact derivative energy normalization
+
+This continuation treated the preceding batch as substantive progress and targeted the actual energy denominator and full inverse interface. The new [derivative-window theorem](derivative-window-energy.md) closes the former:
+
+$$
+Q(\dot G_\beta)=\exp[-8\pi\beta a+o(a)].
+$$
+
+The proof first derives the sharp upper rate $\limsup B^{-1}\log\|P_B^{-1}\|\le8\pi$ from the accepted directional propagation theorem. The physical low-domain action is at most $B$. At the scalar origin, the two negative-ray banks isolate the explicit square-root coefficient; Cauchy control of the remaining entire function retains its zero and makes the reference measure integrable. This gives a Hilbert bound for the full response, including the rank correction, without substituting an analytic-column bound for an operator estimate.
+
+A genuine derivative window has interior norm of zero exponential rate and the already proved discarded-tail energy upper rate. Combining these facts gives the matching denominator. The same argument controls the energy Gram of every fixed derivative span of the stated orders with subexponential condition number. It gives no growing-span estimate.
+
+Consequently the previous actual Padé pairing rate $7.5392176156\ldots$ is also an upper rate for its exact unit-energy derivative observable, strictly below $4\pi\sqrt\beta=7.5398223686\ldots$. The complete inverse and normalized anchor are still unbounded by this argument. The earlier square-error note now links this additional normalization theorem. Root read the proof; no old interval certificate was rerun.
+
+## 2026-10-20: resolvent Hilbert space and angular energy
+
+The [resolvent energy-space note](resolvent-energy-space.md) constructs an exact entire Cauchy Hilbert space from the actual positive discrete measure. Its reproducing kernel and norming weights are explicit. The latter are $1/(h_n|\mathcal A'(p_n)|^2)$, so the positive Stieltjes residues are not themselves sampling weights for entire responses.
+
+The actual positive-zero product gives a nonzero square-integrable function at the critical bandwidth that vanishes at every resolvent node. Its decay follows from a lower count of the exceptional window zeros and the exact Bessel formula. Thus the strict-bandwidth sampling theorem does not extend to the full critical function class, and critical bandwidth alone does not identify modular inverse responses with the Cauchy space.
+
+A stronger full-spin obstruction is explicit. Put $\sigma=\delta_4-2\delta_9+\delta_{16}$ in row zero and $-\sigma$ in row one. This source annihilates every radial datum, every ordinary row mass and the scalar square-root moment. Nevertheless the scalar kernel response has leading term
+
+$$
+-16\pi^2\frac{\zeta(2)-1}{\zeta(3)}\,e,
+$$
+
+so its actual inverse energy is strictly positive. The exact inverse-response kernel must therefore be controlled on the relevant spin-resolved source class; a universal radial comparison remains false after those elementary moment conditions. This does not decide the particular compensated MWK source. Root read the new note and reused its passed targeted checks.
+
+## 2026-10-20: positive path with a mixed polar source
+
+The [mixed-polar theorem](mixed-polar-positivity.md) strengthens the all-angular negative-value sampling estimate from exponent $1/2$ to $2/3$. Signed rapidity gives two-sided neighborhoods even at a spin edge. A negative value persists over a length proportional to its square root under the actual curvature bound, and the larger boosted tail exponent makes the resulting estimate summable over every original level and spin.
+
+The full capacity theorem then gives, for every $0<\theta\le1$, a positive absolutely continuous spectrum for
+
+$$
+v_\theta=(1-\theta)v_a+\theta\mathcal L_wv_a,
+\qquad
+\frac{\theta}{2}\le h_\theta
+\le\frac{3\theta}{2}
++K(1-\theta)^{3/2}\theta^{-1/2}.
+$$
+
+Every angular crossing equation, integer spin and the boosted positive gap are retained. The polar total-variation error is at most $8\theta$. Positivity and one suitable radial crossing equation bound every thermal sum uniformly as $\theta\downarrow0$. Subsequence limits therefore restore a canonical positive measure, but the diverging density cap allows concentration and does not prove canonical smoothing.
+
+An integral realization of the same path with a common positive gap would have an integral canonical limit by uniform local count bounds. Such finite integer initialization has not been established. Nor has a permitted canonical charge change been shown to supply the positive mixed-polar direction. The attempted boost-generator argument cannot simply be paired with the saturated analytic limit, because the available tail decay is below the input growth rate. Root read the complete proof; the fixed-input constants are not asserted uniform in charge.
+
+## 2026-10-20: cumulative restriction on upward transport
+
+The [monotone-transport theorem](monotone-transport.md) concerns exact spectra themselves rather than universal operators. A homogeneous thermally summable signed energy measure with positive support gap cannot have a nonzero cumulative function of one sign. Its hot transform would have a polynomial lower bound, while modular symmetry equates it to an exponentially small cold transform.
+
+Thus two same-vacuum spectra with positive shifted gaps cannot have one cumulative energy count dominate the other unless their energy marginals coincide. A positive coupling that only moves energy upward must preserve energy almost everywhere. Improving a gap through redistribution requires compensating cumulative crossings; spin changes at fixed energy are outside this obstruction. The proof does not assume finite total mass or integrality. Root read the new note, whose targeted checks passed.
+
+## 2026-10-20: inverse-weighted actual rounding covariance
+
+The [actual covariance theorem](source-covariance.md) replaces a worst-frame source estimate by the exact expected correction cost. For common row phases, the source covariance is the Brownian-bridge kernel of the actual fractional cumulative masses. Its Fourier factorization retains cancellation along the whole row. Independent unit-cell sampling gives a different covariance, localized inside each actual unit cell.
+
+A deterministic reserve is constructed from whole unit quantile cells inside disjoint actual PQR energy windows. The reserved nodes and finite kernel-separating surgery are frozen before randomizing the remaining cells. The correcting Gram and nonlinear chart are therefore fixed. The reserve's aggregate CDF bias is at most one before surgery, with a radial source norm at most $1/(\sqrt2 R)$.
+
+For this actual construction,
+
+$$
+\mathbb E\|A^\dagger b\|_2^2
+=\lim_m\left[
+(b_m^{\rm res})^{\mathsf T}G_m^{-1}b_m^{\rm res}
++\operatorname{tr}(G_m^{-1}C_m)\right].
+$$
+
+Each random-cell contribution is bounded by its energy variance times the maximum observed derivative leverage. A density floor $\rho$ on the entire unit cell gives the sharper variance bound $1/(12\rho^2)$. If the displayed expected cost is below one quarter of the squared nonlinear radius, some realization admits an exact all-radial correction. Smallness of this source-weighted quantity, especially its finite earlier cells and reserve bias, remains unproved.
+
+The note also proves an actual-source obstruction to merely postponing the normalized reserve. Above the stated positive gap, every nonintegral input has a fractional plateau or non-Dirac unit cell with strictly positive variance for the first radial test. Its inverse-weighted expected cost then grows at least as $e^{4\pi R}/\operatorname{poly}(R)$ for a late reserve with the stated observation budget. A correlated exceptional phase or larger movement capacities are not excluded. The exact Schur-projected covariance formula retains both mean bias and cross terms and is distinguished from nonlinear initialization or probabilistic conditioning. Root read the complete note; its targeted whitespace check passed.
+
+## 2026-10-20: one Padé transport for a window continuum
+
+The [growing-block transport](window-block-transport.md) adds a common finite-degree determinant and turning-point factors to the actual Padé denominator. In a balanced two-component Bessel basis, every fixed-denominator parameter derivative is a rational combination of the window and its first derivative. The common determinant is exactly the previously known zero-velocity polynomial. Clearing its powers and the turning-point poles gives one ordinary projection whose error for every order $k\le K=\lfloor10^{-4}a\rfloor$ is the same positive Padé error multiplied by an explicit rational coefficient.
+
+The degree accounting is exact: with $m=\lfloor .227a\rfloor$, the projection degree is $m+2K+O(1)$. The extra box cost leaves margin greater than $.00037a$. A fixed small source fraction $E\le10^{-3}a$ is retained and bounded in the complete augmented norm at rate below five; it is not discarded from the physical source.
+
+The physical seed has fixed finite smoothness at its moving edge, so derivatives whose order grows with charge cannot be treated as genuine Hilbert vectors. Instead the high-order identity is used only for the entire interior formula on source and target. Its balanced system is holomorphic on a parameter disk of radius proportional to $a$, with exponential growth bounded there. Cauchy estimates show that truncation after $K$ terms is superexponentially accurate for every physical parameter shift of size $o(a)$. The associated coefficient sum has subexponential size.
+
+This proves, for the same modified compensator, the actual unit-energy pairing rate at most $7.5392176156\ldots$ uniformly over $\gamma\in[\beta-\delta_a,\beta]$ for every $\delta_a\to0$. It also controls the stated fixed derivative spans. Growing signed combinations still require the exact quantity $\mathbf I_a^*\mathsf G_a^\dagger\mathbf I_a$; diagonal energy bounds do not control it. The whole energy-only window subspace is itself proper in the spin-resolved Hilbert space. Further angular tests or a special projection estimate for this source are therefore necessary even if that Gram problem is solved. The normalized anchor remains separate. Root read the new construction; no old numerical scan or certificate was replayed.
+
+## 2026-10-20: exact integral prefix synthesis on an auxiliary base
+
+The [central-packet theorem](central-packet.md) constructs a genuine integer homogeneous correction whose restriction to $\Omega_{\kappa a}$ is exactly the negative of a prescribed canonical-rate integer prefix. Every additional signed atom lies strictly outside that shaped band, hence in its central-spin cone immediately above the cutoff.
+
+The complete shaped column, including the inverse and direct normalized anchor, bounds the prefix's exterior coefficient at rate
+
+$$
+s_q=4\pi\sqrt{\kappa(1+\chi^2\kappa)},
+\qquad \chi=q/(4\pi)>1.
+$$
+
+The bound follows from an all-spin two-variable maximization, with a safe enlarged source domain. It is an upper bound on this completion, not a necessary cost. Every fixed $q>4\pi$ is allowed, so these rates approach $4\pi\sqrt{\kappa(1+\kappa)}$ from above.
+
+A sufficiently larger auxiliary charge supplies strict capacity over this coefficient. Its accepted initializer starts below the prescribed prefix, and other common low atoms are explicitly retained. Forced-node designs include the original prefix at its exact locations. A localized common-packet lemma places all residual difference nodes outside the shaped boundary, and repair cutoffs containing the whole shaped band keep that restriction exact.
+
+The coupled tail now has a charge-uniform coefficient estimate. A polynomial bootstrap exponent $\lceil\sqrt A\rceil$ absorbs the normalized cell-reserve loss. Splitting raw repair at cell front $\sqrt e$ closes the induction from its initial scaled front; complete nonraw and anchor terms remain exponentially summable. Thus
+
+$$
+|\eta_a|(\{E\le H\})
+\le e^{s_q a+o(a)}(1+H)^{\sqrt A+O(1)},
+$$
+
+and the degree growth costs only $o(a)$ at scaled energies and fixed temperatures. Negative atoms are dominated at their actual locations by the auxiliary base.
+
+The two positive auxiliary spectra still have common low atoms. Their difference supplies the prescribed homogeneous surgery, but neither becomes a higher-gap spectrum by that fact. The original base has smaller action at the shaped boundary, and positivity in the intervening finite action band remains unproved. A separate exact anisotropic $S$ comparison shows that the stated fixed-parameter, fixed-degree absolute-variation tests cannot exclude companions in the favorable cone at source-scale cost. It proves no capacity there. Root read the complete note; the worker's whitespace check passed.
+
+## 2026-10-20: admissible Gaussian–eta transfer from a new source
+
+The upper route found the 2026 primary source [OpenAI, Chapter 1](https://cdn.openai.com/pdf/ten-proofs-oai.pdf), whose high-dimensional sign-uncertainty theorem has an exact Gaussian Mellin construction. The new [transfer note](mellin-transfer-obstruction.md) first identifies why its raw Schwartz profile cannot be inserted into the present imaginary vacuum: a remote positive dilation interval makes its origin Taylor coefficients grow faster than any geometric rate, and Fourier oddness then excludes every positive exponential radial moment. The canonical Bessel-vacuum pairing consequently diverges.
+
+The same source has an exact signed compound-Poisson Gaussian representation whose total variation has every exponential moment. This permits an alternative transfer by the exact Virasoro character factor $D_c(q)=\prod_{m\ge1}(1-q^m)^{2(c-1)}$. The new Gaussian–eta integral is defined for every real $c>1$ and retains the four vacuum terms.
+
+The full-spectrum interchange is proved, not inferred from Schwartz decay. Canonical modularity bounds the dressed thermal partition function polynomially at both ends. A temperature displacement of order $\beta^2$ bounds each required primary moment without losing the eta cancellation of hot growth. The absolute summed integrand is at most a fixed power of $\beta$ or $\beta^{-1}$, hence integrable against the signed measure's total variation. Symmetry of that measure and oddness of the differential multiplier then give the exact complete crossing identity.
+
+Primary nonnegativity on the full unbounded interval and a positive vacuum action remain open for this concrete dressed family. Formal joint critical-point equations show that a regular real vacuum saddle would have a negative cubic multiplier; this is a diagnostic, not a sign theorem, because dominance, contour deformation and competing contributions remain unproved.
+
+The helper's [positive dimension descent](dimension-descent.md) gives a separate exact polynomial mechanism. A Gamma average maps an odd generalized-Laguerre polynomial in dimension $2n+2$ to an odd ordinary-Laguerre polynomial in dimension two and preserves exterior positivity. Its complete vacuum is a shifted Gamma expectation. The high-dimensional theorem does not by itself determine that sign or provide an appropriate polynomial family.
+
+Root read both notes. Their new-only link and format checks and one exact cubic identity passed. No old upper certificate, parameter scan or gap coefficient was changed.
+
+The physical bracket remains
+
+$$
+\frac{1.142351}{12}\le\gamma_{\mathbb Z}
+\le\gamma_{\mathbb R}<0.11631756.
+$$
+
+This batch proves actual energy normalization and a nearby-window continuum estimate, an exact integer prefix correction with controlled shaped support and charge dependence, an all-angular positive mixed-polar path, and an admissible new upper-functional transfer. It also identifies the angular complement and replaces a worst-frame source estimate by an exact covariance quantity. None supplies the positive higher-gap finite initialization or the matching universal bound required to determine the sharp constant.
+
+The most direct next tasks are the actual spin-resolved inverse and anchor for the Padé source, original-base capacity for the synthesized integer packets, and the two signs of the dressed Gaussian–eta family. The source-aware rounding route now has a precise inverse-weighted covariance and reserve-bias target. All new analytic deductions await separate independent review. The exploration goal remains active.
+
+All nine new analytic notes and the three updated records passed their applicable targeted checks. Worker checks on five frozen notes were reused; root checked the other four notes' markup and whitespace, the new and changed local links, and the tracked diff. The two new symbolic identities passed once. No old certificate or numerical parameter scan was replayed. Every research worker has frozen this batch.
