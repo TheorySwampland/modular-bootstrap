@@ -2,6 +2,8 @@
 
 For the explicit Legendre transport in [the source-energy note](source-energy.md), optimizing the Bernstein ellipse does not improve the scalar endpoint column exponent. This remains true up to the transport's actual leading exponential degree ceiling, which is larger than the simpler sufficient ceiling used in that note. It is a limitation of the rowwise analytic-envelope estimate; it does not lower-bound the actual signed, all-spin inverse energy.
 
+**Updated status:** a separate [actual near-null witness](correlated-energy.md) now rejects this Legendre family in the quadratic energy itself. The ellipse result below remains a method limitation; the stronger conclusion uses the Bessel window and a smaller ellipse to bound the partial projection.
+
 Keep
 
 $$

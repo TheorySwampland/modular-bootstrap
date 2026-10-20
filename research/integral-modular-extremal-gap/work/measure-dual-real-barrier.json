@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "scope": "Certify the universal real-positivity barrier for positive shape measures.\n\nThis new scalar certificate does not evaluate a multiplier family or replay an\nangular, real, or saddle certificate. Its mathematical dependency is the exact\none-point dual identity derived in measure-dual.md.",
+  "root_equation": "3v-2 = 2 AGM(1,sqrt(1-v))^2 = pi^2/(2K(v)^2)",
+  "root_rational_bracket": [
+    "0.9073695540971772063950773056703235947875",
+    "0.9073695540971772063950773056703235947876"
+  ],
+  "lower_endpoint_sign_ball": "[-4.33097384469192865412609404203078550e-40 +/- 8.96e-76]",
+  "upper_endpoint_sign_ball": "[1.48399754122343628136859416637541272e-40 +/- 6.35e-76]",
+  "mu_formula": "(1+(AGM(1,sqrt(1-v))/AGM(1,sqrt(v)))^2)/12",
+  "mu_ball": "[0.1149103416726964458899522717673526977090 +/- 4.06e-41]",
+  "mu_rational_bracket": [
+    "0.11491034167269644588995227176735269770",
+    "0.11491034167269644588995227176735269772"
+  ],
+  "method_floor_greater_than": "0.11491034",
+  "spectral_lower_bound_claimed": false,
+  "existing_upper_bound_changed": false,
+  "agm_steps": 24,
+  "precision_bits": 256,
+  "driver_sha256": "16b2fcd30f17420750b5a0a559723a138f4c756c21e4bde9b7fe53a7c4ea675d"
+}

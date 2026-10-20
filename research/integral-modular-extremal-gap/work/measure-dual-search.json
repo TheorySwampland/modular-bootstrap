@@ -1,0 +1,2956 @@
+{
+  "status": "EXPLORATORY_BOUNDARY_LP_ONLY",
+  "shape_rectangle": [
+    10000,
+    30000,
+    100,
+    20000
+  ],
+  "boundary_point_count": 1600,
+  "record": [
+    {
+      "v": 0.896,
+      "mu": 0.11647534721733538,
+      "success": true,
+      "base_M": -0.004293303121276168,
+      "objective_bound_sampled": 0.009446026558987117,
+      "maximum_M_sampled": 0.005152723437710949,
+      "dual": [
+        {
+          "kind": "primary_curvature",
+          "point": 0.0055025000000000004,
+          "coefficient": 2.7244539495663792e-05
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0055265625,
+          "coefficient": 9.837772732835143e-05
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0057671875,
+          "coefficient": 2.31251396814854e-05
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.005815312499999999,
+          "coefficient": 5.33877733504914e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.005839375,
+          "coefficient": 3.926475518395891e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0058634375,
+          "coefficient": 1.2309499512607836e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0058875,
+          "coefficient": 7.964303063631559e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0059115625,
+          "coefficient": 6.479007736126386e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.005935625,
+          "coefficient": 5.508702531639154e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0059596875,
+          "coefficient": 4.4416767598183927e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0059837499999999995,
+          "coefficient": 4.417628685868314e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006007812499999999,
+          "coefficient": 3.613995228809953e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006031875,
+          "coefficient": 3.508289097637144e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0060559375,
+          "coefficient": 3.3807000206569843e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00608,
+          "coefficient": 2.9818702214183005e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0061040625,
+          "coefficient": 2.9716323224998565e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006128125,
+          "coefficient": 3.179315469679438e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0061521875,
+          "coefficient": 3.192233469876602e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0061762499999999994,
+          "coefficient": 3.016999383172286e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0062003125,
+          "coefficient": 2.972175405725438e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006224375,
+          "coefficient": 3.051528448167001e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0062484375000000005,
+          "coefficient": 3.280011490712359e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0062725,
+          "coefficient": 3.7574103386686246e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0062965625,
+          "coefficient": 3.2923554902499536e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006307333333333333,
+          "coefficient": 2.5823438995856134e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006314666666666666,
+          "coefficient": 1.7495161650903641e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006320625,
+          "coefficient": 6.505142644296991e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006322,
+          "coefficient": 1.769732531258947e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0063293333333333335,
+          "coefficient": 2.2149977427500165e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006336666666666667,
+          "coefficient": 2.497509930431623e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0063446875,
+          "coefficient": 2.425630804422689e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006351333333333333,
+          "coefficient": 2.136601502717965e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006358666666666667,
+          "coefficient": 2.610235859480736e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006366,
+          "coefficient": 1.9255037537537676e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006368749999999999,
+          "coefficient": 8.428048715142856e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006373333333333333,
+          "coefficient": 1.82995615714007e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006380666666666666,
+          "coefficient": 3.1732759134729695e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0063880000000000004,
+          "coefficient": 9.908733872506445e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0063928125,
+          "coefficient": 3.2789333924617525e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006402666666666667,
+          "coefficient": 3.0390196362322523e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00641,
+          "coefficient": 2.298838489775419e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006417333333333333,
+          "coefficient": 2.67190590103992e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006424666666666667,
+          "coefficient": 2.418783255687096e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006432,
+          "coefficient": 2.6572817928931855e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006439333333333333,
+          "coefficient": 1.647004478690824e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0064409375000000005,
+          "coefficient": 1.0896434775734057e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0064466666666666665,
+          "coefficient": 1.9108245410998736e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006454,
+          "coefficient": 3.312561712240701e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006465,
+          "coefficient": 3.7538054908379056e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006468666666666667,
+          "coefficient": 2.4483244182459857e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006476,
+          "coefficient": 3.0126513402747026e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006483333333333333,
+          "coefficient": 2.171652968231338e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006490666666666667,
+          "coefficient": 2.5326805070286377e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006498,
+          "coefficient": 2.2957906180458593e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0065053333333333335,
+          "coefficient": 2.4106978568521105e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006512666666666667,
+          "coefficient": 2.2806591449120518e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00652,
+          "coefficient": 2.337467251575412e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006527333333333334,
+          "coefficient": 2.2568343127264842e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006534666666666667,
+          "coefficient": 1.820298180474329e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0065371875,
+          "coefficient": 8.751325903902907e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006542,
+          "coefficient": 1.3586129774382804e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006549333333333333,
+          "coefficient": 3.1097992342520544e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006556666666666666,
+          "coefficient": 2.6586257878894085e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006561249999999999,
+          "coefficient": 3.1518660327513125e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0065713333333333335,
+          "coefficient": 2.477873646589195e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006578666666666667,
+          "coefficient": 1.6761861930217954e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0065853125,
+          "coefficient": 2.1467169445057312e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006593333333333333,
+          "coefficient": 1.9488744350212826e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006600666666666667,
+          "coefficient": 2.1338977667983244e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006609375,
+          "coefficient": 2.0282383843215273e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006615333333333333,
+          "coefficient": 1.2740521692538118e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0066226666666666665,
+          "coefficient": 2.3228338623788718e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0066334375000000004,
+          "coefficient": 2.5456969964630954e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006637333333333334,
+          "coefficient": 2.2287468928401073e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006644666666666667,
+          "coefficient": 2.147478314281399e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006652,
+          "coefficient": 9.443587310519506e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0066575,
+          "coefficient": 1.8018420907545876e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006666666666666667,
+          "coefficient": 1.7179943950303616e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006674,
+          "coefficient": 1.3408967498764975e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006681333333333333,
+          "coefficient": 1.4622006007805253e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0066886666666666665,
+          "coefficient": 1.2079484152285342e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0066960000000000006,
+          "coefficient": 1.5415414197287208e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006705625,
+          "coefficient": 1.4910825849279953e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006710666666666667,
+          "coefficient": 4.7759808190259486e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006718,
+          "coefficient": 1.6628760369036825e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0067296874999999996,
+          "coefficient": 1.3822775689734938e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006732666666666667,
+          "coefficient": 3.928981876635312e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00674,
+          "coefficient": 7.216528370386987e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0067473333333333335,
+          "coefficient": 1.2755962339029983e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006753749999999999,
+          "coefficient": 2.5360903703640014e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006762,
+          "coefficient": 1.4310895231932764e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006776666666666667,
+          "coefficient": 1.2250067248534161e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0067778125,
+          "coefficient": 5.456890872991847e-09
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006791333333333333,
+          "coefficient": 9.186501931918648e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006798666666666666,
+          "coefficient": 1.4518375155212835e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006806,
+          "coefficient": 5.223349628574677e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006813333333333334,
+          "coefficient": 2.435193112305129e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006820666666666667,
+          "coefficient": 1.2976455775743332e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0068259375,
+          "coefficient": 2.8031605710981482e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0068646666666666665,
+          "coefficient": 1.2707484417141805e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0068720000000000005,
+          "coefficient": 2.6970028810990503e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006879333333333334,
+          "coefficient": 1.6803793783795618e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006886666666666667,
+          "coefficient": 2.8188561531977592e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006894,
+          "coefficient": 1.9082794031220537e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006898125,
+          "coefficient": 3.4793895156996995e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006908666666666667,
+          "coefficient": 2.075161582235389e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006916,
+          "coefficient": 3.04221285550906e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0069221874999999995,
+          "coefficient": 4.5254788801649626e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006930666666666667,
+          "coefficient": 4.27583426088522e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006938,
+          "coefficient": 1.0532477838253219e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00694625,
+          "coefficient": 4.312585423888349e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00696,
+          "coefficient": 3.3641232742076426e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0069703125,
+          "coefficient": 2.8124034220259326e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006982,
+          "coefficient": 3.7426735486113553e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0069893333333333335,
+          "coefficient": 2.721291269637308e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006996666666666667,
+          "coefficient": 3.6206251136040633e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007004,
+          "coefficient": 9.874420812585502e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007011333333333334,
+          "coefficient": 2.2937528101694787e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0070184374999999995,
+          "coefficient": 2.485077630129258e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007026,
+          "coefficient": 7.997884239184356e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007033333333333333,
+          "coefficient": 3.838736373619965e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0070480000000000004,
+          "coefficient": 3.479397046969143e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007055333333333334,
+          "coefficient": 1.543608847002314e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0070665625,
+          "coefficient": 3.6997880346981446e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007077333333333334,
+          "coefficient": 1.7394538492123402e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007084666666666667,
+          "coefficient": 2.4882446417276337e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007092,
+          "coefficient": 1.5298527467036142e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007099333333333333,
+          "coefficient": 1.766887005771886e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0071066666666666665,
+          "coefficient": 2.8185952745251672e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0071140000000000005,
+          "coefficient": 1.5215489633945774e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007121333333333334,
+          "coefficient": 4.0047421946071595e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007128666666666667,
+          "coefficient": 3.1992975866951623e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00713875,
+          "coefficient": 4.149009582425126e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007150666666666667,
+          "coefficient": 1.0826188898690823e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007158,
+          "coefficient": 3.624634086689649e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007172666666666667,
+          "coefficient": 2.7732341536283516e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007180000000000001,
+          "coefficient": 2.0811141196665175e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007186875,
+          "coefficient": 2.5666837095336544e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007194666666666667,
+          "coefficient": 3.9163994630248195e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0072109374999999995,
+          "coefficient": 3.617601389937955e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007224,
+          "coefficient": 2.451806697564015e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0072313333333333335,
+          "coefficient": 1.281832039172526e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007238666666666667,
+          "coefficient": 1.986801732459226e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007246000000000001,
+          "coefficient": 1.4342323738196452e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007253333333333334,
+          "coefficient": 1.8940421906623852e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007260666666666667,
+          "coefficient": 1.485989595708331e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007268,
+          "coefficient": 1.5124019168484423e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007275333333333333,
+          "coefficient": 2.3852573900939818e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0072900000000000005,
+          "coefficient": 3.7044045552712472e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0073071874999999994,
+          "coefficient": 3.460608445549218e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007319333333333334,
+          "coefficient": 1.6107361164173704e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007326666666666667,
+          "coefficient": 8.991608468977404e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00733125,
+          "coefficient": 2.2874891992794938e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007341333333333333,
+          "coefficient": 6.20604725754596e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0073486666666666665,
+          "coefficient": 3.1573982452786695e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007363333333333334,
+          "coefficient": 1.8313093317790876e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007370666666666667,
+          "coefficient": 2.1746683016956828e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007385333333333334,
+          "coefficient": 2.705254087360341e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007392666666666667,
+          "coefficient": 5.675935303380132e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007403437499999999,
+          "coefficient": 3.301736995404761e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0074275,
+          "coefficient": 4.032995292073673e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0074515625,
+          "coefficient": 3.677103619399338e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007475625,
+          "coefficient": 3.4310799276036547e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007499687499999999,
+          "coefficient": 3.473045190264962e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00752375,
+          "coefficient": 3.4217265303982233e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0075478125,
+          "coefficient": 3.133152721409748e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007571875,
+          "coefficient": 3.010398376536231e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007595937499999999,
+          "coefficient": 2.98239495595465e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00762,
+          "coefficient": 2.9995195563698324e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0076440625,
+          "coefficient": 2.7927787000597306e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007668125,
+          "coefficient": 2.580580440182053e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0076921875,
+          "coefficient": 2.400869264066177e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00771625,
+          "coefficient": 2.2364846925664516e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0077403125,
+          "coefficient": 2.0708120968898115e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007764375,
+          "coefficient": 1.8879725051077175e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0077884375,
+          "coefficient": 1.657469702774787e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0078125,
+          "coefficient": 1.536055192080383e-06
+        },
+        {
+          "kind": "real",
+          "point": 0.10400000000000001,
+          "coefficient": 0.008720028231188975
+        }
+      ],
+      "sampled_pricing_min": -7.980105465321685e-11
+    },
+    {
+      "v": 0.9,
+      "mu": 0.11593124257495831,
+      "success": true,
+      "base_M": -0.006458295926220214,
+      "objective_bound_sampled": 0.00884009388892692,
+      "maximum_M_sampled": 0.0023817979627067058,
+      "dual": [
+        {
+          "kind": "primary_curvature",
+          "point": 0.005358125,
+          "coefficient": 0.00020605885131708552
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.005695,
+          "coefficient": 1.0721838780578391e-05
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0057190625,
+          "coefficient": 3.0281559302352936e-05
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0057912499999999995,
+          "coefficient": 6.644178315202615e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.005815312499999999,
+          "coefficient": 6.749503303173054e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.005839375,
+          "coefficient": 4.25307320204795e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0058634375,
+          "coefficient": 1.3609060678667327e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0058875,
+          "coefficient": 8.719887649171156e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0059115625,
+          "coefficient": 7.028175095858143e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.005935625,
+          "coefficient": 5.928932586560424e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0059596875,
+          "coefficient": 4.727428506896691e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0059837499999999995,
+          "coefficient": 4.653875988937325e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006007812499999999,
+          "coefficient": 3.751048441094884e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006031875,
+          "coefficient": 3.590942381991656e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0060559375,
+          "coefficient": 3.391867537591264e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00608,
+          "coefficient": 2.936960098066411e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0061040625,
+          "coefficient": 2.8656941781989963e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006128125,
+          "coefficient": 2.9926930078723163e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0061521875,
+          "coefficient": 2.9013529751603636e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0061762499999999994,
+          "coefficient": 2.6534116495683563e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0062003125,
+          "coefficient": 2.5165318070905673e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006224375,
+          "coefficient": 2.472782934144835e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0062484375000000005,
+          "coefficient": 2.5286729111021045e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0062725,
+          "coefficient": 2.7412971969174006e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0062965625,
+          "coefficient": 2.2856372725302086e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006307333333333333,
+          "coefficient": 1.7524787989719884e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006314666666666666,
+          "coefficient": 1.160114466406091e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006320625,
+          "coefficient": 4.526485562617112e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006322,
+          "coefficient": 1.1390651930683749e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0063293333333333335,
+          "coefficient": 1.4329037320615886e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006336666666666667,
+          "coefficient": 1.5826473213587936e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0063446875,
+          "coefficient": 1.5127316353978254e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006351333333333333,
+          "coefficient": 1.3061782470603876e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006358666666666667,
+          "coefficient": 1.5702353476520644e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006366,
+          "coefficient": 1.1472662687226067e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006368749999999999,
+          "coefficient": 4.668102452186775e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006373333333333333,
+          "coefficient": 1.0799689587835542e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006380666666666666,
+          "coefficient": 1.7759917367196764e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0063880000000000004,
+          "coefficient": 5.707310669748233e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0063928125,
+          "coefficient": 1.7668445859039958e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006402666666666667,
+          "coefficient": 1.6179219336849735e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00641,
+          "coefficient": 1.1299447545611985e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006416875,
+          "coefficient": 1.2960812384140717e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006424666666666667,
+          "coefficient": 1.3089030926602482e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006432,
+          "coefficient": 1.1262910283867968e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006439333333333333,
+          "coefficient": 1.1282703001582494e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0064409375000000005,
+          "coefficient": 1.3090699358328596e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0064466666666666665,
+          "coefficient": 9.024901151458324e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006454,
+          "coefficient": 1.3793356346968784e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006465,
+          "coefficient": 1.5271756302106662e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006468666666666667,
+          "coefficient": 5.285040795989587e-09
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006476,
+          "coefficient": 1.1372513366423667e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006483333333333333,
+          "coefficient": 7.42942561969207e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0064890625,
+          "coefficient": 2.8563854214780218e-09
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006490666666666667,
+          "coefficient": 8.205824275969375e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006498,
+          "coefficient": 7.094115635252403e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0065053333333333335,
+          "coefficient": 7.125019249116348e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006513125,
+          "coefficient": 6.414797598096565e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00652,
+          "coefficient": 4.855467523219713e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006527333333333334,
+          "coefficient": 5.5561554868429564e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006534666666666667,
+          "coefficient": 3.601658052904629e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006542,
+          "coefficient": 4.4657937230352296e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006549333333333333,
+          "coefficient": 1.758672809898484e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006556666666666666,
+          "coefficient": 3.7863707590045755e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006586,
+          "coefficient": 1.7375785679041731e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006593333333333333,
+          "coefficient": 3.274698350248801e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006600666666666667,
+          "coefficient": 2.7741414242345025e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006608,
+          "coefficient": 3.098675916451585e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006615333333333333,
+          "coefficient": 2.6029584344844047e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0066226666666666665,
+          "coefficient": 3.6813533197004715e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0066334375000000004,
+          "coefficient": 4.381005683177624e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006637333333333334,
+          "coefficient": 3.559838706986846e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006644666666666667,
+          "coefficient": 3.814416232070695e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006652,
+          "coefficient": 1.6928409723937726e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0066575,
+          "coefficient": 3.383275959254055e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006666666666666667,
+          "coefficient": 3.283242396685979e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006674,
+          "coefficient": 2.7463961630648597e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006681333333333333,
+          "coefficient": 2.876195433389832e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0066886666666666665,
+          "coefficient": 2.9012539264753613e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0066960000000000006,
+          "coefficient": 2.7169285977533046e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006703333333333334,
+          "coefficient": 3.095495628336353e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006710666666666667,
+          "coefficient": 2.3397662580589376e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006718,
+          "coefficient": 3.735221436961307e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006725333333333333,
+          "coefficient": 5.200488687559456e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0067296874999999996,
+          "coefficient": 3.992554446571653e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00674,
+          "coefficient": 3.7090483903964974e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0067473333333333335,
+          "coefficient": 1.7961297138215815e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006753749999999999,
+          "coefficient": 3.362529781259562e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006762,
+          "coefficient": 2.6641914578450895e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006769333333333334,
+          "coefficient": 3.093472095388333e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0067778125,
+          "coefficient": 3.0141799948794865e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006784,
+          "coefficient": 1.9549589687436375e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006791333333333333,
+          "coefficient": 3.507139971207464e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006801875,
+          "coefficient": 4.275149427933097e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006813333333333334,
+          "coefficient": 3.951728909505031e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006820666666666667,
+          "coefficient": 1.1119077669951016e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0068259375,
+          "coefficient": 3.516530111012039e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006835333333333334,
+          "coefficient": 2.8043569537864127e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006842666666666667,
+          "coefficient": 3.058038236965295e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00685,
+          "coefficient": 1.920049429994818e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006857333333333333,
+          "coefficient": 3.659216773668116e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0068646666666666665,
+          "coefficient": 1.4940306787376436e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0068720000000000005,
+          "coefficient": 3.756928901776735e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006879333333333334,
+          "coefficient": 1.600398619031066e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006886666666666667,
+          "coefficient": 3.7174022220874883e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006898125,
+          "coefficient": 4.3185294429011305e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006908666666666667,
+          "coefficient": 2.491492106279806e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006916,
+          "coefficient": 3.672042216790915e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0069221874999999995,
+          "coefficient": 5.480221490124276e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006930666666666667,
+          "coefficient": 5.15077164946877e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006938,
+          "coefficient": 1.2899290053987646e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00694625,
+          "coefficient": 5.192426188110081e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00696,
+          "coefficient": 4.0483966122913176e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0069703125,
+          "coefficient": 3.3819355684460188e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006982,
+          "coefficient": 4.499055630244477e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0069893333333333335,
+          "coefficient": 3.2517971527858927e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006996666666666667,
+          "coefficient": 4.350617382942418e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007004,
+          "coefficient": 1.182870420033376e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007011333333333334,
+          "coefficient": 2.7549168436028785e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0070184374999999995,
+          "coefficient": 2.979157878023269e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007026,
+          "coefficient": 9.60633622623946e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007033333333333333,
+          "coefficient": 4.6005842549077604e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0070480000000000004,
+          "coefficient": 4.168580017242539e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007055333333333334,
+          "coefficient": 1.847376647838608e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0070665625,
+          "coefficient": 4.428727585993559e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007077333333333334,
+          "coefficient": 2.0788599845413026e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007084666666666667,
+          "coefficient": 2.977988522646702e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007092,
+          "coefficient": 1.8255703400954834e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007099333333333333,
+          "coefficient": 2.1146823149065326e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0071066666666666665,
+          "coefficient": 3.3625286558076644e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0071140000000000005,
+          "coefficient": 1.8689766234325465e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007121333333333334,
+          "coefficient": 4.775282632707744e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007128666666666667,
+          "coefficient": 3.8515238419345645e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00713875,
+          "coefficient": 4.947057809785214e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007150666666666667,
+          "coefficient": 1.291906722488372e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007158,
+          "coefficient": 4.31847117308896e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007172666666666667,
+          "coefficient": 3.303835584226952e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007180000000000001,
+          "coefficient": 2.4758858308091595e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007186875,
+          "coefficient": 3.0715832947272197e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007194666666666667,
+          "coefficient": 4.658849776610172e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0072109374999999995,
+          "coefficient": 4.301600938034366e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007224,
+          "coefficient": 2.9126149212860554e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0072313333333333335,
+          "coefficient": 1.5241439005961341e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007238666666666667,
+          "coefficient": 2.3574885599505404e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007246000000000001,
+          "coefficient": 1.7057316528442e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007253333333333334,
+          "coefficient": 2.2433790673225073e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007260666666666667,
+          "coefficient": 1.7683156337577156e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007268,
+          "coefficient": 1.7896713295805963e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007275333333333333,
+          "coefficient": 2.83020554858364e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0072900000000000005,
+          "coefficient": 4.38932754835667e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0073071874999999994,
+          "coefficient": 4.098526144184208e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007319333333333334,
+          "coefficient": 1.9051429588863498e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007326666666666667,
+          "coefficient": 1.066977011234104e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00733125,
+          "coefficient": 2.7034072610658735e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007341333333333333,
+          "coefficient": 7.353828028540847e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0073486666666666665,
+          "coefficient": 3.7317290938965735e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007363333333333334,
+          "coefficient": 2.164336806073671e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007370666666666667,
+          "coefficient": 2.5681167921976174e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007385333333333334,
+          "coefficient": 3.1936609920397004e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007392666666666667,
+          "coefficient": 6.698977334270162e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007403437499999999,
+          "coefficient": 3.894305370357601e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0074275,
+          "coefficient": 4.753060687987182e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0074515625,
+          "coefficient": 4.328460448032597e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007475625,
+          "coefficient": 4.035098568566316e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007499687499999999,
+          "coefficient": 4.080609306541791e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00752375,
+          "coefficient": 4.0157238899628114e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0075478125,
+          "coefficient": 3.673629042637779e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007571875,
+          "coefficient": 3.5264505175616747e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007595937499999999,
+          "coefficient": 3.490445727738911e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00762,
+          "coefficient": 3.507276985867421e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0076440625,
+          "coefficient": 3.2621202407522705e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007668125,
+          "coefficient": 3.0116023237350304e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0076921875,
+          "coefficient": 2.799400418766812e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00771625,
+          "coefficient": 2.605441377818091e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0077403125,
+          "coefficient": 2.410328786144494e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007764375,
+          "coefficient": 2.1955863979214095e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0077884375,
+          "coefficient": 1.9258483088155197e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0078125,
+          "coefficient": 1.7829055981069317e-06
+        },
+        {
+          "kind": "real",
+          "point": 0.1,
+          "coefficient": 0.007636774628312757
+        }
+      ],
+      "sampled_pricing_min": -1.8332002582610585e-12
+    },
+    {
+      "v": 0.905,
+      "mu": 0.1152413692122536,
+      "success": true,
+      "base_M": -0.00929267500016566,
+      "objective_bound_sampled": 0.010218846716333942,
+      "maximum_M_sampled": 0.0009261717161682826,
+      "dual": [
+        {
+          "kind": "primary_curvature",
+          "point": 0.005622812499999999,
+          "coefficient": 2.4716466620626045e-05
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.005646875,
+          "coefficient": 5.009970030155548e-05
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0057912499999999995,
+          "coefficient": 1.2245559684257253e-05
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.005815312499999999,
+          "coefficient": 3.847352449811117e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.005839375,
+          "coefficient": 3.8468040429617816e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0058634375,
+          "coefficient": 1.193614938480372e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0058875,
+          "coefficient": 7.698270705958187e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0059115625,
+          "coefficient": 6.251085971080443e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.005935625,
+          "coefficient": 5.309238972896912e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0059596875,
+          "coefficient": 4.2729096797479143e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0059837499999999995,
+          "coefficient": 4.238457167393184e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006007812499999999,
+          "coefficient": 3.4461077825333297e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006031875,
+          "coefficient": 3.31648159489524e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0060559375,
+          "coefficient": 3.13867057919665e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00608,
+          "coefficient": 2.703623834957753e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0061040625,
+          "coefficient": 2.5961001968978016e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006128125,
+          "coefficient": 2.61796312753528e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0061521875,
+          "coefficient": 2.3094945696117177e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0061762499999999994,
+          "coefficient": 1.7854581625509923e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0062003125,
+          "coefficient": 1.1088795347041962e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0062484375000000005,
+          "coefficient": 1.8033689659072694e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0062725,
+          "coefficient": 1.9373811454815615e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0062965625,
+          "coefficient": 1.5949237866440608e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006307333333333333,
+          "coefficient": 1.2308447128740443e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006314666666666666,
+          "coefficient": 8.259618642534799e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006320625,
+          "coefficient": 3.1170832948781247e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006322,
+          "coefficient": 8.284213782182042e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0063293333333333335,
+          "coefficient": 1.0393237520981401e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006336666666666667,
+          "coefficient": 1.1688368279414524e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0063446875,
+          "coefficient": 1.134336774936886e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006351333333333333,
+          "coefficient": 9.991969668088518e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006358666666666667,
+          "coefficient": 1.2221945807339544e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006366,
+          "coefficient": 9.009233108901302e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006368749999999999,
+          "coefficient": 3.9979950699735454e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006373333333333333,
+          "coefficient": 8.571831886034253e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006380666666666666,
+          "coefficient": 1.499997672693908e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0063880000000000004,
+          "coefficient": 4.660912104108623e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0063928125,
+          "coefficient": 1.5605224801036916e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006402666666666667,
+          "coefficient": 1.452613794886224e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00641,
+          "coefficient": 1.107345243160967e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006417333333333333,
+          "coefficient": 1.2926346255316642e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006424666666666667,
+          "coefficient": 1.1804412645431886e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006432,
+          "coefficient": 1.3038371322175963e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006439333333333333,
+          "coefficient": 8.142977480338724e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0064409375000000005,
+          "coefficient": 5.441041613768265e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0064466666666666665,
+          "coefficient": 9.497617206249667e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006454,
+          "coefficient": 1.6718497277131184e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006465,
+          "coefficient": 1.9082283098850337e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006468666666666667,
+          "coefficient": 1.3669207688805642e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006476,
+          "coefficient": 1.5566145050302345e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006483333333333333,
+          "coefficient": 1.1425153937981175e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006490666666666667,
+          "coefficient": 1.3400084560009985e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006498,
+          "coefficient": 1.2340588366649674e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0065053333333333335,
+          "coefficient": 1.3074235411293092e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006512666666666667,
+          "coefficient": 1.2568362917301685e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00652,
+          "coefficient": 1.301085736335962e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006527333333333334,
+          "coefficient": 1.2803232273052418e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006534666666666667,
+          "coefficient": 1.0194591703561607e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0065371875,
+          "coefficient": 5.426040763870311e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006542,
+          "coefficient": 7.665030168736118e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006549333333333333,
+          "coefficient": 1.8566495630380314e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006556666666666666,
+          "coefficient": 1.4501239431386428e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006561249999999999,
+          "coefficient": 1.9238315267098567e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0065713333333333335,
+          "coefficient": 1.5432631794286235e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006578666666666667,
+          "coefficient": 1.0604521753573394e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0065853125,
+          "coefficient": 1.389338148032833e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006593333333333333,
+          "coefficient": 1.282044100326944e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006600666666666667,
+          "coefficient": 1.4407568499519563e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006609375,
+          "coefficient": 1.4000460329766456e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006615333333333333,
+          "coefficient": 8.96201767266824e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0066226666666666665,
+          "coefficient": 1.6798497050663417e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0066334375000000004,
+          "coefficient": 1.8885602835358068e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006637333333333334,
+          "coefficient": 1.865403162865537e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006644666666666667,
+          "coefficient": 1.6705458089944525e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006652,
+          "coefficient": 7.491330529627005e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0066575,
+          "coefficient": 1.4904473355670924e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006666666666666667,
+          "coefficient": 1.4488406498665812e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006674,
+          "coefficient": 1.212570172574554e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006681333333333333,
+          "coefficient": 1.2705186396900245e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0066886666666666665,
+          "coefficient": 1.2822449612028325e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0066960000000000006,
+          "coefficient": 1.201065455492624e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006703333333333334,
+          "coefficient": 1.3690326884842855e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006710666666666667,
+          "coefficient": 1.0346615124065501e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006718,
+          "coefficient": 1.6526246305781822e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006725333333333333,
+          "coefficient": 2.2932709530862559e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0067296874999999996,
+          "coefficient": 1.7667554121440017e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00674,
+          "coefficient": 1.6397640133541658e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0067473333333333335,
+          "coefficient": 7.949255677801439e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006753749999999999,
+          "coefficient": 1.485481115691919e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006762,
+          "coefficient": 1.1777061796858532e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006769333333333334,
+          "coefficient": 1.3653159588695352e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0067778125,
+          "coefficient": 1.330763047341517e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006784,
+          "coefficient": 8.61311546312304e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006791333333333333,
+          "coefficient": 1.5458560302189695e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006801875,
+          "coefficient": 1.8809835211255787e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006813333333333334,
+          "coefficient": 1.7363364840812485e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006820666666666667,
+          "coefficient": 4.873849712376388e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0068259375,
+          "coefficient": 1.5423447177782887e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006835333333333334,
+          "coefficient": 1.225568189755511e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006842666666666667,
+          "coefficient": 1.3398391050073064e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00685,
+          "coefficient": 8.31278716481021e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006857333333333333,
+          "coefficient": 1.6026441484033094e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0068646666666666665,
+          "coefficient": 6.382231066807185e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0068720000000000005,
+          "coefficient": 1.6413922763905006e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006879333333333334,
+          "coefficient": 6.830221116429299e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006886666666666667,
+          "coefficient": 1.6117859726825308e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006898125,
+          "coefficient": 1.8544545658566498e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006908666666666667,
+          "coefficient": 1.0754310161899054e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006916,
+          "coefficient": 1.5567933749599852e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0069221874999999995,
+          "coefficient": 2.47725953248305e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006930666666666667,
+          "coefficient": 2.17828433796289e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006938,
+          "coefficient": 6.23001870031326e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00694625,
+          "coefficient": 2.188142143987517e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00696,
+          "coefficient": 1.6982113221466645e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0069703125,
+          "coefficient": 1.4082892206683899e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006982,
+          "coefficient": 1.866297631831279e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0069893333333333335,
+          "coefficient": 1.2589587216671947e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006996666666666667,
+          "coefficient": 1.7962154288334998e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007004,
+          "coefficient": 4.698666244753485e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007011333333333334,
+          "coefficient": 1.1311655918325301e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0070184374999999995,
+          "coefficient": 1.191431111122983e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007026,
+          "coefficient": 3.958019502850261e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007033333333333333,
+          "coefficient": 1.8293301966489956e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0070480000000000004,
+          "coefficient": 1.6478377956330526e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007055333333333334,
+          "coefficient": 7.152858536520875e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0070665625,
+          "coefficient": 1.7200259231616357e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007077333333333334,
+          "coefficient": 7.796198140900384e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007084666666666667,
+          "coefficient": 1.1517326683296704e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007092,
+          "coefficient": 6.557399035500529e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007099333333333333,
+          "coefficient": 8.247900741850342e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0071066666666666665,
+          "coefficient": 1.1818670481790053e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0071140000000000005,
+          "coefficient": 1.416009186854452e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007121333333333334,
+          "coefficient": 1.6432322355413666e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007128666666666667,
+          "coefficient": 1.8864047967420812e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00713875,
+          "coefficient": 1.7018672712231239e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007150666666666667,
+          "coefficient": 4.632646828259235e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007158,
+          "coefficient": 1.4321608989933688e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007172666666666667,
+          "coefficient": 1.093308103721866e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007180000000000001,
+          "coefficient": 7.504412690176935e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007186875,
+          "coefficient": 1.321288534393625e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007194666666666667,
+          "coefficient": 1.3993166915333366e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0072109374999999995,
+          "coefficient": 1.243120183787984e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007224,
+          "coefficient": 8.076493133297556e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0072313333333333335,
+          "coefficient": 5.33395188693753e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007235,
+          "coefficient": 7.920072431411743e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007246000000000001,
+          "coefficient": 5.037166154785955e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007253333333333334,
+          "coefficient": 6.58025693717519e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.007268,
+          "coefficient": 9.596292049670272e-07
+        },
+        {
+          "kind": "vacuum_curvature",
+          "point": 0.14313395258456013,
+          "coefficient": 8.844273578665838e-07
+        },
+        {
+          "kind": "real",
+          "point": 0.095,
+          "coefficient": 0.009720823358091657
+        }
+      ],
+      "sampled_pricing_min": -2.5082158572331537e-12
+    },
+    {
+      "v": 0.91,
+      "mu": 0.11453956322062923,
+      "success": true,
+      "base_M": -0.012284447134176701,
+      "objective_bound_sampled": 0.00899733926869291,
+      "maximum_M_sampled": -0.0032871078654837915,
+      "dual": [
+        {
+          "kind": "primary_curvature",
+          "point": 0.0052859375,
+          "coefficient": 2.2481800269868612e-05
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0053100000000000005,
+          "coefficient": 0.00031255442248104043
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.005646875,
+          "coefficient": 4.54837952030955e-05
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0056709375,
+          "coefficient": 4.471363762810879e-05
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0057671875,
+          "coefficient": 2.851155027259742e-05
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0057912499999999995,
+          "coefficient": 2.8268997014263634e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.005815312499999999,
+          "coefficient": 7.635759042631043e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.005839375,
+          "coefficient": 3.941877439957623e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0058634375,
+          "coefficient": 8.878612895490113e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0059115625,
+          "coefficient": 6.321220205823335e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.005935625,
+          "coefficient": 2.1693686609379443e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0059596875,
+          "coefficient": 1.6686080509762614e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0059837499999999995,
+          "coefficient": 1.6229560332418438e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006007812499999999,
+          "coefficient": 1.3026351093846038e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006031875,
+          "coefficient": 1.2509316820714776e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0060559375,
+          "coefficient": 1.1940476081758845e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00608,
+          "coefficient": 1.0475774993534319e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0061040625,
+          "coefficient": 1.0399920661284278e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006128125,
+          "coefficient": 1.1097145159543628e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0061521875,
+          "coefficient": 1.111854106646996e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0061762499999999994,
+          "coefficient": 1.0497234632617761e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0062003125,
+          "coefficient": 1.033415338215941e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006224375,
+          "coefficient": 1.0603868350693504e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0062484375000000005,
+          "coefficient": 1.1389352427568413e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0062725,
+          "coefficient": 1.3031761011987917e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0062965625,
+          "coefficient": 1.140187778379395e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006307333333333333,
+          "coefficient": 8.935578338222804e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006314666666666666,
+          "coefficient": 6.047718426116714e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006320625,
+          "coefficient": 2.2539253941624529e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006322,
+          "coefficient": 6.108922132713381e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0063293333333333335,
+          "coefficient": 7.647398650538389e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006336666666666667,
+          "coefficient": 8.612917634514583e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0063446875,
+          "coefficient": 8.356966803323684e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006351333333333333,
+          "coefficient": 7.351800567734269e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006358666666666667,
+          "coefficient": 8.971083204580709e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006366,
+          "coefficient": 6.614782367313246e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006368749999999999,
+          "coefficient": 2.8767561537854164e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006373333333333333,
+          "coefficient": 6.28189901388131e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006380666666666666,
+          "coefficient": 1.0843707558396543e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0063880000000000004,
+          "coefficient": 3.393611739980388e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0063928125,
+          "coefficient": 1.1167563982728666e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006402666666666667,
+          "coefficient": 1.0329390820570845e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00641,
+          "coefficient": 7.785100778654775e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006417333333333333,
+          "coefficient": 9.029773213975809e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006424666666666667,
+          "coefficient": 8.139564976698652e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006432,
+          "coefficient": 8.917388601144798e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006439333333333333,
+          "coefficient": 5.508083632333016e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0064409375000000005,
+          "coefficient": 3.619467275402902e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0064466666666666665,
+          "coefficient": 6.370013407402963e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006454,
+          "coefficient": 1.0944034829224735e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006465,
+          "coefficient": 1.2347571262801006e-06
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006468666666666667,
+          "coefficient": 7.54537910700717e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006476,
+          "coefficient": 9.802879498253294e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006483333333333333,
+          "coefficient": 6.975251983777856e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006490666666666667,
+          "coefficient": 8.096468010021555e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006498,
+          "coefficient": 7.241262980105853e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0065053333333333335,
+          "coefficient": 7.554185964448438e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006512666666666667,
+          "coefficient": 6.468728285447791e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006513125,
+          "coefficient": 5.891064583707477e-08
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.00652,
+          "coefficient": 7.050078643192076e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006527333333333334,
+          "coefficient": 6.712891216573332e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006534666666666667,
+          "coefficient": 6.652932267427063e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006542,
+          "coefficient": 6.224989568842322e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006549333333333333,
+          "coefficient": 6.225316432231426e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006556666666666666,
+          "coefficient": 5.581315456742047e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006564,
+          "coefficient": 5.859599805820891e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.0065713333333333335,
+          "coefficient": 4.55732279332057e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006578666666666667,
+          "coefficient": 5.949243575312495e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006586,
+          "coefficient": 2.2581382105791773e-07
+        },
+        {
+          "kind": "primary_curvature",
+          "point": 0.006593333333333333,
+          "coefficient": 7.815155295515796e-07
+        },
+        {
+          "kind": "vacuum_curvature",
+          "point": 0.1461442694732361,
+          "coefficient": 7.76802556439214e-06
+        },
+        {
+          "kind": "vacuum_curvature",
+          "point": 0.1462442694732361,
+          "coefficient": 7.582955850895705e-07
+        },
+        {
+          "kind": "real",
+          "point": 0.09,
+          "coefficient": 0.007940295270488142
+        }
+      ],
+      "sampled_pricing_min": -1.3642420526593924e-12
+    }
+  ]
+}

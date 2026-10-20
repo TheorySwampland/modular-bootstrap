@@ -158,6 +158,14 @@ Let \(\mathcal F_K\) denote the strictly feasible pairs \((v,\nu)\) above, with 
 
 The infimum is unchanged if the measures are restricted to finite positive rational atomic measures, with their nearby exact vacuum roots. Inclusion gives one direction; the approximation theorem gives the other. This is an exact closure statement for this sufficient proof class. It is not a characterization of all modular-bootstrap functionals or a proof that the resulting variational infimum is the sharp spectral constant. The assumption \(B_->0\) is essential to the present approximation proof; measures approaching real shape roots require a separate limiting argument.
 
+The subsequent [universal real-dual certificate](measure-dual.md) proves that every strict candidate in this class has \(\mu(v)>\mu_{\rm real}=0.11491034167269644588\ldots\), independently of the compact shape rectangle. At the reflected point, stationarity gives the exact identity
+
+\[
+P_\nu(1-v)=\frac{2-3v+\pi^2/[2K(v)^2]-72vN}{1-v}.
+\]
+
+Thus \(N>0\) and real positivity force \(v<v_{\rm real}\), where \(3v_{\rm real}-2=\pi^2/[2K(v_{\rm real})^2]\). This is a floor for the stated sufficient proof class, not a spectral lower bound. It leaves the established upper bound unchanged. The companion [angular potential note](measure-dual-potential.md) supplies a continuous circle-dual ansatz and its verification conditions without an optimality claim.
+
 ## Finite-dual obstruction
 
 Continuous shape optimization has a singularity that is invisible in a fixed dictionary. Let \(y_0=(r_0,x_0)\) be an interior angular point, with nonreal nome argument \(q_0\), and suppose
