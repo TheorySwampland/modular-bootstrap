@@ -62,7 +62,7 @@ $$
 
 All polynomial exponents and constants are uniform in $m$, every used integer spin, and $a$; they may depend on the fixed $L$. A separate fixed derivative version is given below. The present growing theorem keeps the Bessel seed order $\nu=32$ unchanged.
 
-The complete inverse-energy upper bound remains unproved. The construction removes a growing genuine family of dangerous projections while retaining the exact arithmetic reduction; the remaining positive Schur and threshold terms are displayed below.
+The subsequent [lower-window obstruction](window-family-obstruction.md) proves that this explicit transport nevertheless fails the actual inverse-energy cap: its root-energy rate is at least $8.322115084238\ldots$, above $4\pi\sqrt\beta=7.539822368615\ldots$. The same obstruction applies to the fixed derivative alternative below. The exact cancellation and box theorems remain valid; the positive Schur formula records where the surviving energy lies.
 
 ## Shifted genuine window
 
@@ -393,7 +393,7 @@ $$
 
 This is the general-field Schur formula, which remains valid for the atomic source (3). The special density formula must not be substituted for it.
 
-There is a concrete bulk rate to target in a subsequent complementary inverse estimate. The transport bounds above give
+The following bulk estimate identifies the proposed complementary inverse condition that is now ruled out. The transport bounds above give
 
 $$
  \|\nu\|_{\rm TV}+\|r\|_{L^2(d\omega)}
@@ -431,6 +431,6 @@ $$
  \tag{35}
 $$
 
-Condition (35) is not established. It states explicitly how much complementary inverse control would suffice for the bulk energy of this constructed source. A source-specific quadratic estimate can be weaker than this uniform operator condition. The fixed threshold square in (32) also still needs control.
+Condition (35) is false for this family. The [complementary-operator obstruction](window-family-obstruction.md) proves that the inverse norm on the left has lower rate at least $4.523893421169\ldots$. A source-specific quadratic estimate can in general be weaker than a uniform operator condition, but the same note separately proves that this particular source already exceeds the required bulk energy cap. The threshold square in (32) cannot cancel that positive bulk term.
 
-Equations (5)–(6) give exact additional information about this particular $r$: it is globally orthogonal to a logarithmically growing family of genuine compressed windows, and this follows from the stronger rowwise identities for the source against $q_m$. No separate rowwise orthogonality of $r$ to $G_m$ is asserted, because $R$ couples the rows. These identities do not imply $d=0$, do not identify a spectral complement on which $A^{-1}$ has a smaller exponential norm, and do not bound the last square in (32). Quantitative approximation of the full dangerous subspace by this family, or a complementary inverse estimate, is still required to prove the sufficient root-energy rate $4\pi\sqrt\beta$. The present construction supplies an explicit growing family, its controlled target Gram, and ordinary moment cancellation; it does not claim an improved spectral gap yet.
+Equations (5)–(6) give exact additional information about this particular $r$: it is globally orthogonal to a logarithmically growing family of genuine compressed windows, and this follows from the stronger rowwise identities for the source against $q_m$. No separate rowwise orthogonality of $r$ to $G_m$ is asserted, because $R$ couples the rows. These identities do not imply $d=0$, do not identify a spectral complement on which $A^{-1}$ has a smaller exponential norm, and do not bound the last square in (32). The lower-window obstruction shows that the present pointwise envelope misses every fixed smaller macroscopic window scale, preserving the original bulk lower rate. The explicit growing family, controlled target Gram, and ordinary moment cancellation are valid construction results; improving the gap requires a different compensator or a different sufficient criterion.

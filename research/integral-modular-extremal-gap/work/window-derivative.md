@@ -40,6 +40,8 @@ The fixed seed order imposes a real obstruction to taking $M$ proportional to $a
 
 The [augmented growing-window construction](window-energy.md) adds ordinary moments to this fixed derivative family without exponential loss. It also obtains an explicit growing family by using shifted windows $B_0+m$, $m\le\lfloor\log(a)/100\rfloor$, on the same compression domain, so the endpoint derivative obstruction does not apply to that family.
 
+The later [lower-window obstruction](window-family-obstruction.md) rejects the actual energy of these fixed derivative transports and the growing shifted transport. Their cancellation identities and box slack remain valid; their shared pointwise envelope leaves a slightly smaller macroscopic window uncancelled.
+
 ## Exact parameter derivative
 
 Use the notation of the [explicit-window proof](../../modular-bootstrap-kappa-bound/output/inverse-rate.md):
