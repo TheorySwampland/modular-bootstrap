@@ -1845,3 +1845,168 @@ The smaller \(q\) requires a new amplitude estimate. Splitting off \(8\) units o
 The new proof does not locate the negative primary, decide the reflected point-primary sign, or exclude other fixed laws, charge-dependent multipliers, or growing degree. It does close the entire fixed-polynomial continuation of this specified law in the threshold range relevant to improving the physical upper bound. The bracket for \(\gamma_{\mathbb Z}\) remains unchanged.
 
 Only the two new proofs and their explicit scalar comparisons were checked in this continuation. Root read both proofs for integration and reused the worker's successful formatting and local-link check. The added result and log passages passed delimiter, local-link, and whitespace checks. No earlier certificate was replayed. These analytic deductions await separate independent review.
+
+## 2026-10-20: growing macroscopic Gram and a complete spectral reduction
+
+The [macroscopic grid theorem](macroscopic-window-gram.md) controls the actual energy Gram of a growing family of genuine windows. On a fixed compact scale interval inside $(0,\beta)$, choose the grid through the boundary frequency $s=\sqrt{\gamma/(\beta-\gamma)}$, with $s_j=j/N$, $N\to\infty$ and $N=o(a^{2/5})$. The normalized windows have Gram bounds
+
+\[
+ca^{-4}I\le G_a\le Ca^CI.
+\]
+
+The proof uses an observation interval of length $N$ in the boundary displacement, integer-spin samples with mesh $O(\sqrt{N/a})$, and the actual jump energy. The accumulated oscillatory approximation error is $O(N^{5/2}/a)$. Analytic continuation and polynomial endpoint observation transfer the boundary frame to the positive energy form. Combining this Gram with the accepted individual source estimates bounds the entire grid span over $\gamma\in[.15,.3006]$ by root-energy rate $7.536$, below $4\pi\sqrt{.36}$. The grid does not cover arbitrary continuum combinations, coalescing scale derivatives, or the remaining macroscopic interval.
+
+The [modulus barrier](radial-modulus-barrier.md) explains why a mere contour change cannot extend the existing reference-root estimate to the endpoint. Every separating contour meets a point where its $\beta$ majorant is at least $7.9481197776$. A uniform comparison then gives majorant at least $7.5753409827$ throughout $\gamma\in[.358,.36]$, above the required cap. At the endpoint the true residual is exactly zero, so this is a barrier to that majorant and not an actual source lower bound.
+
+The [complete boundary frame](full-boundary-frame.md) supplies an exact Volterra factorization of the full positive form using the screened kernel and measure $db/b$. Applying its inverse triangular factor to any ordinary boundary packet basis gives a complete energy basis. The separately even Fourier-odd Schwartz traces with zero origin value are dense in the band Hilbert space; the scalar distribution requires a subtraction at zero. Completeness by itself does not estimate the screened kernel.
+
+A finite-rank approximation gives a more useful reduction. The arithmetic matrix and scalar square-root coordinate are retained exactly, while output-energy Taylor degree $O(B)$ approximates the cosine part with Hilbert–Schmidt error below $1/4$ and rank $O(B^2)$. Thus, for $B=\beta a$,
+
+\[
+\operatorname{rank}\Pi_a=O(a^2),
+\qquad
+\Pi_a=\mathbf1_{(0,e^{-a}]}(P_{\Omega_{\beta a}}).
+\]
+
+For the actual transported source $h_a$, the complementary inverse root-energy rate is at most $4\pi\sqrt{.28}+1/2<4\pi\sqrt{.36}$. Only the projection onto this small-eigenvalue block remains to be bounded. No identification with the controlled window grid or radial-angular span is asserted. Compactness also prevents a complete uniformly stable Hilbert frame from having uniformly tiny relative energy.
+
+The [angular bandwidth calculation](angular-source-bandwidth.md) retains the exact MWK null factors and integer-spin sum. Uniformly for $x$ in positive compact intervals and $m\le T\sqrt a$,
+
+\[
+C_{a,m}(x)=(-1)^m
+\left[\exp\left(-\frac{2m^2}{\pi a\sqrt x}\right)+O_T(a^{-1})\right].
+\]
+
+The raw source therefore has angular scale $\sqrt a$. The earlier $a^\eta$, $\eta<1/4$, family cannot be treated as exhausting that source. This does not determine the compensated source or its small-spectral-block projection.
+
+## 2026-10-20: exact physical sampling of every energy response
+
+The [complete response interpolation](response-interpolation.md) extends the exact residue mechanism to every actual kernel response. Write $R=Q+12g\otimes g$ and $\psi_{J,f}=(Qf)_J$. Its entire growth has critical Bessel type $4\pi\sqrt B$ but only a linear polynomial prefactor. On the established Bessel circles, $\psi_{J,f}/v_B=O(R^{-61/2})$. The outer Cauchy integral vanishes, giving an exact real-zero expansion with no entire remainder.
+
+Finite exceptional principal parts remain, including a possible origin pole on nonzero-spin rows. Regularized sample kernels give arbitrary fixed polynomial tail decay. If the source annihilates the finite reproduced coordinates, the complete response identity is
+
+\[
+\int Rf\,d\nu
+=\sum_{J,n}c_{J,n}(Rf)_J(E_n)
++12M(f)\left[\int\sqrt E\,d\nu_0-\sum_n c_{0,n}\sqrt{E_n}\right].
+\]
+
+The scalar deficit includes the sample term; matching the ordinary square-root moment alone would not remove it. The current compensator is not asserted to annihilate these coordinates.
+
+For every physical sample beyond the shaped boundary, extending the input by zero to the larger band whose boundary passes through that sample gives only polynomial energy cost. The first real zeros on nonscalar rows can still lie inside the shaped boundary and retain the directional exponential factor. A weighted absolute sum of the signed sample coefficients therefore supplies an inverse-free sufficient bound covering every mode, once the finite and scalar coordinates vanish. Neither that sum nor a stronger correlated sample estimate is proved at the required rate. General physical sample values cannot be chosen independently.
+
+## 2026-10-20: weighted all-cell collapse without finite total variance
+
+The [weighted collapse theorem](weighted-cell-collapse.md) replaces total variance by the exact Peano action of the original ordered unit cells. For each cell,
+
+\[
+P_i(x)=\int(E-x)_+\,d\mu_i(E)-(m_i-x)_+\ge0,
+\qquad
+\sum_iP_i(x)\le x(2\lfloor x\rfloor+1).
+\]
+
+The derivative envelopes in the anisotropic trace norm decay exponentially above the proportional gap, so the weighted sums $B_k=\sum_i\int P_i\ell_k$ are finite even if ordinary total variance is infinite. The exact collapse-force kernel integrates to $P_i$ in collapse time. Its force and Lipschitz coefficient are consequently integrable; finite force at the initial instant is unnecessary.
+
+With the actual centroid right-inverse norm at most $\sqrt K$, the sufficient conditions are $r=2\sqrt K B_2\le1$ and $\sqrt K(D_3+s_*^2L_2^*r)<1/2$. The resulting absolutely continuous path preserves every crossing identity, positivity, integer spin, the canonical vacuum and the gap lower bound, and ends in unit atoms. A time change bounds every actual finite Schur velocity by the same $16KB_2^2$ squared cost.
+
+Local curvature also improves the endpoint theorem for bounded-CDF rounding. If $K\le e^{kA+o(A)}$, both constructions allow
+
+\[
+k<2\pi\theta\sqrt{2\kappa},
+\qquad
+\kappa<\frac{1+2\sqrt2}{8}\theta^2
+\]
+
+after inserting the accepted shaped observation exponent. A condition on actual mass in finitely many separated subintervals of each shaped macrocell supplies the centroid frame using complete original unit cells; it needs neither a continuous density nor finite total variance. That mass condition remains unproved for an arbitrary real modular input. The known near-edge corridors do not alone supply full-angular motion capacity.
+
+## 2026-10-20: quantitative negative budget and full-spin cap
+
+The [thermal excursion theorem](thermal-excursion.md) uses a cubic odd thermal weight whose sign changes exactly at the desired shifted gap. For the complete coherent density change, including the inverse and direct anchor, its exterior integral is the negative of the deleted-prefix budget plus any nonnegative inserted-atom budget. The deleted budget has rate $4\pi\sqrt\kappa-2\pi\kappa$, while the available weighted canonical reserve has rate $2\pi$. Hence the actual relative negative excursion is at least
+
+\[
+\exp[-2\pi(1-\sqrt\kappa)^2a+o(a)].
+\]
+
+At $\kappa=.15$ the exponent is $-2.3587286921$. This is still exponentially smaller than reserve exhaustion. Under putative final positivity, nearly all of the forced minimum weighted decrease lies in any fixed enlargement of $(u-1)^2+(v-1)^2\le2(1-\sqrt\kappa)^2$, where $u=\sqrt{(E+J)/a}$ and $v=\sqrt{(E-J)/a}$. In particular it cannot all be postponed above $(2-\sqrt\kappa)^2a$.
+
+The same identity gives an exact complete-field squared-norm criterion involving a one-sided positive-response bound. A source-energy lower bound is insufficient unless it transfers to that actual exterior norm. The [complete density cap](complete-density-cap.md) provides the general thermal comparison:
+
+\[
+\tau_{\rm spin}(\lambda,\xi)=
+\begin{cases}
+2\pi\sqrt{(1+\lambda)^2-\xi^2},
+&\sqrt{\lambda^2-\xi^2}\le1,\\
+2\pi(\sqrt{\lambda+\xi}+\sqrt{\lambda-\xi}),
+&\sqrt{\lambda^2-\xi^2}\ge1.
+\end{cases}
+\]
+
+A peak of the actual complete numerator exceeding this exponent forces a quantitative negative excursion elsewhere. Finite-band analyticity converts peaks to local mass with polynomial loss; parity symmetrization and a signed row inequality cover non-parity-symmetric inputs. At $\lambda=.15,\xi=0$, the cap exceeds the canonical reserve rate by $2.3587286921$. An unsigned peak only at reserve scale therefore does not prove negativity. Using this general cap in the squared-norm criterion supplies no stronger conclusion; that criterion needs a better one-sided actual-response estimate.
+
+## 2026-10-20: a complete-vacuum Fourier projection
+
+After the fixed signed-law obstruction, the upper route explored a different polynomial architecture. The [vacuum-null projection](vacuum-null-projection.md) starts with
+
+\[
+Q_R(u)=(b-u)[(u+A)(u+A-\delta)(u+A-2\delta)]^2
+v_N(u)^{\mathsf T}Rv_N(u),
+\qquad R\succeq0,
+\]
+
+where $A=2\pi a$ and $\delta=2\pi$. Then $P_R=TQ_R-Q_R$ is exactly Fourier odd, and all three direct vacuum evaluations of $Q_R$ vanish. Imaginary Hankel evaluation expresses the complete vacuum as $\operatorname{tr}[(bM_0-M_1)R]$, with a strictly positive weight given by the second finite difference of $I_0$. Its entries are finite Laguerre sums. The lowest generalized eigenvector is a positive-vacuum candidate when $b$ exceeds the lowest Rayleigh value.
+
+The actual whole-primary condition $P_R(u)\ge0$ on $u\ge b$ has an exact sum-of-squares formulation with matrices of size $N+4$. The stronger sufficient condition $TQ_R\ge0$ on that halfline is optional. Requiring $TQ_R\ge0$ on the entire positive axis is impossible: evaluation back at $-A$ would integrate a nonzero nonnegative function against a strictly positive $I_0$ kernel, contradicting the prescribed zero. The natural entrywise-positive Laguerre-product cone is likewise empty for every nonzero positive semidefinite mixture; its top Jacobi coefficient conflicts with the positive vector of Laguerre evaluations at $-A$.
+
+A new finite diagnostic at $a=10$, $N=20$, $b=.4A$ gave Rayleigh ratios approximately $.271894416195$ and $.378535856119$ for the first two states. This verifies only the numerical vacuum direction. A restricted sampled diagonal-mixture problem returned numerical infeasibility. The follow-up constructed the full $21$-by-$21$ sampled polynomial matrix at 200 decimal digits, but the floating-point `CLARABEL` solve failed and returned no candidate. Neither computation certifies feasibility or infeasibility on the complete halfline. No wider scan or old certificate replay followed. The simultaneous primary sign, including its large-charge behavior, remains the substantive open requirement.
+
+## 2026-10-20: positive angular capacity and a bounded low scalar defect
+
+The [Narain capacity theorem](narain-capacity.md) proves the original-gap linear modulus on all scalar-blind physical crossing tests. Average the positive one-boson theta measure over a smooth compact radius interval with $R_0^2/2>g$. Every nonzero-spin state then lies above the prescribed gap. The average splits as $\Theta=H+\kappa$, where $H$ is an absolutely continuous measure on the original exterior, dominated by $C\omega_A$, and $\kappa$ is a finite positive scalar measure below $g$ retaining the exact unit threshold atom.
+
+The radius change of variables gives numerator at most $C_\chi d(|J|)$ on a nonzero-spin row, including the integrable physical edge. Its scalar numerator grows only polynomially. Each row has a positive observation interval, so analytic propagation from that interval controls the compact negative band of the accepted signed canonical representative. In the notation of the note,
+
+\[
+L(f)\le C\mathcal N_A(f)^{1-\alpha}
+\left(\int |f|\,dH\right)^\alpha,
+\qquad
+\int |f|\,dH\le\int|f_0|\,d\kappa+C\varepsilon(f).
+\]
+
+When the canonical budget is negative, $\mathcal N_A(f)\le2L(f)+2\varepsilon(f)$. This turns the Hölder observation into a linear estimate
+
+\[
+b_A(f)\ge-M\left[\int f_-\,d\omega_A+\int|f_0|\,d\kappa\right].
+\]
+
+The second term vanishes on the whole scalar-blind subspace. Applying the same argument after subtracting any fixed reserve $r\omega_A$, $0<r<1$, and using product weak-* separation gives an exact full-space signed solution
+
+\[
+r\omega_A\le\eta_r\le(r+M_r)\omega_A,
+\qquad
+|\rho_r|\le M_r\kappa_r,
+\qquad
+\int f\,d(\eta_r+\rho_r)=b_A(f).
+\]
+
+Only $\rho_r$ can be signed, and it lies entirely on the scalar band $[0,g)$. Its possible threshold atom is included. The exterior measure $\eta_r$ alone solves all scalar-blind equations. Nearly nonnegative bad tests normalized on the negative band satisfy the stronger signed observation $\kappa(f_0)\le-c<0$ and have a quantitative nonzero trace on every fixed scalar interval. Thus full capacity's remaining obstruction is a concrete negative low-scalar budget.
+
+The note also proves full positive canonical absolute continuity after an uncontrolled gap decrease. Fill the missing finite band with ordinary $dE$, including the scalar row, and let the allowed gap decrease to zero. Failed capacity at every gap would give a bounded analytic limit nonnegative on the entire physical cone. The uncorrected scalar completion proves $|f(z,0)-f(0,0)|\le Cz\mathcal N_A(f)$, preserving positivity at the threshold. A uniform exponentially summable theta-lattice bound passes the homogeneous identity to the limit; positive theta observation in every row forces that limit to vanish, contradicting its compact negative-band normalization.
+
+Hence some strictly positive smaller gap has a canonical positive absolutely continuous measure with a two-sided density reserve. Neither the gap nor the density constants have useful asymptotic control. This result does not preserve a proportional gap or establish integerization. Removing the bounded low-scalar defect at a useful gap is the next positive-capacity target.
+
+## 2026-10-20: twenty-first-batch continuation
+
+The physical bracket remains
+
+\[
+\frac{1.142351}{12}\le\gamma_{\mathbb Z}
+\le\gamma_{\mathbb R}<.11631756.
+\]
+
+The full inverse obstruction is concentrated in an $O(a^2)$-dimensional small-eigenvalue block. The growing macroscopic grid and the existing radial-angular span have controlled energy, but their relation to that block is unproved. Exact response interpolation provides a complete alternative through signed physical samples, finite poles and a scalar deficit. The reference-root modulus barrier identifies cancellation that any successful endpoint estimate must retain.
+
+Positive initialization at the original gap is now solved for every scalar-blind angular test and reduced in the full space to a bounded low scalar defect. Integerization has a weighted all-cell path without finite total variance, but still needs the actual input's quantitative full-angular motion frame. These statements have complementary scope; no implication between their unproved quantitative premises is claimed.
+
+For coherent original-base surgery, the forced negative budget and its finite macroscopic location are quantitative, while the full-spin cap explains why unsigned response size at reserve scale is insufficient. The upper route has a complete-vacuum polynomial generator and an exact whole-halfline positivity condition, with no feasible improved certificate. The sharp slope, a matching sequence and equality of integral and real slopes remain unresolved.
+
+Root read the new proofs for integration and the archived upper pilot producer and failure record. Existing worker checks were reused; root supplied missing delimiter and local-link checks for the new weighted-cell and Narain notes and checked the added summary passages. The archived upper solve was not rerun, and no previous numerical certificate or parameter scan was replayed. These analytic deductions await separate independent review.

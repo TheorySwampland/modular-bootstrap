@@ -1,0 +1,17 @@
+{
+  "status": "solver_error",
+  "provenance": "Archival transcription of the already observed exploratory run; this archive operation did not rerun the producer.",
+  "producer": "vacuum-null-projection-pilot.py",
+  "sha256": "b5c92b2cec5c42bafa8d7921efeeae66e06809181e53747017613e900730f90a",
+  "original_command": "uv run --with mpmath --with numpy --with cvxpy python /tmp/upper-null-fullgram-pilot.py",
+  "original_exit_code": 1,
+  "stdout": [
+    "polynomial matrix ready",
+    "grid matrix ready"
+  ],
+  "exception_type": "cvxpy.error.SolverError",
+  "exception_message": "Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.",
+  "failed_source_line": 49,
+  "candidate_returned": false,
+  "scope": "No feasible candidate, no rigorous infeasibility certificate, and no whole-halfline conclusion."
+}
