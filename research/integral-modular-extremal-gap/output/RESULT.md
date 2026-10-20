@@ -1,12 +1,12 @@
 # Research result
 
-The sharp constant $\gamma_{\mathbb Z}$ is not determined. The current unconditional bracket, using the source theorem and the accepted prior upper-bound argument, is
+The sharp constant $\gamma_{\mathbb Z}$ is not determined. The current bracket, using the accepted source theorem and the improved upper bound derived in this unit, is
 
 $$
-\boxed{\frac1{12}<\gamma_{\mathbb Z}\le\gamma_{\mathbb R}\le0.116837.}
+\boxed{\frac1{12}<\gamma_{\mathbb Z}\le\gamma_{\mathbb R}\le0.11683581.}
 $$
 
-No new exactly modular infinite spectrum or sharper universal upper bound has been obtained in this unit. The new deductions below concern how to approach the extremal problem and how much approximate crossing can fail to establish. Their derivations are recorded; they have not received a separate independent proof review.
+The upper bound improves the accepted $0.116837$ by $1.19\times10^{-6}$ and retains its published HMR kernel premise. An exact signed-vacuum completion also gives rational-to-integer transfer in a fixed small-gap interval, without improving the known lower slope. The new analytic deductions have recorded derivations and have not received a separate independent proof review.
 
 ## Baseline
 
@@ -24,6 +24,18 @@ $$
 $$
 
 under its P1–P4 analytic and integer-design premises; see the cited [reference assessment](../../modular-bootstrap-kappa-bound-2/input/reference-assessment.md). The number $0.142351$ is a feasible shifted-gap parameter under those premises, not a universal upper bound or the solution of this problem. The harmonic-envelope ceiling near $0.142356$ only limits that sufficient criterion.
+
+## Improved universal upper bound
+
+The [new exclusion theorem](../work/upper-improvement.md) proves that every admissible spectrum at every sufficiently large real charge satisfies
+
+$$
+\Delta_1<\frac{11683581}{10^8}c.
+$$
+
+New rational scales and contour parameters retain the accepted multiplier family. The [executed interval certificate](../work/upper-improvement.json), produced by [this script](../work/upper-improvement.py), checks the full rounded-strength boxes, primary and vacuum signs, endpoint-cycle margins, damping, and real-vacuum enclosure. The unchanged global angular, real-domain, Barnes, and swapping proofs apply after the changed scalar interfaces are checked. The proof includes the complete vacuum and all real primary dimensions, including the unbounded high-dimension region.
+
+Integrality is not needed for this exclusion, so it applies to $\gamma_{\mathbb R}$ as well. No effective charge threshold or matching construction is supplied. The improvement is a bound on the requested full class, not only on the sufficient range of the source construction.
 
 ## Exact criterion for a sparse-charge construction
 
@@ -48,7 +60,7 @@ Here $F$ is the reduced character sum and $\widehat V_a$ its reduced vacuum. The
 
 ## Growing derivative order
 
-The strongest new result is the [linear-order theorem](../work/linear-jet.md): at every sufficiently large real $a$, finite positive integer spectra with exact shifted gap $a/2$ satisfy every full two-variable S-crossing derivative of total order at most
+The [linear-order theorem](../work/linear-jet.md) shows that at every sufficiently large real $a$, finite positive integer spectra with exact shifted gap $a/2$ satisfy every full two-variable S-crossing derivative of total order at most
 
 $$
 N=\lfloor a/50\rfloor=\left\lfloor\frac{c-1}{600}\right\rfloor.
@@ -68,17 +80,39 @@ The earlier [Gaussian cubature theorem](../work/upper-bound.md) proves the weake
 
 The [reduced-Hecke normal form](../work/construction-route.md) rules out generating a new vacuum charge by a finite signed combination of reduced-function Hecke transforms of admissible seeds. The unique censored spin-$n$ vacuum signature forces cancellation separately at each seed charge and each Hecke index. The conclusion holds without positivity of the combining coefficients and covers finite compositions.
 
-The same note isolates a different possible mechanism: complete the prescribed signed vacuum source $V_{a+\delta}-MV_a$ with a positive integral remainder above the desired gap. Such a completion would turn a common-denominator rational spectrum into an integral one at shifted charge. The necessary exact inequality
+The same note identifies a different mechanism: complete the prescribed signed vacuum source $V_{a+\delta}-MV_a$ with a positive integral remainder above the desired gap. The necessary exact inequality
 
 $$
 M<e^{2\pi\delta}\frac{a+\delta+r}{a+r},
 \qquad r=\frac1{4\pi}+\frac2{e^{2\pi}-1},
 $$
 
-shows that negligible relative charge cost requires $\log M=o(a)$. A completion with the needed gap is not constructed. Nor is common-denominator rational approximation of arbitrary real modular spectra established.
+shows that negligible relative charge cost requires $\log M=o(a)$.
+
+The [signed-vacuum completion theorem](../work/vacuum-lift.md) now constructs this bridge for every fixed sufficiently small $\kappa>0$. For positive integers $M$ with $\log M=o(a)$, take
+
+$$
+\delta=\frac{\log(4M)}{\pi\sqrt{2\kappa}},\qquad A=a+\delta,\qquad B=\kappa A.
+$$
+
+At every sufficiently large real $a$, an exactly modular function has polar part $V_A-MV_a$, exactly one scalar at shifted energy $B$, and a positive integer locally finite remainder strictly above $B$. It is thermally summable at every positive temperature. The proof compares the two positive leading reference densities uniformly up to the spin edges and carries the signed source through the accepted infinite recursion; its additional cost is only $\log(1+M)=o(a)$ in the initialization estimates.
+
+Adding this function to $M$ times a rational admissible spectrum with common denominator $M$ cancels the old vacuum and gives one new vacuum. In the small-gap interval, a suitable choice of $B$ preserves the original gap at charge cost $o(a)$, hence preserves the leading slope. The bridge itself has a signed polar part and is not an admissible partition function before cancellation. The source already realizes integral spectra in this interval, so this closure result does not improve the lower bound. The gap-preserving completion at extremal slopes and common-denominator control for arbitrary real spectra remain unproved.
+
+## Exact smoothing and its remaining gap
+
+The [Lorentz smoothing theorem](../work/asymptotic-transfer.md) supplies an exactly modular positive operation on a full admissible spectrum. Averaging the energy maps
+
+$$
+E\longmapsto E\cosh(2t)\pm\sqrt{E^2-J^2}\sinh(2t)
+$$
+
+over bounded $|t|\le T$ preserves integer spin and uncensored primary support and loses at most a factor $e^{-2T}$ in the shifted gap. With positive gap and a density in $t$, it creates continuous positive spin-row measures. Modularity follows from the hyperbolic wave equation for the full reduced character sum, including its transformed vacuum.
+
+The vacuum becomes a compact signed polar measure. A canonical vacuum at charge $a+o(a)$ dominates its leading S-density outside a thin spin-edge region, but the desired correction has negative leading density at the edges. The smoothed primary reserve might compensate this; uniform edge control and convergent integerization have not been established. Thus smoothing is an exact modular operation, not a proof of $\gamma_{\mathbb Z}=\gamma_{\mathbb R}$.
 
 ## Remaining objective
 
 The required matching upper bound and exact spectral sequence remain missing. The integral-versus-real slope question is also unresolved. Finite data at increasing charge, relative residuals, and obstructions to one repair norm do not close either question.
 
-The constructive next target is an all-accuracy integral hierarchy in one bounded charge window at a slope above the existing lower baseline, or a positive completion theorem for the specified signed vacuum difference. On the upper side, improvement requires a functional that is positive over the complete uncensored spectrum and whose spectral interchange is justified; finite derivative feasibility must be respected. The [research log](../work/research-log.md) records the current batch and its continuation state.
+The constructive next target is a completion that preserves a higher input gap, either by using the actual smoothed spectrum to control spin edges or by extending the initial-cell estimates beyond the small-gap region. An all-accuracy integral hierarchy in one bounded charge window would also suffice for a new lower sequence. On the upper side, the current family now approaches its inherited damping limit; further scalar optimization gives diminishing returns, so a new multiplier or stronger global certificate is the useful target. The [research log](../work/research-log.md) records the current batch and its continuation state.

@@ -1,6 +1,6 @@
 # Reduced Hecke operation and vacuum charge lift
 
-This note records two deductions for the class in [the statement](../input/59-integral-modular-extremal-gap.md). A reduced-function Hecke operation preserves integer primary weights but cannot generate a new vacuum charge, even when finitely many signed operations are combined. A separate charge-lift condition would transfer a rational spectrum to an integer spectrum without changing its leading gap slope; an exact necessary charge cost is derived below. The lift is not constructed, so neither result improves the established lower bound or determines $\gamma_{\mathbb Z}$.
+This note records two deductions for the class in [the statement](../input/59-integral-modular-extremal-gap.md). A reduced-function Hecke operation preserves integer primary weights but cannot generate a new vacuum charge, even when finitely many signed operations are combined. A separate charge-lift condition would transfer a rational spectrum to an integer spectrum without changing its leading gap slope; an exact necessary charge cost is derived below. The subsequent [vacuum-lift theorem](vacuum-lift.md) constructs that lift within the source paper's established small-gap region. No lift covering the unknown extremal gap is proved, and these results do not improve the established lower bound or determine $\gamma_{\mathbb Z}$.
 
 The unit's [entry](../ENTRY.md), both input documents, and the targeted construction-failure and central-charge sections of the two preceding units were read on 2026-10-20. The positive homogeneous obstruction, product obstruction, permutation-orbifold obstruction, and standalone Hecke obstruction for the full partition function are inherited results, not new claims here. Their precise sources are [theta construction](../../modular-bootstrap-kappa-bound-2/work/new-construction/theta-obstruction.md), [product and cover](../../modular-bootstrap-kappa-bound-2/work/new-construction/product-cover-obstruction.md), and [central-charge rigidity](../../modular-bootstrap-kappa-bound-2/work/central-charge-rigidity/REPORT.md).
 
@@ -141,7 +141,7 @@ An asymptotic version is a possible route to the internal integrality question. 
 \tag{10}
 \]
 
-Both premises are unproved: arbitrary positive real modular spectra need not admit such common-denominator rational approximations, and no correction theorem supplying (8) at an improved proportional gap is available here. This is a sufficient construction target, not a claim that $\gamma_{\mathbb Z}=\gamma_{\mathbb R}$.
+Both premises remain unproved in the extremal regime: arbitrary positive real modular spectra need not admit such common-denominator rational approximations, and no correction theorem supplying (8) at an improved proportional gap is available. The subsequent [vacuum-lift theorem](vacuum-lift.md) establishes correction existence only in the source paper's small-gap region. This is a sufficient construction target, not a claim that $\gamma_{\mathbb Z}=\gamma_{\mathbb R}$.
 
 ## Necessary cost of the lift
 
@@ -187,4 +187,4 @@ If $\log M/a\to\lambda>0$ and $\delta/a$ stays bounded, (11) forces $\liminf\del
 
 Sparse central charges remove the need to interpolate an arbitrary real charge, but they do not rescue finite-character lattice constructions, product constructions, or the reduced-Hecke amplification tested here. The distinct remaining target exposed by this analysis is a completion of the signed source $V_{a+\delta}-MV_a$ with a positive integral remainder above a proportional gap. The negative old vacuum is essential: a separately modular positive homogeneous reservoir necessarily has a threshold atom and therefore destroys every positive shifted gap, as proved in the inherited theta analysis.
 
-The next substantive step for this route would be a construction or impossibility theorem for (8), with $\delta=o(a)$ and $B/a$ fixed. Optimizing only the finite Hecke coefficients cannot supply it. The results in this note have complete short derivations but have not received a separate independent review.
+The [vacuum-lift theorem](vacuum-lift.md) now supplies (8) for a nonempty fixed small-$\kappa$ interval, with $\delta=O(\log(2M))=o(a)$. The remaining construction target is to reach the unknown extremal shifted gap, beyond that sufficient interval. Optimizing only the finite Hecke coefficients cannot supply it. The results in this note have complete short derivations but have not received a separate independent review.
