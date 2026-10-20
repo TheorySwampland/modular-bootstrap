@@ -4,6 +4,8 @@ The source with the large integer gap multiplicity and canceled scalar branch re
 
 Consequently the actual modified source has rate below \(7.521824\) on the genuine growing angular span, including its projection into the small spectral block. This puts the scalar branch cancellation and the stronger angular estimate on one source. It does not bound the complementary inverse modes or the full screened collar.
 
+The subsequent [radial-window obstruction](radial-window-obstruction.md) proves that this fixed source nevertheless fails the complete inverse estimate: its actual inverse-norm lower rate is greater than \(7.88\), above the target cap. The controlled-direction results below remain valid; they do not extend to the full source norm.
+
 The [entry](../ENTRY.md) was read in full. The inputs are the exact module in [window block transport](window-block-transport.md), the fixed augmentation and integer choice in [scalar multiplicity cancellation](scalar-multiplicity-cancellation.md), the [sharper actual zero estimate](pade-szego-rate.md), and the source and Gram interfaces in [growing angular source](growing-angular-source.md) and [large angular Gram](large-angular-gram.md). No numerical certificate is rerun.
 
 ## Source and denominator
@@ -308,6 +310,8 @@ $$
 
 This is the same \(Q_{m,a}\), error, and endpoint as in (15)–(16). Substitute (26) for (15). The positive endpoint comparison (16) is unchanged, and the full multiplicity bound (4) still gives (17) with \(R_{\rm act}\) replacing \(R_{\rm Sz}\). Therefore (18), (21), (23), and (25) all hold with that replacement. The column replacement, low block, and complementary spectral rates in (20) and (24) are strictly smaller than the lower bound \(7.51716\), so none becomes the leading bound.
 
-In particular, the modified large-atom source has upper rate \(R_{\rm act}<7.519653\) on its growing angular span, its stated small-spectral projection and every shrinking radial neighborhood. This is an upper estimate only: the large atom can cancel the leading signed derivative contribution, so the exact-rate conclusion for the original unit-atom source is not transferred.
+In particular, the modified large-atom source has upper rate \(R_{\rm act}<7.519653\) on its growing angular span, its stated small-spectral projection and every shrinking radial neighborhood. This argument alone gives an upper estimate: its absolute multiplicity bound does not exclude cancellation in the signed derivative contribution. The subsequent comparison below settles that question.
 
 The [actual collar theorem](collar-conditioning.md) at \(C=.28a\) also inherits this improvement. Its interior subtraction has rate at most \(7.513492655368<7.51716\), and its genuine angular collar Gram is unchanged. Thus the entire stated growing angular collar span has modified-source quotient rate at most \(R_{\rm act}\). The uncontrolled collar complement and fixed radial intervals remain outside this corollary.
+
+The subsequent [full-spin multiplicity comparison](large-multiplicity-derivative.md) resolves the possible derivative cancellation left open by this corollary. It proves \(M\asymp a^{-1}e^{4\pi\sqrt\kappa a}\), while the full leading derivative source has order \(\sqrt a\) comparable spin rows. The scalar gap atom is only \(O(a^{-1/2})\) of that leading contribution. Hence the modified source's first derivative quotient has exact rate \(R_{\rm act}\), with the same eventual raw sign as the original source. The span and collar statements above remain upper bounds.

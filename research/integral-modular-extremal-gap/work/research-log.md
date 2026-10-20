@@ -2660,3 +2660,112 @@ The upper endpoint improves by $.00000136$ at the stated precision. The lower en
 The new actual coupled denominator potential supplies a concrete input to the signed radial problem, and its improved endpoint rate transfers to the modified source and growing collar family. The most direct remaining lower-side questions are the entire paired wave, the complementary collar contraction and the signed physical sample covariance. The diagonal sample norm and the present arbitrary-input reference bridge now have explicit quantitative obstructions. The annulus route must use more than two radial moments or a narrow scalar donor, while the capacity route must pay for signed scalar compensation.
 
 Root read each new derivation once for integration and reused the workers' targeted checks. The primary calculation's ambiguous folded-angle notation was corrected before its final integration; its record and producer were unchanged. The root added only the coupled-potential corollary for the modified module and the integrated summaries. Missing new-file delimiter, duplicate-tag, local-link and whitespace checks were supplied for the module, scalar obstruction, convex bridge and three shifted-sampling notes; the summary additions received a local-link check. No independent proof review or old certificate replay was commissioned. The new deductions await separate independent review.
+
+## 2026-10-21: scalar multiplicity and full-spin derivative
+
+The [large-multiplicity theorem](large-multiplicity-derivative.md) closes the possible derivative cancellation for the modified source. A bounded zero-count discrepancy gives a constant-prefactor comparison of the window product, and the common Legendre $n^{-1/2}$ prefactor cancels in the scalar residual ratio. The increasing endpoint phase then sharpens the selected integer multiplicity to
+
+$$
+M\asymp a^{-1}e^{4\pi\sqrt\kappa a}.
+$$
+
+The exact leading MWK density occupies order $\sqrt a$ comparable spin rows. The radial derivative residual has the same sign and weight on all of them, so the scalar atom is only $O(a^{-1/2})$ of the full positive derivative source. Physical intervals of lengths between one and two control the signed MWK remainder without discarding spin-edge singularities. The exact modified-source derivative rate is therefore $R_{\rm act}$, with $7.51716<R_{\rm act}<7.519653$. The existing growing-span upper estimates remain valid; no full inverse conclusion follows.
+
+## 2026-10-21: negative cost of a modular mean
+
+The [signed mean theorem](signed-mean-cost.md) uses the exact fundamental-domain width near $y=\sqrt3/2$ to force thermal variation of a homogeneous gap-$g$ measure with modular integral $I$. An actual radial crossing kernel, positive on the whole support, forces a fixed fraction of that variation into its negative part. Integrating the response envelope over all integer spin rows, including their singular edges, gives
+
+$$
+B_g^-\ge C_*|I|g^{3/2}e^{\pi\sqrt3 g}
+\qquad(g\ge1),
+$$
+
+with an explicit universal constant. The complete scalar correction has $I=\pi/(3\sqrt2)$, so even its one-sided full response norm must grow exponentially in $g$. The previous scalar-only lower bound was exponential in $\sqrt g$ and did not reveal this cost. A Cardy reserve can itself be exponentially large; its ability to pay remains open.
+
+The same note identifies a normalization issue in the capacity route. Adding $tH_g$ to the positive representation and $t$ to its scalar coefficient leaves the actual candidate and reserve unchanged. Raw $c/r$ therefore has no bound over all representations. An invariant deficit estimate, normalized selection, or separately constructed mean-zero correction is required.
+
+## 2026-10-21: actual input centroid capacity
+
+The [input-centroid note](input-centroid-capacity.md) proves a canonical obstruction to an assumed exponential mesh. A compact lexicographic degree-$k$ unit-weight selector has at most $k+2$ distinct nodes. The accepted construction therefore gives actual canonical integral endpoints with only $O(a+L)$ distinct energies in each fixed-row unit band. Planting one different atom through the accepted moment reserve and taking an irrational convex mixture produces a genuinely nonintegral canonical input with the same sparse support and a nonzero Jensen collapse source. Its actual centroids have polynomial holes.
+
+The result does not disprove a weighted observation frame. Multiplicity remains large, and the precise Peano lower bound across an input gap $(u,v)$ is $\tfrac12r(1-r)(v-u)^2$, retaining the fractional cumulative mass $r$. The note derives a larger full-angular analytic radius in the interior, of order $\min\{\rho,\sqrt{a\rho}\}$, and states explicit local polynomial Gram inequalities with a summable Taylor-error condition that suffice for the actual derivative frame. Those inequalities, the actual source cost and nonlinear correction remain the missing universal-input estimates.
+
+## 2026-10-21: signed scalar spectral window
+
+The [signed Mellin calculation](scalar-signed-mellin.md) retains the actual cut-cancelling multiplicity and every exterior sample. Complex-power interpolation gives the exact signed Mellin sum as a compact-source moment plus a negative-axis branch integral. The Legendre remainder is a positive Laplace transform, so its complex modulus is bounded by the residual at the real part of the argument. Contour rotation then controls the entire branch integral without growing-order moment estimates.
+
+For the actual sample measure, the safe rates are $6.65$ on $|r|\le a$ and $7.412$ on $|r|\le1.9a$, uniformly for Mellin real parts in $[0,1/2]$. The [normalized Eisenstein feature](low-eisenstein-sampling.md) is $E^{-ir}+K(r)E^{ir}$ with $|K(r)|=1$, retaining the full scalar rank correction. The actual inverse norm of the source truncated to either spectral window obeys the same rate. The latter window leaves margin greater than $.1278$ below the cap and uses all sample cross terms.
+
+The untruncated atomic Mellin transform has positive mean-square size. A global unweighted spectral $L^2$ bound is therefore unavailable; the physical high-frequency tail needs an estimate in the actual band dual norm. Nonscalar sample rows are another unresolved contribution.
+
+## 2026-10-21: modified source radial interval
+
+The [modified radial note](modified-radial-contour.md) transfers the existing absolute contour estimate to the fixed large-multiplicity source, with its actual dual-column transport and finite denominator augmentation. It proves uniform individual-window rate at most $7.536$ on $[.28,.3006]$. The projection surplus increases by at least $71$, so the old contour tail remains integrable; the Cardy-size atom fits its absolute endpoint envelope.
+
+The same note retains a complete Taylor remainder to prove rate at most $7.519654$ on $[\beta-\delta,\beta]$, with the explicit fixed $\delta=e^{-13000}/(320000\pi)>0$. The endpoint energy normalization is uniform by combining the existing fixed-compact and shrinking-neighborhood estimates. These are single-window results, not bounds for arbitrary combinations or the full inverse. The finite Schur exploration obtained no new source contraction and produced no redundant note.
+
+## 2026-10-21: exact integer-spin angular constraint
+
+The [angular moment note](angular-window-moment.md) separates the entire Hankel transform on a real interval where the compact window vanishes, then applies Fourier uniqueness. At the Fourier endpoint the integer-spin phase equals one. Exact cancellation of every tilted window therefore forces zero ordinary mass, zero parabolic-depth moment, and an explicit quadratic-depth/spin moment.
+
+For a nonzero actual scalar deficit on $(.15a,.18a)$, an angular donor at energy $.36a/1.36$ with spins up to $.1501853a$, and an upper positive scalar cell at $.30a$, the first two moments bound the donor and addition masses by the deficit mass. The zero-tilt window then has strict action gap $.68733682\ldots$, excluding exact continuum cancellation by this entire three-region class. No lower rate for the deficit is required. The theorem assumes compact support separated from the physical spin edge and exact cancellation; no stability estimate converts it into an inverse-energy lower bound. The full exterior and remote-anchor terms remain in the completion identity.
+
+## 2026-10-21: common angular capacity
+
+The [common angular reservoir](common-angular-reservoir.md) supplies one positive donor profile on a fixed energy slice whose moving spin saddle matches every relevant fixed cold tilt at leading exponential order. The reverse triangle inequality for two-dimensional Minkowski proper time proves the simultaneous action identity. The actual integer-row realization fits the known initializer's canonical reservoir with uniform margin at least $.44853540198$ for canonical scalar demand.
+
+For the worst known initializer-deficit envelope, the same profile retains margin $.09626411237-\eta$ and largest donor mass rate $6.34686241065+\eta$, below the inverse cap. Its Gaussian central limit matches the actual microscopic tilted windows with relative error $O(a^{-1})$; an exact zero-tilt normalization retains the Bessel prefactors and bounded energy profile. This does not reach the required relative exponential accuracy, whose canonical zero-tilt exponent is $.78229271562\ldots$. The exact angular moment obstruction remains compatible with these leading approximations.
+
+## 2026-10-21: actual failure of the Padé compensator
+
+The [turning coefficient](radial-turning-coefficient.md) now proves that the first unreproduced radial Taylor coefficient has a large complete-source exponent. Interlacing of actual Padé denominator zeros with actual spectral nodes gives uniform logarithmic integrability at the spectral edge. The edge potential extends there, and the edge Padé error has rate zero. The leading endpoint injection therefore retains only the edge transfer gain, approximately half of the source-side Padé-square gain.
+
+At order $K+2$, its complete coefficient has exact rate
+
+$$
+R_{\rm jet}
+=R_0-J_{\rm edge}-.0001\log(\beta-\kappa)>7.8849.
+$$
+
+The target-square contribution is smaller by at least $.71$ in exponent. The remaining polynomial and source-side Padé terms have rates below $7.522$. The endpoint source prefactor is determined by full-spin concentration, and its normalized logarithmic derivative tends to zero. The modified large atom is $O(a^{-1/2})$ of that leading integral. Fixed augmentation preserves the first pole and the orthogonality budget, so the same exact coefficient rate holds for both current sources.
+
+The [real-window theorem](radial-window-obstruction.md) uses an analytic Taylor truncation of degree $\lceil a\rceil$ with remainder rate below $4.46$. An endpoint Markov inequality bounds the coefficient by the polynomial's complete real-interval norm with exponent loss below $.003424$. Conversion to the actual window energy costs less than $.000013$, and the actual-source replacement error stays below $6.869$. Therefore, for both the original unit-atom module and the present large-integer-atom modification,
+
+$$
+\liminf_{a\to\infty}\frac1a\log
+\sup_{\beta-10^{-6}\le\gamma\le\beta}
+\frac{|\langle G_{\gamma,a},h_a\rangle|}
+{\sqrt{Q_{\beta a}(G_{\gamma,a})}}
+>7.88>7.53982236861\ldots .
+$$
+
+This is an actual inverse-norm obstruction, retaining the complete signed source and every Taylor cancellation. The maximizing scale can depend on charge. It rejects these compensators from the required full estimate, while preserving their earlier derivative, angular-span and extremely small fixed-neighborhood upper bounds. It does not reject optimization over other compensators, improve a universal gap bound, or alter the established integral lower construction.
+
+## 2026-10-21: full modular radial price
+
+The [interior sweep](radial-balayage-interface.md) preserves mass, complete stationary reward and every outer primary angular increment. Its inner-circle change is an explicit Green-kernel difference with no fixed favorable sign. The [exterior sweep](exterior-balayage.md) preserves all inner angular phases; its inward approximation gains the exact stationary jump $2\pi g(0)$. It retains an outer Green defect, and a central cut must be ordered after the radial choice to preserve the jump.
+
+The [full modular adjoint](full-modular-adjoint.md) gives a stronger necessary condition without asserting a favorable primal radial sweep. For $t\le1/20000$ and $.30\le m\le.32$, its exact analytic contraction is below $1/140$. The resulting positive price lies between $24/25$ and $26/25$ of the ideal price. A global cap proves interior pricing, and an exact modular inversion with a positive infinite-series estimate covers every nonreal root in $|w|\le1/2000$.
+
+The complete odd-theta background is retained in $c(t,m)$, yielding
+
+$$
+\kappa b+[\kappa-M(t,m)-48c(t,m)]N\le2c(t,m).
+$$
+
+The boundary Poisson contribution is integrated before its limit. A conditional exact primal-dual identity is also recorded. The mass-coefficient equation and a matching complete-background, all-radius feasible primal remain unproved; no numerical solve, parameter scan or certificate execution was performed. The physical upper bound stays $.11631552$.
+
+## 2026-10-21: twenty-fifth-batch continuation
+
+The physical bracket remains
+
+$$
+\boxed{\frac{1.142351}{12}\le\gamma_{\mathbb Z}
+\le\gamma_{\mathbb R}<.11631552.}
+$$
+
+The principal change in direction is the actual failure of the current Padé source, including its scalar-cut modification. Improving the estimate for that same source cannot close the desired inverse cap. A successor must suppress the spectral-edge turning injection, match the full dangerous response family by another mechanism, or optimize a different finite initialization.
+
+Other useful interfaces survive: the growing scalar Eisenstein window has a strict complete-form bound; the modular angular adjoint covers a full root disk; actual centroid capacity is reduced to weighted moment matrices; and the common angular reservoir has ample leading capacity but lacks exponential matching. Signed mean and exact angular-moment theorems identify costs that a new repair must retain.
+
+Root read each new derivation once for integration and reused the workers' minimal checks. Three missing mathematical plus signs in new displays were corrected during integration, without changing their intended formulas or constants. Root added the full-spin multiplicity theorem, successor status links, and the integrated result and log. New-note format and local-link checks were used; no independent proof review or old certificate replay was commissioned. The new analytic deductions await separate independent review.
