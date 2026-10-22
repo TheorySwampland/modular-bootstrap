@@ -2,7 +2,7 @@
 
 The complete odd theta field has the same radial Poisson comparison as its first factor. Its higher factors have alternating cut charges, but their sum remains positive throughout a fixed small-nome disk. This extends the positive contact measure of [complete-theta-contact.md](complete-theta-contact.md) from its reference circle to the entire primary interval \(0<r\le1/128\), including the reflected contour angles.
 
-The measure here remains the limiting uncut boundary measure. A physical exclusion still requires an admissible positive-width approximation with its stationary reward, the complete vacuum condition and the real-phase conditions. No new spectral upper bound is claimed.
+The measure here remains the limiting uncut boundary measure. The successor [physical theorem](complete-theta-physical.md) supplies an admissible positive-width approximation, its stationary reward, complete vacuum and real-phase conditions at a fixed strict point, giving $\gamma_{\mathbb R}<.11631457$. This note supplies its underlying radial comparison.
 
 The [entry](../ENTRY.md) was read in full. The proof extends the exact Green-kernel argument of [theta-background-field.md](theta-background-field.md). Only the new rational constants below were evaluated; no old numerical certificate was executed.
 

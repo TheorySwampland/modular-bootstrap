@@ -1,5 +1,7 @@
 # Full modular equilibrium
 
+The successor [complete theta physical theorem](complete-theta-physical.md) retains every odd background factor and improves the bound below to $\gamma_{\mathbb R}<.11631457$. The earlier fixed instance and its certificate remain valid.
+
 Date: 2026-10-21. Status: one fixed directed instance passes the full modular exclusion interface. Retaining the accepted HMR positive-kernel premise,
 \[
 \boxed{\gamma_{\mathbb Z}\le\gamma_{\mathbb R}

@@ -2,7 +2,7 @@
 
 Date: 2026-10-21. Status: the full modular adjoint has a unique mass-canceling parameter in a fixed narrow interval around the current construction. The derivative identity below also matches the complete-background contact primal to the continuous dual at the reference circle. This does not improve the physical bound or prove full radial and vacuum feasibility.
 
-The companion [complete-theta-radius.md](complete-theta-radius.md) now proves the limiting contact measure's complete primary damping on every required radius. Positive-width transfer with its stationary reward, the vacuum condition and the real-phase condition remain necessary.
+The companion [complete-theta-radius.md](complete-theta-radius.md) proves the limiting contact measure's complete primary damping on every required radius. The successor [physical theorem](complete-theta-physical.md) supplies positive-width transfer, its stationary reward, the vacuum condition and the real-phase condition at a fixed strict point. The [variation theorem](complete-contact-variation.md) proves the calibrated arc's unique maximal contact capacity with explicit quadratic loss.
 
 The [entry](../ENTRY.md) was reread. This note uses the established [full modular adjoint](full-modular-adjoint.md) and the new [complete theta contact](complete-theta-contact.md). It executes no numerical producer, scan, or earlier certificate.
 

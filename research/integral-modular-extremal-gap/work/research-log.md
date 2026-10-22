@@ -2799,3 +2799,62 @@ Owner requested continued work until the weekly quota reached about one percent,
 All four worker derivations were read once for integration, and their existing minimal checks were reused. Root added the collar localization and complete radial comparison, updated the result and continuation state, and checked only new formatting and links. The analytic deductions remain pending independent review. This batch closes with the two active research parents and their helpers finished; the remaining team is completed or interrupted, with no active computation reported.
 
 The most direct continuation on the upper side is the complete contact measure's physical transfer and scalar threshold. On the constructive side, the now-excluded two-degree Padé family should be replaced rather than estimated again. The actual small-spectral block and signed sample covariance give precise coordinates for designing its replacement; the input-centroid capacity and flexible angular-reservoir routes remain distinct alternatives.
+
+## 2026-10-22: complete theta physical realization
+
+Owner resumed the goal after the preceding quota pause. The entry was reread in full, and all seven research directions continued in one new batch.
+
+The [complete theta physical theorem](complete-theta-physical.md) closes the physical-transfer gap of the preceding contact construction. The full Fredholm problem is solved at the displaced radius itself, so inward displacement has no separate primary penalty. The [cut calculation](complete-theta-displacement.md) retains the exact integrated stationary Poisson reward, with error uniform as the root circle approaches contact. The [vacuum calculation](complete-theta-vacuum.md) keeps every odd theta factor, the total seam jump, the complete modular root map and the vacuum null combination.
+
+One fixed new instance, with $v=897187/10^6$, $m=7789/25000$, $\rho=1-10^{-8}$ and cut $10^{-24}$, passed all fifteen directed certificate conditions. The complete primary budget is below $1.999539366081$, the vacuum angular cost is below $1.660083547983$, and the infinite density error is below $2.157871\times10^{-13}$. Its [producer](complete-theta-physical-scalar.py) and [record](complete-theta-physical-scalar.json) are retained. No parameter scan, shape quadrature, angular grid or old certificate execution was used. Finite positive approximation, a nearby independent strength box, all primary ranges and fixed-charge swapping give
+
+$$
+\boxed{\frac{1.142351}{12}\le\gamma_{\mathbb Z}\le\gamma_{\mathbb R}
+\le .11631456918089351213084\ldots<.11631457.}
+$$
+
+Root's [contact variation](complete-contact-variation.md) proves exact differentiation of the complete equilibrium, including the moving support. Its contact capacity has derivative $-2qn'/(1-48n)^2$, with $n'>0$, and quadratic loss away from the unique calibrated arc. Root's [global shape adjoint](global-shape-adjoint.md) removes the earlier root-disk restriction: Rouché's theorem sends every sufficiently large complex shape to that disk, while the remaining compact shape region has a direct positive pricing surplus. The full primary dual therefore covers every nonreal shape in the stated mixture class and localizes near-saturating mass near the contact arc. This does not prove optimality over every physical functional or supply a matching spectral sequence.
+
+## 2026-10-22: full-box spectral capacity
+
+The [spectral initialization theorem](box-spectral-initialization.md) replaces the failed fixed-source estimate by synthesis in the entire compensation box. The actual finite eigenvector identity removes all small-eigenvalue denominators from the matching constraints. For the weighted target Gram $G$ and source vector $\mathbf t$, its Riesz cost $\mathcal K=\mathbf t^{\mathsf T}G^\dagger\mathbf t$ gives the least required box amplitude up to polynomial factors. A negative cost exponent would give complete inverse root-energy rate at most $7.149498306$, including the relative continuum error and integer multiplicity rounding. No estimate of that exponent is claimed.
+
+The same note gives an exact finite convex source optimization and its whole-box dual. Every optimal finite moment vector has a realization by at most $3.78a^2+O(a)$ switches, avoiding a grid that must resolve tiny eigenvalues. With the uniform inner and relative collar estimates, a strict finite cap is equivalent to a strict continuum cap for this box.
+
+The [weighted polynomial theorem](weighted-box-capacity.md) determines the related ordinary module $q_\beta p$ completely at the exponential level. Its threshold is $\lambda_*=.213700864123925\ldots$: smaller fixed degree rates have an exponentially small box realization on all source rows; larger rates have an explicit spin-one polynomial separator. A single 65-digit interval calculation with a binomial-series tail gives $.213700864123925<\lambda_*<.213700864123927$. Its [source](weighted-box-capacity-check.py) was preserved without rerunning it. The equality case and the connection to the actual dangerous spectral subspace remain open.
+
+## 2026-10-22: complete finite spectral window
+
+The [complete sampling theorem](complete-spectral-window.md) proves actual truncated inverse norm at most $e^{7.487a}$ on the spectral window $|r|,r_\ell\le2.4a$ for the new shifted raw transport. Every source spin, scalar scattering term, Eisenstein component and cusp component is retained. The imaginary-axis canonical product absorbs the growing interpolation factors and allows the exact quarter-turn rate $\pi|r|/2$. The [nonzero-spin argument](nonscalar-spectral-sampling.md) controls the physical branch cut and obtains polynomial coefficient bounds from positivity of the full energy, without importing unbounded cusp estimates.
+
+The [atomic scattering calculation](scattering-atomic-tail.md) proves that the full scalar scattering combination still has positive Gaussian mean square at each fixed charge. Its cross term tends to zero; a positive Sobolev weight restores integrability only by requiring a band-test norm not controlled by the physical energy. The full high-frequency physical dual tail remains the missing estimate. This result neither invokes the previously excluded actual-window source nor claims that the shifted raw source has small full inverse energy.
+
+## 2026-10-22: actual variance transport and signed packet
+
+The [variance transport](block-variance-transport.md) uses actual ordered input cells to preserve moments through degree two with arbitrarily small downward motion. Fixed-row Cardy growth permits each finite block to be extended until that motion is below the chosen tolerance; purity and thermal convergence survive. Its exact all-angular remainder is third order. Shrinking the downward tolerance returns the original centroid defect on every fixed physical test, so this preprocessing does not solve modular integerization. A fractional-outlier block in an actual canonical input also gives a sharp obstruction to universal third-moment matching, even with unrestricted node support.
+
+The [eta packet](eta-packet-correction.md) gives an explicit homogeneous signed correction with zero mean, zero threshold and one unit of positive scalar mass on a narrow initial interval. Compact smoothing converts the high-order distributions from odd eta powers into ordinary measures, and every derivative and fold is controlled in the full reference measure. At $T=1/4$ and gap ratio $.01$, its normalized all-spin response is exponentially below the canonical reference by margin $.135984884944$. An actual edge-positive reserve is still required to pay its negative part, and the packet does not repair an arbitrary capacity-selected deficit. The construction supplies a concrete signed perturbation without a band inverse.
+
+## 2026-10-22: edge-deflated candidate
+
+The [edge Hermite theorem](edge-hermite-pade.md) supplies two actual discrete interpolation mechanisms. Fixed-type interpolation removes the endpoint term but leaves its target Cauchy square. Taylor deflation instead preserves the full target conditions for $(p-p_0)^{-H}d\mu_a$ and removes both extra turning terms through order $K+H+1$, with explicit enlarged projection budget. Its first remaining injection is recorded exactly.
+
+The [new candidate](edge-deflated-budget.md) chooses $(\lambda,\rho,\eta)=(.223,.0001,.001)$. Its actual box has margin greater than $.0048$ and its complete derivative rate is below $7.538542$. A captured-node trial polynomial controls the transformed measure without importing the old coupled zero distribution; its mass itself has logarithm $2H\log a+O(H)$ and concentrates at the first actual node.
+
+Root requested evaluation of the first postponed complete coefficient before accepting a continuation based only on those local gains. A regular-denominator comparison for the original discrete norm, followed by endpoint and exterior polynomial evaluation, gives a lower bound for the actual product $e_H(p_0)|Q(p_0)/Q(-p_0)|$. The first postponed coefficient consequently has lower rate greater than $7.7102$; the complete real-window supremum has lower rate greater than $7.67$, above the cap. The entire wave, full signed MWK source, chosen large atom, low block and physical replacement error are all retained. This excludes the concrete candidate, not every Hermite density or modified transport.
+
+## 2026-10-22: continuous repair and complete lattice remainder
+
+The [continuous-spin construction](continuous-window-repair.md) matches both actual tilted-window components through one common fourth-order hyperbolic operator. Its retarded adjoint and a depth cutoff produce an ordinary signed donor density. At depth ratio $.7$, the whole density budget is below the least canonical reserve by $.010242952037$ in exponent, even for the worst known initializer envelope before a sufficiently small fixed anchor loss. This settles a genuine two-component issue before integer sampling.
+
+The [positive-profile alias theorem](integer-spin-alias.md) proves a donor-side first-alias cost and its best depth split. Positive smoothing preserves a lower bound for that donor contribution. During integration, the parent and root retained the aliases of the smoothed positive source as well and restricted every claimed lower obstruction to its actual scope. The [complete transform](integer-window-transform.md) gives the exact two-channel lattice conditions and the complete Poisson remainder. Its example has donor upper bound $7.506271$ but source-side current majorant $7.902115085$, so the full estimate remains open; the latter number is not a lower bound for the signed error.
+
+An exact radial cosine operator realizes an integer-row transfer in the first channel, leaving a commutator in the second. It provides another route to lattice realization without quadrature. Neither this transfer nor exact continuous window matching yet bounds the actual full inverse energy or supplies a modular spectrum.
+
+## 2026-10-22: twenty-seventh-batch continuation
+
+The new physical bracket is $1.142351/12\le\gamma_{\mathbb Z}\le\gamma_{\mathbb R}<.11631457$. The sharp constant, a matching extremal sequence and equality of the integral and real slopes remain undetermined. The goal remains active after this natural batch.
+
+Each new derivation was read once for integration, and the workers' minimal checks were reused. Root supplied the contact variation and global shape price, corrected two local mathematical-delimiter or multiplication-spacing typos, added successor links and updated the result and log. New formatting and local links were checked. No independent proof review, old certificate replay or archived search was commissioned. All seven parent branches and their helpers finished this batch; the analytic deductions remain pending independent review.
+
+The most concrete lower-bound continuation is the actual full-box spectral Gram cost or the high-frequency physical dual of the distinct shifted raw source. A direct complete-window test should accompany any new source before local approximation gains are treated as evidence for a full inverse cap. The continuous repair's integer-row two-channel operator, actual-input movement capacity and the new mean-zero scalar packet remain separate alternatives. On the upper side, the complete primary shape problem is now matched at fixed parameters; the full scalar threshold and functionals outside that shape-mixture class are the next distinct questions.
