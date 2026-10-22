@@ -129,7 +129,7 @@ $$
 
 The second bound follows root by root; the source-to-root distance has a uniform positive lower bound. No upper bound on the largest Padé root is required.
 
-The actual Padé equations imply that its numerator $A_{r,a}$ is the weighted polynomial projection of $Q_{r,a}F_r$ onto degrees at most $m-1$, using the unchanged positive target weight. That weight has bounded condition number after scalar normalization, uniformly over (2), while $F_r$ has a polynomial bound on the target. Weighted norm contraction, followed by the ordinary polynomial extrapolation inequality, gives
+The actual Padé equations imply that its numerator $A_{r,a}$ is the weighted polynomial projection of $Q_{r,a}F_r$ onto degrees at most $m$, using the unchanged positive target weight. That weight has bounded condition number after scalar normalization, uniformly over (2), while $F_r$ has a polynomial bound on the target. Weighted norm contraction, followed by the ordinary polynomial extrapolation inequality, gives
 
 $$
 \sup_{|\xi|=R}|A_{r,a}(\xi)|
