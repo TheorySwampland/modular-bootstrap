@@ -1,0 +1,18 @@
+{
+  "status": "INPUT_ENCODING_ERROR_BEFORE_CERTIFICATE",
+  "intended_decimal_center": "0.89719",
+  "encoded_center": "89719/1000000",
+  "correct_center": "89719/100000",
+  "unchanged_m": "778/2500",
+  "unchanged_derivative_cover": [
+    "89718/100000",
+    "89721/100000"
+  ],
+  "exit_code": 1,
+  "exception": "AssertionError in KE: k.imag.is_zero() and e.imag.is_zero(), called while converting the invalid derived threshold to its reflected coefficient",
+  "failed_line": 395,
+  "producer_sha256": "59dc79137d4ff5ab135fca409537c997bf6367827100150e2a4c4902d8082cba",
+  "archived_producer": "complete-theta-threshold-input-error.py",
+  "certificate_json_written": false,
+  "interpretation": "This is an input-encoding failure outside the announced center domain, not a feasibility failure or a parameter-search result."
+}

@@ -2858,3 +2858,46 @@ The new physical bracket is $1.142351/12\le\gamma_{\mathbb Z}\le\gamma_{\mathbb 
 Each new derivation was read once for integration, and the workers' minimal checks were reused. Root supplied the contact variation and global shape price, corrected two local mathematical-delimiter or multiplication-spacing typos, added successor links and updated the result and log. New formatting and local links were checked. No independent proof review, old certificate replay or archived search was commissioned. All seven parent branches and their helpers finished this batch; the analytic deductions remain pending independent review.
 
 The most concrete lower-bound continuation is the actual full-box spectral Gram cost or the high-frequency physical dual of the distinct shifted raw source. A direct complete-window test should accompany any new source before local approximation gains are treated as evidence for a full inverse cap. The continuous repair's integer-row two-channel operator, actual-input movement capacity and the new mean-zero scalar packet remain separate alternatives. On the upper side, the complete primary shape problem is now matched at fixed parameters; the full scalar threshold and functionals outside that shape-mixture class are the next distinct questions.
+
+## 2026-10-22: complete method threshold
+
+The [scalar threshold theorem](complete-theta-threshold.md) establishes the unique threshold of the complete shape-mixture method, with
+$ .1163142947920<\mu_*<.1163143057243 $. The [nome derivative](complete-theta-nome-variation.md) proves strict monotonicity and continuation of exclusion through every larger vacuum parameter. The [uniform physical limit](complete-theta-limit-transfer.md) approaches the threshold with strict complete vacuum and real-phase margins. Thus the physical bracket improves to
+
+$$
+\boxed{1.142351/12\le\gamma_{\mathbb Z}\le\gamma_{\mathbb R}<.11631431.}
+$$
+
+The interval for $\mu_*$ is a method optimum, not a spectral lower bound. Root's [polynomial price](polynomial-modular-price.md) extends the obstruction to real roots and arbitrary real polynomials in $j$, without a charge-uniform degree bound, under the same phase and stationary hypotheses. It includes holomorphic modular scalar multipliers with finite cusp pole order and the stated univariate sum-of-squares representations.
+
+The [directed record](complete-theta-threshold-scalar.json) has nine passing conditions. There were two invocations: the first encoded the intended decimal $.89719$ with an incorrect denominator and stopped without a certificate; its [source and error record](complete-theta-threshold-input-error.json) are preserved. The corrected [producer](complete-theta-threshold-scalar.py) evaluated the original fixed center once. The arc, derivative cover and truncation design did not change. No parameter scan or old certificate was executed.
+
+## 2026-10-22: exact integer-row repair
+
+The [integer window repair](integer-window-repair.md) removes the preceding lattice-design gap. Half-integer Bessel formulas give the exact two-channel annihilator $K^{98}R^{65}$. Its causal inverse is an explicit locally finite measure array; its fixed convolution order costs only a polynomial times $e^{4\pi\,\mathrm{distance}}$. A depth cutoff fills the actual bounded scalar deficit without smoothing or padding below its finite gap, and leaves an ordinary signed donor on the known reserve slab. Its exponent margin is $.010242952037$, with the protected scalar atom unchanged.
+
+The [finite radial extension](finite-radial-window-jet.md) uses $K^{98+3\ell}R^{65+2\ell}$ for every prescribed fixed jet order. The same exponent survives. The complete inverse and remote threshold anchor realize the band response, but the useful inverse-energy rate, exterior positivity and other spinning deficits remain open. Neither note constructs an integral atomic spectrum or proves a growing-order budget.
+
+## 2026-10-22: specified source and remote spectral reduction
+
+The [specified shifted source](specified-shifted-source.md) fixes every optional row factor. Its [tilted contour estimate](tilted-spectral-shell.md) controls all scalar, spinning, Eisenstein and cusp components through $3a$ by $e^{7.479a}$. The [growing sample moment](growing-sample-moment.md) supplies a $10^{-5}a$-order absolute moment bounded by $e^{8.323a}$. The [remote heat theorem](remote-heat-tail.md) retains both the induced response and exterior atomic leakage and makes a sufficiently remote smooth high-frequency tail arbitrarily small in the actual inverse metric. A further filtered-tail estimate reduces the remaining source to an explicit finite weighted interval $(3a,Ca]$, with error at most $3e^{-Aa}$ for any prescribed $A>0$ and suitable fixed $C$.
+
+The separate [radial decomposition](shifted-radial-residual.md) and [complete source identity](shifted-window-source.md) prevent importing the old Padé failure into this candidate. Its zeroth window already has a translated-product residual and target-weight mismatch. Two positive origin-pole components survive the full-spin first variation with rate above $7.5596$, but the other terms and finite physical shifts remain uncontrolled. The actual-to-raw error is below $6.68$. No complete upper or lower bound for this candidate is claimed.
+
+## 2026-10-22: input capacity and delayed signed response
+
+The [thermal velocity theorem](thermal-velocity-capacity.md) distributes polynomial velocities over actual unit nodes. One thermal frame controls both the source and nonlinear curvature, giving a universal linear moment order independent of the input gap ratio, while preserving the gap and moving nodes by at most $e^{-6a-2\pi g}$. Any prescribed sublinear order also admits a shrinking relative thermal band. These are finite-order statements at each charge.
+
+The [Jacobi estimate](jacobi-packet-budget.md) improves the original normalized eta packet into the useful gap range, but its forced near-gap spin-one negative packet limits amplification. The [delayed response](delayed-eta-response.md) cancels a Fourier prefix, makes a macroscopic scalar prefix positive, and subtracts a narrower boost of the same form to cancel the mean. Root supplied the shaped-radius strengthening of its support condition. At gap ratio $.15$, all negative response can be placed beyond shaped radius $.175A$. Its complete normalized cost has no $A\log A$ loss, but affordable amplification and coverage up to the starting gap remain unproved.
+
+## 2026-10-22: physical-box diagnostic and elliptic constraint
+
+The [fixed-charge experiment](scalar-box-probe.md), retained in [source form](scalar-box-probe.py), tests an actual ten-dimensional scalar space at $a=16$. It removes continued arithmetic constants by exact constraints and bounds the complete omitted MWK tail. A continuous piecewise target density has numerical projected log-size $5.51773$, and the zero compensator has $5.88960$. Neither produces separating evidence in this space. No interval eigensystem or quadrature certificate, full-operator conclusion or asymptotic extrapolation is claimed. The [growing-order Bessel theorem](bessel-order-multiplier.md) separately shows that the natural domain repair restores box capacity and loses the old polynomial separator.
+
+A fresh discovery branch supplied the [elliptic parity balance](elliptic-parity-imbalance.md) and [Laguerre moment system](elliptic-laguerre-constraint.md). The exact forbidden elliptic jets, at all orders, are equivalent to modularity. Through degree $a$, truncation at $E=16a$ has raw absolute tail smaller than $e^{-6.16a}$ up to its explicit prefactor. The resulting positive row-moment relaxation is distinguished from actual integer-node feasibility; neither has been decided at a new gap.
+
+## 2026-10-22: twenty-eighth-batch continuation
+
+All eight research branches and their helpers completed this batch. New derivations and valid calculation sources were read once for integration, with worker checks reused. Root added the polynomial price and support observation, corrected local TeX-spacing errors, and integrated the result and log. Only new or edited formatting and links were checked; no independent proof review or old producer replay was commissioned. The new analytic deductions await independent review.
+
+The goal remains active. The most direct construction tasks are the exact integer-row repair's full inverse energy, the specified sample source's finite weighted middle interval, and affordable cost for the delayed signed response. The complete theta method is now optimized within its stated class; further substantial upper progress requires a different functional class. The sharp spectral constant and a matching sequence remain unresolved.

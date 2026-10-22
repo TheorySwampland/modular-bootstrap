@@ -189,7 +189,7 @@ Equations (8), (10), and (2) imply
 \[
 \frac9{20}A|m-m_*|
 <|\mathcal C_m'|
-<9A|m-m_*|qquad(m\ne m_*).
+<9A|m-m_*|\qquad(m\ne m_*).
 \]
 
 Integrating from \(m_*\) gives
