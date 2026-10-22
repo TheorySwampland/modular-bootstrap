@@ -2901,3 +2901,69 @@ A fresh discovery branch supplied the [elliptic parity balance](elliptic-parity-
 All eight research branches and their helpers completed this batch. New derivations and valid calculation sources were read once for integration, with worker checks reused. Root added the polynomial price and support observation, corrected local TeX-spacing errors, and integrated the result and log. Only new or edited formatting and links were checked; no independent proof review or old producer replay was commissioned. The new analytic deductions await independent review.
 
 The goal remains active. The most direct construction tasks are the exact integer-row repair's full inverse energy, the specified sample source's finite weighted middle interval, and affordable cost for the delayed signed response. The complete theta method is now optimized within its stated class; further substantial upper progress requires a different functional class. The sharp spectral constant and a matching sequence remain unresolved.
+
+## 2026-10-22: actual causal energy criterion
+
+The [causal energy theorem](causal-deficit-energy.md) removes an operator uncertainty from the exact integer-row repair. For every fixed radial-jet order, a strict full inverse cap is equivalent to a strict cap for the actual positive deficit moment $\mathcal M_a=\int e^{4\pi\sqrt{C(C-E)}}\,d\mu_a$. The [sourcewise comparison](causal-window-comparison.md) retains every causal translation atom and donor row. Propagation and inverse-column weights cancel in the upper estimate; any fixed smaller genuine window sees the positive source more strongly than its deeper donor, providing the lower estimate. The fixed coefficient $q>4\pi$ is retained before taking the asymptotic limit.
+
+The complete threshold anchor is exactly orthogonal in energy to the band inverse. The original initializer's Hilbert part has a smaller rate and cannot cancel a contribution at the larger cap; its raw protected atom remains separate. The [local mass formulation](scalar-deficit-rate.md) identifies the actual sign-resolved estimate still needed. At $E=.15a$, the deficit mass rate must be below $4.08464169555$. The current $5.21920570078$ error envelope is an upper bound, not evidence that this condition fails.
+
+The [linear-order extension](linear-radial-window-jet.md) goes beyond the fixed-order comparison. Exact Green coefficients, their factorial entropy, the growing operator norm, and the enlarged donor slab prove reserve feasibility for $\ell=\lfloor\rho a\rfloor$, $0<\rho\le10^{-4}$, with margin greater than $.00320105-\eta$. The true $\gamma=.35$ window still has source-donor action gap greater than $.01198$ in that interval. Its lower energy bound is conditional on the actual deficit mass; the endpoint-moment equivalence is not extrapolated uniformly to linear order.
+
+## 2026-10-22: normalized delayed-response obstruction
+
+The [delayed eta normalization](delayed-eta-normalization.md) identifies an actual negative-packet obstruction throughout the preceding family’s certified starting-gap interval. Root suggested testing the whole allowed interval rather than only the illustrative start $.149A$. The first surviving Faber coefficient is positive, the next is negative, and the full angular derivative has a positive termwise comparison with the scalar profile. A Jacobi-root product then quantifies the growth from the endpoint normalization interval to the isolated negative row.
+
+For width $1/4$, window degree $4d+2$, and the minimal cancellation prefix, the normalized negative mass has rate at least $5.22911625412$ where the actual canonical-order reservoir has rate $5.36308620791$. Thus the largest affordable input amplification rate is at most $.13396995380$. This prevents using this family to pay the known deficit envelope or add a canonical-order scalar floor. It does not assert that the actual deficit attains its upper envelope, or exclude different window degrees, widths, prefixes or combinations.
+
+## 2026-10-22: finite elliptic feasibility and thermal cost
+
+The [finite elliptic realization](finite-elliptic-integral-realization.md) proves exact positive-integer feasibility for any finite forbidden ST jet set at any charge and any prescribed gap, with an optional protected unit atom. A finite positive zero circuit and a derivative-spanning set of energy nodes absorb integer rounding exactly. Its unbounded thermal mass explicitly prevents a modular compactness conclusion. The same note gives a finite-band pure-holomorphic sign obstruction and the exact minimal degree $2\lfloor R\rfloor$ in a sufficiently thin mixed-jet positivity band.
+
+A targeted follow-up evaluates the [single-order thermal cost](elliptic-single-order-cost.md) for the pair $(n,0),(0,n)$ with $n$ proportional to $a$. The complete vacuum source and explicit positive-integer two-row realizations give matching cost exponents. For every shifted gap ratio at most $1/2$, optimizing the order yields $b/2+b^2/(2s)$, at least $\pi/\sqrt3$ below the universal hot-thermal cap. This concrete witness family therefore cannot exclude the current gap range; it does not decide mixed jets or different-order combinations.
+
+The [elliptic turning-band estimate](elliptic-turning-band.md) also gives a quantitative construction interface: on a band near $E=2N/b$, lower degrees through $N-\sqrt N$ and their energy derivatives are superpolynomially small, while all degrees through $N$ have polynomial upper bounds. The actual new-block lower frame remains a separate requirement.
+
+## 2026-10-22: Hermitian multiplier price
+
+Root’s [Hermitian modular price](hermitian-modular-price.md) represents the logarithm of $\sum_\ell|p_\ell(j)|^2$ as the potential of a positive shape measure with exact degree mass. Its continuous part is the projective-curvature density; common polynomial zeros give its atoms. A local absolute-integrability bound handles the quadratic angular price pole. This proves the same calibrated obstruction for this nonholomorphic class, positive Gram determinants, and their positive products, without uniform degree or rank assumptions along a charge sequence.
+
+The exact surplus decomposition gives a strictly positive extra cost for a nonconstant projective polynomial map and an explicit coefficient lower bound on that cost. General positive functions with signed logarithmic curvature and different kernel laws remain outside the theorem. No numerical calculation or earlier certificate is executed for this result.
+
+## 2026-10-22: meromorphic capacity and its residue ledger
+
+The [inverse-factor variation](meromorphic-capacity-variation.md) gives exact capacity $2c+\varepsilon s(A)>2c$ at the reference circle. Its signed analytic contact response is absorbed into a positive numerator, and the obstacle inequality includes the soft edge. Inward displacement, a sufficiently small central cut and finite positive rational approximation preserve a strict one-circle gain. The balanced rational multiplier is admissible on the original defining paths and retains fixed-charge swapping.
+
+The [meromorphic kernel theorem](meromorphic-kernel-residue.md) records every oriented residue and the crossed term introduced by a legal evaluation correction. It proves a genuine large-charge negative primary window for a sufficiently near-cusp inverse pair without numerator roots, using the whole real contribution and a dominant growing-order residue saddle. This does not exclude the compact inverse shapes in the contact variation or a designed corrected family. No improved physical upper bound follows.
+
+The same variation note proves exact cancellation of the apparent benefit of $\exp[-\lambda C(\operatorname{Im}j)^2]$: it equals one on the original paths, and its Cauchy–Pompeiu area term restores the unchanged functional. Both new upper notes were read once for integration; only their new formatting and links were checked. No numerical producer, scan or old certificate was executed.
+
+## 2026-10-22: actual root profile and the complete 3.4a window
+
+The [adaptive angle estimate](adaptive-spectral-angle.md) reaches $3.25a$ and identifies a strict obstruction to extending the same root-support absolute envelope to $3.4a$. The [actual two-moment argument](pade-complex-moment.md) reaches $3.3a$. The final [paired root-profile theorem](pade-root-profile.md) uses more of the actual Padé distribution and crosses that envelope limitation: the complete continuous and cusp spectral window through $3.4a$, and its added shell, have inverse norm at most $e^{7.5396a}$.
+
+One new [100-bit Arb calculation](pade-root-profile-certificate.py), preserved with its [output](pade-root-profile-certificate.json), certifies the fixed-angle contour profile below $5.0822$. The 1024 midpoint nodes include an analytic error for the possible derivative switch; 802 dyadic intervals include Lipschitz errors and exact coverage. There are 1603 center evaluations and maximum depth 15. The outward frequency rate is below $7.539496442566$, leaving room for the actual-root $o(a)$ and polynomial costs. The unbounded contour tail and all spin losses are bounded analytically. No old producer or spectral scan was run.
+
+The complete remote heat reduction remains valid, so the unresolved weighted middle interval now begins at $3.4a$. It can still be wide. Neither the full inverse cap nor failure of the candidate is inferred from this finite-window result.
+
+## 2026-10-22: actual capacity in a narrow hot band
+
+The [hot local-capacity theorem](hot-local-capacity.md) proves fixed-width mass on individual integer-spin rows directly from complex-temperature modularity, rather than inferring it from a joint reserve. An explicit sinc minorant yields mass in every width-six window, and separated windows supply a growing polynomial Gram matrix with an explicit exponential condition bound. The matrix persists after cumulative node movements bounded by one.
+
+The distributed thermal velocity repairs fresh local rounding with movements at most $e^{-11\sqrt{aR}}$ and preserves the chosen growing crossing block. A crossing-only inherited-source norm bounded by $e^{-\lambda R+\sqrt{aR}}$ would yield a convergent all-order integerization on disjoint bands. The new result proves the reserve, actual source estimate for fresh cells, and nonlinear movement cost. The inherited higher-jet estimate remains unproved; all-order equality of every original thermal moment is explicitly excluded as the intended target.
+
+## 2026-10-22: complete finite-shift source ledger
+
+The [finite-shift pole reduction](finite-shift-pole-reduction.md) keeps every determinant principal part and the complete turning cut. For each fixed genuine scale jet, its direct Padé and whole target-projection errors have full-spin rates below $7.522$ and $7.39$, respectively. The actual scalar square factor clears its finite poles; its prescribed large atom, scalar-cut rounding, low block and threshold remain in the [complete ledger](finite-shift-source-ledger.md). Bounded physical shifts have a superexponentially small cut, but that estimate is not promoted to the entire physical shift range.
+
+The [translation stability theorem](translated-pade-stability.md) proves the actual finite-charge target-zero law within $O(1/m)$ in Wasserstein distance, with a strong contraction of the coupled balayage map. It bounds positive origin row weights by $Ce^{9.19\delta}$ and controls their full physical spin tail through the actual MWK entropy. This does not settle cancellation against the remaining complex determinant poles.
+
+Two independent gaps are retained: the turning cut at shifts proportional to $a$, and the integrated finite-column separation with a scale-uniform remainder. A Gamma-weighted signed $I/J$ transform cancels the competing exponential factors exactly in a proxy, even when the turning power is retained through a Laguerre factor. The actual Padé shift dependence, finite cut, integer spin and full non-Gaussian source do not yet separate in that way. No candidate failure, full inverse cap or denominator retuning is claimed.
+
+## 2026-10-22: twenty-ninth-batch continuation
+
+The physical bracket remains $1.142351/12\le\gamma_{\mathbb Z}\le\gamma_{\mathbb R}<.11631431$. The batch provides a complete causal energy criterion, a certified larger spectral window, actual hot-band correction capacity, and quantified limitations or extensions of the other concrete methods. It does not determine the sharp constant or supply a matching spectral sequence.
+
+All eight branches and their helpers completed their assigned work. New derivations and the one new certificate producer were read once for integration; worker checks were reused. Root added the Hermitian price, contributed the start-retuning and source-scope observations, corrected two local TeX errors in a new contour note, and updated the result and log. The checks concern new or edited formatting, local links and recorded interval coverage, with no independent proof review or replay of earlier producers. New analytic deductions remain pending independent review.
+
+The goal remains active. The strongest next construction targets are the actual sign-resolved deficit moment, the specified source's weighted middle spectrum or complete spin-and-cut transform, and the inherited crossing innovation in the proved hot-band frame. On the upper side, compact inverse factors with a complete residue comparison are a genuine extension beyond the now-bounded Hermitian polynomial class. These are unresolved mathematical tasks rather than presumed consequences of finite matching.
