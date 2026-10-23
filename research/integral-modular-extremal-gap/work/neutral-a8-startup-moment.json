@@ -1,0 +1,20 @@
+{
+  "status": "INITIAL_FIXED_DEGREE_MOMENT_PASS",
+  "bits": 256,
+  "degree": 80,
+  "gauss_nodes": 41,
+  "corrected_source_tv_used": "2946329000000000000.000000",
+  "small_ratio_upper": "[2.431665923367154546570075 +/- 2.68e-25]",
+  "large_ratio_upper": "[1.824850851177468954397527 +/- 3.34e-25]",
+  "canonical_u2_coefficient": "[39.46808077873758321853133 +/- 3.24e-24]",
+  "seed_error_coefficient": "[3.884067809408322019041670e-6 +/- 8.08e-32]",
+  "vacuum_error_coefficient": "[2.513355915715364533019992e-9 +/- 4.45e-34]",
+  "combined_error_coefficient": "[3.886581165324037383574690e-6 +/- 8.84e-32]",
+  "degree80_margin": "[2.768444251927325929101487e-6 +/- 4.04e-31]",
+  "first_edge_cell_reserve_lower": "[1878958961156.173420657400 +/- 4.31e-13]",
+  "old_row_canonical_ratio": "[0.08528011618954374005310426 +/- 2.40e-27]",
+  "old_row_complete_relative_error": "[1.144455592168544285440745e-5 +/- 3.02e-31]",
+  "old_row_positive_ratio_lower": "[0.08526867163362205461024985 +/- 4.95e-27]",
+  "inverse_sha256": "4d43c8aede1472478f2d45b500bf8df4832f0e91779f1f8296c9cd2df1834c0f",
+  "limitation": "Original corrected continuum only; no cumulative modular repair budget certified."
+}
