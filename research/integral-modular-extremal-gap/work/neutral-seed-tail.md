@@ -192,7 +192,7 @@ The protected scalar atom is kept separately when stating the density equation \
 Equation (12) supplies the exterior error condition in annulus floor integer transfer, for every fixed sufficiently small \(\xi\), once the charge is large. Its cell-mass upper budget also follows from the present hypotheses, even if a pointwise upper bound on \(f\) is not separately specified. On the compact annulus, \(A\le T_\beta a\), and (6)–(8) bound the field by a polynomial times \(V_a+e^{T_\beta a}\). Its reference volume is polynomial in \(a\): the scalar annulus is bounded away from zero and every nonzero-spin edge is integrable. The direct measure contributes at most \(V_a\). Thus
 
 $$
-\|r\,d\omega\|_{{\rm TV},\,Omega_{\beta a}\setminus\Omega_D}
+\|r\,d\omega\|_{{\rm TV},\,\Omega_{\beta a}\setminus\Omega_D}
 \le e^{(T_\beta+o(1))a}.
 \tag{14}
 $$
@@ -230,3 +230,59 @@ That finite-charge envelope eventually becomes small relative to the canonical r
 The general [neutral propagation bound](neutral-seed-propagation.md) controls the variation added by an exact residual correction. It gives an explicit additional cost of the form \(\sqrt{6C}\,\Lambda(D)\|r\|\), where \(\Lambda(D)\le e^{O(D)}\) at fixed \(C/D>1\). To use (13), that actual correction cost and the annulus error must be paid together with the candidate seed; a small sampled residual alone does not suffice.
 
 The derivation here retains the complete vacuum, the entire arithmetic series, the ordinary compact source variation and all output spins. No numerical scan or independent audit was performed.
+
+## Necessary variation rate
+
+The total variation required to clear the interior has its own exponential lower bound. Fix $0<\kappa<\beta$ and suppose an affine-neutral seed supported in $\Omega_{\beta a}$ has exact zero continuous density throughout $\Omega_{\kappa a}$. Then for all sufficiently large charges, with a constant depending only on these two fixed ratios,
+
+$$
+\boxed{V_a\ge c_{\kappa,\beta}a^{-1}
+e^{4\pi\sqrt\kappa\,a}.}
+\tag{17}
+$$
+
+This conclusion needs no positivity outside the cleared band. It applies to the actual seed after its exact residual correction, rather than to an uncorrected collocation profile.
+
+To prove it, use only the scalar interval $I_a=[\kappa a-1,\kappa a]$, with its upper endpoint excluded if needed to leave the protected atom separate. For sufficiently large $a$, both scalar null factors in (7) have a uniform positive relative size on this interval. More explicitly, if $\alpha=2\pi\sqrt{aE}$ and $b=2\pi\sqrt{(a-2)E}$, then
+
+$$
+D_a(E)=\tfrac12e^\alpha
+(1-e^{-(\alpha-b)})(1-e^{-(\alpha+b)}),
+\qquad
+\alpha-b\ge2\pi\sqrt{E/a}\ge\pi\sqrt{2\kappa}.
+\tag{18}
+$$
+
+Also $4\pi\sqrt{aE}\ge4\pi\sqrt\kappa\,a-4\pi/\sqrt\kappa$. Consequently, for some $c_\kappa>0$,
+
+$$
+\int_{I_a}\rho_a^{(1)}(E,0)\frac{dE}{E}
+\ge\frac{c_\kappa}{a}e^{4\pi\sqrt\kappa\,a}.
+\tag{19}
+$$
+
+By (8), the absolute integral of the remaining vacuum denominators on this same interval is $O_\kappa(ae^{2\pi\sqrt\kappa\,a})$, hence is at most half the right side of (19) eventually. Meanwhile, (6) and the compact support give
+
+$$
+\begin{aligned}
+\int_{I_a}|H\chi(E,0)|\frac{dE}{E}
+&\le36\pi\sqrt{2\beta a}\,V_a
+\int_{\kappa a-1}^{\kappa a}\frac{dE}{\sqrt E}\\
+&\le72\pi\sqrt{\beta/\kappa}\,V_a,
+\end{aligned}
+\tag{20}
+$$
+
+where $a\ge2/\kappa$ suffices for the last inequality. The absolute integral of the direct scalar source on $I_a$ is at most $V_a$. Integrating the exact equation $f+Hv_a+H\chi=0$ there now proves (17), with the fixed factor $1+72\pi\sqrt{\beta/\kappa}$ absorbed into its constant.
+
+Thus every exact family meeting (13) must lie within the necessary and sufficient-budget window
+
+$$
+4\pi\sqrt\kappa
+\le\liminf_{a\to\infty}a^{-1}\log V_a
+\le\limsup_{a\to\infty}a^{-1}\log V_a
+<4\pi\sqrt\beta.
+\tag{21}
+$$
+
+At the proposed ratios, the endpoints are $4.866934411\ldots$ and $7.539822369\ldots$. The lower endpoint is a necessary source cost; it is not an attained rate or a new obstruction to the proposed gap. Finite-charge variation values cannot be compared with the asymptotic lower inequality without retaining its charge-dependent prefactor.

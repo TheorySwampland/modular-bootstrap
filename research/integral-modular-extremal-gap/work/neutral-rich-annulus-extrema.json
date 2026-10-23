@@ -1,0 +1,53 @@
+{
+  "scope": "Floating full-field extrema refinement after exact affine projection; not an interval certificate",
+  "row": [
+    {
+      "j": 0,
+      "min_u": 1.137403362569854,
+      "min_E": 1.293686409185211,
+      "min_slack_scaled": 0.009993173062109395,
+      "stationary_candidate_count": 3,
+      "chebyshev_tail_max": 1.1692162205369589e-06
+    },
+    {
+      "j": 1,
+      "min_u": 0.6390096504226938,
+      "min_E": 1.4083333333333332,
+      "min_slack_scaled": 0.010000000000932409,
+      "stationary_candidate_count": 2,
+      "chebyshev_tail_max": 1.3685144399466771e-06
+    },
+    {
+      "j": 2,
+      "min_u": 0.2722357122333489,
+      "min_E": 2.074112283015199,
+      "min_slack_scaled": 0.004619322583929025,
+      "stationary_candidate_count": 3,
+      "chebyshev_tail_max": 6.244677541504261e-07
+    },
+    {
+      "j": 3,
+      "min_u": 0.027039916278236452,
+      "min_E": 3.000731157072334,
+      "min_slack_scaled": 0.00991317796934732,
+      "stationary_candidate_count": 3,
+      "chebyshev_tail_max": 1.0097776450092064e-06
+    },
+    {
+      "j": 4,
+      "min_u": 0.0,
+      "min_E": 4.0,
+      "min_slack_scaled": 1.334211973840403,
+      "stationary_candidate_count": 2,
+      "chebyshev_tail_max": 1.4681635496515297e-06
+    },
+    {
+      "j": 5,
+      "min_u": 1.53416825445664e-07,
+      "min_E": 5.000000000000023,
+      "min_slack_scaled": 26.872178940925036,
+      "stationary_candidate_count": 3,
+      "chebyshev_tail_max": 9.034852613240163e-07
+    }
+  ]
+}

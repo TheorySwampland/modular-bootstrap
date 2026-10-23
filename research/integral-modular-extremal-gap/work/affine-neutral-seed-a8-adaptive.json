@@ -1,0 +1,301 @@
+{
+  "a": 8.0,
+  "D": 1.2,
+  "C": 2.88,
+  "quadrature_per_block": 32,
+  "source_quadrature_per_block": 128,
+  "denominator_cutoff": 1200,
+  "seed_row_max": 5,
+  "equality_rows": 115,
+  "coefficient_count": 120,
+  "free_dimension": 5,
+  "equality_condition_display": 4558318717882.664,
+  "source_scale": 3.4830932165414172e+16,
+  "iteration": [
+    {
+      "iteration": 0,
+      "annulus_constraint_count": 390,
+      "finite_lp_success": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "max_scaled_seed": 3642.476818493926,
+      "collocation_residual": 4.5208281562736374e-13,
+      "source_tv_upper": "[22707248530578804250.26805 +/- 3.58e-6]",
+      "source_first_moment_upper": "[63545960884538151738.14302 +/- 4.55e-6]",
+      "log_tv_over_a_upper": "[5.571151983242071162315783 +/- 2.75e-26]",
+      "scan": [
+        {
+          "j": 0,
+          "block": "I",
+          "max_abs_total_scaled": 1.326867504758411e-10
+        },
+        {
+          "j": 0,
+          "block": "X",
+          "min_floor_slack_scaled": -0.16703836549189657,
+          "min_u": 1.1380592388321467,
+          "min_E": 1.2951788310912051
+        },
+        {
+          "j": 1,
+          "block": "I",
+          "max_abs_total_scaled": 2.0743229356412485e-10
+        },
+        {
+          "j": 1,
+          "block": "X",
+          "min_floor_slack_scaled": 0.009999999794613447,
+          "min_u": 0.6390096504226938,
+          "min_E": 1.4083333333333332
+        },
+        {
+          "j": 2,
+          "block": "I",
+          "max_abs_total_scaled": 4.662723540604929e-10
+        },
+        {
+          "j": 2,
+          "block": "X",
+          "min_floor_slack_scaled": -0.07931708268358356,
+          "min_u": 0.2635314991621439,
+          "min_E": 2.0694488510506472
+        },
+        {
+          "j": 3,
+          "block": "X",
+          "min_floor_slack_scaled": 0.009999999109616908,
+          "min_u": 0.0,
+          "min_E": 3.0
+        },
+        {
+          "j": 4,
+          "block": "X",
+          "min_floor_slack_scaled": 92.25141928369511,
+          "min_u": 0.0,
+          "min_E": 4.0
+        },
+        {
+          "j": 5,
+          "block": "X",
+          "min_floor_slack_scaled": 3723.2902913258017,
+          "min_u": 0.0,
+          "min_E": 5.0
+        }
+      ],
+      "new_constraint_count": 6
+    },
+    {
+      "iteration": 1,
+      "annulus_constraint_count": 396,
+      "finite_lp_success": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "max_scaled_seed": 6418.429131166021,
+      "collocation_residual": 9.2192919964873e-13,
+      "source_tv_upper": "[33277678414650239429.57371 +/- 4.22e-8]",
+      "source_first_moment_upper": "[101154617678011274883.9580 +/- 1.13e-5]",
+      "log_tv_over_a_upper": "[5.618927316029671579741658 +/- 2.17e-25]",
+      "scan": [
+        {
+          "j": 0,
+          "block": "I",
+          "max_abs_total_scaled": 1.99985805693359e-10
+        },
+        {
+          "j": 0,
+          "block": "X",
+          "min_floor_slack_scaled": 0.010000000189921393,
+          "min_u": 1.1380592388321467,
+          "min_E": 1.2951788310912051
+        },
+        {
+          "j": 1,
+          "block": "I",
+          "max_abs_total_scaled": 3.6466729635975526e-10
+        },
+        {
+          "j": 1,
+          "block": "X",
+          "min_floor_slack_scaled": 0.009999999635477187,
+          "min_u": 0.6390096504226938,
+          "min_E": 1.4083333333333332
+        },
+        {
+          "j": 2,
+          "block": "I",
+          "max_abs_total_scaled": 8.140546015056316e-10
+        },
+        {
+          "j": 2,
+          "block": "X",
+          "min_floor_slack_scaled": -0.015878593888851947,
+          "min_u": 0.25967638900371115,
+          "min_E": 2.067431827006007
+        },
+        {
+          "j": 3,
+          "block": "X",
+          "min_floor_slack_scaled": 0.009999998423374734,
+          "min_u": 0.0,
+          "min_E": 3.0
+        },
+        {
+          "j": 4,
+          "block": "X",
+          "min_floor_slack_scaled": 107.49014249859269,
+          "min_u": 0.0,
+          "min_E": 4.0
+        },
+        {
+          "j": 5,
+          "block": "X",
+          "min_floor_slack_scaled": 6554.236165641743,
+          "min_u": 0.0,
+          "min_E": 5.0
+        }
+      ],
+      "new_constraint_count": 3
+    },
+    {
+      "iteration": 2,
+      "annulus_constraint_count": 399,
+      "finite_lp_success": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "max_scaled_seed": 6493.839176422074,
+      "collocation_residual": 8.988365607365267e-13,
+      "source_tv_upper": "[33914895041201704930.92317 +/- 2.21e-6]",
+      "source_first_moment_upper": "[102486058751905830223.4847 +/- 2.78e-5]",
+      "log_tv_over_a_upper": "[5.621298246690712021695433 +/- 1.91e-25]",
+      "scan": [
+        {
+          "j": 0,
+          "block": "I",
+          "max_abs_total_scaled": 2.0160584313089203e-10
+        },
+        {
+          "j": 0,
+          "block": "X",
+          "min_floor_slack_scaled": 0.010000000192461583,
+          "min_u": 1.1380592388321467,
+          "min_E": 1.2951788310912051
+        },
+        {
+          "j": 1,
+          "block": "I",
+          "max_abs_total_scaled": 3.6906477873799304e-10
+        },
+        {
+          "j": 1,
+          "block": "X",
+          "min_floor_slack_scaled": 0.009999999631071378,
+          "min_u": 0.6390096504226938,
+          "min_E": 1.4083333333333332
+        },
+        {
+          "j": 2,
+          "block": "I",
+          "max_abs_total_scaled": 8.24268653332183e-10
+        },
+        {
+          "j": 2,
+          "block": "X",
+          "min_floor_slack_scaled": 0.0046840714294674735,
+          "min_u": 0.25582127884527833,
+          "min_E": 2.0654445267100336
+        },
+        {
+          "j": 3,
+          "block": "X",
+          "min_floor_slack_scaled": 0.009999998404435217,
+          "min_u": 0.0,
+          "min_E": 3.0
+        },
+        {
+          "j": 4,
+          "block": "X",
+          "min_floor_slack_scaled": 114.94933880373684,
+          "min_u": 0.0,
+          "min_E": 4.0
+        },
+        {
+          "j": 5,
+          "block": "X",
+          "min_floor_slack_scaled": 6631.761086610157,
+          "min_u": 0.0,
+          "min_E": 5.0
+        }
+      ],
+      "new_constraint_count": 3
+    },
+    {
+      "iteration": 3,
+      "annulus_constraint_count": 402,
+      "finite_lp_success": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "max_scaled_seed": 6550.427874600622,
+      "collocation_residual": 7.034373084024992e-13,
+      "source_tv_upper": "[34192061447813113691.93451 +/- 3.04e-6]",
+      "source_first_moment_upper": "[103305778319472849623.8555 +/- 3.37e-5]",
+      "log_tv_over_a_upper": "[5.622315646201008073926472 +/- 3.95e-25]",
+      "scan": [
+        {
+          "j": 0,
+          "block": "I",
+          "max_abs_total_scaled": 2.0262191924302897e-10
+        },
+        {
+          "j": 0,
+          "block": "X",
+          "min_floor_slack_scaled": 0.01000000019494493,
+          "min_u": 1.1380592388321467,
+          "min_E": 1.2951788310912051
+        },
+        {
+          "j": 1,
+          "block": "I",
+          "max_abs_total_scaled": 3.728504172073599e-10
+        },
+        {
+          "j": 1,
+          "block": "X",
+          "min_floor_slack_scaled": 0.009999999627245106,
+          "min_u": 0.6390096504226938,
+          "min_E": 1.4083333333333332
+        },
+        {
+          "j": 2,
+          "block": "I",
+          "max_abs_total_scaled": 8.304361642785807e-10
+        },
+        {
+          "j": 2,
+          "block": "X",
+          "min_floor_slack_scaled": 0.009999999659482506,
+          "min_u": 0.25582127884527833,
+          "min_E": 2.0654445267100336
+        },
+        {
+          "j": 3,
+          "block": "X",
+          "min_floor_slack_scaled": 0.009999998389719877,
+          "min_u": 0.0,
+          "min_E": 3.0
+        },
+        {
+          "j": 4,
+          "block": "X",
+          "min_floor_slack_scaled": 116.71543572015526,
+          "min_u": 0.0,
+          "min_E": 4.0
+        },
+        {
+          "j": 5,
+          "block": "X",
+          "min_floor_slack_scaled": 6689.592058339305,
+          "min_u": 0.0,
+          "min_E": 5.0
+        }
+      ],
+      "new_constraint_count": 0
+    }
+  ],
+  "scope": "Finite adaptive LP and finer floating diagnostic after exact affine projection; no continuous positivity certificate."
+}

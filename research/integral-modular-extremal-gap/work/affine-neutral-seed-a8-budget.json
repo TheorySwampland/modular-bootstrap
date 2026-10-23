@@ -1,0 +1,13 @@
+{
+  "status": "SOURCE_BUDGET_ONLY",
+  "a": 8,
+  "D": "6/5",
+  "C": "72/25",
+  "bits": 4096,
+  "source_tv_upper": "[22706045483551768501.57550 +/- 4.44e-6]",
+  "source_first_moment_upper": "[63541400313580098636.06038 +/- 4.05e-6]",
+  "source_third_moment_upper": "[1205070099041149122143.781 +/- 3.93e-4]",
+  "log_tv_over_a_upper": "[5.571145360473048159721887 +/- 2.45e-25]",
+  "exterior_reference_rate": "[7.539822368615503772310344 +/- 1.20e-25]",
+  "seed_sha256": "986fa9a2d6b94fa452a24aa092062fd664c0ca20456b5f03c3f0302dcb0a455f"
+}

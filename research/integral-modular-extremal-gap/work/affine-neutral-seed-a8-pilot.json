@@ -1,0 +1,80 @@
+{
+  "a": 8.0,
+  "D": 1.2,
+  "C": 2.88,
+  "quadrature_per_block": 32,
+  "denominator_cutoff": 1200,
+  "seed_row_max": 5,
+  "success": true,
+  "message": "512-bit equality elimination; Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "source_scale": 3.4830932165414172e+16,
+  "max_scaled_seed": 3642.1345445200677,
+  "collocation_residual": 8.08242361927114e-13,
+  "mass_scalar": -83.10747371875951,
+  "mass_each_spin_one": -19.335051429599886,
+  "scalar_sqrt": -244.94308432664823,
+  "min_constraint_slack": -7.016609515630989e-14,
+  "off_grid": [
+    {
+      "j": 0,
+      "block": "I",
+      "max_abs_total_scaled": 1.9168249555576058e-10
+    },
+    {
+      "j": 0,
+      "block": "X",
+      "max_abs_total_scaled": 2175799307.5682044,
+      "min_floor_slack_scaled": -0.12531862709898253
+    },
+    {
+      "j": 1,
+      "block": "I",
+      "max_abs_total_scaled": 2.3370123892586345e-10
+    },
+    {
+      "j": 1,
+      "block": "X",
+      "max_abs_total_scaled": 2155475444.783962,
+      "min_floor_slack_scaled": 0.009999999957520224
+    },
+    {
+      "j": 2,
+      "block": "I",
+      "max_abs_total_scaled": 8.889937212402998e-11
+    },
+    {
+      "j": 2,
+      "block": "X",
+      "max_abs_total_scaled": 2084085303.3158271,
+      "min_floor_slack_scaled": -0.07319120240057504
+    },
+    {
+      "j": 3,
+      "block": "X",
+      "max_abs_total_scaled": 1925034699.141539,
+      "min_floor_slack_scaled": 0.009999999970975748
+    },
+    {
+      "j": 4,
+      "block": "X",
+      "max_abs_total_scaled": 1596793934.3026602,
+      "min_floor_slack_scaled": 92.25090857489924
+    },
+    {
+      "j": 5,
+      "block": "X",
+      "max_abs_total_scaled": 930550817.5279841,
+      "min_floor_slack_scaled": 3722.9413723947237
+    }
+  ],
+  "high_order_mass": {
+    "scalar_with_atom": 23041.0,
+    "spin_one": 9984.0,
+    "sqrt_with_atom": 24577.09544511501
+  },
+  "equality_rows": 115,
+  "coefficient_count": 120,
+  "free_dimension": 5,
+  "equality_condition_display": 4558308704116.714,
+  "scope": "Coarse finite LP feasible; finer floating annulus check fails. Not a continuous positivity certificate."
+}

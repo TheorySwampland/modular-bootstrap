@@ -1,0 +1,105 @@
+"""Exact-affine-projection source budget for the single a=8 diagnostic.
+
+This bounds source total variation only; it is not a density certificate.
+Run with: uv run --with numpy --with python-flint python <this-file>
+"""
+import json, math, hashlib
+from pathlib import Path
+import numpy as np
+from flint import arb, arb_mat, ctx
+ctx.prec=4096
+N=32
+A=arb(8);D=arb(6)/5;C=arb(72)/25
+seed=Path(__file__).with_name('affine-neutral-seed-a8-pilot.npz')
+raw=np.load(seed)
+scale_num,scale_den=float(raw['scale']).as_integer_ratio()
+scale=arb(scale_num)/scale_den
+def report(stage,**kw):print(json.dumps(dict(stage=stage,**kw)),flush=True)
+def exact(x):
+    p,q=float(x).as_integer_ratio();return arb(p)/q
+scale=exact(raw['scale'])
+def add(x,y):
+    z=[arb(0) for _ in range(max(len(x),len(y)))]
+    for i,t in enumerate(x):z[i]+=t
+    for i,t in enumerate(y):z[i]+=t
+    return z
+def mul(x,y):
+    z=[arb(0) for _ in range(len(x)+len(y)-1)]
+    for i,s in enumerate(x):
+        for j,t in enumerate(y):z[i+j]+=s*t
+    return z
+def integral(p,r,lo,hi):return sum((c*(hi**(i+r+1)-lo**(i+r+1))/(i+r+1) for i,c in enumerate(p)),arb(0))
+def tau(b,j):return b+arb(j*j)/(4*b)
+block=[];ix=0;iy=0
+for j,label in [(j,label) for j in range(6) for label in ('I','X') if label=='X' or j<2*float(D)]:
+    left=arb(j) if label=='I' or j>=2*float(D) else tau(D,j)
+    right=tau(D,j) if label=='I' else tau(C,j)
+    lo=(left-j).sqrt();hi=(right-j).sqrt()
+    if label=='I':
+        ee=[exact(t) for t in raw['E'][ix:ix+N]];xx=[(e-j).sqrt() for e in ee]
+        yy=[scale*exact(t)/(e if j==0 else (e+j).sqrt()) for t,e in zip(raw['z'][ix:ix+N],ee)]
+        V=arb_mat([[x**k for k in range(N)] for x in xx]);sol=V.solve(arb_mat([[v] for v in yy]));p=[sol[k,0] for k in range(N)];iy+=N
+    else:
+        cc=-(lo+hi)/(hi-lo);dd=2/(hi-lo)
+        basis=[[arb(1)],[cc,dd],[2*cc**2-1,4*cc*dd,2*dd**2],[4*cc**3-3*cc,12*cc**2*dd-3*dd,12*cc*dd**2,4*dd**3]]
+        p=[arb(0)]
+        for b,c in zip(basis,raw['y'][iy:iy+4]):p=add(p,[scale*exact(c)*v for v in b])
+        iy+=4
+    block.append(dict(j=j,label=label,lo=lo,hi=hi,p=p));ix+=N
+
+def row_moment(j,s):
+    total=arb(0)
+    for b in block:
+        if b['j']!=j:continue
+        p,lo,hi=b['p'],b['lo'],b['hi']
+        if j==0:total+=2*integral(p,2*s+1,lo,hi)
+        else:total+=2*sum((arb(math.comb(s,k))*j**(s-k)*integral(p,2*k,lo,hi) for k in range(s+1)),arb(0))
+    return total
+def scalar_half():return sum((2*integral(b['p'],2,b['lo'],b['hi']) for b in block if b['j']==0),arb(0))
+for j in range(6):
+    b=next(b for b in block if b['j']==j and b['label']=='X');lo,hi=b['lo'],b['hi']
+    if j==0:
+        old=[row_moment(0,0),scalar_half(),row_moment(0,1),row_moment(0,2)]
+        target=[arb(-3),-D.sqrt(),2*A-2-D,-A*A-(A-2)**2-D*D]
+        powers=[0,1,2,3];mat=arb_mat([[2*integral([arb(0)]*p+[arb(1)],r,lo,hi) for p in powers] for r in [1,2,3,5]])
+    else:
+        old=[row_moment(j,s) for s in range(3)]
+        target=[arb(1),1-A,(A-1)**2] if j==1 else [arb(0)]*3
+        powers=[0,1,2];mat=arb_mat([[2*sum((arb(math.comb(s,k))*j**(s-k)*integral([arb(0)]*p+[arb(1)],2*k,lo,hi) for k in range(s+1)),arb(0)) for p in powers] for s in range(3)])
+    delta=mat.solve(arb_mat([[t-v] for t,v in zip(target,old)]))
+    for k,p in enumerate(powers):b['p'][p]+=delta[k,0]
+report('exact_projection')
+
+def bernstein(p,lo,hi):
+    n=len(p)-1
+    power=[sum((p[i]*math.comb(i,k)*lo**(i-k)*(hi-lo)**k for i in range(k,n+1)),arb(0)) for k in range(n+1)]
+    return [sum((power[k]*arb(math.comb(j,k))/math.comb(n,k) for k in range(j+1)),arb(0)) for j in range(n+1)]
+def split_half(b):
+    left=[b[0]];right=[b[-1]]
+    for _ in range(len(b)-1):
+        b=[(x+y)/2 for x,y in zip(b,b[1:])];left.append(b[0]);right.append(b[-1])
+    return left,list(reversed(right))
+def bern_cells(p,lo,hi,depth=6):
+    cells=[bernstein(p,lo,hi)]
+    for _ in range(depth):cells=[v for b in cells for v in split_half(b)]
+    return cells
+def certified_abs_bound(values):
+    bound=arb(str(max(float(c.abs_upper()) for c in values)*1.000001+1e-60))
+    assert all(c.abs_upper()<bound for c in values)
+    return bound
+tv=arb(0);s3=arb(0);m1=arb(0)
+for b in block:
+    j,lo,hi=b['j'],b['lo'],b['hi'];cells=bern_cells(b['p'],lo,hi)
+    for k,co in enumerate(cells):
+        l=lo+(hi-lo)*k/len(cells);h=lo+(hi-lo)*(k+1)/len(cells);bound=certified_abs_bound(co)
+        mass=(h*h-l*l)*bound if j==0 else 2*(h-l)*bound
+        if j:mass*=2
+        tv+=mass;s3+=(j+h*h)**3*mass;m1+=(j+h*h)*mass
+tv+=1;m1+=D;s3+=D**3+A**3+(A-2)**3+2*(A-1)**3
+report('source_bound',positive_source_tv=tv.str(18),third_absolute_moment=s3.str(18))
+
+
+log_rate=tv.log()/A
+record=dict(status='SOURCE_BUDGET_ONLY',a=8,D='6/5',C='72/25',bits=ctx.prec,source_tv_upper=tv.str(25),source_first_moment_upper=m1.str(25),source_third_moment_upper=s3.str(25),log_tv_over_a_upper=log_rate.str(25),exterior_reference_rate=(4*arb.pi()*(arb(36)/100).sqrt()).str(25),seed_sha256=hashlib.sha256(seed.read_bytes()).hexdigest())
+Path(__file__).with_suffix('.json').write_text(json.dumps(record,indent=2)+'\n')
+print(json.dumps(record,indent=2))
