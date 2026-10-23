@@ -1,0 +1,119 @@
+{
+  "status": "PASS_FULL_INVERSE_POINTWISE_CERTIFICATE",
+  "a": "3",
+  "D": "0.45",
+  "C": "1.08",
+  "M": "1",
+  "bits": 512,
+  "kernel_degree": 32,
+  "source_degree": 100,
+  "positive_form_pivots": 33,
+  "finite_operator_coercivity": "[0.030000000000000000000000000000000000 +/- 3e-41]",
+  "full_operator_coercivity_lower_bound": "[0.030000000000000000000000000000000000 +/- 3e-41]",
+  "kernel_hilbert_schmidt_error_bound": "[8.4539895384788180415665645993504084e-44 +/- 3.40e-79]",
+  "capacity_enclosure": "[1.281210480040334941142908654535420e-7 +/- 8.33e-41]",
+  "capacity_error_bound": "[2.2078172117154085906400104528428096e-41 +/- 1.39e-76]",
+  "capacity_bessel_tail_bound": "[7.3651302272285996416041318301146705e-131 +/- 3.88e-167]",
+  "zeta_gap_enclosure": "[-0.0012453512106870577116376537368923935 +/- 1.72e-38]",
+  "source": {
+    "canonical_comparison": {
+      "source_uniform_tail_bound": "[5.0223681934655893997993042387587502e-145 +/- 4.79e-180]",
+      "tau_enclosure": "[-944.15328912054086815444278855452371 +/- 1.89e-33]",
+      "tau_error_bound": "[2.1801447270377151547438813520407824e-36 +/- 4.04e-71]",
+      "anchor_coefficient_enclosure": "[-7369218863.55165062483468249325852 +/- 4.99e-24]",
+      "point": [
+        {
+          "energy": "0.54",
+          "spin": 0,
+          "density_enclosure": "[2073739.827708118645784240437874188 +/- 8.10e-28]",
+          "full_operator_error_bound": "[2.1902720062678524012974216639691088e-30 +/- 4.85e-65]",
+          "sign": "POSITIVE",
+          "half_canonical_floor_deficit_enclosure": "[-12543.478158612718893546875982099 +/- 7.29e-28]",
+          "half_canonical_floor_deficit_positive": false
+        },
+        {
+          "energy": "0.55",
+          "spin": 0,
+          "density_enclosure": "[2283031.71430959259432357876209235 +/- 3.18e-27]",
+          "full_operator_error_bound": "[3.9634942285069058888800687874451391e-30 +/- 2.31e-65]",
+          "sign": "POSITIVE",
+          "half_canonical_floor_deficit_enclosure": "[110727.72085335141559213934479410 +/- 3.58e-27]",
+          "half_canonical_floor_deficit_positive": true
+        },
+        {
+          "energy": "0.56",
+          "spin": 0,
+          "density_enclosure": "[2707053.58219694186885677965203314 +/- 4.00e-27]",
+          "full_operator_error_bound": "[7.1349007473486284522341770579143301e-30 +/- 3.10e-65]",
+          "sign": "POSITIVE",
+          "half_canonical_floor_deficit_enclosure": "[68977.552857752056238238697774482 +/- 9.90e-28]",
+          "half_canonical_floor_deficit_positive": true
+        },
+        {
+          "energy": "1",
+          "spin": 1,
+          "density_enclosure": "[-1176855.025109041488358648929922408 +/- 4.17e-28]",
+          "full_operator_error_bound": "[3.9302522851445632656194788316724021e-31 +/- 8.95e-67]",
+          "sign": "NEGATIVE",
+          "half_canonical_floor_deficit_enclosure": "[1176855.025109041488358648929922408 +/- 4.17e-28]",
+          "half_canonical_floor_deficit_positive": true
+        },
+        {
+          "energy": "1.001",
+          "spin": 1,
+          "density_enclosure": "[-943456.224235756216231115606526765 +/- 4.52e-28]",
+          "full_operator_error_bound": "[9.5937254323386777037673323589900353e-31 +/- 2.10e-66]",
+          "sign": "NEGATIVE",
+          "half_canonical_floor_deficit_enclosure": "[1040307.441152653688867608016540107 +/- 7.88e-28]",
+          "half_canonical_floor_deficit_positive": true
+        }
+      ]
+    },
+    "full_mwk_scalar": {
+      "source_uniform_tail_bound": "[2.0089472773862357599197216955035001e-144 +/- 8.72e-181]",
+      "tau_enclosure": "[-957.25117665227212218503932540748927 +/- 1.30e-34]",
+      "tau_error_bound": "[2.1821609635136526976839832998721335e-36 +/- 9.28e-72]",
+      "anchor_coefficient_enclosure": "[-7424618718.94081196731723687803534 +/- 2.61e-24]",
+      "point": [
+        {
+          "energy": "0.54",
+          "spin": 0,
+          "density_enclosure": "[2055757.56684090439371820770960507 +/- 5.34e-27]",
+          "full_operator_error_bound": "[2.2067364226839450448331123750505580e-30 +/- 1.92e-65]",
+          "sign": "POSITIVE",
+          "half_canonical_floor_deficit_enclosure": "[5438.78270860153317248585228702 +/- 4.26e-27]",
+          "half_canonical_floor_deficit_positive": true
+        },
+        {
+          "energy": "0.55",
+          "spin": 0,
+          "density_enclosure": "[2262027.34035983997629055257286145 +/- 3.57e-27]",
+          "full_operator_error_bound": "[3.9932880711228796768940021806102322e-30 +/- 2.83e-65]",
+          "sign": "POSITIVE",
+          "half_canonical_floor_deficit_enclosure": "[131732.09480310403362516553402500 +/- 3.98e-27]",
+          "half_canonical_floor_deficit_positive": true
+        },
+        {
+          "energy": "0.56",
+          "spin": 0,
+          "density_enclosure": "[2683892.10793564032385305794577824 +/- 5.64e-27]",
+          "full_operator_error_bound": "[7.1885342580065154638149477418062868e-30 +/- 2.01e-65]",
+          "sign": "POSITIVE",
+          "half_canonical_floor_deficit_enclosure": "[92139.02711905360124196040402938 +/- 4.45e-27]",
+          "half_canonical_floor_deficit_positive": true
+        }
+      ],
+      "scalar_floor_interval": {
+        "energy_left": "0.549",
+        "energy_right": "0.551",
+        "floor": "0.5",
+        "deficit_enclosure_on_whole_interval": "[1.3e+5 +/- 6.76e+3]",
+        "positive_on_whole_interval": true,
+        "full_operator_and_source_error_bound": "[1.1804124070886911419842022339267474e-29 +/- 3.53e-64]",
+        "weighted_positive_moment_lower_bound": "[6145598.6749776795636584650614917386 +/- 4.45e-29]"
+      }
+    }
+  },
+  "seconds": 1.9770995830185711,
+  "limitation": "Selected finite-a signs and one scalar moment lower bound only; no certified root count, upper bound for the full moment, or asymptotic claim. Full-MWK nonzero-spin output is not evaluated."
+}
