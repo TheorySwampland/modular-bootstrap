@@ -14,6 +14,10 @@ Physics Atlas #59：[Sharp asymptotic primary gap for discrete integral modular 
 
 按题面要求确定 $\gamma_{\mathbb Z}$。
 
+**不推荐继续在现有方法内收紧常数。**
+
+指沿用已有的上界方法与构造继续调参、细化区间证书或改进小数位；研究转向寻找能改变界的新机制。
+
 ### 资源权限
 
 * 本机配置：计算资源为 Apple M2（8 核 CPU）、24 GiB 内存和约 100 GiB 可用硬盘；计算工具有 Wolfram Language、SageMath 和 Python，不限于所列工具。
