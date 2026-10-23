@@ -1,0 +1,32 @@
+{
+  "status": "NEGATIVE_CELL_MOMENT",
+  "bits": 1024,
+  "output_spin": 3,
+  "energy_cell_endpoint": [
+    3.5,
+    4.0
+  ],
+  "test_degree": 4096,
+  "test": "(1-sqrt(E-3))^N",
+  "kernel_degree": 80,
+  "arithmetic_cutoff": 200,
+  "uncorrected_edge": "[-288149642.539783890823200500879 +/- 4.95e-22]",
+  "uncorrected_edge_derivative": "[921321488961351.839482315733008 +/- 6.24e-17]",
+  "uniform_field_error": "[2434.2403387018876114646113 +/- 4.17e-23]",
+  "arithmetic_error": "[2434.2403387018873216442143 +/- 3.03e-23]",
+  "taylor_error": "[2.89820397011378029609615468367e-13 +/- 3.18e-44]",
+  "finite_moment": "[-35563.8897694612105432499271372 +/- 3.77e-26]",
+  "source_moment_error": "[0.48512299577897022368717794 +/- 3.53e-27]",
+  "denominator_error": "[1.01198671176670580522952518819e-199 +/- 3.59e-229]",
+  "q_norm_upper": "[878.42068388680538518300704 +/- 7.01e-24]",
+  "q_half_moment_upper": "[1998.4580014476613453368259 +/- 3.01e-23]",
+  "q_point_error_upper": "[452040.55026161135494663198 +/- 3.40e-21]",
+  "q_moment_error_upper": "[90.087762687159766397725049 +/- 6.55e-25]",
+  "endpoint_error_upper": "[9.82027028109043740842946878640e-2170 +/- 9.38e-2201]",
+  "corrected_moment_lower": "[-35654.462655144149279871339364 +/- 5.56e-25]",
+  "corrected_moment_upper": "[-35473.316883778271806628514910 +/- 8.81e-25]",
+  "elapsed": 1.41267562500434,
+  "seed_sha256": "faeb5089d2aad3af198e3338363800777c14acebc77ff88cb656028a18cf20bb",
+  "profile_sha256": "346db058101a4109fbae1014f3df8481df632853118cc195fbe96ced28edabba",
+  "inverse_sha256": "37ec46f67d0b51ab4a5fb1ab2d3c88f0c76d7b76c021b56db389bcaea4b68da8"
+}

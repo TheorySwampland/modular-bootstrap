@@ -1,0 +1,29 @@
+{
+  "annulus_gain_upper": "[50000.14259924677445538546 +/- 2.89e-21]",
+  "finite_annulus_gain": "50000.00000000000000000000",
+  "finite_gain_scan": [
+    {
+      "j": 0,
+      "bernstein_squared_upper_display": 1105322630.072648
+    },
+    {
+      "j": 1,
+      "bernstein_squared_upper_display": 90088482.69587646
+    },
+    {
+      "j": 2,
+      "bernstein_squared_upper_display": 17142592.708135616
+    }
+  ],
+  "annulus_kernel_tail": "[5.288388859597701394070775e-6 +/- 4.19e-31]",
+  "status": "PASS",
+  "degree": 40,
+  "cutoff": 1200,
+  "bits": 4096,
+  "mu": "[8.000000000000000000000000e-9 +/- 3e-37]",
+  "taylor_error": "[9.077854097794484474363609e-12 +/- 2.03e-37]",
+  "arithmetic_error": "[1.402432303111280931311042e-10 +/- 4.12e-35]",
+  "singular_lower": "[8.944256977890717893378934e-5 +/- 1.29e-30]",
+  "inverse_upper": "[11180.35855266566035547264 +/- 3.76e-21]",
+  "elapsed": 31.749777082994115
+}
