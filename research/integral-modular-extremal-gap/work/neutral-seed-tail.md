@@ -286,3 +286,5 @@ $$
 $$
 
 At the proposed ratios, the endpoints are $4.866934411\ldots$ and $7.539822369\ldots$. The lower endpoint is a necessary source cost; it is not an attained rate or a new obstruction to the proposed gap. Finite-charge variation values cannot be compared with the asymptotic lower inequality without retaining its charge-dependent prefactor.
+
+The subsequent [universal window obstruction](neutral-universal-variation.md) strengthens this necessary lower endpoint to $4\pi\sqrt{\kappa(1+\kappa)}$, independently of the chosen donor and without assuming annulus positivity. It applies to the final compact source after every cancellation. Consequently the strict exterior-cap criterion above requires $\beta>\kappa(1+\kappa)$; at $\kappa=.15$ the necessary source rate is $5.2192057\ldots$. The sufficient exterior estimate and the unproved construction premise remain unchanged.
