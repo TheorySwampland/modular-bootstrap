@@ -1,0 +1,35 @@
+{
+  "status": "ACTUAL_INITIAL_DENSITY_ENERGY_ENCLOSURE",
+  "case": {
+    "a": "17/5",
+    "D": "51/100",
+    "B": "51/100",
+    "C": "153/125"
+  },
+  "input": [
+    "physical-obstacle-model.json",
+    "physical-finite-kernel.json",
+    "physical-niebur-coefficient.json"
+  ],
+  "identity": "Q(p_D)=<h_D,P_D^-1 h_D>+tau^2/Gamma; q0=-P_D^-1 h_D is Q-orthogonal to the band-preserving unit-threshold anchor.",
+  "identity_source": "intrinsic-initialization.md, INI-17",
+  "saved_solution_identity": "Restricting saved source_screened to D equals the exact finite u_D; no solve is performed.",
+  "inner_energy_finite": "[15976402776769.28607903445493023029090246038721756699666169383024927042 +/- 1.33e-59]",
+  "inner_source_error": "[1.772076275152316329485642006311095873928522081979655933434390183616133e-38 +/- 2.84e-108]",
+  "inner_operator_error": "[9.882332752130161746866409034532157722973189217702034980348663800627570e-50 +/- 9.03e-121]",
+  "inner_solution_norm_bound": "[32581647.79877501725868784147461655809399144305630730063729306646081165 +/- 4.96e-63]",
+  "inner_coercivity": "[9.999999999999999999999999999999999999990117667247869838253e-11 +/- 4.35e-69]",
+  "inner_residual_bound": "[1.772398257837476533428370177070365035524920895214408241173116216981076e-38 +/- 1.00e-108]",
+  "inner_linear_energy_error": "[1.154848208656009919244850573141318708587025917789774673747831899358689e-30 +/- 4.57e-101]",
+  "inner_residual_energy_error": "[3.141395584385321945955058016423792741289802003723851496819e-66 +/- 2.89e-124]",
+  "inner_energy_error": "[1.154848208656009919244850573141318711728421502175096619702889915782482e-30 +/- 2.14e-100]",
+  "inner_energy_actual": "[15976402776769.28607903445493023029090246039 +/- 3.94e-30]",
+  "anchor_energy_actual": "[346922629504986.6676433349 +/- 7.53e-11]",
+  "initial_energy_actual": "[362899032281755.953722369 +/- 4.31e-10]",
+  "initial_root_energy_actual": "[19049908.98355569450363133 +/- 6.17e-18]",
+  "repair_energy_upper_supplied": "1.5444777349706761e13",
+  "repair_bound_source": "Parent's completed actual repair certificate; this script does not recompute it.",
+  "corrected_total_energy_upper": "[378343809631462.7147223694301994165257208019726128407928279871532892790 +/- 3.51e-56]",
+  "corrected_total_root_energy_upper": "[19451061.91526474769198479873480484080440894371055699445925583987803563 +/- 4.73e-64]",
+  "scope": "Density energy only; the protected atom is kept separate. The corrected-total bound uses Q-orthogonality of the compact minimum initializer to the admitted repair. No charge asymptotic is claimed."
+}
