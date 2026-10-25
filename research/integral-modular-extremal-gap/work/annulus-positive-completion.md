@@ -4,6 +4,8 @@ A threshold-free correction that preserves an already prescribed band can make t
 
 When the inverse threshold mode has one sign, one scalar inequality is necessary and sufficient for finite-annulus positivity. For the coherently cleared canonical source, its left-hand side is exactly the threshold of the ordinary inverse on the larger band. Neither the useful large-charge size of the sign-balance factor nor the required exterior reserve estimate has been established here. No larger primary gap follows yet.
 
+The later [actual signed-repair theorem](actual-signed-annulus-repair.md) proves that the monotone deficit-filling responses below exceed the proposed reserve for the intrinsic and compact minimum initializers. Their feasibility identities remain valid. A repair within that reserve must also reduce existing positive continuum; the [positive-cone calculation](positive-cone-coercivity.md) gives its exact contact-source form and explains why a uniform cone-coercivity estimate alone cannot certify the cost.
+
 The [entry](../ENTRY.md) was reread in full. The accepted inputs are the full positive band operator, ordinary-measure inverse, threshold functional, and energy-to-exterior estimate in [shaped-inverse.md](shaped-inverse.md). The screened kernel and finite enlargement identity are recorded in [shaped-cutoff-flow.md](shaped-cutoff-flow.md). The present deduction does not replace the full kernel by its arithmetic-free part. It awaits independent review.
 
 ## Schur operator and threshold mode
