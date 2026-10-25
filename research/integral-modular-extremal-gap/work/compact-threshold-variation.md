@@ -4,6 +4,8 @@ For every fixed outer-to-inner ratio \(\rho>2\), a unit-threshold anchor can be 
 
 The construction uses Bessel order \(n\) growing linearly with \(D\) to make the part beyond \(\Omega_{\rho D}\) negligible in the intrinsic threshold energy. It retains the full arithmetic kernel and its scalar rank term. The anchor is signed, and its annulus response is not proved nonnegative. This supplies an actual compact building block, not a complete positive initializer or a new spectral-gap bound.
 
+The subsequent [nested capacity identity](intrinsic-initialization.md) gives the exact compact minimum anchor at every fixed ratio \(\rho>1\), with the same \(8\pi D\) variation-rate bound, through a difference of ordinary inverse prices. The proof below remains an explicit growing-order-window realization at \(\rho>2\); its support restriction is not a restriction on all compact threshold anchors.
+
 The [entry](../ENTRY.md) was read in full. The exact odd-window transform is from [threshold source reduction](threshold-source-reduction.md). The full-kernel lift, intrinsic threshold capacity and independence of the window are from [threshold Schur representation](threshold-schur-representer.md). The sharp shaped inverse rate is [derivative-window energy](derivative-window-energy.md). The scalar integrability step uses the accepted ordinary-measure bounds in [Appendix B](../input/paper/appendices/B-inversion-repair.tex). New deductions await separate review.
 
 ## Statement
