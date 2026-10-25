@@ -27,7 +27,7 @@ R=Q+12g\otimes g,
 \qquad g_J(E)=\mathbf1_{J=0}\sqrt E,
 \qquad
 t(\chi)=\sum_Jc_J\int d\chi_J,
-\quad c_0=-1,quad c_J=2d(|J|)\ (J\ne0).
+\quad c_0=-1,\quad c_J=2d(|J|)\ (J\ne0).
 \tag{TSV-2}
 $$
 
