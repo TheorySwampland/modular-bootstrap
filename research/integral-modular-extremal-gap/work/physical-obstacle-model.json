@@ -11,8 +11,8 @@
   "export_digits": 180,
   "dimension": 154,
   "input": {
-    "coefficient": "/Users/Reiko/Project/Research/modular-bootstrap/research/integral-modular-extremal-gap/work/physical-niebur-coefficient.json",
-    "accepted_kernel": "/Users/Reiko/Project/Research/modular-bootstrap/research/integral-modular-extremal-gap/work/physical-finite-kernel.json"
+    "coefficient": "/Users/Reiko/Project/Research/Topic/modular-bootstrap/research/integral-modular-extremal-gap/work/physical-niebur-coefficient.json",
+    "accepted_kernel": "/Users/Reiko/Project/Research/Topic/modular-bootstrap/research/integral-modular-extremal-gap/work/physical-finite-kernel.json"
   },
   "finite_model_semantics": "Exact symmetric midpoint of the C-normalized order-50 complete physical kernel, with exact finite screened solve. Export balls contain numerical operations only; actual-model errors are in actual_error.",
   "basis": {
