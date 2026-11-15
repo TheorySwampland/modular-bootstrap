@@ -7,7 +7,9 @@
 | 上游 κ 研究 | [chimingchang/modular-bootstrap](https://github.com/chimingchang/modular-bootstrap/tree/316f39ff23861b34b74ee7226a04cd729d758749/research/conjecture-d/kappa-theorem-progress-2026-09-28)，提交 `316f39f` | 研究记录，按其标注的证据状态采用 |
 | 本仓库 κ 单元的成果入口：[modular-bootstrap-kappa-bound](../../modular-bootstrap-kappa-bound/output/RESULT.md)、[modular-bootstrap-kappa-bound-2](../../modular-bootstrap-kappa-bound-2/output/RESULT.md) | 本仓库，提交 `3613190` | 研究记录，按其标注的证据状态采用 |
 | [0.116837 上界的证明](../../modular-bootstrap-kappa-bound-2/work/upper-bound-audit/REPORT.md) | 本仓库，提交 `3613190` | 研究记录，按其标注的证据状态采用 |
+| [*The Spectral Edge at Large Central Charge and Black Hole Statistics*](https://arxiv.org/abs/2610.31413v2) | [arXiv:2610.31413v2](https://arxiv.org/abs/2610.31413v2)，Eric Perlmutter，2026-10-22 | 参考；近期相关文献，不是本题的解答 |
 
 * 题面只把相对链接改为来源仓库同一提交的链接；题面引用论文 v1，这里采用 v2。
 * 论文源码取自 `paper/v2/`，原样复制，未收录其中的工作说明与构建脚本。
 * κ 单元的题面与完成标准不同于本单元；其路线、待办与额外限制不构成本单元的要求。
+* 近期相关文献由选题会话于 2026-11-15 检索列入，只给链接，未在本单元保存源码；仅作参考，不必花大量资源复核其论证。
