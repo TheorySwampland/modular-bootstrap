@@ -6,14 +6,14 @@
 
 | 工具 | 本机入口 | 本题可考虑的用途 |
 | --- | --- | --- |
-| Wolfram Language | `$HOME/Project/Home/LocalEnv/bin/WolframKernel` | 带参数的积分变换、渐近展开、指数率的驻点与消元、精确代数和高精度探索 |
+| Wolfram Language | `$HOME/.local/bin/WolframKernel` | 带参数的积分变换、渐近展开、指数率的驻点与消元、精确代数和高精度探索 |
 | SageMath | `/usr/local/bin/sage` | 有理数及代数数运算、多项式计算、精确线性代数；按需要选用区间或球算术 |
 | Python | `uv run python` | 重跑已有有理数区间证书、参数探索、数据分析；按需要增加符号或高精度库 |
 
 Wolfram 优先采用文件执行，保留参数域、假设、分支选择和关键表达式。例如，从本单元目录运行：
 
 ```sh
-"$HOME/Project/Home/LocalEnv/bin/WolframKernel" -script <script.wl>
+"$HOME/.local/bin/WolframKernel" -script <script.wl>
 ```
 
 Sage 脚本可用：
