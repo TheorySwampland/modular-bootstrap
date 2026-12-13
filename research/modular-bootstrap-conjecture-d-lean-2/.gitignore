@@ -1,7 +1,0 @@
-# Build output
-**/.lake/
-*.ilean
-*.olean
-*.olean.private
-*.olean.server
-.lake/

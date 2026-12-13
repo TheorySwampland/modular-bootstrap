@@ -1,4 +1,0 @@
-# Local formalization/runtime artifacts; source and dependency locks stay tracked.
-.lake/
-**/.lake/
-work/tmp/
