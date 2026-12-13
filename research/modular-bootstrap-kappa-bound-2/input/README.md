@@ -26,6 +26,6 @@ Markdown 阅读副本仅修订链接目标：已收录材料链接到本地，�
 
 * [结果总览](../../modular-bootstrap-kappa-bound/output/RESULT.md)：证明、计算与复核记录的入口。
 * [旧输入说明](../../modular-bootstrap-kappa-bound/input/README.md)：原始材料与同仓库 Lean 依赖的来源。
-* [Lean 来源说明](../../modular-bootstrap-conjecture-d-lean-2/input/source-map.md)：相关形式化输入的版本与构造差异。
+* [Lean 来源说明](https://github.com/ACACIA0047/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/input/source-map.md)：相关形式化输入的版本与构造差异。
 
 题面以上游主问题为准；文献与旧研究结论保留各自假设和证据状态，历史运行安排不作为当前任务指令。

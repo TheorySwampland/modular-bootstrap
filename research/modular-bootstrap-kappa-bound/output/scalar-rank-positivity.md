@@ -34,7 +34,7 @@ A_C:=P_C-12|g_C\rangle\langle g_C|=I+\mathcal Q_C.
 Here \(A_C\) is a full-spin operator; it is not the notation for the corrected scalar block in some earlier reports. The rank convention is
 \((|g_C\rangle\langle g_C|)f=g_C\langle g_C,f\rangle\).
 
-The inherited theorem gives \(P_C>0\), but does not assert \(A_C\ge0\). The [original expanded proof](../../modular-bootstrap-conjecture-d-lean-2/input/source/counterexample/expanded.tex), Appendix “The energy-space Gram identity,” explains the distinction. Its spatial pretrace kernel has multiplier
+The inherited theorem gives \(P_C>0\), but does not assert \(A_C\ge0\). The [original expanded proof](https://github.com/ACACIA0047/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/input/source/counterexample/expanded.tex), Appendix “The energy-space Gram identity,” explains the distinction. Its spatial pretrace kernel has multiplier
 
 \[
 h_{1/2}(r)=\frac{\pi}{r\sinh\pi r}>0\quad(r\in\mathbb R\setminus\{0\}),

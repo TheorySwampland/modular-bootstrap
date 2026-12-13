@@ -186,7 +186,7 @@ l_D=\max(-D,-m/H),\qquad u_D=D.
 
 ## HMR 对最小修补大小的必要界
 
-这一节必须先规定阈值已经正确的基准。固定 \(D_0\ge2\)，在选择无界 \(a\) 之前取定原始完整阈值 anchor \(\mathcal A_{D_0}\)。按照 [anchor-only 初始化](../../modular-bootstrap-conjecture-d-lean-2/input/source/repair/anchor-only-initialization.md) 的式 (A1)、(A8)，定义
+这一节必须先规定阈值已经正确的基准。固定 \(D_0\ge2\)，在选择无界 \(a\) 之前取定原始完整阈值 anchor \(\mathcal A_{D_0}\)。按照 [anchor-only 初始化](https://github.com/ACACIA0047/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/input/source/repair/anchor-only-initialization.md) 的式 (A1)、(A8)，定义
 
 \[
 F_a^{\rm fix}=F_a^{\rm MWK}+6\mathcal A_{D_0},\qquad

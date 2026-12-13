@@ -136,7 +136,7 @@ The remaining work notes analyze the [ordinary scalar residual](../work/weighted
 
 Throughout c_L = c_R = c, a = (c − 1)/12, Δ = h + h̄, J = h − h̄, and E = Δ − a. A fixed parameter κ is selected **before** the unbounded family of central charges. The optimized exact-marker variant has Δ₁ = (1 + κ)a, where Δ₁ minimizes over all spins.
 
-The admissible objects are the complete pure torus spectra from the [contract](../../modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Contract.lean): one prescribed Virasoro vacuum, positive nonvacuum left/right weights, positive integer multiplicities, integer spins, local finiteness, thermal convergence at every positive temperature, full S and T invariance of the same character partition function on the upper half-plane, and E ≥ |J| including its boundary. No OPE or higher-genus assumption is added.
+The admissible objects are the complete pure torus spectra from the [contract](https://github.com/ACACIA0047/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Contract.lean): one prescribed Virasoro vacuum, positive nonvacuum left/right weights, positive integer multiplicities, integer spins, local finiteness, thermal convergence at every positive temperature, full S and T invariance of the same character partition function on the upper half-plane, and E ≥ |J| including its boundary. No OPE or higher-genus assumption is added.
 
 For any specified output class C(c), use the problem's definition
 
@@ -152,7 +152,7 @@ The universal upper bound covers every subclass of the full admissible class. Th
 
 | Claim | Precise scope and evidence |
 | --- | --- |
-| One fixed κ = 1/M > 0 exists | Accepted [lean-2 theorem](../../modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Counterexample.lean), inspected at repository baseline `bdf28049d95cdaeb41fd3d83c209f8227a16378c`. Every sufficiently large integer n has c = 12Mn + 1 and exact gap (M + 1)n. |
+| One fixed κ = 1/M > 0 exists | Accepted [lean-2 theorem](https://github.com/ACACIA0047/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Counterexample.lean), inspected at repository baseline `bdf28049d95cdaeb41fd3d83c209f8227a16378c`. Every sufficiently large integer n has c = 12Mn + 1 and exact gap (M + 1)n. |
 | Every fixed 0 < κ < (5√5 − 11)/2 is feasible | Inherited shaped construction, conditional on its quantitative analytic premises; [contract audit](../work/feasibility-audit.md). Geometry is fixed before taking sufficiently large integers K with a = 100K/31. The no-lattice, half-open variant has exactly one scalar at b and all other primaries above b. |
 | Sharp full inverse rate 8π and uniform repair coefficient 4π | New [thermal-window proof](inverse-rate.md), with an explicit domain argument for the all-spin null functional and independent [review](../work/inverse-review.md). The inverse upper rate retains the inherited all-q estimate as a premise. |
 | Actual source cost in polynomial norm and inverse energy | New source-specific consequence in [the same proof](inverse-rate.md), using the leading vacuum factor and smaller remainder. It applies to fixed 0 < κ < β < 1. |
