@@ -1,6 +1,6 @@
 {
   "scope": "Validated omitted moments of the exact actual-source Riesz profile; no complete energy upper bound or asymptotic claim",
-  "source_certificate": "/Users/Reiko/Project/Research/modular-bootstrap/research/modular-bootstrap-kappa-bound/output/physical-cost-12-certificate.json",
+  "source_certificate": "/Users/Reiko/Project/Research/Topic/modular-bootstrap/research/modular-bootstrap-kappa-bound/output/physical-cost-12-certificate.json",
   "source_certificate_sha256": "264b7a8e31635c27eed648e84df4bdacda2dc0083a80faf1636dfc5bcc506890",
   "integral_implementation_sha256": "ac22a9eec3db264777d749771211ae9c33ec64c317ba5d8f14819a01d285b124",
   "dependency": {
