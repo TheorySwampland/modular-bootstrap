@@ -2,7 +2,7 @@
 
 The repository moved from `$HOME/Project/Research/modular-bootstrap/` to `$HOME/Project/Research/Topic/modular-bootstrap/` on 2026-11-10, when `$HOME/Project/Research/` was split into category directories. The full mapping is `$HOME/Project/Research/.archive/migration/migration.yaml`.
 
-5 files in this unit still record the old path: 5 JSON, under `output/` and `work/`. They are pinned by hashes in other records, or carry hashes of their own that may cover the recorded paths, so they keep their original bytes.
+4 files in this unit still record the old path: 4 JSON, under `output/` and `work/`. They are pinned by hashes in other records, so they keep their original bytes.
 
 Read `$HOME/Project/Research/modular-bootstrap/` in them as `$HOME/Project/Research/Topic/modular-bootstrap/`.
 
