@@ -1,6 +1,8 @@
 # Uncertainty theorem source
 
-The exact publisher PDF [bonami-demange-jaming-2003.pdf](bonami-demange-jaming-2003.pdf) was downloaded on 2026-09-29 from [EMS Press](https://ems.press/content/serial-article-files/38036?nt=1). Its bytes have not been edited.
+> Local paper files are available in this directory at commit `becc2de77a8d`.
+
+The exact publisher PDF [bonami-demange-jaming-2003.pdf](https://doi.org/10.4171/RMI/337) was downloaded on 2026-09-29 from [EMS Press](https://ems.press/content/serial-article-files/38036?nt=1). Its bytes have not been edited.
 
 * Article: Aline Bonami, Bruno Demange, Philippe Jaming, “Hermite functions and uncertainty principles for the Fourier and the windowed Fourier transforms,” *Revista Matemática Iberoamericana* **19** (2003), 23–55.
 * DOI: [10.4171/RMI/337](https://doi.org/10.4171/RMI/337).
