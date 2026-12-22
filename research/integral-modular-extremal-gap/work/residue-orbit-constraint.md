@@ -58,7 +58,7 @@ The triangle inequality proves the lower bound, and placing the entire coefficie
 
 ## Real upper-half-plane ledger
 
-The exact HMR kernel satisfies \(R(z)=R(1-z)\), together with Schwarz reflection. The first identity is property 1 in the archived [HMR kernel source](../../modular-bootstrap-kappa-bound-2/input/arxiv/1905.01319v2/source/Sections/ReviewFunctionals.tex); the alpha kernel has the same property. Multiplication by the real symmetric balanced factors preserves both identities. They therefore hold for each actual channel and their complementary sum.
+The exact HMR kernel satisfies \(R(z)=R(1-z)\), together with Schwarz reflection. The first identity is property 1 in the archived [HMR kernel source](../../modular-bootstrap-kappa-bound-2/input/arxiv/1905.01319v2/README.md); the alpha kernel has the same property. Multiplication by the real symmetric balanced factors preserves both identities. They therefore hold for each actual channel and their complementary sum.
 
 For an upper-half-plane pole \(p\), put \(Bp=1-\bar p\). Write the principal part of the combined kernel as
 

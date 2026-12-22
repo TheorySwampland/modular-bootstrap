@@ -108,7 +108,7 @@ F_a^{\rm fix}=F_a^{\rm MWK}+6\mathcal A_{D_0},\qquad
 \tag{6}
 \]
 
-MWK 的阈值是 \(-6\)，anchor 的阈值是 1，所以基准阈值恰为零。\(\mu_a^{\rm fix}\) 包括六份 anchor 的直接和诱导连续输出；源不能替换为纯真空连续源。固定 anchor 的全自旋尾部为与 \(a\) 无关的多项式界，故在 \(E\ge\kappa a\)、固定 \(\kappa>0\) 时相对 \(H_{a,10}\) 一致指数小。依据是 [anchor-only 初始化](https://github.com/ACACIA0047/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/input/source/repair/anchor-only-initialization.md)；本节不使用随 \(a\) 增长的阈值 anchor。
+MWK 的阈值是 \(-6\)，anchor 的阈值是 1，所以基准阈值恰为零。\(\mu_a^{\rm fix}\) 包括六份 anchor 的直接和诱导连续输出；源不能替换为纯真空连续源。固定 anchor 的全自旋尾部为与 \(a\) 无关的多项式界，故在 \(E\ge\kappa a\)、固定 \(\kappa>0\) 时相对 \(H_{a,10}\) 一致指数小。依据是 [anchor-only 初始化](https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/input/source/repair/anchor-only-initialization.md)；本节不使用随 \(a\) 增长的阈值 anchor。
 
 取固定 \(0<\kappa<\beta\)，\(b=\kappa a\)、\(B=\beta a\)，记 \(D_p(a)=D_{a,B,p}(\nu_b^{\rm fix})\)。保留以下前提：
 

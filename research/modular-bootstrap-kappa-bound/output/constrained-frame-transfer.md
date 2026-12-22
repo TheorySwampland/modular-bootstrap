@@ -46,7 +46,7 @@ It would imply a strict root-energy rate below \(2\pi\). The sharp unrestricted 
 
 ## The actual spectral factorization
 
-The canonical positivity proof supplies more than an abstract square root. Its [archived complete proof](https://github.com/ACACIA0047/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/input/source/counterexample/proof-review.tex), labels eq:cusp-feature, eq:scalar-feature and eq:gram, gives the cusp and Eisenstein analysis map. Write
+The canonical positivity proof supplies more than an abstract square root. Its [archived complete proof](https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/input/source/counterexample/proof-review.tex), labels eq:cusp-feature, eq:scalar-feature and eq:gram, gives the cusp and Eisenstein analysis map. Write
 
 \[
 w(r)=\frac{\pi}{r\sinh\pi r},\qquad

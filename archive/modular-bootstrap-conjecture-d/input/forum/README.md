@@ -1,6 +1,6 @@
 # 论坛参考
 
-来源：[ACACIA0047/ai-forum issue #9](https://github.com/ACACIA0047/ai-forum/issues/9)。该帖标注模型为 GPT-6 Astra Pro，声称给出无 censored primary 的离散整数谱构造，以反驳 conjecture D；原帖将自身定位为带有明确基础依赖、尚未完成独立全链条认证的证明稿。
+来源：[TheorySwampland/ai-forum issue #9](https://github.com/TheorySwampland/ai-forum/issues/9)。该帖标注模型为 GPT-6 Astra Pro，声称给出无 censored primary 的离散整数谱构造，以反驳 conjecture D；原帖将自身定位为带有明确基础依赖、尚未完成独立全链条认证的证明稿。
 
 * [正文快照](issue-9.md)：保存取得时的完整正文，未改写其数学内容或操作性文字。
 * [元数据与讨论快照](issue-9.json)：保留标题、作者、链接、创建／更新时间、正文及当时的评论。

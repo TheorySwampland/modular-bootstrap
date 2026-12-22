@@ -4,6 +4,6 @@
 
 | 版本 | 版本日期 | 文献 | 本地输入 |
 | --- | --- | --- | --- |
-| [1407.6008v1](https://arxiv.org/abs/1407.6008v1) | 2014-07-22 | Poincare Series, 3D Gravity and CFT Spectroscopy | [TeX](1407.6008v1/source/final.tex) · [原始包](1407.6008v1/source.tar.gz) · [元数据](1407.6008v1/metadata.json) |
-| [1905.01319v2](https://arxiv.org/abs/1905.01319v2) | 2019-09-17 | Sphere Packing and Quantum Gravity | [TeX](1905.01319v2/source/ModularBootstrapArXiv.tex) · [原始包](1905.01319v2/source.tar.gz) · [元数据](1905.01319v2/metadata.json) |
-| [2604.01275v3](https://arxiv.org/abs/2604.01275v3) | 2026-08-02 | Descending into the Modular Bootstrap | [TeX](2604.01275v3/source/main.tex) · [原始包](2604.01275v3/source.tar.gz) · [元数据](2604.01275v3/metadata.json) |
+| [1407.6008v1](https://arxiv.org/abs/1407.6008v1) | 2014-07-22 | Poincare Series, 3D Gravity and CFT Spectroscopy | [TeX](1407.6008v1/README.md) · [原始包](1407.6008v1/README.md) · [元数据](1407.6008v1/metadata.json) |
+| [1905.01319v2](https://arxiv.org/abs/1905.01319v2) | 2019-09-17 | Sphere Packing and Quantum Gravity | [TeX](1905.01319v2/README.md) · [原始包](1905.01319v2/README.md) · [元数据](1905.01319v2/metadata.json) |
+| [2604.01275v3](https://arxiv.org/abs/2604.01275v3) | 2026-08-02 | Descending into the Modular Bootstrap | [TeX](2604.01275v3/README.md) · [原始包](2604.01275v3/README.md) · [元数据](2604.01275v3/metadata.json) |

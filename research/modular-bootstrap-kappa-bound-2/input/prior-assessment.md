@@ -10,7 +10,7 @@
 
 | 结论 | 证据与假设 | 适用范围 |
 | --- | --- | --- |
-| 存在固定整数 \(M>100\)，对所有充分大整数 n，在 \(c=12Mn+1\) 有精确 gap \((M+1)n\) | Lean 的 [公开定理](https://github.com/ACACIA0047/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Counterexample.lean) 与 [谱定义](https://github.com/ACACIA0047/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Contract.lean) | 子列上的小正参数基线，不能单独推出本题完整存在区间 |
+| 存在固定整数 \(M>100\)，对所有充分大整数 n，在 \(c=12Mn+1\) 有精确 gap \((M+1)n\) | Lean 的 [公开定理](https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Counterexample.lean) 与 [谱定义](https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Contract.lean) | 子列上的小正参数基线，不能单独推出本题完整存在区间 |
 | 黄金值 \(\kappa_g=(5\sqrt5-11)/2\approx0.09016994374947424\) | [rate](../../modular-bootstrap-kappa-bound/output/rate.md) 与 [feasibility audit](../../modular-bootstrap-kappa-bound/work/feasibility-audit.md)；依赖 canonical completion、all-spin 算术界、Gram 正性、矩形逆界、shaped 定量估计及 prescribed-count 求积 | 旧问题的条件性下界；迁移至本题须保留解析前提并衔接全实数量词 |
 | \(\kappa_*\le K_{\rm HMR}\approx0.411209376108679245\) | [普适界](../../modular-bootstrap-kappa-bound/output/universal-bound.md) 与 [复核](../../modular-bootstrap-kappa-bound/work/universal-review.md)；移植 HMR 解析 functional theorem，使用局部有限、正性与所有温度热收敛 | 覆盖完整谱类，不依赖 MWK 构造、OPE 或 higher genus |
 | \(\kappa_*\le1\) | [热界证明](../../modular-bootstrap-kappa-bound/output/thermal-bound.md) | 较弱但不依赖 HMR 特殊函数定理的普适界 |

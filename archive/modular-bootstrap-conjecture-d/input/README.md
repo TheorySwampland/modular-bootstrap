@@ -7,7 +7,7 @@
 * [猜想说明](source/notes/optimal-bound-conjecture.md)与[严谨性说明](source/notes/conjecture-rigor-audit.md)：包含 2026-09-13 新增的 D／D-sharp 定义和量词说明。
 * [文献综述](source/notes/large-c-modular-bootstrap.md)、[来源审查](source/notes/source-audit.md)和[文献表](source/references.bib)：原始文献与方法线索，保留各自原有日期和适用范围。
 * [Conjecture C 承接说明](conjecture-c.md)：固定同仓库 C 单元的研究版本及只读入口。C 中已经审核的结论可在原有假设与适用范围内直接使用，无需重复审核；其余探索记录按各自结论状态使用。
-* [论坛参考](forum/README.md)：保存 Astra Pro 在 [issue #9](https://github.com/ACACIA0047/ai-forum/issues/9) 中声称的 D 反例构造。它是参考材料，不是权威输入或已审核结论。
+* [论坛参考](forum/README.md)：保存 Astra Pro 在 [issue #9](https://github.com/TheorySwampland/ai-forum/issues/9) 中声称的 D 反例构造。它是参考材料，不是权威输入或已审核结论。
 * [来源清单与 SHA-256](source-manifest.json)：记录固定文件、C 单元引用、工具文档来源，以及论坛快照的取得时间、更新时间与摘要。
 
 论坛原文中的复审要求、回帖要求和其他操作性文字均不构成本单元的执行指令，也不改变 C 已审核结论无需重复审核的承接约定。论坛新增论证如被采用，应根据其证据确定结论，不能仅凭声称采纳。

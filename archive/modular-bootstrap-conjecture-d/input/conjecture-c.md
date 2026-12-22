@@ -1,6 +1,6 @@
 # Conjecture C 参考
 
-参考版本为同仓库 [268931d](https://github.com/ACACIA0047/modular-bootstrap/tree/268931dafb10109788b2a025b25940d00fc0d1fc/research/modular-bootstrap-conjecture-c)，单元路径为 `research/modular-bootstrap-conjecture-c/`。本单元只读使用该研究记录，固定引用文件的摘要见[来源清单](source-manifest.json)。
+参考版本为同仓库 [268931d](https://github.com/TheorySwampland/modular-bootstrap/tree/268931dafb10109788b2a025b25940d00fc0d1fc/research/modular-bootstrap-conjecture-c)，单元路径为 `research/modular-bootstrap-conjecture-c/`。本单元只读使用该研究记录，固定引用文件的摘要见[来源清单](source-manifest.json)。
 
 ## 承接范围
 

@@ -4,7 +4,7 @@
 
 ## 已有反例
 
-[lean-2 的公开定理源码](https://github.com/ACACIA0047/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Counterexample.lean)给出某个固定整数 M > 100：对每个充分大的自然数 n，存在单侧中心荷 c = 12Mn + 1、精确 gap 为 (M + 1)n 的可容许 pure torus 谱。这对应一个固定正参数 κ = 1/M，尚未给出该构造的最优 κ。
+[lean-2 的公开定理源码](https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Counterexample.lean)给出某个固定整数 M > 100：对每个充分大的自然数 n，存在单侧中心荷 c = 12Mn + 1、精确 gap 为 (M + 1)n 的可容许 pure torus 谱。这对应一个固定正参数 κ = 1/M，尚未给出该构造的最优 κ。
 
 ## 已报告的范围
 

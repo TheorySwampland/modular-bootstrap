@@ -48,7 +48,7 @@ Q_{jJ}(e,E)={}&2\mathbf1_{jJ\ne0}Z_{j,J}(1/2)\\
 \tag{3}
 \]
 
-The continued central coefficient is retained. On any compact set of complex \((e,E)\), the bracket in (3) is \(O(s^{-2})\), uniformly on that set. Since \(|S(j,J;s)|\le s\), the series converges locally normally. Thus \(Q_{jJ}\) is jointly entire in its two energy variables. The same argument is recorded for the uncorrected kernel in the [original continuum reference, equation (2)](https://github.com/ACACIA0047/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/input/source/common/gapped-continuous-reference.md). In particular,
+The continued central coefficient is retained. On any compact set of complex \((e,E)\), the bracket in (3) is \(O(s^{-2})\), uniformly on that set. Since \(|S(j,J;s)|\le s\), the series converges locally normally. Thus \(Q_{jJ}\) is jointly entire in its two energy variables. The same argument is recorded for the uncorrected kernel in the [original continuum reference, equation (2)](https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/input/source/common/gapped-continuous-reference.md). In particular,
 
 \[
 Q_{0J}(0,E)=0,\qquad Q_{j0}(e,0)=0.

@@ -1,6 +1,6 @@
 # 典范壳层集中估计的独立复核
 
-复核日期：2026-09-22。完整阅读[待审论证](../output/concentration-transfer.md)，并核对[尖锐逆算子定理](../output/inverse-rate.md)、[round 16](../input/source/round-16/analysis.md)、[原始低频核](https://github.com/ACACIA0047/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/input/source/common/low-band-kernel.md)及明确的[全局核常数](../input/source/reference/research/conjecture-d/exact-levels/2026-09-14-first-three/parameters/frozen/global-inverse-constants.md)。另由独立子审查直接核对两篇原始 Hankel 集中文献。
+复核日期：2026-09-22。完整阅读[待审论证](../output/concentration-transfer.md)，并核对[尖锐逆算子定理](../output/inverse-rate.md)、[round 16](../input/source/round-16/analysis.md)、[原始低频核](https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/input/source/common/low-band-kernel.md)及明确的[全局核常数](../input/source/reference/research/conjecture-d/exact-levels/2026-09-14-first-three/parameters/frozen/global-inverse-constants.md)。另由独立子审查直接核对两篇原始 Hankel 集中文献。
 
 ## 结论
 

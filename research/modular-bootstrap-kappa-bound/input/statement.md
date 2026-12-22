@@ -19,7 +19,7 @@ a=\frac{c-1}{12},\qquad
 
 κ 必须在选择无界中心荷族之前固定。以固定 b 或固定 cutoff 而令 a 趋于无穷，只能得到 κ 趋于零，不能据此扩大固定正 κ 的可行范围。Δ₁ 是所有自旋的 primary gap；指定一个标量原子时，还需控制其他自旋和其余谱的低能支撑。
 
-每个最终谱保留以下条件：指定的 Virasoro 真空特征标且真空唯一；非真空左右权重均正；正整数重数和整数自旋；离散且局部有限；所有正温度下热收敛；同一配分函数在整个上半平面满足完整 S、T 模不变性；所有非真空态满足含边界的 pure 条件 E ≥ |J|。精确定义和字符归一化沿用 [lean-2 的题面](https://github.com/ACACIA0047/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/input/statement.md)与 [Contract.lean](https://github.com/ACACIA0047/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Contract.lean)。不另外要求 OPE 或高 genus 一致性。
+每个最终谱保留以下条件：指定的 Virasoro 真空特征标且真空唯一；非真空左右权重均正；正整数重数和整数自旋；离散且局部有限；所有正温度下热收敛；同一配分函数在整个上半平面满足完整 S、T 模不变性；所有非真空态满足含边界的 pure 条件 E ≥ |J|。精确定义和字符归一化沿用 [lean-2 的题面](https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/input/statement.md)与 [Contract.lean](https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Contract.lean)。不另外要求 OPE 或高 genus 一致性。
 
 ## 优化范围
 

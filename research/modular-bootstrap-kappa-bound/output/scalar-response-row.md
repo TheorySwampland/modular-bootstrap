@@ -30,7 +30,7 @@ The first term is entire in e and is \(O(e)\) at zero, when continued from the e
 \]
 The already imposed equation \(\langle g,n_a+r\rangle=0\) removes the rank term acting directly on f. It is not (4). Equation (3) concerns the output of the inverse seed. Removing this one branch does not bound the entire spatial field in [spatial-shell-transfer.md](spatial-shell-transfer.md), and does not impose the ordinary threshold.
 
-The kernel facts used here are the original numerator formula and scalar estimate in [the expanded proof](https://github.com/ACACIA0047/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/input/source/counterexample/expanded.tex), equations labelled eq:Q and eq:higher-bound. They remain valid when the compact input is restricted to the shaped band.
+The kernel facts used here are the original numerator formula and scalar estimate in [the expanded proof](https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/input/source/counterexample/expanded.tex), equations labelled eq:Q and eq:higher-bound. They remain valid when the compact input is restricted to the shaped band.
 
 ## The inverse update and its sign
 
