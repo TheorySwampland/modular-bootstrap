@@ -2,7 +2,7 @@
 
 | 输入 | 来源 | 权威性 |
 | --- | --- | --- |
-| [Physics Atlas #59](59-integral-modular-extremal-gap.md) | [theoretical-physics--problem-atlas--chimingchang](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/a5bb99673778f7c67bf9b8126ac7dc0559afe355/research/problems/59-integral-modular-extremal-gap.md)，提交 `a5bb996` | 最高权威 |
+| [Physics Atlas #59](59-integral-modular-extremal-gap.md) | [theoretical-physics--problem-atlas--chimingchang](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/a5bb99673778f7c67bf9b8126ac7dc0559afe355/research/problems/59-integral-modular-extremal-gap.md)，提交 `a5bb996` | 最高权威 |
 | [Large gaps and BTZ entropy in modular spectra with positive integer degeneracies](paper/paper.tex)，[arXiv:2609.39930v2](https://arxiv.org/abs/2609.39930v2) | [chimingchang/modular-bootstrap](https://github.com/chimingchang/modular-bootstrap/tree/316f39ff23861b34b74ee7226a04cd729d758749/paper/v2)，提交 `316f39f` | 次级权威，可直接采用 |
 | 上游 κ 研究 | [chimingchang/modular-bootstrap](https://github.com/chimingchang/modular-bootstrap/tree/316f39ff23861b34b74ee7226a04cd729d758749/research/conjecture-d/kappa-theorem-progress-2026-09-28)，提交 `316f39f` | 研究记录，按其标注的证据状态采用 |
 | 本仓库 κ 单元的成果入口：[modular-bootstrap-kappa-bound](../../modular-bootstrap-kappa-bound/output/RESULT.md)、[modular-bootstrap-kappa-bound-2](../../modular-bootstrap-kappa-bound-2/output/RESULT.md) | 本仓库，提交 `3613190` | 研究记录，按其标注的证据状态采用 |
