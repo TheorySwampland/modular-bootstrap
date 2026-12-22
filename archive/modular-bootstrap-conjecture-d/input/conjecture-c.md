@@ -10,11 +10,11 @@
 
 ## 阅读入口
 
-* [研究索引](../../modular-bootstrap-conjecture-c/README.md)：当前结论、方法及历史结果的范围。
-* [反例结果](../../modular-bootstrap-conjecture-c/output/counterexample.md)与[完整构造](../../modular-bootstrap-conjecture-c/work/discrete-counterexample.md)：C 单元最后提交的结果及论证。
-* [审核记录](../../modular-bootstrap-conjecture-c/work/verification.md)：各阶段复核范围及最后的 `Unconditional discrete construction` 记录。
-* [自旋种子与正则化](../../modular-bootstrap-conjecture-c/work/spinning-seed-route.md)、[连续参考谱](../../modular-bootstrap-conjecture-c/work/gapped-continuous-reference.md)、[低能带核](../../modular-bootstrap-conjecture-c/work/low-band-kernel.md)、[整数谱修正](../../modular-bootstrap-conjecture-c/work/global-integer-correction.md)和[截断响应](../../modular-bootstrap-conjecture-c/work/cutoff-response.md)：可按研究需要查阅的基础接口与方法。
-* [来源审查](../../modular-bootstrap-conjecture-c/work/source-audit.md)：文献与相关声称的已记录适用范围。
+* [研究索引](../../../research/modular-bootstrap-conjecture-c/README.md)：当前结论、方法及历史结果的范围。
+* [反例结果](../../../research/modular-bootstrap-conjecture-c/output/counterexample.md)与[完整构造](../../../research/modular-bootstrap-conjecture-c/work/discrete-counterexample.md)：C 单元最后提交的结果及论证。
+* [审核记录](../../../research/modular-bootstrap-conjecture-c/work/verification.md)：各阶段复核范围及最后的 `Unconditional discrete construction` 记录。
+* [自旋种子与正则化](../../../research/modular-bootstrap-conjecture-c/work/spinning-seed-route.md)、[连续参考谱](../../../research/modular-bootstrap-conjecture-c/work/gapped-continuous-reference.md)、[低能带核](../../../research/modular-bootstrap-conjecture-c/work/low-band-kernel.md)、[整数谱修正](../../../research/modular-bootstrap-conjecture-c/work/global-integer-correction.md)和[截断响应](../../../research/modular-bootstrap-conjecture-c/work/cutoff-response.md)：可按研究需要查阅的基础接口与方法。
+* [来源审查](../../../research/modular-bootstrap-conjecture-c/work/source-audit.md)：文献与相关声称的已记录适用范围。
 
 这些相对链接指向同仓库的 C 单元；固定版本由上述提交及来源清单确定。若本地 C 单元后来更新，可从固定 Git 提交读取相应文件；使用后续结果时另行记录其版本。
 
