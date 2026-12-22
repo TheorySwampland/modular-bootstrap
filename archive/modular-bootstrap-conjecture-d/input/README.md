@@ -2,7 +2,7 @@
 
 本单元仅研究 conjecture D。权威题面为 reference 仓库 `modular-bootstrap` 的[原始 LaTeX](source/notes/conjectures/conjectures.tex)第 1、3 节的约定与定义及第 5 节的 pure 谱类和 conjecture D。中文整理、既有研究或论坛中的题面复述如有不一致，以该原文为准。
 
-* [原始研究笔记](source/README.md)：固定 [reference 来源提交](https://github.com/yuriever/modular-bootstrap/tree/755460af76c93d9468280a52d8010ad09aa78dc6)，在 `source/` 中按字节保存八份原始研究文件。PDF 是来源附带的阅读副本。
+* [原始研究笔记](source/README.md)：固定 [reference 来源提交](https://github.com/ACACIA0047/modular-bootstrap--research--chimingchang/tree/755460af76c93d9468280a52d8010ad09aa78dc6)，在 `source/` 中按字节保存八份原始研究文件。PDF 是来源附带的阅读副本。
 * [题面中文整理](statement.md)：完整谱类、pure 支持条件、渐近目标以及 D 与 D-sharp 的区别。
 * [猜想说明](source/notes/optimal-bound-conjecture.md)与[严谨性说明](source/notes/conjecture-rigor-audit.md)：包含 2026-09-13 新增的 D／D-sharp 定义和量词说明。
 * [文献综述](source/notes/large-c-modular-bootstrap.md)、[来源审查](source/notes/source-audit.md)和[文献表](source/references.bib)：原始文献与方法线索，保留各自原有日期和适用范围。

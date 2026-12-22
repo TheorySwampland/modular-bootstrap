@@ -25,7 +25,7 @@
 
 新单元的项目内容应当自包含。把继续工作所需的文件保存在其中，包括本地模块、数据和修改过的第三方源码，使新工程能够脱离其他研究单元及临时目录使用。工具链和外部库保留版本与恢复方式，大型依赖仍通过 Lake overrides 共享。参考输入保存所采用版本的原文，尤其是 TeX 及其必要的宏、子文件、参考文献和图片，并注明来源。
 
-还需要查看 [Modular Bootstrap 参考仓库](/Users/Reiko/Project/Research/TopicRef/modular-bootstrap/)，考虑上游的新材料。2026-09-22 已核对本地、origin（`yuriever/modular-bootstrap`）和 upstream（`chimingchang/modular-bootstrap`）的 main 均为 `7676377`。相对旧参考版本 `0965595`，题面和反例的 TeX 未变，新内容主要在 [paper/paper.tex](/Users/Reiko/Project/Research/TopicRef/modular-bootstrap/paper/paper.tex) 的定义、局部修补和递归构造章节；论文仍是草稿，部分证明附录尚未完成。接手时核对最新变化，再决定采用哪些来源并在新单元内归档。
+还需要查看 [Modular Bootstrap 参考仓库](/Users/Reiko/Project/Research/TopicRef/modular-bootstrap--research--chimingchang/)，考虑上游的新材料。2026-09-22 已核对本地、origin（`ACACIA0047/modular-bootstrap--research--chimingchang`）和 upstream（`chimingchang/modular-bootstrap`）的 main 均为 `7676377`。相对旧参考版本 `0965595`，题面和反例的 TeX 未变，新内容主要在 [paper/paper.tex](/Users/Reiko/Project/Research/TopicRef/modular-bootstrap--research--chimingchang/paper/paper.tex) 的定义、局部修补和递归构造章节；论文仍是草稿，部分证明附录尚未完成。接手时核对最新变化，再决定采用哪些来源并在新单元内归档。
 
 指导文件要把目标和工作理由讲清楚，让后续会话知道如何推进。最终希望得到的是一份架构清楚的 Lean 项目，形式化 Conjecture D 的反例。Owner 核对实际命题及必要定义的数学含义，证明交给 Lean 检查。旧工程尚未完成反例，迁移时应保留真实的进度和未完成工作。
 
