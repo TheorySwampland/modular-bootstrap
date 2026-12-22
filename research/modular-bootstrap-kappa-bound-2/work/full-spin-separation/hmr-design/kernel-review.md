@@ -1,6 +1,6 @@
 # HMR kernel normalization review
 
-Date: 2026-09-29. This is a bounded formula and branch review for the finite-charge sampler. The source is the [archived HMR HTML](../../upper-bound-audit/source/hmr-1905.01319v2.html), equations (113), (116)–(118), and (121)–(123), with the five ordinary hypergeometric rows cross-checked against the [Barnes record](../../upper-bound-audit/barnes/PROOF.md). No large-charge approximation, contour convergence claim, or gap certificate is reviewed here.
+Date: 2026-09-29. This is a bounded formula and branch review for the finite-charge sampler. The source is the [archived HMR HTML](../../../input/arxiv/1905.01319v2/README.md), equations (113), (116)–(118), and (121)–(123), with the five ordinary hypergeometric rows cross-checked against the [Barnes record](../../upper-bound-audit/barnes/PROOF.md). No large-charge approximation, contour convergence claim, or gap certificate is reviewed here.
 
 **Verdict: PASS**, provided the second kernel is identified as \(\widetilde\alpha\) and each channel retains its own positive normalization \(X(d_k)\) before summation.
 

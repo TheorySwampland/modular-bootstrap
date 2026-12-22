@@ -8,13 +8,13 @@
 旧单元的主要失败之处：
 
 * **过早铺开底层实现。** 特殊函数和积分变换已经展开成大量 Lean 代码，最终反例仍未完成。这类费工的实现应在主证明所需的结论和条件明确后再决定，已有成果可以复用。
-    * 例如：**把计算公理的选择提前排除了。** [验证政策](/Users/Reiko/Project/Research/Lean/modular-bootstrap--lean/research/modular-bootstrap-conjecture-d-lean/work/verification-policy.md) 只允许三个标准公理，与 Owner 允许用 CAS 计算结果作为明示公理的要求不符，限制了本来可以采用的实现方式。
+    * 例如：**把计算公理的选择提前排除了。** [验证政策](https://github.com/TheorySwampland/modular-bootstrap/blob/2905e8fe8b0cdb920881ef02fd7f71aad7463290/research/modular-bootstrap-conjecture-d-lean/work/verification-policy.md) 只允许三个标准公理，与 Owner 允许用 CAS 计算结果作为明示公理的要求不符，限制了本来可以采用的实现方式。
 * **过度验证**
-    * 例如：**验证本身变成了开发项目。** [audit.lean](/Users/Reiko/Project/Research/Lean/modular-bootstrap--lean/research/modular-bootstrap-conjecture-d-lean/script/audit.lean) 全量导出声明和证明项，又围绕这些输出开发解析器和[配套测试](/Users/Reiko/Project/Research/Lean/modular-bootstrap--lean/research/modular-bootstrap-conjecture-d-lean/script/test_verify_line_parser.py)。工作从检查实际命题与证明，扩张到了维护一套验证工具。
+    * 例如：**验证本身变成了开发项目。** [audit.lean](https://github.com/TheorySwampland/modular-bootstrap/blob/2905e8fe8b0cdb920881ef02fd7f71aad7463290/research/modular-bootstrap-conjecture-d-lean/script/audit.lean) 全量导出声明和证明项，又围绕这些输出开发解析器和[配套测试](https://github.com/TheorySwampland/modular-bootstrap/blob/2905e8fe8b0cdb920881ef02fd7f71aad7463290/research/modular-bootstrap-conjecture-d-lean/script/test_verify_line_parser.py)。工作从检查实际命题与证明，扩张到了维护一套验证工具。
     * 新的 unit 应该减弱验证的趋势，增强 build 的趋势。
 * **指令更新靠追加补丁，没有保持一致。** [README.md](/Users/Reiko/Project/Research/Lean/modular-bootstrap--lean/research/modular-bootstrap-conjecture-d-lean/README.md) 仍推荐全量验证，后来的政策却要求缩减验证。接手会话必须从多份文件中辨认哪些要求仍然有效。
-* **未完成源码与缓存混放。** 例如 [CosRootHalfLaplaceScratch.lean](/Users/Reiko/Project/Research/Lean/modular-bootstrap--lean/research/modular-bootstrap-conjecture-d-lean/.lake/cosroot-half-laplace-next/source/CosRootHalfLaplaceScratch.lean) 放在 `.lake` 中。可继续使用的工作与可删除的输出没有分开，交接和清理都容易遗漏或误删源码。
-* **可重新生成的输出不断积累。** [verify.py](/Users/Reiko/Project/Research/Lean/modular-bootstrap--lean/research/modular-bootstrap-conjecture-d-lean/script/verify.py) 将旧构建整体移入新备份，再重新构建；这些备份与巨型报告长期保留，使磁盘占用随批次增长。
+* **未完成源码与缓存混放。** 例如 `CosRootHalfLaplaceScratch.lean` 放在 `.lake` 中。可继续使用的工作与可删除的输出没有分开，交接和清理都容易遗漏或误删源码。
+* **可重新生成的输出不断积累。** [verify.py](https://github.com/TheorySwampland/modular-bootstrap/blob/2905e8fe8b0cdb920881ef02fd7f71aad7463290/research/modular-bootstrap-conjecture-d-lean/script/verify.py) 将旧构建整体移入新备份，再重新构建；这些备份与巨型报告长期保留，使磁盘占用随批次增长。
 * **参考输入没有完整归档。** [source-map.md](/Users/Reiko/Project/Research/Lean/modular-bootstrap--lean/research/modular-bootstrap-conjecture-d-lean/input/source-map.md) 记录了外部 TeX 和其他研究单元的位置，但旧单元内没有所用 TeX 的本地副本。仅靠单元里的文件，无法取得全部参考原文。
 
 ## 第一阶段：设计并建立新研究单元

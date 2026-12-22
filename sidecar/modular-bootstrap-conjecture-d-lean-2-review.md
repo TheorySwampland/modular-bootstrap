@@ -185,17 +185,17 @@ lake env leanchecker --fresh --verbose ConjectureD
 
 源码聚合以 `output/` 为路径基准，排除缓存，按完整 POSIX 相对路径字符串字典序排列全部 `.lean`；每条记录编码为 UTF-8 的 `path + TAB + 文件 SHA256 小写十六进制 + LF`，对记录拼接再取 SHA256。说明文档不纳入该指纹，Lean 文件中的注释纳入。
 
-[statement]: ../research/modular-bootstrap-conjecture-d-lean-2/input/source/statement/conjectures.tex
-[contract]: ../research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Contract.lean
-[counterexample]: ../research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Counterexample.lean
-[arithmetic]: ../research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Arithmetic.lean
-[parameter]: ../research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Construction/CanonicalTailParameterChoice.lean
-[canonical]: ../research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Construction/CanonicalCounterexample.lean
-[permanent-data]: ../research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Construction/PermanentSpectrumData.lean
-[frontier]: ../research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Construction/CanonicalTailRecurrenceFrontier.lean
-[regrouping]: ../research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Regrouping.lean
-[character]: ../research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Character.lean
-[permanent-state]: ../research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Construction/CanonicalPermanentSpectrumState.lean
-[thermal]: ../research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Construction/CanonicalTailThermal.lean
-[endpoint]: ../research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Construction/PermanentSpectrumRemainderStateEndpoint.lean
-[convergence]: ../research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Convergence.lean
+[statement]: https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/input/source/statement/conjectures.tex
+[contract]: https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Contract.lean
+[counterexample]: https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Counterexample.lean
+[arithmetic]: https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Arithmetic.lean
+[parameter]: https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Construction/CanonicalTailParameterChoice.lean
+[canonical]: https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Construction/CanonicalCounterexample.lean
+[permanent-data]: https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Construction/PermanentSpectrumData.lean
+[frontier]: https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Construction/CanonicalTailRecurrenceFrontier.lean
+[regrouping]: https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Regrouping.lean
+[character]: https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Character.lean
+[permanent-state]: https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Construction/CanonicalPermanentSpectrumState.lean
+[thermal]: https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Construction/CanonicalTailThermal.lean
+[endpoint]: https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Construction/PermanentSpectrumRemainderStateEndpoint.lean
+[convergence]: https://github.com/TheorySwampland/modular-bootstrap--lean/blob/main/research/modular-bootstrap-conjecture-d-lean-2/output/ConjectureD/Convergence.lean

@@ -21,7 +21,7 @@ The five parameter rows in HMR equations (117) and (123), after removing the reg
 | Second alpha-tilde | 1/2 | 1/2 | 5/2 | 3 | 3 | 5/2 |
 | Third alpha-tilde | 3/2 | 3/2 | 7/2 | 4 | 4 | 3/2 |
 
-The primary source is [HMR, arXiv:1905.01319v2](https://arxiv.org/html/1905.01319v2#S5.SS2); an HTML snapshot is [stored here](../source/hmr-1905.01319v2.html). HMR uses the regularized hypergeometric function, so the statement below applies after multiplying that function by Γ(d+β)Γ(d+γ).
+The primary source is [HMR, arXiv:1905.01319v2](https://arxiv.org/html/1905.01319v2#S5.SS2); the HTML snapshot once stored here was replaced by a [source note](../../../input/arxiv/1905.01319v2/README.md). HMR uses the regularized hypergeometric function, so the statement below applies after multiplying that function by Γ(d+β)Γ(d+γ).
 
 Let K be a bounded compact subset of the principal q-plane slit along [1,∞), with either or both boundary copies of that cut permitted, and assume its projection has positive distance from q=1. The value at q=0 is included by continuity. For each of the five rows, uniformly over q∈K and all sufficiently large **real** d,
 

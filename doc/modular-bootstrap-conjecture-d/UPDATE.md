@@ -45,6 +45,12 @@ uv run python script/build.py pdf --article entropy --language zh
 
 当前固定提交是 `ac9346665002e365ed2eaacc71bf0da5117ab849`，项目为 `research/modular-bootstrap-conjecture-d-lean-3/output`。精确目录树与源码指纹以 `baseline.json` 为准。文档构建从已提交的 Git 对象读取源码，后续工作区改动不会自动进入文稿。
 
+该项目自 2026-12-13 起在 [modular-bootstrap--lean](https://github.com/TheorySwampland/modular-bootstrap--lean) 继续，目录路径不变，本仓只留有此前的历史。改用更新的版本前，先把它的 Git 对象取到本仓：
+
+```sh
+git fetch https://github.com/TheorySwampland/modular-bootstrap--lean.git main
+```
+
 1. 由研究单元完成正式结果的审阅和提交，再选定完整版本号。比较旧、新版本的定理陈述与正文引用的证明接口：
 
     ```sh

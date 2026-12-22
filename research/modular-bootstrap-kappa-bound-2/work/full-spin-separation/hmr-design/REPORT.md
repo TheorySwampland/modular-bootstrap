@@ -19,7 +19,7 @@ Hence the three kernel families coincide, despite their distinct positive extern
 
 For each channel, the five \({}_3F_2\) functions are evaluated numerically with their exact parameters from the [Barnes record](../../upper-bound-audit/barnes/PROOF.md). No large-parameter replacement \({}_3F_2\approx1\) is made. The \(\widetilde\alpha\) kernel is mixed with the beta kernel using \(8\gamma d_k\). The common scale is \(X(d_0)\), with the factor \(X(d_k)/X(d_0)\) retained in the other channel.
 
-The branch and gamma normalization were independently checked against the [archived HMR formulas](../../upper-bound-audit/source/hmr-1905.01319v2.html); see [kernel-review.md](kernel-review.md). In particular, the upper-plane square root is \(\sqrt z\sqrt{z-1}\), which is negative on the negative-real boundary used to obtain \(Q\). Replacing it by the principal square root of \(z(z-1)\) there would reverse the real-kernel sign.
+The branch and gamma normalization were independently checked against the [archived HMR formulas](../../../input/arxiv/1905.01319v2/README.md); see [kernel-review.md](kernel-review.md). In particular, the upper-plane square root is \(\sqrt z\sqrt{z-1}\), which is negative on the negative-real boundary used to obtain \(Q\). Replacing it by the principal square root of \(z(z-1)\) there would reverse the real-kernel sign.
 
 ## Contour implementation
 

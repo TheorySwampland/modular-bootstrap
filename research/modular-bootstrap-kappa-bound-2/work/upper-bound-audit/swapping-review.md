@@ -1,6 +1,6 @@
 # Independent review of fixed-charge spectral swapping
 
-Date: 2026-09-29. Reviewed [the argument](swapping.md), the full [entry](../../ENTRY.md), the [target class](../../input/problem.md), the saved [HMR v2 source](source/hmr-1905.01319v2.html), and the relevant round 14–21 reports. A separate subreview independently derived the finite-contour phase, orientation, and large-arc estimate.
+Date: 2026-09-29. Reviewed [the argument](swapping.md), the full [entry](../../ENTRY.md), the [target class](../../input/problem.md), the saved [HMR v2 source](../../input/arxiv/1905.01319v2/README.md), and the relevant round 14–21 reports. A separate subreview independently derived the finite-contour phase, orientation, and large-arc estimate.
 
 **Verdict: the corrected fixed-charge absolute-swapping statement is supported for the target class.** Two qualifications were missing from the initial draft and have been incorporated into the reviewed version: thermal \(S\) invariance in its extension to positive measures, and the analytic-sheet restriction on a horizontal finite contour. Neither repair changes the target-class theorem or the intended round 21 contours. This review does not establish the large-charge kernel estimates, vacuum sign, primary sign, or any improved gap bound.
 
