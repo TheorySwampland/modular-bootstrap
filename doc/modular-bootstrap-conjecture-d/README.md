@@ -4,10 +4,10 @@ Two companion articles for mathematical physicists, each available in English an
 
 ## Reading
 
-| Article | Question | PDF | TeX entry |
+| Article | Question | PDF, built by `make pdf` | TeX entry |
 | --- | --- | --- | --- |
-| Gap families and Conjecture D | How can a modular invariant spectrum with positive integer multiplicities have a prescribed first primary? Theorem 2.2 and its counterexample consequence. | [English](output/pdf/gap.pdf), [中文](output/pdf/gap-zh.pdf) | [English](blueprint/src/gap.tex), [中文](blueprint/src/gap-zh.tex) |
-| Smooth BTZ entropy | Why do the constructed fixed-cutoff spectra reproduce the BTZ prediction to every finite order after smoothing? Proposition 2.3. | [English](output/pdf/entropy.pdf), [中文](output/pdf/entropy-zh.pdf) | [English](blueprint/src/entropy.tex), [中文](blueprint/src/entropy-zh.tex) |
+| Gap families and Conjecture D | How can a modular invariant spectrum with positive integer multiplicities have a prescribed first primary? Theorem 2.2 and its counterexample consequence. | `output/pdf/gap.pdf`, `output/pdf/gap-zh.pdf` | [English](blueprint/src/gap.tex), [中文](blueprint/src/gap-zh.tex) |
+| Smooth BTZ entropy | Why do the constructed fixed-cutoff spectra reproduce the BTZ prediction to every finite order after smoothing? Proposition 2.3. | `output/pdf/entropy.pdf`, `output/pdf/entropy-zh.pdf` | [English](blueprint/src/entropy.tex), [中文](blueprint/src/entropy-zh.tex) |
 
 Start with the statement and construction overview of the gap article. Its proof covers every sufficiently large real parameter $a$, with $c=12a+1$. The entropy article explains how one fixed-gap family has both gap limits and the prescribed entropy expansion for every fixed smooth kernel and finite order. The stronger fixed-cutoff construction supplies the uniform estimates used in its smooth comparison and saddle analysis. The two PDFs have independent numbering; their English and Chinese editions contain the same mathematics.
 
