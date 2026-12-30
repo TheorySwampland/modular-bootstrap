@@ -1,10 +1,10 @@
 # Conjecture C — Pro research round 19
 
 **Recorded:** 12 September 2026 (Asia/Shanghai).  
-**Source:** [Updated public Pro conversation](https://chatgpt.com/share/6aa1eb75-f620-83ee-b59f-9b853359e9b6), assistant message ee19b314-dc3c-467f-87fe-241314131c10, following user message b9350bc3-ae1e-4c14-aab7-4f1da9f96330 and the [round 19 prompt](round-19-prompt.md). The report is titled “A uniform 0.11714c bound; Conjecture C remains unresolved.”  
+**Source:** [Updated public Pro conversation](https://chatgpt.com/share/6aa1eb75-f620-83ee-b59f-9b853359e9b6), assistant message ee19b314-dc3c-467f-87fe-241314131c10, following user message b9350bc3-ae1e-4c14-aab7-4f1da9f96330 and the round 19 prompt. The report is titled “A uniform 0.11714c bound; Conjecture C remains unresolved.”  
 **Status:** Pro reports a stronger uniform coefficient **0.11714**, enabled by a tighter global contour certificate. It also gives exact identities reducing a mixed-shape contour subproblem to semi-infinite linear optimization, and reports a numerical stationary candidate near **0.11687924**. **The latter is not a gap bound. The complete 0.11714 theorem has not been independently audited here. Conjecture C remains unresolved.**
 
-The public reply was read in full. Its closing file labels did not expose attachment hyperlinks in the retrieved rendered reply; only its HMR and DLMF citations were links. No Pro attachment or exported runner was retrieved or executed. Our separately reconstructed [selective checks](round-19-checks.py) completed with exit code 0 and produced the saved [actual output](round-19-checks.json).
+The public reply was read in full. Its closing file labels did not expose attachment hyperlinks in the retrieved rendered reply; only its HMR and DLMF citations were links. No Pro attachment or exported runner was retrieved or executed. Our separately reconstructed [selective checks](round-19-checks.py) completed with exit code 0 and produced the saved actual output.
 
 **Subsequent update:** [Round 20](round-20.md) reports a uniform 0.11688 bound after rationalizing the mixed-shape candidate and supplying joint contour certificates. The candidate's diagnostic status recorded below remains the correct status at the end of round 19. Round 20 also identifies a bounded-center restriction on the reflected-saddle mechanism; its full gap theorem still awaits independent audit.
 

@@ -1,10 +1,10 @@
 # Conjecture C — Pro research round 18
 
 **Recorded:** 12 September 2026 (Asia/Shanghai).  
-**Source:** [Updated public Pro conversation](https://chatgpt.com/share/6aa1eb75-f620-83ee-b59f-9b853359e9b6), assistant message 0fb1593c-9c27-46cd-b275-b81095eb9999, following user message fc4fb7b8-f8f2-4601-98c4-94a87c96c7a2 and the [round 18 prompt](round-18-prompt.md). The report is titled “A three-family construction gives 0.11719c; Conjecture C remains unresolved.”  
+**Source:** [Updated public Pro conversation](https://chatgpt.com/share/6aa1eb75-f620-83ee-b59f-9b853359e9b6), assistant message 0fb1593c-9c27-46cd-b275-b81095eb9999, following user message fc4fb7b8-f8f2-4601-98c4-94a87c96c7a2 and the round 18 prompt. The report is titled “A three-family construction gives 0.11719c; Conjecture C remains unresolved.”  
 **Status:** Pro reports a uniform coefficient **0.11719**, using a changed multiplier and three families with two complementary channels each. Its principal structural result is a positive three-family comparison cycle even though all three pair comparisons fail for the selected parameters. **The complete new gap theorem has not been independently verified here. Conjecture C remains unresolved.**
 
-The public report was read in full. File labels appear at its end, but the retrieved rendered reply did not expose corresponding attachment hyperlinks; only its HMR and DLMF citation links were available. No Pro attachments were retrieved or executed. Our separately reconstructed [selective checks](round-18-checks.py) completed with exit code 0 and wrote [their actual output](round-18-checks.json).
+The public report was read in full. File labels appear at its end, but the retrieved rendered reply did not expose corresponding attachment hyperlinks; only its HMR and DLMF citation links were available. No Pro attachments were retrieved or executed. Our separately reconstructed [selective checks](round-18-checks.py) completed with exit code 0 and wrote their actual output.
 
 **Subsequent update:** [Round 19](round-19.md) reports a stronger coefficient 0.11714 using the same shape at larger certified strengths, plus an exact mixed-shape contour reduction and an unproved numerical stationary candidate. The full reported theorem still awaits independent audit.
 

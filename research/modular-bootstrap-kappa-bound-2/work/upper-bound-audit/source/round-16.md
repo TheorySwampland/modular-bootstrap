@@ -1,10 +1,10 @@
 # Conjecture C — Pro research round 16
 
 **Recorded:** 12 September 2026 (Asia/Shanghai).  
-**Source:** [Updated public Pro conversation](https://chatgpt.com/share/6aa1eb75-f620-83ee-b59f-9b853359e9b6), assistant message 3d4cde45-c86c-43a2-bace-a37ec242eca9, following user message 72737d87-86d4-4d43-8929-824ae889fa66 and the [round 16 prompt](round-16-prompt.md).  
+**Source:** [Updated public Pro conversation](https://chatgpt.com/share/6aa1eb75-f620-83ee-b59f-9b853359e9b6), assistant message 3d4cde45-c86c-43a2-bace-a37ec242eca9, following user message 72737d87-86d4-4d43-8929-824ae889fa66 and the round 16 prompt.  
 **Status:** Pro reports a computer-assisted proof of a uniform coefficient **0.11759**, using four deformed HMR functionals. This is the first report in this sequence claiming completion of an improved asymptotic gap certificate. **The full new theorem has not been independently verified here. Conjecture C remains unresolved.**
 
-The public report was read in full. Its certificate archive opened a browser-blocked download page; the cumulative proof, source program, and execution-output attachments were not retrieved or executed. This note separates the reported theorem from [our independent selective checks](round-16-checks.py), whose [actual output](round-16-checks.json) is saved. No priority or literature-wide optimality claim is made.
+The public report was read in full. Its certificate archive opened a browser-blocked download page; the cumulative proof, source program, and execution-output attachments were not retrieved or executed. This note separates the reported theorem from [our independent selective checks](round-16-checks.py), whose actual output is saved. No priority or literature-wide optimality claim is made.
 
 **Subsequent update:** [Round 17](round-17.md) explicitly restricts the inequality discussed in section 5 to 0<z<=111/125 and 1/20000<=nu<=1/9900; our new checks certify that restricted estimate. Pro also reports a stronger coefficient 0.11756. The complete new gap theorem still awaits independent audit.
 

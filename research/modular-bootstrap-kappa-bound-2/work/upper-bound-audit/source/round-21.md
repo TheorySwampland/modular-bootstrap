@@ -1,10 +1,10 @@
 # Conjecture C — Pro research round 21
 
 **Recorded:** 12 September 2026 (Asia/Shanghai).  
-**Source:** [Updated public Pro conversation](https://chatgpt.com/share/6aa1eb75-f620-83ee-b59f-9b853359e9b6), assistant message b00b5536-7200-4bdd-970d-5702a0349efc, after user message cd8e0a6f-6a15-4f8c-ab2c-bdf41bf96c1e and the [round 21 prompt](round-21-prompt.md). Title: “A uniform 0.116837c bound; Conjecture C remains unresolved.”  
+**Source:** [Updated public Pro conversation](https://chatgpt.com/share/6aa1eb75-f620-83ee-b59f-9b853359e9b6), assistant message b00b5536-7200-4bdd-970d-5702a0349efc, after user message cd8e0a6f-6a15-4f8c-ab2c-bdf41bf96c1e and the round 21 prompt. Title: “A uniform 0.116837c bound; Conjecture C remains unresolved.”  
 **Status:** Pro reports a stronger uniform coefficient **0.116837**, and a new necessary relative-root condition for positive-center, positive-strength quadratic mixtures using the horizontal vacuum-contour method near BTZ. **The complete gap theorem remains outside our independent audit. Conjecture C is unresolved.**
 
-**Subsequent development:** [Round 22](round-22.md) closes the relative-root-pinching and negative-center escapes for the specified globally dominant horizontal-saddle method when t<=1/4. It uses an entire-loop maximum principle rather than the half-turn comparison. The reported 0.116837 coefficient is unchanged.
+**Subsequent development:** Round 22 closes the relative-root-pinching and negative-center escapes for the specified globally dominant horizontal-saddle method when t<=1/4. It uses an entire-loop maximum principle rather than the half-turn comparison. The reported 0.116837 coefficient is unchanged.
 
 The full public reply was read with formulas preserved. Its research-file labels exposed no downloadable attachment links; only HMR and DLMF citations were hyperlinks. No Pro attachment was retrieved or executed. Our separately reconstructed [checks](round-21-checks.py) completed with exit code 0 and saved [their actual output](round-21-checks.json). They include uniform product estimates for the new structural argument, beyond numerical examples, but do not reconstruct the inherited joint complex contour covers or the full kernel/swapping proof.
 

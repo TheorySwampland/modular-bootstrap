@@ -1,10 +1,10 @@
 # Conjecture C — Pro research round 15
 
 **Recorded:** 12 September 2026 (Asia/Shanghai).  
-**Source:** [Updated shared Pro conversation](https://chatgpt.com/share/6aa1eb75-f620-83ee-b59f-9b853359e9b6), assistant message 2888967c-5b19-41b6-b62a-673df29093ba, following user message 6c1be4e4-c9e8-46b8-9c08-32111fa6b036 and the [round 15 prompt](round-15-prompt.md).  
+**Source:** [Updated shared Pro conversation](https://chatgpt.com/share/6aa1eb75-f620-83ee-b59f-9b853359e9b6), assistant message 2888967c-5b19-41b6-b62a-673df29093ba, following user message 6c1be4e4-c9e8-46b8-9c08-32111fa6b036 and the round 15 prompt.  
 **Status:** Exact endpoint recurrences reject the specified HMR candidate at c=9920, without rejecting its eventual large-c family. Full modular crossing yields reported uniform congruence equidistribution and two-sided bounds on actual integer counts in high-energy windows. **No improved uniform gap coefficient; C remains unresolved.**
 
-This note records the visible report and [independent selective checks](round-15-checks.py), with [actual output](round-15-checks.json). We reconstructed critical endpoint coefficients with directed interval arithmetic, verified mixing-parameter enclosures using our earlier rational elliptic implementation, checked one complete finite-contour example, and checked window/projector algebra. Pro's downloadable cumulative files were not retrieved or executed. The Barnes derivation, general contour deformations, and complete uniform theorem proofs were not independently reconstructed in full. No novelty or priority claim is made.
+This note records the visible report and independent selective checks, with actual output. We reconstructed critical endpoint coefficients with directed interval arithmetic, verified mixing-parameter enclosures using our earlier rational elliptic implementation, checked one complete finite-contour example, and checked window/projector algebra. Pro's downloadable cumulative files were not retrieved or executed. The Barnes derivation, general contour deformations, and complete uniform theorem proofs were not independently reconstructed in full. No novelty or priority claim is made.
 
 ## 1. Main results and scope
 

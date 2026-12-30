@@ -1,10 +1,10 @@
 # Conjecture C — Pro research round 20
 
 **Recorded:** 12 September 2026 (Asia/Shanghai).  
-**Source:** [Updated public Pro conversation](https://chatgpt.com/share/6aa1eb75-f620-83ee-b59f-9b853359e9b6), assistant message b43bf03a-1bc7-4bf4-90a9-8f0b213d64af, following user message e6637398-b7b5-4a21-bc4d-e4da6998e14c and the [round 20 prompt](round-20-prompt.md). Title: “A uniform 0.11688c bound; Conjecture C remains unresolved.”  
+**Source:** [Updated public Pro conversation](https://chatgpt.com/share/6aa1eb75-f620-83ee-b59f-9b853359e9b6), assistant message b43bf03a-1bc7-4bf4-90a9-8f0b213d64af, following user message e6637398-b7b5-4a21-bc4d-e4da6998e14c and the round 20 prompt. Title: “A uniform 0.11688c bound; Conjecture C remains unresolved.”  
 **Status:** Pro reports a uniform **0.11688** gap coefficient from jointly certified mixed-shape contours, and proves a necessary shape-center growth condition for the reflected-vacuum-saddle mechanism. **The complete gap theorem has not been independently audited here. Conjecture C remains unresolved.**
 
-The entire public reply was read with its formulas preserved. Its final research-file labels exposed no attachment hyperlinks in the retrieved reply; only HMR and DLMF citations were links. No Pro attachment was retrieved or executed. The separately written [selective reconstruction](round-20-checks.py) actually completed with exit code 0 and saved [its output](round-20-checks.json). An earlier inspection of this same share still showed round 19; that was not recorded as a new research round.
+The entire public reply was read with its formulas preserved. Its final research-file labels exposed no attachment hyperlinks in the retrieved reply; only HMR and DLMF citations were links. No Pro attachment was retrieved or executed. The separately written [selective reconstruction](round-20-checks.py) actually completed with exit code 0 and saved its output. An earlier inspection of this same share still showed round 19; that was not recorded as a new research round.
 
 **Subsequent update:** [Round 21](round-21.md) reports 0.116837 by exploiting certified room for common strength scaling, and proves a further necessary relative-root condition for positive-center mixtures on the horizontal vacuum contour near BTZ. The new gap theorem still awaits full independent audit.
 

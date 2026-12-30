@@ -1,10 +1,10 @@
 # Conjecture C — Pro research round 17
 
 **Recorded:** 12 September 2026 (Asia/Shanghai).  
-**Source:** [Updated public Pro conversation](https://chatgpt.com/share/6aa1eb75-f620-83ee-b59f-9b853359e9b6), assistant message 0d3e74f9-fd2f-4e17-b21c-224ce38f0536, following user message 3c3f44e1-53f1-4a4e-86d3-27747ee3730a and the [round 17 prompt](round-17-prompt.md). The report is titled “Conjecture C remains unresolved; the audited construction gives 0.11756c.”  
+**Source:** [Updated public Pro conversation](https://chatgpt.com/share/6aa1eb75-f620-83ee-b59f-9b853359e9b6), assistant message 0d3e74f9-fd2f-4e17-b21c-224ce38f0536, following user message 3c3f44e1-53f1-4a4e-86d3-27747ee3730a and the round 17 prompt. The report is titled “Conjecture C remains unresolved; the audited construction gives 0.11756c.”  
 **Status:** Pro reports that a self-audit supports the previous 0.11759 coefficient after correcting an inequality's stated domain, and reports an improved uniform coefficient **0.11756**. It also derives a local obstruction to further optimization using nearby members of the same two-family construction. **The complete new gap theorem has not been independently verified here. Conjecture C remains unresolved.**
 
-The public report was read in full. Its downloadable proof and program attachments were not retrieved or executed. Our independently reconstructed [selective checks](round-17-checks.py) completed successfully and produced the saved [execution output](round-17-checks.json). The checks cover more than selected numerical values, including exact polynomial certificates and a symbolic local expansion, but do not certify the full contour argument.
+The public report was read in full. Its downloadable proof and program attachments were not retrieved or executed. Our independently reconstructed [selective checks](round-17-checks.py) completed successfully and produced the saved execution output. The checks cover more than selected numerical values, including exact polynomial certificates and a symbolic local expansion, but do not certify the full contour argument.
 
 **Subsequent update:** [Round 18](round-18.md) reports a three-family construction with coefficient 0.11719 and a positive comparison cycle that bypasses the local two-family restriction. It changes the multiplier as well. This does not contradict the scoped obstruction recorded below, and the complete new gap theorem still awaits independent audit.
 

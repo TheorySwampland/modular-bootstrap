@@ -1,10 +1,10 @@
 # Conjecture C — Pro research round 14
 
 **Recorded:** 11 September 2026 (Asia/Shanghai).  
-**Source:** [Updated shared Pro conversation](https://chatgpt.com/share/6aa1eb75-f620-83ee-b59f-9b853359e9b6), assistant message b8cd5fb9-d59b-42fb-b7ef-1300f5faaaf9, following user message b8df73a4-7ca1-48a9-b559-7183817f8435 and the [round 14 prompt](round-14-prompt.md).  
+**Source:** [Updated shared Pro conversation](https://chatgpt.com/share/6aa1eb75-f620-83ee-b59f-9b853359e9b6), assistant message b8cd5fb9-d59b-42fb-b7ef-1300f5faaaf9, following user message b8df73a4-7ca1-48a9-b559-7183817f8435 and the round 14 prompt.  
 **Status:** An explicit HMR kernel deformation preserving continuation covariance, with reported fixed-c complete-vacuum convergence and exact high-energy positivity; exact low-energy rejection tests; a rigorously improved local stationary coefficient. **No improved gap bound.** Uniform vacuum and remaining spectral signs are unresolved.
 
-This note separates the visible Pro report from [our independent selective checks](round-14-checks.py), whose [actual output is saved here](round-14-checks.json). We checked rational covariance, endpoint coefficient assembly, finite-c arithmetic, coefficient norms, and rational bounds on stationary geometry. We did not retrieve or execute Pro's cumulative attachments, independently derive every Barnes residue, or audit the full contour and uniform positivity arguments. No novelty or priority claim is made.
+This note separates the visible Pro report from our independent selective checks, whose actual output is saved here. We checked rational covariance, endpoint coefficient assembly, finite-c arithmetic, coefficient norms, and rational bounds on stationary geometry. We did not retrieve or execute Pro's cumulative attachments, independently derive every Barnes residue, or audit the full contour and uniform positivity arguments. No novelty or priority claim is made.
 
 ## 1. Main change and the three different coefficients
 
