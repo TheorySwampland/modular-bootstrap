@@ -23,7 +23,7 @@
     },
     "common_certificate": {
       "path": "output/common-moment-certificate.json",
-      "sha256": "ddcb32978e480d5bb61211bb38cfffd6ad8486f32693bdca054f5aa8ca9f4725"
+      "sha256": "7b434c9a48cc112e24b9e03fceb0214570d78b712559ef68ab3746618cc0ad5b"
     },
     "gram_refinement": {
       "path": "output/riesz-gram-refinement.json",
@@ -31,14 +31,14 @@
     },
     "residual_certificate": {
       "path": "output/riesz-residual.json",
-      "sha256": "3446a2ecd86b10d7314f72cbdf75cdb5d4d3f259e48b25038a11e72b7c6dec48"
+      "sha256": "ab093626eb3321f6759f71c075dda5a58adcbb1326c6ec5f69c2c06ca1101ac2"
     },
     "rank_theorem": {
       "path": "output/scalar-rank-correction.md",
       "sha256": "08fe7539373d55e9a9b4d96a5d6c59ca8845221a43896a9fc0a1d152a759cd13"
     }
   },
-  "verifier_sha256": "a4bfc3cc2fec0e490b982b295d61e701d3a68456734a68e25d670732c549522f",
+  "verifier_sha256": "5f740be5dacead2d6993ae49787f0cf6c208aa7bde6a2583825a6652f4ab1537",
   "parameters": {
     "a": 200,
     "N": 12,

@@ -43,7 +43,7 @@ The verifier pins the two input certificate hashes, both inherited verifier hash
 The input certificate hashes checked independently are:
 
 * Physical: 264b7a8e31635c27eed648e84df4bdacda2dc0083a80faf1636dfc5bcc506890.
-* Common: ddcb32978e480d5bb61211bb38cfffd6ad8486f32693bdca054f5aa8ca9f4725.
+* Common: 7b434c9a48cc112e24b9e03fceb0214570d78b712559ef68ab3746618cc0ad5b.
 
 The program replays the original and augmented Gram/source calculations, including their analytical actual-source remainder bounds. The augmented replay reuses the saved \(\beta_w\). The integration method is replaced by a hard failure, and the invoked arithmetic routines perform no quadrature. Replayed profile bounds overlap their saved enclosures, and the common Schur complement remains strictly positive.
 
@@ -85,7 +85,7 @@ The respective certified budget margins are approximately \(1.0318151424336\time
 
 ## Verdict
 
-PASS. The accepted canonical verifier has SHA-256 a4bfc3cc2fec0e490b982b295d61e701d3a68456734a68e25d670732c549522f; the accepted canonical 896-bit certificate has SHA-256 c1982881701fbfaa84b14cd72aad2d140e6f65a7da104286545e3f7480289d85. The canonical theorem has SHA-256 08fe7539373d55e9a9b4d96a5d6c59ca8845221a43896a9fc0a1d152a759cd13. Promotion updated paths and the pinned theorem checksum; no correction to the numerical formulas or theorem application was required.
+PASS. The accepted canonical verifier has SHA-256 5f740be5dacead2d6993ae49787f0cf6c208aa7bde6a2583825a6652f4ab1537; the accepted canonical 896-bit certificate has SHA-256 bd111f1f2667897f0d4218e62bd710dc76c185b8f81b7eb41f78c65335ca943c. The canonical theorem has SHA-256 08fe7539373d55e9a9b4d96a5d6c59ca8845221a43896a9fc0a1d152a759cd13. Promotion updated paths and the pinned theorem checksum; no correction to the numerical formulas or theorem application was required.
 
 This is a finite reserve certificate for analytically defined exact rank corrections. It does not numerically enumerate their exact coefficients, impose the true inverse threshold, control the complete inverse energy, complete modular repair, or produce a spectrum. In particular, the common-moment target \(s=6\) is not a verified true-threshold value.
 

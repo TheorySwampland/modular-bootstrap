@@ -271,6 +271,6 @@ E+\frac12\sqrt{E^2-1},
 
 主代理已将两份数学笔记提升为 [output/riesz-residual.md](../output/riesz-residual.md) 和 [output/riesz-threshold.md](../output/riesz-threshold.md)。正式证书采用 [output/riesz-residual.json](../output/riesz-residual.json)，其内容与已复核的 768 位纯代数重放逐字一致；旧的不确定结果留在工作目录作为历史记录。
 
-独立逐字比较确认，[残差验证程序](../output/verify-riesz-residual.py)、[尾界程序](../output/riesz-tail-bound.py)及[精化 Gram 数据](../output/riesz-gram-refinement.json)均与上述已审版本相同。正式证书 SHA-256 为 3446a2ecd86b10d7314f72cbdf75cdb5d4d3f259e48b25038a11e72b7c6dec48，精化 Gram 数据 SHA-256 为 0d22f194808b2f716db1d382135f206f6e2f8f3bb0dedf721f093215fab40272。正式笔记内的重放命令保留源证书、精化矩阵及交叉积分依赖，纯重放不重新计算积分。
+独立逐字比较确认，[残差验证程序](../output/verify-riesz-residual.py)、[尾界程序](../output/riesz-tail-bound.py)及[精化 Gram 数据](../output/riesz-gram-refinement.json)均与上述已审版本相同。正式证书 SHA-256 为 ab093626eb3321f6759f71c075dda5a58adcbb1326c6ec5f69c2c06ca1101ac2，精化 Gram 数据 SHA-256 为 0d22f194808b2f716db1d382135f206f6e2f8f3bb0dedf721f093215fab40272。正式笔记内的重放命令保留源证书、精化矩阵及交叉积分依赖，纯重放不重新计算积分。
 
 本复核据此冻结。正式条目的结论与适用范围通过独立检查；后续若改变实际源、输出剖面、阈值目标或修正类别，需要重新计算相应诊断量，不能沿用这些有限数值。

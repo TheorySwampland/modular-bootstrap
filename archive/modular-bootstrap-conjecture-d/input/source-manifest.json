@@ -90,8 +90,8 @@
       "source_updated_at": "2026-09-13T09:26:36Z",
       "retrieved_at": "2026-09-13T09:39:34+00:00",
       "source_sha256": "5da0e1faca33c274ea2a5f42e6ba0e7ac206bc17436fb58d3ba6c75cec4e0310",
-      "sha256": "5da0e1faca33c274ea2a5f42e6ba0e7ac206bc17436fb58d3ba6c75cec4e0310",
-      "transformation": "GitHub issue and comment JSON export",
+      "sha256": "0dfb0c0d5e45d1cfdca339e72618c3fc3b0176dbb6f12eb4e4066ddd8df4b359",
+      "transformation": "GitHub issue and comment JSON export; GitHub repository addresses later updated to current names",
       "authority": "reference claim only"
     },
     {
@@ -102,8 +102,8 @@
       "source_updated_at": "2026-09-13T09:26:36Z",
       "retrieved_at": "2026-09-13T09:39:34+00:00",
       "source_sha256": "a91764cf6c3a3a66a17a7e99f00d01936788ee58d5e78d454f220183431741b0",
-      "sha256": "a91764cf6c3a3a66a17a7e99f00d01936788ee58d5e78d454f220183431741b0",
-      "transformation": "issue body extracted from JSON as UTF-8 without added content",
+      "sha256": "f35539a96f56f3539115d2eaae39a76b00d1e2ea3f52a38a0b6877384d77a218",
+      "transformation": "issue body extracted from JSON as UTF-8 without added content; GitHub repository addresses and links later updated to current locations",
       "authority": "reference claim only"
     }
   ],

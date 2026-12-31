@@ -10,20 +10,20 @@
   },
   "input": {
     "physical_model": {
-      "path": "/Users/Reiko/Project/Research/modular-bootstrap/research/modular-bootstrap-kappa-bound/output/verify-physical-cost.py",
+      "path": "/Users/Reiko/Project/Research/Topic/modular-bootstrap/research/modular-bootstrap-kappa-bound/output/verify-physical-cost.py",
       "sha256": "ac22a9eec3db264777d749771211ae9c33ec64c317ba5d8f14819a01d285b124"
     },
     "source_certificate": {
-      "path": "/Users/Reiko/Project/Research/modular-bootstrap/research/modular-bootstrap-kappa-bound/output/physical-cost-12-certificate.json",
+      "path": "/Users/Reiko/Project/Research/Topic/modular-bootstrap/research/modular-bootstrap-kappa-bound/output/physical-cost-12-certificate.json",
       "sha256": "264b7a8e31635c27eed648e84df4bdacda2dc0083a80faf1636dfc5bcc506890"
     },
     "gram_refinement": {
-      "path": "/Users/Reiko/Project/Research/modular-bootstrap/research/modular-bootstrap-kappa-bound/output/riesz-gram-refinement.json",
+      "path": "/Users/Reiko/Project/Research/Topic/modular-bootstrap/research/modular-bootstrap-kappa-bound/output/riesz-gram-refinement.json",
       "sha256": "0d22f194808b2f716db1d382135f206f6e2f8f3bb0dedf721f093215fab40272"
     },
     "residual_certificate": {
-      "path": "/Users/Reiko/Project/Research/modular-bootstrap/research/modular-bootstrap-kappa-bound/output/riesz-residual.json",
-      "sha256": "3446a2ecd86b10d7314f72cbdf75cdb5d4d3f259e48b25038a11e72b7c6dec48"
+      "path": "/Users/Reiko/Project/Research/Topic/modular-bootstrap/research/modular-bootstrap-kappa-bound/output/riesz-residual.json",
+      "sha256": "ab093626eb3321f6759f71c075dda5a58adcbb1326c6ec5f69c2c06ca1101ac2"
     }
   },
   "verifier_sha256": "9de32839e5e38e9980ceaf11ca0ab0cd95628cbeddab2718772671a1936eba33",

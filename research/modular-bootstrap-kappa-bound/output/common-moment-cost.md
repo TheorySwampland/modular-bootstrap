@@ -381,7 +381,7 @@ The finite audit checked the single-window formula and analyticity flag, source-
 
 The saved coefficient vector is explicitly labeled as the denominator-one coefficient vector. Formula (14) and the source-error bounds control the exact actual-source vector; the approximate coefficients alone do not match the full source. Likewise the saved quantity named threshold residual is the base-profile common-moment residual canceled by (14), not a computed true inverse-threshold defect of the augmented profile.
 
-The accepted working verifier has SHA-256 `9de32839e5e38e9980ceaf11ca0ab0cd95628cbeddab2718772671a1936eba33`; the record has SHA-256 `ddcb32978e480d5bb61211bb38cfffd6ad8486f32693bdca054f5aa8ca9f4725`.
+The accepted working verifier has SHA-256 `9de32839e5e38e9980ceaf11ca0ab0cd95628cbeddab2718772671a1936eba33`; the record has SHA-256 `7b434c9a48cc112e24b9e03fceb0214570d78b712559ef68ab3746618cc0ad5b`.
 
 Both files were promoted without changing their bytes. From the repository root, replay the saved integral and all arithmetic into a separate file:
 

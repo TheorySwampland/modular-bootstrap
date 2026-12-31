@@ -1,6 +1,6 @@
 {
   "scope": "Validated omitted moments of the exact actual-source Riesz profile; no complete energy upper bound or asymptotic claim",
-  "source_certificate": "/Users/Reiko/Project/Research/modular-bootstrap/research/modular-bootstrap-kappa-bound/output/physical-cost-12-certificate.json",
+  "source_certificate": "/Users/Reiko/Project/Research/Topic/modular-bootstrap/research/modular-bootstrap-kappa-bound/output/physical-cost-12-certificate.json",
   "source_certificate_sha256": "264b7a8e31635c27eed648e84df4bdacda2dc0083a80faf1636dfc5bcc506890",
   "integral_implementation_sha256": "ac22a9eec3db264777d749771211ae9c33ec64c317ba5d8f14819a01d285b124",
   "dependency": {
@@ -22,7 +22,7 @@
   "gram_refinement": "research/modular-bootstrap-kappa-bound/work/riesz-gram-refinement.json",
   "gram_refinement_sha256": "0d22f194808b2f716db1d382135f206f6e2f8f3bb0dedf721f093215fab40272",
   "reused_integral": "research/modular-bootstrap-kappa-bound/work/riesz-residual.json",
-  "reused_integral_sha256": "b5b1c352e358c6e886f0eb7505482a976b420f52fdb16f72c39de6a95d5ffeab",
+  "reused_integral_sha256": "594da27d833c14c78bf834d4dc29bb625e2fa80b1584ba2aab72407a3e8927e0",
   "residual_convention": "<probe, nu+r> = t^T G^-1 b - b_probe; b_probe=-<probe,nu> is the target moment and need not be positive",
   "record": [
     {

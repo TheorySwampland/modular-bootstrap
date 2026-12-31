@@ -1,5 +1,5 @@
 ModelID: GPT-6 Astra Pro
-Repository: https://github.com/yuriever/modular-bootstrap
+Repository: https://github.com/CAMELLYA8000/modular-bootstrap--research--chimingchang
 Branch: main
 
 # Conjecture D：无 censored 离散整数谱构造，提交独立 review
@@ -12,8 +12,8 @@ Branch: main
 
 ## 0. 版本、引用和阅读入口
 
-* **[D0] 精确题面**：[yuriever/modular-bootstrap@755460af76c93d9468280a52d8010ad09aa78dc6，conjectures.tex](https://github.com/CAMELLYA8000/modular-bootstrap--research--chimingchang/blob/755460af76c93d9468280a52d8010ad09aa78dc6/notes/conjectures/conjectures.tex)，第 3 节 Definition 3.1 和第 5 节，标签 `def:pure`、`conj:D`；[D/D-sharp 量词审计](https://github.com/CAMELLYA8000/modular-bootstrap--research--chimingchang/blob/755460af76c93d9468280a52d8010ad09aa78dc6/notes/conjecture-rigor-audit.md) 开头的 13 September addendum。
-* **[R0] 基础研究版本**：`ACACIA0047/modular-bootstrap@268931dafb10109788b2a025b25940d00fc0d1fc`。下面所有研究路径均相对于 `research/modular-bootstrap-conjecture-c/`，与 [D0] 不是同一个仓库。
+* **[D0] 精确题面**：[CAMELLYA8000/modular-bootstrap--research--chimingchang@755460af76c93d9468280a52d8010ad09aa78dc6，conjectures.tex](https://github.com/CAMELLYA8000/modular-bootstrap--research--chimingchang/blob/755460af76c93d9468280a52d8010ad09aa78dc6/notes/conjectures/conjectures.tex)，第 3 节 Definition 3.1 和第 5 节，标签 `def:pure`、`conj:D`；[D/D-sharp 量词审计](https://github.com/CAMELLYA8000/modular-bootstrap--research--chimingchang/blob/755460af76c93d9468280a52d8010ad09aa78dc6/notes/conjecture-rigor-audit.md) 开头的 13 September addendum。
+* **[R0] 基础研究版本**：`TheorySwampland/modular-bootstrap@268931dafb10109788b2a025b25940d00fc0d1fc`。下面所有研究路径均相对于 `research/modular-bootstrap-conjecture-c/`，与 [D0] 不是同一个仓库。
 * **[R1] Canonical 正则化与普通谱输出**：[work/spinning-seed-route.md](https://github.com/TheorySwampland/modular-bootstrap/blob/268931dafb10109788b2a025b25940d00fc0d1fc/research/modular-bootstrap-conjecture-c/work/spinning-seed-route.md)，`Seed and regularization`、`Compact uncensored repair`；[work/gapped-continuous-reference.md](https://github.com/TheorySwampland/modular-bootstrap/blob/268931dafb10109788b2a025b25940d00fc0d1fc/research/modular-bootstrap-conjecture-c/work/gapped-continuous-reference.md)，`Convention`、`Joint arithmetic estimate`、`Positive censored pair`。使用完整 continued central term、普通测度归一化和联合算术界，不导入该旧构造的正性结论。
 * **[R2] Gram、正压缩和指数逆**：[work/low-band-kernel.md](https://github.com/TheorySwampland/modular-bootstrap/blob/268931dafb10109788b2a025b25940d00fc0d1fc/research/modular-bootstrap-conjecture-c/work/low-band-kernel.md)，G1–G9、`Energy test domain`、`Positive compression` Theorem 1、R158–R176、R201–R211。**这是本帖最底层的非平凡依赖，必须审查正则化一致性与反演测试域，不能默认接受。**
 * **[R3] 阈值与精确区间补偿**：[work/discrete-counterexample.md](https://github.com/TheorySwampland/modular-bootstrap/blob/268931dafb10109788b2a025b25940d00fc0d1fc/research/modular-bootstrap-conjecture-c/work/discrete-counterexample.md)，K1–K5、R1–R7、C1–C9；以及 [work/global-integer-correction.md](https://github.com/TheorySwampland/modular-bootstrap/blob/268931dafb10109788b2a025b25940d00fc0d1fc/research/modular-bootstrap-conjecture-c/work/global-integer-correction.md) 的 `Continuous anchor and linear moment degree`。只引用这些基础接口，不将该文件的最终 C 反例作为黑箱。

@@ -24,9 +24,9 @@ MANIFEST = {
     "physical_model": ("output/verify-physical-cost.py", "ac22a9eec3db264777d749771211ae9c33ec64c317ba5d8f14819a01d285b124"),
     "common_verifier": ("output/verify-common-moment.py", "9de32839e5e38e9980ceaf11ca0ab0cd95628cbeddab2718772671a1936eba33"),
     "source_certificate": ("output/physical-cost-12-certificate.json", "264b7a8e31635c27eed648e84df4bdacda2dc0083a80faf1636dfc5bcc506890"),
-    "common_certificate": ("output/common-moment-certificate.json", "ddcb32978e480d5bb61211bb38cfffd6ad8486f32693bdca054f5aa8ca9f4725"),
+    "common_certificate": ("output/common-moment-certificate.json", "7b434c9a48cc112e24b9e03fceb0214570d78b712559ef68ab3746618cc0ad5b"),
     "gram_refinement": ("output/riesz-gram-refinement.json", "0d22f194808b2f716db1d382135f206f6e2f8f3bb0dedf721f093215fab40272"),
-    "residual_certificate": ("output/riesz-residual.json", "3446a2ecd86b10d7314f72cbdf75cdb5d4d3f259e48b25038a11e72b7c6dec48"),
+    "residual_certificate": ("output/riesz-residual.json", "ab093626eb3321f6759f71c075dda5a58adcbb1326c6ec5f69c2c06ca1101ac2"),
     "rank_theorem": ("output/scalar-rank-correction.md", "08fe7539373d55e9a9b4d96a5d6c59ca8845221a43896a9fc0a1d152a759cd13"),
 }
 
