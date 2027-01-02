@@ -188,7 +188,7 @@
   "entry_template": {
     "source_repository": "https://github.com/TheorySwampland/modular-bootstrap",
     "source_commit": "77ead81e69ca8c414e02860aee7dd5abc31a3788",
-    "source_path": "template/ENTRY.zh-CN.md",
+    "source_path": "template/ENTRY.zh.md",
     "source_sha256": "5a593550f986eec8dc145df11e00151ed3ab7c2bf951434534ca2002b38fdd2d",
     "conjecture_c_launch_entry": "research/modular-bootstrap-conjecture-c/ENTRY.md"
   }
